@@ -1,0 +1,330 @@
+{
+  "config": {
+    "dataset": "ai4privacy_pii_sample.csv",
+    "records_processed": 200,
+    "score_threshold": 0.4,
+    "spacy_model": "en_core_web_sm"
+  },
+  "performance": {
+    "model_load_sec": 0.253,
+    "total_scrub_sec": 1.112,
+    "ms_per_doc": 5.56
+  },
+  "ai4privacy_summary": {
+    "docs_with_pii": 126,
+    "entity_counts": {
+      "PERSON": 85,
+      "IP_ADDRESS": 41,
+      "URL": 33,
+      "PHONE_NUMBER": 25,
+      "EMAIL_ADDRESS": 19,
+      "IBAN_CODE": 7,
+      "US_SSN": 4,
+      "CREDIT_CARD": 2,
+      "TR_PHONE": 1,
+      "TR_IBAN": 1
+    },
+    "sample_examples": [
+      {
+        "record_id": "hf_165761",
+        "original_text": "A student's assessment was found on device bearing IMEI: 06-184755-866851-3. The document falls under the various topics discussed in our Optimization curriculum. Can you please collect it?",
+        "scrubbed_text": "A student's assessment was found on device bearing IMEI: <PHONE_NUMBER>. The document falls under the various topics discussed in our Optimization curriculum. Can you please collect it?",
+        "detected_entities": [
+          {
+            "entity_type": "PHONE_NUMBER",
+            "score": 0.4,
+            "span": "06-184755-866851-3",
+            "start": 57,
+            "end": 75
+          }
+        ],
+        "author_hash": null
+      },
+      {
+        "record_id": "hf_165763",
+        "original_text": "Kattie could you please share your recomndations about vegetarian diet for 72 old Intersex person with 158centimeters?",
+        "scrubbed_text": "<PERSON> could you please share your recomndations about vegetarian diet for 72 old Intersex person with 158centimeters?",
+        "detected_entities": [
+          {
+            "entity_type": "PERSON",
+            "score": 0.85,
+            "span": "Kattie",
+            "start": 0,
+            "end": 6
+          }
+        ],
+        "author_hash": null
+      },
+      {
+        "record_id": "hf_165766",
+        "original_text": "Your recent hospital data recorded on 29/12/1957 regarding chronic disease management has been encrypted with IPv6 edaf:fd8f:e1e8:cfec:8bab:1afd:6aad:550c for enhanced privacy.",
+        "scrubbed_text": "Your recent hospital data recorded on 29/12/1957 regarding chronic disease management has been encrypted with IPv6 <IP_ADDRESS> for enhanced privacy.",
+        "detected_entities": [
+          {
+            "entity_type": "IP_ADDRESS",
+            "score": 0.95,
+            "span": "edaf:fd8f:e1e8:cfec:8bab:1afd:6aad:550c",
+            "start": 115,
+            "end": 154
+          }
+        ],
+        "author_hash": null
+      },
+      {
+        "record_id": "hf_165769",
+        "original_text": "Carleton, the new interactive educational tools are set to arrive at [-38.9302,113.5422]. Your password for accessing online content: yZqd7gHyZq91.",
+        "scrubbed_text": "<PERSON>, the new interactive educational tools are set to arrive at [-38.9302,113.5422]. Your password for accessing online content: yZqd7gHyZq91.",
+        "detected_entities": [
+          {
+            "entity_type": "PERSON",
+            "score": 0.85,
+            "span": "Carleton",
+            "start": 0,
+            "end": 8
+          }
+        ],
+        "author_hash": null
+      },
+      {
+        "record_id": "hf_165770",
+        "original_text": "1. Customer query received at 10:18 PM from Human Group Coordinator of Cleveland based firm. The customer's email is Emilie_Beatty53@hotmail.com. Use our account number 63652332 for all financial exchanges. For personal discussions, ensure privacy with PIN - 8824 and EYECOLOR - Eye color: Brown.",
+        "scrubbed_text": "1. Customer query received at 10:18 PM from Human Group Coordinator of Cleveland based firm. The customer's email is <EMAIL_ADDRESS>. Use our account number 63652332 for all financial exchanges. For personal discussions, ensure privacy with PIN - 8824 and EYECOLOR - Eye color: <PERSON>.",
+        "detected_entities": [
+          {
+            "entity_type": "EMAIL_ADDRESS",
+            "score": 1.0,
+            "span": "Emilie_Beatty53@hotmail.com",
+            "start": 117,
+            "end": 144
+          },
+          {
+            "entity_type": "URL",
+            "score": 0.5,
+            "span": "hotmail.com",
+            "start": 133,
+            "end": 144
+          },
+          {
+            "entity_type": "PERSON",
+            "score": 0.85,
+            "span": "Brown",
+            "start": 290,
+            "end": 295
+          }
+        ],
+        "author_hash": null
+      },
+      {
+        "record_id": "hf_165771",
+        "original_text": "I'm Garrick Murray. I will be picking up the test results for patient Leuschke. We've been assigned number 2191941526453503 for identification.",
+        "scrubbed_text": "I'm <PERSON>. I will be picking up the test results for patient Leuschke. We've been assigned number 2191941526453503 for identification.",
+        "detected_entities": [
+          {
+            "entity_type": "PERSON",
+            "score": 0.85,
+            "span": "Garrick Murray",
+            "start": 4,
+            "end": 18
+          }
+        ],
+        "author_hash": null
+      },
+      {
+        "record_id": "hf_165772",
+        "original_text": "\"Dear Carmen, As our National Brand Architect, we need you to conduct an internal audit of our Usability operations, specifically focused on our compliance with Administrative Law. Please use the data from the 109.4.61.213 and 4d36:f8ad:4ebd:1bff:c5eb:62aa:b4d7:dddf IP addresses in the investigation.\"",
+        "scrubbed_text": "\"Dear Carmen, As our National Brand Architect, we need you to conduct an internal audit of our Usability operations, specifically focused on our compliance with <PERSON>. Please use the data from the <IP_ADDRESS> and <IP_ADDRESS> IP addresses in the investigation.\"",
+        "detected_entities": [
+          {
+            "entity_type": "PERSON",
+            "score": 0.85,
+            "span": "Administrative Law",
+            "start": 161,
+            "end": 179
+          },
+          {
+            "entity_type": "IP_ADDRESS",
+            "score": 0.6,
+            "span": "109.4.61.213",
+            "start": 210,
+            "end": 222
+          },
+          {
+            "entity_type": "IP_ADDRESS",
+            "score": 0.6,
+            "span": "4d36:f8ad:4ebd:1bff:c5eb:62aa:b4d7:dddf",
+            "start": 227,
+            "end": 266
+          }
+        ],
+        "author_hash": null
+      },
+      {
+        "record_id": "hf_165773",
+        "original_text": "Cardiac consult reminder for Stephen on 10/03/1976 at 4:40 AM. Commute to our clinic at S Broadway 61915, Port Diegostead near [-56.5612,-68.9245].",
+        "scrubbed_text": "Cardiac consult reminder for <PERSON> on 10/03/1976 at 4:40 AM. Commute to our clinic at S Broadway 61915, Port Diegostead near [-56.5612,-68.9245].",
+        "detected_entities": [
+          {
+            "entity_type": "PERSON",
+            "score": 0.85,
+            "span": "Stephen",
+            "start": 29,
+            "end": 36
+          }
+        ],
+        "author_hash": null
+      },
+      {
+        "record_id": "hf_165774",
+        "original_text": "Ms.North, our office in Essex confirmed your visit with health psychologist at 10:02 AM. Your file with ID 04-558619-832604-8 is updated.",
+        "scrubbed_text": "<URL><PERSON>, our office in Essex confirmed your visit with health psychologist at 10:02 AM. Your file with ID <PHONE_NUMBER> is updated.",
+        "detected_entities": [
+          {
+            "entity_type": "URL",
+            "score": 0.5,
+            "span": "Ms.No",
+            "start": 0,
+            "end": 5
+          },
+          {
+            "entity_type": "PERSON",
+            "score": 0.85,
+            "span": "North",
+            "start": 3,
+            "end": 8
+          },
+          {
+            "entity_type": "PHONE_NUMBER",
+            "score": 0.4,
+            "span": "04-558619-832604-8",
+            "start": 107,
+            "end": 125
+          }
+        ],
+        "author_hash": null
+      },
+      {
+        "record_id": "hf_165775",
+        "original_text": "Miss Emory, we have forwarded your credentials to the Orthopedics division. They are expecting your arrival tomorrow.",
+        "scrubbed_text": "<PERSON>, we have forwarded your credentials to the Orthopedics division. They are expecting your arrival tomorrow.",
+        "detected_entities": [
+          {
+            "entity_type": "PERSON",
+            "score": 0.85,
+            "span": "Miss Emory",
+            "start": 0,
+            "end": 10
+          }
+        ],
+        "author_hash": null
+      }
+    ]
+  },
+  "tr_dev_scenarios": {
+    "total_posts": 5,
+    "unique_author_hashes": 4,
+    "results": [
+      {
+        "record_id": "tr_01",
+        "original_text": "FastAPI prod logunda yanlışlıkla OpenAI anahtarım sk-proj-9xK2mPqR8vL4nW7zT3cB5fH1jD6gY0sA sızdı, ulaşmak isteyen ahmet.yilmaz@example.com yazabilir.",
+        "scrubbed_text": "FastAPI prod logunda yanlışlıkla OpenAI anahtarım <DEV_API_KEY> sızdı, ulaşmak isteyen <EMAIL_ADDRESS> yazabilir.",
+        "detected_entities": [
+          {
+            "entity_type": "DEV_API_KEY",
+            "score": 0.95,
+            "span": "sk-proj-9xK2mPqR8vL4nW7zT3cB5fH1jD6gY0sA",
+            "start": 50,
+            "end": 90
+          },
+          {
+            "entity_type": "EMAIL_ADDRESS",
+            "score": 1.0,
+            "span": "ahmet.yilmaz@example.com",
+            "start": 114,
+            "end": 138
+          }
+        ],
+        "author_hash": "usr_35550d9800f345dd"
+      },
+      {
+        "record_id": "tr_02",
+        "original_text": "Destek için 0532 456 78 90 numarasından aradım, sunucu IP 192.168.14.22 üzerinde timeout alıyorum.",
+        "scrubbed_text": "Destek için <TR_PHONE> numarasından aradım, sunucu IP <IP_ADDRESS> üzerinde timeout alıyorum.",
+        "detected_entities": [
+          {
+            "entity_type": "TR_PHONE",
+            "score": 0.9,
+            "span": "0532 456 78 90",
+            "start": 12,
+            "end": 26
+          },
+          {
+            "entity_type": "IP_ADDRESS",
+            "score": 0.95,
+            "span": "192.168.14.22",
+            "start": 58,
+            "end": 71
+          }
+        ],
+        "author_hash": "usr_35550d9800f345dd"
+      },
+      {
+        "record_id": "tr_03",
+        "original_text": "Fatura için TR33 0006 1005 1978 6457 8413 26 IBAN'ına gönderim yapıldı. TCKN: 10000000146 (geçerli checksum) ama sipariş no 12345678901 (geçersiz TCKN, maskelenmemeli!).",
+        "scrubbed_text": "Fatura için <IBAN_CODE> IBAN'ına gönderim yapıldı. TCKN: <TR_TCKN> (geçerli checksum) ama sipariş no 12345678901 (geçersiz TCKN, maskelenmemeli!).",
+        "detected_entities": [
+          {
+            "entity_type": "IBAN_CODE",
+            "score": 1.0,
+            "span": "TR33 0006 1005 1978 6457 8413 26",
+            "start": 12,
+            "end": 44
+          },
+          {
+            "entity_type": "TR_IBAN",
+            "score": 0.95,
+            "span": "TR33 0006 1005 1978 6457 8413 26",
+            "start": 12,
+            "end": 44
+          },
+          {
+            "entity_type": "TR_TCKN",
+            "score": 0.95,
+            "span": "10000000146",
+            "start": 78,
+            "end": 89
+          }
+        ],
+        "author_hash": "usr_beb8f39836d5b4f1"
+      },
+      {
+        "record_id": "tr_04",
+        "original_text": "GitHub Actions token ghp_AbCdEfGhIjKlMnOpQrStUvWxYz123456 ve AWS key AKIAIOSFODNN7EXAMPLE .env dosyasından commit edilmiş.",
+        "scrubbed_text": "GitHub Actions token <DEV_API_KEY> ve AWS key <DEV_API_KEY> .env dosyasından commit edilmiş.",
+        "detected_entities": [
+          {
+            "entity_type": "DEV_API_KEY",
+            "score": 0.95,
+            "span": "ghp_AbCdEfGhIjKlMnOpQrStUvWxYz123456",
+            "start": 21,
+            "end": 57
+          },
+          {
+            "entity_type": "DEV_API_KEY",
+            "score": 0.95,
+            "span": "AKIAIOSFODNN7EXAMPLE",
+            "start": 69,
+            "end": 89
+          }
+        ],
+        "author_hash": "usr_24ba93909349bb14"
+      },
+      {
+        "record_id": "tr_05",
+        "original_text": "Qwen3.5-35B-A3B vLLM kurulumu RTX 5090 üzerinde 180 tok/s veriyor, hiçbir kişisel veri yok.",
+        "scrubbed_text": "Qwen3.5-35B-A3B vLLM kurulumu RTX 5090 üzerinde 180 tok/s veriyor, hiçbir kişisel veri yok.",
+        "detected_entities": [],
+        "author_hash": "usr_91dca1f47f98a561"
+      }
+    ]
+  }
+}

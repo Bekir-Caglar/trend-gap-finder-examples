@@ -1,0 +1,265 @@
+{
+  "config": {
+    "dataset": "papluca_lang_id_test.csv",
+    "model": "lid.176.ftz",
+    "confidence_threshold": 0.85,
+    "short_text_limit": 60,
+    "tr_en_only": false
+  },
+  "model_load_ms": {
+    "fasttext": 11.07,
+    "lingua_py": 10.28
+  },
+  "benchmarks": [
+    {
+      "strategy": "fastText (lid.176.ftz)",
+      "total_samples": 10000,
+      "correct": 9763,
+      "accuracy": 0.9763,
+      "tr_en_accuracy": 0.998,
+      "elapsed_ms": 242.34,
+      "docs_per_sec": 41264.7,
+      "lingua_fallback_count": 0,
+      "lingua_fallback_ratio": 0.0
+    },
+    {
+      "strategy": "lingua-py (Rust)",
+      "total_samples": 10000,
+      "correct": 9934,
+      "accuracy": 0.9934,
+      "tr_en_accuracy": 1.0,
+      "elapsed_ms": 2589.33,
+      "docs_per_sec": 3862.0,
+      "lingua_fallback_count": 0,
+      "lingua_fallback_ratio": 0.0
+    },
+    {
+      "strategy": "Hybrid (fastText + lingua-py)",
+      "total_samples": 10000,
+      "correct": 9942,
+      "accuracy": 0.9942,
+      "tr_en_accuracy": 0.999,
+      "elapsed_ms": 973.47,
+      "docs_per_sec": 10272.5,
+      "lingua_fallback_count": 3962,
+      "lingua_fallback_ratio": 0.3962
+    }
+  ],
+  "rescued_examples": [
+    {
+      "sample_id": "doc_00011",
+      "true_lang": "it",
+      "text_preview": "Debutta Apple iPad mini",
+      "char_len": 23,
+      "fasttext_pred": "de (0.87)",
+      "hybrid_pred": "it (0.41)"
+    },
+    {
+      "sample_id": "doc_00117",
+      "true_lang": "sw",
+      "text_preview": "Hizo hairi hazivutii sana.",
+      "char_len": 26,
+      "fasttext_pred": "hr (0.24)",
+      "hybrid_pred": "sw (1.00)"
+    },
+    {
+      "sample_id": "doc_00145",
+      "true_lang": "pt",
+      "text_preview": "Mandado de captura\" para o ex-presidente das Maldivas",
+      "char_len": 53,
+      "fasttext_pred": "es (0.50)",
+      "hybrid_pred": "pt (0.50)"
+    },
+    {
+      "sample_id": "doc_00184",
+      "true_lang": "bg",
+      "text_preview": "ЗА НОВОДОШЛИТЕ, ВСЕКИ ПОДАРЪК ИМА ЗНАЧЕНИЕ!",
+      "char_len": 43,
+      "fasttext_pred": "ru (0.66)",
+      "hybrid_pred": "bg (0.98)"
+    },
+    {
+      "sample_id": "doc_00202",
+      "true_lang": "bg",
+      "text_preview": "Липса на грешки в данните.",
+      "char_len": 26,
+      "fasttext_pred": "ru (0.65)",
+      "hybrid_pred": "bg (0.97)"
+    },
+    {
+      "sample_id": "doc_00277",
+      "true_lang": "sw",
+      "text_preview": "Uzuri wa ziada, ama senti thelathini kwa chupa sita, kila mtu huvuka mpaka kununua pombe n...",
+      "char_len": 95,
+      "fasttext_pred": "id (0.27)",
+      "hybrid_pred": "sw (1.00)"
+    }
+  ],
+  "tech_title_challenge": {
+    "fasttext_correct": 11,
+    "lingua_correct": 13,
+    "total": 16,
+    "rows": [
+      {
+        "title": "MCP Python kurulumu",
+        "true_lang": "tr",
+        "fasttext_pred": "tr",
+        "fasttext_conf": 0.658,
+        "fasttext_ok": true,
+        "lingua_pred": "tr",
+        "lingua_conf": 0.8687,
+        "lingua_ok": true
+      },
+      {
+        "title": "Cursor AI ile FastAPI",
+        "true_lang": "tr",
+        "fasttext_pred": "tr",
+        "fasttext_conf": 0.96,
+        "fasttext_ok": true,
+        "lingua_pred": "tr",
+        "lingua_conf": 0.6034,
+        "lingua_ok": true
+      },
+      {
+        "title": "uv package manager nedir?",
+        "true_lang": "tr",
+        "fasttext_pred": "tr",
+        "fasttext_conf": 0.905,
+        "fasttext_ok": true,
+        "lingua_pred": "en",
+        "lingua_conf": 0.6877,
+        "lingua_ok": false
+      },
+      {
+        "title": "Docker Compose GPU kurulumu",
+        "true_lang": "tr",
+        "fasttext_pred": "en",
+        "fasttext_conf": 0.4435,
+        "fasttext_ok": false,
+        "lingua_pred": "tr",
+        "lingua_conf": 0.6364,
+        "lingua_ok": true
+      },
+      {
+        "title": "Rust vs Go hangisi daha iyi?",
+        "true_lang": "tr",
+        "fasttext_pred": "tr",
+        "fasttext_conf": 0.9779,
+        "fasttext_ok": true,
+        "lingua_pred": "tr",
+        "lingua_conf": 0.9321,
+        "lingua_ok": true
+      },
+      {
+        "title": "Next.js 15 App Router rehberi",
+        "true_lang": "tr",
+        "fasttext_pred": "de",
+        "fasttext_conf": 0.2854,
+        "fasttext_ok": false,
+        "lingua_pred": "en",
+        "lingua_conf": 0.5115,
+        "lingua_ok": false
+      },
+      {
+        "title": "vLLM RTX 5090 testi",
+        "true_lang": "tr",
+        "fasttext_pred": "ja",
+        "fasttext_conf": 0.9542,
+        "fasttext_ok": false,
+        "lingua_pred": "en",
+        "lingua_conf": 0.613,
+        "lingua_ok": false
+      },
+      {
+        "title": "PostgreSQL pgvector kullanımı",
+        "true_lang": "tr",
+        "fasttext_pred": "tr",
+        "fasttext_conf": 0.9843,
+        "fasttext_ok": true,
+        "lingua_pred": "tr",
+        "lingua_conf": 0.8843,
+        "lingua_ok": true
+      },
+      {
+        "title": "MCP Python setup",
+        "true_lang": "en",
+        "fasttext_pred": "en",
+        "fasttext_conf": 0.4061,
+        "fasttext_ok": true,
+        "lingua_pred": "en",
+        "lingua_conf": 0.7993,
+        "lingua_ok": true
+      },
+      {
+        "title": "FastAPI async SQLAlchemy tutorial",
+        "true_lang": "en",
+        "fasttext_pred": "it",
+        "fasttext_conf": 0.3384,
+        "fasttext_ok": false,
+        "lingua_pred": "en",
+        "lingua_conf": 0.7668,
+        "lingua_ok": true
+      },
+      {
+        "title": "uv package manager guide",
+        "true_lang": "en",
+        "fasttext_pred": "en",
+        "fasttext_conf": 0.3673,
+        "fasttext_ok": true,
+        "lingua_pred": "en",
+        "lingua_conf": 0.9335,
+        "lingua_ok": true
+      },
+      {
+        "title": "Docker Compose GPU setup",
+        "true_lang": "en",
+        "fasttext_pred": "en",
+        "fasttext_conf": 0.6715,
+        "fasttext_ok": true,
+        "lingua_pred": "en",
+        "lingua_conf": 0.9199,
+        "lingua_ok": true
+      },
+      {
+        "title": "Rust vs Go benchmark",
+        "true_lang": "en",
+        "fasttext_pred": "en",
+        "fasttext_conf": 0.5393,
+        "fasttext_ok": true,
+        "lingua_pred": "en",
+        "lingua_conf": 0.7786,
+        "lingua_ok": true
+      },
+      {
+        "title": "Next.js 15 App Router caching",
+        "true_lang": "en",
+        "fasttext_pred": "en",
+        "fasttext_conf": 0.4301,
+        "fasttext_ok": true,
+        "lingua_pred": "en",
+        "lingua_conf": 0.9472,
+        "lingua_ok": true
+      },
+      {
+        "title": "vLLM RTX 5090 throughput",
+        "true_lang": "en",
+        "fasttext_pred": "ja",
+        "fasttext_conf": 0.8021,
+        "fasttext_ok": false,
+        "lingua_pred": "en",
+        "lingua_conf": 0.9261,
+        "lingua_ok": true
+      },
+      {
+        "title": "PostgreSQL pgvector indexing",
+        "true_lang": "en",
+        "fasttext_pred": "en",
+        "fasttext_conf": 0.5143,
+        "fasttext_ok": true,
+        "lingua_pred": "en",
+        "lingua_conf": 0.8326,
+        "lingua_ok": true
+      }
+    ]
+  }
+}

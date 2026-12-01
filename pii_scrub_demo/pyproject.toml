@@ -1,0 +1,11 @@
+[project]
+name = "pii-scrub-demo"
+version = "0.1.0"
+description = "Mini KVKK/GDPR PII scrubbing demo (Microsoft Presidio + Custom TR/Dev Regex + HMAC-SHA256 Author Hash)"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "presidio-analyzer>=2.2.355",
+    "presidio-anonymizer>=2.2.355",
+    "spacy>=3.7.0,<3.9.0",
+    "en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl",
+]
