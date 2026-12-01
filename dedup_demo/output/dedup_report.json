@@ -1,0 +1,196 @@
+{
+  "config": {
+    "dataset": "ag_news_test.csv",
+    "threshold": 0.65,
+    "num_perm": 128,
+    "shingle_size": 3
+  },
+  "metrics": {
+    "total_input": 7600,
+    "exact_duplicates_removed": 1,
+    "near_duplicates_removed": 21,
+    "unique_output": 7578,
+    "exact_stage_ms": 70.6,
+    "near_stage_ms": 2804.73
+  },
+  "exact_matches": [
+    {
+      "stage": "exact_xxhash",
+      "kept_id": "ag_04553",
+      "dropped_id": "ag_04561",
+      "kept_title": "Halliburton Suffers Loss on Asbestos Claims",
+      "dropped_title": "Halliburton suffers loss on asbestos claims",
+      "exact_jaccard": 1.0
+    }
+  ],
+  "near_matches": [
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_00610",
+      "dropped_id": "ag_00611",
+      "kept_title": "AL Wrap: Ortiz Fuels Red Sox Fire as Blue Jays Go Down (Reuters)",
+      "dropped_title": "AL Wrap: Ortiz Fuels Red Sox Fire as Blue Jays Go Down",
+      "exact_jaccard": 0.8696
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_00692",
+      "dropped_id": "ag_00693",
+      "kept_title": "AL Wrap: Oakland's Durazo Piles on Misery for Baltimore (Reuters)",
+      "dropped_title": "AL Wrap: Oakland's Durazo Piles on Misery for Baltimore",
+      "exact_jaccard": 0.8511
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_00729",
+      "dropped_id": "ag_00730",
+      "kept_title": "Now It's Official: Economy Shrunk",
+      "dropped_title": "Now It #39;s Official: Economy Shrunk",
+      "exact_jaccard": 0.6863
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_00729",
+      "dropped_id": "ag_00731",
+      "kept_title": "Now It's Official: Economy Shrunk",
+      "dropped_title": "Now It's Official: U.S. Growth Slowed",
+      "exact_jaccard": 0.8
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_00910",
+      "dropped_id": "ag_00917",
+      "kept_title": "Regional House Price Declines Possible",
+      "dropped_title": "Regional Home Price Drop Possible",
+      "exact_jaccard": 0.75
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_01412",
+      "dropped_id": "ag_01417",
+      "kept_title": "Stocks Higher on Drop in Jobless Claims",
+      "dropped_title": "Stocks Higher on Drop in Jobless Claims",
+      "exact_jaccard": 0.8333
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_01520",
+      "dropped_id": "ag_01522",
+      "kept_title": "Alleged U.S. Deserter Set to Surrender (AP)",
+      "dropped_title": "Alleged U.S. Deserter Set to Surrender",
+      "exact_jaccard": 0.8333
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_01590",
+      "dropped_id": "ag_01596",
+      "kept_title": "U.S.: Korea Cloud Not From Nuclear Blast",
+      "dropped_title": "U.S.: Korea Cloud Not From Nuclear Blast (AP)",
+      "exact_jaccard": 0.8085
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_01862",
+      "dropped_id": "ag_01876",
+      "kept_title": "US August Inflation Mild, Job Claims Rise",
+      "dropped_title": "US August Inflation Mild, Job Claims Rise",
+      "exact_jaccard": 0.8043
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_02185",
+      "dropped_id": "ag_02204",
+      "kept_title": "Goss Gets Senate Panel's OK for CIA Post",
+      "dropped_title": "Goss Gets Senate Panel's OK for CIA Post (AP)",
+      "exact_jaccard": 0.8293
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_02116",
+      "dropped_id": "ag_02761",
+      "kept_title": "Viruses keep on growing",
+      "dropped_title": "JPEG exploit could beat antivirus software",
+      "exact_jaccard": 0.7143
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_02995",
+      "dropped_id": "ag_02996",
+      "kept_title": "Jeff Gordon Leads Contenders at Talladega",
+      "dropped_title": "Jeff Gordon leads contenders at Talladega",
+      "exact_jaccard": 0.8846
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_03030",
+      "dropped_id": "ag_03038",
+      "kept_title": "Angels Rally Past A's to Clinch AL West Crown (Reuters)",
+      "dropped_title": "Angels Rally Past A's to Clinch AL West Crown",
+      "exact_jaccard": 0.875
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_03650",
+      "dropped_id": "ag_03655",
+      "kept_title": "Sharon Seeks Wider Govt. to Save Gaza Pullout Plan",
+      "dropped_title": "Sharon Seeks Wider Government to Save Gaza Pullout Plan",
+      "exact_jaccard": 0.7556
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_04016",
+      "dropped_id": "ag_04039",
+      "kept_title": "U.S.: No Decision Made on Iraq Unit's Fate",
+      "dropped_title": "U.S.: No Decision Made on Iraq Unit's Fate (AP)",
+      "exact_jaccard": 0.8367
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_04629",
+      "dropped_id": "ag_04631",
+      "kept_title": "Baseball-Red Sox on Brink of World Series Victory",
+      "dropped_title": "Red Sox on Brink of World Series Victory",
+      "exact_jaccard": 0.9792
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_04960",
+      "dropped_id": "ag_04962",
+      "kept_title": "Sysco profit climbs 8 percent on sales",
+      "dropped_title": "Update 1: Sysco Profit Climbs 8 Percent on Sales",
+      "exact_jaccard": 0.95
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_05224",
+      "dropped_id": "ag_05226",
+      "kept_title": "Social Security Reform a Boon for Funds? (Reuters)",
+      "dropped_title": "Social Security Reform a Boon for Funds?",
+      "exact_jaccard": 0.8205
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_05549",
+      "dropped_id": "ag_05555",
+      "kept_title": "Delta Pilots Ratify Concession Package (Reuters)",
+      "dropped_title": "Delta Pilots Ratify Concession Package",
+      "exact_jaccard": 0.766
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_06170",
+      "dropped_id": "ag_06174",
+      "kept_title": "Congress Asks SEC for Mutual Fund Study (Reuters)",
+      "dropped_title": "Congress Asks SEC for Mutual Fund Study",
+      "exact_jaccard": 0.8462
+    },
+    {
+      "stage": "near_minhash_lsh",
+      "kept_id": "ag_07016",
+      "dropped_id": "ag_07203",
+      "kept_title": "Disney takes sides in battle for next generation DVD (AFP)",
+      "dropped_title": "Disney takes sides in battle for next generation DVD",
+      "exact_jaccard": 0.6977
+    }
+  ]
+}
