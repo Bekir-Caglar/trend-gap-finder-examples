@@ -1,0 +1,474 @@
+{
+  "model": "BAAI/bge-m3",
+  "device": "mps",
+  "dtype": "torch.float16",
+  "document_count": 200,
+  "load_seconds": 273.44,
+  "encode_seconds": 17.86,
+  "docs_per_second": 11.2,
+  "dense_dim": 1024,
+  "avg_sparse_active_tokens": 50.91,
+  "sparse_xray_doc_6": {
+    "title": "PostgreSQL, Npgsql returning 42601: syntax error at or near \"$1\"",
+    "top_tokens": [
+      [
+        "601",
+        0.2842
+      ],
+      [
+        "near",
+        0.2416
+      ],
+      [
+        "tax",
+        0.2233
+      ],
+      [
+        "ql",
+        0.2158
+      ],
+      [
+        "pper",
+        0.2056
+      ],
+      [
+        "error",
+        0.1998
+      ],
+      [
+        "SQL",
+        0.1949
+      ],
+      [
+        "gres",
+        0.181
+      ]
+    ]
+  },
+  "benchmarks": [
+    {
+      "name": "TR -> EN Saf Turkce (PySpark)",
+      "category": "cross_lingual_tr_en",
+      "query": "PySpark tablosuna ardisik artan numara sutunu nasil eklenir?",
+      "expected_doc_id": 0,
+      "expected_title": "How to create sequential number column in pyspark dataframe?",
+      "ranks": {
+        "dense": 1,
+        "sparse": 1,
+        "hybrid": 1
+      },
+      "query_sparse_tokens": [
+        [
+          "numara",
+          0.2366
+        ],
+        [
+          "park",
+          0.2352
+        ],
+        [
+          "tablo",
+          0.2207
+        ],
+        [
+          "ek",
+          0.1793
+        ],
+        [
+          "Py",
+          0.1686
+        ],
+        [
+          "sut",
+          0.1669
+        ],
+        [
+          "ik",
+          0.1656
+        ],
+        [
+          "ar",
+          0.1543
+        ]
+      ],
+      "top_dense": [
+        {
+          "rank": 1,
+          "doc_id": 0,
+          "score": 0.5655,
+          "title": "How to create sequential number column in pyspark dataframe?"
+        },
+        {
+          "rank": 2,
+          "doc_id": 12,
+          "score": 0.4689,
+          "title": "SQL Server create Triggers on INSERT and Update"
+        },
+        {
+          "rank": 3,
+          "doc_id": 108,
+          "score": 0.4492,
+          "title": "Custom Date/Time formatting in SQL Server"
+        }
+      ],
+      "top_sparse": [
+        {
+          "rank": 1,
+          "doc_id": 0,
+          "score": 0.0567,
+          "title": "How to create sequential number column in pyspark dataframe?"
+        },
+        {
+          "rank": 2,
+          "doc_id": 114,
+          "score": 0.0458,
+          "title": "spark query: unclosed character literal"
+        },
+        {
+          "rank": 3,
+          "doc_id": 141,
+          "score": 0.0113,
+          "title": "FutureWarning: statsmodels.tsa.arima_model.ARMA and statsmodels.tsa.arima_model.ARIMA have been deprecated"
+        }
+      ],
+      "top_hybrid": [
+        {
+          "rank": 1,
+          "doc_id": 0,
+          "score": 0.6958,
+          "title": "How to create sequential number column in pyspark dataframe?"
+        },
+        {
+          "rank": 2,
+          "doc_id": 114,
+          "score": 0.5164,
+          "title": "spark query: unclosed character literal"
+        },
+        {
+          "rank": 3,
+          "doc_id": 108,
+          "score": 0.3514,
+          "title": "Custom Date/Time formatting in SQL Server"
+        }
+      ]
+    },
+    {
+      "name": "TR -> EN Sifir Kelime Ortusmesi (Android ANR)",
+      "category": "cross_lingual_zero_overlap",
+      "query": "Android ses tanima uygulamasi donuyor ve yanit vermiyor",
+      "expected_doc_id": 5,
+      "expected_title": "SpeechRecognizer causes ANR... I need help with Android speech API",
+      "ranks": {
+        "dense": 1,
+        "sparse": 8,
+        "hybrid": 1
+      },
+      "query_sparse_tokens": [
+        [
+          "Android",
+          0.2205
+        ],
+        [
+          "ses",
+          0.2185
+        ],
+        [
+          "uygulama",
+          0.212
+        ],
+        [
+          "don",
+          0.1882
+        ],
+        [
+          "tan",
+          0.184
+        ],
+        [
+          "yani",
+          0.1542
+        ],
+        [
+          "ima",
+          0.132
+        ],
+        [
+          "t",
+          0.0905
+        ]
+      ],
+      "top_dense": [
+        {
+          "rank": 1,
+          "doc_id": 5,
+          "score": 0.6538,
+          "title": "SpeechRecognizer causes ANR... I need help with Android speech API"
+        },
+        {
+          "rank": 2,
+          "doc_id": 177,
+          "score": 0.4736,
+          "title": "Unity Android APK crashing on startup"
+        },
+        {
+          "rank": 3,
+          "doc_id": 112,
+          "score": 0.4631,
+          "title": "Playing html5 audio in android browser"
+        }
+      ],
+      "top_sparse": [
+        {
+          "rank": 1,
+          "doc_id": 22,
+          "score": 0.0517,
+          "title": "Android: Change color of ratingbar to golden"
+        },
+        {
+          "rank": 2,
+          "doc_id": 164,
+          "score": 0.0507,
+          "title": "Create Android App That Acts As A Shortcut To Our Mobile Site"
+        },
+        {
+          "rank": 3,
+          "doc_id": 192,
+          "score": 0.0504,
+          "title": "Enable USB debugging on Android remotely"
+        }
+      ],
+      "top_hybrid": [
+        {
+          "rank": 1,
+          "doc_id": 5,
+          "score": 0.7219,
+          "title": "SpeechRecognizer causes ANR... I need help with Android speech API"
+        },
+        {
+          "rank": 2,
+          "doc_id": 192,
+          "score": 0.612,
+          "title": "Enable USB debugging on Android remotely"
+        },
+        {
+          "rank": 3,
+          "doc_id": 112,
+          "score": 0.6,
+          "title": "Playing html5 audio in android browser"
+        }
+      ]
+    },
+    {
+      "name": "Kesin Hata Kodu (Sparse Gucu)",
+      "category": "exact_technical_term",
+      "query": "Npgsql 42601 syntax error",
+      "expected_doc_id": 6,
+      "expected_title": "PostgreSQL, Npgsql returning 42601: syntax error at or near \"$1\"",
+      "ranks": {
+        "dense": 1,
+        "sparse": 1,
+        "hybrid": 1
+      },
+      "query_sparse_tokens": [
+        [
+          "601",
+          0.2949
+        ],
+        [
+          "ql",
+          0.2151
+        ],
+        [
+          "tax",
+          0.192
+        ],
+        [
+          "error",
+          0.163
+        ],
+        [
+          "42",
+          0.1499
+        ],
+        [
+          "syn",
+          0.1472
+        ],
+        [
+          "gs",
+          0.0955
+        ],
+        [
+          "N",
+          0.0313
+        ]
+      ],
+      "top_dense": [
+        {
+          "rank": 1,
+          "doc_id": 6,
+          "score": 0.7057,
+          "title": "PostgreSQL, Npgsql returning 42601: syntax error at or near \"$1\""
+        },
+        {
+          "rank": 2,
+          "doc_id": 42,
+          "score": 0.4724,
+          "title": "ValueError: non-broadcastable output operand with shape (3,1) doesn't match the broadcast shape (3,4)"
+        },
+        {
+          "rank": 3,
+          "doc_id": 135,
+          "score": 0.4672,
+          "title": "error 1265. Data truncated for column when trying to load data from txt file"
+        }
+      ],
+      "top_sparse": [
+        {
+          "rank": 1,
+          "doc_id": 6,
+          "score": 0.2752,
+          "title": "PostgreSQL, Npgsql returning 42601: syntax error at or near \"$1\""
+        },
+        {
+          "rank": 2,
+          "doc_id": 135,
+          "score": 0.0877,
+          "title": "error 1265. Data truncated for column when trying to load data from txt file"
+        },
+        {
+          "rank": 3,
+          "doc_id": 193,
+          "score": 0.0816,
+          "title": "Run mysql script by batch script"
+        }
+      ],
+      "top_hybrid": [
+        {
+          "rank": 1,
+          "doc_id": 6,
+          "score": 0.794,
+          "title": "PostgreSQL, Npgsql returning 42601: syntax error at or near \"$1\""
+        },
+        {
+          "rank": 2,
+          "doc_id": 135,
+          "score": 0.4226,
+          "title": "error 1265. Data truncated for column when trying to load data from txt file"
+        },
+        {
+          "rank": 3,
+          "doc_id": 193,
+          "score": 0.3936,
+          "title": "Run mysql script by batch script"
+        }
+      ]
+    },
+    {
+      "name": "Code-Mixed TR+EN (Hybrid Gucu)",
+      "category": "code_mixed_hybrid",
+      "query": "Django kullanici guncellenince post_save sinyali gonderme",
+      "expected_doc_id": 2,
+      "expected_title": "django how do i send a post_save signal when updating a user?",
+      "ranks": {
+        "dense": 1,
+        "sparse": 1,
+        "hybrid": 1
+      },
+      "query_sparse_tokens": [
+        [
+          "cell",
+          0.2539
+        ],
+        [
+          "save",
+          0.2507
+        ],
+        [
+          "sinyal",
+          0.2255
+        ],
+        [
+          "ango",
+          0.2249
+        ],
+        [
+          "post",
+          0.2012
+        ],
+        [
+          "gun",
+          0.1882
+        ],
+        [
+          "kullan",
+          0.1506
+        ],
+        [
+          "me",
+          0.1493
+        ]
+      ],
+      "top_dense": [
+        {
+          "rank": 1,
+          "doc_id": 2,
+          "score": 0.6743,
+          "title": "django how do i send a post_save signal when updating a user?"
+        },
+        {
+          "rank": 2,
+          "doc_id": 198,
+          "score": 0.4969,
+          "title": "READPAST lock issues with new connection"
+        },
+        {
+          "rank": 3,
+          "doc_id": 35,
+          "score": 0.4948,
+          "title": "AG-Grid: updateRowData({update: ItemsArray}) affecting all rows instead of selected rows"
+        }
+      ],
+      "top_sparse": [
+        {
+          "rank": 1,
+          "doc_id": 2,
+          "score": 0.1571,
+          "title": "django how do i send a post_save signal when updating a user?"
+        },
+        {
+          "rank": 2,
+          "doc_id": 61,
+          "score": 0.0211,
+          "title": "How to pass parameters to callbacks in flutter?"
+        },
+        {
+          "rank": 3,
+          "doc_id": 168,
+          "score": 0.0206,
+          "title": "PHPMailer from is showing as Root User"
+        }
+      ],
+      "top_hybrid": [
+        {
+          "rank": 1,
+          "doc_id": 2,
+          "score": 0.772,
+          "title": "django how do i send a post_save signal when updating a user?"
+        },
+        {
+          "rank": 2,
+          "doc_id": 198,
+          "score": 0.3478,
+          "title": "READPAST lock issues with new connection"
+        },
+        {
+          "rank": 3,
+          "doc_id": 35,
+          "score": 0.3464,
+          "title": "AG-Grid: updateRowData({update: ItemsArray}) affecting all rows instead of selected rows"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[project]
+name = "bge-m3-demo"
+version = "0.1.0"
+description = "Mini BGE-M3 Dense + Sparse + Hybrid + Cross-Lingual (TR->EN) retrieval demo on Stack Overflow questions"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.5.0",
+    "transformers>=4.46.0",
+    "huggingface-hub>=0.26.0",
+    "sentencepiece>=0.2.0",
+    "numpy>=2.0.0",
+]

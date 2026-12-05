@@ -1,0 +1,1732 @@
+id,title,body_snippet,label
+0,How to create sequential number column in pyspark dataframe?,"<p>I would like to create column with sequential numbers in <strong>pyspark</strong> dataframe starting from specified number. For instance, I want to add column <strong>A</strong> to my dataframe <strong>df</strong> which will start from <strong>5</strong> to the length of my dataframe, incrementing by one, so <strong>5</strong>, <strong>6</strong>, <strong>7</strong>, ..., <em>length</em>(<strong>df</strong>). </p>
+
+<p>Some simple solution using <strong>pyspark</strong> methods?</p>",0
+1,Python zip a sub folder and not the entire folder path,"<p>I have a program to zip all the contents in a folder. I did not write this code but I found it somewhere online and I am using it. I intend to zip a folder for example say, C:/folder1/folder2/folder3/ . I want to zip folder3 and all its contents in a file say folder3.zip. With the below code, once i zip it, the contents of folder3.zip wil be folder1/folder2/folder3/and files. I do not want the entire path to be zipped and i only want the subfolder im interested to zip (folder3 in this case). ",0
+2,django how do i send a post_save signal when updating a user?,"<p>having read the docs,</p>
+<blockquote>
+<p><a href=""https://docs.djangoproject.com/en/dev/topics/signals/"" rel=""nofollow noreferrer"">https://docs.djangoproject.com/en/dev/topics/signals/</a></p>
+</blockquote>
+<p>i have created this in my signals.py file:</p>
+<pre><code>from django.db.models.signals import post_save
+from django.dispatch import receiver
+from models import User
+
+from models import Story
+
+@receiver(post_save, sender=User)
+def create_initial_story(sender,instance, signal, created, ",0
+3,What does the @ symbol means on a Procedure in MySQL?,<p>What's the difference between accessing a variable with <code>@</code> or without?</p>,0
+4,Programmatically collapse a group in ExpandableListView,"<p>When I expand a new group, can I collapse the last one expanded?</p>",0
+5,SpeechRecognizer causes ANR... I need help with Android speech API,"<p><em>EDIT</em>: I should have mentioned this already, but I'm running this code in a service. The entire app is turned on/off by a widget button and has no activity.</p>
+
+<hr>
+
+<p><em>Update</em>: I tried attaching the SDK sources to the project so I could get a more precise idea of where the failure was occurring, but from <a href=""http://groups.google.com/group/android-developers/browse_thread/thread/a680b65f287e1b8c/caecec75f1b384f3?lnk=gst&amp;q=+Stub!+%09&amp;pli=1"" rel=""noreferrer"">the l",0
+6,"PostgreSQL, Npgsql returning 42601: syntax error at or near ""$1""","<p>I'm trying to use Npgsql and/or Dapper to query a table and I keep running into <code>Npgsql.PostgresException 42601: syntax error at or near ""$1"".</code></p>
+
+<p>Here is what I've got trying it with NpgsqlCommand:</p>
+
+<pre><code>  using (var conn = new NpgsqlConnection(System.Configuration.ConfigurationManager.ConnectionStrings[""postgres""].ConnectionString))
+  {
+    conn.Open();
+    using (NpgsqlCommand command = new NpgsqlCommand(""select * from Logs.Logs where Log_Date &gt; current_date - ",0
+7,Global Variables in Header file causing redefinition error c++,"<p>I have a header file which holds all my global variables(and a cpp file to declare them)
+and I use the <code>#ifndef</code> <code>#define</code> <code>#endif</code> tags, but I still get redefinition errors</p>
+
+<p>I have a total of 3 header files and 4 cpp files, and all of the header / main.cpp contains the globalvar.h header file.</p>
+
+<p>Here is the code:</p>
+
+<h3>GlobalVar.h</h3>
+
+<pre><code>#ifndef GLOBALVAR_H
+#define GLOBALVAR_H
+#include ""SDL.h""
+
+extern const int SCREEN_WIDTH = 960;
+ex",0
+8,Call a Web API from a batch file,"<p>I want to call a Web API from a batch file. I need to send the parameters and get the response received from the API call. I have been trying various solutions, including the CALL, and the START command both of which doesn't produced the desired results.</p>",0
+9,Power BI DAX Compute Latest Value for filtered rows,"<p>I have data in a Power BI DirectQuery table that looks line this:</p>
+
+<pre><code>Name    Tx     TxDate   Other Columns
+-------------------------------------------------------
+A       1      1/1/2017
+A       2      1/3/2017
+A       3      1/4/2017
+B       4      1/5/2017
+B       5      1/6/2017
+C       6      1/1/2017
+C       7      1/2/2017
+C       8      1/9/2017
+</code></pre>
+
+<p>In a table visual, I want to show only the latest rows for each name:</p>
+
+<pre><code>Name    Tx     TxDate   O",0
+10,How to use distinct colors with Google GeoChart,"<p>I understand how to use the GeoChart to display a data that is in a continuum (i.e. temperture).</p>
+
+<p>But how can you configure it to display distinct data sets (states that are republican, democratic, independent)?  Is this possible?</p>
+
+<p>Thanks!</p>",0
+11,Classic ASP : Capture Errors,"<p>Is it possible to capture all 500 errors in Classic ASP at a global level? Maybe something in IIS.  I'm using II6 at the moment.  I like to capture the error message and then store it in the database.  I know its possible in ASPX pages, but don't know exactly how you do in classic asp.</p>
+
+<p>Thank you</p>",0
+12,SQL Server create Triggers on INSERT and Update,"<p>I have created a table with the following columns: ObservationId, FirstCreatedDate, description, ... ... and LastUpdatedDate in SQL Server 2008 R2. The <strong>ObservationId</strong> is an identity with increment by 1.</p>
+
+<p>I need to create two triggers, one for INSERT and the other for UPDATE. On new record inserted, the INSERT trigger will update FirstCreatedDate column by getting the current datetime; while on existing record updated, the UPDATE trigger will update LastUpdatedDate colun",0
+13,How I can make apt-get install to my virtualenv?,"<p>It it's possible, of course.</p>
+
+<p>For example - I can download python-dbus like this:
+    $ sudo apt-get download python-dbus</p>
+
+<p>But what I should to do next, with this .deb package in my current virtualenv?</p>",0
+14,Loading PNG to TImage,"<p>im trying to load a PNG image to a TImage using PNGImage library, </p>
+
+<p>each time i do </p>
+
+<pre><code>Image1.Picture.LoadFromFile('c:\c.png');
+</code></pre>
+
+<p>i get :</p>
+
+<blockquote>
+  <p>The file being read is not a valid ""Portable Network Graphics"" image
+  because it contains an invalid header. This file may be corrupted, try
+  obtaining it again</p>
+</blockquote>
+
+<p>Now i guess this problem is caused by these lines(from the PngImage library): </p>
+
+<pre><code>{Characters for the ",0
+15,C# string.split() separate string by uppercase,"<p>I've been using the <code>Split()</code> method to split strings. But this work if you set some character for condition in <code>string.Split()</code>. Is there any way to split a string when is see <code>Uppercase</code>?</p>
+
+<p>Is it possible to get few words from some not separated string like:</p>
+
+<pre><code>DeleteSensorFromTemplate
+</code></pre>
+
+<p>And the result string is to be like:</p>
+
+<pre><code>Delete Sensor From Template
+</code></pre>",0
+16,Is there an equivalent to these AWS services in Azure?,"<p>I'm trying to implement several security services for both Azure and AWS, and I'm now struggling to find the equivalent of certain AWS services in the Azure pool of services (as the info is not present in the <a href=""https://docs.microsoft.com/fr-fr/azure/architecture/aws-professional/services"" rel=""noreferrer"">Azure documentation</a>). Is there anything equivalent to:</p>
+
+<ul>
+<li>AWS Config</li>
+<li>AWS CloudWatch Events (I can't find how to customise alerts in Azure)</li>
+<li>AWS CloudTr",0
+17,"java.text.ParseException: Unparseable date: ""Thu Jan 19 2012 08:00 PM""","<p>I would like to parse a date. My String date is ""Thu Jan 19 2012 08:00 PM"". And my code to parse is:</p>
+
+<pre><code>format = new SimpleDateFormat(""EEE MMM dd yyyy hh:mm aaa"");
+this.settDate(new Timestamp((format.parse(sDate)).getTime()));
+</code></pre>
+
+<p>However, it does not work. How could I parse this date?</p>
+
+<p>Complete method is:</p>
+
+<pre><code>public void saveTask(int iDevice, String description, String sDate) throws ParseException {
+    format = new SimpleDateFormat(""EEE MMM dd y",0
+18,tomcat7 maven plugin deploy fails,"<p>I am having trouble in deploying to remote machine with tomcat installed as aservice. 
+My tomcat-users is as follows:</p>
+
+<pre><code>&lt;tomcat-users&gt;
+&lt;role rolename=""manager""/&gt;
+&lt;user username=""admin"" password=""admin"" roles=""tomcat, admin, manager-gui, manager-script""/&gt;
+
+&lt;/tomcat-users&gt;
+</code></pre>
+
+<p>My settings.xml is:</p>
+
+<pre><code>&lt;settings&gt;
+&lt;pluginGroups&gt;
+&lt;pluginGroup&gt;org.apache.tomcat.maven&lt;/pluginGroup&gt;
+&lt;/pluginGroups&gt;
+&lt;server",0
+19,Poll a drive location in web methods to see if a file has been upload from the mainframe?,"<p>I am just starting out with WEBMethods. I am starting on a project that will need to poll a drive on my companies M: drive location. The file will arrive randomly from the mainframe and I will need to have WEBMethods some how pulled the file from the drive location.</p>
+
+<p>Once I have to move the file from one location to another before I start my parsing of the file.</p>
+
+<p>If I had more code I would post it, but WEBMethods is new and so far I actually have not writen any code in WEBMethod",0
+20,Opening a notepad from PHP,<p>i want to open a notepad from php file and the notepad should contain the text which i declare as string in php file. essentially a notepad should open with the text I pass from php file.</p>,0
+21,ClassCastException: java.util.Date cannot be cast to java.sql.Date,"<p>Hello my code is throwing <code>ClassCastException</code>.
+The StackTrace is showing :</p>
+
+<pre><code>java.lang.ClassCastException: java.util.Date cannot be cast to java.sql.Date
+    at com.affiliate.DAO.AffiliateDAO.insertAffiliate(AffiliateDAO.java:48)
+</code></pre>
+
+<p>ie @ <strong><em>ps.setDate(6, (Date) affiliate.getDate());</em></strong> in DAO</p>
+
+<p><strong>Below is my servlet:</strong></p>
+
+<pre><code>   protected void doPost(HttpServletRequest request, HttpServletResponse respons",0
+22,Android: Change color of ratingbar to golden,"<p>I want to change color of rating bar to golden.<br>
+<strong>I dont want to customize the stars, i just want to change the color for API 16 or above</strong><br>
+I have tried following solutions but none of them worked out for me  </p>
+
+<pre><code>1.    
+
+RatingBar ratingBar = (RatingBar) findViewById(R.id.ratingBar);
+LayerDrawable stars = (LayerDrawable) ratingBar.getProgressDrawable();
+stars.getDrawable(2).setColorFilter(Color.YELLOW, PorterDuff.Mode.SRC_ATOP);
+
+2.
+
+android:progressDrawable=",0
+23,How do I get the event time from an event click in fullcalendar,"<p>I have an eventclick event in fullcalendar and it returns the details about the event which includes the date and time. How do I just get the time? ex 6:00:00 am</p>
+
+<p>Here is a <a href=""http://jsfiddle.net/jRFYE/450/"" rel=""nofollow"">fiddle</a> I'm using. </p>
+
+<p>I'm trying .time() because the documentation says <a href=""http://fullcalendar.io/docs/event_data/Event_Object/"" rel=""nofollow"">start</a> is a moment like object and the moment object has a method called <a href=""http://fullcalend",0
+24,java phone number validation,"<p>Here is my problem:</p>
+
+<p>Create a constructor for a telephone number given a string in the form xxx-xxx-xxxx or xxx-xxxx for a local number. Throw an exception if the format is not valid.</p>
+
+<p>So I was thinking to validate it using a regular expression, but I don't know if I'm doing it correctly. Also what kind of exception would I have to throw? Do I need to create my own exception?</p>
+
+<pre><code>    public TelephoneNumber(String aString){
+        if(isPhoneNumberValid(aString)==true",0
+25,Rails unable to autoload constant from file despite being defined in that file,"<p>This is a tricky one to explain.  I have a module in another module namespace like so:</p>
+
+<pre><code># app/models/points/calculator.rb
+module Points
+  module Calculator
+    def self.included(base)
+      base.send(:include, CommonMethods)
+      base.send(:include, ""Points::Calculator::#{base}Methods"".constantize)
+    end
+  end
+end
+</code></pre>
+
+<p>So then in other classes all I need to do is:</p>
+
+<pre><code>class User
+  include Points::Calculator
+end
+</code></pre>
+
+<p>I've specified this d",0
+26,"How to resolve bazel ""undeclared inclusion(s)"" error?","<p>I'm new to bazel, and I'm getting a failure to build my C++ package with</p>
+
+<blockquote>
+  <p>ERROR: /path/to/package/BUILD:linenumber:1 undeclared inclusion(s) in rule '//path/to/package:name':
+  this rule is missing dependency declarations for the following files included by 'path/to/package/source_file.cpp'</p>
+</blockquote>
+
+<p>...followed by a list of header files in a different directory.  These files are not part of the package that is being built, but are being pulled in from elsewh",0
+27,How to disable console logging in spring-boot?,"<p>I'm using the default logging configuration of <em>spring-boot</em>.</p>
+
+<p>How can I prevent the console output, while keeping the logging into a logfile configured with <code>logging.file=myfile.log</code>?</p>
+
+<p>My goal is to not having console windows output, but only logging to that file.</p>
+
+<p>Without having to create a specific <code>logback.xml</code> configuration. Because I'm using <code>spring-boot</code> for not having to configure the logging myself.</p>",0
+28,jquery selector array,"<p>i am having an add to basket problem.Some products have options like color/size. I draw the select box for color/size and an input for qty.</p>
+
+<pre><code>&lt;select name=""productOption[1234][color]""&gt;
+&lt;select name=""productOption[1234][size]""&gt;
+&lt;input type=""text"" name=""productOption[1234][qty]""&gt;
+</code></pre>
+
+<p>So option is an array that holds the values for each product.In the abov example are the options of product with id=1234.</p>
+
+<p>I tried </p>
+
+<pre><code>var productOp",0
+29,Can't save database default locations in SQL Server,"<p>I'm trying to change the default directories for data and logs using SQL Server Management Studio. I change the path then click ok but it always reverts back to the old directory in Program Files. Anyone else seen this bug? I'm using SQL Server 2012 Standard.</p>
+
+<p>I do see that the correct values are saved in the registry, but they aren't being obeyed by the studio or other connecting applications that would create new databases.</p>",0
+30,What are the sysLocation and sysContact objects in snmpd.conf?,<p>I am trying to configure SNMP on Ubuntu 14.04. There is a step where I have to edit the community string along with <code>sysLocation</code> and <code>sysContact</code> but I am not sure what goes there. What are the <code>sysLocation</code> and <code>sysContact</code> objects in the snmpd.conf file and how I can get those values for my machine?</p>,0
+31,"Kill process started with System.Diagnostic.Process.Start(""FileName"")","<p>I am trying to create an app that will perform actions on specific times (much like the Windows Task Scheduler). I am currently using Process.Start() to launch the file (or exe) required by the task.</p>
+
+<p>I am initiating a process by calling a file (an .mp3) and the process starts WMP (since it is the default application).  So far so good. Now I want to kill that process. I know that it is normal behavior for the Process.Start(string, string) to return nothing (null in C#) in this case.</p",0
+32,Jquery: Running AJAX locally without a webserver,"<p>I have the following function in a .js file in index.html</p>
+
+<pre><code>function getValues(){
+
+ $.ajax({
+   type: 'POST',
+   url: ""http://localhost/getData/getdata.php"",
+   success: function(data){
+     var dataValues;
+     var apnd;
+
+     dataValues = String(data.NSE);
+     apnd = ""a"";
+     updateValues(dataValues, apnd);
+
+     dataValues = String(data.BSE);
+     apnd = ""b"";
+     updateValues(dataValues, apnd);
+    },
+   dataType: ""json""
+ });
+
+}
+</code></pre>
+
+<p>this works fine when I run",0
+33,PHP var_dump($_SESSION);,"<p>I am working on a project and the <code>$_SESSION['username']</code> was not echoing I used the var_dump and this is what I got back from that result my question is how do I fix it.</p>
+
+<pre><code>    array(4) {
+ [""SESS_ID""]=&gt; string(1) ""2""
+ [""SESS_FIRST_NAME""]=&gt; string(7) ""Kevin""
+ [""SESS_LAST_NAME""]=&gt; string(6) ""Outerbridge""
+ [""username""]=&gt; string(0) """" } 
+</code></pre>
+
+<p>I am sort of new to this var_dump so I am not sure if it is in your forum I will relook at all that is pos",0
+34,What is different between Globalization and Localization in .net?,"<p>I try to find out what basic different between Globalization and Localization? but not find some proper different</p>
+
+<p>i refer this link </p>
+
+<p><a href=""http://msdn.microsoft.com/en-us/library/aa292205(v=vs.71).aspx"" rel=""nofollow"">http://msdn.microsoft.com/en-us/library/aa292205(v=vs.71).aspx</a></p>
+
+<p>if any one know proper different please explain here.</p>
+
+<p>why they give two different folder App_GlobalResources and App_LocalResources in VS2010.</p>",0
+35,AG-Grid: updateRowData({update: ItemsArray}) affecting all rows instead of selected rows,"<p>I'm using Ag-Grid and Angular for this project, and what I'm trying to do is set up shortcut keys to change the 'Status' value of selected rows by pressing associated keys('1'= 'status complete', etc.). There is a built in function called <code>onCellKeyPress()</code> that listens for keystrokes after a row, or rows, has been selected. That's working great, I have a switch case that sends off a value depending on which key is pressed like so:</p>
+
+<pre><code>  onCellKeyPress = (e: any) =&gt; ",0
+36,Akamai vs CloudFront,"<p>What are the advantages of using <strong>Akamai</strong> vs. <strong>CloudFront</strong>? From what I've read, Akamai seems to be more expensive but they seem to have a larger network for their CDN. CloudFront on the other end is newer and Amazon even used Akamai for their e-commerce site when CloudFront was launched in 2008. This might have changed since then which will not surprise me. </p>
+
+<p>I like CloudFront because my application will be hosted on AWS so there might be significant bene",0
+37,How do I tell when a NetworkImage has finished loading?,"<p>I have a <a href=""https://docs.flutter.io/flutter/services/NetworkImage-class.html"" rel=""noreferrer"">NetworkImage</a> and I'd like to know when it's finished loading. How do I do that?</p>",0
+38,"When using column-count, overflowing content completely disappears in all but first column, why?","<p>When using <code>column-count</code> in a wrapper, and the containers in the wrapper have <code>border-radius</code> applied, and content in the container is overflowing, the content completely disappears in all the columns, except the first one.  </p>
+
+<p>Here is my example: <a href=""https://jsfiddle.net/f4nd7tta/"" rel=""noreferrer"">https://jsfiddle.net/f4nd7tta/</a><br>
+<strong>The red semi-circle is only visible in the first column, why?</strong></p>
+
+<p><div class=""snippet"" data-lang=""js"" ",0
+39,how to apply background transparency on a div (for an AJAX loading animation)?,"<p>I've been browsing for a watch as a present to someone and I came across an ajax loading I'm trying to replicate.</p>
+
+<ol>
+<li><p>I got most of it working (via looking at the CSS) except, I cannot simulate the dark/transparency happening when the ajax animation is displayed. Any ideas how it could be done?</p></li>
+<li><p>Also Any ideas on how can I make the clock ""glow""? And the color inside it white?</p></li>
+</ol>
+
+<p>This is the website: <a href=""http://www.jomashop.com/tissot.html?gende",0
+40,Generating numbers which follow Normal Distribution in Java,"<p>I want to generate numbers(randomly) such that the numbers follow the Normal distribution of given mean and variance. How can I achieve this?</p>
+
+<p>It would be better if you can give this in context of Java.
+One might look in these answers for help: but they are not precise.
+<a href=""https://stackoverflow.com/questions/2325472/generate-random-numbers-following-a-normal-distribution-in-c-c"">Generate random numbers following a normal distribution in C/C++</a></p>",0
+41,Entity Framework 4.1 InverseProperty Attribute,"<p>Just wanted to know more about <code>RelatedTo</code> attribute and I found out it has been replaced by <code>ForeignKey</code> and <code>InverseProperty</code> attributes in EF 4.1 RC.   </p>
+
+<p>Does anyone know any useful resources about the scenarios that this attribute becomes useful?  </p>
+
+<p>Should I use this attribute on navigation properties? example:  </p>
+
+<pre><code>public class Book
+{
+  public int ID {get; set;}
+  public string Title {get; set;}
+
+  [ForeignKey(""FK_AuthorID"")]
+  ",0
+42,"ValueError: non-broadcastable output operand with shape (3,1) doesn't match the broadcast shape (3,4)","<p>I recently started to follow along with Siraj Raval's Deep Learning tutorials on YouTube, but I an error came up when I tried to run my code. The code is from the second episode of his series, How To Make A Neural Network. When I ran the code I got the error:</p>
+
+<pre><code>Traceback (most recent call last):
+File ""C:\Users\dpopp\Documents\Machine Learning\first_neural_net.py"", line 66, in &lt;module&gt;
+neural_network.train(training_set_inputs, training_set_outputs, 10000)
+File ""C:\Users\dpo",0
+43,libssl.so.10: cannot open shared object file: No such file or directory,"<p>I am trying to install and use a binary package of a DB software but after setting my environment variables in <code>~/.profile</code> as following:</p>
+
+<pre><code>export LD_LIBRARY_PATH=/usr/local/DB/lib:$LD_LIBRARY_PATH
+export PATH=/usr/local/DB/bin:$PATH
+export Data=/path/to/make/db_cluster
+</code></pre>
+
+<p>I am getting the following error:</p>
+
+<pre><code>libssl.so.10: cannot open shared object file: No such file or directory
+</code></pre>
+
+<p>Then I used the following instructions:</p>",0
+44,phpize and php api version doesnt match,"<p>I am trying to install <code>memcached</code> in my mac. I have downloaded and installed it. I added it to php.ini as well. But still <code>memcached</code> doesnt load. I realized that the problem is with the <strong>API</strong> version mismatch of <code>php</code> and <code>phpize</code>. </p>
+
+<p>This is what I get when I do <code>php -v</code></p>
+
+<pre><code>PHP Warning:  PHP Startup: memcached: Unable to initialize module
+Module compiled with module API=20090626
+PHP    compiled with mo",0
+45,Align checkboxes for f.collection_check_boxes with Simple_Form,"<p>I am using RoR and I am using the Simple_Form gem for my forms.  I have an object relation whereby a User can have multiple Roles, and during creation, the admin can select which Roles to apply to the new User.  I would like the Roles to have their checkbox on the left, and their name on the right in a horizontal arrangement.</p>
+
+<p>//
+""box"" Admin 
+//</p>
+
+<p>instead of the current</p>
+
+<p>//</p>
+
+<p>""box""</p>
+
+<p>Admin</p>
+
+<p>//</p>
+
+<p>My current code to show the Roles is this.</p>
+
+<pre>",0
+46,Drop Down List Windows Phone 7,<p>I'm not able to find a Drop Down list on windows phone 7. Am I missing something ? </p>,0
+47,Why can't I parse a XML file using QXmlStreamReader from Qt?,"<p>I'm trying to figure out how QXmlStreamReader works for a C++ application I'm writing. The XML file I want to parse is a large dictionary with a convoluted structure and plenty of Unicode characters so I decided to try a small test case with a simpler document. Unfortunately, I hit a wall. Here's the example xml file:</p>
+
+<pre><code>&lt;?xml version=""1.0"" encoding=""UTF-8"" ?&gt;
+&lt;persons&gt;
+    &lt;person&gt;
+        &lt;firstname&gt;John&lt;/firstname&gt;
+        &lt;surname&gt;Doe&lt;/s",0
+48,How do I find the packages defined in a jar?,"<p>I have a bunch of JAR files (from a maven2 project) and maven reports some package could not be found (org.openanzo.client.jena to be exact). I want to dig into the JAR files downloaded as the result of maven dependency resolution and find what packages are thus available from these JAR files. Insights?</p>
+
+<p>UPDATE: Apparently, the only good solution to inspect insides of a jar file is the ""jar"" utility or one can use the facilities of their IDE to do so.</p>",0
+49,How to restrict users from entering a page without being logged on,"<p>i used sessions to log a user in so basically the user is stored in a session. what code do i use to stick into my following file so a user cannot access the page unless he/she is logged in. </p>
+
+<pre><code>    &lt;?php
+session_start();
+
+?&gt;
+
+&lt;!DOCTYPE html PUBLIC ""-//W3C//DTD XHTML 1.0 Transitional//EN"" ""http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd""&gt;
+&lt;html xmlns=""http://www.w3.org/1999/xhtml""&gt;
+&lt;head&gt;
+&lt;meta http-equiv=""Content-Type"" content=""text/html; chars",0
+50,How to construct QueryBuilder from JSON DSL when using Java API in ElasticSearch?,"<p>I'm using ElasticSearch as a search service in Spring Web project which using Transport Client to communicate with ES. </p>
+
+<p>I'm wondering if there exists a method which can construct a QueryBuilder from a JSON DSL. for example, convert this bool query DSL JSON to a QueryBuilder. </p>
+
+<pre><code>{
+    ""query"" : {
+        ""bool"" : {
+            ""must"" : { ""match"" : {""content"" : ""quick""},
+            ""should"": { ""match"": {""content"" : ""lazy""}
+        }
+    }
+}
+</code></pre>
+
+<p>I need this m",0
+51,Setting a mat4 in OpenGL,"<p>I've been reading a few (basic) tutorials about shaders. So far they've covered how to set variables in your shader. But this was only about ints, floats or vectors. I can't find anything about how to set a mat4 variable. My shader expects the following:</p>
+
+<pre><code>uniform vec3 CameraPos;
+uniform mat4 ModelWorld4x4;
+</code></pre>
+
+<p>So the camera position and the world matrix of a model. I think i have the CameraPos right, but how on earth do i set the ModelWorld4x4 variable??</p>
+
+<hr>",0
+52,Connecting to SQL Server 2008 through PHP,"<p>I need to connect to a SQL Server 2008 through PHP (WAMP, latest version). I have the sqlsrv drivers installed and set up and they do show up in <code>phpinfo()</code>.</p>
+
+<p>I'm using the following lines to connect to my DB, using Windows Authentication:</p>
+
+<pre><code>$serverName = ""(local)"";
+$connectionOptions = array(""Database""=&gt;""MyTestDatabase"");
+$conn = sqlsrv_connect( $serverName, $connectionOptions) or die(""Error!"");
+</code></pre>
+
+<p>And I'm getting the following error:</p>
+
+<p",0
+53,Make ul increase width as per the content,"<p>I am having superfish menu implemented in <a href=""http://selectstones.tridz.com/"" rel=""noreferrer"">this site</a></p>
+
+<p>If you hover over the product menu, the drop down will be exactly the width of the main parent menu, even when the content is larger. How do I make the menu go wider as per the content in it. Now the content simply overflows.</p>",0
+54,"How to remove ""delete"" permission on Amazon S3","<p>In the Amazon S3 console I only see a permission option for ""upload/delete"". Is there a way to allow uploading but not deleting?</p>",0
+55,CMTime seconds output,"<p>This may seem ridiculous, but how can I output the seconds of CMTime to the console in Objective-C? I simply need the value divided by the timescale and then somehow see it in the console.</p>",0
+56,ReSharper: Namespace does not correspond to file location,"<p>I renamed a folder and updated my namespace declarations, but ReSharper 6 claims that the namespace should be a reflection of how it was before the rename. Where is it storing the file location data?</p>",0
+57,Have video Quality Controls in hls.js / Video.js for Live Streaming,"<p>Using HLS.js</p>
+
+<p><div class=""snippet"" data-lang=""js"" data-hide=""false"" data-console=""true"" data-babel=""false"">
+<div class=""snippet-code"">
+<pre class=""snippet-code-js lang-js prettyprint-override""><code>    (() =&gt; {
+        var video = document.getElementById('video');
+        console.log('VIDEO',video);
+        if(Hls.isSupported()) {
+            var hls = new Hls();
+        hls.loadSource('https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8');
+
+            hls.attachMedia(video);
+      ",0
+58,How to disable react navigation's stack navigator transition?,"<p>In React Native (iOS), <a href=""https://reactnavigation.org/docs/en/hello-react-navigation.html"" rel=""noreferrer"">React navigation's stack navigator</a> has a default transition animation to move screens left or right based on the stack order. Is there any way to disable the transition animation?</p>",0
+59,Upgrade permission denied: how to upgrade pip on Mac OS X?,"<p>I'm new to Mac OS X. I want to set up an environment for python programming. 
+I'm using <a href=""https://pypi.python.org/pypi/pip"" rel=""noreferrer"">pip</a> to manage the third party packages. </p>
+
+<p>I installed pip with easy_install. </p>
+
+<pre><code>sudo easy_install pip
+</code></pre>
+
+<p>I tried to <strong>upgrade pip from 6.1.0 to 6.1.1</strong>. However, my request was declined and I got the following message. </p>
+
+<pre><code>$ pip install --upgrade pip
+You are using pip version 6.1.0,",0
+60,How to plot a ROC curve with Tensorflow and scikit-learn?,"<p>I'm trying to plot the ROC curve from a modified version of the CIFAR-10 example provided by tensorflow. It's now for 2 classes instead of 10.</p>
+
+<p>The output of the network are called logits and take the form:</p>
+
+<blockquote>
+  <p>[[-2.57313061  2.57966399]  [ 0.04221377 -0.04033273]  [-1.42880082 
+  1.43337202]  [-2.7692945   2.78173304]  [-2.48195744  2.49331546]  [ 2.0941515  -2.10268974]  [-3.51670194  3.53267646]  [-2.74760485  2.75617766] ...]</p>
+</blockquote>
+
+<p>First of all, w",0
+61,How to pass parameters to callbacks in flutter?,"<pre><code>class ExtractArgumentsScreen extends StatelessWidget {
+  static const routeName = '/extractArguments';
+
+  double price = 0;
+
+  _changeprice(num){
+      setState(){
+        price+ = num;
+      }
+    }
+
+  @override
+  Widget build(BuildContext context) {
+    final MealArguments args = ModalRoute.of(context).settings.arguments;
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('MyApp'),
+      ),
+      body: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+    ",0
+62,How to get email and their attachments from PHP,"<p>I'm writing a photo gallery webapp for a friend's wedding and they want a photo gallery for guests to submit the digital photos they take on the day. </p>
+
+<p>After evaluating all the options, I've decided the easiest thing for users would be to let them use a familiar interface (their email) and just have them send in the pictures as attachments.</p>
+
+<p>I've created an mailbox but now I need to connect and retrieve these attachments for automated processing for adding to the gallery system.",0
+63,How to Customise the angular material date-picker?,"<p>I am using the material design date picker </p>
+
+<pre><code>&lt;md-content flex class=""padding-top-0 padding-bottom-0"" layout=""row""&gt;
+                &lt;md-datepicker ng-model=""user.submissionDate"" md-placeholder=""Start date"" flex ng-click=""ctrl.openCalendarPane($event)""&gt;&lt;/md-datepicker&gt;
+                &lt;md-datepicker ng-model=""user.submissionDate"" md-placeholder=""Due date"" flex&gt;&lt;/md-datepicker&gt;
+            &lt;/md-content&gt;
+</code></pre>
+
+<p>and its shows the UI lik",0
+64,Spring AOP pointcut that matches annotation on interface,"<p>I have a service class implemented in Java 6 / Spring 3 that needs an annotation to restrict access by role.</p>
+
+<p>I have defined an annotation called RequiredPermission that has as its value attribute one or more values from an enum called OperationType:</p>
+
+<pre><code>public @interface RequiredPermission {
+
+/**
+ * One or more {@link OperationType}s that map to the permissions required
+ * to execute this method.
+ * 
+ * @return
+ */
+OperationType[] value();}
+
+public enum OperationType {
+   ",0
+65,Deserialize Json string to Enum C#,"<p>I am writing a test on a custom version of stringEnumConverter. But my test keeps throwing when I deserialize. I searched over stack overflow, but could not find what I did wrong. Following is a sample of what I'm doing:</p>
+
+<pre><code>namespace ConsoleApp2
+{
+    [Flags]
+    [JsonConverter(typeof(StringEnumConverter))]
+    enum TestEnum
+    {
+        none = 0, 
+        obj1 = 1,
+        obj2 = 2
+    }
+
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            var ",0
+66,Swift - Create data model from JSON response,"<p>I'm learning Swift lang and one of the things that would be great to hear others input about is ""How you handle models from JSON responses""? For example -</p>
+
+<p>I have <code>User.swift</code> model:</p>
+
+<pre><code>class User: NSObject {
+  var user_token:String?
+  var email:String?
+}
+</code></pre>
+
+<p>and also I would like to use <a href=""https://github.com/dchohfi/KeyValueObjectMapping"" rel=""noreferrer"">KeyValueObjectMapping</a> as I do in Obj-C projects. Unfortunately this doesn't work he",0
+67,Match multiple cases classes in scala,"<p>I'm doing matching against some case classes and would like to handle two of the cases in the same way. Something like this:</p>
+
+<pre><code>abstract class Foo
+case class A extends Foo
+case class B(s:String) extends Foo
+case class C(s:String) extends Foo
+
+
+def matcher(l: Foo): String = {
+  l match {
+    case A() =&gt; ""A""
+    case B(sb) | C(sc) =&gt; ""B""
+    case _ =&gt; ""default""
+  }
+}
+</code></pre>
+
+<p>But when I do this I get the error:</p>
+
+<pre><code>(fragment of test.scala):10: error: i",0
+68,How to force Sequential Javascript Execution?,"<p>I've only found rather complicated answers involving classes, event handlers and callbacks (which seem to me to be a somewhat sledgehammer approach). I think callbacks may be useful but I cant seem to apply these in the simplest context. See this example:</p>
+
+<pre><code>&lt;html&gt;
+  &lt;head&gt;
+    &lt;script type=""text/javascript""&gt;
+      function myfunction()  {
+        longfunctionfirst();
+        shortfunctionsecond();
+      }
+
+      function longfunctionfirst() {
+        setTimeout",0
+69,Location of PHP error logs in Laravel Homestead,"<p>I'm currently experiencing routing issues, where various pages of my application are returning white pages.</p>
+
+<p>Where are the PHP logs located within Homestead Vagrant so I can diagnose what's the issue?</p>
+
+<p>I've checked <code>/var/log/</code> and I can only see a <code>php7.0-fpm.log</code> that relates to PHP, but nothing is generated within here when I read it.</p>",0
+70,java.io.IOException: Server returned HTTP response code: 400 for URL,"<p>I am working on a thread java application that hitting a url to send sms messages<br>
+the problem is i am behind an NTLM proxy server and i have searched most of the day and tried many solutions but no success the application give the titled error and when i tried to print the error response i have found that its an error page comes from the proxy server </p>
+
+<p>this is the hitting code</p>
+
+<pre><code>System.setProperty(""java.net.useSystemProxies"", ""true"");
+                    System.setPro",0
+71,Linux: Bind UDP listening socket to specific interface (or find out the interface a datagram came in from)?,"<p>I have a daemon I'm working on that listens for UDP broadcast packets and responds also by UDP.  When a packet comes in, I'd like to know which IP address (or NIC) the packet came <strong><em>TO</em></strong> so that I can respond with that IP address as the source.  (For reasons involving a lot of pain, some users of our system want to connect two NICs on the same machine to the same subnet.  We tell them not to, but they insist.  I don't need to be reminded how ugly that is.)  </p>
+
+<p>Ther",0
+72,"Angular ""Unknown provider"" error when using $filter in directive","<p>I've got a directive that needs to use angular's $filter in the code. However, when trying to use it, I'm getting an error:</p>
+
+<p><code>[$injector:unpr] Unknown provider: FilterProvider &lt;- Filter</code></p>
+
+<p>Here's a minimal example of what's causing the error: <a href=""http://jsfiddle.net/5tLtj3nh/"" rel=""nofollow"">http://jsfiddle.net/5tLtj3nh/</a></p>
+
+<p>I'm stumped trying to figure out what I'm doing wrong.</p>",0
+73,Android: Findout list of devices connected to network,"<p>I want to make application which gives me the list of all the devices that are connected to my current network connection.</p>
+
+<p>For eg. When i press on search button in bluetooth application gives me the list of bluetooth device that are in range , Similarly i need to develop application in when when i click on search button then it should able to give the list of all the devices that are connected to my network.
+I am familiar with the Networkmanager and the NetworkInfo Api. </p>
+
+<p>If u ",0
+74,Android layout replacing a view with another view on run time,"<p>I have a <code>xml</code>-layout file main with two textviews A/B and a view C.
+I have two other <code>xml</code>-layout files <code>option1</code> and <code>option2</code>.
+Is it possible to load either <code>option1</code> or <code>option2</code> in run time via Java into C? If so, what function do I have to use?</p>",0
+75,boolean recursion,"<p>trying to write a boolean method that tells if someone is a decendant of someone...but can't seem to do it. of course, the object is a descendant if it's a child...or the descendant of a child.</p>
+
+<pre><code>public boolean isDescendant(member x){
+    if (children.contains(x)){
+        return true;
+    }
+    else{
+        return false;
+    }
+}
+</code></pre>
+
+<p>but where or how do i insert:</p>
+
+<pre><code>for (int i = 0; i &lt; children.size(); i++){
+    isDescendant(children.get(i));
+}
+</c",0
+76,Network UDP broadcast design?,"<p>I am working on a C++ server/.NET client applications couple in which my server (which runs the c++ on linux) broadcasts a message to show it's alive to the whole network and my .NET program listens for packets and parses to get the uptime of the server.</p>
+
+<p>As I have read, to send a regular UDP broadcast to the broadcast address, I simply have to send a packet to 192.168.0.255 (in my case 192.168.2.255) or 255.255.255.255. Is this right? Can I use the same port address? Are there any oth",0
+77,TRUE or FALSE into boolean using Jackson JSON parsing,"<p>I am using Jackson annotation for parsing JSON response into POJO object.I was using boolean variable in POJO  for mapping values ""true"" and ""false"" coming from JSON. But suddenly we are getting value as ""TRUE"" and ""FALSE"" into JSON and parsing failing for these values.
+Can anyone suggest way to map it to boolean as this variable is used so many places where i don't want to change logic to String to Boolean .</p>",0
+78,Convert to a datatype given in string format,"<p>I have been searching for a solution for quite a while now and couldn't find anything close.</p>
+
+<p>What I want to achieve:<br>
+I have two strings, 'a' and 'b'. String 'a' contains a datatype, for example ""Boolean"".<br>
+String b contains a value like ""1"" or ""False"", could be anything.<br>
+I want to be able to store the value of string 'b' in a variable which has the datatype of string 'a'.</p>
+
+<p>If I would itterate trough a list of results with the same values as given in the example the r",0
+79,mongodb: how to debug map/reduce on mongodb shell,"<p>I am new to MongoDB, I am using map/reduce.
+Can somebody tell me how to debug while using map/reduce? I used ""print()"" function but on MongoDB shell, nothing is printed. Following is my reduce function:</p>
+
+<pre><code>    var reduce = function(key, values){
+        var result = {count: 0, host: """"};
+
+        for(var i in values){
+        result.count++;
+        result.host = values[i].host;
+        print(key+"" : ""+values[i]);
+        }
+        return result;
+    }
+</code></pre>
+
+<p>when I wr",0
+80,How to debug a Flask app,<p>How are you meant to debug errors in Flask?  Print to the console?  Flash messages to the page?  Or is there a more powerful option available to figure out what's happening when something goes wrong?</p>,0
+81,C++ ostream and ofstream conversions,"<p>My code has an <code>ostream</code> object that is accumulated by various modules and ultimately displayed to the console. I'd like ALSO to write this <code>ostream</code>object to a file, but do I have to rewrite all of that code using an <code>ofstream</code> object instead, or is there a way to convert one to the other (perhaps via a <code>stringstream</code>?)</p>
+
+<p>For example, many of my existing functions look like</p>
+
+<pre><code>ostream&amp; ClassObject::output(ostream&amp; os) con",0
+82,Azure WebJobs - Can I use Async Methods?,"<p>I was wondering if the Azure WebJobs SDK can trigger async methods? Currently I have a method that looks like the following: </p>
+
+<pre><code>class Program
+{
+    static void Main(string[] args)
+    {
+        var host = new JobHost();
+        host.RunAndBlock();
+    }
+
+    public static void ProcessStuff([QueueInput(""myqueue"")] string msg)
+    {
+        var tsk = ProcessStuffAsync(msg)
+                  .ContinueWith(x =&gt; HandleAsyncError(x),
+                      TaskContinuationOptions.On",0
+83,How do you install Xcode and the Command Line Tools on Yosemite?,"<p>I followed the instructions here:</p>
+
+<p><a href=""http://quantgreeks.com/how-to-install-xcode-command-line-tools-in-osx-yosemite/"" rel=""nofollow"">http://quantgreeks.com/how-to-install-xcode-command-line-tools-in-osx-yosemite/</a></p>
+
+<p>However, I didn't fit the exact requirements for that tutorial because I never installed Xcode before.  In addition, I had trouble figuring out how to download Xcode. I ended up at the App Store, where it said my Developer account had been suspended for secu",0
+84,Does getContentPane().add() mean the same as add(),"<p>Does getContentPane().add() mean the same as add() ?</p>
+
+<pre><code>public class TestFrame extends JFrame{
+    public TestFrame() {
+        JLabel label = new JLabel(""jo"");
+        getContentPane().add(label);
+        add(label);
+    }
+}
+</code></pre>",0
+85,Google Javascript API Geocoding Limits,"<p>What are the limits for client side geocoding with Google Maps JavaScript API v3?</p>
+
+<hr>
+
+<p>My research:</p>
+
+<ol>
+<li>Google Maps PHP API has a limit of 2500 geocode requests per day (<a href=""https://developers.google.com/maps/documentation/geocoding/#Limits"" rel=""noreferrer"">https://developers.google.com/maps/documentation/geocoding/#Limits</a>)</li>
+<li>Google Maps Javascript API v3 has a limit of 25000 <strong>map loads</strong> per day (<a href=""https://developers.google.com/maps/do",0
+86,How to connect to .sdf file in Winform application using C#?,"<p>I am trying to connect a .sdf file with my winform. here's what i am trying to do :</p>
+
+<pre><code>SqlConnection con = new SqlConnection();
+        con.ConnectionString=@""Data Source=D:\TestWinform\MyDB.sdf;Persist Security Info=True"";
+        SqlCommand cmd = new SqlCommand();
+        cmd.CommandType = CommandType.Text;
+        cmd.CommandText = ""insert into User(Name) values('"" + txt.Text + ""')"";
+        cmd.Connection = con;
+
+
+        con.Open();   // giving exception in this line
+       ",0
+87,"Git merge between two folders, not branches","<p>Suppose the following scenario:</p>
+
+<p>I have a git project that has a dir named <code>project</code>. Inside this dir I made some commits.
+Then, with <code>cp -r</code> I duplicated this dir to a dir called <code>project-with-feature-b</code>, i.e. I manually created a branch.</p>
+
+<p>Now I want to merge these two folders like if they were two branches, is there any way to do that using git?</p>
+
+<p>To be more specific to my problem. I have a svn repository which I am using with git-svn too",0
+88,Redirect to URL with POST method in Asp.Net Core,"<p>I have simple url rewriter:</p>
+
+<pre><code>    private static void RedirectToAPI(RewriteContext context)
+    {
+        var request = context.HttpContext.Request;
+        if (request.Path.Value.StartsWith(""/apiendpoint"", StringComparison.OrdinalIgnoreCase))
+        {           
+            var json = JsonConvert.SerializeObject(request.Path.Value
+                .Split(new char[] { '/' }, StringSplitOptions.RemoveEmptyEntries)
+                .Skip(1));
+            var response = context.Http",0
+89,Can I apply tf.map_fn(...) to multiple inputs/outputs?,"<pre><code>a = tf.constant([[1,2,3],[4,5,6]])
+b = tf.constant([True, False], dtype=tf.bool)
+
+a.eval()
+array([[1, 2, 3],
+       [4, 5, 6]], dtype=int32)
+b.eval()
+array([ True, False], dtype=bool)
+</code></pre>
+
+<p>I want to apply a functions to the inputs above, <code>a</code>, and <code>b</code> using <code>tf.map_fn</code>. It will input both <code>[1,2,3]</code>, and <code>True</code> and output similar values.</p>
+
+<p>Let's say out function is simply the identity: <code>lambda(x,y): x,y</code",0
+90,Resize fancybox with dynamic content,"<p>I'm using fancybox and when the box load I need to insert some items into a unordered list (ul) inside the box. The problem is that when I insert the items the content is larger than the box itself so I need to resize the box when the content has been updated. I can't get it to work with $.fancybox.resize(). How can I resize the box when the new content has been added?</p>
+
+<p>jQuery:</p>
+
+<pre><code>$(""a#OpenPopup"").fancybox({ 'onStart': function () { loadContent(); } });
+
+function loadConte",0
+91,Is this really a case when Linq is faster than a Foreach,"<p>If you search is Linq faster the Foreach the answer always is no a foreach is. I also found another stackoverflow question where the question <a href=""https://stackoverflow.com/questions/17147928/why-is-linq-faster-in-this-example"">asker had not done a ""warmup""</a> so I've included a ""warmup"" in my code.</p>
+
+<p>My code example for some reason did not act as I expected. I'm thinking what I've done is make the no linq path loop twice--once the first time and once at the sum. Where as the linq ",0
+92,Printing PHP float with 2 digits after the decimal point?,"<p>Is there an easy way to <code>echo</code> a float number with a specific amount of digits after the decimal point?</p>
+
+<p>For example: <code>$sum = 3.1234566768;</code> I would like to echo $sum and get: <code>3.12</code>.</p>",0
+93,Auto Update Container Image When New Build Released on Kubernetes,<p>I have a private repository. I want to update my image on Kubernetes automatically when the image is updated on this private repository. How can I achieve this?</p>,0
+94,Azure Devops multiple Custom conditions,"<p>I've 2 variables in azure devops</p>
+
+<pre><code>Var1= A,B,C
+Var2= 1,2
+</code></pre>
+
+<p>I need to run a task with the following conditions</p>
+
+<pre><code>Var1=A,B,C &amp; Var2=1,2
+
+Var1=A &amp; Var2=1
+</code></pre>
+
+<p>From the <a href=""https://docs.microsoft.com/en-us/azure/devops/pipelines/process/conditions?view=azure-devops&amp;tabs=yaml"" rel=""nofollow noreferrer"">official doc</a> i can only able to see more simple custom conditions</p>
+
+<p>like </p>
+
+<pre><code>and(succeeded(), in(vari",0
+95,Maven: unresolvable build extension,"<p>I've been looking at google and nothing really points to this problem. When I run &quot;mvn clean install&quot; it returns the following error. <br></p>
+<blockquote>
+<p>[ERROR]     Unresolveable build extension: Plugin
+org.sonatype.flexmojos:flexmojos-maven-plugin:3.8 or one of its
+dependencies could not be resolved: Failed to collect dependencies for
+org.sonatype.flexmojos:flexmojos-maven-plugin:jar:3.8 ()</p>
+</blockquote>
+<p>I'm trying to figure out how to import the maven plugin flexmojos",0
+96,Decoding the Google Maps embedded parameters,"<h2>The context</h2>
+
+<p>I would like to be able to extract the location of Google Maps embedded in a website (random example found at the bottom of <a href=""http://identalinstalaciones.com/idental-alicante.php"" rel=""noreferrer"">this website</a>). </p>
+
+<p><div class=""snippet"" data-lang=""js"" data-hide=""false"" data-console=""true"" data-babel=""false"">
+<div class=""snippet-code"">
+<pre class=""snippet-code-html lang-html prettyprint-override""><code>&lt;iframe src=""https://www.google.com/maps/embed?pb=!",0
+97,Login fails for SA sql server linux docker,"<p>I try to use sql server on docker, linux. I start the container like this:</p>
+
+<pre class=""lang-none prettyprint-override""><code>docker run -d -p 1433:1433 -e sa_password=""12345qwerASDF"" -e ACCEPT_EULA=Y --name sql-server --hostname sql-server  microsoft/mssql-server-linux:2017-latest
+</code></pre>
+
+<p>When I try to connect, all I get is ""Login failed for user 'sa'""</p>
+
+<p>Tried with different password, with and without double and single quotes...</p>",0
+98,TypeScript error after upgrading version 4 useParams () from react-router-dom Property 'sumParams' does not exist on type '{}',"<p>I get a typeScript error after upgrading to  version 4
+Used in useParams ()  from react-router-dom</p>
+<p><code>&quot;typescript&quot;: &quot;^4.0.2&quot;</code></p>
+<pre><code>import { useParams } from 'react-router-dom';
+
+const { sumParams } = useParams();
+
+</code></pre>
+<pre><code>Property 'sumParams' does not exist on type '{}'. 
+</code></pre>
+<p>The project worked great and only after the upgrade does it throw an error</p>",0
+99,Scrollbar on the text area inside powerpoint slide,<p>I want to add a scroll bar inside a ppt slide. I have microsoft office 2007. I have searched and got that i have to add activex controls. Can someone provide full information.</p>,0
+100,How to upgrade SVN server from 1.6 to 1.7,"<p>I have SVN 1.6 in server side and TotoriseSVN 1.6 on client side, and want to upgrade to 1.7 for both of them. I think i should start from server side, does anyone know the procedure of upgrading SVN server?  </p>",0
+101,PHP convert XML to JSON,"<p>I am trying to convert xml to json in php. If I do a simple convert using simple xml and json_encode none of the attributes in the xml show.</p>
+
+<pre><code>$xml = simplexml_load_file(""states.xml"");
+echo json_encode($xml);
+</code></pre>
+
+<p>So I am trying to manually parse it like this.</p>
+
+<pre><code>foreach($xml-&gt;children() as $state)
+{
+    $states[]= array('state' =&gt; $state-&gt;name); 
+}       
+echo json_encode($states);
+</code></pre>
+
+<p>and the output for state is <code>{""state"":{",0
+102,Unable to use '%' in glsl,"<p>While writing a shader program today, I encountered a situation where I have to use <code>%</code> to find the remainder. GLSL gave me an error saying that it is not available in the current version.</p>
+
+<p>I've tried several problems. GLSL doesn't support recursive function and while loops, which is needed if I want to create a function that can give me the result of <code>(a % b)</code>.</p>
+
+<p>So, I'm currently stuck. Can someone help me with this?</p>
+
+<p><strong>Edit</strong>. I was tr",0
+103,Parse nested JSON with json.net in Visual Basic,"<p>I have nested JSON strings that i would like to parse out the appropriate values from much like below. As i am learning by doing I am struggling a little bit, I have the first part working in that I can parse out single JSON strings, and return the appropriate value using code example 1 below, however i am stuck with a JSON string that is problematic in that it is nested, so the same approach won't work </p>
+
+<pre><code>{
+  ""jsonrpc"":""2.0"",
+  ""method"":""Player.OnPause"",
+  ""params"":{
+     ""data",0
+104,Insert one HTML file in another dynamically?,"<p>There are 2 html files, file-1.htm and file-2.htm. There is another html file, test.htm, with a drop-down having 2 values, ""Load Sample-1"" and ""Load Sample-2"".</p>
+
+<p>This is what I am trying:
+When ""Load Sample-1"" is selected from the drop-down, file-1.htm should be loaded as a nested html in test.htm.</p>
+
+<p>Right now I am able to achieve this through javascript by having the content of file-1.htm and file-2.htm inside test.htm. Bt as the drop-down grows bigger, test.htm would become huge.",0
+105,Convert a jQuery set into HTML,"<p>Given a jQuery result set, how do you convert that back into plain HTML?</p>
+
+<pre><code>&lt;div class=""abc""&gt;
+    foo &lt;strong&gt;FOO&lt;/strong&gt;
+&lt;/div&gt;
+&lt;div class=""def""&gt;
+    bar
+&lt;/div&gt;
+</code></pre>
+
+<p>--</p>
+
+<pre><code>var $mySet = $('div');
+</code></pre>
+
+<p>Given <code>$mySet</code>, how would you go about returning to the plain HTML above?</p>",0
+106,Objective-C sample code for HMAC-SHA1,"<p>I need to generate HMAC-SHA1 in Objective C. But i didnt find anything that works. I tried with CommonCrypto, using CCHMAC, but didnt works. I need to generate a hmac and after generate HOTP number.</p>
+
+<p>Somebody have any example code in Objective C or C?</p>",0
+107,How can I make datagrid height is equal to data content in Adobe Flex,<p>In adobe Flex datagrid height is equally to fix height . I want to make datagrid height is depend data . </p>,0
+108,Custom Date/Time formatting in SQL Server,"<p>I am trying to write a stored procedure which selects columns from a table and adds 2 extra columns to the ResultSet. These 2 extra columns are the result of conversions on a field in the table which is a Datetime field.</p>
+
+<p>The Datetime format field has the following format 'YYYY-MM-DD HH:MM:SS.S'</p>
+
+<p>The 2 additional fields which should be in the following format:</p>
+
+<ol>
+<li>DDMMM</li>
+<li>HHMMT, where T is 'A' for a.m. and 'P' for p.m.</li>
+</ol>
+
+<p>Example: If the data in the ",0
+109,Sending email via AWS SES within AWS Lambda function,"<p>I have created a very basic simple function on AWS Lambda which will be used to accept form submissions. </p>
+
+<p>Part of the function will be to send an email to a particular person, pretty simple. I am trying to use AWS SES in order to do this. I have setup the SES service etc, and verified the account I wish to send to and have been able to send out a test email. All works!! </p>
+
+<p>Now when I try and do the same within AWS Lambda and use the aws sdk it doesn't send out the email. I don't",0
+110,How to user prefix 'N' for unicode with nvarchar variable in SQL Server?,"<p>How to user prefix 'N' for unicode with nvarchar variable in SQL Server?  For example:</p>
+
+<p>Given this variable:</p>
+
+<pre><code>declare @Query1 nvarchar(max) 
+</code></pre>
+
+<p>I can assign to it like this:</p>
+
+<pre><code>set @Query1 = N'لاحظات'
+</code></pre>
+
+<p>But what if I want to use <code>N@Query1</code> somewhere?</p>",0
+111,How is List<T>.IndexOf() implemented in C#?,<p>I was thinking about the performance of calling <code>List&lt;T&gt;.Indexof(item)</code>. I am not sure if it will be a O(n) performance for a sequential algorithm or O(log(n)) performance for a binary tree??</p>,0
+112,Playing html5 audio in android browser,"<p>I have a javascript that plays audio in the browser, using the html5 <code>&lt;audio&gt;</code> tag. It works fine in the iPhone browser, but not in Android. (Testing using a htc desire with android 2.1.) Anyone know why?</p>
+
+<p>My code:</p>
+
+<pre><code>   function playHTML5(sound, soundcv){
+                // sound = url to m4a audio file
+                // soundcv = div in which the audioplayer should go
+
+  var audio = document.createElement('audio');
+  audio.src = sound;
+  audio.controls ",0
+113,Cucumber feature file does not identify the steps,"<p>I have written my firsy cucumber feature file. When I run the feature file as Cucumber Feature, I get below errors</p>
+
+<ol>
+<li>""WARNING: Cucumber-JVM's --format option is deprecated. Please use --plugin instead."" - I used ""plugin"" in my @CucumberOptions of runner class, but still getting the same error</li>
+</ol>
+
+<p>2.It says I do not have any scenario and steps
+Feature: Validate Modular GUI pages</p>
+
+<p>Scenario: Validate Login Page # C:/Selenium/RegressionTest/ModularRegression/src/GUI/",0
+114,spark query: unclosed character literal,"<p>Im executing this query with spark using HiveQL:</p>
+
+<pre><code>var hiveContext = new org.apache.spark.sql.hive.HiveContext(sc)
+
+result = hiveContext.sql(""select linestatus, sum(quantity) as sum_qty,count(*) as count_order from lineitem
+where shipdate &lt;= '1990-09-16' group by linestatus order by
+linestatus"")
+</code></pre>
+
+<p>But Im getting this error:</p>
+
+<pre><code>&lt;console&gt;:1: error: unclosed character literal
+       where shipdate &lt;= '1990-09-16' group by linestatus order by",0
+115,What is the significance of log4j.rootLogger property in log4j.properties file? What happens if I don't use this property?,"<p>What is the significance of <code>log4j.rootLogger</code> property in <code>log4j.properties</code> file? What happens if I don't use this property?</p>
+
+<p><strong>Example</strong>:  </p>
+
+<pre><code># Set root logger level to DEBUG and its only appender to A1.
+log4j.rootLogger=DEBUG, A1
+
+# A1 is set to be a ConsoleAppender.
+log4j.appender.A1=org.apache.log4j.ConsoleAppender
+</code></pre>
+
+<p>What happens if I set this property to <code>ERROR</code> mode.</p>",0
+116,How do I get line numbers in PL/SQL Developer?,"<p>In Preferences | User Interface | Editor | Other, I checked Display Line Numbers and set Interval to All.  However, I still have no line numbers in my text editor window.</p>",0
+117,Copy a row from one sheet to another using VBA,"<p>I have two sheets containing the employee records.
+Sheet1 contains the Event Date, CardNo, Employee Name, Dept Id, Employee No, Entry and Exit Time, Total Working Hours, Status, ConcatinatedColumn and Remarks (copied through vlookup from sheet2)</p>
+
+<p>Sheet2 contains ConcatinatedColumn, Event Date, Employee No, Name, Remarks.</p>
+
+<p>If the data in the remarks column of sheet2 is ""Sick Off"" then that row should be inserted to sheet1 without effecting the previous records.</p>
+
+<p>I've alrea",0
+118,how to show current directory in ipython prompt,"<p>Is there is way to show the current directory in IPython prompt?</p>
+
+<pre><code>Instead of this:
+In [1]:
+
+Something like this:
+In&lt;~/user/src/proj1&gt;[1]:
+</code></pre>",0
+119,bash.exe - entry point not found,"<p>when trying to install cygwin, I keep getting this error message:</p>
+
+<blockquote>
+  <p>the entry point
+  rl_filename_rewrite_hook could not be
+  located in the dynamic link library
+  cygreadline7.dll</p>
+</blockquote>
+
+<p>Has anyone seen this before ?</p>
+
+<p>Thanks</p>",0
+120,SSL Certificate for multiple servers,"<p>I want to use same SSL certificate in multiple servers, which type of SSL certificate should I use? Unified SSL certificate? or Wildcard SSL certificate?</p>
+
+<p>Thanks</p>",0
+121,The Xcode xcshareddata directory?,"<p>My project now has a <code>project.xcworkspace/xcshareddata</code> directory.</p>
+
+<p>What does Xcode store in the <code>project.xcworkspace/xcshareddata</code> directory?</p>",0
+122,Convert latitude and longitude to ECEF coordinates system,"<p>I am studying <a href=""https://developer.apple.com/library/content/samplecode/pARk/Introduction/Intro.html"" rel=""nofollow noreferrer"">pArk</a> Apple sample code, and how it is works.
+anyone knows how convert the latitude and longitude to ECEF coordinates,
+and Covert ECEF to ENU coordinates centered at given lat, lon functions are work?
+I just want to understand what is going on in this function!</p>
+
+<p>thanks.</p>
+
+<pre><code>void latLonToEcef(double lat, double lon, double alt, double *x, d",0
+123,SSIS Package runs on the server but not as a scheduled job (SQL Agent),"<p>I have scheduled my SSIS package using SQL Server Agent Jobs. If I right click on the package and choose Execute, it does run successfully. However, when I set up the job and try to run it I get errors related to user login. I'm reading about proxy users and other option but it doesn't seem to work.</p>
+
+<p>The error:</p>
+
+<p>FullSnapshot:Error: SSIS Error Code DTS_E_OLEDBERROR.  An OLE DB error has occurred. Error code: 0x80040E4D.
+An OLE DB record is available.  Source: ""Microsoft SQL Serve",0
+124,Redux state doesn't update with action dispatch,"<p>I've gone through every piece of documentation and example project I can find for building a react app with redux and react-router, but I just can't seem to figure out how to get my redux state to update when I dispatch actions. As you can see in this screenshot, actions are dispatching properly, but my store/nextState isn't updating. </p>
+
+<p><a href=""https://i.stack.imgur.com/Hq8ks.png"" rel=""noreferrer""><img src=""https://i.stack.imgur.com/Hq8ks.png"" alt=""enter image description here""></a></",0
+125,Transitions and text attributes in a div in D3.js,"<p>I'm trying to do some simple text boxes in D3, and using another q &amp; a on SO I've figured out that I need to use the foreignObject and wrap the text up in a div. That's all fine. What I want to do then is update the text by clicking some other thing. I can update the text itself, but not the size or the colour of it. That can't be right. Here's my code. </p>
+
+<pre><code>    var svg = d3.select(""body"")
+        .append(""svg"")
+        .attr(""width"", w)
+        .attr(""height"", h);
+
+//add some",0
+126,Where the assert message will be displayed,"<p>I tried the code </p>
+
+<pre><code>package Base;
+
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+public class Assertcheck 
+{
+    @Test
+    public void check() {
+        Assert.assertTrue(true, ""testing the string true"");
+    }
+}
+</code></pre>
+
+<p>and the code succeeds but the message ""testing the string true"" is not displayed. i checked in console output and also in testNG results.</p>",0
+127,how to check if the / operator has no remainder in C？,"<p>I want to check <code>if</code> the <code>/</code> operator has no remainder or not:</p>
+
+<pre><code>int x = 0;    
+if (x = 16 / 4), if there is no remainder: 
+   then  x = x - 1;
+if (x = 16 / 5), if remainder is not zero:
+   then  x = x + 1;
+</code></pre>
+
+<p>How to check if there are remainder in <code>C</code>? and<br>
+How to implement it?</p>",0
+128,Tkinter: How to get frame in canvas window to expand to the size of the canvas?,"<p>So I've been using the canvas widget in tkinter to create a frame full of labels which has a scrollbar. All is working good except that the frame only expands to the size of the labels placed in it - I want the frame to expand to the size of the parent canvas.</p>
+
+<p>This can easily be done if I use pack(expand = True) (which I have commented out in the code below) for the frame in the canvas but then then the scrollbar doesn't work.</p>
+
+<p>Here's the appropriate bit of code:</p>
+
+<pre><cod",0
+129,CASE ... ELSE *ignore* in Oracle SQL,"<p>I'm trying to use CASE in a SELECT statement that will change two values of the possible 12 in a column.</p>
+
+<pre><code>CASE WHEN grade = 0 THEN 'R2'
+WHEN grade = -1 THEN 'R1'
+ELSE --ignore--
+END AS ""Grade level""
+</code></pre>
+
+<p>Does anyone have any idea what to replace the --ignore-- with, so that only those two possible values will be altered? I don't really want to keep writing out separate WHENs for each value in the column.</p>",0
+130,Spring batch Input resource must exist (reader is in 'strict' mode) error,"<p>I use Spring Batch for parse csv file. It works great, when file in resource directory, but doesn't work from another place. I get suck error</p>
+
+<pre><code>Caused by: java.lang.IllegalStateException: Input resource must exist (reader is in 'strict' mode): class path resource [c:/data/geodata1.csv]
+</code></pre>
+
+<p>My code</p>
+
+<pre><code>spring.datasource:
+    driverClassName: org.h2.Driver
+    url: jdbc:h2:mem:mydb;MODE=Oracle
+server:
+  port: 9001
+geodata:
+  file: c:/data/geodata1.csv
+
+@V",0
+131,PDFBox U+00A0 is not available in this font's encoding,"<p>I am facing a problem when invoking the setValue method of a PDField and trying to set a value which contains special characters. </p>
+
+<pre><code>field.setValue(""TEST-BY  (TEST)"")
+</code></pre>
+
+<p>In detail, if my value contains characters as U+00A0 i am getting the following exception:</p>
+
+<blockquote>
+  <p>Caused by: java.lang.IllegalArgumentException: U+00A0 is not
+  available in this font's encoding: WinAnsiEncoding</p>
+</blockquote>
+
+<p>A complete stracktrace can be found here: <a hre",0
+132,How to run all JUnit tests in a category/suite with Ant?,"<p>I'm using JUnit Categories and ClassPathSuite in a setup similar to that described in <a href=""https://stackoverflow.com/questions/2176570/how-to-run-all-tests-belonging-to-a-certain-category-in-junit-4/2176791#2176791""><strong>this answer</strong></a>. To recap:</p>
+
+<pre><code>public interface FastTests {
+}
+
+@RunWith(Categories.class)
+@Categories.IncludeCategory(FastTests.class)
+@Suite.SuiteClasses(AllTests.class)
+public class FastTestSuite {
+}
+
+@RunWith(ClasspathSuite.class) 
+public class ",0
+133,Remove .svn folders,"<p>I am using SVN while developing a <a href=""http://en.wikipedia.org/wiki/WordPress"" rel=""noreferrer"">WordPress</a> site. Now I want to upload it to the server and there are loads of SVN files in <code>.svn</code> folders. Are these safe to remove and how do I remove them?</p>",0
+134,Write test axios-mock-adapter with axios.create(),"<p>I want to test my http service but get error.
+So, my test file</p>
+
+<p><strong>api.js</strong></p>
+
+<pre><code>import axios from 'axios';
+
+export const api = axios.create();
+</code></pre>
+
+<p><strong>fetchUsers.js</strong></p>
+
+<pre><code>import api from './api';
+export const fetchUsers = (params) api.get('/api/users', { params })
+  .then(({data}) =&gt; data)
+</code></pre>
+
+<p><strong>fetchUsers.spec.js</strong></p>
+
+<pre><code>import MockAdapter from 'axios-mock-adapter'
+import api from './a",0
+135,error 1265. Data truncated for column when trying to load data from txt file,"<p>I have table in mysql table 
+table looks like  </p>
+
+<pre><code>create table Pickup
+(
+PickupID int not null,
+ClientID int not null,
+PickupDate date not null,
+PickupProxy  varchar (40) ,
+PickupHispanic bit default 0,
+EthnCode varchar(2),
+CategCode varchar (2) not null,
+AgencyID int(3) not null,
+
+Primary Key (PickupID),
+FOREIGN KEY (CategCode) REFERENCES Category(CategCode),
+FOREIGN KEY (AgencyID) REFERENCES Agency(AgencyID),
+FOREIGN KEY (ClientID) REFERENCES Clients (ClientID),
+FOREIGN KEY (Et",0
+136,Login to a website using VBA,"<p>Im a fresher to Excel Macros (VBA) and looking for a way to automate IE to login to a website and proceed to a certain page.
+website URL : <a href=""https://www.mast-technicalservices.com/ecp/index2.jsp"" rel=""nofollow noreferrer"">https://www.mast-technicalservices.com/ecp/index2.jsp</a> and need to fill the login details and click continue. </p>
+
+<pre><code>Sub WebsiteLogIn()
+
+Dim nURL As String
+Dim UNElementID As String
+Dim UserName As String
+Dim PWElementID As String
+Dim Password As String
+D",0
+137,How can I mount the same persistent volume on multiple pods?,"<p>I have a three node GCE cluster and a single-pod GKE deployment with three replicas. I created the PV and PVC like so:</p>
+
+<pre><code># Create a persistent volume for web content
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: nginx-content
+  labels:
+    type: local
+spec:
+  capacity:
+    storage: 5Gi
+  accessModes:
+   - ReadOnlyMany
+  hostPath:
+    path: ""/usr/share/nginx/html""
+--
+# Request a persistent volume for web content
+kind: PersistentVolumeClaim
+apiVersion: v1
+metadata:
+  nam",0
+138,How dynamically creates Popup in QML,"<p>When I try to dynamically creates Popup with <em>Qt.createQmlObject(...)</em> or <em>Qt.createComponent(...)</em>, I got exception:</p>
+
+<blockquote>
+  <p>QML Popup: cannot find any window to open popup in.</p>
+</blockquote>
+
+<p>Here is my code:</p>
+
+<pre><code>var popup1 = Qt.createQmlObject('import QtQuick 2.8; import QtQuick.Controls 2.1; Popup { id: popup; x: 100; y: 100; width: 200; height: 300; modal: true; focus: true; closePolicy: Popup.CloseOnEscape | Popup.CloseOnPressOutsideParent;",0
+139,Can I put an image in a <td> tag using CSS?,"<p>I have the following HTML:</p>
+
+<pre><code>&lt;td colspan=""23""&gt;&lt;img src=""images/layout_15.gif"" width=""887"" height=""115""&gt;&lt;/td&gt;
+</code></pre>
+
+<p>But I was wondering if that can be changed to something like:</p>
+
+<pre><code>&lt;td colspan=""23"" class=""something""&gt;
+</code></pre>
+
+<p>or:</p>
+
+<pre><code>&lt;td colspan=""23"" id=""something""&gt;
+</code></pre>
+
+<p>and then can I define a style for the image in a CSS file? If so, how, and is it better doing it that way?</p>",0
+140,Disadvantages of CouchDB,"<p>I've very recently fallen in love with <em>CouchDB</em>. I'm pretty excited by its enormous benefits and by its beauty. Now I want to make sure that I haven't missed any show-stopping disadvantages.</p>
+
+<p>What comes to your mind? Attached is a list of points that I have collected. Is there anything to add?</p>
+
+<ul>
+<li>Blog posts from as late as 2010 claim ""not mature enough"" (whatever that's worth).</li>
+<li>Slower than in-memory DBMS.</li>
+<li>In-place updates require server-side logic <",0
+141,FutureWarning: statsmodels.tsa.arima_model.ARMA and statsmodels.tsa.arima_model.ARIMA have been deprecated,"<p>While using ARMA to fit a model:</p>
+<pre><code>from statsmodels.tsa.arima_model import ARMA
+</code></pre>
+<p>I am getting a warning in my console:</p>
+<pre><code>C:\Users\lfc\anaconda3\lib\site-packages\statsmodels\tsa\arima_model.py:472: FutureWarning: 
+statsmodels.tsa.arima_model.ARMA and statsmodels.tsa.arima_model.ARIMA have been deprecated in favor of statsmodels.tsa.arima.model.ARIMA (note the . between arima and model) and statsmodels.tsa.SARIMAX. These will be removed after the 0.12 ",0
+142,Java: For-Each loop and references,"<p>I am wondering if the following loop creates a copy of the object, rather than giving me a reference to it. The reason is, because the first example doesn't allocate my array objects, but the second does.</p>
+
+<pre><code>MyObject objects[] = new MyObject[6];
+for (MyObject o: objects) {
+
+    o = new MyObject();
+}
+
+MyObject objects[] = new MyObject[6];
+for(int i = 0; i &lt; objects.length; i++) {
+
+    objects[i] = new MyObject();
+}
+</code></pre>",0
+143,Tallest Unicode character?,"<p>Whats the unicode Character code of that f symbol? (Image by WHATWG). I suppose it's the tallest Unicode character there is. Is it?</p>
+
+<p><img src=""https://www.w3.org/TR/2009/WD-html5-20090423/images/baselines.png"" alt=""bounding box illustration""></p>",0
+144,TCPDF autopagebreak + backgroundimage,"<p>I am busy with a project that needs a lot of pdf files. Because all of them need the design of the company I use a background-image with the logo/watermark.</p>
+
+<p>Everything goes fine if I have only 1 page, but when there are multiple pages, the background is only on the first. </p>
+
+<pre><code>$pdf-&gt;Image('bg/background.jpg', 0, 0, 210, 297, '', '', '', false, 0, '', false, false, 0);
+        $pdf-&gt;setImageScale(PDF_IMAGE_SCALE_RATIO);
+$pdf-&gt;setPageMark();
+$pdf-&gt;SetAutoPageBrea",0
+145,Fetching local JSON,"<p>How can I fetch a local JSON file that is in my directory?</p>
+
+<p>the JSON file looks like this:</p>
+
+<pre><code>[
+  {
+    ""name"": ""Sara"",
+     ""id"": 3232
+   },
+  {
+    ""name"": ""Jim"",
+     ""id"": 2342
+   },
+  {
+     ""name"": ""Pete"",
+      ""id"": 532532
+   }
+]
+</code></pre>
+
+<p>If I have the json information inside the same file I'm trying to use it, it works beautifully, but if I want to bring it in, I can't for the life of me get it to work and it keeps reading it as undefined. </p>
+
+<p>here i",0
+146,How to access the Host's machine's localhost 127.0.0.1 from docker container,"<p>I hosted Git daemon on local host i.e. <code>'/usr/bin/git daemon --listen=127.0.0.1 --base-path=/opt'</code> as a <code>systemd</code> service and I am trying to access it from docker container. I didn't mentioned the port because I don't want to expose the port to outside network.</p>
+
+<p>Dockerfile:</p>
+
+<pre><code>RUN git clone git://127.0.0.1/repo/ repo_dir
+</code></pre>
+
+<p>But its not working, its looks like inside container its trying to connect localhost of container.</p>
+
+<p>So How ",0
+147,Removing entries from a dictionary based on values,"<p>I have a dictionary with character-integer key-value pair. I want to remove all those key value pairs where the value is 0.</p>
+
+<p>For example:</p>
+
+<pre><code>&gt;&gt;&gt; hand
+{'a': 0, 'i': 0, 'm': 1, 'l': 1, 'q': 0, 'u': 0}
+</code></pre>
+
+<p>I want to reduce the same dictionary to this:</p>
+
+<pre><code>&gt;&gt;&gt; hand
+{'m': 1, 'l': 1}
+</code></pre>
+
+<p>Is there an easy way to do that?</p>",0
+148,Launch Daemons in MAC OSX,"<p>I have written a daemon is MAC OS 10.8.</p>
+
+<p>I copied the Unix executable file to startup items.</p>
+
+<p>I have created a .plist file which has  Label,KeepAlive flag set to YES and progrrammArguments array's Item0 as /Libray/StartupItems/updaterDaemon.</p>
+
+<p>I want this daemon to run as root when a system start up hence I copied it into startupItems,but the daemon does not get launched.</p>
+
+<p>Please tell what I am doing wrong or What I need to do to launch and run this daemon on system",0
+149,What are these tags @ivar @param and @type in python docstring?,"<p>The ampoule project uses some tags in docstring, like the javadoc ones. </p>
+
+<p>For example from <a href=""http://bazaar.launchpad.net/~dialtone/ampoule/main/annotate/26?file_id=pool.py-20080501191749-jqawtxogk4i0quu3-12"" rel=""noreferrer"">pool.py</a> line 86:</p>
+
+<pre><code>def start(self, ampChild=None):
+    """"""
+    Starts the ProcessPool with a given child protocol.
+
+    @param ampChild: a L{ampoule.child.AMPChild} subclass.
+    @type ampChild: L{ampoule.child.AMPChild} subclass
+    """"""
+</",0
+150,How to select a specific node with LINQ-to-XML,"<p>I can select the first customer node and change its company name with the code below.</p>
+
+<p>But how do I select customer node where ID=2?</p>
+
+<pre><code>    XDocument xmldoc = new XDocument(
+        new XDeclaration(""1.0"", ""utf-8"", ""yes""),
+        new XComment(""These are all the customers transfered from the database.""),
+        new XElement(""Customers"",
+            new XElement(""Customer"",
+                new XAttribute(""ID"", 1),
+                new XElement(""FullName"", ""Jim Tester""),
+   ",0
+151,Column name or number of supplied values does not match table definition,"<p>In the SQL Server, I am trying to insert values from one table to another by using the below query:</p>
+<pre><code>delete from tblTable1
+
+insert into tblTable1 select * from tblTable1_Link
+</code></pre>
+<p>I am getting the following error:</p>
+<blockquote>
+<p>Column name or number of supplied values does not match table definition.</p>
+</blockquote>
+<p>I am sure that both the tables have the same structure, same column names and same data types.</p>",0
+152,Place icon after text css,"<p>I need to place an i element that renders an icon, after a paragraph, but when I use the pseudo element ""after"" I only get pure html and not the icon. How can I get the icon rendering instead of the html text? Thank you.</p>
+
+<pre><code>.myDiv p:after {
+
+    content: '&lt;i class=""towerIcon""&gt;&lt;/i&gt;';
+}
+</code></pre>
+
+<h1>RESULT</h1>
+
+<pre><code>Lorem ipsum dolor sit amet, consectetur adipiscing&lt;i class=""towerIcon""&gt;&lt;/i&gt;
+</code></pre>",0
+153,Tree contains duplicate file entries,"<p>After some issues with our hosting, we decided to move our Git repository to GitHub. So I cloned the repository and tried pushing that to GitHub. However, I stumbled upon some errors we have never encountered before:</p>
+
+<pre><code> C:\repositories\appName [master]&gt; git push -u origin master
+ Counting objects: 54483, done.
+ Delta compression using up to 2 threads.
+ Compressing objects: 100% (18430/18430), done.
+ error: object 9eac1e639bbf890f4d1d52e04c32d72d5c29082e:contains duplicate fil",0
+154,Visual studio Express Edition vs Community,"<p>My question is What is difference between <strong>Visual Studio Express Edition for Desktop</strong> and
+<strong>Visual Studio Community</strong> version?</p>
+
+<p>I want use VS to create Desktop apps, currently I have ultimate version of VS2013, but I think mentioned versions are lighter and faster and <strong>FULL FREE</strong> for me because I don't use most of developing features like <em>Team server or Testing tools or IntelliTrace, ...</em>. I want know the mentioned versions have full W",0
+155,Connection to MongoDB with authentication fails,"<p>I am using a MongoDB in Version 3 and I created a database named 'logMonitor' and created a user like:</p>
+<pre><code>{
+    &quot;_id&quot; : &quot;logMonitor.log&quot;,
+    &quot;user&quot; : &quot;log&quot;,
+    &quot;db&quot; : &quot;logMonitor&quot;,
+    &quot;roles&quot; : [
+        {
+            &quot;role&quot; : &quot;readWrite&quot;,
+            &quot;db&quot; : &quot;logMonitor&quot;
+        }
+    ]
+}
+</code></pre>
+<p>when I connect to the database by shell with user &quot;log&quot;",0
+156,"How to handle the Linux socket revents POLLERR, POLLHUP and POLLNVAL?","<p>I'm wondering what should be done when poll set these bits? Close socket, ignore it or what?</p>",0
+157,"""AFNetworking.h"" file not found in .pch file","<p>I installed AFNetworking using cocoapods. And then I included AFNetworking.h file in Prefix.pch file. Now while building my app it shows ""AFNetworking.h"" file not found error. I think it's an error related to path. </p>
+
+<p>Thanks.</p>",0
+158,"Getting list of countries, cities and their areas/states/towns respectively","<p>Is this possible to load a list of all countries in a spinner, then on selecting the particular country, all of its cities appears in another spinner and after selecting the city, we get the list of areas or towns of that city in android using google-api or something like country picker?
+Currently i am using this to get the list of countries. but how to get their respective cities and towns?</p>
+
+<pre><code>    ArrayList&lt;String&gt; list=new ArrayList&lt;String&gt;();
+String[] locales = Loc",0
+159,TypeError: Unicode-objects must be encoded before hashing,"<p>I was trying to replicating the python program from this website:　<a href=""http://ecomunsing.com/build-your-own-blockchain"" rel=""nofollow noreferrer"">http://ecomunsing.com/build-your-own-blockchain</a>．</p>
+
+<p>The Python program is as follows:</p>
+
+<pre><code>import hashlib, json
+import random
+
+def hashMe(msg=''):
+    if type(msg)!=str:
+        msg = json.dumps(msg, sort_keys=True) 
+    return str(hashlib.sha256(msg).hexdigest(), 'uft-8')
+
+def makeTransaction(maxValue=3):
+    sign= int(rando",0
+160,"JUnit4 fail() is here, but where is pass()?","<p>There is a <code>fail()</code> method in JUnit4 library. I like it, but experiencing a lack of <code>pass()</code> method which is not present in the library. Why is it so? </p>
+
+<p>I've found out that I can use <code>assertTrue(true)</code> instead but still looks unlogical. </p>
+
+<pre><code>@Test
+ public void testSetterForeignWord(){
+  try {
+   card.setForeignWord("""");
+   fail();
+  } catch (IncorrectArgumentForSetter ex){
+  }
+
+ // assertTrue(true);
+ }
+</code></pre>",0
+161,How to use unsafe context in Unity,"<p>I want to use <code>c++ code</code> in <code>c#</code> for Unity using CLR.</p>
+<blockquote>
+<p>The program works properly outside of unity, but inside of engine it gives me an error:<br />
+<em>&quot;cs0227: unsafe code requires the 'unsafe' command line option to be specified&quot;</em></p>
+</blockquote>
+<p>I am really confused, because the project builds successfully in visual studio (without any errors or warnings). I have &quot;<strong>allow</strong> <strong>unsafe</strong>&quot; button a",0
+162,WCF have exception pass to the client,"<p>I have a service that may throw exceptions. I want to be able to catch the exceptions at the client. The main Exceptions I am interested in are <code>DbUpdateException</code> and <code>InvalidOperationException</code>. For the rest of the exceptions it is enough to know that an exception has been throws. </p>
+
+<p>How can I have exceptions caught in the client?</p>",0
+163,Find all views with tag?,"<p>I am looking to find all the views in a specified activity that have the tag ""balloon"" for example then hide them using <code>setVisibility</code> to <code>GONE</code>.</p>
+
+<p>Does anyone know how to retrieve a list of views with a given tag?</p>",0
+164,Create Android App That Acts As A Shortcut To Our Mobile Site,"<p>We have a special mobile version of our site that we would like to promote in the android marketplace.  The ""app"" would effectively be a shortcut to the website, but you would be able to download it and have an icon for it, just like any other app.</p>
+
+<p>Is this possible?  If so, can you link me to instructions?  I was not able to find any info searching google.</p>
+
+<p>Thanks,
+Jonah</p>",0
+165,using classic asp for regular expression,"<p>We have some Classic asp sites, and i'm working on them a lil' bit, and I was wondering how can I write a regular expression check, and extract the matched expression:</p>
+
+<p>the expression I have is in the script's name
+so Let's say this</p>
+
+<pre><code>Response.Write Request.ServerVariables(""SCRIPT_NAME"")
+</code></pre>
+
+<p>Prints out:</p>
+
+<pre><code>review_blabla.asp
+review_foo.asp
+review_bar.asp
+</code></pre>
+
+<p>How can I get the <code>blabla</code>, <code>foo</code> and <code>bar</code",0
+166,How to get UTC equivalent for my local time in C#,"<p>My machine is on PDT and if I say DateTime.Now, then I will get a local time which is say equivalent to Sep-18th 2012 6:00:00 AM. I want to get UTC equivalent for this datetime instance. UTC time will be 7 hours ahead Of PDT and 8 hours ahead of PST. I want to consider daylight saving automatically.</p>
+
+<p>Any idea on how I can do this?</p>",0
+167,get and set Value of a Cell do not work,"<p>I have trouble with getting a Value from a Cell in my Spreadsheet. I found the getCell()-method in the documentation but it does not work. It always just gets ""Range"" instead of the Value. (it is a integer btw.)
+And I don't find a setCell()-method ! o.O The Value is in the cell B:1
+Thx for any help!!1 :)</p>
+
+<pre><code>var API_KEY           = ""***"",
+    PROFILE_ID        = ""****"";
+    GET_PLUS_ONES_URI = ""https://www.googleapis.com/plus/v1/people/""+PROFILE_ID+""?fields=plusOneCount&amp;key=""+",0
+168,PHPMailer from is showing as Root User,"<p>I am using PHP Mailer to send emails and i am using SMTP</p>
+
+<p>here is the code i am using:</p>
+
+<pre><code>$email = new PHPMailer();
+
+            $email-&gt;IsSMTP(); // telling the class to use SMTP
+            $email-&gt;Host       = ""mail.integradigital.co.uk""; // SMTP server
+            $email-&gt;SMTPDebug  = 2; // enables SMTP debug information (for testing)
+                                                       // 1 = errors and messages
+                                             ",0
+169,How to plot dendrograms with large datasets?,"<p>I am using ape (Analysis of Phylogenetics and Evolution) package in R that has dendrogram drawing functionality. I use following commands to read the data in Newick format, and draw a dendrogram using the plot function:</p>
+
+<pre><code>library(""ape"")
+gcPhylo &lt;-read.tree(file = ""gc.tree"")
+plot(gcPhylo, show.node.label = TRUE)
+</code></pre>
+
+<p>As the data set is quite large, it is impossible to see any details in the lower levels of the tree. I can see just black areas but no details. I can",0
+170,How to specify the default error page in web.xml?,"<p>I am using <code>&lt;error-page&gt;</code> element in <em>web.xml</em> to specify the friendly error page when user encounters a certain error such as error with code of 404:
+</p>
+
+<pre><code>&lt;error-page&gt;
+        &lt;error-code&gt;404&lt;/error-code&gt;
+        &lt;location&gt;/Error404.html&lt;/location&gt;
+&lt;/error-page&gt;
+</code></pre>
+
+<p>However, I want that if the user does not meet any error code specified in <code>&lt;error-page&gt;</code>, he or she should see a default erro",0
+171,Conversion failed when converting the nvarchar value 'test' to data type int,"<p>Context: <strong>SQL Server 2008</strong></p>
+
+<p>I have a table <code>mytable</code> which contains two <code>NVARCHAR</code> columns <code>id</code>, <code>title</code>.</p>
+
+<p>All data in the <code>id</code> column are in fact numeric, except one row which contains the value 'test'.</p>
+
+<p>I want to get all ids between 10 and 15 so I need SQL Server to convert id column values to <code>INTEGER</code>. </p>
+
+<p>I use <code>ISNUMERIC(id) = 1</code> to eliminate the non numeric values first",0
+172,"Reason for ""AWT-EventQueue-0"" java.lang.NullPointerException error","<p>I'm creating a video game in Java and I am trying to retrieve a list of coordinate points and draw them onto the map, but every time I run my application I receive a ""AWT-EventQueue-0"" java.lang.NullPointerException and have not been able to figure out why it's pointing to null. Here is the error report I receive:</p>
+
+<pre><code>    Exception in thread ""AWT-EventQueue-0"" java.lang.NullPointerException
+at game.PathPoints.drawObjectPath(PathPoints.java:23)
+at game.TestPanel.paintComponent(Test",0
+173,Spring MVC - Interceptor never called,"<p>I am trying to configure an interceptor in my application and I am not being able to make it work.</p>
+
+<p>In my application configuration class, I have configured in the following way:</p>
+
+<pre><code>@Configuration
+@EnableWebMvc
+public class AppContextConfiguration extends WebMvcConfigurerAdapter {
+    ...
+    @Override
+    public void addInterceptors(InterceptorRegistry registry) {
+        registry.addInterceptor(new MyInterceptor());
+    }
+    ...
+}
+</code></pre>
+
+<p>And the interceptor:<",0
+174,nginx trouble loading index file,"<p>I have this vhost conf</p>
+
+<pre class=""lang-conf prettyprint-override""><code>server { # php/fastcgi
+    listen       80;
+    server_name  trinityplex.com www.trinity.com;
+    error_log   /home/web/trinity_web/log/error.log;
+    access_log   /home/web/trinity_web/log/access.log;
+    root /home/web/trinity_web/public;
+
+    location / {
+      index    index.html index.htm index.php;
+    }
+
+    location ~ .php$ {
+      fastcgi_pass   127.0.0.1:9000
+      fastcgi_param  SCRIPT_FILENAME $document_",0
+175,Make bootstrap menu slide from right to left,"<p>does anyone know how to make the bootstrap navigation on mobile slide from right to left, the default was slide down, i want to make something like this, but really not sure to start as i should stop first the default trigger, but don't know where the file located</p>
+
+<p>reference : <a href=""http://tympanus.net/Development/MultiLevelPushMenu/index2.html"" rel=""nofollow"">http://tympanus.net/Development/MultiLevelPushMenu/index2.html</a></p>
+
+<p>My fiddle : <a href=""https://jsfiddle.net/os848rv",0
+176,Read last line of a large file with NodeJs,"<p>I'm using <a href=""https://coderwall.com/p/ohjerg/read-large-text-files-in-nodejs"" rel=""nofollow"">this example</a> to read a large file:      </p>
+
+<pre><code>var fs = require('fs');
+var readline = require('readline');
+var stream = require('stream');
+
+var instream = fs.createReadStream('your/file');
+var outstream = new stream;
+var rl = readline.createInterface(instream, outstream);
+
+rl.on('line', function(line) {
+  // process line here
+});
+
+rl.on('close', function() {
+  // do something on fin",0
+177,Unity Android APK crashing on startup,"<p>OK, so since I last successfully built, all I have done is tried adding Google Play Services to my game, from <a href=""https://github.com/playgameservices/play-games-plugin-for-unity"" rel=""noreferrer"">here</a>.</p>
+
+<p>I imported the unity package, and setup the google play games for android in the relevant setup window.</p>
+
+<p>I tried building at this point, however I was unable to, recieved that strange error whilst building dex files signifying there being a conflict between aar files. I ",0
+178,Angular Material table with subrows (nested cells) of different heights,"<p>I would like to create a table with nested cells imitating subrows. It works fine if content of every cell does not exceed min-height property value of nested cell (A). </p>
+
+<p>Unfortunately when this value is exceeded the table breaks down (B). Is there any simple* way to align nested cells properly to obtain table like (C)?</p>
+
+<p>code: <a href=""https://stackblitz.com/edit/angular-aejwfm"" rel=""nofollow noreferrer"">https://stackblitz.com/edit/angular-aejwfm</a></p>
+
+<p><a href=""https://i.s",0
+179,How to get manifest permissions of any installed Android app,<p>Is it possible to get the manifest permissions of any installed Android application?</p>,0
+180,javac command not found in Git Bash,"<p>I'm using Windows and Git Bash. Whenever I type a <code>javac</code> command in Git Bash, it comes back reading: <code>sh.exe"":javac: command not found</code>. </p>
+
+<p>I then have to type out <code>export PATH=$PATH:""/c/Program Files/Java/jdk1.8.0_45/bin/""</code> The <code>javac</code> command then works on the next line after I type the export PATH command in.</p>
+
+<p>My question is, how do I get Git Bash to remember that export command so I don't have to type it out each time?</p>",0
+181,"PHP FTP ftp_nlist not working, returning boolean false","<p>I have a little problem with this pice of code. The script connects, but it wont give me the   folders that are located in root ... i am missing something?</p>
+
+<pre><code>    $ftp_server = ""ftp.something.com"";
+    $ftp_user = ""user"";
+    $ftp_pass = ""pass"";
+
+    // set up a connection or die
+    $conn_id = ftp_connect($ftp_server) or die(""Couldn't connect to $ftp_server""); 
+
+    // try to login
+    if (@ftp_login($conn_id, $ftp_user, $ftp_pass)) 
+    {
+        echo ""Connected as $ftp_user@$f",0
+182,Ignore all warnings in a specific file using LLVM/Clang,"<p>There are some files in my iOS project that have some warnings, and I want to ignore those warnings. I don't want to disable warnings in the entire project (know how to do that), just some specific files. So, is there a way to completely ignore all warnings from a specific file?</p>
+
+<p>I'm using LLVM 3.0 and Clang on Xcode 4.2.</p>",0
+183,"Importing gradle project, android error","<p>I am trying to import a libgdx project (desktop, ios and android) to eclipse on my mac, which I have in my local git repository. </p>
+
+<p>When I try to import my project to eclipse ( Import >> Gradle >> Gradle Project, and then add my Root Folder for the whole libgdx project), I try to ""Build Model"", but then I get an error saying: </p>
+
+<pre><code>""SDK location not Found. Define location with sdk.dir in the local.properties file or with and ANDROID_HOME environment variable""
+</code></pre>
+
+<",0
+184,Oracle Virtual Box failing to open,"<p>I was trying to run Oracle Virtualbox Manager but it is not working. I am getting the following error message:</p>
+
+<pre><code>Failed to open a session for the virtual machine Oracle DB Developer VM.
+
+The virtual machine 'Oracle DB Developer VM' has terminated unexpectedly during startup with exit code 1 (0x1).  More details may be available in 'C:\Users\Ornob\VirtualBox VMs\Oracle DB Developer VM\Logs\VBoxHardening.log'.
+
+Result Code: E_FAIL (0x80004005)
+Component: MachineWrap
+Interface: IMa",0
+185,How run sbt assembly command without tests from command line?,"<p>I have read questions: <a href=""https://stackoverflow.com/questions/9763543/how-can-i-skip-tests-in-an-sbt-build"">this</a> and <a href=""https://stackoverflow.com/questions/22481240/sbt-assembly-skip-specific-test"">that</a>. They suggest to modify sbt file. But I want run <code>sbt clean assembly</code> without tests and do not modify sbt build files. Is it possible with sbt? In maven there is <code>-DskipTest=true</code> parameter, is there analog for sbt?</p>",0
+186,Line Segment and Circle Intersection,"<p>I have a <strong>Line Segment</strong> (x1, y1, x2, y2) intersecting a circle of radius r.  How can I determine which intersection point is closest to (x1, y1)?</p>
+
+<p><img src=""https://i.imgur.com/0A1F30j.png"" alt=""circle-line""></p>",0
+187,"Checking if a number is prime, not working by using extra isPrime flag","<p>(1) Original question with problematic solution:
+This question is checking the number is prime or not.</p>
+<pre><code>        public static void main(String[] args) {
+            input = new Scanner(System.in);
+            System.out.println(&quot;Enter a prime number ( you think ) : &quot;);
+            int num = input.nextInt();
+            
+            isPrime = false;
+            for(int divisor = 2; divisor &lt; num / 2; divisor++) {
+                if(num % divisor == 0){
+              ",0
+188,Crystal Report 2008 Runtime Download,"<p>Could anyone please help me where I can download the Crystal Reports 2008 Runtime. I had a look at below:
+<a href=""http://resources.businessobjects.com/support/additional_downloads/runtime.asp#08"" rel=""noreferrer"">http://resources.businessobjects.com/support/additional_downloads/runtime.asp#08</a></p>
+
+<p>It says to download from below:
+<a href=""https://websmp130.sap-ag.de/sap%28bD1lbiZjPTAwMQ==%29/bc/bsp/spn/bobj_download/main.htm"" rel=""noreferrer"">https://websmp130.sap-ag.de/sap%28bD1lbiZjP",0
+189,Passing arguments to events in backbone,"<p>First of all, I did some search and no answer on stackoverflow/google provided me the thing I wanted.</p>
+
+<p>Here's a snippet of my code:</p>
+
+<pre><code>//in the view
+this.collection.on(""add"",triggerthis)
+this.collection.add(predefinedModel)
+triggerthis: function(a, b, c, d){
+    //etc.
+}
+</code></pre>
+
+<p>Basically, I want to be able to pass an argument on add and receive the argument in triggerthis. Is this possible?</p>
+
+<p>Thanks in advance.</p>",0
+190,What is the difference between build().perform() and perform(),"<p>Some articles suggest
+that now <code>build()</code> is included in <code>perform()</code> itself, while others suggest
+that <code>build().perform()</code> is used when multiple actions are to be chained
+together.</p>",0
+191,What grayscale conversion algorithm does OpenCV cvtColor() use?,"<p>When converting an image in OpenCV from color to grayscale, what conversion algorithm is used? I tried to look this up in the source code on GitHub, but I did not have any success.</p>
+
+<p>The lightness method averages the most prominent and least prominent colors: </p>
+
+<pre><code>  (max(R, G, B) + min(R, G, B)) / 2.
+</code></pre>
+
+<p>The average method simply averages the values: </p>
+
+<pre><code>  (R + G + B) / 3.
+</code></pre>
+
+<p>The luminosity method is a more sophisticated version of t",0
+192,Enable USB debugging on Android remotely,"<p>I've got the LG P970 phone running on Gingerbread with a broken screen. By broken screen i mean that screen displays nothing - it's lighten up, all black with color lines but it's touch sensitive (i believe). I've got important data on it and I want to get it back. Unfortunately USB debugging mode is disabled on the phone so <code>adb devices</code> command on linux shows empty dialog.</p>
+
+<p>So here comes my question: is there any possibility to remotely turn on usb debugging mode on androi",0
+193,Run mysql script by batch script,"<p>I've searched for hours, there are many posts or tutorials but I couldn't run my batch script.</p>
+
+<p>on dos prompt this code works fine:</p>
+
+<pre><code>-u root -h localhost -p******** siir_07 dumper.sql
+</code></pre>
+
+<p>but this gives error with batch:</p>
+
+<pre><code>""c:\program files\mysql\mysql server 5.5\bin\mysql.exe"" ""-u root -h localhost -p******** siir_07 dumper.sql""
+</code></pre>
+
+<p>the error is:</p>
+
+<blockquote>
+  <p>ERROR 1045 (28000): Access denied for user ' root -h localho",0
+194,Find number of decimal places in decimal value regardless of culture,"<p>I'm wondering if there is a concise and accurate way to pull out the number of decimal places in a decimal value (as an int) that will be safe to use across different culture info?</p>
+
+<p>For example:<br>
+19.0 should return 1,<br>
+27.5999 should return 4,<br>
+19.12 should return 2,<br>
+etc.</p>
+
+<p>I wrote a query that did a string split on a period to find decimal places:</p>
+
+<pre><code>int priceDecimalPlaces = price.ToString().Split('.').Count() &gt; 1 
+                  ? price.ToString(",0
+195,How to achieve decimal numbering in ordered lists?,"<p>With HTML and CSS, can I achieve this?</p>
+
+<pre><code>1.
+1.1
+1.2
+2.
+2.1
+2.2
+</code></pre>
+
+<p>using <code>&lt;li&gt;</code> and <code>&lt;ul&gt;</code> tags?</p>",0
+196,Mac OS X / Open terminal with specified windows,"<p>Is it possible to open a terminal window with 3 tabs. Each tab should have different path.</p>
+
+<p>Example:</p>
+
+<pre><code>Tab1: /etc
+Tab2: /bin
+Tab3: /www/ tail -f file.txt
+</code></pre>",0
+197,Eigen how to concatenate matrix along a specific dimension?,"<p>I have two eigen matrices and I would like to concatenate them, like in matlab <code>cat(0, A, B)</code></p>
+
+<p>Is there anything equivalent in eigen?</p>
+
+<p>Thanks.</p>",0
+198,READPAST lock issues with new connection,"<p>I have a stored procedure which looks like this:</p>
+
+<pre><code>USE [DBName]
+GO
+/****** Object:  StoredProcedure [dbo].[ProcName]    Script Date: 10/03/2012 12:10:16 ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+ALTER PROCEDURE [dbo].[ProcName](@filter bigint, @n int)
+AS
+DELETE FROM TableName WITH (READPAST, UPDLOCK, ROWLOCK) OUTPUT(DELETED.ColumnName2)
+WHERE TableName.ID in (select top (@n) ID from TableName where TableName.ColumnName1 = @filter)
+</code></pre>
+
+<p>This procedure ",0
+199,Using custom dll in Qt Application,"<p>First, my compiler and OS:</p>
+
+<ul>
+<li>Qt Creator 1.3</li>
+<li>Qt 4.6 (32 bit)</li>
+<li>Windows 7 Ultimate</li>
+</ul>
+
+<p>I want to learn how to create and import a dll in Qt. I've created a <code>*.dll</code> file using Qt Creator, called <code>Shared1.dll</code> which contains nothing but an empty class named <code>Shared1</code>. Now I'd like to use <code>Shared1</code> class in another Qt project. How can I do that?</p>
+
+<p>Thanks in advance.</p>",0
