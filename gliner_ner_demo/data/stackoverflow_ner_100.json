@@ -1,0 +1,1050 @@
+[
+  {
+    "text": "In code ( grepcode ) it set View checked or not by itself only if View is implementing Checkable .",
+    "gold_entities": [
+      {
+        "text": "grepcode",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "I am running this on a mac and it compiles in the terminal but after i type in java Lab9 it does n't do anything .",
+    "gold_entities": [
+      {
+        "text": "mac",
+        "label": "Device"
+      },
+      {
+        "text": "terminal",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "Below is exactly what i put into the terminal",
+    "gold_entities": [
+      {
+        "text": "terminal",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "Some of the online routers for OSM have an avoid areas feature .",
+    "gold_entities": [
+      {
+        "text": "OSM",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "GraphHopper allows you to make the routing influenced by traffic information .",
+    "gold_entities": [
+      {
+        "text": "GraphHopper",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "First , we need a persons table ( all code examples use MySQL syntax ) :",
+    "gold_entities": [
+      {
+        "text": "MySQL",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "There is no separate entity \" Boot Receiver \" in Android .",
+    "gold_entities": [
+      {
+        "text": "Android",
+        "label": "Operating_System"
+      }
+    ]
+  },
+  {
+    "text": "I am practicing for Java fresher interview coding examples .",
+    "gold_entities": [
+      {
+        "text": "Java",
+        "label": "Language"
+      }
+    ]
+  },
+  {
+    "text": "But I am getting following error in Eclipse Neon :",
+    "gold_entities": [
+      {
+        "text": "Eclipse",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "You can check this by stepping through the code in your debugger .",
+    "gold_entities": [
+      {
+        "text": "debugger",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "My plan is to store all of the products ' information on my server and call them from my web app .",
+    "gold_entities": [
+      {
+        "text": "server",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "Is it smart move to store img files to my server/link them on mysql DB then call it from the web or will it be fast enough to just call the img on my web app using the original img src url ( from the original website )",
+    "gold_entities": [
+      {
+        "text": "mysql",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "Whenever I create a custom validator , I try to create a server and client side validation methods to validate .",
+    "gold_entities": [
+      {
+        "text": "server",
+        "label": "Application"
+      },
+      {
+        "text": "client",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "creating a client side method will avoid unnecessary postback .",
+    "gold_entities": [
+      {
+        "text": "client",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "As a safety measure , server side method should be present .",
+    "gold_entities": [
+      {
+        "text": "server",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "It is not always possible to build a client side validation method .",
+    "gold_entities": [
+      {
+        "text": "client",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "you can use Update Panel ajax to this action without postback .",
+    "gold_entities": [
+      {
+        "text": "ajax",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "I am trying to install homebrew according to the guidelines described in here .",
+    "gold_entities": [
+      {
+        "text": "homebrew",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "I have curl and rvm , and want to install rails 1.9.3 on my lion 1.7.4 with Xcode 4.3.2 and with developer command line tools installed .",
+    "gold_entities": [
+      {
+        "text": "curl",
+        "label": "Library"
+      },
+      {
+        "text": "rvm",
+        "label": "Library"
+      },
+      {
+        "text": "rails",
+        "label": "Library"
+      },
+      {
+        "text": "lion",
+        "label": "Operating_System"
+      },
+      {
+        "text": "Xcode",
+        "label": "Application"
+      },
+      {
+        "text": "developer command line tools",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "It seems I will need libksba , which requires me to use to command brew install libksba .",
+    "gold_entities": [
+      {
+        "text": "libksba",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "So this means basically that brew was not installed right .",
+    "gold_entities": [
+      {
+        "text": "brew",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "I used to have MacPorts in , which I completely erased so there should be no conflicts there .",
+    "gold_entities": [
+      {
+        "text": "MacPorts",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "Any command of \" brew \" gives me this error :",
+    "gold_entities": [
+      {
+        "text": "brew",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "To resolve it I ended up having to restore my default system ruby .",
+    "gold_entities": [
+      {
+        "text": "ruby",
+        "label": "Language"
+      }
+    ]
+  },
+  {
+    "text": "I am on SnowLeopard - OSX 10.6.8 , so your resources may vary , but what I did was :",
+    "gold_entities": [
+      {
+        "text": "SnowLeopard - OSX",
+        "label": "Operating_System"
+      }
+    ]
+  },
+  {
+    "text": "uninstall xcode : sudo /Developer/Library/uninstall -devtools --mode = all",
+    "gold_entities": [
+      {
+        "text": "xcode",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "You also need the ruby executables in /usr/bin to point to the system Ruby : /usr/bin/{erb,gem,irb,rdoc,ri,ruby,testrb}",
+    "gold_entities": [
+      {
+        "text": "ruby",
+        "label": "Language"
+      },
+      {
+        "text": "Ruby",
+        "label": "Language"
+      }
+    ]
+  },
+  {
+    "text": "the brew executable currently uses /usr/bin/ruby so that needs to be there in the least",
+    "gold_entities": [
+      {
+        "text": "brew",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "I hear future versions of brew will point directly at the system ruby on the /System/Library/Frameworks/Ruby.framework path , so symlinking ruby to a custom install is a bad idea",
+    "gold_entities": [
+      {
+        "text": "brew",
+        "label": "Application"
+      },
+      {
+        "text": "ruby",
+        "label": "Language"
+      },
+      {
+        "text": "ruby",
+        "label": "Language"
+      }
+    ]
+  },
+  {
+    "text": "At this point brew commands worked again and ostruct ( part of ruby standard lib ) was again found .",
+    "gold_entities": [
+      {
+        "text": "brew",
+        "label": "Application"
+      },
+      {
+        "text": "ruby",
+        "label": "Language"
+      }
+    ]
+  },
+  {
+    "text": "I went ahead and added xcode back in and worked through some minor ' brew doctor ' errors .",
+    "gold_entities": [
+      {
+        "text": "xcode",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "I have now replaced all my old macports packages with homebrew packages and its such an improvement !",
+    "gold_entities": [
+      {
+        "text": "macports",
+        "label": "Application"
+      },
+      {
+        "text": "homebrew",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "I got some strange behaviour using grails 2.3.x and async .",
+    "gold_entities": [
+      {
+        "text": "grails",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "Is Thread.sleep() not compatible with GPars for some reason ?",
+    "gold_entities": [
+      {
+        "text": "GPars",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "Whenever I go into the tab TroubleShooting->Logs and Trace->Server I get the general properties section in which there 's only a link of Change Log Details Level .",
+    "gold_entities": [
+      {
+        "text": "Trace->Server",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "But beyond this option I 'm not able to see the log files inside WAS .",
+    "gold_entities": [
+      {
+        "text": "WAS",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "We have WAS on Z/OS and I 'm able to view logs on the mainframe .",
+    "gold_entities": [
+      {
+        "text": "Z/OS",
+        "label": "Operating_System"
+      },
+      {
+        "text": "mainframe",
+        "label": "Device"
+      }
+    ]
+  },
+  {
+    "text": "Is there any file or script that we need to run to enable JVM logs ?",
+    "gold_entities": [
+      {
+        "text": "JVM",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "The fact that you do n't see this link either suggests this is something z/OS specific , or you do n't have privileges to perform runtime operations .",
+    "gold_entities": [
+      {
+        "text": "z/OS",
+        "label": "Operating_System"
+      }
+    ]
+  },
+  {
+    "text": "If you are making changes at configuration tab , you have to recycle the server for trace string to become active .",
+    "gold_entities": [
+      {
+        "text": "server",
+        "label": "Device"
+      }
+    ]
+  },
+  {
+    "text": "You may try enabling trace using wsadmin as in http://pic.dhe.ibm.com/infocenter/wasinfo/v6r1/index.jsp?topic=%2Fcom.ibm.websphere.express.doc%2Finfo%2Fexp%2Fae%2Ftxml_profiletrace.html",
+    "gold_entities": [
+      {
+        "text": "wsadmin",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "My attempt is to use OmniFaces #{now} in combination with a:placeholder for this :",
+    "gold_entities": [
+      {
+        "text": "OmniFaces",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "The first part I believe is working , however I have a lovely WPF error regarding the owner of the thread .",
+    "gold_entities": [
+      {
+        "text": "WPF",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "The context is an Entity Framework 5 ObservableCollection with child navigation filtered properties-I do n't think the code quite says it :) .",
+    "gold_entities": [
+      {
+        "text": "Entity Framework",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "Today 's job - if entity framework can be used this way !",
+    "gold_entities": [
+      {
+        "text": "entity framework",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "I 've created a single-page site with Bootstrap and uploaded it as a template to Wordpress .",
+    "gold_entities": [
+      {
+        "text": "Bootstrap",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "Now I would like to edit some parts of the site ( mostly some text ) in the Wordpress CMS instead of rewriting the HTML file .",
+    "gold_entities": [
+      {
+        "text": "Wordpress CMS",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "I 'm attempting to build a nested relationship using Django Rest Framework 3.0 .",
+    "gold_entities": [
+      {
+        "text": "Django Rest Framework",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "Because your item field on the model does not have empty = True ( or null = True ) set , Django REST Framework automatically generates it as a PrimaryKeyRelatedField with required = True .",
+    "gold_entities": [
+      {
+        "text": "Django REST Framework",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "This is why you are getting the This field is required is required error , because Django REST Framework cannot automatically detect that it is coming from a parent serializer which already has that field .",
+    "gold_entities": [
+      {
+        "text": "Django REST Framework",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "I 'm using preg_replace with php , but I 'm really shitty with regex .",
+    "gold_entities": [
+      {
+        "text": "php",
+        "label": "Language"
+      }
+    ]
+  },
+  {
+    "text": "In HTML ( I 'm assuming that 's the context ) there is no such thing as \" lines \" in regards to source code , since it 's not really possible reliable to determinate how a text wraps ( unless you do all the wrapping yourself with <br> or <pre> ) .",
+    "gold_entities": [
+      {
+        "text": "HTML",
+        "label": "Language"
+      }
+    ]
+  },
+  {
+    "text": "However there is the CSS pseudo-element :first-line that will let you format the first line of an element ( for example a paragraph ) :",
+    "gold_entities": [
+      {
+        "text": "CSS",
+        "label": "Language"
+      }
+    ]
+  },
+  {
+    "text": "How do I execute bulk operations with the new Mongocxx driver ?",
+    "gold_entities": [
+      {
+        "text": "Mongocxx driver",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "It 's terrible that they do n't provide similar functions like the mongo shell .",
+    "gold_entities": [
+      {
+        "text": "mongo shell",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "Create a bulk_write instance , then populate it with write operations and finally submit it to Mongo collection using this method :",
+    "gold_entities": [
+      {
+        "text": "Mongo",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "I 'm trying to install Google Maps v2 libraries into my local Maven repository using maven-android-sdk-deployer according to the manual on that page .",
+    "gold_entities": [
+      {
+        "text": "Google Maps",
+        "label": "Library"
+      },
+      {
+        "text": "maven-android-sdk-deployer",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "There is actually no appcompat directory in C:\\Program Files \\adt-bundle-windows-x86\\adt-bundle-windows-x86\\sdk\\extras\\android\\support\\v7 .",
+    "gold_entities": [
+      {
+        "text": "appcompat",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "I suppose that I need to install some packag using the Android SDK Manager .",
+    "gold_entities": [
+      {
+        "text": "Android SDK Manager",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "In order for that command to work , it is necessary to install all \" Extras \" in the Android SDK manager .",
+    "gold_entities": [
+      {
+        "text": "Android SDK manager",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "Yet : In newer androids , you can not execute this line on the UI thread :",
+    "gold_entities": [
+      {
+        "text": "androids",
+        "label": "Operating_System"
+      }
+    ]
+  },
+  {
+    "text": "I 'm a total newbie when it comes to using Terminal , so I do n't really understand what 's happening here when I try to upgrade my ruby version ( 1.8.7 ) with rvm on a Mac OS X 10.7.3 .",
+    "gold_entities": [
+      {
+        "text": "Terminal",
+        "label": "Application"
+      },
+      {
+        "text": "ruby",
+        "label": "Language"
+      },
+      {
+        "text": "rvm",
+        "label": "Application"
+      },
+      {
+        "text": "Mac OS X",
+        "label": "Operating_System"
+      }
+    ]
+  },
+  {
+    "text": "The current rvm command outputs the name of the currently active installation of Ruby ; in this case , it 's using your system 's pre-installed Ruby ( 1.8.7 ) .",
+    "gold_entities": [
+      {
+        "text": "Ruby",
+        "label": "Language"
+      },
+      {
+        "text": "Ruby",
+        "label": "Language"
+      }
+    ]
+  },
+  {
+    "text": "I 'm making a program to generate code for me , and I 'm fashioning the UI after Game Maker due to how easy the interface is .",
+    "gold_entities": [
+      {
+        "text": "Game Maker",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "In a C# Windows Forms application for Win7 we host an ActiveX control .",
+    "gold_entities": [
+      {
+        "text": "C#",
+        "label": "Language"
+      },
+      {
+        "text": "Win7",
+        "label": "Operating_System"
+      }
+    ]
+  },
+  {
+    "text": "Need : prevent ActiveX to receive mouse events",
+    "gold_entities": [
+      {
+        "text": "ActiveX",
+        "label": "Library"
+      },
+      {
+        "text": "mouse",
+        "label": "Device"
+      }
+    ]
+  },
+  {
+    "text": "Actually , the ActiveX has too much functionality .",
+    "gold_entities": [
+      {
+        "text": "ActiveX",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "It would be nice if we just prevented it from receiving mouse events .",
+    "gold_entities": [
+      {
+        "text": "mouse",
+        "label": "Device"
+      }
+    ]
+  },
+  {
+    "text": "The ideal would be to just treat events as if the ActiveX was not there , that is the mouse clicks go right through to the underlying ( or containing ) Control .",
+    "gold_entities": [
+      {
+        "text": "ActiveX",
+        "label": "Library"
+      },
+      {
+        "text": "mouse",
+        "label": "Device"
+      }
+    ]
+  },
+  {
+    "text": "But if we just prevent the ActiveX from getting events that would be okay with us .",
+    "gold_entities": [
+      {
+        "text": "ActiveX",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "Some answers to previous questions mention to protected override void WndProc ( ref Message m ) , e.g . c# - Pass-through mouse events to parent control - Stack Overflow",
+    "gold_entities": [
+      {
+        "text": "c#",
+        "label": "Language"
+      },
+      {
+        "text": "mouse",
+        "label": "Device"
+      }
+    ]
+  },
+  {
+    "text": "winforms - C# Application-Wide Left Mouse Click Event - Stack Overflow",
+    "gold_entities": [
+      {
+        "text": "C#",
+        "label": "Language"
+      },
+      {
+        "text": "Mouse",
+        "label": "Device"
+      }
+    ]
+  },
+  {
+    "text": "winforms - Handling a click event anywhere inside a panel in C# - Stack Overflow",
+    "gold_entities": [
+      {
+        "text": "C#",
+        "label": "Language"
+      }
+    ]
+  },
+  {
+    "text": "winforms - C# Application-Wide Left Mouse Click Event - Stack Overflow",
+    "gold_entities": [
+      {
+        "text": "C#",
+        "label": "Language"
+      },
+      {
+        "text": "Mouse",
+        "label": "Device"
+      }
+    ]
+  },
+  {
+    "text": "Capturing Mouse Events from every component on C# WInForm - Stack Overflow",
+    "gold_entities": [
+      {
+        "text": "Mouse",
+        "label": "Device"
+      },
+      {
+        "text": "C#",
+        "label": "Language"
+      },
+      {
+        "text": "WInForm",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "Experiment : ActiveX still gets events",
+    "gold_entities": [
+      {
+        "text": "ActiveX",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "In some cases I can prevent events to reach native C# controls , but the ActiveX still got its share .",
+    "gold_entities": [
+      {
+        "text": "C#",
+        "label": "Language"
+      },
+      {
+        "text": "ActiveX",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "Filtering too much , prevented controls and ActiveX to paint , or even application to draw properly or caused crash on exit .",
+    "gold_entities": [
+      {
+        "text": "ActiveX",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "Is there another way from C# /.NET to host an ActiveX Control while preventing it from getting mouse events ?",
+    "gold_entities": [
+      {
+        "text": "C#",
+        "label": "Language"
+      },
+      {
+        "text": "/.NET",
+        "label": "Library"
+      },
+      {
+        "text": "mouse",
+        "label": "Device"
+      }
+    ]
+  },
+  {
+    "text": "Try to do a EnableWindow(hand,FALSE) on the uppermost hwnd of the ActiveX Control after has been created .",
+    "gold_entities": [
+      {
+        "text": "ActiveX Control",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "See Using Window Handle to disable Mouse clicks using c# how to do this in c# .",
+    "gold_entities": [
+      {
+        "text": "Mouse",
+        "label": "Device"
+      },
+      {
+        "text": "c#",
+        "label": "Language"
+      },
+      {
+        "text": "c#",
+        "label": "Language"
+      }
+    ]
+  },
+  {
+    "text": "I 'm new to google maps api , i have some POLYGONS and POLYINES .",
+    "gold_entities": [
+      {
+        "text": "google maps api",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "i 'm trying to show both ( polygon and polyline ) in google maps api .",
+    "gold_entities": [
+      {
+        "text": "google maps api",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "I am using Ghost Blogging Platform , and when I insert a image it automatically wraps a image in a p tag .",
+    "gold_entities": [
+      {
+        "text": "Ghost Blogging Platform",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "I want the img to resize as I resize the browser , I was hoping to do it without media queries but if necessary I will do so .",
+    "gold_entities": [
+      {
+        "text": "browser",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "Here is a FIDDLE of some basic html to reference .",
+    "gold_entities": [
+      {
+        "text": "FIDDLE",
+        "label": "Application"
+      },
+      {
+        "text": "html",
+        "label": "Language"
+      }
+    ]
+  },
+  {
+    "text": "The second thing I would do - is ask a more targeted question about removing the automatic p tag from the image in a ghost forum ( assuming they exist by now ) .",
+    "gold_entities": [
+      {
+        "text": "ghost",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "I bet there is something like this for ghost , or there will be really really soon - because it 's a huge pain - and almost no one actually puts images inline anymore .",
+    "gold_entities": [
+      {
+        "text": "ghost",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "I hope to play with Ghost soon and I bet this will be the first problem I run into as well .",
+    "gold_entities": [
+      {
+        "text": "Ghost",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "I have a route defined in node/express that has a res.render",
+    "gold_entities": [
+      {
+        "text": "node/express",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "On rendering this index page , I want to capture this req.user as a $scope object in the angular controller on the front end .",
+    "gold_entities": [
+      {
+        "text": "angular",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "To accomplish this , you first need to add a line in JADE to create a global javascript object that will hold the user value , i.e .",
+    "gold_entities": [
+      {
+        "text": "JADE",
+        "label": "Library"
+      },
+      {
+        "text": "javascript",
+        "label": "Language"
+      }
+    ]
+  },
+  {
+    "text": "From reading the documentation , you can dynamically theme Drupal blocks and nodes by adding template files : \" page-node-1.tpl \" or \" block-modulename-2.tpl \" .",
+    "gold_entities": [
+      {
+        "text": "Drupal",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "I 'm having an issue with Gulp I just simply want to process sass files , optimize images and watch changes on said sass files .",
+    "gold_entities": [
+      {
+        "text": "Gulp",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "I have website in asp.net and have its mobile version as well .",
+    "gold_entities": [
+      {
+        "text": "asp.net",
+        "label": "Library"
+      },
+      {
+        "text": "mobile",
+        "label": "Device"
+      }
+    ]
+  },
+  {
+    "text": "I want that if user types this in mobile :",
+    "gold_entities": [
+      {
+        "text": "mobile",
+        "label": "Device"
+      }
+    ]
+  },
+  {
+    "text": "I 'm trying to get the hang of using ajax loads ( mostly via jquery ) to make my site more efficient .",
+    "gold_entities": [
+      {
+        "text": "jquery",
+        "label": "Library"
+      }
+    ]
+  },
+  {
+    "text": "I have a project in React where I 'm trying to structure my database using Firebase .",
+    "gold_entities": [
+      {
+        "text": "React",
+        "label": "Library"
+      },
+      {
+        "text": "Firebase",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "I followed the Firebase documentation to a tee and I ca n't find a solution .",
+    "gold_entities": [
+      {
+        "text": "Firebase",
+        "label": "Application"
+      }
+    ]
+  },
+  {
+    "text": "How can i use \" Plain C \" to program Arduino without using the \" Processing programming language \" ?",
+    "gold_entities": [
+      {
+        "text": "C",
+        "label": "Language"
+      },
+      {
+        "text": "Arduino",
+        "label": "Device"
+      },
+      {
+        "text": "Processing",
+        "label": "Language"
+      }
+    ]
+  }
+]

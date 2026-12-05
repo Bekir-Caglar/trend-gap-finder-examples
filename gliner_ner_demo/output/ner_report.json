@@ -1,0 +1,629 @@
+{
+  "config": {
+    "model_repo": "onnx-community/gliner_small-v2.1",
+    "onnx_file": "onnx/model_int8.onnx",
+    "device": "cpu (onnxruntime)",
+    "threshold": 0.4,
+    "entity_labels": [
+      "programming language",
+      "framework",
+      "library",
+      "database",
+      "software tool",
+      "operating system",
+      "protocol"
+    ]
+  },
+  "benchmark_summary": {
+    "sentences_processed": 100,
+    "model_load_sec": 1.2,
+    "total_inference_sec": 2.58,
+    "avg_latency_ms": 25.85,
+    "total_extracted_mentions": 83,
+    "canonical_matched_mentions": 30,
+    "oov_candidate_mentions": 53,
+    "evaluated_gold_entities": 126,
+    "matched_gold_entities": 67,
+    "zero_shot_recall": 0.5317
+  },
+  "top_canonical_technologies": [
+    [
+      "ruby",
+      6
+    ],
+    [
+      "csharp",
+      5
+    ],
+    [
+      "windows",
+      4
+    ],
+    [
+      "macos",
+      3
+    ],
+    [
+      "java",
+      3
+    ],
+    [
+      "android",
+      2
+    ],
+    [
+      "mysql",
+      1
+    ],
+    [
+      "ios",
+      1
+    ],
+    [
+      "css",
+      1
+    ],
+    [
+      "php",
+      1
+    ],
+    [
+      "mongodb",
+      1
+    ],
+    [
+      "jquery",
+      1
+    ],
+    [
+      "react",
+      1
+    ]
+  ],
+  "top_oov_candidates_for_llm": [
+    {
+      "term": "activex",
+      "count": 5,
+      "sample_contexts": [
+        "Need : prevent ActiveX to receive mouse events",
+        "Actually , the ActiveX has too much functionality ."
+      ]
+    },
+    {
+      "term": "django rest framework",
+      "count": 3,
+      "sample_contexts": [
+        "I 'm attempting to build a nested relationship using Django Rest Framework 3.0 .",
+        "Because your item field on the model does not have empty = True ( or null = True ) set , Django REST Framework automatically generates it as a PrimaryKeyRelatedField with required = True ."
+      ]
+    },
+    {
+      "term": "rvm",
+      "count": 2,
+      "sample_contexts": [
+        "I have curl and rvm , and want to install rails 1.9.3 on my lion 1.7.4 with Xcode 4.3.2 and with developer command line tools installed .",
+        "I 'm a total newbie when it comes to using Terminal , so I do n't really understand what 's happening here when I try to upgrade my ruby version ( 1.8.7 ) with rvm on a Mac OS X 10.7.3 ."
+      ]
+    },
+    {
+      "term": "brew",
+      "count": 2,
+      "sample_contexts": [
+        "So this means basically that brew was not installed right .",
+        "Any command of \" brew \" gives me this error :"
+      ]
+    },
+    {
+      "term": "grepcode",
+      "count": 1,
+      "sample_contexts": [
+        "In code ( grepcode ) it set View checked or not by itself only if View is implementing Checkable ."
+      ]
+    },
+    {
+      "term": "view",
+      "count": 1,
+      "sample_contexts": [
+        "In code ( grepcode ) it set View checked or not by itself only if View is implementing Checkable ."
+      ]
+    },
+    {
+      "term": "graphhopper",
+      "count": 1,
+      "sample_contexts": [
+        "GraphHopper allows you to make the routing influenced by traffic information ."
+      ]
+    },
+    {
+      "term": "mysql db",
+      "count": 1,
+      "sample_contexts": [
+        "Is it smart move to store img files to my server/link them on mysql DB then call it from the web or will it be fast enough to just call the img on my web app using the original img src url ( from the original website )"
+      ]
+    },
+    {
+      "term": "update panel",
+      "count": 1,
+      "sample_contexts": [
+        "you can use Update Panel ajax to this action without postback ."
+      ]
+    },
+    {
+      "term": "homebrew",
+      "count": 1,
+      "sample_contexts": [
+        "I am trying to install homebrew according to the guidelines described in here ."
+      ]
+    },
+    {
+      "term": "curl",
+      "count": 1,
+      "sample_contexts": [
+        "I have curl and rvm , and want to install rails 1.9.3 on my lion 1.7.4 with Xcode 4.3.2 and with developer command line tools installed ."
+      ]
+    },
+    {
+      "term": "xcode 4.3.2",
+      "count": 1,
+      "sample_contexts": [
+        "I have curl and rvm , and want to install rails 1.9.3 on my lion 1.7.4 with Xcode 4.3.2 and with developer command line tools installed ."
+      ]
+    },
+    {
+      "term": "libksba",
+      "count": 1,
+      "sample_contexts": [
+        "It seems I will need libksba , which requires me to use to command brew install libksba ."
+      ]
+    },
+    {
+      "term": "macports",
+      "count": 1,
+      "sample_contexts": [
+        "I used to have MacPorts in , which I completely erased so there should be no conflicts there ."
+      ]
+    },
+    {
+      "term": "devtools",
+      "count": 1,
+      "sample_contexts": [
+        "uninstall xcode : sudo /Developer/Library/uninstall -devtools --mode = all"
+      ]
+    }
+  ],
+  "tr_en_alias_showcase": [
+    {
+      "id": "tr_01",
+      "lang": "tr",
+      "text": "MCP (Model Context Protocol) ile FastAPI sunucusunu Python uzerinde baglarken stdio hatasi aldim.",
+      "latency_ms": 36.8,
+      "extracted": [
+        {
+          "raw_text": "MCP",
+          "predicted_label": "framework",
+          "score": 0.4699,
+          "canonical_slug": "model-context-protocol",
+          "is_oov": false
+        },
+        {
+          "raw_text": "Model Context Protocol",
+          "predicted_label": "protocol",
+          "score": 0.4729,
+          "canonical_slug": "model-context-protocol",
+          "is_oov": false
+        },
+        {
+          "raw_text": "FastAPI",
+          "predicted_label": "library",
+          "score": 0.6622,
+          "canonical_slug": "fastapi",
+          "is_oov": false
+        },
+        {
+          "raw_text": "Python",
+          "predicted_label": "programming language",
+          "score": 0.5196,
+          "canonical_slug": "python",
+          "is_oov": false
+        }
+      ]
+    },
+    {
+      "id": "tr_02",
+      "lang": "tr",
+      "text": "Anthropic MCP sunucusunu Docker ve K8s uzerinde deploy ederken Postgres baglantisi kopuyor.",
+      "latency_ms": 36.03,
+      "extracted": [
+        {
+          "raw_text": "Docker",
+          "predicted_label": "database",
+          "score": 0.548,
+          "canonical_slug": "docker",
+          "is_oov": false
+        },
+        {
+          "raw_text": "Postgres",
+          "predicted_label": "database",
+          "score": 0.7224,
+          "canonical_slug": "postgresql",
+          "is_oov": false
+        }
+      ]
+    },
+    {
+      "id": "tr_03",
+      "lang": "tr",
+      "text": "NextJS 15 projesinde Redis yerine Valkey ve psql kullanan var mi? vLLM ile test ediyoruz.",
+      "latency_ms": 22.39,
+      "extracted": [
+        {
+          "raw_text": "NextJS",
+          "predicted_label": "database",
+          "score": 0.5161,
+          "canonical_slug": "nextjs",
+          "is_oov": false
+        },
+        {
+          "raw_text": "Redis",
+          "predicted_label": "library",
+          "score": 0.4581,
+          "canonical_slug": "redis",
+          "is_oov": false
+        },
+        {
+          "raw_text": "psql",
+          "predicted_label": "database",
+          "score": 0.458,
+          "canonical_slug": "postgresql",
+          "is_oov": false
+        }
+      ]
+    },
+    {
+      "id": "en_01",
+      "lang": "en",
+      "text": "Migrated our backend from Django and PostgreSQL to FastAPI with pgvector and FastMCP.",
+      "latency_ms": 21.29,
+      "extracted": [
+        {
+          "raw_text": "Django",
+          "predicted_label": "library",
+          "score": 0.4736,
+          "canonical_slug": "django",
+          "is_oov": false
+        },
+        {
+          "raw_text": "PostgreSQL",
+          "predicted_label": "database",
+          "score": 0.8908,
+          "canonical_slug": "postgresql",
+          "is_oov": false
+        },
+        {
+          "raw_text": "FastAPI",
+          "predicted_label": "library",
+          "score": 0.6483,
+          "canonical_slug": "fastapi",
+          "is_oov": false
+        },
+        {
+          "raw_text": "pgvector",
+          "predicted_label": "library",
+          "score": 0.5406,
+          "canonical_slug": "postgresql",
+          "is_oov": false
+        },
+        {
+          "raw_text": "FastMCP",
+          "predicted_label": "library",
+          "score": 0.5788,
+          "canonical_slug": "model-context-protocol",
+          "is_oov": false
+        }
+      ]
+    },
+    {
+      "id": "en_02",
+      "lang": "en",
+      "text": "Running DuckDB and Polars inside a Rust CLI tool — zero Python overhead on Linux.",
+      "latency_ms": 20.7,
+      "extracted": [
+        {
+          "raw_text": "DuckDB",
+          "predicted_label": "database",
+          "score": 0.4109,
+          "canonical_slug": null,
+          "is_oov": true
+        },
+        {
+          "raw_text": "Polars",
+          "predicted_label": "library",
+          "score": 0.425,
+          "canonical_slug": null,
+          "is_oov": true
+        },
+        {
+          "raw_text": "Rust",
+          "predicted_label": "programming language",
+          "score": 0.782,
+          "canonical_slug": "rust",
+          "is_oov": false
+        },
+        {
+          "raw_text": "Python",
+          "predicted_label": "programming language",
+          "score": 0.4749,
+          "canonical_slug": "python",
+          "is_oov": false
+        },
+        {
+          "raw_text": "Linux",
+          "predicted_label": "operating system",
+          "score": 0.9393,
+          "canonical_slug": "linux",
+          "is_oov": false
+        }
+      ]
+    }
+  ],
+  "sample_sentence_predictions": [
+    {
+      "doc_id": "so_001",
+      "text": "In code ( grepcode ) it set View checked or not by itself only if View is implementing Checkable .",
+      "gold_entities": [
+        {
+          "text": "grepcode",
+          "label": "Application"
+        }
+      ],
+      "extracted": [
+        {
+          "raw_text": "grepcode",
+          "predicted_label": "library",
+          "score": 0.4613,
+          "canonical_slug": null,
+          "is_oov": true
+        },
+        {
+          "raw_text": "View",
+          "predicted_label": "library",
+          "score": 0.4706,
+          "canonical_slug": null,
+          "is_oov": true
+        }
+      ],
+      "latency_ms": 229.74
+    },
+    {
+      "doc_id": "so_002",
+      "text": "I am running this on a mac and it compiles in the terminal but after i type in java Lab9 it does n't do anything .",
+      "gold_entities": [
+        {
+          "text": "mac",
+          "label": "Device"
+        },
+        {
+          "text": "terminal",
+          "label": "Application"
+        }
+      ],
+      "extracted": [
+        {
+          "raw_text": "mac",
+          "predicted_label": "operating system",
+          "score": 0.5997,
+          "canonical_slug": "macos",
+          "is_oov": false
+        },
+        {
+          "raw_text": "java",
+          "predicted_label": "programming language",
+          "score": 0.6821,
+          "canonical_slug": "java",
+          "is_oov": false
+        }
+      ],
+      "latency_ms": 24.28
+    },
+    {
+      "doc_id": "so_003",
+      "text": "Below is exactly what i put into the terminal",
+      "gold_entities": [
+        {
+          "text": "terminal",
+          "label": "Application"
+        }
+      ],
+      "extracted": [],
+      "latency_ms": 13.46
+    },
+    {
+      "doc_id": "so_004",
+      "text": "Some of the online routers for OSM have an avoid areas feature .",
+      "gold_entities": [
+        {
+          "text": "OSM",
+          "label": "Application"
+        }
+      ],
+      "extracted": [],
+      "latency_ms": 17.37
+    },
+    {
+      "doc_id": "so_005",
+      "text": "GraphHopper allows you to make the routing influenced by traffic information .",
+      "gold_entities": [
+        {
+          "text": "GraphHopper",
+          "label": "Library"
+        }
+      ],
+      "extracted": [
+        {
+          "raw_text": "GraphHopper",
+          "predicted_label": "software tool",
+          "score": 0.6588,
+          "canonical_slug": null,
+          "is_oov": true
+        }
+      ],
+      "latency_ms": 16.35
+    },
+    {
+      "doc_id": "so_006",
+      "text": "First , we need a persons table ( all code examples use MySQL syntax ) :",
+      "gold_entities": [
+        {
+          "text": "MySQL",
+          "label": "Application"
+        }
+      ],
+      "extracted": [
+        {
+          "raw_text": "MySQL",
+          "predicted_label": "database",
+          "score": 0.7774,
+          "canonical_slug": "mysql",
+          "is_oov": false
+        }
+      ],
+      "latency_ms": 15.34
+    },
+    {
+      "doc_id": "so_007",
+      "text": "There is no separate entity \" Boot Receiver \" in Android .",
+      "gold_entities": [
+        {
+          "text": "Android",
+          "label": "Operating_System"
+        }
+      ],
+      "extracted": [
+        {
+          "raw_text": "Android",
+          "predicted_label": "operating system",
+          "score": 0.8995,
+          "canonical_slug": "android",
+          "is_oov": false
+        }
+      ],
+      "latency_ms": 15.26
+    },
+    {
+      "doc_id": "so_008",
+      "text": "I am practicing for Java fresher interview coding examples .",
+      "gold_entities": [
+        {
+          "text": "Java",
+          "label": "Language"
+        }
+      ],
+      "extracted": [
+        {
+          "raw_text": "Java",
+          "predicted_label": "programming language",
+          "score": 0.9237,
+          "canonical_slug": "java",
+          "is_oov": false
+        }
+      ],
+      "latency_ms": 13.82
+    },
+    {
+      "doc_id": "so_009",
+      "text": "But I am getting following error in Eclipse Neon :",
+      "gold_entities": [
+        {
+          "text": "Eclipse",
+          "label": "Application"
+        }
+      ],
+      "extracted": [],
+      "latency_ms": 11.36
+    },
+    {
+      "doc_id": "so_010",
+      "text": "You can check this by stepping through the code in your debugger .",
+      "gold_entities": [
+        {
+          "text": "debugger",
+          "label": "Application"
+        }
+      ],
+      "extracted": [],
+      "latency_ms": 15.54
+    },
+    {
+      "doc_id": "so_011",
+      "text": "My plan is to store all of the products ' information on my server and call them from my web app .",
+      "gold_entities": [
+        {
+          "text": "server",
+          "label": "Application"
+        }
+      ],
+      "extracted": [],
+      "latency_ms": 16.48
+    },
+    {
+      "doc_id": "so_012",
+      "text": "Is it smart move to store img files to my server/link them on mysql DB then call it from the web or will it be fast enough to just call the img on my web app using the original img src url ( from the original website )",
+      "gold_entities": [
+        {
+          "text": "mysql",
+          "label": "Application"
+        }
+      ],
+      "extracted": [
+        {
+          "raw_text": "mysql DB",
+          "predicted_label": "database",
+          "score": 0.648,
+          "canonical_slug": null,
+          "is_oov": true
+        }
+      ],
+      "latency_ms": 37.64
+    },
+    {
+      "doc_id": "so_013",
+      "text": "Whenever I create a custom validator , I try to create a server and client side validation methods to validate .",
+      "gold_entities": [
+        {
+          "text": "server",
+          "label": "Application"
+        },
+        {
+          "text": "client",
+          "label": "Application"
+        }
+      ],
+      "extracted": [],
+      "latency_ms": 23.27
+    },
+    {
+      "doc_id": "so_014",
+      "text": "creating a client side method will avoid unnecessary postback .",
+      "gold_entities": [
+        {
+          "text": "client",
+          "label": "Application"
+        }
+      ],
+      "extracted": [],
+      "latency_ms": 22.3
+    },
+    {
+      "doc_id": "so_015",
+      "text": "As a safety measure , server side method should be present .",
+      "gold_entities": [
+        {
+          "text": "server",
+          "label": "Application"
+        }
+      ],
+      "extracted": [],
+      "latency_ms": 14.91
+    }
+  ]
+}

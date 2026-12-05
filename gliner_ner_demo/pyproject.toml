@@ -1,0 +1,11 @@
+[project]
+name = "gliner-ner-demo"
+version = "0.1.0"
+description = "Mini Zero-Shot Tech NER demo (GLiNER ONNX INT8 + Alias Knowledge Base) on StackOverflowNER"
+requires-python = ">=3.12"
+dependencies = [
+    "gliner>=0.2.16",
+    "onnxruntime>=1.20.0",
+    "huggingface-hub>=0.26.0,<1.0.0",
+    "transformers>=4.46.0,<5.0.0",
+]
