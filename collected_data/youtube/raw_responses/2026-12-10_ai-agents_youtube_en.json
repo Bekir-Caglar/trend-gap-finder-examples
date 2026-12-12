@@ -1,0 +1,1629 @@
+{
+  "search_metadata": {
+    "id": "6b1b1740972558d407766312",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/FzwRGRCMcYs1my98Gob03NjEvKJnJP1EYsme7drpFoo/6b1b1740972558d407766312.json",
+    "markdown_endpoint": "https://serpapi.com/searches/FzwRGRCMcYs1my98Gob03NjEvKJnJP1EYsme7drpFoo/6b1b1740972558d407766312.md",
+    "created_at": "2026-12-10 21:18:56 UTC",
+    "processed_at": "2026-12-10 21:18:56 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=AI+Agents+tutorial&gl=us&hl=en",
+    "raw_html_file": "https://serpapi.com/searches/FzwRGRCMcYs1my98Gob03NjEvKJnJP1EYsme7drpFoo/6b1b1740972558d407766312.html",
+    "total_time_taken": 3.62
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "AI Agents tutorial",
+    "gl": "us",
+    "hl": "en"
+  },
+  "search_information": {
+    "total_results": 8868958,
+    "video_results_state": "Results for exact spelling"
+  },
+  "ads_results": [
+    {
+      "position_on_page": 1,
+      "title": "Airo builds your site with one AI conversation. No tech skills required.",
+      "link": "https://www.youtube.com/watch?v=vgU5sAvK-rw",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=vgU5sAvK-rw",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CZ95dQRcba7vXK9yrv8IP2PXI-QzrnuexiwGKp97euRawkB8QASAAYMnOy4fgo8wQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAdyzgP4DqAMEyAMKqgSjAk_QInRGpGZOggnTy4WCAz_a5d8wH4leefIeDc9qKd194EyJ4VjHl2WJfNVhXVgMgaWJp7aQA4nJ5bYTGgbcLcm0PD6OSgYTdG2uGBeYVCk0AY0jq4EaLDY63cSs-q2vgLd_owHpwuvRz1K7dV_Al6tAnYJxYH5ipi2JSorfc7vTw9yxhsMRnxmITaRKv_nXrc5gbIZrKxktdYqBTa4KSroWfwWiu4A4AKoCfhIfgLD2souKZqEwG3DCguyKP5FnQL3ZkGuqTxTiBDv5-QGyDnU5iZSxSadll9J5XMYkmS6LfjmcRXLtuHTV_wZn-Yd3cSt0chQX6rvLMaCuPjk9pMj15VYrvqaMuZ2F_UO9YwT_9GDcY3FCPpd3vVVVhq5fYib5zogFlMr1l1iSBQcIE3jPzcMqoAahAYAHt6ncK5AHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgH-dOxAqgHydqxAqgHqeCxAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLdmdVNXNBdkstcneoCAHSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRYiIn5_OHJmANgAZoJJ2h0dHBzOi8vd3d3LmdvZGFkZHkuY29tL2Fpcm8vYWktYnVpbGRlcrEJ3ooenND_0yTICRfICY8ByAnCAZgLAboLOggDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIFugMFdmljYmbQCxKiDC5iFAoSY29tLmdvcG90bHVjay5vdmVyahEKD2FwcC5vdmVyLmVkaXRvcngAiAEA0gwCEAGaDQESqg0CVVPIDQHSDZEBaHR0cHM6Ly93d3cuZ29kYWRkeS5jb20vYWlyby9haS1idWlsZGVyP2NkdGw9Y3R2X3l0diZjZHRsPWNfMjM2NzI0ODEwNDQuZ18xOTQ5MzQwMzE2NTYuYV84MjI4NjU0ODI3MTcuZF9jJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzY3MjQ4MTA0NLgT____________AbAUA8AVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRciGI6QS7z7MroXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMI-_v5_OHJmAMV3NVPAh3YOjLPEAEYASAAEgLqTfD_BwE&num=1&cid=CAASqgHkaDd9A-Hw90v5M2-RtVAj95UsJbYMgN-y5aSU21B_9DRb8quelyM39t7xL2c0DhmuCuma2p-VBj4uXL2jIaxPzfKiv-adlcnQYtGEUVHuHDU8rtLMMAJOK1SwykpVie_5IRYSZmso4_mKINE3a3RhA6eisrWKQvyvdsU-cB7_EBS4cXum2oToLbPZMjmNnA0ziXqY4Mv9i0W-RVyGyeEyt9WqaVatdYWrAw&ad_cpn=%5BCPN%5D&sig=AOD64_0c8n7Ei7prwc-RbskdKmuD82W8Kw&ctype=110&video_id=vgU5sAvK-rw&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "GoDaddy",
+        "thumbnail": "https://yt3.ggpht.com/proxy/ju1dWAzLvNOpU4KiZVwOSN53Ob0O_SyhV20o5EOzbwOOJ7xkSN9AABQKJ-2Tzd-vUrX7pxt_hMr0ZmpdN-J9tMV-0qc_a7L37GyiYTym3_fe_UwUMLD7bhWO91Swf6yzXV1ocUbu7ZQEiXklKzLi6QhJgG-hGQli3FeUpuLM-etSo3uW1fs3_jyhcmFVJdiX4i1kJWMVDhSYbaF5AumaRexqqnwWb_roCFXB5O-QLdkcjiZWk1FKuoPJJvriAjvzudfl=w68-h68-nd"
+      },
+      "description": "No experience needed. No coding skills or templates required. It's cake.",
+      "thumbnail": {
+        "static": "https://tpc.googlesyndication.com/simgad/17512346246839099947"
+      }
+    },
+    {
+      "position_on_page": 4,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CT2K7QRcba7vXK9yrv8IP2PXI-QzQyae6iwGQmufQ2xawkB8QAiAAYMnOy4fgo8wQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYKFjtYDqAMEyAMKqgSeAk_QInRGpGZOggnTy4WCAz_a5d8wH4leefIeDc9qKd194EyJ4VjHl2WJfNVhXVgMgaWJp7aQA4nJ5bYTGgbcLcm0PD6OSgYTdG2uGBeYVCk0AY0jq4EaLDY63cSs-q2vgLd_owHpwuvRz1K7dV_Al6tAnYJxYH5ipi2JSorfc7vTw9yxhsMRnxmITaRKv_nXrc5gbIZrKxktdYqBTa4KSroWfwWiu4A4AKoCfhIfgLD2souKZqEwG3DCguyKP5FnQL3ZkGuqTxTiBDv5-QGyDnU5iZSxSadll9J5XMYkmRu4fjmcRXK2kA2__wZnoMVfcit0olj56bvLMbqtkdre9DdL__8Hlu4OjTk1fseJR0EgTptIT9_7nx1bdZeoHKyIBajs_7RbkgUHCBN4lo_rKaAGboAH5vrxKZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgH-dOxAqgHydqxAqgHqeCxAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB77ZsQKoB7_ZsQKoB7ehsQKoB9WpsQKoB-fasQKoB961sQLSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRYiIn5_OHJmANgAZoJYGh0dHBzOi8vd3d3LmVsYXN0aWMuY28vcmVzb3VyY2VzL3NlYXJjaC9lYm9vay9haS13b3JrZmxvd3MtYWktYWdlbnRzLWZyb20tYXV0b21hdGlvbi10by1hdXRvbm9tebEJzmXpcLYBvUvICQDICYoCmAsBugs6CAMQBRgEIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6AwV2aWNiZtALEtIMAhABmg0BEqoNAlVTyA0B0g27Amh0dHBzOi8vd3d3LmVsYXN0aWMuY28vcmVzb3VyY2VzL3NlYXJjaC9lYm9vay9haS13b3JrZmxvd3MtYWktYWdlbnRzLWZyb20tYXV0b21hdGlvbi10by1hdXRvbm9teT91dG1fY2FtcGFpZ249Ry1EZW1hbmRfR2VuLUFNRVItTkEtU2VhcmNoLUVOLVJldGFyZ2V0aW5nLVNMR19NUUwtWCZ1dG1fY29udGVudD1RdWljay1RdWVzdGlvbi1WaWV3ZXJzJnV0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09Y3BjJmRldmljZT1jJnV0bV90ZXJtPSZ1dG1faWQ9NzAxVnYwMDAwMGg5WllzSUFNJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yNDUzODc3MzAzMrgT____________AYgUArAUA8AVgYCAQNAVAdgVAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRfblJnlBcD5DLoXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMI-_v5_OHJmAMV3NVPAh3YOjLPEAEYAiAAEgK9M_D_BwE&num=2&cid=CAASqgHkaDd9A-Hw90v5M2-RtVAj95UsJbYMgN-y5aSU21B_9DRb8quelyM39t7xL2c0DhmuCuma2p-VBj4uXL2jIaxPzfKiv-adlcnQYtGEUVHuHDU8rtLMMAJOK1SwykpVie_5IRYSZmso4_mKINE3a3RhA6eisrWKQvyvdsU-cB7_EBS4cXum2oToLbPZMjmNnA0ziXqY4Mv9i0W-RVyGyeEyt9WqaVatdYWrAw&sig=AOD64_35tTOaKqTgQb59WTZYEmhI2p_Xlg&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "#1 Cost-Effective ERP",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CZ-pyQRcba7vXK9yrv8IP2PXI-Qzvkq69iwHb2N7zsxawkB8QAyAAYMnOy4fgo8wQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAbDz1O4DqAMEyAMKqgShAk_QhsGYmH_lu4p4mn71ACPNxNk5LIxVe-QQZe9-dN5h922P6GvCnGqKaM9hR3wFjaGA7ZKMXorV8pcVEzftA6G2A2OJUgQnfVeiMT2vPj4JWIgjq6gNOxg93cattKev9KBkow72tvPVgE65eFnTofkOu8c-fHxvoD6WTJ32JOe-wcC1h8MXlgWJRKRLvmXmkgsWFN9lM0Igb52QFq8ACQN4JajU-9k2GPEPZAUO27H88ceXbv03EnfE0eucYZBhSZDLjVGpQ0zRNC3510-dHWN8iZLuUqB4mcyQP6s8mcoevDdZj3ihZzysbCBj1kwOykdsFPt8s_-D6yilKdgfNj1cGFLlLP5QcIoIdEOAaVnd-Hg7vTRgqzFDn1tNfzULHquIBbrJss5bkgUHCBN4upGhEKAGpAGAB7iMqxGQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB_nTsQKoB8nasQKoB6ngsQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAe-2bECqAe_2bECqAe3obECqAfVqbECqAfn2rECqAfetbEC0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWIiJ-fzhyZgDYAGaCS9odHRwczovL3d3dy5hY3VtYXRpY2EuY29tL2Nsb3VkLWVycC1kZW1vLXZpZGVvL7EJxPfvRC_1kgTICQCYCwG6CzoIAxAFGBYgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBroDBXZpY2Jm0AsSogw9YhoKGGNvbS5hY3VtYXRpY2EuaW9zLmNsaWVudGoaChhjb20uYWN1bWF0aWNhLmFuZHJvaWRhcHB4AIgBANIMAhABmg0BEqoNAlVTyA0B0g2nA2h0dHBzOi8vd3d3LmFjdW1hdGljYS5jb20vY2xvdWQtZXJwLWRlbW8tdmlkZW8vP2NhbXBhaWduaWQ9MjQ2MDMxMDc3NTUmYWRncm91cGlkPSZhZGlkPSZ1dG1fZGV2aWNlPWMmdXRtX3Rlcm09JnV0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09Y3BjJnV0bV9jYW1wYWlnbj1nb29nbGUtdXMtcG1heC11c19zZ19iZHJvcGVuX3BtYXhfZmluYW5jZV9wZXJzb25hX3NpZ25hbF9zZWFyY2hfdGhlbWVzXzEyMDMyNiZ1dG1fY29udGVudD0mdXRtX2lkPTI0NjAzMTA3NzU1JmhzYV9hY2M9NzM4MTMzNjIyNSZoc2FfY2FtPTI0NjAzMTA3NzU1JmhzYV9ncnA9JmhzYV9hZD0maHNhX3NyYz14JmhzYV90Z3Q9JmhzYV9rdz0maHNhX210PSZoc2FfbmV0PWFkd29yZHMmaHNhX3Zlcj0zJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yNDU5MjAzMjk1NLAO_uTUoRm4E____________wGwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXOrXJ_rCve1K6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMI-_v5_OHJmAMV3NVPAh3YOjLPEAEYAyAAEgKQrPD_BwE&num=3&cid=CAASqgHkaDd9A-Hw90v5M2-RtVAj95UsJbYMgN-y5aSU21B_9DRb8quelyM39t7xL2c0DhmuCuma2p-VBj4uXL2jIaxPzfKiv-adlcnQYtGEUVHuHDU8rtLMMAJOK1SwykpVie_5IRYSZmso4_mKINE3a3RhA6eisrWKQvyvdsU-cB7_EBS4cXum2oToLbPZMjmNnA0ziXqY4Mv9i0W-RVyGyeEyt9WqaVatdYWrAw&sig=AOD64_2aoLjsy_YPbhaYdHcB4dOCaqb1kA&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Acumatica",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/tamjj7M1DZBtUCvg9Wn42SD9bHHX5InT1rduYyBWryIGA9aF8w9hO_cR-WLcVC47RyND69zcQztBbvKaYcXi0iidpsD14DfeAWFByrix2ziD5hZ4JrXhBIA5wHQCSIfQfw"
+      },
+      "description": "Connect accounting, reporting, and operations on one platform with no per-user fees.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/tamjj7M1DZBtUCvg9Wn42SD9bHHX5InT1rduYyBWryIGA9aF8w9hO_cR-WLcVC47RyND69zcQztBbvKaYcXi0iidpsD14DfeAWFByrix2ziD5hZ4JrXhBIA5wHQCSIfQfw"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "See Darktrace / SECURE AI in Action",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C8IQKQRcba7vXK9yrv8IP2PXI-QzR373GiwH5zILoqhZkEAQgAGDJzsuH4KPMEIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGCu_SIK6gDBMgDCqoEoAJP0CJ0RqRmToIJ08uFggM_2uXfMB-JXnnyHg3PaindfeBMieFYx5dliXzVYV1YDIGliae2kAOJyeW2ExoG3C3JtDw-jkoGE3RtrhgXmFQpNAGNI6uBGiw2Ot3ErPqtr4C3f6MB6cLr0c9Su3VfwJerQJ2CcWB-YqYtiUqK33O708PcsYbDEZ8ZiE2kSr_5163OYGyGaysZLXWKgU2uCkq6Fn8ForuAOACqAn4SH4Cw9rKLimahMBtwwoLsij-RZ0C92ZBrqk8U4gQ7-fkBsg51OYmUsUmnZZfSeVzGJJlGtX45lUVyooJrw94GZ6HnJvngsdEkJSJeGzsiPbnxNPATIHDL-va9DRIlFMLMq0tZ0eymCYRoz70TQ5FNjyAtXYeIBZL_j9JakgUICBN4l62SogagBm6AB4LzxOgFkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAf507ECqAfJ2rECqAep4LECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAtIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFiIifn84cmYA2ABmgksaHR0cHM6Ly93d3cuZGFya3RyYWNlLmNvbS9wcm9kdWN0cy9zZWN1cmUtYWmxCQaqDQoSlSR5yAkAyAmKAroLOggDEAUYBCAIKAEwHEABSABYTmAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEGgAIBiAIFugMFdmljYmbQCxLgCwGiDEJiIAoeY29tLmRhcmt0cmFjZS5EYXJrdHJhY2UtUmVtb3RlahkKF2NvbS5kYXJrdHJhY2UuZGFya3RyYWNleACIAQDSDAIQAZoNARKqDQJVU8gNAdINgQRodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9zZWFyY2hhZHMvbGluay9jbGljaz9saWQ9NTg3MDAwMDkxNDAyNDc5MjImZHNfYV9jaWQ9MTY4MjIxNjU5OSZkc19hX2NhaWQ9MjQzMzE0MTk1MzgmZHNfYV9hZ2lkPTIwMDUyNTQ2OTI2OSZkc19hX2ZpaWQ9JmRzX2FfbGlkPSZkc19hX2V4dGlkPSYmZHNfZV9hZGlkPTgyNzA3NzIzMzc5OCZkc19lX21hdGNodHlwZT1jb250ZW50JmRzX2VfZGV2aWNlPWMmZHNfZV9uZXR3b3JrPXl0aWYmJmRzX3VybF92PTImZHNfZGVzdF91cmw9aHR0cHM6Ly93d3cuZGFya3RyYWNlLmNvbS9wcm9kdWN0cy9zZWN1cmUtYWk_dXRtX3NvdXJjZT1nb29nbGVkZW1hbmRnZW4mdXRtX21lZGl1bT1wYWlkZGlzcGxheSZ1dG1fY2FtcGFpZ249NTE3OTE4OTMzLUZZMjctTkFNRVItUTItU2VjdXJlQUktWW91LUNhbi1QU09DJnV0bV9jb250ZW50PWJyYW5kLXNlY3VyZXdoYXRhaWNhbmRvJmdjbHNyYz1hdy5kcyZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjQzMzE0MTk1Mzi4E____________wGIFAiwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXmoe6lToUvUi6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMI-_v5_OHJmAMV3NVPAh3YOjLPEAEYBCAAEgI-PvD_BwE&num=4&cid=CAASqgHkaDd9A-Hw90v5M2-RtVAj95UsJbYMgN-y5aSU21B_9DRb8quelyM39t7xL2c0DhmuCuma2p-VBj4uXL2jIaxPzfKiv-adlcnQYtGEUVHuHDU8rtLMMAJOK1SwykpVie_5IRYSZmso4_mKINE3a3RhA6eisrWKQvyvdsU-cB7_EBS4cXum2oToLbPZMjmNnA0ziXqY4Mv9i0W-RVyGyeEyt9WqaVatdYWrAw&sig=AOD64_0GAha9JYf0uNnFw_CxKDmGOz7Mvg&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Darktrace",
+        "thumbnail": "https://lh4.googleusercontent.com/proxy/FNh2lk5DEB8Ra0Je3wbxPa34FnkWt9BIZuRQHnmCQBEh5j77Kf8W-6eQ_0saMRYFww2seQyPoMyZYdJSPO-NRmWIc6XYgjriLtTNSQDlBQDqPRkFIVJEO2uDkYkFuEwJow"
+      },
+      "description": "See how Darktrace gives you real-time visibility into prompts, agents and Shadow AI.",
+      "thumbnail": {
+        "static": "https://lh4.googleusercontent.com/proxy/FNh2lk5DEB8Ra0Je3wbxPa34FnkWt9BIZuRQHnmCQBEh5j77Kf8W-6eQ_0saMRYFww2seQyPoMyZYdJSPO-NRmWIc6XYgjriLtTNSQDlBQDqPRkFIVJEO2uDkYkFuEwJow"
+      }
+    },
+    {
+      "position_on_page": 19,
+      "title": "The Next Layer of AI Analytics",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CzNUJQRcba7vXK9yrv8IP2PXI-QzQ6oq8iwGBztqmgBWwkB8QBSAAYMnOy4fgo8wQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAeegv88DqAMEyAMKqgSeAk_QInRGpGZOggnTy4WCAz_a5d8wH4leefIeDc9qKd194EyJ4VjHl2WJfNVhXVgMgaWJp7aQA4nJ5bYTGgbcLcm0PD6OSgYTdG2uGBeYVCk0AY0jq4EaLDY63cSs-q2vgLd_owHpwuvRz1K7dV_Al6tAnYJxYH5ipi2JSorfc7vTw9yxhsMRnxmITaRKv_nXrc5gbIZrKxktdYqBTa4KSroWfwWiu4A4AKoCfhIfgLD2souKZqEwG3DCguyKP5FnQL3ZkGuqTxTiBDv5-QGyDnU5iZSxSadll9J5XMYkmQC3fjmcRXLUqWux4gZnn_kZdCt02fMclbvLMbqtkdquuyZGwv9t4OwNjTk1fseJR0FKOJlLT9_7nx1bBdi5EZGIBbzb7fJVkgUHCBN4qbOtL6AGboAHgd_AMJAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgH-dOxAqgHydqxAqgHqeCxAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB77ZsQKoB7_ZsQKoB7ehsQKoB9WpsQKoB-fasQKoB961sQLSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRYiIn5_OHJmANgAZoJOmh0dHBzOi8vZ28udGhvdWdodHNwb3QuY29tL2Vib29rLWxlYWRlcnMtZ3VpZGUtdG8tbWNwLmh0bWyxCU_Z81TJKDm9yAkAyAmKApgLAboLOggDEAUYBCAIKAEwHEABSABYTmAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIGugMFdmljYmbQCxLSDAIQAZoNARKqDQJVU8gNAdINmANodHRwczovL2dvLnRob3VnaHRzcG90LmNvbS9lYm9vay1sZWFkZXJzLWd1aWRlLXRvLW1jcC5odG1sP3V0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09Y3BjJnV0bV9jYW1wYWlnbj1PQl8tX05BXy1fTUNQX0d1aWRlXycyNV8tX0F3YXJlbmVzc18tX0RlbWFuZF9HZW4mdXRtX2NvbnRlbnQ9MTg3NTAyOTYzMjAyJnV0bV90ZXJtPSZ1dG1faWQ9MjMwNTc4ODY2NTImaHNhX2FjYz0zMjkxNTc4NzEwJmhzYV9jYW09MjMwNTc4ODY2NTImaHNhX2dycD0xODc1MDI5NjMyMDImaHNhX2FkPTc3NTgyMTc2NDI4OCZoc2Ffc3JjPXl0aWYmaHNhX3RndD1hdWQtMjQ5MTEzNjU3MTUwOCZoc2Ffa3c9JmhzYV9tdD0maHNhX25ldD1hZHdvcmRzJmhzYV92ZXI9MyZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjMwNTc4ODY2NTK4E____________wGIFASwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXlq2uj0qHyha6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMI-_v5_OHJmAMV3NVPAh3YOjLPEAEYBSAAEgKulvD_BwE&num=5&cid=CAASqgHkaDd9A-Hw90v5M2-RtVAj95UsJbYMgN-y5aSU21B_9DRb8quelyM39t7xL2c0DhmuCuma2p-VBj4uXL2jIaxPzfKiv-adlcnQYtGEUVHuHDU8rtLMMAJOK1SwykpVie_5IRYSZmso4_mKINE3a3RhA6eisrWKQvyvdsU-cB7_EBS4cXum2oToLbPZMjmNnA0ziXqY4Mv9i0W-RVyGyeEyt9WqaVatdYWrAw&sig=AOD64_2e-USEtZmbmc2L2ZkSRMZDG0yyaA&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "ThoughtSpot",
+        "thumbnail": "https://lh5.googleusercontent.com/proxy/Vf2V1ycL8gIQBN9g1TtCo5JjMB3viN-Cy__Xfp-XSs7dY6X9DrbvW_cT5fRfN4AaCiYUobKox30sAD7wGtpigijbm8HFoC7U3nXmjXAnFJ4aHQm0p-NopxrIWurqLboQfuM"
+      },
+      "description": "Learn how MCP accelerates secure, governed AI adoption.",
+      "thumbnail": {
+        "static": "https://lh5.googleusercontent.com/proxy/Vf2V1ycL8gIQBN9g1TtCo5JjMB3viN-Cy__Xfp-XSs7dY6X9DrbvW_cT5fRfN4AaCiYUobKox30sAD7wGtpigijbm8HFoC7U3nXmjXAnFJ4aHQm0p-NopxrIWurqLboQfuM"
+      }
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 2,
+      "title": "AI Agents, Clearly Explained",
+      "link": "https://www.youtube.com/watch?v=FwOTs4UxQS4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=FwOTs4UxQS4",
+      "video_id": "FwOTs4UxQS4",
+      "channel": {
+        "name": "Jeff Su",
+        "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
+        "link": "https://www.youtube.com/@JeffSu",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/fHDMaIjQYS0XTz17AL-iIxdfyrGJfLliAJTQmJE931P1OareLsLIvFeJDcDtI3QpkD9HLnvI7Gw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 5935995,
+      "length": "10:09",
+      "description": "My AI Toolkit: https://academy.jeffsu.org/ai-toolkit?utm_source=youtube&utm_medium=video&utm_campaign=177 Understanding ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/FwOTs4UxQS4/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCEid7Vq3BJaKXOGCqBjEw44c9zrw",
+        "rich": "https://i.ytimg.com/an_webp/FwOTs4UxQS4/mqdefault_6s.webp?du=3000&sqp=CI6s7NgG&rs=AOn4CLC98jtM1_ef-NjXhM6LmNh2bpMfqQ"
+      },
+      "chapters": [
+        {
+          "title": "AI vs. AI Agents",
+          "thumbnail": "https://i.ytimg.com/vi/FwOTs4UxQS4/hqdefault_11333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDYlZA3GsGqvRGtlg3Jgr2g5K5jXQ",
+          "time_start": 0
+        },
+        {
+          "title": "Level 1: LLMs",
+          "thumbnail": "https://i.ytimg.com/vi/FwOTs4UxQS4/hqdefault_81066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBPVbLoa7ErUjONpAeBKin52-BApA",
+          "time_start": 64
+        },
+        {
+          "title": "Level 2: AI Workflows",
+          "thumbnail": "https://i.ytimg.com/vi/FwOTs4UxQS4/hqdefault_153833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAby2d6nNlE8owu6clJb0pthqj28g",
+          "time_start": 137
+        },
+        {
+          "title": "Level 3: AI Agents",
+          "thumbnail": "https://i.ytimg.com/vi/FwOTs4UxQS4/hqdefault_331766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLComrTb1OqGNSRMHGU52TRjZtQbwg",
+          "time_start": 326
+        },
+        {
+          "title": "Real-world Example",
+          "thumbnail": "https://i.ytimg.com/vi/FwOTs4UxQS4/hqdefault_483066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBRQ0DK_-DxHm-RUJWM0XhNJKsqkw",
+          "time_start": 468
+        },
+        {
+          "title": "Summary",
+          "thumbnail": "https://i.ytimg.com/vi/FwOTs4UxQS4/hqdefault_554033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD-t7g20483KXpF4PPtLB_UsWr_0g",
+          "time_start": 550
+        }
+      ]
+    },
+    {
+      "position_on_page": 3,
+      "title": "AI Agents Explained: A Comprehensive Guide for Beginners",
+      "link": "https://www.youtube.com/watch?v=hLJTcVHW8_I",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=hLJTcVHW8_I",
+      "video_id": "hLJTcVHW8_I",
+      "channel": {
+        "name": "AI Alfie ",
+        "channel_id": "UCismEm75ASmEIXU-UpdFYnQ",
+        "link": "https://www.youtube.com/@AlfieMarsh",
+        "thumbnail": "https://yt3.ggpht.com/nDVzPbL2LImCsV0QlYMwq0w82C_bjcloA4d34VKmZPwnn7zczPqoCwXloB5PTY5wsovPUrPCAg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 632612,
+      "length": "6:52",
+      "description": "AI Agents Explained: A Comprehensive Guide for Beginners by Alfie Marsh Co-Founder & CEO of https://www.getstation.ai/ (0:00) ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/hLJTcVHW8_I/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA7EyeppF5YbLVROjcuL6Bp8RASww",
+        "rich": "https://i.ytimg.com/an_webp/hLJTcVHW8_I/mqdefault_6s.webp?du=3000&sqp=CPb369gG&rs=AOn4CLCVW4_tNoBzHYlBwOGjyMIgVIHyog"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to AI Agents",
+          "thumbnail": "https://i.ytimg.com/vi/hLJTcVHW8_I/hqdefault.jpg",
+          "time_start": 0
+        },
+        {
+          "title": "What is an AI Agent?",
+          "thumbnail": "https://i.ytimg.com/vi/hLJTcVHW8_I/hqdefault.jpg",
+          "time_start": 23
+        },
+        {
+          "title": "How AI Agents Differ from Traditional Software",
+          "thumbnail": "https://i.ytimg.com/vi/hLJTcVHW8_I/hqdefault.jpg",
+          "time_start": 49
+        },
+        {
+          "title": "AI Agents vs Large Language Models (LLMs)",
+          "thumbnail": "https://i.ytimg.com/vi/hLJTcVHW8_I/hqdefault.jpg",
+          "time_start": 96
+        },
+        {
+          "title": "How AI Agents Work",
+          "thumbnail": "https://i.ytimg.com/vi/hLJTcVHW8_I/hqdefault.jpg",
+          "time_start": 170
+        },
+        {
+          "title": "Component 1: Planning",
+          "thumbnail": "https://i.ytimg.com/vi/hLJTcVHW8_I/hqdefault.jpg",
+          "time_start": 196
+        },
+        {
+          "title": "Component 2: Interacting with Tools",
+          "thumbnail": "https://i.ytimg.com/vi/hLJTcVHW8_I/hqdefault.jpg",
+          "time_start": 227
+        },
+        {
+          "title": "Component 3: Memory and External Knowledge",
+          "thumbnail": "https://i.ytimg.com/vi/hLJTcVHW8_I/hqdefault.jpg",
+          "time_start": 250
+        },
+        {
+          "title": "Component 4: Executing Actions",
+          "thumbnail": "https://i.ytimg.com/vi/hLJTcVHW8_I/hqdefault.jpg",
+          "time_start": 307
+        },
+        {
+          "title": "Risks and Future of AI Agents",
+          "thumbnail": "https://i.ytimg.com/vi/hLJTcVHW8_I/hqdefault.jpg",
+          "time_start": 339
+        },
+        {
+          "title": "Conclusion",
+          "thumbnail": "https://i.ytimg.com/vi/hLJTcVHW8_I/hqdefault.jpg",
+          "time_start": 390
+        }
+      ]
+    },
+    {
+      "position_on_page": 5,
+      "title": "AI Agents Explained for Beginners (And How to Build One)",
+      "link": "https://www.youtube.com/watch?v=YwST-4bQzGk",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=YwST-4bQzGk",
+      "video_id": "YwST-4bQzGk",
+      "channel": {
+        "name": "Roboverse",
+        "channel_id": "UCZ3KGRwOA_uONNE_6VGG2bA",
+        "link": "https://www.youtube.com/@roboverse987",
+        "thumbnail": "https://yt3.ggpht.com/brtevLQJcEy59zLg2CWml6kU6tqOiwVdJHSb1RKgXvKflJBfwcDqMzgH2yj0Hux4xlgYFFz8dw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "12d ago",
+      "views": 39174,
+      "length": "9:57",
+      "description": "Use code YOURI to get an extra 10% off your Hostinger plan https://www.hostg.xyz/SHJiC In this video, I explain what AI agents ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/YwST-4bQzGk/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDwVyJQp-4LO-QwBMbay-IvbVTQXQ",
+        "rich": "https://i.ytimg.com/an_webp/YwST-4bQzGk/mqdefault_6s.webp?du=3000&sqp=COis7NgG&rs=AOn4CLDls__NUexGuhP56FoPseQwROXoZQ"
+      }
+    },
+    {
+      "position_on_page": 6,
+      "title": "From Zero to Your First AI Agent in 25 Minutes (No Coding)",
+      "link": "https://www.youtube.com/watch?v=EH5jx5qPabU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=EH5jx5qPabU",
+      "video_id": "EH5jx5qPabU",
+      "channel": {
+        "name": "Futurepedia and AI Agent Lab",
+        "thumbnail": "https://yt3.ggpht.com/7gpWN95XOZ-MO30txO1hyDUM9b830cX3mMANqWNVLVegO4LaoWueslV370g-8dBdkirYOKhUCw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 4752269,
+      "length": "25:58",
+      "description": "Free AI Agents Resources:* https://clickhubspot.com/39c59b More from Futurepedia: Get your free AI plan on Futurepedia 2.0: ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/EH5jx5qPabU/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-q1thMsvvishAsnLTpd6BspNt8g",
+        "rich": "https://i.ytimg.com/an_webp/EH5jx5qPabU/mqdefault_6s.webp?du=3000&sqp=CMuj7NgG&rs=AOn4CLBC7naH5rd0ErR1MUEZNpynjDTuNg"
+      }
+    },
+    {
+      "position_on_page": 8,
+      "title": "How to Build an AI Agent for Every Part of Your Life",
+      "link": "https://www.youtube.com/watch?v=SJywU4UQryQ",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=SJywU4UQryQ",
+      "video_id": "SJywU4UQryQ",
+      "channel": {
+        "name": "Dan Martell",
+        "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+        "link": "https://www.youtube.com/@danmartell",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/UXvxGZtvq_j-evOSqBKYusUMjckr_D6bP3UTcqyDWV_DgnnUdHOwjEJmS9rezRCNq_jjKjO_=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1mo ago",
+      "views": 674224,
+      "length": "27:51",
+      "description": "I've been building AI agents for my day, my family, and my companies, and I haven't written a single line of code to do it.",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/SJywU4UQryQ/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBWTyVWr5jsCvMghJe_VoeJ-CSobw",
+        "rich": "https://i.ytimg.com/an_webp/SJywU4UQryQ/mqdefault_6s.webp?du=3000&sqp=CJib7NgG&rs=AOn4CLBmkzzPqtwrdQI04rtJEV0Uk2wXaQ"
+      }
+    },
+    {
+      "position_on_page": 9,
+      "title": "How to Build & Sell AI Agents: Ultimate Beginner’s Guide",
+      "link": "https://www.youtube.com/watch?v=w0H1-b044KY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=w0H1-b044KY",
+      "video_id": "w0H1-b044KY",
+      "channel": {
+        "name": "Liam Ottley",
+        "channel_id": "UCui4jxDaMb53Gdh-AZUTPAg",
+        "link": "https://www.youtube.com/@LiamOttley",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/81YBrChz5qTRqj6J2rrzqJgD4y_n3SMkfVdQX66X7EhpfVwDh-xUJBEG5GaneiO5Bpr_km96VQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 4080426,
+      "length": "3:50:40",
+      "description": "Join 100K+ founders on my AI-for-business newsletter: https://liamottley.com/join Want me to rebuild YOUR business with AI?",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/w0H1-b044KY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3K_210AHnSkuLLBRbn4jsmi0W3w",
+        "rich": "https://i.ytimg.com/an_webp/w0H1-b044KY/mqdefault_6s.webp?du=3000&sqp=CKSf7NgG&rs=AOn4CLDW6jt1RmZ5MFXduHIMJ5LfVLHsew"
+      },
+      "chapters": [
+        {
+          "title": "What We’re Covering",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_16033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDcpYVv54OyGUWPjLk6P5O2l0B8vA",
+          "time_start": 0
+        },
+        {
+          "title": "Why Learn to Build AI Agents?",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_175000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD5ujvyfLK5voQTwcdNYrrXo691Gg",
+          "time_start": 159
+        },
+        {
+          "title": "What Are AI Agents?",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_343800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDR3LSOS_1eQqT0MwmfPBiz9ir9fA",
+          "time_start": 339
+        },
+        {
+          "title": "Chatbot or Agent?",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_419033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAR63GQooR7vw7H1wcwYBGt5hyDcA",
+          "time_start": 400
+        },
+        {
+          "title": "Anatomy of an AI Agent",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_526733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB5FHjB8HeoO-eVTZDTSS5KiRFS3Q",
+          "time_start": 524
+        },
+        {
+          "title": "The Three Ingredients",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_756166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCutorV-YIEWqUM-LuYU71OsdCZiA",
+          "time_start": 754
+        },
+        {
+          "title": "The Web, APIS, and Tools Explained",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_855933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLARkOiBW1IEvRj1sVzjl1RTdpKjWg",
+          "time_start": 838
+        },
+        {
+          "title": "Anatomy of a Tool",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_1027666.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDKFNw75uAgPbV5UADK5BjsfsfjjA",
+          "time_start": 1024
+        },
+        {
+          "title": "Schemas: API Instruction Manuals",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_1147966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCegmNQrQDgJ3avBtOS5VoxjfQvjg",
+          "time_start": 1120
+        },
+        {
+          "title": "Advanced Tools Use",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_1381866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBLl1bawowKV_kmhkw-8qbciSCGdQ",
+          "time_start": 1380
+        },
+        {
+          "title": "Conversational or Automated Agents",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_1578066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAFoQf4ukzsJtGV2m86e2bgx-h83Q",
+          "time_start": 1571
+        },
+        {
+          "title": "Real-World Applications",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_1769066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLALN7b0I7BlrhQFDteaqGgPxuvXGw",
+          "time_start": 1763
+        },
+        {
+          "title": "Foundations Summary",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_1980066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB0L3XT9Vd3u2uo6yfmq9ipiEqqEw",
+          "time_start": 1959
+        },
+        {
+          "title": "What We’re Building",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_2116633.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDp5rp6-VazkqBt5KJjXgWsAKAJaA",
+          "time_start": 2100
+        },
+        {
+          "title": "Build 1",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_2341266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCY_ckYwz9wlJKnULL9rcGrnLzcIA",
+          "time_start": 2314
+        },
+        {
+          "title": "Build 2",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_4278266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB7xtRhpwWa4H-AsuqrrkC3Beclqg",
+          "time_start": 4272
+        },
+        {
+          "title": "Build 3",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_6486200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCbo1vcifPeLZG0vaN89Bnv_mFVgg",
+          "time_start": 6464
+        },
+        {
+          "title": "Build 4",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_10895966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBE5N6kdQr6YaRhabPzb8EYZRsHQg",
+          "time_start": 10889
+        },
+        {
+          "title": "The Real Opportunity",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_12935800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDQTLcrcfO5Mqo-gJs_eO3sFVp1jw",
+          "time_start": 12929
+        },
+        {
+          "title": "Three Ways to Win",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_13188900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAI86ayQX9zjuk5ylmecOBx0RxjMQ",
+          "time_start": 13187
+        },
+        {
+          "title": "Extending Your Knowledge Gap",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_13292166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD41Sm9ltTojSGo2sJjc0IVivec4g",
+          "time_start": 13290
+        },
+        {
+          "title": "Getting Your First Clients",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_13568866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBJr7eQhPk1H1OM9TrAcSulqmp4Sg",
+          "time_start": 13549
+        },
+        {
+          "title": "Next Steps",
+          "thumbnail": "https://i.ytimg.com/vi/w0H1-b044KY/hqdefault_13739866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCwFApwPFX5CN9Hc_Gwi87evgFn7Q",
+          "time_start": 13726
+        }
+      ]
+    },
+    {
+      "position_on_page": 10,
+      "title": "You’re Not Behind (Yet): How to Build Your First AI Agent (Full Guide)",
+      "link": "https://www.youtube.com/watch?v=Bm84BAtOfQw",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=Bm84BAtOfQw",
+      "video_id": "Bm84BAtOfQw",
+      "channel": {
+        "name": "Dan Martell",
+        "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+        "link": "https://www.youtube.com/@danmartell",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/UXvxGZtvq_j-evOSqBKYusUMjckr_D6bP3UTcqyDWV_DgnnUdHOwjEJmS9rezRCNq_jjKjO_=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4mo ago",
+      "views": 1085934,
+      "length": "22:25",
+      "description": "Join me for the AI Freedom Workshop: https://go.danmartell.com/aifw-yt-video-lf687 ✓ Get Your FREE AI Company Operating ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/Bm84BAtOfQw/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCF4bwAtchBNVnwq-QZW9_2u5iiKg",
+        "rich": "https://i.ytimg.com/an_webp/Bm84BAtOfQw/mqdefault_6s.webp?du=3000&sqp=CJCc7NgG&rs=AOn4CLCblrP1vMJO4wh4SapVGTzpXyzPLA"
+      }
+    },
+    {
+      "position_on_page": 11,
+      "title": "FULL AI Agents Course for Beginners in 2026! (Become a PRO!)",
+      "link": "https://www.youtube.com/watch?v=c6Hxnu4JoOw",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=c6Hxnu4JoOw",
+      "video_id": "c6Hxnu4JoOw",
+      "channel": {
+        "name": "AI Master",
+        "channel_id": "UC0yHbz4OxdQFwmVX2BBQqLg",
+        "link": "https://www.youtube.com/@iamAImaster",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/3zyScxdcSY9pGwv4juhJgpl4UNCa5V-dt9Ge3fAXhl3FlKEEIo3nar6E7hpY1yGPnkoMiHNa=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2mo ago",
+      "views": 77393,
+      "length": "30:18",
+      "description": "sponsored Get your 30-day free trial here! https://gohighlevel.com/aimaster Learn to build real AI agents ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/c6Hxnu4JoOw/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOkOpKr1eS_e-_1YReOu9TkY0eZw",
+        "rich": "https://i.ytimg.com/an_webp/c6Hxnu4JoOw/mqdefault_6s.webp?du=3000&sqp=CNyc7NgG&rs=AOn4CLDOGWpJIhxqPD-8_M3vXDkm_JHeTg"
+      },
+      "chapters": [
+        {
+          "title": "AI Agents Full Course",
+          "thumbnail": "https://i.ytimg.com/vi/c6Hxnu4JoOw/hqdefault_333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAkNF-srqf_LRSqSqbI13hEljc-Vw",
+          "time_start": 0
+        },
+        {
+          "title": "AI Agent Demo",
+          "thumbnail": "https://i.ytimg.com/vi/c6Hxnu4JoOw/hqdefault_36966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAHucvygfnNRFvhB6id37aq13VCUg",
+          "time_start": 19
+        },
+        {
+          "title": "What AI Agents Are",
+          "thumbnail": "https://i.ytimg.com/vi/c6Hxnu4JoOw/hqdefault_118766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCBwCCn1rBA1iqsfdUqn172z9ERYA",
+          "time_start": 114
+        },
+        {
+          "title": "MCP: Giving Agents Tools",
+          "thumbnail": "https://i.ytimg.com/vi/c6Hxnu4JoOw/hqdefault_352800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCIBfJFEs6Wpq08ZqhJGqYKEywDrg",
+          "time_start": 330
+        },
+        {
+          "title": "Claude Code",
+          "thumbnail": "https://i.ytimg.com/vi/c6Hxnu4JoOw/hqdefault_532800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAyRsB8bQK2YpJxFBaJJ_Fn_iHCVQ",
+          "time_start": 506
+        },
+        {
+          "title": "Codex",
+          "thumbnail": "https://i.ytimg.com/vi/c6Hxnu4JoOw/hqdefault_616866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCUPQ1S5c3sg-SkcHvrhnPoo5z4cw",
+          "time_start": 600
+        },
+        {
+          "title": "Antigravity",
+          "thumbnail": "https://i.ytimg.com/vi/c6Hxnu4JoOw/hqdefault_684200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC4UM19TrU5Yvc_amtDgoGz6KklZg",
+          "time_start": 684
+        },
+        {
+          "title": "Grok Bot",
+          "thumbnail": "https://i.ytimg.com/vi/c6Hxnu4JoOw/hqdefault_813200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDblqESaKusumKc14ZHhy-KtO2k6A",
+          "time_start": 813
+        },
+        {
+          "title": "Hermes Agent",
+          "thumbnail": "https://i.ytimg.com/vi/c6Hxnu4JoOw/hqdefault_932133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAmGMRuc_SJ5vANcDdNyWy0k5DqYw",
+          "time_start": 930
+        },
+        {
+          "title": "OpenClaw",
+          "thumbnail": "https://i.ytimg.com/vi/c6Hxnu4JoOw/hqdefault_1041200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD5YCKo34Y2yVfyFlF0L3Yj002pIA",
+          "time_start": 1041
+        },
+        {
+          "title": "Choosing the Right Agent",
+          "thumbnail": "https://i.ytimg.com/vi/c6Hxnu4JoOw/hqdefault_1132900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDH9OjYFk4MOjt5t_y6_ut-iVcscw",
+          "time_start": 1123
+        },
+        {
+          "title": "How Much Control to Give",
+          "thumbnail": "https://i.ytimg.com/vi/c6Hxnu4JoOw/hqdefault_1224033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC0irUitLvxnc1WTnOuWptL3-jV0Q",
+          "time_start": 1209
+        },
+        {
+          "title": "The Prompt Contract",
+          "thumbnail": "https://i.ytimg.com/vi/c6Hxnu4JoOw/hqdefault_1322066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDGOTcO1GEuafn8BmNjml7nqYacwA",
+          "time_start": 1310
+        },
+        {
+          "title": "Agent Memory",
+          "thumbnail": "https://i.ytimg.com/vi/c6Hxnu4JoOw/hqdefault_1646066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAXD7B5d65NuQp3b-tvvAZjjROegA",
+          "time_start": 1628
+        },
+        {
+          "title": "Final Thoughts",
+          "thumbnail": "https://i.ytimg.com/vi/c6Hxnu4JoOw/hqdefault_1788033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD1P6pm-BIhBEga8EPS3qhwCVpXWw",
+          "time_start": 1770
+        }
+      ]
+    },
+    {
+      "position_on_page": 12,
+      "title": "Building AI Agents that actually work (Full Course)",
+      "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=eA9Zf2-qYYM",
+      "video_id": "eA9Zf2-qYYM",
+      "channel": {
+        "name": "Greg Isenberg",
+        "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+        "link": "https://www.youtube.com/@GregIsenberg",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/5wiiTxMamM0NnCmGOt0iJ6eoVRmFLNIGF-BEiTZ_AVqaS02YIxAsB-2XY6xwLCUWQfoENG1MHKo=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "8mo ago",
+      "views": 932970,
+      "length": "58:56",
+      "description": "I sit down with Remy Gaskell to break down how anyone can build AI agents to run entire departments of their business. Remy ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBXIa1OA-gbFzTiR-BifM0CdGJdgg",
+        "rich": "https://i.ytimg.com/an_webp/eA9Zf2-qYYM/mqdefault_6s.webp?du=3000&sqp=CMWo7NgG&rs=AOn4CLCmJG78G4nb0tRZA0Cx-TzgGe2KPA"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 0
+        },
+        {
+          "title": "Agents vs Chat",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 95
+        },
+        {
+          "title": "The Agent Loop",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 202
+        },
+        {
+          "title": "How Agents work",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 346
+        },
+        {
+          "title": "Demoing Agents (Claude Code, Codex, Antigravity)",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 399
+        },
+        {
+          "title": "Security and Agent Permissions",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 532
+        },
+        {
+          "title": "Comparing Results Across Three Platforms",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 643
+        },
+        {
+          "title": "Startup Idea: Cold Email Website Offer",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 837
+        },
+        {
+          "title": "Folder Structure and Department-Based Agents",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 890
+        },
+        {
+          "title": "Onboarding an Agent Like a Real Employee",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 952
+        },
+        {
+          "title": "Voice-to-Text With Monologue and WhisperFlow",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 1025
+        },
+        {
+          "title": "Chat Memory vs. Agent Memory",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 1084
+        },
+        {
+          "title": "Building the agents md",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 1174
+        },
+        {
+          "title": "Context Engineering Over Prompt Engineering",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 1340
+        },
+        {
+          "title": "How Memory Compounds and Reduces Errors",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 1469
+        },
+        {
+          "title": "How Big Can memory md Get?",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 1827
+        },
+        {
+          "title": "Connecting Tools via MCP (Model Context Protocol)",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 1903
+        },
+        {
+          "title": "Working in Claude Code for High-Value Tasks",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 2089
+        },
+        {
+          "title": "Why the Real Value Is in Stacking, Not Summarizing",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 2229
+        },
+        {
+          "title": "What Are Skills? (SOPs for AI)",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 2404
+        },
+        {
+          "title": "Creating Skills",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 2588
+        },
+        {
+          "title": "Real-World Example: Ads Analyst Skill: 4-Hour Process in Minutes",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 2916
+        },
+        {
+          "title": "Chaining Skills together",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 3037
+        },
+        {
+          "title": "Real-World Example: Automated Car Search",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 3121
+        },
+        {
+          "title": "OpenClaw and Migrating Agents to More Autonomous Platforms",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 3214
+        },
+        {
+          "title": "Which Platform Should Beginners Start With?",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 3319
+        },
+        {
+          "title": "Global vs. Project-Level Skills, Context, and MCPs",
+          "thumbnail": "https://i.ytimg.com/vi/eA9Zf2-qYYM/hqdefault.jpg",
+          "time_start": 3388
+        }
+      ]
+    },
+    {
+      "position_on_page": 14,
+      "title": "The Complete Guide to AI Agents in 2026 (And How to Actually Use Them)",
+      "link": "https://www.youtube.com/watch?v=LNkAW4SSgdY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=LNkAW4SSgdY",
+      "video_id": "LNkAW4SSgdY",
+      "channel": {
+        "name": "Tech With Tim",
+        "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
+        "link": "https://www.youtube.com/@TechWithTim",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_k15oXl74WcnpdL-uVBv6IHBgAfXEEnpUiS-IoEyV1auyY=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "6mo ago",
+      "views": 34347,
+      "length": "20:39",
+      "description": "Get started with @GensparkProduct and get unlimited access to AI usage: https://bit.ly/4tBYC7v New registered users can get free ...",
+      "extensions": [
+        "4K",
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/LNkAW4SSgdY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDxxgyCtQKpYf_o0oVCPFM2xTuNVQ",
+        "rich": "https://i.ytimg.com/an_webp/LNkAW4SSgdY/mqdefault_6s.webp?du=3000&sqp=CLyR7NgG&rs=AOn4CLAb0rE5C6Wl58FiMIncE_TnlS5xRQ"
+      },
+      "chapters": [
+        {
+          "title": "Overview",
+          "thumbnail": "https://i.ytimg.com/vi/LNkAW4SSgdY/hqdefault_16833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCf2RTLvnj3Qlu-9ivEsid_foLsCA",
+          "time_start": 0
+        },
+        {
+          "title": "AI Framework",
+          "thumbnail": "https://i.ytimg.com/vi/LNkAW4SSgdY/hqdefault_97866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB9P-3M5Qsus5r8yu_-9KfgtiwkDg",
+          "time_start": 76
+        },
+        {
+          "title": "Level 1 - Chat",
+          "thumbnail": "https://i.ytimg.com/vi/LNkAW4SSgdY/hqdefault_261200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDo55x0LJqBS9-KInFZr-eY53dL3A",
+          "time_start": 260
+        },
+        {
+          "title": "Level 2 - Tools",
+          "thumbnail": "https://i.ytimg.com/vi/LNkAW4SSgdY/hqdefault_383000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBWToCzznJpNJZKPItIk1-GxF0U7A",
+          "time_start": 360
+        },
+        {
+          "title": "Level 3 - Workflows",
+          "thumbnail": "https://i.ytimg.com/vi/LNkAW4SSgdY/hqdefault_582966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDq0E4QrAK9xMTBZyABNaV5auUH3Q",
+          "time_start": 555
+        },
+        {
+          "title": "Level 4 - Claw/Agents",
+          "thumbnail": "https://i.ytimg.com/vi/LNkAW4SSgdY/hqdefault_857800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCc5XIv5VmmehuJdGux_-sCIQrCJw",
+          "time_start": 855
+        },
+        {
+          "title": "When to Use Each",
+          "thumbnail": "https://i.ytimg.com/vi/LNkAW4SSgdY/hqdefault_1115000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA02dEhe7G7ufwtLvYnuJOLQdczUw",
+          "time_start": 1112
+        },
+        {
+          "title": "Genspark Usage",
+          "thumbnail": "https://i.ytimg.com/vi/LNkAW4SSgdY/hqdefault_1208666.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAPEE8DiztRGKgms_BWmkr6XfQ9dg",
+          "time_start": 1196
+        }
+      ]
+    },
+    {
+      "position_on_page": 15,
+      "title": "The Ultimate Beginner’s Guide to AI Agents",
+      "link": "https://www.youtube.com/watch?v=P92a1LofiDc",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=P92a1LofiDc",
+      "video_id": "P92a1LofiDc",
+      "channel": {
+        "name": "Jake One Page",
+        "channel_id": "UCyNtWXc9TcDYnDkFj-OTwyg",
+        "link": "https://www.youtube.com/@JakeOnePageyoutube",
+        "thumbnail": "https://yt3.ggpht.com/cz2lvqRMLffMV1_GG0Trz4dLidRiRBVxet3wE8fxJKJudYoQlVDGuUim0wweFNTNUjZTMTybYg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2mo ago",
+      "views": 7954,
+      "length": "24:34",
+      "description": "Claim your FREE $499 Masterclass: Build & Sell Apps, AI Agents & Websites with AI https://mikeyno-code.com/Skool-base44 ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/P92a1LofiDc/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDOt2ly4qsu4QvgzZs62cdCL-QLDA",
+        "rich": "https://i.ytimg.com/an_webp/P92a1LofiDc/mqdefault_6s.webp?du=3000&sqp=COml7NgG&rs=AOn4CLCgRhEFNU75MJ-xhHKcUPCU9Cft_Q"
+      },
+      "chapters": [
+        {
+          "title": "Intro: What is an AI Agent? (Chatbot vs Agent)",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCFH4-leWW03g3RSbtxcFpCZZV8oA",
+          "time_start": 0
+        },
+        {
+          "title": "Free Masterclass: Build Profitable AI SaaS & Apps",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_110966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA-xCgCmyL_h117V70DRMY8jcXnFQ",
+          "time_start": 95
+        },
+        {
+          "title": "Live Web Tools: Real-Time Data & Web Browsing",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_137033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBElcmPrdlbQFU-nPpE4h5WYaYKxQ",
+          "time_start": 127
+        },
+        {
+          "title": "Base44 Super Agent Setup & Tool Constraints",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_173133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDN5Hh7IqO2qGE27mlv5sHwi4MFxA",
+          "time_start": 172
+        },
+        {
+          "title": "Enabling Live Web Verification with Cloud Browser",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_290000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAwP1gXXHW5MEPjKmu_BoZS5DipNw",
+          "time_start": 275
+        },
+        {
+          "title": "External App Control: Connecting Gmail Automation",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_380100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQDo-lmD9lOQ8LkRAXT1XCE3X0SQ",
+          "time_start": 355
+        },
+        {
+          "title": "Gmail Connector Setup & Read/Manage Access Permissions",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_455066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDffL2Yt-_kte85uanX38afQ1jcnw",
+          "time_start": 439
+        },
+        {
+          "title": "Drafting Targeted Email Replies directly in Gmail",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_535100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAPbA0sfyJjifJQKkLIETqYinopnw",
+          "time_start": 514
+        },
+        {
+          "title": "Summarizing Inboxes & Sorting Priority Emails",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_611066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDzCJom1lfgW_np5c6eGQOKDAJDQA",
+          "time_start": 585
+        },
+        {
+          "title": "Base44 Masterclass: Building Recurring Revenue AI SaaS",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_634000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDKpJ8To-SBsYTrdke4VTwSCuxmOw",
+          "time_start": 626
+        },
+        {
+          "title": "Autonomous Workflows: Running Tasks Without User Prompts",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_707933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCv95rTBayK0wf03mjNvX_WOybU4A",
+          "time_start": 702
+        },
+        {
+          "title": "Scheduled vs Triggered Automations Setup",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_794566.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAdTrM1ble6_Rsa9-2UXnsLTgZtDA",
+          "time_start": 768
+        },
+        {
+          "title": "6-Part Autonomous Prompting Framework",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_809766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBFn4vgeVPECEX8QdUazMauuJGqXQ",
+          "time_start": 807
+        },
+        {
+          "title": "Testing Scheduled Morning Briefings Automatically",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_934266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBxjZXDNbJC0DvIEjsUNbdDtHiqZQ",
+          "time_start": 906
+        },
+        {
+          "title": "Persistent Context & Memory Across Conversations",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_996333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB-9T6q4ygqV9H8G5z44_tzT9To-A",
+          "time_start": 987
+        },
+        {
+          "title": "Short-Term Memory, Saved Facts & Custom Rules",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_1049966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCG-PcKz4aay19aXdXfRnhYY-0u3w",
+          "time_start": 1028
+        },
+        {
+          "title": "Testing Saved Memory in Fresh Conversations",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_1118233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAHERatfD97343ulGy40Nk_2pFmAw",
+          "time_start": 1115
+        },
+        {
+          "title": "Sub-Agent Delegation: Parallel Task Processing",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_1235266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBKDCdVuwUfskyrCUMFQFt0bIHF_g",
+          "time_start": 1212
+        },
+        {
+          "title": "Running Multi-Task Research with Opus",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_1287233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB1K1DscInzFY3LhrtwIvS1t7RYtg",
+          "time_start": 1283
+        },
+        {
+          "title": "Parallel Background Processing & Multi-Agent Management",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_1360733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDHGBftL4tu1z45EVWOMPcQtV0mjQ",
+          "time_start": 1351
+        },
+        {
+          "title": "Saving Sub-Agent Research directly to Google Docs",
+          "thumbnail": "https://i.ytimg.com/vi/P92a1LofiDc/hqdefault_1424966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCGx6Z8Yh_IkzC_6qCFqJ7TmUtqLw",
+          "time_start": 1408
+        }
+      ]
+    },
+    {
+      "position_on_page": 16,
+      "title": "AI Agents Explained for Beginners (And How to Build One)",
+      "link": "https://www.youtube.com/watch?v=HTNz4L2XM58",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=HTNz4L2XM58",
+      "video_id": "HTNz4L2XM58",
+      "channel": {
+        "name": "Roboverse",
+        "channel_id": "UCZ3KGRwOA_uONNE_6VGG2bA",
+        "link": "https://www.youtube.com/@roboverse987",
+        "thumbnail": "https://yt3.ggpht.com/brtevLQJcEy59zLg2CWml6kU6tqOiwVdJHSb1RKgXvKflJBfwcDqMzgH2yj0Hux4xlgYFFz8dw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3mo ago",
+      "views": 278024,
+      "length": "11:40",
+      "description": "Host Your AI Agent with Hostinger ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/HTNz4L2XM58/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB8Kzik3QOjheuUDw9zPGgGNE9KqA",
+        "rich": "https://i.ytimg.com/an_webp/HTNz4L2XM58/mqdefault_6s.webp?du=3000&sqp=CJyG7NgG&rs=AOn4CLCFF3pUyUPh-EGsoZnsY3JevPF6-g"
+      }
+    },
+    {
+      "position_on_page": 17,
+      "title": "Personal Agents, Clearly Explained",
+      "link": "https://www.youtube.com/watch?v=HdI_aYzgJIg",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=HdI_aYzgJIg",
+      "video_id": "HdI_aYzgJIg",
+      "channel": {
+        "name": "Jeff Su",
+        "channel_id": "UCwAnu01qlnVg1Ai2AbtTMaA",
+        "link": "https://www.youtube.com/@JeffSu",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/fHDMaIjQYS0XTz17AL-iIxdfyrGJfLliAJTQmJE931P1OareLsLIvFeJDcDtI3QpkD9HLnvI7Gw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1mo ago",
+      "views": 401932,
+      "length": "15:21",
+      "description": "*TIMESTAMPS* 00:00 Personal AI Agents, Clearly Explained 00:29 Chatbots, DIY Agents, Personal AI Agents 04:00 What are DIY ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/HdI_aYzgJIg/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCit1nJ0B0Rk3os-ENIhz7f7GFPOQ",
+        "rich": "https://i.ytimg.com/an_webp/HdI_aYzgJIg/mqdefault_6s.webp?du=3000&sqp=COiY7NgG&rs=AOn4CLA50OWAqtCpcOA0CdnHqitMoL5m_Q"
+      },
+      "chapters": [
+        {
+          "title": "Personal AI Agents, Clearly Explained",
+          "thumbnail": "https://i.ytimg.com/vi/HdI_aYzgJIg/hqdefault_14866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAQ4xB4ExAVtsIx2LilqL75maY0lA",
+          "time_start": 0
+        },
+        {
+          "title": "Chatbots, DIY Agents, Personal AI Agents",
+          "thumbnail": "https://i.ytimg.com/vi/HdI_aYzgJIg/hqdefault_30000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBfAoCcyopThyJU-nR7AY5Z8__qBg",
+          "time_start": 29
+        },
+        {
+          "title": "What are DIY Agents?",
+          "thumbnail": "https://i.ytimg.com/vi/HdI_aYzgJIg/hqdefault_240200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3I-F4JDSOmYRHI32DY3WYqPyT5A",
+          "time_start": 240
+        },
+        {
+          "title": "What are Personal AI Agents?",
+          "thumbnail": "https://i.ytimg.com/vi/HdI_aYzgJIg/hqdefault_503966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCqVR_N5TjX7KJz9pynP9c4d4EINA",
+          "time_start": 481
+        },
+        {
+          "title": "The Privacy Question",
+          "thumbnail": "https://i.ytimg.com/vi/HdI_aYzgJIg/hqdefault_756800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCo5sr7Wj5z8Iaht6YV_myr5wcuUA",
+          "time_start": 751
+        },
+        {
+          "title": "Recap: Choosing Your Setup",
+          "thumbnail": "https://i.ytimg.com/vi/HdI_aYzgJIg/hqdefault_845133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAQE3yEjS6Sk47sUrgBWufOpLE9qg",
+          "time_start": 824
+        }
+      ]
+    },
+    {
+      "position_on_page": 18,
+      "title": "AI Agents for Beginners – Part 1 (Free Labs)",
+      "link": "https://www.youtube.com/watch?v=MZhjki7t6p8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=MZhjki7t6p8",
+      "video_id": "MZhjki7t6p8",
+      "channel": {
+        "name": "KodeKloud",
+        "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
+        "link": "https://www.youtube.com/@KodeKloud",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/_pHLjGmYVp9Qv6r57IhDnEsej2tgpxSyBzD8kUUvDetLLPLGSkDlh77JLxtchccZhBwG8iqq=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "8mo ago",
+      "views": 138503,
+      "length": "1:07:34",
+      "description": "Hands-On Labs for Free: https://kode.wiki/4sp4FMT AI Agents for Beginners - Part 1 (First Half Free on YouTube!) | KodeKloud ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/MZhjki7t6p8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAJFsZOq_AJhNIJt4nxqJVz-0zoEA",
+        "rich": "https://i.ytimg.com/an_webp/MZhjki7t6p8/mqdefault_6s.webp?du=3000&sqp=CO6I7NgG&rs=AOn4CLAS0LSjupMMWx4VKBbmeYTxRzJcfA"
+      },
+      "chapters": [
+        {
+          "title": "Introduction & Course Overview",
+          "thumbnail": "https://i.ytimg.com/vi/MZhjki7t6p8/hqdefault_4100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDx68a0gMP0eqRok_MO-C260PxlJA",
+          "time_start": 0
+        },
+        {
+          "title": "What is ChatGPT? (GPT Explained)",
+          "thumbnail": "https://i.ytimg.com/vi/MZhjki7t6p8/hqdefault_173233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD-wzy4tAwx5Egcp87hu51odvY9Hw",
+          "time_start": 161
+        },
+        {
+          "title": "How Large Language Models (LLMs) Work",
+          "thumbnail": "https://i.ytimg.com/vi/MZhjki7t6p8/hqdefault_524133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBtNZGk-C60rb9YBRAlUwm1kN1oFA",
+          "time_start": 510
+        },
+        {
+          "title": "Tokens & Tokenization",
+          "thumbnail": "https://i.ytimg.com/vi/MZhjki7t6p8/hqdefault_882066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAXFkfHDlCOn-L7-FoygLVsaZvU8w",
+          "time_start": 870
+        },
+        {
+          "title": "Temperature & Sampling",
+          "thumbnail": "https://i.ytimg.com/vi/MZhjki7t6p8/hqdefault_1219766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAo5ZIjMCtifpPuqopolqsXweJM4A",
+          "time_start": 1217
+        },
+        {
+          "title": "Context Windows",
+          "thumbnail": "https://i.ytimg.com/vi/MZhjki7t6p8/hqdefault_1374200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCnncr-WGfSFvIjgQg0UODgrqWTVw",
+          "time_start": 1373
+        },
+        {
+          "title": "Prompting Techniques",
+          "thumbnail": "https://i.ytimg.com/vi/MZhjki7t6p8/hqdefault_1673300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCEq-kyfN41ETxPSEdwwRYmAT-daQ",
+          "time_start": 1672
+        },
+        {
+          "title": "Your First LLM Call",
+          "thumbnail": "https://i.ytimg.com/vi/MZhjki7t6p8/hqdefault_2133266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBtuz5Vi9mVU3t3_cMpbJCoweG3lQ",
+          "time_start": 2109
+        },
+        {
+          "title": "Lab 1: Your first API call in Python",
+          "thumbnail": "https://i.ytimg.com/vi/MZhjki7t6p8/hqdefault_2334300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDHkNBANG3v6MI8I8moyg5Ii0c4iQ",
+          "time_start": 2315
+        },
+        {
+          "title": "When to use an LLM",
+          "thumbnail": "https://i.ytimg.com/vi/MZhjki7t6p8/hqdefault_2533066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDnguoYPk8krqXK33CGQK6YkKgoew",
+          "time_start": 2507
+        },
+        {
+          "title": "Roles and Messages",
+          "thumbnail": "https://i.ytimg.com/vi/MZhjki7t6p8/hqdefault_2715033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCxi3a_fzUk5eFSC6wGLS_dhBEKbA",
+          "time_start": 2700
+        },
+        {
+          "title": "Section 2: Architecture",
+          "thumbnail": "https://i.ytimg.com/vi/MZhjki7t6p8/hqdefault_2878633.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDl-qUsVYTv3YtMjuDC0Z4KNOiG7Q",
+          "time_start": 2877
+        },
+        {
+          "title": "What are Tools?",
+          "thumbnail": "https://i.ytimg.com/vi/MZhjki7t6p8/hqdefault_2958966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBImyedgnicwGNyqtYWYwaJW0fgIg",
+          "time_start": 2931
+        },
+        {
+          "title": "Tool Integration",
+          "thumbnail": "https://i.ytimg.com/vi/MZhjki7t6p8/hqdefault_3113066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCTeqoR-g3VV1FS-ySm_cPsnXpRwQ",
+          "time_start": 3094
+        },
+        {
+          "title": "Lab 2: Build a Tool-Calling Application",
+          "thumbnail": "https://i.ytimg.com/vi/MZhjki7t6p8/hqdefault_3175000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2uufeW3kHGCPzbBNHg3BQErJjNQ",
+          "time_start": 3174
+        },
+        {
+          "title": "AI Workflows",
+          "thumbnail": "https://i.ytimg.com/vi/MZhjki7t6p8/hqdefault_3322933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBCkI1GA5oZjguMHwFTU_pSJrxudg",
+          "time_start": 3299
+        },
+        {
+          "title": "Workflows vs. Agents (The Key Difference)",
+          "thumbnail": "https://i.ytimg.com/vi/MZhjki7t6p8/hqdefault_3476966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAEtIggkZlcIFSN_ZMTXF2VlT_u9w",
+          "time_start": 3454
+        },
+        {
+          "title": "When to Use Workflows vs. Agents",
+          "thumbnail": "https://i.ytimg.com/vi/MZhjki7t6p8/hqdefault_3683800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLByZ2WS8Ic3eclmkeYQQZj-aITiow",
+          "time_start": 3658
+        }
+      ]
+    },
+    {
+      "position_on_page": 20,
+      "title": "How I Built an AI Agent in 14 minutes as A Beginner (2026)",
+      "link": "https://www.youtube.com/watch?v=UyoVmQLekBc",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=UyoVmQLekBc",
+      "video_id": "UyoVmQLekBc",
+      "channel": {
+        "name": "Mikey No Code",
+        "channel_id": "UCde0vB0fTwC8AT3sJofFV0w",
+        "link": "https://www.youtube.com/@mikeynocode",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/Oz86uA5mxZa269hm0JfbkMV-96Is2t0m1XJUJZzieBXiPnfHdsiRzuq_HzIQgpjAtCtQo11b1A=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4mo ago",
+      "views": 54272,
+      "length": "18:02",
+      "description": "You'll learn how to build an AI agent step by step, including a beginner-friendly AI agent tutorial and how tools like n8n AI agent ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/UyoVmQLekBc/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLABsq1clIYV9jrEX7KJbaKEqwhj2Q",
+        "rich": "https://i.ytimg.com/an_webp/UyoVmQLekBc/mqdefault_6s.webp?du=3000&sqp=CNXw69gG&rs=AOn4CLDC3wVYE8gPO-iZkmliP3g_Unsf5w"
+      },
+      "chapters": [
+        {
+          "title": "Intro: Building a Functional AI Agent in 14 Minutes",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_14900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDN_lSzO1AHcNL7i3aX4BpLXIRKJg",
+          "time_start": 0
+        },
+        {
+          "title": "Free AI App & Business Masterclass",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_69066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAUXDo_5wDmdLv0vmEtxxRmcNPnHQ",
+          "time_start": 58
+        },
+        {
+          "title": "What is Base44? The No-Code AI Powered App Builder",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_109033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC355db5rZmzsluIMJ2rDO05Jqu_Q",
+          "time_start": 97
+        },
+        {
+          "title": "Getting Started: Dashboard Overview and Prompt Interface",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_148800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBX9dL_XGhpqb998AkZNUbjCbnOhw",
+          "time_start": 136
+        },
+        {
+          "title": "Understanding the Base44 Credit-Based Pricing Model",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_168200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBCyilHsHpupG9UnPMFGPISa2bN_w",
+          "time_start": 168
+        },
+        {
+          "title": "Project Setup: Building a Full-Stack Task Management App",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_224133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBI74XmIbSZvNdR-rGBE3ihudVNlQ",
+          "time_start": 218
+        },
+        {
+          "title": "Core Roadmap: Forms, Databases, and AI Agent Logic",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_254900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAO6qjIXNxqbk4imO69wX5X3o65Ug",
+          "time_start": 252
+        },
+        {
+          "title": "Feature 1: Building the Core Task Creation System",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_327966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCqNcZWCVYR8570cYUul8U7oViAjw",
+          "time_start": 323
+        },
+        {
+          "title": "The Exact AI Prompt for App Foundation & List View",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_378100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDCIsN_1YOWZVj4zJtnxsJSzct2kw",
+          "time_start": 377
+        },
+        {
+          "title": "How to Build and Scale Profitable AI Businesses",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_445700.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBHwJKQJdkyk_tXZMPz0ETR_c1S4g",
+          "time_start": 436
+        },
+        {
+          "title": "Feature 2: Adding Filters, Sorting, and Kanban Boards",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_519633.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBLH09BM8vNjumX3BIZH3a8O1GQTw",
+          "time_start": 505
+        },
+        {
+          "title": "The Exact AI Prompt for App Organization & UI",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_578266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDRJFrQOqLx_h5MA5gEpwO6V-l5Qg",
+          "time_start": 578
+        },
+        {
+          "title": "Feature 3: Adding a Progress Dashboard & Summary Cards",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_630600.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC3xgRTNcgtM6_qdXrhsfMHhVot_w",
+          "time_start": 620
+        },
+        {
+          "title": "The Exact AI Prompt for Dynamic Data Dashboards",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_669933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBZEuVXP_YQ3QmB1W9ku4zMfof8Ng",
+          "time_start": 667
+        },
+        {
+          "title": "Feature 4: Enabling Secure User Authentication & Private Data",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_725900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBkUEfdtgy2mX7PM8X_vv4neFPsLQ",
+          "time_start": 719
+        },
+        {
+          "title": "The Exact AI Prompt for No-Code User Login Flows",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_770200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCYdxbf5mqk3aQMT9-Du0ZdUgsTeg",
+          "time_start": 768
+        },
+        {
+          "title": "Feature 5: Integrating a Native AI Chat Assistant",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_838866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDnrifycu7lwjGpzrT7HTBL7Kl9Lg",
+          "time_start": 810
+        },
+        {
+          "title": "The Exact AI Prompt for Natural Language App Control",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_877000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBYW6MCYn2i4E5NxzQtEXTwJNx4rg",
+          "time_start": 876
+        },
+        {
+          "title": "... 6: Upgrading to a Dynamic Autonomous ",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_933766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDBlJDwqmU8cAyqFRs1gPe7zZ0Fzg",
+          "time_start": 930
+        },
+        {
+          "title": "The Exact AI Prompt for Context-Aware AI Agents",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_1000066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDY36JSXlv6SW-XXvMtjxNapHXZAg",
+          "time_start": 1000
+        },
+        {
+          "title": "Conclusion: Shifting from Writing Infrastructure to Building Products",
+          "thumbnail": "https://i.ytimg.com/vi/UyoVmQLekBc/hqdefault_1066166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAYv4__SUjX1xhZrLT3ztuxVTEW-w",
+          "time_start": 1047
+        }
+      ]
+    },
+    {
+      "position_on_page": 21,
+      "title": "Don't learn AI Agents without Learning these Fundamentals",
+      "link": "https://www.youtube.com/watch?v=ZaPbP9DwBOE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=ZaPbP9DwBOE",
+      "video_id": "ZaPbP9DwBOE",
+      "channel": {
+        "name": "KodeKloud",
+        "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
+        "link": "https://www.youtube.com/@KodeKloud",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/_pHLjGmYVp9Qv6r57IhDnEsej2tgpxSyBzD8kUUvDetLLPLGSkDlh77JLxtchccZhBwG8iqq=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 1550713,
+      "length": "56:40",
+      "description": "AI Agents Labs for Free: https://kode.wiki/3Wh4DZ6 Learn everything about AI agents from scratch in this comprehensive tutorial.",
+      "extensions": [
+        "Beginner",
+        "Overview"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/ZaPbP9DwBOE/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCoSqlIEGJKowjqjWG3cciSQ4EvIw",
+        "rich": "https://i.ytimg.com/an_webp/ZaPbP9DwBOE/mqdefault_6s.webp?du=3000&sqp=CNWd7NgG&rs=AOn4CLAwGI8N_vXosk41XjcipEKM2GdqTw"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to AI Agents",
+          "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/hqdefault_30000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLClmfIY6f3OwDFhzjdt4zrPtv1Hig",
+          "time_start": 0
+        },
+        {
+          "title": "How LLMs work in real time?",
+          "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/hqdefault_45833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCw-wgUySNDUClRI1gqwn9P1KjjgQ",
+          "time_start": 40
+        },
+        {
+          "title": "Embeddings & Vector Representations",
+          "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/hqdefault_311800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBnLzmcmkkj9mYOu7LGKxcVHTeqZQ",
+          "time_start": 296
+        },
+        {
+          "title": "How LangChain works?",
+          "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/hqdefault_357766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBKTuQVBjizBCmlvXxdz8ThQIckng",
+          "time_start": 356
+        },
+        {
+          "title": "Practice Labs - Your First AI API Call",
+          "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/hqdefault_626866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA-JwH_dhaLy5gbK7q_x0QN5a73QA",
+          "time_start": 612
+        },
+        {
+          "title": "Practice Labs - LangChain",
+          "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/hqdefault_919233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDiW2MQw3g37JG-TR4KaqQGm-rlTA",
+          "time_start": 897
+        },
+        {
+          "title": "Prompt Engineering Techniques",
+          "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/hqdefault_1090300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBfdOKfwYMDaj5EyqRLAtl6s1oW8w",
+          "time_start": 1077
+        },
+        {
+          "title": "Practice Labs - Master Prompt Engineering",
+          "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/hqdefault_1303133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCs5CKojiWneR98XNFOmbgL0ho5YA",
+          "time_start": 1281
+        },
+        {
+          "title": "Vector Databases Deep Dive",
+          "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/hqdefault_1499100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBTTl4pU4nt7PuTD2mYdBWTJpYpWg",
+          "time_start": 1486
+        },
+        {
+          "title": "Practice Labs - Build Semantic Search Engine",
+          "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/hqdefault_1910166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAxmdes-7_4XiaUJ1ay_0Z-60aebg",
+          "time_start": 1887
+        },
+        {
+          "title": "RAG (Retrieval Augmented Generation)",
+          "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/hqdefault_2125033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBacN56jndnwsSwYYtXe6wGvAEQHA",
+          "time_start": 2115
+        },
+        {
+          "title": "Practice Labs - RAG Implementation",
+          "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/hqdefault_2320033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCsrCvMA1v7lkSOC18HN2FSeJumDQ",
+          "time_start": 2294
+        },
+        {
+          "title": "LangGraph for AI Workflows",
+          "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/hqdefault_2534100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDo5K_wvGkBdks61nZKionLd2-J8Q",
+          "time_start": 2534
+        },
+        {
+          "title": "Practice Labs - Build Stateful AI Workflow",
+          "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/hqdefault_2771933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBdD7uD-me1AuAOaFlscZUaFX4xrw",
+          "time_start": 2751
+        },
+        {
+          "title": "Model Context Protocol (MCP)",
+          "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/hqdefault_2959000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBs1p6iKyktRwEqVZfjq0kO9vI0Sg",
+          "time_start": 2931
+        },
+        {
+          "title": "Practice Labs - Advanced MCP Concepts",
+          "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/hqdefault_3145933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA0vrzamUcIrdR3YA7XdLArM34grQ",
+          "time_start": 3116
+        },
+        {
+          "title": "Conclusion",
+          "thumbnail": "https://i.ytimg.com/vi/ZaPbP9DwBOE/hqdefault_3324833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAqYdq4LhrG5p8Lk6nInu9CHs9GTA",
+          "time_start": 3321
+        }
+      ]
+    },
+    {
+      "position_on_page": 22,
+      "title": "Build your FIRST AI Agent with Claude (in 5 mins)",
+      "link": "https://www.youtube.com/watch?v=7cX9Jqgi7_I",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=7cX9Jqgi7_I",
+      "video_id": "7cX9Jqgi7_I",
+      "channel": {
+        "name": "Jay E | RoboNuggets",
+        "channel_id": "UCgscS8mBsQZ5sFRkJIFWD7Q",
+        "link": "https://www.youtube.com/@RoboNuggets",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/mIeH8O3QffYUPITAAhUGoeUhN_4fTWnVRdZvSThNYyrXc4R17LPNclHNoQ6fEX68lTOIxRo-OQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2w ago",
+      "views": 270082,
+      "length": "5:47",
+      "description": "Jay --- Timestamps 00:00 - Intro 00:15 - What an AI agent actually is 00:33 - Set up Claude Code 00:46 - Pick the model and the ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/7cX9Jqgi7_I/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD601de24DmRJrH9STQp26SPVSUrQ",
+        "rich": "https://i.ytimg.com/an_webp/7cX9Jqgi7_I/mqdefault_6s.webp?du=3000&sqp=CMCo7NgG&rs=AOn4CLC3CdbiqmZFcTEYVv2gTAhihN4bwg"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/7cX9Jqgi7_I/hqdefault_10266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAux6eKaPMh1-Pmdh4bND5YZO29ug",
+          "time_start": 0
+        },
+        {
+          "title": "What an AI agent actually is",
+          "thumbnail": "https://i.ytimg.com/vi/7cX9Jqgi7_I/hqdefault_22266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCwLvPYMZs-dw11pWW3BdYKMPyETw",
+          "time_start": 15
+        },
+        {
+          "title": "Set up Claude Code",
+          "thumbnail": "https://i.ytimg.com/vi/7cX9Jqgi7_I/hqdefault_44833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB-T1MQzY5kUhmVxAQ5Jn0n7rnycQ",
+          "time_start": 33
+        },
+        {
+          "title": "Pick the model and the mode",
+          "thumbnail": "https://i.ytimg.com/vi/7cX9Jqgi7_I/hqdefault_46233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD9P-2VwN3kJ-UvrPYyOtgpYlCfjQ",
+          "time_start": 46
+        },
+        {
+          "title": "Give your agent a memory",
+          "thumbnail": "https://i.ytimg.com/vi/7cX9Jqgi7_I/hqdefault_107833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDvAIysrncP_49S9ceKMeCngT1DyQ",
+          "time_start": 96
+        },
+        {
+          "title": "Make it a to-do list agent",
+          "thumbnail": "https://i.ytimg.com/vi/7cX9Jqgi7_I/hqdefault_153100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDao7xAIbfQVFRqTDo0Uy203tqe1g",
+          "time_start": 145
+        },
+        {
+          "title": "Command it from your phone",
+          "thumbnail": "https://i.ytimg.com/vi/7cX9Jqgi7_I/hqdefault_197966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAug0vxeBMSReu63IqdNR77SsLrsg",
+          "time_start": 179
+        },
+        {
+          "title": "Build your own to-do app",
+          "thumbnail": "https://i.ytimg.com/vi/7cX9Jqgi7_I/hqdefault_228900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDs6wLzcopUAGLm0odbN7K0Cfg4Zg",
+          "time_start": 205
+        },
+        {
+          "title": "Put it on a routine",
+          "thumbnail": "https://i.ytimg.com/vi/7cX9Jqgi7_I/hqdefault_283833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCTj6jfGUlYwkKwasIMZZTp4tdrew",
+          "time_start": 259
+        },
+        {
+          "title": "Turn it into a reusable skill",
+          "thumbnail": "https://i.ytimg.com/vi/7cX9Jqgi7_I/hqdefault_293100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBh41ozamaHNG78_eiksKOpo52ksQ",
+          "time_start": 293
+        }
+      ]
+    },
+    {
+      "position_on_page": 23,
+      "title": "How to Set Up AI Agents in 2026 (Use this FREE AI Tool)",
+      "link": "https://www.youtube.com/watch?v=qfXxWLxNGuM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=qfXxWLxNGuM",
+      "video_id": "qfXxWLxNGuM",
+      "channel": {
+        "name": "Youri van Hofwegen",
+        "channel_id": "UCdR7eGozLjafYMTd2BFnJaQ",
+        "link": "https://www.youtube.com/@Yourivanhofwegen",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/aJ29Msud19ay5o9d5508j-le6SnKj2oYPbXMuZP-O-uG0zsmbx6OYB8KgJ6fJLNhCg22NJDgr2Q=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3mo ago",
+      "views": 130645,
+      "length": "12:57",
+      "description": "Host Your AI Agent with Hostinger https://www.hostg.xyz/SHJvp Use This FREE AI Tool to Setup Your Agent ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/qfXxWLxNGuM/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBIXKQlLBv8hvEZmUF5iVcSLmum2w",
+        "rich": "https://i.ytimg.com/an_webp/qfXxWLxNGuM/mqdefault_6s.webp?du=3000&sqp=CIKk7NgG&rs=AOn4CLChPhj5fKAnw4dV5gfUhF7Zb4K7cQ"
+      }
+    },
+    {
+      "position_on_page": 24,
+      "title": "How to Build a 1-Person Business with AI Agents",
+      "link": "https://www.youtube.com/watch?v=YD8uRumP8cM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=YD8uRumP8cM",
+      "video_id": "YD8uRumP8cM",
+      "channel": {
+        "name": "Dan Martell",
+        "channel_id": "UCA-mWX9CvCTVFWRMb9bKc9w",
+        "link": "https://www.youtube.com/@danmartell",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/UXvxGZtvq_j-evOSqBKYusUMjckr_D6bP3UTcqyDWV_DgnnUdHOwjEJmS9rezRCNq_jjKjO_=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3w ago",
+      "views": 317665,
+      "length": "31:01",
+      "description": "Join me for the AI Freedom Workshop: https://go.danmartell.com/aifw-yt-video-lf755 ✓ Get Your FREE AI Company Operating ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/YD8uRumP8cM/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB9GmHy_a1itXJWg1jygchxDG5bZQ",
+        "rich": "https://i.ytimg.com/an_webp/YD8uRumP8cM/mqdefault_6s.webp?du=3000&sqp=CLCn7NgG&rs=AOn4CLDTzk5QWa0yVA_u1xQKFeWTbblNRA"
+      }
+    },
+    {
+      "position_on_page": 25,
+      "title": "AI Agents For Beginners – OpenClaw Case Study",
+      "link": "https://www.youtube.com/watch?v=AZDSpS5v57w",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=AZDSpS5v57w",
+      "video_id": "AZDSpS5v57w",
+      "channel": {
+        "name": "freeCodeCamp.org",
+        "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+        "link": "https://www.youtube.com/@freecodecamp",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lGRc-05M2OoE1ejQdxeFhyP7OkJg9h4Y-7CK_5je3QqFI=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5mo ago",
+      "views": 280600,
+      "length": "3:05:58",
+      "description": "AI can feel overwhelming, but this hands-on course makes it practical, approachable, and fun. You will start with AI fundamentals ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/AZDSpS5v57w/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAWl5BeQF5xQctun56V9mljMi7J3A",
+        "rich": "https://i.ytimg.com/an_webp/AZDSpS5v57w/mqdefault_6s.webp?du=3000&sqp=CPTm69gG&rs=AOn4CLBBY0i42i-w9kce9gi38h8s2QEtMQ"
+      },
+      "chapters": [
+        {
+          "title": "Course Welcome & Architecture Fundamentals",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_1866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBnoAP-xh4GlWW-nXlJFImQx8Kbaw",
+          "time_start": 0
+        },
+        {
+          "title": "Hallucinations, Model Evolution, & Competitors",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_474066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDmzMcMYAqYQLz_q0PqCpD0oPdGcw",
+          "time_start": 474
+        },
+        {
+          "title": "Developer Fundamentals & Working with APIs",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_930100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDJ3za06JeiGEoW94L1OW-EQJyT9w",
+          "time_start": 923
+        },
+        {
+          "title": "Token Economics & Managing Context Windows",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_1103066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCYll3CQrCizcwVFmuWF1Kjod2puA",
+          "time_start": 1074
+        },
+        {
+          "title": "API Message Roles & Prompt Engineering Nuances",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_1873333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBebqdva6qSCOVKAxUnfCneoEf20w",
+          "time_start": 1873
+        },
+        {
+          "title": "Hands-On Lab: Practice Labs & First API Call",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_2332200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3Bwia_i5POpjSFYVO2SgAgF-yeA",
+          "time_start": 2309
+        },
+        {
+          "title": "Multi-Turn History, API Costs, & Trade-offs",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_2726166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA3L4O-2H68s826MP76mfRK6eapUg",
+          "time_start": 2701
+        },
+        {
+          "title": "Architecture Overview: Tool Schemas & Execution Loops",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_3073933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCdDl4LwIaQQNvYXrqnqma-XjO8iA",
+          "time_start": 3068
+        },
+        {
+          "title": "Predefined AI Workflows vs. Autonomous Agents",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_3524100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC0xftePqDreT1weMze3LqyZQiCqw",
+          "time_start": 3500
+        },
+        {
+          "title": "The Core Loop: Perceive, Reason, Act",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_4106900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA6iABCLuLwYThr9OIqJXQwa-i1jA",
+          "time_start": 4096
+        },
+        {
+          "title": "Hands-On Lab: Engineering the Standard `While` Loop",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_4395033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBTjw44Kcsog4sxGagVt1vCSOFKdw",
+          "time_start": 4395
+        },
+        {
+          "title": "Planning Limits, Brittle Logic, & Mitigation Guardrails",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_4873000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAQ5P4FYIVMpojX7JGwLjvsTFhQDA",
+          "time_start": 4873
+        },
+        {
+          "title": "Memory Managers: Sliding Windows & Vector DBs",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_5191000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDbGsJWE_xL4K6NCFtn8LYLS754IQ",
+          "time_start": 5179
+        },
+        {
+          "title": "Multi-Agent Frameworks & Inter-Agent Communication",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_5653933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDSc66KNnw65M2Q0w3mXhew1g3Afw",
+          "time_start": 5636
+        },
+        {
+          "title": "Deconstructing Production Failures & Error Handling",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_6217900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBy1zeZJrZTqsNW25npmZ23HmGzKw",
+          "time_start": 6188
+        },
+        {
+          "title": "Grounding Data & Prepackaged Frameworks (LangChain, Mastra)",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_6767900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA1-XxFFCCRzEkftkZ1p1SwB8CtOw",
+          "time_start": 6740
+        },
+        {
+          "title": "Hands-On Lab: Building a Production Personal Assistant",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_7235900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDZeeevwe3vQcW2tI0LIGCe8RyeuA",
+          "time_start": 7225
+        },
+        {
+          "title": "OpenClaw Codebase Tour & File Architecture",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_7773000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAKbf9-rsUQSvaW3qsLDkoKRCadyQ",
+          "time_start": 7765
+        },
+        {
+          "title": "Custom Layouts, Terminal Interfaces, & Concurrency Locks",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_8092833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD5vC1qvytc-oW7O8bDL8y2I5EMEQ",
+          "time_start": 8079
+        },
+        {
+          "title": "Testing Non-Deterministic Agents & LLM-as-a-Judge Evals",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_9044733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAl7kQTcwXPbcEVfkuryaiDmEmWsw",
+          "time_start": 9044
+        },
+        {
+          "title": "Observability, Tracking Performance Metrics, & Optimization Levers",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_9587233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD8UwoxDkKJEEHUpLJ6wMdFclr4_g",
+          "time_start": 9570
+        },
+        {
+          "title": "Agent Security, Advanced Prompt Assemblies, & Wrap-up",
+          "thumbnail": "https://i.ytimg.com/vi/AZDSpS5v57w/hqdefault_10315266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBEPKVruu4RkGkvanIQYSKcDfPf0Q",
+          "time_start": 10315
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=AI+Agents+tutorial&gl=us&hl=en",
+    "next": "https://www.youtube.com/results?gl=us&hl=en&search_query=AI%20Agents%20tutorial&sp=SBSCAQtGd09UczRVeFFTNIIBC2hMSlRjVkhXOF9JggELWXdTVC00YlF6R2uCAQtFSDVqeDVxUGFiVYIBC1NKeXdVNFVRcnlRggELdzBIMS1iMDQ0S1mCAQtCbTg0QkF0T2ZRd4IBC2M2SHhudTRKb093ggELZUE5WmYyLXFZWU2CAQtMTmtBVzRTU2dkWYIBC1A5MmExTG9maURjggELSFROejRMMlhNNTiCAQtIZElfYVl6Z0pJZ4IBC01aaGpraTd0NnA4ggELVXlvVm1RTGVrQmOCAQtaYVBiUDlEd0JPRYIBCzdjWDlKcWdpN19JggELcWZYeFdMeE5HdU2CAQtZRDh1UnVtUDhjTYIBC0FaRFNwUzV2NTd3sgEGCgQIGRAC",
+    "next_page_token": "SBSCAQtGd09UczRVeFFTNIIBC2hMSlRjVkhXOF9JggELWXdTVC00YlF6R2uCAQtFSDVqeDVxUGFiVYIBC1NKeXdVNFVRcnlRggELdzBIMS1iMDQ0S1mCAQtCbTg0QkF0T2ZRd4IBC2M2SHhudTRKb093ggELZUE5WmYyLXFZWU2CAQtMTmtBVzRTU2dkWYIBC1A5MmExTG9maURjggELSFROejRMMlhNNTiCAQtIZElfYVl6Z0pJZ4IBC01aaGpraTd0NnA4ggELVXlvVm1RTGVrQmOCAQtaYVBiUDlEd0JPRYIBCzdjWDlKcWdpN19JggELcWZYeFdMeE5HdU2CAQtZRDh1UnVtUDhjTYIBC0FaRFNwUzV2NTd3sgEGCgQIGRAC"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&gl=us&hl=en&search_query=AI+Agents+tutorial",
+    "next": "https://serpapi.com/search.json?engine=youtube&gl=us&hl=en&search_query=AI+Agents+tutorial&sp=SBSCAQtGd09UczRVeFFTNIIBC2hMSlRjVkhXOF9JggELWXdTVC00YlF6R2uCAQtFSDVqeDVxUGFiVYIBC1NKeXdVNFVRcnlRggELdzBIMS1iMDQ0S1mCAQtCbTg0QkF0T2ZRd4IBC2M2SHhudTRKb093ggELZUE5WmYyLXFZWU2CAQtMTmtBVzRTU2dkWYIBC1A5MmExTG9maURjggELSFROejRMMlhNNTiCAQtIZElfYVl6Z0pJZ4IBC01aaGpraTd0NnA4ggELVXlvVm1RTGVrQmOCAQtaYVBiUDlEd0JPRYIBCzdjWDlKcWdpN19JggELcWZYeFdMeE5HdU2CAQtZRDh1UnVtUDhjTYIBC0FaRFNwUzV2NTd3sgEGCgQIGRAC",
+    "next_page_token": "SBSCAQtGd09UczRVeFFTNIIBC2hMSlRjVkhXOF9JggELWXdTVC00YlF6R2uCAQtFSDVqeDVxUGFiVYIBC1NKeXdVNFVRcnlRggELdzBIMS1iMDQ0S1mCAQtCbTg0QkF0T2ZRd4IBC2M2SHhudTRKb093ggELZUE5WmYyLXFZWU2CAQtMTmtBVzRTU2dkWYIBC1A5MmExTG9maURjggELSFROejRMMlhNNTiCAQtIZElfYVl6Z0pJZ4IBC01aaGpraTd0NnA4ggELVXlvVm1RTGVrQmOCAQtaYVBiUDlEd0JPRYIBCzdjWDlKcWdpN19JggELcWZYeFdMeE5HdU2CAQtZRDh1UnVtUDhjTYIBC0FaRFNwUzV2NTd3sgEGCgQIGRAC"
+  }
+}

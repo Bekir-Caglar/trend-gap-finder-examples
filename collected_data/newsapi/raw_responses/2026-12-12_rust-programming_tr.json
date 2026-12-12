@@ -1,0 +1,19 @@
+{
+  "status": "ok",
+  "totalResults": 1,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Deniz Çakmak",
+      "title": "Yapay zeka sıfırdan işlemci tasarladı: 4,6 kat daha verimli!",
+      "description": "Architect Labs, tamamen yapay zeka tarafından tasarlanan CPU mimarisini tanıttı. Şirket, tasarımın geleneksel işlemcilere kıyasla watt başına 4,59 kat yüksek performans sunduğunu iddia ediyor.",
+      "url": "https://www.donanimhaber.com/yapay-zeka-sifirdan-islemci-tasarladi-4-6-kat-daha-verimli--213199",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213199/1200x675yapay-zeka-sifirdan-islemci-tasarladi-4-6-kat-daha-verimli.jpg",
+      "publishedAt": "2026-11-22T12:00:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta GörABD merkezli yapay zeka giriimi Architect Labs, tamamen yapay zeka sistemleri tarafndan sfrdan tasarlanan Frostbite isimli yeni CPU mimarisini … [+4705 chars]"
+    }
+  ]
+}

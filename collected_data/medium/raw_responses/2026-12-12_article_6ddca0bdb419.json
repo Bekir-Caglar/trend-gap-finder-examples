@@ -1,0 +1,33 @@
+{
+  "id": "6ddca0bdb419",
+  "title": "Why b Is Still 1: Callbacks in JavaScript and Why They Exist",
+  "subtitle": "Functions as values, synchronous and asynchronous callbacks, Node’s error-first pattern and callback nesting, with every example run on…",
+  "author": "c28610fcc570",
+  "publication_id": "*Self-Published*",
+  "published_at": "2026-12-12 06:10:42",
+  "last_modified_at": "2026-12-12 06:10:42",
+  "boosted_at": "",
+  "tags": [
+    "javascript",
+    "programming",
+    "web-development",
+    "nodejs",
+    "coding"
+  ],
+  "topics": [
+    "javascript"
+  ],
+  "claps": 0,
+  "voters": 0,
+  "word_count": 2007,
+  "responses_count": 0,
+  "reading_time": 8.273584905660377,
+  "url": "https://medium.com/@pshahlab/why-b-is-still-1-callbacks-in-javascript-and-why-they-exist-6ddca0bdb419",
+  "unique_slug": "why-b-is-still-1-callbacks-in-javascript-and-why-they-exist-6ddca0bdb419",
+  "image_url": "https://miro.medium.com/1*DoaHQXAmymJvo5nSgaPHSw.png",
+  "lang": "en",
+  "is_series": false,
+  "is_locked": false,
+  "is_shortform": false,
+  "top_highlight": ""
+}

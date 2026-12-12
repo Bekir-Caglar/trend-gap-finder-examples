@@ -1,0 +1,305 @@
+{
+  "status": "ok",
+  "totalResults": 23,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Akshar Prabhu Desai",
+      "title": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
+      "description": "FINOS CALM treats software architecture as versioned JSON validated by JSON Schema and Spectral rules, instead of hand-drawn diagrams that go stale. This lets AI coding agents check changes against organizational patterns and controls. Current limitations inc…",
+      "url": "https://www.infoq.com/articles/architecture-as-code-finos-calm/",
+      "urlToImage": "https://res.infoq.com/articles/architecture-as-code-finos-calm/en/smallimage/architecture-as-code-finos-calm-thumbnail-1796308409925.jpg",
+      "publishedAt": "2026-12-11T09:00:00Z",
+      "content": "<ul><li>Hand-drawn architecture diagrams fall out of sync with production systems almost immediately, leaving both human engineers and AI coding agents without a reliable map of system boundaries.</l… [+23913 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cloudtweaks.com"
+      },
+      "author": "Gary Bernstein",
+      "title": "How Generative AI and Cloud Computing Are Driving Enterprise Transformation",
+      "description": "Driving Enterprise Transformation The infusion of generative AI and cloud computing drives digital transformation and promotes business growth. This potent integration represents a shift in how companies approach technology solutions and enhances their abilit…",
+      "url": "https://cloudtweaks.com/2026/12/generative-ai-driving-enterprise-transformation/",
+      "urlToImage": "https://cloudtweaks.com/wp-content/uploads/2020/10/Gary-Bernstein.jpg",
+      "publishedAt": "2026-12-09T11:51:21Z",
+      "content": "The infusion of generative AI and cloud computing drives digital transformation and promotes business growth. This potent integration represents a shift in how companies approach technology solutions… [+8259 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Anamarija Pogorelec",
+      "title": "Cybersecurity jobs available right now: December 8, 2026",
+      "description": "Bot Detection Researcher HUMAN | Canada | Remote – View job details As a Bot Detection Researcher, you will analyze large datasets to develop and implement methods for detecting and blocking malicious bot activity. You will collaborate with a global team of r…",
+      "url": "https://www.helpnetsecurity.com/2026/12/08/cybersecurity-jobs-available-right-now-december-8-2026/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2024/03/11140413/cybersecurity_jobs-2-1500.webp",
+      "publishedAt": "2026-12-08T04:38:43Z",
+      "content": "Bot Detection Researcher\r\nHUMAN | Canada | Remote – View job details\r\nAs a Bot Detection Researcher, you will analyze large datasets to develop and implement methods for detecting and blocking malici… [+6510 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Radarbg.com"
+      },
+      "author": "Radarbg",
+      "title": "Show HN: Pay-per-call B2B/dev APIs over HTTP 402 (x402), $0.001–$0.005/call",
+      "description": "Article URL: https://radarbg.com/x402\nComments URL: https://news.ycombinator.com/item?id=50800137\nPoints: 1\n# Comments: 0",
+      "url": "https://radarbg.com/x402",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T20:25:11Z",
+      "content": "No account, no API key, no subscription. AI agents pay per call in USDC on Base (eip155:8453) from $0.001/call via HTTP 402 Payment Required (x402 v2 + MPP). Charged only when results are returned.\r\n… [+94997 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Economictimes.com"
+      },
+      "author": "Spotlight Wire",
+      "title": "An evening of innovation, insights, networking: Technophiles India hosts 8th edition of Sundowner with DevOps",
+      "description": "On November 20, 2026, Mumbai played host to the 8th Edition of Sundowner with DevOps, a premier gathering for technology enthusiasts. The event showcased leaders sharing insights on the latest advancements and challenges in the tech landscape, emphasizing the…",
+      "url": "https://m.economictimes.com/tech/technology/an-evening-of-innovation-insights-networking-technophiles-india-hosts-8th-edition-of-sundowner-with-devops/articleshow/136528377.cms",
+      "urlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-163792,resizemode-75,msid-136528377/tech/technology/an-evening-of-innovation-insights-networking-technophiles-india-hosts-8th-edition-of-sundowner-with-devops.jpg",
+      "publishedAt": "2026-12-07T12:10:46Z",
+      "content": "The technology landscape continues to evolve at a rapid pace, reshaping how organisations build, secure and scale their digital infrastructure. As businesses navigate emerging technologies and changi… [+7783 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "Mobile-Security-Framework-MobSF v4.7.1",
+      "description": "Automated mobile application security testing framework for Android, iOS, and Windows. Performs static and dynamic analysis, malware detection, and API security testing with CI/CD integration.",
+      "url": "https://kitploit.com/en/posts/mobile-security-framework-mobsf-669dd7fc519f8632",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/254/51331125a694549d7040d3a8811f3ebd06fc3e86b747e136cabbe37b6297a4f5.png",
+      "publishedAt": "2026-12-07T04:58:27Z",
+      "content": "Mobile Security Framework (MobSF) is a security research platform for Android, iOS, and Windows apps, used for mobile application security, penetration testing, malware analysis, and privacy analysis… [+1494 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisomarketplace.com"
+      },
+      "author": "Ciso Marketplace Team",
+      "title": "Estate Health Case Study: Dependency Triage and Trimming the Fat | CISO Marketplace",
+      "description": "149 critical dependency alerts turned out to be a handful of causes: two packages drove 60% of them, and one retired folder drove hundreds more. How we ranked by asset, fixed in waves, removed 50 packages nothing used, caught two errors in our own reporting, …",
+      "url": "https://cisomarketplace.com/blog/estate-health-dependency-triage-trimming-the-fat-case-study",
+      "urlToImage": "https://cisomarketplace.com/images/blog/estate-health-dependency-triage-trimming-the-fat-case-study.webp",
+      "publishedAt": "2026-12-05T17:59:09Z",
+      "content": "Pillar 02 · DevSecOps of the CISO Marketplace Services program. On 4 and 5 December 2026 we worked through the dependency backlog across our own estate: the sites, tools and Workers behind CISO Marke… [+15431 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Sara Buffington, Sean McCormick, Jaleh Reeves",
+      "title": "333% 3-year ROI, payback in under 6 months: Forrester Total Economic Impact™ of Red Hat OpenShift",
+      "description": "Applications don’t live in a single place anymore. They run on-premise and in the cloud, in virtual machines (VMs) and in containers, and each environment comes with its own set of tools and security standards. That sprawl makes it harder for platform teams t…",
+      "url": "https://www.redhat.com/en/blog/333-3-year-roi-payback-under-6-months-forrester-total-economic-impact-red-hat-openshift",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/Openshift-2026_c.png",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "content": "Applications dont live in a single place anymore. They run on-premise and in the cloud, in virtual machines (VMs) and in containers, and each environment comes with its own set of tools and security … [+5029 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Why GitLab Stock Skyrocketed Today",
+      "description": "Shares of GitLab (NASDAQ:GTLB) charged sharply higher on Wednesday, climbing as much as 22.7%. As of 11:57 a.m. ET, the stock was still up 10.3%.\nThe catalyst that sent the software-as-a-service (SaaS) and DevSecOps (software development, operations, and secu…",
+      "url": "https://biztoc.com/x/1eaf5367154c4396",
+      "urlToImage": "https://cdn.biztoc.com/1eaf5367154c4396_s.webp",
+      "publishedAt": "2026-12-02T18:25:04Z",
+      "content": "Shares of GitLab (NASDAQ:GTLB) charged sharply higher on Wednesday, climbing as much as 22.7%. As of 11:57 a.m. ET, the stock was still up 10.3%.The catalyst that sent the software-as-a-service (SaaS… [+150 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Anamarija Pogorelec",
+      "title": "Cybersecurity jobs available right now: December 1, 2026",
+      "description": "Cyber Security Analyst Dunnes Stores | Ireland | On-site – View job details As a Cyber Security Analyst, you will lead complex incident investigations, design and validate detection use cases, and drive vulnerability and attack surface management. You will al…",
+      "url": "https://www.helpnetsecurity.com/2026/12/01/cybersecurity-jobs-available-right-now-december-1-2026/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2024/03/11140416/cybersecurity_jobs-1-1500.webp",
+      "publishedAt": "2026-12-01T05:00:38Z",
+      "content": "Cyber Security Analyst\r\nDunnes Stores | Ireland | On-site – View job details\r\nAs a Cyber Security Analyst, you will lead complex incident investigations, design and validate detection use cases, and … [+6886 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "strix v1.8.0",
+      "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+      "url": "https://kitploit.com/en/posts/strix-b42ea3cc4b2f23a2",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/2/d047c43ce0248573d8e04dcff4ba48d57413c614d6c0feb9c13b0d20a7f9efc4.png",
+      "publishedAt": "2026-12-01T00:30:29Z",
+      "content": "[!TIP]\r\nNew! Strix integrates seamlessly with GitHub Actions and CI/CD pipelines. Automatically scan for vulnerabilities on every pull request and block insecure code before it reaches production - G… [+4214 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Humandex.ai"
+      },
+      "author": "sigitov",
+      "title": "Show HN: Do AIs get \"Who wants to be hired?\" authors wrong?",
+      "description": "Here hundreds of people post their resumes every month in the \"Who wants to be hired?\" thread (tomorrow, December 1, we expect a new post).Lately hiring has changed radically. Recruiters increasingly search for candidates directly through AI, not through Link…",
+      "url": "https://humandex.ai/hn",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T20:21:42Z",
+      "content": "For each poster with a real name in their résumé, site or post, ChatGPT, Gemini and Perplexity get one question: Who is [name], [role] in [city]?. Each answer is compared with what the person wrote a… [+47395 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Stackoverflow.blog"
+      },
+      "author": "Saqib Jan",
+      "title": "Prompt Injection Fixes Need Regression Tests",
+      "description": "Founded in 2008, Stack Overflow’s public platform is used by nearly everyone who codes to learn, share their knowledge, collaborate, and build their careers.",
+      "url": "https://stackoverflow.blog/2026/11/24/prompt-injection-fixes-need-regression-tests/",
+      "urlToImage": "https://stackoverflow.blog/apple-touch-icon.png",
+      "publishedAt": "2026-11-24T16:24:41Z",
+      "content": "A patched injection could come back after, say, a model upgrade with no change to the prompt. And catching it most often lies in simple delivery habits, like having a test that runs on every build.\r\n… [+8025 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "0.118"
+      },
+      "author": "Anamarija Pogorelec",
+      "title": "Cybersecurity jobs available right now: November 24, 2026",
+      "description": "Applied Cyber, Detections Doppel | USA | Remote – View job details As an Applied Cyber, Detections, you will support customer detection operations, implement and optimize detection logic, and automate alert triage across web domains, social media, and other d…",
+      "url": "https://10.51.0.118/2026/11/24/cybersecurity-jobs-available-right-now-november-24-2026/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2024/03/11140410/cybersecurity_jobs-4-1500.webp",
+      "publishedAt": "2026-11-23T23:30:54Z",
+      "content": "Applied Cyber, Detections\r\nDoppel | USA | Remote – View job details\r\nAs an Applied Cyber, Detections, you will support customer detection operations, implement and optimize detection logic, and autom… [+8440 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Olga Bedrina",
+      "title": "Best GitHub Actions Alternatives in 2026: What 838 Organizations Actually Use",
+      "description": "GitHub Actions is the default CI/CD tool for much of the industry, because it’s built into GitHub. But 2026 gave teams reasons to look around. On July 9, hosted runner jobs were delayed or failing for more than nine hours. In May, the Megalodon campaign pushe…",
+      "url": "https://blog.jetbrains.com/teamcity/2026/11/github-actions-alternatives/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/11/TC-social-BlogSocialShare-1280x720-1-2.png",
+      "publishedAt": "2026-11-23T07:56:19Z",
+      "content": "GitHub Actions is the default CI/CD tool for much of the industry, because it’s built into GitHub. But 2026 gave teams reasons to look around. \r\nOn July 9, hosted runner jobs were delayed or failing … [+26616 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Arik Yakir",
+      "title": "Enforcing zero-trust dependency policies in AWS CodeBuild with JFrog Curation",
+      "description": "Integrate JFrog Curation into an AWS CodeBuild pipeline to block vulnerable and malicious open source packages at download time. A package that violates policy returns an HTTP 403 (Access Denied) error that fails the build, so a risky dependency never becomes…",
+      "url": "https://aws.amazon.com/blogs/devops/enforcing-zero-trust-dependency-policies-in-aws-codebuild-with-jfrog-curation/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/7719a1c782a1ba91c031a682a0a2f8658209adbf/2026/11/13/DEVOPS-25086-featured-image.png",
+      "publishedAt": "2026-11-17T20:08:18Z",
+      "content": "Software supply chain attacks are rising sharply. JFrogs 2026 research recorded a 451% year-over-year increase in malicious npm packages, yet every application that pulls open source packages during … [+18294 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Industry News",
+      "title": "Detectify launches Agentic Tooling to verify vulnerabilities in live applications",
+      "description": "Detectify has launched Agentic Tooling. It lets organizations’ own AI agents, running in their own environments, proactively investigate suspected vulnerabilities and test whether they can be exploited in running applications. A new Security Ledger lets secur…",
+      "url": "https://www.helpnetsecurity.com/2026/11/17/detectify-agentic-tooling/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
+      "publishedAt": "2026-11-17T14:13:55Z",
+      "content": "Detectify has launched Agentic Tooling. It lets organizations own AI agents, running in their own environments, proactively investigate suspected vulnerabilities and test whether they can be exploite… [+4116 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Anamarija Pogorelec",
+      "title": "Cybersecurity jobs available right now: November 17, 2026",
+      "description": "Cybersecurity Architect Peraton | USA | On-site – View job details As a Cybersecurity Architect, you will integrate security into DevSecOps, implement and maintain security controls, and manage ATO packages in accordance with DoD, DAF and customer requirement…",
+      "url": "https://www.helpnetsecurity.com/2026/11/17/cybersecurity-jobs-available-right-now-november-17-2026/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2024/03/11140407/cybersecurity_jobs-3-1500.webp",
+      "publishedAt": "2026-11-17T05:00:33Z",
+      "content": "Cybersecurity Architect\r\nPeraton | USA | On-site – View job details\r\nAs a Cybersecurity Architect, you will integrate security into DevSecOps, implement and maintain security controls, and manage ATO… [+6761 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Duncan Riley",
+      "title": "Detectify’s Agentic Tooling lets AI agents test suspected flaws in running applications",
+      "description": "Swedish application security company Detectify AB today launched Agentic Tooling, a set of tools aimed at letting an organization’s own artificial intelligence agents test whether suspected vulnerabilities can be exploited in running applications. A new Secur…",
+      "url": "https://siliconangle.com/2026/11/16/detectifys-agentic-tooling-lets-ai-agents-test-suspected-flaws-in-running-applications/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/05/detectify.png",
+      "publishedAt": "2026-11-16T08:00:53Z",
+      "content": "Swedish application security company Detectify AB today launched Agentic Tooling, a set of tools aimed at letting an organization’s own artificial intelligence agents test whether suspected vulnerabi… [+4645 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": null,
+      "title": "Unlocking mission-critical innovation: Microsoft Azure Red Hat OpenShift IL5 is Now Available on JWCC",
+      "description": "As previously announced, Microsoft Azure Red Hat OpenShift on Microsoft Azure Government (MAG) has officially achieved Impact Level 5 (IL5) certification. This fully managed application platform is now available on the Joint Warfighting Cloud Capability (JWCC…",
+      "url": "https://www.redhat.com/en/blog/unlocking-mission-critical-innovation-microsoft-azure-red-hat-openshift-il5-now-available-jwcc",
+      "urlToImage": "https://www.redhat.com/themes/custom/rhdc/img/red-hat-social-share.jpg",
+      "publishedAt": "2026-11-16T00:00:00Z",
+      "content": "As previously announced, Microsoft Azure Red Hat OpenShift on Microsoft Azure Government (MAG) has officially achieved Impact Level 5 (IL5) certification. This fully managed application platform is n… [+4652 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": "Kitploit",
+      "title": "Mobile-Security-Framework-MobSF v4.6.6",
+      "description": "Automated mobile application security testing framework for Android, iOS, and Windows. Performs static and dynamic analysis, malware detection, and API security testing with CI/CD integration.",
+      "url": "https://kitploit.com/en/posts/mobile-security-framework-mobsf-364a18e7946b79c9",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/254/51331125a694549d7040d3a8811f3ebd06fc3e86b747e136cabbe37b6297a4f5.png",
+      "publishedAt": "2026-11-15T11:33:54Z",
+      "content": "Mobile Security Framework (MobSF) is a security research platform for Android, iOS, and Windows apps, used for mobile application security, penetration testing, malware analysis, and privacy analysis… [+1486 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Offsec.com"
+      },
+      "author": "OffSec Team",
+      "title": "Build a Training Plan Around Your Next Security Project",
+      "description": "Build a cyber training plan around your new project. Use OffSec Custom Learning Paths and labs to close skill gaps and track team readiness.\nThe post Build a Training Plan Around Your Next Security Project appeared first on OffSec.",
+      "url": "https://www.offsec.com/blog/build-a-training-plan-around-your-next-security-project/",
+      "urlToImage": "https://www.offsec.com/app/uploads/2026/11/Build-a-Training-Plan-Around-Your-Next-Security-Project-1200x628-1.png",
+      "publishedAt": "2026-11-12T18:30:10Z",
+      "content": "New technology brings new security challenges. But when organizations roll out AI tools, migrate to the cloud, or introduce new applications, they don’t always account for the skills their security t… [+9611 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Industry News",
+      "title": "Rubrik enhances DevOps Protection to preserve legitimate work during recovery",
+      "description": "Rubrik has announced cyber recovery capabilities for DevOps platforms Microsoft Azure DevOps and GitHub. With built-in anomaly detection, blast radius investigation, and surgical recovery, organizations will be able to detect suspicious activity on their code…",
+      "url": "https://www.helpnetsecurity.com/2026/11/11/rubrik-devops-protection/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
+      "publishedAt": "2026-11-11T12:01:53Z",
+      "content": "Rubrik has announced cyber recovery capabilities for DevOps platforms Microsoft Azure DevOps and GitHub. With built-in anomaly detection, blast radius investigation, and surgical recovery, organizati… [+2943 chars]"
+    }
+  ]
+}

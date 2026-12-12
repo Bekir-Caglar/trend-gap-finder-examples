@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "totalResults": 20,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Sabah.com.tr"
+      },
+      "author": "TİMUR SIRT",
+      "title": "TİMUR SIRT / Yapay zekâ ev internetinde arızayı azaltıyor",
+      "description": "Yapay zekâ destekli arıza analizi sabit internet kullanıcılarının destek deneyimini değiştiriyor. Türk Telekom saha denetimlerinde süre yüzde 98’e varan oranda azaldıDevamı için tıklayınız",
+      "url": "https://www.sabah.com.tr/yazarlar/sirt/2026/12/10/yapay-zeka-ev-internetinde-arizayi-azaltiyor",
+      "urlToImage": "https://iasbh.tmgrup.com.tr/e3154a/1200/675/0/0/2048/1150?u=https://isbh.tmgrup.com.tr/sbh/2026/12/09/yapay-zeka-ev-internetinde-arizayi-azaltiyor-1796836598732.jpeg",
+      "publishedAt": "2026-12-09T17:19:35Z",
+      "content": "Yapay zekâ destekli arıza analizi sabit internet kullanıcılarının destek deneyimini değiştiriyor. Türk Telekom saha denetimlerinde süre yüzde 98’e varan oranda azaldı Türk Telekom'un yapay zeka ve ot… [+9948 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "Artık OpenAI'ın yapay zeka ajanlarının da birer e-posta adresi var",
+      "description": "OpenAI, ChatGPT'nin yapay zeka ajanları Dot'lara özel e-posta adresleri oluşturma özelliği getirdi. Kullanıcılar artık Dot'lara doğrudan e-posta üzerinden görev verebilecek.",
+      "url": "https://www.donanimhaber.com/openai-yapay-zeka-ajanlarina-e-posta-adresi-veriyor--213957",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213957/1200x675openai-yapay-zeka-ajanlarina-e-posta-adresi-veriyor.jpg",
+      "publishedAt": "2026-12-09T16:30:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta Gör\r\nOpenAI, ChatGPT'nin sürekli çalan yapay zeka ajanlar Dot'lara kendilerine ait e-posta adresleri oluturma özellii ekledi. Kullanclar artk Chat… [+3352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anadolu Agency"
+      },
+      "author": "Dilara Zengin Okay",
+      "title": "OpenAI, Nvidia ve Microsoft yapay zeka ajanlarının birlikte çalışabilirliği için işbirliği yapacak",
+      "description": "OpenAI, Nvidia, Microsoft ve Notion, kullanıcıların bilgi ve bağlamlarını farklı yapay zeka ajanları arasında paylaşabilmesini sağlayacak standartların geliştirilmesi için işbirliği yapma taahhüdünde bulundu.",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-nvidia-ve-microsoft-yapay-zeka-ajanlarinin-birlikte-calisabilirligi-icin-isbirligi-yapacak/4151208",
+      "urlToImage": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/08/thumbs_b_c_b0fc45a6c55e006933f14e43e4809d1b.jpg",
+      "publishedAt": "2026-12-07T21:48:30Z",
+      "content": "Konuya ilikin oluturulan internet sitesinde yaymlanan açklamada, yapay zekann hzla deitii, gelecekte kullanlacak araç ve ürünlerin birçounun henüz icat edilmedii ve yapay zeka sistemleri gelitirilirk… [+1675 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "Apple, yapay zeka ajanları için App Store kurabilir",
+      "description": "Apple, uygulamalarla birlikte yapay zeka ajanlarının da indirilebileceği yeni bir App Store modeli üzerinde çalışıyor. Şirket, kullanıcılar adına işlem yapabilen ajanlara geçiş yapabilir.",
+      "url": "https://www.donanimhaber.com/apple-yapay-zeka-ajanlari-icin-app-store-kurabilir--213860",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213860/1200x675apple-yapay-zeka-ajanlari-icin-app-store-kurabilir.jpg",
+      "publishedAt": "2026-12-07T18:00:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta Gör\r\nApple, yapay zeka alanndaki rakiplerinin gerisinde kalmamak için yazlm ekosistemini dönütürmeye hazrlanyor. Aktarlanlara göre irket, iPhone u… [+3052 chars]"
+    }
+  ]
+}

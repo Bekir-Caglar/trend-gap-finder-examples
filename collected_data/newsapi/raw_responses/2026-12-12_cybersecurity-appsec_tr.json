@@ -1,0 +1,84 @@
+{
+  "status": "ok",
+  "totalResults": 6,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Ekrem71",
+      "title": "Siber Güvenlik Başkanlığı acil uyarı yayınladı, NemesIIS tehlike saçıyor",
+      "description": "NemesIIS adıyla açık kaynaklı istismar kodlarının yayınlanmasının ardından yüzlerce sunucuya siber saldırı olunca Siber Güvenlik Başkanlığı ülke çapında tarama başlattı.",
+      "url": "https://www.donanimhaber.com/nemesiis-tehlikesi--213991",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213991/1200x675nemesiis-tehlikesi.jpg",
+      "publishedAt": "2026-12-09T20:40:00Z",
+      "content": "Microsoft tarafından kısa süre önce .NET Framework içerisindeki Internet Information Services (IIS) üzerindeki ASP.NET uygulamalarını etkileyen ve kritik seviyede sınıflandırılan NemesIIS CVE-2026-14… [+1068 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hurriyet.com.tr"
+      },
+      "author": "Selin Irmak KAÇMAZ",
+      "title": "Dünya 72 saatlik kriz alarmında, listede Türkiye yok! Felakete karşı en büyük kozumuz evdeki o çanta mı?",
+      "description": "Avrupa’da derin dondurucuların siber saldırıyla ısıtılması, ABD’de hava trafiğinin saatlerce durması ve 33 ülkenin peş peşe yaptığı “72 saatlik hazırlık” çağrıları küresel ölçekte endişeyi büyüttü. Vatandaşlarına uyarıda bulunan ülkeler arasında yer almayan T…",
+      "url": "https://www.hurriyet.com.tr/gundem/dunya-72-saatlik-kriz-alarminda-listede-turkiye-yok-felakete-karsi-en-buyuk-kozumuz-evdeki-o-canta-mi-43396056",
+      "urlToImage": "https://image.hurimg.com/i/hurriyet/90/1200x675/6b0d7456bb1c24f618127a72.jpg",
+      "publishedAt": "2026-12-08T06:48:19Z",
+      "content": "BU ÇAĞRILARIN ARKASINDA NE VAR? “Devletlerin halkına hazırlık veya stok çağrısı yapmasının ardında gerçekten büyük çaplı bir siber saldırı ya da altyapı çökmesi ihtimali mi var, yoksa bu daha çok gen… [+12028 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Haberturk.com"
+      },
+      "author": null,
+      "title": "Vodafone ve İTÜ'den siber güvenlik akademisi",
+      "description": "Vodafone Business, İstanbul Teknik Üniversitesi iş birliğiyle hayata geçirdiği Siber Güvenlik Akademisi ile Türkiye’nin siber güvenlik alanındaki insan kaynağının gelişimine katkı sağlamayı hedefliyor. Beş haftalık çevrim içi programa, bir ay içinde Türkiye’n…",
+      "url": "https://www.haberturk.com/ekonomi/vodofone-business-ve-istanbul-teknik-universitesi-siber-guvenlik-akademisi-ni-hayata-gecirdi-3930005",
+      "urlToImage": "https://im.haberturk.com/l/2026/11/25/ver1795601400/3930005/jpg/1920x1080",
+      "publishedAt": "2026-11-25T11:27:43Z",
+      "content": "İşletmelerin dijital dönüşümüne uçtan uca çözümleriyle eşlik eden Vodafone Business, İstanbul Teknik Üniversitesi (İTÜ) iş birliğiyle Siber Güvenlik Akademisi’ni hayata geçirdi. Vodafone Business’ın … [+6723 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Haber7.com"
+      },
+      "author": "Hakan Erdi Uludağ",
+      "title": "Vodafone Business ve İTÜ, Siber Güvenlik Akademesi'ni hayata geçirdi",
+      "description": "Vodafone Business, İstanbul Teknik Üniversitesi iş birliğiyle hayata geçirdiği Siber Güvenlik Akademisi ile Türkiye’nin siber güvenlik alanındaki insan kaynağının gelişimine katkı sağlamayı hedefliyor.",
+      "url": "https://ekonomi.haber7.com/ekonomi/haber/3679723-vodafone-business-ve-itu-siber-guvenlik-akademesini-hayata-gecirdi",
+      "urlToImage": "https://i12.haber7.net//haber/haber7/og_image/2026/48/vodafone_business_ve_itu_siber_guvenlik_akademesini_hayata_gecirdi_1795603075_86.jpg",
+      "publishedAt": "2026-11-25T10:38:00Z",
+      "content": "İşletmelerin dijital dönüşümüne uçtan uca çözümleriyle eşlik eden Vodafone Business, İstanbul Teknik Üniversitesi (İTÜ) iş birliğiyle Siber Güvenlik Akademisi’ni hayata geçirdi. Vodafone Business’ın … [+6717 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Yusuf Akbaş",
+      "title": "Vodafone ve İTÜ’den Siber Güvenlik Akademisi: Ücretsiz online eğitim",
+      "description": "Vodafone Business ve İTÜ, siber güvenlik alanında uzman yetiştirmek için Siber Güvenlik Akademisi’ni başlattı. Programa ilk bir ayda 5 binden fazla başvuru yapıldı.",
+      "url": "https://www.donanimhaber.com/vodafone-ve-itu-den-siber-guvenlik-akademisi--213371",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213371/1200x675vodafone-ve-itu-den-siber-guvenlik-akademisi.jpg",
+      "publishedAt": "2026-11-25T10:30:10Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta GörDijitallemenin ve yapay zeka teknolojilerinin hz kazanmasyla birlikte siber saldrlar hem bireyler hem de iletmeler için ciddi bir risk haline g… [+3839 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sabah.com.tr"
+      },
+      "author": "TİMUR SIRT",
+      "title": "TİMUR SIRT / Türk Telekom’dan yapay zekâ destekli siber güvenlik hamlesi",
+      "description": "Yapay zekâ teknolojisi, siber saldırı düzenleyenlere yeni ve daha büyük hedef seçmelerini sağlıyor. Kurumların yapay zekâ saldırısına karşı da önlem almaları gerekiyor. Türk Telekom, siber güvenlik hamlesini yapay zekâ destekli teknolojiyle güçlendiriyor",
+      "url": "https://www.sabah.com.tr/yazarlar/sirt/2026/11/19/turk-telekomdan-yapay-zeka-destekli-siber-guvenlik-hamlesi",
+      "urlToImage": "https://iasbh.tmgrup.com.tr/e71824/1200/675/0/50/1566/930?u=https://isbh.tmgrup.com.tr/sbh/2026/11/19/1795050042455.jpeg",
+      "publishedAt": "2026-11-19T01:17:20Z",
+      "content": "Yapay zekâ teknolojisi, siber saldırı düzenleyenlere yeni ve daha büyük hedef seçmelerini sağlıyor. Kurumların yapay zekâ saldırısına karşı da önlem almaları gerekiyor. Türk Telekom, siber güvenlik h… [+9156 chars]"
+    }
+  ]
+}

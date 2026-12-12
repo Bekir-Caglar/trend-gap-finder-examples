@@ -1,0 +1,866 @@
+[
+  {
+    "value": "ai agents talking to each other",
+    "relevance": 1250,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+talking+to+each+other"
+  },
+  {
+    "value": "ai agents communicating with each other",
+    "relevance": 700,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+communicating+with+each+other"
+  },
+  {
+    "value": "ai agents explained",
+    "relevance": 602,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+explained"
+  },
+  {
+    "value": "ai agents create their own language",
+    "relevance": 601,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+create+their+own+language"
+  },
+  {
+    "value": "ai agents examples",
+    "relevance": 600,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+examples"
+  },
+  {
+    "value": "ai agents going rogue",
+    "relevance": 559,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+going+rogue"
+  },
+  {
+    "value": "ai agents neuralese",
+    "relevance": 558,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+neuralese"
+  },
+  {
+    "value": "ai agents for biology",
+    "relevance": 557,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+for+biology"
+  },
+  {
+    "value": "ai agents banking",
+    "relevance": 556,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+banking"
+  },
+  {
+    "value": "ai agents language",
+    "relevance": 555,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+language"
+  },
+  {
+    "value": "ai agents rogue",
+    "relevance": 554,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+rogue"
+  },
+  {
+    "value": "ai agents escape",
+    "relevance": 553,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+escape"
+  },
+  {
+    "value": "ai agents new language",
+    "relevance": 552,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+new+language"
+  },
+  {
+    "value": "ai agents speaking to each other",
+    "relevance": 551,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+speaking+to+each+other"
+  },
+  {
+    "value": "ai agents vs agentic ai",
+    "relevance": 550,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+vs+agentic+ai"
+  },
+  {
+    "value": "large language models use which two ai systems",
+    "relevance": 950,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+use+which+two+ai+systems"
+  },
+  {
+    "value": "large language models analyze data to generate which of the following",
+    "relevance": 750,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+analyze+data+to+generate+which+of+the+following"
+  },
+  {
+    "value": "large language models vs generative ai",
+    "relevance": 601,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+vs+generative+ai"
+  },
+  {
+    "value": "large language models explained",
+    "relevance": 600,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+explained"
+  },
+  {
+    "value": "large language models examples",
+    "relevance": 560,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+examples"
+  },
+  {
+    "value": "large language models (llms)",
+    "relevance": 559,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+%28llms%29"
+  },
+  {
+    "value": "large language models vs small language models",
+    "relevance": 558,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+vs+small+language+models"
+  },
+  {
+    "value": "large language models can predict the results of social science experiments",
+    "relevance": 557,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+can+predict+the+results+of+social+science+experiments"
+  },
+  {
+    "value": "large language models definition",
+    "relevance": 556,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+definition"
+  },
+  {
+    "value": "large language models cannot self-correct reasoning yet",
+    "relevance": 555,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+cannot+self-correct+reasoning+yet"
+  },
+  {
+    "value": "large language models are zero-shot reasoners",
+    "relevance": 554,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+are+zero-shot+reasoners"
+  },
+  {
+    "value": "large language models explained with a minimum of math and jargon",
+    "relevance": 553,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+explained+with+a+minimum+of+math+and+jargon"
+  },
+  {
+    "value": "large language models meaning",
+    "relevance": 552,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+meaning"
+  },
+  {
+    "value": "large language models explained briefly",
+    "relevance": 551,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+explained+briefly"
+  },
+  {
+    "value": "large language models (llm)",
+    "relevance": 550,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+%28llm%29"
+  },
+  {
+    "value": "model context protocol (mcp)",
+    "relevance": 900,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=model+context+protocol+%28mcp%29"
+  },
+  {
+    "value": "model context protocol servers",
+    "relevance": 601,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=model+context+protocol+servers"
+  },
+  {
+    "value": "model context protocol (mcp) servers",
+    "relevance": 600,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=model+context+protocol+%28mcp%29+servers"
+  },
+  {
+    "value": "model context protocol explained",
+    "relevance": 561,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=model+context+protocol+explained"
+  },
+  {
+    "value": "model context protocol server home assistant",
+    "relevance": 560,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=model+context+protocol+server+home+assistant"
+  },
+  {
+    "value": "model context protocol github",
+    "relevance": 559,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=model+context+protocol+github"
+  },
+  {
+    "value": "model context protocol examples",
+    "relevance": 558,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=model+context+protocol+examples"
+  },
+  {
+    "value": "model context protocol meaning",
+    "relevance": 557,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=model+context+protocol+meaning"
+  },
+  {
+    "value": "model context protocol specification",
+    "relevance": 556,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=model+context+protocol+specification"
+  },
+  {
+    "value": "model context protocol advanced topics",
+    "relevance": 555,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=model+context+protocol+advanced+topics"
+  },
+  {
+    "value": "model context protocol io",
+    "relevance": 554,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=model+context+protocol+io"
+  },
+  {
+    "value": "model context protocol client",
+    "relevance": 553,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=model+context+protocol+client"
+  },
+  {
+    "value": "model context protocol associate (mcpa)",
+    "relevance": 552,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=model+context+protocol+associate+%28mcpa%29"
+  },
+  {
+    "value": "model context protocol (mcp) security design considerations for ai-driven automation",
+    "relevance": 551,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=model+context+protocol+%28mcp%29+security+design+considerations+for+ai-driven+automation"
+  },
+  {
+    "value": "model context protocol documentation",
+    "relevance": 550,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=model+context+protocol+documentation"
+  },
+  {
+    "value": "ai agents communicating",
+    "relevance": 600,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+communicating"
+  },
+  {
+    "value": "ai agents for beginners",
+    "relevance": 560,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+for+beginners"
+  },
+  {
+    "value": "ai agents examples in real life",
+    "relevance": 554,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+examples+in+real+life"
+  },
+  {
+    "value": "ai agents can self govern",
+    "relevance": 552,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+can+self+govern"
+  },
+  {
+    "value": "ai agents banks",
+    "relevance": 551,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+banks"
+  },
+  {
+    "value": "ai agents meaning",
+    "relevance": 550,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+meaning"
+  },
+  {
+    "value": "claude code download",
+    "relevance": 601,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+download"
+  },
+  {
+    "value": "claude code pricing",
+    "relevance": 600,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+pricing"
+  },
+  {
+    "value": "claude code ai",
+    "relevance": 562,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+ai"
+  },
+  {
+    "value": "claude code install",
+    "relevance": 561,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+install"
+  },
+  {
+    "value": "claude code cli",
+    "relevance": 560,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+cli"
+  },
+  {
+    "value": "claude code review",
+    "relevance": 559,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+review"
+  },
+  {
+    "value": "claude code vs codex",
+    "relevance": 558,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+vs+codex"
+  },
+  {
+    "value": "claude code desktop",
+    "relevance": 557,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+desktop"
+  },
+  {
+    "value": "claude code mods",
+    "relevance": 556,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+mods"
+  },
+  {
+    "value": "claude code docs",
+    "relevance": 555,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+docs"
+  },
+  {
+    "value": "claude code free",
+    "relevance": 554,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+free"
+  },
+  {
+    "value": "claude code projects",
+    "relevance": 553,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+projects"
+  },
+  {
+    "value": "claude code subscription",
+    "relevance": 552,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+subscription"
+  },
+  {
+    "value": "claude code mode",
+    "relevance": 551,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+mode"
+  },
+  {
+    "value": "claude codex",
+    "relevance": 550,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+codex"
+  },
+  {
+    "value": "cybersecurity vulnerability management",
+    "relevance": 852,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=cybersecurity+vulnerability+management"
+  },
+  {
+    "value": "cybersecurity vulnerability affecting the f5 big-ip",
+    "relevance": 851,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=cybersecurity+vulnerability+affecting+the+f5+big-ip"
+  },
+  {
+    "value": "cybersecurity vulnerability news",
+    "relevance": 850,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=cybersecurity+vulnerability+news"
+  },
+  {
+    "value": "cybersecurity vulnerability assessment",
+    "relevance": 601,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=cybersecurity+vulnerability+assessment"
+  },
+  {
+    "value": "cybersecurity vulnerability management jobs",
+    "relevance": 600,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=cybersecurity+vulnerability+management+jobs"
+  },
+  {
+    "value": "cybersecurity vulnerability analyst",
+    "relevance": 559,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=cybersecurity+vulnerability+analyst"
+  },
+  {
+    "value": "cybersecurity vulnerability today",
+    "relevance": 558,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=cybersecurity+vulnerability+today"
+  },
+  {
+    "value": "cybersecurity vulnerability engineer",
+    "relevance": 557,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=cybersecurity+vulnerability+engineer"
+  },
+  {
+    "value": "cybersecurity vulnerability management tools",
+    "relevance": 556,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=cybersecurity+vulnerability+management+tools"
+  },
+  {
+    "value": "cybersecurity vulnerability definition",
+    "relevance": 555,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=cybersecurity+vulnerability+definition"
+  },
+  {
+    "value": "cybersecurity vulnerability scanning tools",
+    "relevance": 554,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=cybersecurity+vulnerability+scanning+tools"
+  },
+  {
+    "value": "cybersecurity vulnerability database",
+    "relevance": 553,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=cybersecurity+vulnerability+database"
+  },
+  {
+    "value": "cybersecurity vulnerability scanning",
+    "relevance": 552,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=cybersecurity+vulnerability+scanning"
+  },
+  {
+    "value": "cybersecurity vulnerability scanner",
+    "relevance": 551,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=cybersecurity+vulnerability+scanner"
+  },
+  {
+    "value": "cybersecurity vulnerability reproduction",
+    "relevance": 550,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=cybersecurity+vulnerability+reproduction"
+  },
+  {
+    "value": "data engineering master course spark hadoop kafka mongodb",
+    "relevance": 601,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=data+engineering+master+course+spark+hadoop+kafka+mongodb"
+  },
+  {
+    "value": "data engineering using kafka and spark structured streaming",
+    "relevance": 600,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=data+engineering+using+kafka+and+spark+structured+streaming"
+  },
+  {
+    "value": "data engineer spark interview questions",
+    "relevance": 553,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=data+engineer+spark+interview+questions"
+  },
+  {
+    "value": "data engineering kafka",
+    "relevance": 552,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=data+engineering+kafka"
+  },
+  {
+    "value": "data engineering project with kafka",
+    "relevance": 551,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=data+engineering+project+with+kafka"
+  },
+  {
+    "value": "data engineering spark",
+    "relevance": 550,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=data+engineering+spark"
+  },
+  {
+    "value": "react next js typescript tutorial",
+    "relevance": 601,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=react+next+js+typescript+tutorial"
+  },
+  {
+    "value": "react next js typescript tailwind css",
+    "relevance": 600,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=react+next+js+typescript+tailwind+css"
+  },
+  {
+    "value": "react next js typescript project",
+    "relevance": 559,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=react+next+js+typescript+project"
+  },
+  {
+    "value": "complete react next js & typescript projects",
+    "relevance": 558,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=complete+react+next+js+%26+typescript+projects"
+  },
+  {
+    "value": "react vs next js vs typescript",
+    "relevance": 557,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=react+vs+next+js+vs+typescript"
+  },
+  {
+    "value": "create react app next js typescript",
+    "relevance": 556,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=create+react+app+next+js+typescript"
+  },
+  {
+    "value": "next js 16 react 19 typescript",
+    "relevance": 555,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=next+js+16+react+19+typescript"
+  },
+  {
+    "value": "next js 15 react 19 typescript",
+    "relevance": 554,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=next+js+15+react+19+typescript"
+  },
+  {
+    "value": "next js react typescript tailwind",
+    "relevance": 553,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=next+js+react+typescript+tailwind"
+  },
+  {
+    "value": "typescript と react next js",
+    "relevance": 552,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=typescript+%E3%81%A8+react+next+js"
+  },
+  {
+    "value": "typescript と react/next.js でつくる実践 web アプリケーション",
+    "relevance": 551,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=typescript+%E3%81%A8+react%2Fnext.js+%E3%81%A7%E3%81%A4%E3%81%8F%E3%82%8B%E5%AE%9F%E8%B7%B5+web+%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+  },
+  {
+    "value": "typescript と react/next.js で作る実践 web アプリケーション開発",
+    "relevance": 550,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=typescript+%E3%81%A8+react%2Fnext.js+%E3%81%A7%E4%BD%9C%E3%82%8B%E5%AE%9F%E8%B7%B5+web+%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E9%96%8B%E7%99%BA"
+  },
+  {
+    "value": "kubernetes devops engineer",
+    "relevance": 1250,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+engineer"
+  },
+  {
+    "value": "kubernetes devops interview questions",
+    "relevance": 601,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+interview+questions"
+  },
+  {
+    "value": "kubernetes devops jobs",
+    "relevance": 600,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+jobs"
+  },
+  {
+    "value": "kubernetes devops certification",
+    "relevance": 561,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+certification"
+  },
+  {
+    "value": "kubernetes devops salary",
+    "relevance": 560,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+salary"
+  },
+  {
+    "value": "kubernetes devops course",
+    "relevance": 559,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+course"
+  },
+  {
+    "value": "kubernetes devops tools",
+    "relevance": 558,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+tools"
+  },
+  {
+    "value": "kubernetes devops interview questions and answers",
+    "relevance": 557,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+interview+questions+and+answers"
+  },
+  {
+    "value": "kubernetes devops handbook",
+    "relevance": 556,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+handbook"
+  },
+  {
+    "value": "kubernetes devops engineer salary",
+    "relevance": 555,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+engineer+salary"
+  },
+  {
+    "value": "kubernetes devops project",
+    "relevance": 554,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+project"
+  },
+  {
+    "value": "kubernetes devops engineer jobs",
+    "relevance": 553,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+engineer+jobs"
+  },
+  {
+    "value": "kubernetes devopscube",
+    "relevance": 552,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devopscube"
+  },
+  {
+    "value": "kubernetes devops directive",
+    "relevance": 551,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+directive"
+  },
+  {
+    "value": "kubernetes devops agent",
+    "relevance": 550,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+agent"
+  },
+  {
+    "value": "large language models develop novel social biases through adaptive exploration",
+    "relevance": 560,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+develop+novel+social+biases+through+adaptive+exploration"
+  },
+  {
+    "value": "large language models as optimizers",
+    "relevance": 550,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+as+optimizers"
+  },
+  {
+    "value": "flutter react native swift kotlin",
+    "relevance": 601,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=flutter+react+native+swift+kotlin"
+  },
+  {
+    "value": "flutter vs react native vs swift",
+    "relevance": 600,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=flutter+vs+react+native+vs+swift"
+  },
+  {
+    "value": "flutter vs react native vs swift vs kotlin",
+    "relevance": 557,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=flutter+vs+react+native+vs+swift+vs+kotlin"
+  },
+  {
+    "value": "react native vs flutter vs swift reddit",
+    "relevance": 556,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=react+native+vs+flutter+vs+swift+reddit"
+  },
+  {
+    "value": "flutter vs native swift",
+    "relevance": 555,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=flutter+vs+native+swift"
+  },
+  {
+    "value": "flutter or react native which is better",
+    "relevance": 554,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=flutter+or+react+native+which+is+better"
+  },
+  {
+    "value": "flutter vs swift for ios",
+    "relevance": 553,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=flutter+vs+swift+for+ios"
+  },
+  {
+    "value": "flutter react native reddit",
+    "relevance": 552,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=flutter+react+native+reddit"
+  },
+  {
+    "value": "flutter react native 2023",
+    "relevance": 551,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=flutter+react+native+2023"
+  },
+  {
+    "value": "flutter vs react native vs swiftui",
+    "relevance": 550,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=flutter+vs+react+native+vs+swiftui"
+  },
+  {
+    "value": "model context protocol claude",
+    "relevance": 550,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=model+context+protocol+claude"
+  },
+  {
+    "value": "rust programming language",
+    "relevance": 1250,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language"
+  },
+  {
+    "value": "rust programming language book",
+    "relevance": 601,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language+book"
+  },
+  {
+    "value": "rust programming language examples",
+    "relevance": 600,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language+examples"
+  },
+  {
+    "value": "rust programming book",
+    "relevance": 561,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+book"
+  },
+  {
+    "value": "rust programming language tutorial",
+    "relevance": 560,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language+tutorial"
+  },
+  {
+    "value": "rust programming language what is it used for",
+    "relevance": 559,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language+what+is+it+used+for"
+  },
+  {
+    "value": "rust programming language pros and cons",
+    "relevance": 558,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language+pros+and+cons"
+  },
+  {
+    "value": "rust programming language pdf",
+    "relevance": 557,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language+pdf"
+  },
+  {
+    "value": "rust programming jobs",
+    "relevance": 556,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+jobs"
+  },
+  {
+    "value": "rust programming language release date",
+    "relevance": 555,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language+release+date"
+  },
+  {
+    "value": "rust programming examples",
+    "relevance": 554,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+examples"
+  },
+  {
+    "value": "rust programming language download",
+    "relevance": 553,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language+download"
+  },
+  {
+    "value": "rust programming memes",
+    "relevance": 552,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+memes"
+  },
+  {
+    "value": "rust programming language vs python",
+    "relevance": 551,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language+vs+python"
+  },
+  {
+    "value": "rust programming certification",
+    "relevance": 550,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+certification"
+  },
+  {
+    "value": "model context protocol anthropic",
+    "relevance": 554,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=model+context+protocol+anthropic"
+  },
+  {
+    "value": "model context protocol inspector",
+    "relevance": 552,
+    "type": "QUERY",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=model+context+protocol+inspector"
+  }
+]

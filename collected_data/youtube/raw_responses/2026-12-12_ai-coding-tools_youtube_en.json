@@ -1,0 +1,1860 @@
+{
+  "search_metadata": {
+    "id": "6b1d0dbf1bd4f0e7c14cf3b4",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/omUH2ef-h8eq59tp27e4UOwOqbtfDD436Lfspr9SYAw/6b1d0dbf1bd4f0e7c14cf3b4.json",
+    "markdown_endpoint": "https://serpapi.com/searches/omUH2ef-h8eq59tp27e4UOwOqbtfDD436Lfspr9SYAw/6b1d0dbf1bd4f0e7c14cf3b4.md",
+    "created_at": "2026-12-12 09:02:55 UTC",
+    "processed_at": "2026-12-12 09:02:55 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=Claude+Code+tutorial&gl=us&hl=en",
+    "raw_html_file": "https://serpapi.com/searches/omUH2ef-h8eq59tp27e4UOwOqbtfDD436Lfspr9SYAw/6b1d0dbf1bd4f0e7c14cf3b4.html",
+    "total_time_taken": 1.53
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Claude Code tutorial",
+    "gl": "us",
+    "hl": "en"
+  },
+  "search_information": {
+    "total_results": 3050871,
+    "video_results_state": "Results for exact spelling"
+  },
+  "ads_results": [
+    {
+      "position_on_page": 1,
+      "title": "Copilot in Excel helps you get more out of your spreadsheets.",
+      "link": "https://www.youtube.com/watch?v=EO3Jy3H6bog",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=EO3Jy3H6bog",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C7ytWwA0da8TQDe7-kNAPrqjPkAuv96jNiwHb447xvRZkEAEgAGDJ5sWLxKT8D4IBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAHp6qL9Q6gDBMgDCqoExAJP0AJnWE6wEdNDay07cBls-ciRH5V9BS4fs_FUhjb4a8B_A2HSNIc8u90yRohDy4l8OQvpD6Tbu58RLVT1Cd-urK13McR6lhG4ZyFmrY8UD1jkc90XRxmw-Q60UQQ8BUSovrFT5rKpRA_7cyaUdi0n9Y-MskbaXUkLIcu9CIT9BT-dbu3GTND-_v4Kp_yk4RxXJbuK5Rk0VSohaal7l2m10knXnFejVIaL6dsijDRHyhe87povM2kASUT4HR4SmnWcOfs58bnltvxl12Ed1AaG6dbxrQ7ZIv2nDr7uMznvDLZcrQ9rxcq4udGoVhg9YCZbLVB3nGcz1U-VnKNDiCiG99JnmNF7LpcgiGh_yYU1IhF89DFHibOIhKojzUS-yJn4gWsqF1Jqa3_3G2B5GhxviZesOT0SmhnQ3LXS2Q65_ZGHBnaIBZP51OdakgUICBN4z4fngh-gBqEBgAfpovPcHpAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECkggLRU8zSnkzSDZib2eoCAHSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRY4JnImMHNmANgAZoJOGh0dHBzOi8vd3d3Lm1pY3Jvc29mdC5jb20vZW4tdXMvY29waWxvdC93b3JrL2luZGl2aWR1YWxzsQka5U7QpraPzcgJF8gJjwHICcIByAmXAroLOggDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEDgAIBiAIFugMFdmljYmbQCxLgCwGiDEViIgogY29tLm1pY3Jvc29mdC5henVyZWF1dGhlbnRpY2F0b3JqGgoYY29tLm1pY3Jvc29mdC5hcHBtYW5hZ2VyeACIAQDSDAIQAdoMJQoKEPDXvIGw0bT1LhICAQMaDRiT-dTnWiDW6eei5QVAAUoCEB-aDQESqg0CVVPIDQHSDeoHaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL041NzI2MDguNDEwMTAzNllPVVRVQkVWSUFEVjM2MEFVL0IzNjk5NDkxOC40NjAyNDE5MDg7ZGNfdHJrX2FpZD02NTUyMjA4NTU7ZGNfdHJrX2NpZD0yNjc1MTgwNzc7ZGNfZGJtX3Rva2VuPUFPamVMTkVBQUFBOENqUUtEQWdBRlFBQUFBQWRBQUFBQUJJTUNBQVZBQUFBQUIwQUFBQUFJaFFJa19uVTUxcW9Bcy1INTRJZnNBS3BzUDdyQTBBN0VLSEFfN0lkazROZGN4SG1YY0pmUEVzYlBLQ3U5QT09O2RjX2xhdD07ZGNfcmRpZD07dGFnX2Zvcl9jaGlsZF9kaXJlY3RlZF90cmVhdG1lbnQ9O3RmdWE9O2x0ZD07ZGNfdGR2PTE7O2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0NYRFllV3l1dXJQaUlzeHVKczlVSXoycmhoaUhpNE1OOWtubGtkXzhHa3hyMWZnLWM2cVpZdWV6cDlQZWZDNHdiQmVSdFI2NzZCNml6S1B3O2Vwcz1BSGFzOGNEaFlCOGRtdHlXbmhiNmdGQmdlaHM0YTJMVmx3UTMzcWoyWjk2MEJOd1hnc0NmTUxpQ1BfalNZXzZzYkNnWTJtZzIwcXJPN2MyM1RQOUFZZEo4ZVJTc254U3lWbmNZSnFMQzdySThYSlN4SFhnO2NpZD1DQUVTc2dIZzlxb0JrbmhpQlRqbTVkRjVhWEZLak5uV2RjaHl0bThXdENlSVNtWFlHNFptZjE1MXJBNXBkNkdZeUxXSklSWXZTVktxUEg1dHVrVTg4R2NnbFV5d3lYdzZ5YmdMQ0hVcXp2bmJSWHowZV85WVFCQ09WN18zUnRCN1ZDTFl4ZWdFNnFBa29sUzc0aGI4Skd1NHVEM1VDTUJFNGNOZHQ3bVNCV3hUMHVCYThsZk5odHpad1BWM28xenhTQTE5eTdoT0pMT2w1S3pEWGR3MUxoTEFieEt0S004V2NBZXptZ21qYUpnaENpaWJkX3NGO2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS9lbi11cy9jb3BpbG90L3dvcmsvaW5kaXZpZHVhbHM_T0NJRD1BSURjbW1sNWFyam96bl9PTEFfMzY5OTQ5MThfNDYwMjQxOTA4XzI2NzUxODA3NyZzaXRlSUQ9MTA2NTc5NTUmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0Mzc2NTg5NDU5sBOyi_0muBP___________8BiBQBsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF4QGIdHTHExeuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIxLDJmMHNmAMVbj8EBB0u1BOyEAEYASAAEgKlkvD_BwE&num=1&cid=CAASwwHkaEI4_rTL_yJcEXnVQ29BLPpn5_3HI2IuulFUCezZIbLId9WfJWtTmgKhQPLszSc-DNM6UTmmjBTVEOSA8K1_lxwlfFXB7SwYo2g2eGYQD1jY5Q0a7YFgRvQSrhRPsKntskmx-RpONSvm_87A-S8L3AXbk3wvdLNNRV9EcRCuWanPcsWHuKpqIqrv2NCZnwolQlWLCKxqGmL6ZieQtDa8Snu7LbgEl9dqFLAvk7cDn42Qa_EsbzuK-ESKVJNI7vkw9Fc&ad_cpn=%5BCPN%5D&sig=AOD64_0bVLYofmNVQ3j2Uvs3j43FcrNInw&ctype=110&video_id=EO3Jy3H6bog&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Microsoft Copilot",
+        "thumbnail": "https://yt3.ggpht.com/proxy/QZsKF8uymkSSgcIQLIQR24pXjFAAm9dvPTDfUaFKTKVhufA2nyuKNgKVJ73VlYIcXjZEP9v4jeIWvI_odsUd2vLGbwu2LBXFzREk6wueOsaeosEuFlEckTDTqpmm9hHvSVQiZIKMrYJzz_HqIvZPEstVdqmRJvG1lrA307PP6MnUFR6Utes5ybs3BElWa4CfsoUiaChSBwkQDXJf0MefcdVXul4Z5ziGzUlo9MDI4y5V8ofhmMJC2VZqMKUUHkKMYci6=w68-h68-nd"
+      },
+      "description": "Intelligence Built for Work",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/EO3Jy3H6bog/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjkm_3WBhjg6gQg4KgB&rs=AOn4CLBDhDSyGrViJQcno4TlFR13pEQ7IA"
+      }
+    },
+    {
+      "position_on_page": 4,
+      "title": "Type to create it, with new AI tools from Squarespace.",
+      "link": "https://www.youtube.com/watch?v=THTWc69K0c4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=THTWc69K0c4",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CUaFhwA0da8TQDe7-kNAPrqjPkAuK6fSxiwGf1rj-7xawkB8QAiAAYMnmxYvEpPwPggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAfClvdICqAMEyAMKqgTFAk_QAmdYTrAR00NrLTtwGWz5yJEflX0FLh-z8VSGNvhrwH8DYdI0hzy73TJGiEPLiXw5C-kPpNu7nxEtVPUJ366srXcxxHqWEbhnIWatjxQPWORz3RdHGbD5DrRRBDwFRKi-sVPmsqlED_tzJpR2LSf1j4yyRtpdSQshy70IhP0FP51u7cZM0P7-_gqn_KThHFclu4rlGTRVKiFpqXuXabXSSdecV6NUhovp2yKMNEfKF7zumi8zaQBJRPgdHhKadZw5-znxueW2_GXXYR3UBobp1vGtDtki_acOvu4zOe8MjSutD2_Fytrwv5JLGD1gJlstUHecZw_ST5Wcoyj2Lqnp0md4kfktlyCIaH-ZG66yKEdAB2qoE5QowwKR_4ptn5SU2za730FJf_wI1BA7QNSftaw1Ka-cdcVso_DZAK9Rp6on1gCIBbqSqqJRkgUICBN4pPnhrQGgBqEBgAf42cKtAZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECkggLVEhUV2M2OUswYzSoCAHSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRY4JnImMHNmANgAZoJN2h0dHBzOi8vd3d3LnNxdWFyZXNwYWNlLmNvbS93ZWJzaXRlcy9haS13ZWJzaXRlLWJ1aWxkZXKxCSQG_h74LCpryAkXyAmPAcgJwgHICZcCugs6CAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgLYAQOAAgGIAgW6AwV2aWNiZtALEuALAaIMUWIgCh5jb20uc3F1YXJlc3BhY2Uuc3F1YXJlc3BhY2VhcHBqKAomY29tLnNxdWFyZXNwYWNlLmFuZHJvaWQuc3F1YXJlc3BhY2VhcHB4AIgBANIMAhAB2gwlCgoQkPi0xvGLsYgHEgIBAxoNGLqSqqJRINLfgffzBEABSgIQH5oNARKqDQJVU8gNAdIN1ghodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjcxODY3OS4zMTU5R09PR0xFL0IzNDQ0NTQ4OS40NTgyMzk1NDY7ZGNfdHJrX2FpZD02NTI2ODM2OTU7ZGNfdHJrX2NpZD0yNjY0ODUxMDE7ZGNfZGJtX3Rva2VuPUFPamVMTkVBQUFBNkNqTUtEQWdBRlFBQUFBQWRBQUFBQUJJTUNBQVZBQUFBQUIwQUFBQUFJaE1JdXBLcW9sR29Bb1BndFFLd0F0X0M4T1VEUURzUXU0QzBBcFJ6VzFRZXRnUVNTTE9yNk14Y09yYz07ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNDdVV6WVJrckVzVVg2WXNJSi1GaE1PUmx0bzhlUS05RG9HbmZFZnd3V01hOVo4YjN5Z2xZUVNCRk1lcWQteDQyVkI4am5GbU13Si05UWF5ZztlcHM9QUhhczhjQUlwSDdIUlFkSmxMT3IzcHNuWHhIV3pnQ3ZYSU15YVlTRVU2M1VqaXBIQ08yRkhnREdSYVVscjk5a2JWRWF2enE1bFRzWEVpRndxdDZoQnhqLUQ4Y1YtS0NPdEQwejVOSEZDREZ5U19wN3VQTTtjaWQ9Q0FFU3NnSGc5cW9Ca25oaUJUam01ZEY1YVhGS2pObldkY2h5dG04V3RDZUlTbVhZRzRabWYxNTFyQTVwZDZHWXlMV0pJUll2U1ZLcVBINXR1a1U4OEdjZ2xVeXd5WHc2eWJnTENIVXF6dm5iUlh6MGVfOVlRQkNPVjdfM1J0QjdWQ0xZeGVnRTZxQWtvbFM3NGhiOEpHdTR1RDNVQ01CRTRjTmR0N21TQld4VDB1QmE4bGZOaHR6WndQVjNvMXp4U0ExOXk3aE9KTE9sNUt6RFhkdzFMaExBYnhLdEtNOFdjQWV6bWdtamFKZ2hDaWliZF9zRjtkY19wdWJpZD02P2h0dHBzOi8vd3d3LnNxdWFyZXNwYWNlLmNvbS93ZWJzaXRlcy9haS13ZWJzaXRlLWJ1aWxkZXI_Y2hhbm5lbD12aWRlb19wcm9ncmFtbWF0aWMmc3ViY2hhbm5lbD1ONzE4Njc5LjMxNTlHT09HTEUmY2FtcGFpZ249MzQ0NDU0ODkmc3ViY2FtcGFpZ249NDU4MjM5NTQ2XzY1MjY4MzY5NSZzb3VyY2U9MjY2NDg1MTAxJnV0bV9tZWRpdW09dmlkZW9fcHJvZ3JhbW1hdGljJnV0bV9zb3VyY2U9TjcxODY3OS4zMTU5R09PR0xFJnV0bV9jb250ZW50PSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjE4MTUyNjU1OTSwE-3p9Ca4E____________wGIFAGwFAPAFYGAgEDQFQHYFQGYFgGoFgHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXzYBTjhs5jVi6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIxLDJmMHNmAMVbj8EBB0u1BOyEAEYAiAAEgK-b_D_BwE&num=2&cid=CAASwwHkaEI4_rTL_yJcEXnVQ29BLPpn5_3HI2IuulFUCezZIbLId9WfJWtTmgKhQPLszSc-DNM6UTmmjBTVEOSA8K1_lxwlfFXB7SwYo2g2eGYQD1jY5Q0a7YFgRvQSrhRPsKntskmx-RpONSvm_87A-S8L3AXbk3wvdLNNRV9EcRCuWanPcsWHuKpqIqrv2NCZnwolQlWLCKxqGmL6ZieQtDa8Snu7LbgEl9dqFLAvk7cDn42Qa_EsbzuK-ESKVJNI7vkw9Fc&ad_cpn=%5BCPN%5D&sig=AOD64_0ZrVmtjz6GvLzyUea7KiG2fizI_A&ctype=110&video_id=THTWc69K0c4&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Squarespace",
+        "thumbnail": "https://yt3.ggpht.com/proxy/OV0yjYL3Kk9I_i7Omx09d9RPjt0_v4WbF7A4zOK17mKSTTLGS6IO5mPBrpBATxaPMOmf0MGg_Ub91n5qb0n0PLL_J9gidUb63dm9kE-Nwkg_7ZqLObNCs5G-E0YLi1MvkceqjxZndTLsAbHnJpP7OC_QAhOQZtbUFk8jZD838Uhn1Ibf0TfqBSYqRLc2WV7uen0op44FyOJoJOb0pAE2hP68C2i7Kf-ZIeH6Z7WWqDm3UWjzKA17dHtTZKxulgfXUtKJF44=w68-h68-nd"
+      },
+      "description": "Build a website, create images, and see how it shows up online, with Squarespace.",
+      "thumbnail": {
+        "static": "https://tpc.googlesyndication.com/simgad/17644107383430841380"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "The Next Layer of AI Analytics",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CAO4vwA0da8TQDe7-kNAPrqjPkAvQ6oq8iwGBztqmgBWwkB8QAyAAYMnmxYvEpPwPggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAeegv88DqAMEyAMKqgSgAk_QAmdYTrAR00NrLTtwGWz5yJEflX0FLh-z8VSGNvhrwH8DYdI0hzy73TJGiEPLiXw5C-kPpNu7nxEtVPUJ366srXcxxHqWEbhnIWatjxQPWORz3RdHGbD5DrRRBDwFRKi-sVPmsqlED_tzJpR2LSf1j4yyRtpdSQshy70IhP0FP51u7cZM0P7-_gqn_KThHFclu4rlGTRVKiFpqXuXabXSSdecV6NUhovp2yKMNEfKF7zumi8zaQBJRPgdHhKadZw5-znxueW2_GXXYR3UBobp1vGtDtki_acOvu4zOe8MqSqtD2_FyujXwqZVCj7C1_8KnW-K0IKM15x-P4Ytx5Zt-_5JkUbXvru2yHc--KcsMuuMH1EPoYgoTL7B_VL0GIgFvNvt8lWSBQcIE3ips60voAZugAeB38AwkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxAtIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjgmciYwc2YA2ABmgk6aHR0cHM6Ly9nby50aG91Z2h0c3BvdC5jb20vZWJvb2stbGVhZGVycy1ndWlkZS10by1tY3AuaHRtbLEJT9nzVMkoOb3ICQDICYoCmAsBugs6CAMQBRgEIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAga6AwV2aWNiZtALEtIMAhAB2gwlCgoQ4LrW8OK8hYdyEgIBAxoNGLzb7fJVIILUsMC6BUABSgIQH5oNARKqDQJVU8gNAdINhwNodHRwczovL2dvLnRob3VnaHRzcG90LmNvbS9lYm9vay1sZWFkZXJzLWd1aWRlLXRvLW1jcC5odG1sP3V0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09Y3BjJnV0bV9jYW1wYWlnbj1PQl8tX05BXy1fTUNQX0d1aWRlXycyNV8tX0F3YXJlbmVzc18tX0RlbWFuZF9HZW4mdXRtX2NvbnRlbnQ9MTg3NTAyOTYzMjAyJnV0bV90ZXJtPSZ1dG1faWQ9MjMwNTc4ODY2NTImaHNhX2FjYz0zMjkxNTc4NzEwJmhzYV9jYW09MjMwNTc4ODY2NTImaHNhX2dycD0xODc1MDI5NjMyMDImaHNhX2FkPTc3NTgyMTc2NDI4OCZoc2Ffc3JjPXl0aWYmaHNhX3RndD0maHNhX2t3PSZoc2FfbXQ9JmhzYV9uZXQ9YWR3b3JkcyZoc2FfdmVyPTMmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzMDU3ODg2NjUyuBP___________8BiBQEsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF5atro9Kh8oWuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIxLDJmMHNmAMVbj8EBB0u1BOyEAEYAyAAEgJgm_D_BwE&num=3&cid=CAASwwHkaEI4_rTL_yJcEXnVQ29BLPpn5_3HI2IuulFUCezZIbLId9WfJWtTmgKhQPLszSc-DNM6UTmmjBTVEOSA8K1_lxwlfFXB7SwYo2g2eGYQD1jY5Q0a7YFgRvQSrhRPsKntskmx-RpONSvm_87A-S8L3AXbk3wvdLNNRV9EcRCuWanPcsWHuKpqIqrv2NCZnwolQlWLCKxqGmL6ZieQtDa8Snu7LbgEl9dqFLAvk7cDn42Qa_EsbzuK-ESKVJNI7vkw9Fc&sig=AOD64_0pQeeWURZU6SbNEb7nTap8gMcK1Q&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "ThoughtSpot",
+        "thumbnail": "https://lh5.googleusercontent.com/proxy/7MPGf57whhORKqIGk1BI2n2SO7T-3H9A6ds9OThmChS-rZ_GXr_hIYWjxs8ew22ma_yARHKrQnuPutlYQJLhVBPewEahdEjgrxs_1B5ON4WObdEhQBRHJlUZ58PCfv_fF80"
+      },
+      "description": "Learn how MCP accelerates secure, governed AI adoption.",
+      "thumbnail": {
+        "static": "https://lh5.googleusercontent.com/proxy/7MPGf57whhORKqIGk1BI2n2SO7T-3H9A6ds9OThmChS-rZ_GXr_hIYWjxs8ew22ma_yARHKrQnuPutlYQJLhVBPewEahdEjgrxs_1B5ON4WObdEhQBRHJlUZ58PCfv_fF80"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "Gemini API: Access Google's family of multimodal AI models with your API key",
+      "link": "https://www.youtube.com/watch?v=K5wH297944g",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=K5wH297944g",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CMY_PwA0da8TQDe7-kNAPrqjPkAv12dXBiwG-stbUhRVkEAQgAGDJ5sWLxKT8D4IBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGu7_bPAqgDBKoEqAJP0AJnWE6wEdNDay07cBls-ciRH5V9BS4fs_FUhjb4a8B_A2HSNIc8u90yRohDy4l8OQvpD6Tbu58RLVT1Cd-urK13McR6lhG4ZyFmrY8UD1jkc90XRxmw-Q60UQQ8BUSovrFT5rKpRA_7cyaUdi0n9Y-MskbaXUkLIcu9CIT9BT-dbu3GTND-_v4Kp_yk4RxXJbuK5Rk0VSohaal7l2m10knXnFejVIaL6dsijDRHyhe87povM2kASUT4HR4SmnWcOfs58bnltvxl12Ed1AaG6dbxrQ7ZIv2nDr7uMznvDJsN1Q9rzcpZ03iz4iPxS4RUvOHOL05-xCph-ZpUB82E4cMW_JP7G52eKn9KHCQzxYpIaO_oO4OEMJgY8--KTz8GJEfeB77oX4gF5__ym1eSBQwIEjCIx_f3vfuBziuSBQgIE3iZsamwAaAGVYAHupCJsAGQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAfVzhuoB77ZsQKoB7_ZsQKoB5UIqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQKSCAtLNXdIMjk3OTQ0Z6gIAdIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjgmciYwc2YA2ABmgkjaHR0cHM6Ly9haXN0dWRpby5nb29nbGUuY29tL3dlbGNvbWWxCSjKkDX187jVyAkXyAmPAcgJkAHICcIBmAsBugs6CAMQBRgWIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgm6AwV2aWNiZtALEqIMJWoeChxjb20uZ29vZ2xlLmFuZHJvaWQuYXBwcy5iYXJkeACIAQDSDAIQAdoMJQoKELDq572O2a2RSRICAQMaDRjn__KbVyDg3YuF0QVAAUoCEB-aDQESqg0CVVPIDQHSDbUBaHR0cHM6Ly9haXN0dWRpby5nb29nbGUuY29tL3dlbGNvbWU_dXRtX3NvdXJjZT1QTUFYJnV0bV9tZWRpdW09ZGlzcGxheSZ1dG1fY2FtcGFpZ249Q2xvdWQtU1MtRFItQUlTLUZZMjYtZ2xvYmFsLXBtYXgtMTcxMzU3OCZ1dG1fY29udGVudD1wbWF4JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzQxMjM5MTkxMbAOpdvk5Bi4E____________wGIFAGwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAboXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIxLDJmMHNmAMVbj8EBB0u1BOyEAEYBCAAEgJ5LvD_BwE&num=4&cid=CAASwwHkaEI4_rTL_yJcEXnVQ29BLPpn5_3HI2IuulFUCezZIbLId9WfJWtTmgKhQPLszSc-DNM6UTmmjBTVEOSA8K1_lxwlfFXB7SwYo2g2eGYQD1jY5Q0a7YFgRvQSrhRPsKntskmx-RpONSvm_87A-S8L3AXbk3wvdLNNRV9EcRCuWanPcsWHuKpqIqrv2NCZnwolQlWLCKxqGmL6ZieQtDa8Snu7LbgEl9dqFLAvk7cDn42Qa_EsbzuK-ESKVJNI7vkw9Fc&ad_cpn=%5BCPN%5D&sig=AOD64_367eYt62zMRcJuQTYT7wMIxwhBsQ&ctype=110&video_id=K5wH297944g&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D",
+      "channel": {
+        "name": "Google AI Studio",
+        "thumbnail": "https://yt3.ggpht.com/proxy/4BEsticMScpvghItFrfg-I96_BFSr6ehju4ZPKDvF1orJBDZ0pObi9sVKJ7J1L7a6sC9IYoBX6dQ_X3viNRVaRcBifPxWgZMkYffpKjEKgr9HKvEx5RoXZkh3JeFNql_2qIj7mCBXXFjrdGn330HYUiLVTgn1HvA95dPtab7hPamusMvh1Cjuel-sgkM0RyagVZXXDb85OJffdz5yb_vkA7UMR4i6uD9W1zt4lkmGqQHfavDn5YCCtblXZZyKWo7loxRfj4=w68-h68-nd"
+      },
+      "description": "Build with the Gemini API in Google AI Studio.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/K5wH297944g/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiDtPzQBhjg6gQg4KgB&rs=AOn4CLAGxmwnW7FfQjNLAcRR9KFUpQYBgg"
+      }
+    },
+    {
+      "position_on_page": 19,
+      "title": "Map and explain entire codebases in a few seconds with Claude Code.",
+      "link": "https://www.youtube.com/watch?v=fl1DSmwQKKY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=fl1DSmwQKKY",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CrcZMwA0da8TQDe7-kNAPrqjPkAvEjsuxiwHhm8_n6BWwkB8QBSAAYMnmxYvEpPwPggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAcnf8OAqqAMEyAMKqgSmAk_QAmdYTrAR00NrLTtwGWz5yJEflX0FLh-z8VSGNvhrwH8DYdI0hzy73TJGiEPLiXw5C-kPpNu7nxEtVPUJ366srXcxxHqWEbhnIWatjxQPWORz3RdHGbD5DrRRBDwFRKi-sVPmsqlED_tzJpR2LSf1j4yyRtpdSQshy70IhP0FP51u7cZM0P7-_gqn_KThHFclu4rlGTRVKiFpqXuXabXSSdecV6NUhovp2yKMNEfKF7zumi8zaQBJRPgdHhKadZw5-znxueW2_GXXYR3UBobp1vGtDtki_acOvu4zOe8M8C6tD2LFyqanvsdUCj7GmMOrTKqXvUjjMUx0pwwGAd3ihWVEkVel9M-44KOAQyUUAnVi5so3m1W0-SRvUr5tMR6s4bF8YYgF-7b13lWSBQgIE3it_JGOHKAGoQGAB5Lk1_MbkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgH1c4bqAe-2bECqAe_2bECqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQKSCAtmbDFEU213UUtLWagIAdIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjgmciYwc2YA2ABmgkmaHR0cHM6Ly9jbGF1ZGUuY29tL3Byb2R1Y3QvY2xhdWRlLWNvZGWxCdLAZuyHEP0XyAkXyAmPAcgJwgGYCwG6CzoIAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCEboDBXZpY2Jm0AsSogwdahYKFGNvbS5hbnRocm9waWMuY2xhdWRleACIAQDSDAIQAdoMJgoLEICti-LEq4qusgESAgEDGg0Y-7b13lUg6ezEpN4FQAFKAhAfmg0BEqoNAlVTyA0B0g2zAWh0dHBzOi8vY2xhdWRlLmNvbS9wcm9kdWN0L2NsYXVkZS1jb2RlP3V0bV9zb3VyY2U9eW91dHViJnV0bV9tZWRpdW09cHZkX2NvZHImdXRtX2NhbXBhaWduPWFjcV9jb2RlX3VzJnV0bV9jb250ZW50PWRlbV92aWRfdjEmdXRtX3Rlcm09bWl4ZWQmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzMDE2MDcwMDExuBP___________8BsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF1C_KLe6DazDuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIxLDJmMHNmAMVbj8EBB0u1BOyEAEYBSAAEgLqL_D_BwE&num=5&cid=CAASwwHkaEI4_rTL_yJcEXnVQ29BLPpn5_3HI2IuulFUCezZIbLId9WfJWtTmgKhQPLszSc-DNM6UTmmjBTVEOSA8K1_lxwlfFXB7SwYo2g2eGYQD1jY5Q0a7YFgRvQSrhRPsKntskmx-RpONSvm_87A-S8L3AXbk3wvdLNNRV9EcRCuWanPcsWHuKpqIqrv2NCZnwolQlWLCKxqGmL6ZieQtDa8Snu7LbgEl9dqFLAvk7cDn42Qa_EsbzuK-ESKVJNI7vkw9Fc&ad_cpn=%5BCPN%5D&sig=AOD64_2nvcUaLukMsrwjg8q9vID42HV8Yw&ctype=110&video_id=fl1DSmwQKKY&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Claude",
+        "thumbnail": "https://yt3.ggpht.com/proxy/l-6F_p6Mif_GzGYqFbtjatzW1114S-K8MAJyotv_77fw0YjTpFBj05gZHhMi0f26alKkEM2FCh3aEpStoxxZl1wWjpoCgKyXxy1VBZ6RjrfxHM6ONY5fBZnsv3HsADciF2fSuk_xxCOlyY12d2s2ELmpebNWhpbG9IcRKXUBnNTrfiOEuWxHo4Pp7raV4K8s-NSlSpKIjt-M5pOjoKi9l56EkaxVFny0p-h0uh3RGZcMk98q6LDs5kb1RvqaCBmdsCmrMsg=w68-h68-nd"
+      },
+      "description": "Claude Code integrates with GitHub, GitLab, and your tools to handle entire workflows.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/fl1DSmwQKKY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjjvNvOBhjg6gQg4KgB&rs=AOn4CLCT-yqv5aDeRZ9cRsntV8gZqcVp9Q"
+      }
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 2,
+      "title": "How to Use Claude Code (Step-by-Step Tutorial)",
+      "link": "https://www.youtube.com/watch?v=orWqp7D_asg",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=orWqp7D_asg",
+      "video_id": "orWqp7D_asg",
+      "channel": {
+        "name": "Kevin Stratvert",
+        "channel_id": "UCfJT_eYDTmDE-ovKaxVE1ig",
+        "link": "https://www.youtube.com/@KevinStratvert",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/FHaircC3fnPqOhk3M4POJQlPF2_yVnCj5W60SNbFL_zK5jzmJ5mNyFVaoLKZufC4uPo4WP8gQw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2d ago",
+      "views": 27692,
+      "length": "10:00",
+      "description": "This Claude Code tutorial for beginners shows you how to use the desktop app to turn a resume into a personal website, publish it ...",
+      "extensions": [
+        "New",
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/orWqp7D_asg/hq720_custom_1.jpg?sqp=CJCa9NgG-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB4abMOddtNekpCap5pX5iC-uQTCQ",
+        "rich": "https://i.ytimg.com/an_webp/orWqp7D_asg/mqdefault_6s.webp?du=3000&sqp=CMD_89gG&rs=AOn4CLD3dcQSx0O-iBahW08shnAKJ3Hubg"
+      },
+      "chapters": [
+        {
+          "title": "Personal Website Build",
+          "thumbnail": "https://i.ytimg.com/vi/orWqp7D_asg/hqdefault.jpg",
+          "time_start": 0
+        },
+        {
+          "title": "Desktop App Setup",
+          "thumbnail": "https://i.ytimg.com/vi/orWqp7D_asg/hqdefault.jpg",
+          "time_start": 26
+        },
+        {
+          "title": "Plan Mode",
+          "thumbnail": "https://i.ytimg.com/vi/orWqp7D_asg/hqdefault.jpg",
+          "time_start": 90
+        },
+        {
+          "title": "Voice Mode",
+          "thumbnail": "https://i.ytimg.com/vi/orWqp7D_asg/hqdefault.jpg",
+          "time_start": 270
+        },
+        {
+          "title": "Publish Free",
+          "thumbnail": "https://i.ytimg.com/vi/orWqp7D_asg/hqdefault.jpg",
+          "time_start": 320
+        },
+        {
+          "title": "Parallel Agents",
+          "thumbnail": "https://i.ytimg.com/vi/orWqp7D_asg/hqdefault.jpg",
+          "time_start": 405
+        },
+        {
+          "title": "Scheduled Task",
+          "thumbnail": "https://i.ytimg.com/vi/orWqp7D_asg/hqdefault.jpg",
+          "time_start": 522
+        }
+      ]
+    },
+    {
+      "position_on_page": 3,
+      "title": "Claude Code for Beginners: Full Tutorial",
+      "link": "https://www.youtube.com/watch?v=M4AEsP5EX4Y",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=M4AEsP5EX4Y",
+      "video_id": "M4AEsP5EX4Y",
+      "channel": {
+        "name": "Luke Barousse",
+        "channel_id": "UCLLw7jmFsvfIVaUFsLs8mlQ",
+        "link": "https://www.youtube.com/@LukeBarousse",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_my6YXWfudW8qM_i1Na9IWEbiIUtVgb54u0XVVmtlYQig=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2d ago",
+      "views": 32248,
+      "length": "40:49",
+      "description": "Claude for Data Analytics course https://lukeb.co/claude-da Dataset (DuckDB file) https://lukeb.co/claude-data-files My ...",
+      "extensions": [
+        "New",
+        "1 product"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/M4AEsP5EX4Y/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiyhOPYBhjg6gQg4KgB&rs=AOn4CLBATMeiidrDdgHBYVRQNtrFKRKkvQ",
+        "rich": "https://i.ytimg.com/an_webp/M4AEsP5EX4Y/mqdefault_6s.webp?du=3000&sqp=CKqE9NgG&rs=AOn4CLCJIIZV39kar44rp7AHznzRZAGBDQ"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/M4AEsP5EX4Y/hqdefault_166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBkR9zmLHgy4VArIvjEM6zEH5SH1Q",
+          "time_start": 0
+        },
+        {
+          "title": "Setup",
+          "thumbnail": "https://i.ytimg.com/vi/M4AEsP5EX4Y/hqdefault_251933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA-yIylnZhMJIHFqciKopUM8ehEsw",
+          "time_start": 245
+        },
+        {
+          "title": "Permissions & Prompting",
+          "thumbnail": "https://i.ytimg.com/vi/M4AEsP5EX4Y/hqdefault_486266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB-GJmnh5I9IlOgeWEIScM2ulV1xg",
+          "time_start": 473
+        },
+        {
+          "title": "Tools",
+          "thumbnail": "https://i.ytimg.com/vi/M4AEsP5EX4Y/hqdefault_791033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB947d1EjlVKjxKPpmTYltuqyUlDg",
+          "time_start": 783
+        },
+        {
+          "title": "Context",
+          "thumbnail": "https://i.ytimg.com/vi/M4AEsP5EX4Y/hqdefault_1030733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAb-GEBKgZsiRZ7mf0tiFH97gZSkg",
+          "time_start": 1022
+        },
+        {
+          "title": "Subagents",
+          "thumbnail": "https://i.ytimg.com/vi/M4AEsP5EX4Y/hqdefault_1236033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAPFq0sTzl8MZmnuldEEcwyzQyw_A",
+          "time_start": 1231
+        },
+        {
+          "title": "CLAUDE.md",
+          "thumbnail": "https://i.ytimg.com/vi/M4AEsP5EX4Y/hqdefault_1476166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDJrzfKE6aaKklJZ07uGifvAe1hwA",
+          "time_start": 1470
+        },
+        {
+          "title": "Skills",
+          "thumbnail": "https://i.ytimg.com/vi/M4AEsP5EX4Y/hqdefault_1707633.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLANRNo2hO6Wiob7-aIu0n-AE_O2-A",
+          "time_start": 1700
+        },
+        {
+          "title": "Hooks",
+          "thumbnail": "https://i.ytimg.com/vi/M4AEsP5EX4Y/hqdefault_2002700.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDmC_JvcbPQaCepurUa2jYIgaDaWw",
+          "time_start": 1995
+        },
+        {
+          "title": "Plugins",
+          "thumbnail": "https://i.ytimg.com/vi/M4AEsP5EX4Y/hqdefault_2208066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDxtkIi0ZignMo20vcWLGRN_JNKtQ",
+          "time_start": 2205
+        },
+        {
+          "title": "Wrap Up",
+          "thumbnail": "https://i.ytimg.com/vi/M4AEsP5EX4Y/hqdefault_2415166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD7b6I2XQGJ3zqx_tu_Qo_hY5xiWQ",
+          "time_start": 2394
+        }
+      ]
+    },
+    {
+      "position_on_page": 5,
+      "title": "This Is The Only Claude Code Tutorial You Ever Need",
+      "link": "https://www.youtube.com/watch?v=Cm-aOd5qSyY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=Cm-aOd5qSyY",
+      "video_id": "Cm-aOd5qSyY",
+      "channel": {
+        "name": "AI LABS",
+        "channel_id": "UCelfWQr9sXVMTvBzviPGlFw",
+        "link": "https://www.youtube.com/@AILABS-393",
+        "thumbnail": "https://yt3.ggpht.com/8SwrFVJ9IBcanYAQNTGt78-2iDVHKD0BHWIOqN6v6r4uU2fSC5ihdb1ZYEX0hfHW9CV2FHfvdOA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "7d ago",
+      "views": 40161,
+      "length": "27:19",
+      "description": "How to use Claude Code, from install to a live app. This Claude Code tutorial for beginners covers prompting, context, connectors, ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/Cm-aOd5qSyY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiJ4tDYBhjg6gQg4KgB&rs=AOn4CLBwtCOF5n6T-t3chrZdohO_XKvW7Q",
+        "rich": "https://i.ytimg.com/an_webp/Cm-aOd5qSyY/mqdefault_6s.webp?du=3000&sqp=CIyO9NgG&rs=AOn4CLC460ulTHAkmf0QjmN9lB3FL41LIw"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/Cm-aOd5qSyY/hqdefault_2000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBvzH6RCaNMoZkCTgLk1xjdtrxvVQ",
+          "time_start": 0
+        },
+        {
+          "title": "Setup",
+          "thumbnail": "https://i.ytimg.com/vi/Cm-aOd5qSyY/hqdefault_46833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAFkHal8aEEtbK49cp6HiO53VOdTA",
+          "time_start": 43
+        },
+        {
+          "title": "Prompting",
+          "thumbnail": "https://i.ytimg.com/vi/Cm-aOd5qSyY/hqdefault_256800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCsKDSJe8-InJG6Vc9u0Tk0cq99qQ",
+          "time_start": 237
+        },
+        {
+          "title": "Context",
+          "thumbnail": "https://i.ytimg.com/vi/Cm-aOd5qSyY/hqdefault_493766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCN1VQTw078_S2xFEcvVRkgrSkiiw",
+          "time_start": 484
+        },
+        {
+          "title": "Connectors, MCPs and CLIs",
+          "thumbnail": "https://i.ytimg.com/vi/Cm-aOd5qSyY/hqdefault_700833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB5KPSm5YWI_cBtHRh6b6snrIVhNw",
+          "time_start": 686
+        },
+        {
+          "title": "Skills",
+          "thumbnail": "https://i.ytimg.com/vi/Cm-aOd5qSyY/hqdefault_795700.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB-eeoYIQmPjhmDoUZwAdbAfMA33Q",
+          "time_start": 794
+        },
+        {
+          "title": "Building the App",
+          "thumbnail": "https://i.ytimg.com/vi/Cm-aOd5qSyY/hqdefault_852100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCR9BLY5eGQxjeHej_2ba42wzCe_w",
+          "time_start": 852
+        },
+        {
+          "title": "Subagents",
+          "thumbnail": "https://i.ytimg.com/vi/Cm-aOd5qSyY/hqdefault_1483766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCG0nOPkZYuY3gPkrPR7mjCyD7jCg",
+          "time_start": 1478
+        },
+        {
+          "title": "Loop Engineering",
+          "thumbnail": "https://i.ytimg.com/vi/Cm-aOd5qSyY/hqdefault_1547100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA59_qSXLN7dSusc3aFet_bklZdqw",
+          "time_start": 1543
+        }
+      ]
+    },
+    {
+      "position_on_page": 6,
+      "title": "Ultimate Claude Code Tutorial: How to Use Claude Code for Beginners in 2026",
+      "link": "https://www.youtube.com/watch?v=WdZjoMi6W7Y",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=WdZjoMi6W7Y",
+      "video_id": "WdZjoMi6W7Y",
+      "channel": {
+        "name": "AI Master",
+        "channel_id": "UC0yHbz4OxdQFwmVX2BBQqLg",
+        "link": "https://www.youtube.com/@iamAImaster",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/3zyScxdcSY9pGwv4juhJgpl4UNCa5V-dt9Ge3fAXhl3FlKEEIo3nar6E7hpY1yGPnkoMiHNa=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2mo ago",
+      "views": 302965,
+      "length": "18:10",
+      "description": "Gemini, Claude, and GPT side-by-side in one subscription → https://aimaster.me/yt/claudecode2 Exclusive brand partnership ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj23Y7WBhjg6gQg4KgB&rs=AOn4CLAtVEYDfOToTcqfmC_nhILsRzq2Dg",
+        "rich": "https://i.ytimg.com/an_webp/WdZjoMi6W7Y/mqdefault_6s.webp?du=3000&sqp=CIqF9NgG&rs=AOn4CLDIbSerOvnT8iwFqatSg4hVxN9ATw"
+      },
+      "chapters": [
+        {
+          "title": "Claude Code is now on desktop (no more terminal)",
+          "thumbnail": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hqdefault_25333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBxbmc5sMb2ertI8CXEDoennlAHww",
+          "time_start": 0
+        },
+        {
+          "title": "Setting up your local project folder the right way",
+          "thumbnail": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hqdefault_85866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBisyrRZFzJJl0kuf9i9WTVeVy3Hg",
+          "time_start": 71
+        },
+        {
+          "title": "Project 1: Podcast landing page",
+          "thumbnail": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hqdefault_134933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLANV7Tc_2TpRN4wh7f29ZmbjgcqZw",
+          "time_start": 105
+        },
+        {
+          "title": "Generating graphics for a landing page",
+          "thumbnail": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hqdefault_186766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDrV5R9cQRToRlDfS7fzcFCdlV9uA",
+          "time_start": 180
+        },
+        {
+          "title": "How to fix layout bugs using simple screenshots",
+          "thumbnail": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hqdefault_279766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB4hZ1amH_l8H5wc8OsZHkhkC3GEQ",
+          "time_start": 279
+        },
+        {
+          "title": "Project 2: Chrome extension for saving quotes",
+          "thumbnail": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hqdefault_331833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCDN0MRkO0j62SDyrDgfoizMrEmeQ",
+          "time_start": 312
+        },
+        {
+          "title": "Safe code editing: how to avoid breaking what already works",
+          "thumbnail": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hqdefault_402166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAE592xjHb-wRs84ZdiuikJg5kH0g",
+          "time_start": 385
+        },
+        {
+          "title": "Project 3: Automated Python script for sorting your Downloads folder",
+          "thumbnail": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hqdefault_488866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAk0gx4mEgbgscuo7QcyEeHgGArKw",
+          "time_start": 468
+        },
+        {
+          "title": "Running commands and installing packages (Auto mode setup)",
+          "thumbnail": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hqdefault_532133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDh5yrsRjuglSlMj2aL-KVCraQ3xQ",
+          "time_start": 508
+        },
+        {
+          "title": "The simple rule for fixing any code errors",
+          "thumbnail": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hqdefault_602066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCnzJbtuBjngW5u1B7i_WXrtYXXJw",
+          "time_start": 582
+        },
+        {
+          "title": "Project 4: Subscription tracker in a single HTML file (working with constraints)",
+          "thumbnail": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hqdefault_647033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDVS1YAE_Rs76Ej28c3HrGiFI3WiA",
+          "time_start": 621
+        },
+        {
+          "title": "The claude.md file: giving AI permanent memory and project rules",
+          "thumbnail": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hqdefault_756000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA-Jm7WDUEPWO0faLclnIFIQY4EzQ",
+          "time_start": 746
+        },
+        {
+          "title": "Plan mode and creating the right brief for multi-step tasks",
+          "thumbnail": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hqdefault_824333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCzORBZmqooT5ARUpIlqfnBLZIVqw",
+          "time_start": 824
+        },
+        {
+          "title": "New Projects feature: parallel development in the cloud",
+          "thumbnail": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hqdefault_897066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLChqMjrqeBvTwEkCExYo-x46UOpdQ",
+          "time_start": 897
+        },
+        {
+          "title": "Real limitations: what Claude Code isn't ready for yet",
+          "thumbnail": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hqdefault_942966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDO4o22tzqCLNbjqxY1lYCVGGvmFg",
+          "time_start": 923
+        },
+        {
+          "title": "The biggest traps: context overflow and the Compact command",
+          "thumbnail": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hqdefault_991900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD74U38aTLwtxk_WQ_C5IiNrJ5w6A",
+          "time_start": 965
+        },
+        {
+          "title": "Pricing breakdown: Pro, Max, and moving to the API",
+          "thumbnail": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hqdefault_1043866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCYtov_Og0f5sEiIiU5-B1C1OQ7EA",
+          "time_start": 1024
+        },
+        {
+          "title": "Final verdict and tips for your first launch",
+          "thumbnail": "https://i.ytimg.com/vi/WdZjoMi6W7Y/hqdefault_1062133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBxHYM44RDRXNZVNWDscA9Vh5k0sg",
+          "time_start": 1060
+        }
+      ]
+    },
+    {
+      "position_on_page": 8,
+      "title": "Claude Code - Full Tutorial for Beginners",
+      "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=ntDIxaeo3Wg",
+      "video_id": "ntDIxaeo3Wg",
+      "channel": {
+        "name": "Tech With Tim",
+        "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
+        "link": "https://www.youtube.com/@TechWithTim",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_k15oXl74WcnpdL-uVBv6IHBgAfXEEnpUiS-IoEyV1auyY=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "9mo ago",
+      "views": 2137817,
+      "length": "35:49",
+      "description": "Create your DINQ page for free: https://dinq.me/?from=tim - use code TIM to get a discount if you upgrade. This video will teach ...",
+      "extensions": [
+        "4K",
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/ntDIxaeo3Wg/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjLnr7MBhjg6gQg4KgB&rs=AOn4CLADRYeaubCWYyTtYeBlsZsfI0VAOg",
+        "rich": "https://i.ytimg.com/an_webp/ntDIxaeo3Wg/mqdefault_6s.webp?du=3000&sqp=CPiZ9NgG&rs=AOn4CLBLZ6mPSXpICaAIvwuNSo0mdJ8Cuw"
+      },
+      "chapters": [
+        {
+          "title": "Overview",
+          "thumbnail": "https://i.ytimg.com/vi/ntDIxaeo3Wg/hqdefault_21000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDBLL6MCnCT4phRwuXmEWxRp-2PBw",
+          "time_start": 0
+        },
+        {
+          "title": "What is Claude Code?",
+          "thumbnail": "https://i.ytimg.com/vi/ntDIxaeo3Wg/hqdefault_36700.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDZfBpRAjetoA7bEF3cw7QGx7--RA",
+          "time_start": 21
+        },
+        {
+          "title": "Claude Code Setup",
+          "thumbnail": "https://i.ytimg.com/vi/ntDIxaeo3Wg/hqdefault_97066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCgx4wNTRkBFDUnHz0Ul-e5iuAOaQ",
+          "time_start": 70
+        },
+        {
+          "title": "Desktop App",
+          "thumbnail": "https://i.ytimg.com/vi/ntDIxaeo3Wg/hqdefault_251233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCipM8ckW8X-kVu6vObwBZc0Jee8A",
+          "time_start": 241
+        },
+        {
+          "title": "Other Dependencies",
+          "thumbnail": "https://i.ytimg.com/vi/ntDIxaeo3Wg/hqdefault_382833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD5O_gXN3HfD97HOciH_JE5W5cN6A",
+          "time_start": 374
+        },
+        {
+          "title": "Working in a Code Editor",
+          "thumbnail": "https://i.ytimg.com/vi/ntDIxaeo3Wg/hqdefault_623033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBHqf8x9FCtPtloQQQD1OJv4d3t9g",
+          "time_start": 613
+        },
+        {
+          "title": "Basic Usage",
+          "thumbnail": "https://i.ytimg.com/vi/ntDIxaeo3Wg/hqdefault_876133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC75GrG93BqVBfBCg_fGGNbUmOeEg",
+          "time_start": 864
+        },
+        {
+          "title": "Commands",
+          "thumbnail": "https://i.ytimg.com/vi/ntDIxaeo3Wg/hqdefault_1029133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBvEaFed1aKNP38_2U-7yFZbVwUlQ",
+          "time_start": 1007
+        },
+        {
+          "title": "Modes & Shortcuts",
+          "thumbnail": "https://i.ytimg.com/vi/ntDIxaeo3Wg/hqdefault_1098200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAUtuikqzSn7blNwd_Eme3pj6gJcQ",
+          "time_start": 1093
+        },
+        {
+          "title": "Planning Prompt",
+          "thumbnail": "https://i.ytimg.com/vi/ntDIxaeo3Wg/hqdefault_1253100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB0Zg7nISJHbzPQufk1Fg7Rf8nlTQ",
+          "time_start": 1227
+        },
+        {
+          "title": "Model Selection",
+          "thumbnail": "https://i.ytimg.com/vi/ntDIxaeo3Wg/hqdefault_1528733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBpxe7vkeNODc532eCs6N4fQsq5wQ",
+          "time_start": 1500
+        },
+        {
+          "title": "Git & Version Control",
+          "thumbnail": "https://i.ytimg.com/vi/ntDIxaeo3Wg/hqdefault_1629000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2pgc8wXni_LEBtldzfCODf1_Pzw",
+          "time_start": 1629
+        },
+        {
+          "title": "Claude.MD & Memory",
+          "thumbnail": "https://i.ytimg.com/vi/ntDIxaeo3Wg/hqdefault_1770000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCteQo37XSSiqGlBW0aLq3G-zHTIw",
+          "time_start": 1751
+        },
+        {
+          "title": "Tasks",
+          "thumbnail": "https://i.ytimg.com/vi/ntDIxaeo3Wg/hqdefault_1929633.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBa5WElbd9UVeq2HTZVr9N36si2Uw",
+          "time_start": 1900
+        },
+        {
+          "title": "Other Features",
+          "thumbnail": "https://i.ytimg.com/vi/ntDIxaeo3Wg/hqdefault_2040000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCsjVe3VsGhme2dePOn1rnBX7N-cw",
+          "time_start": 2022
+        }
+      ]
+    },
+    {
+      "position_on_page": 9,
+      "title": "Learn 80% of Claude Code in 10 Minutes (2026 Tutorial)",
+      "link": "https://www.youtube.com/watch?v=3aKVArutiIU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=3aKVArutiIU",
+      "video_id": "3aKVArutiIU",
+      "channel": {
+        "name": "Sajjaad Khader",
+        "channel_id": "UC7zZ2-Q_oxbUaoMVL0z51wg",
+        "link": "https://www.youtube.com/@SajjaadKhader",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/cs-8bhqefhiquqoe94NFueqi3z1t4Yrm_sQN09wbKi1fRwWX7GWAi4lfH0QU2bDGomYVsBXp=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "11mo ago",
+      "views": 521152,
+      "length": "9:56",
+      "description": "Claude Code completely changed how I build software. Try out Claude Code on Max Plan: http://clau.de/sajjaad12 Over the last 8 ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/3aKVArutiIU/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiu39XOBhjg6gQg4KgB&rs=AOn4CLAiymiDgJa03cmTI7Xop65frW0EpQ",
+        "rich": "https://i.ytimg.com/an_webp/3aKVArutiIU/mqdefault_6s.webp?du=3000&sqp=CNGR9NgG&rs=AOn4CLDjGAOjC9we80Sn_-OIsTqAgwMZAQ"
+      },
+      "chapters": [
+        {
+          "title": "Why Claude Code changes how software is built",
+          "thumbnail": "https://i.ytimg.com/vi/3aKVArutiIU/hqdefault.jpg",
+          "time_start": 0
+        },
+        {
+          "title": "Layer 1: Installing & running Claude Code",
+          "thumbnail": "https://i.ytimg.com/vi/3aKVArutiIU/hqdefault.jpg",
+          "time_start": 36
+        },
+        {
+          "title": "Layer 2: Choosing the right AI model",
+          "thumbnail": "https://i.ytimg.com/vi/3aKVArutiIU/hqdefault.jpg",
+          "time_start": 72
+        },
+        {
+          "title": "Opus 4.5 vs Sonnet (planning vs execution)",
+          "thumbnail": "https://i.ytimg.com/vi/3aKVArutiIU/hqdefault.jpg",
+          "time_start": 105
+        },
+        {
+          "title": "Layer 3: Turning AI into a real teammate",
+          "thumbnail": "https://i.ytimg.com/vi/3aKVArutiIU/hqdefault.jpg",
+          "time_start": 153
+        },
+        {
+          "title": "Markdown Files (claude.md)",
+          "thumbnail": "https://i.ytimg.com/vi/3aKVArutiIU/hqdefault.jpg",
+          "time_start": 171
+        },
+        {
+          "title": "Prompt.md",
+          "thumbnail": "https://i.ytimg.com/vi/3aKVArutiIU/hqdefault.jpg",
+          "time_start": 206
+        },
+        {
+          "title": "Layer 4: AI-powered debugging (UI & CSS)",
+          "thumbnail": "https://i.ytimg.com/vi/3aKVArutiIU/hqdefault.jpg",
+          "time_start": 242
+        },
+        {
+          "title": "Fixing bugs visually with screenshots",
+          "thumbnail": "https://i.ytimg.com/vi/3aKVArutiIU/hqdefault.jpg",
+          "time_start": 282
+        },
+        {
+          "title": "Layer 5: AI multitasking with task queues",
+          "thumbnail": "https://i.ytimg.com/vi/3aKVArutiIU/hqdefault.jpg",
+          "time_start": 308
+        },
+        {
+          "title": "Messaging Queue Feature",
+          "thumbnail": "https://i.ytimg.com/vi/3aKVArutiIU/hqdefault.jpg",
+          "time_start": 322
+        },
+        {
+          "title": "Layer 6: Plan mode & ultra-thinking",
+          "thumbnail": "https://i.ytimg.com/vi/3aKVArutiIU/hqdefault.jpg",
+          "time_start": 387
+        },
+        {
+          "title": "Managing sub-agents like a tech lead",
+          "thumbnail": "https://i.ytimg.com/vi/3aKVArutiIU/hqdefault.jpg",
+          "time_start": 451
+        },
+        {
+          "title": "Engineers becoming AI team managers",
+          "thumbnail": "https://i.ytimg.com/vi/3aKVArutiIU/hqdefault.jpg",
+          "time_start": 500
+        },
+        {
+          "title": "Layer 7: AI enhanced collaboration",
+          "thumbnail": "https://i.ytimg.com/vi/3aKVArutiIU/hqdefault.jpg",
+          "time_start": 532
+        }
+      ]
+    },
+    {
+      "position_on_page": 10,
+      "title": "Learn 99% Of Claude Code in One Video",
+      "link": "https://www.youtube.com/watch?v=3TwbE7gv6qo",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=3TwbE7gv6qo",
+      "video_id": "3TwbE7gv6qo",
+      "channel": {
+        "name": "Tech With Tim",
+        "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
+        "link": "https://www.youtube.com/@TechWithTim",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_k15oXl74WcnpdL-uVBv6IHBgAfXEEnpUiS-IoEyV1auyY=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1mo ago",
+      "views": 433861,
+      "length": "48:21",
+      "description": "Get started with Claude Code: https://clau.de/TechWithTim Most people install Claude Code, type a prompt, and never touch the ...",
+      "extensions": [
+        "4K",
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/3TwbE7gv6qo/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiOlOTWBhjg6gQg4KgB&rs=AOn4CLBTyaa2aeJUhKU9NuRujmzC6mrj5w",
+        "rich": "https://i.ytimg.com/an_webp/3TwbE7gv6qo/mqdefault_6s.webp?du=3000&sqp=CMru89gG&rs=AOn4CLCiv_CvTFoM9Q65bDHOE2k6P5TiCQ"
+      },
+      "chapters": [
+        {
+          "title": "Overview",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_12033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDxA1nALrqZGxOBaJTLOafQ_870uQ",
+          "time_start": 0
+        },
+        {
+          "title": "Where Claude Lives",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_76233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDC7_Hdst8ZYWa9RqxdkcJ29ZW_6A",
+          "time_start": 51
+        },
+        {
+          "title": "Plans",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_155133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA1a15_BeTRzOLLosOcKlKEKNwyNg",
+          "time_start": 153
+        },
+        {
+          "title": "UI Overview",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_197366.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAxjjhW2QiCVPxFt7M3xiwIqYnQrw",
+          "time_start": 197
+        },
+        {
+          "title": "Opening a Project",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_275733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCk4Ylngpfv9DQxUvESai32KC2LQA",
+          "time_start": 254
+        },
+        {
+          "title": "Models",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_408300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD6XzhgLrMEDMrqwDnINcYadyZ6hQ",
+          "time_start": 393
+        },
+        {
+          "title": "Effort",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_527966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBXZILZUF8H1rLdO7L-oa8AfAU88Q",
+          "time_start": 515
+        },
+        {
+          "title": "Permission Modes",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_687833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAgCUFfVJFPv_PfEBYADj96oqRPjQ",
+          "time_start": 664
+        },
+        {
+          "title": "Plan Mode",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_782000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCRFnljx0pND1tdJ2fNnVJiJfr_Pg",
+          "time_start": 763
+        },
+        {
+          "title": "CLAUDE.md",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_1030000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDQYemHkW0m9ufwQ1yjVsMPHrZnqA",
+          "time_start": 1017
+        },
+        {
+          "title": "Memory",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_1221133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCL--CHzxew32vNtTRi7xiJB_ev4g",
+          "time_start": 1204
+        },
+        {
+          "title": "settings.json",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_1421266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAoqTIEzR_7qe5Wa4DX4zE0Y1-UMw",
+          "time_start": 1411
+        },
+        {
+          "title": "Giving Context",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_1548100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC45n_kHXybP_7MfdAtElJXiIy8Dg",
+          "time_start": 1523
+        },
+        {
+          "title": "Skills",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_1645066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBA1puKU0DqwwKiQGMKFamMOoCVCA",
+          "time_start": 1623
+        },
+        {
+          "title": "Subagents",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_1888933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBYer-M3MQVroyuNLgmb4eXeTq6DQ",
+          "time_start": 1887
+        },
+        {
+          "title": "MCPs",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_2115933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD4apAirlRw_LukEHhbxWO04HTEag",
+          "time_start": 2095
+        },
+        {
+          "title": "Hooks",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_2747433.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD4ni93TdjpvqdmupSUYHBR4RqOng",
+          "time_start": 2747
+        },
+        {
+          "title": "Code Review",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_2779833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD7YgTirZSYZGLnVVEwSRgHX_R7Lg",
+          "time_start": 2761
+        },
+        {
+          "title": "Routines",
+          "thumbnail": "https://i.ytimg.com/vi/3TwbE7gv6qo/hqdefault_2818866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAgIIro_Jua_-uftSuXCs6Trl-L4Q",
+          "time_start": 2796
+        }
+      ]
+    },
+    {
+      "position_on_page": 12,
+      "title": "Mastering Claude Code in 30 minutes",
+      "link": "https://www.youtube.com/watch?v=6eBSHbLKuN0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=6eBSHbLKuN0",
+      "video_id": "6eBSHbLKuN0",
+      "channel": {
+        "name": "Anthropic",
+        "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+        "link": "https://www.youtube.com/@anthropic-ai",
+        "thumbnail": "https://yt3.ggpht.com/ux-GXUpB4PkI-qXVOpj9gGEiCkytT0Q78ka4srlxOm_Y3m1gEh5qy8Vu6vTjGSDztMT0NybtC7I=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "Streamed 1y ago",
+      "views": 1970769,
+      "length": "28:07",
+      "description": "Learn advanced features, shortcuts, and workflows to get the most from Claude Code.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/6eBSHbLKuN0/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiKr7rBBhjg6gQg4KgB&rs=AOn4CLD-m2EoCmyk91LleNodBTK6iTHmZA",
+        "rich": "https://i.ytimg.com/an_webp/6eBSHbLKuN0/mqdefault_6s.webp?du=3000&sqp=COyG9NgG&rs=AOn4CLDvCsyqbkD_hCYZz_XCZ9uUWYC2RA"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to Claude Code",
+          "thumbnail": "https://i.ytimg.com/vi/6eBSHbLKuN0/hqdefault_16933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBaMbvN00x27mdYkJSL-dVoaZaCJg",
+          "time_start": 0
+        },
+        {
+          "title": "Setting up the environment",
+          "thumbnail": "https://i.ytimg.com/vi/6eBSHbLKuN0/hqdefault_184933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDircnAXj7qvdLs93_8S2G2DJMM0A",
+          "time_start": 172
+        },
+        {
+          "title": "Codebase Q&A basics",
+          "thumbnail": "https://i.ytimg.com/vi/6eBSHbLKuN0/hqdefault_255900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCCROAfZt5rAP6euHCrC_HvTY-gdA",
+          "time_start": 252
+        },
+        {
+          "title": "Editing code effectively",
+          "thumbnail": "https://i.ytimg.com/vi/6eBSHbLKuN0/hqdefault_482900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBvuvgf1mfVGO4YVvErBxaLWXpbCA",
+          "time_start": 471
+        },
+        {
+          "title": "Plugging in team tools",
+          "thumbnail": "https://i.ytimg.com/vi/6eBSHbLKuN0/hqdefault_595933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDx8F7NDm2EvxsFtfEQdO5RShQh2w",
+          "time_start": 589
+        },
+        {
+          "title": "Context management",
+          "thumbnail": "https://i.ytimg.com/vi/6eBSHbLKuN0/hqdefault_736000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDuuVYQoCFlF6B0bkG0Yjwd13RYDw",
+          "time_start": 718
+        },
+        {
+          "title": "Advanced configurations",
+          "thumbnail": "https://i.ytimg.com/vi/6eBSHbLKuN0/hqdefault_874866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDP29w4VDPRKpkIVEYrUGbsHhEBDg",
+          "time_start": 872
+        },
+        {
+          "title": "Keybindings and workflow",
+          "thumbnail": "https://i.ytimg.com/vi/6eBSHbLKuN0/hqdefault_1061866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAWnUz48-3XKBStFkv0B4n3s5yc3A",
+          "time_start": 1052
+        },
+        {
+          "title": "Using the SDK",
+          "thumbnail": "https://i.ytimg.com/vi/6eBSHbLKuN0/hqdefault_1252866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCWir10dJVGW32a2OZ7w84_wn0qPA",
+          "time_start": 1252
+        },
+        {
+          "title": "Parallel processing",
+          "thumbnail": "https://i.ytimg.com/vi/6eBSHbLKuN0/hqdefault_1367866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBPj6tT3ZkcsBGrwIec-Kele2kXpQ",
+          "time_start": 1339
+        },
+        {
+          "title": "Q&A session",
+          "thumbnail": "https://i.ytimg.com/vi/6eBSHbLKuN0/hqdefault_1449333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB8nvJwK9vffOGt7sGPKMGEDHio6w",
+          "time_start": 1426
+        }
+      ]
+    },
+    {
+      "position_on_page": 14,
+      "title": "What is Claude Code?",
+      "link": "https://www.youtube.com/watch?v=fl1DSmwQKKY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=fl1DSmwQKKY",
+      "video_id": "fl1DSmwQKKY",
+      "channel": {
+        "name": "Claude",
+        "channel_id": "UCV03SRZXJEz-hchIAogeJOg",
+        "link": "https://www.youtube.com/@claude",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/_AYZE3VGGjlD8tLScyYLu9jQ_mUQYpCoeUNb4mP1hjGO-xaZr5_X4bhL3Zv9wHdnuU4rnycSTg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "7mo ago",
+      "views": 19470000,
+      "length": "2:56",
+      "description": "Claude Code is an agentic coding tool that reads your codebase, edits files, and runs commands directly in your terminal.",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/fl1DSmwQKKY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjjvNvOBhjg6gQg4KgB&rs=AOn4CLCT-yqv5aDeRZ9cRsntV8gZqcVp9Q",
+        "rich": "https://i.ytimg.com/an_webp/fl1DSmwQKKY/mqdefault_6s.webp?du=3000&sqp=CP7U89gG&rs=AOn4CLASvvK8nuUn-mn7o7OLFsZDIg__ug"
+      }
+    },
+    {
+      "position_on_page": 15,
+      "title": "How Claude Code Works",
+      "link": "https://www.youtube.com/watch?v=6bs5b4FltCU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=6bs5b4FltCU",
+      "video_id": "6bs5b4FltCU",
+      "channel": {
+        "name": "Claude",
+        "channel_id": "UCV03SRZXJEz-hchIAogeJOg",
+        "link": "https://www.youtube.com/@claude",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/_AYZE3VGGjlD8tLScyYLu9jQ_mUQYpCoeUNb4mP1hjGO-xaZr5_X4bhL3Zv9wHdnuU4rnycSTg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "6mo ago",
+      "views": 803692,
+      "length": "2:51",
+      "description": "Claude Code runs on an \"agentic\" loop that gathers context, takes action, and verifies results. In this video, we break down the ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/6bs5b4FltCU/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiXvtvOBhjg6gQg4KgB&rs=AOn4CLA3QGsoyMJhS37yqdjztYviigVODw",
+        "rich": "https://i.ytimg.com/an_webp/6bs5b4FltCU/mqdefault_6s.webp?du=3000&sqp=CK3589gG&rs=AOn4CLCUM6M8ippJmPsoY_rLjp1Vd5yc5w"
+      }
+    },
+    {
+      "position_on_page": 17,
+      "title": "CLAUDE CODE FULL COURSE 4 HOURS: Build & Sell (2026)",
+      "link": "https://www.youtube.com/watch?v=QoQBzR1NIqI",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=QoQBzR1NIqI",
+      "video_id": "QoQBzR1NIqI",
+      "channel": {
+        "name": "Nick Saraev",
+        "channel_id": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+        "link": "https://www.youtube.com/@nicksaraev",
+        "thumbnail": "https://yt3.ggpht.com/molHXVKVHeiHHsYtXrxCZNrwfKitFmAoXZ03CNngHmQSRiW9DAjiOYBxQTYiGuXbnLSQnoRa=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "9mo ago",
+      "views": 3189603,
+      "length": "4:10:43",
+      "description": "Join Maker School & get customer #1 guaranteed: https://skool.com/makerschool/about Get all Claude course resources 100% ...",
+      "extensions": [
+        "4K",
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/QoQBzR1NIqI/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgic7-jMBhjg6gQg4KgB&rs=AOn4CLAQcHHwz6eyCmvlHIqskWMKRcmZlg",
+        "rich": "https://i.ytimg.com/an_webp/QoQBzR1NIqI/mqdefault_6s.webp?du=3000&sqp=CMaP9NgG&rs=AOn4CLCQrYsHpb6qzTfuEvzo5CXGUvC-Vg"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to the Claude Code Tutorial",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_66.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC1dAAZ_3ovALVXskDUKuRndtJI4w",
+          "time_start": 0
+        },
+        {
+          "title": "Learning the Basics of Claude Code",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_73066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDGDMwn9X5SCujYTj29yslpiE2a6Q",
+          "time_start": 67
+        },
+        {
+          "title": "Setting Up Claude Code",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_232033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBqkhIdolmWKz8KSTgLCRJnkdBBJw",
+          "time_start": 224
+        },
+        {
+          "title": "Terminal vs. Graphical User Interface",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_498866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAnd1Ldf9jNjXp-nm1pDFSeWIEYGw",
+          "time_start": 485
+        },
+        {
+          "title": "Understanding IDEs",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_754200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3jJshvuhYcyhlPTp40EwMOU_KoA",
+          "time_start": 743
+        },
+        {
+          "title": "Exploring Visual Studio Code",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_844833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBWnSXiErKNIoaw6_0dOvVONWzxUA",
+          "time_start": 833
+        },
+        {
+          "title": "Getting Started with Antigravity",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_1179133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDRLnJ1LkimxZPEmPk0eeDfqnK1kw",
+          "time_start": 1151
+        },
+        {
+          "title": "Building Your First Web App with Claude Code",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_1448633.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDue7uuvg_OQerl-MceVF6GSJpmMg",
+          "time_start": 1441
+        },
+        {
+          "title": "Utilizing the CLAUDE.md File (Project Brain)",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_1832100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCtjU8qTBfnoEOE7DhPDcw13Fu-Zg",
+          "time_start": 1829
+        },
+        {
+          "title": "Approaches to Website Design in CC +Antigravity",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_2096266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBpo1vRQuFUjzdCF9k95LEGJPsP0Q",
+          "time_start": 2080
+        },
+        {
+          "title": "Importance of Verification in AI",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_2510300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAKe3oD3VqGm8QGfYdiGQ8FmZjQjQ",
+          "time_start": 2507
+        },
+        {
+          "title": "Advanced Claude Code Functionality",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_3282466.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB_jFGbVuZZ_YD4G3VCvxI4vuTKHQ",
+          "time_start": 3282
+        },
+        {
+          "title": "Understanding the .claude Directory",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_3327933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCz8AcXlZRonKUvuILqtyXcnmbtqQ",
+          "time_start": 3313
+        },
+        {
+          "title": "Adjusting the Proposal Design",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_7293266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAPE5tyT06KwFE4fIMMUCuXbDzKPQ",
+          "time_start": 7284
+        },
+        {
+          "title": "Testing Payment Functionality",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_7338900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDcXH7_LTJ_LCBZGdlvIgwW5JR1LA",
+          "time_start": 7315
+        },
+        {
+          "title": "Leveraging GitHub for Project Management",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_7549233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDQ7U31yudrYfwflqYULJtZztKQ8Q",
+          "time_start": 7520
+        },
+        {
+          "title": "Setting Up the Project",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_7575966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCI_JnWsrNfoLLWQwI8w3N1hDovVQ",
+          "time_start": 7572
+        },
+        {
+          "title": "The Power of Automation",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_7694966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC_zvOIqR-aNYWLANnkvKQP1auYWw",
+          "time_start": 7670
+        },
+        {
+          "title": "Context Management Explained",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_8044033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBKGP8bdAn6tTvI2r060c-Z3Tv5eg",
+          "time_start": 8033
+        },
+        {
+          "title": "Understanding MCP Tools",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_8396366.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAbc7LlUz8MalgdlIw-HMUHIzhFDQ",
+          "time_start": 8396
+        },
+        {
+          "title": "Strategies for Token Management",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_8851733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCnFeqtRnfGeerh6lctOp2ogH4hpw",
+          "time_start": 8843
+        },
+        {
+          "title": "Creating Skills for Efficiency",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_9345100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCnnNt0R8ZUR1H562jWOmT3S-1brQ",
+          "time_start": 9329
+        },
+        {
+          "title": "The Structure of Skills",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_9682266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBk9GvOTuEeEcfzW4iOQFF61rC-Jw",
+          "time_start": 9675
+        },
+        {
+          "title": "Building a New Skill",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_9899966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAkGIyUjyKzPbxCflagxW1rrFDlag",
+          "time_start": 9879
+        },
+        {
+          "title": "Introduction to Model Context Protocol",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_10270433.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAZT6Cf0z6xYVgfBNfp63ZmW0VUIg",
+          "time_start": 10258
+        },
+        {
+          "title": "Evaluating Token Usage in MCPs",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_10712066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCt6ZIOSae-LHPx3cdhw8e_Xwn91g",
+          "time_start": 10695
+        },
+        {
+          "title": "Exploring Claude Code Plugins",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_11369433.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC3WZYa6FY1FivIdiYlnQIysbPamg",
+          "time_start": 11347
+        },
+        {
+          "title": "Introduction to Sub-Agents",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_11483666.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCX9YPpnnCxcEA1BmIIpRu53eUhhw",
+          "time_start": 11468
+        },
+        {
+          "title": "Transforming Skills into Sub-Agents",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_11535200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDYm9CE9FwzXUQoT4kL-uUosm5t_w",
+          "time_start": 11535
+        },
+        {
+          "title": "Scaling Email Classification",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_11679200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDddpwUenxIA3McyoMu_FV20GABMQ",
+          "time_start": 11654
+        },
+        {
+          "title": "Creating Useful Sub-Agents",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_11938966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDcWH5tVXT0cgPZH3kmhmidwPnikg",
+          "time_start": 11934
+        },
+        {
+          "title": "Understanding Agent Teams",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_12393866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDUvDoSFDeUFuj5n_0f2UzgWidt4w",
+          "time_start": 12387
+        },
+        {
+          "title": "Enabling and Using Agent Teams",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_12785200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCBNC1yR0BiGxQ6ZfZLK22m064Jtw",
+          "time_start": 12779
+        },
+        {
+          "title": "Utilizing Git Worktrees",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_14574800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDzX5pOcBwi2nedeFicSAyEz_Mkpg",
+          "time_start": 14554
+        },
+        {
+          "title": "Deploying APIs with Modal",
+          "thumbnail": "https://i.ytimg.com/vi/QoQBzR1NIqI/hqdefault_14590833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBWO9x0PFaaD-ahDyH6Nf6FWpsNLg",
+          "time_start": 14588
+        }
+      ]
+    },
+    {
+      "position_on_page": 18,
+      "title": "Full Claude Code Tutorial for Non-Technical Beginners in 2026 (step-by-step)",
+      "link": "https://www.youtube.com/watch?v=bqJzIWAEn40",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=bqJzIWAEn40",
+      "video_id": "bqJzIWAEn40",
+      "channel": {
+        "name": "Futurepedia",
+        "channel_id": "UC_RovKmk0OCbuZjA8f08opw",
+        "link": "https://www.youtube.com/@futurepedia_io",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/7gpWN95XOZ-MO30txO1hyDUM9b830cX3mMANqWNVLVegO4LaoWueslV370g-8dBdkirYOKhUCw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "7mo ago",
+      "views": 251995,
+      "length": "40:52",
+      "description": "Get the guide to Master Claude Code:* https://clickhubspot.com/pmk More from Futurepedia: Join the Skill Leap AI education ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj2os_PBhjg6gQg4KgB&rs=AOn4CLDy2LviFvzxa4ZK2KhbZz9NNjJA8g",
+        "rich": "https://i.ytimg.com/an_webp/bqJzIWAEn40/mqdefault_6s.webp?du=3000&sqp=CILc89gG&rs=AOn4CLCbd9Byg2knhwyQSdDqwUlQ46l8Jw"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_2266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDp5D3JWvQi_0Hq0QinTZn55zrVFw",
+          "time_start": 0
+        },
+        {
+          "title": "What is Claude Code?",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_24933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCLN68ufk7sKnnEtoYsQuMuxXUyNA",
+          "time_start": 24
+        },
+        {
+          "title": "Where to Use Claude Code",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_71900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAU0wzv1L7BB96nvWYZx5JdoHdrRg",
+          "time_start": 67
+        },
+        {
+          "title": "Subscriptions",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_148233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDYkCeivz3Sfy2ichkCRuLFMHGUZA",
+          "time_start": 143
+        },
+        {
+          "title": "Usage Limits",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_169933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCg-pyIaPirLvgq2bzvxrfRfENY7A",
+          "time_start": 169
+        },
+        {
+          "title": "What We'll Cover",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_184933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAvkkCq_dAyko8HW6D7iQITH35Pmw",
+          "time_start": 184
+        },
+        {
+          "title": "Building a Game: First prompt and Plan Mode",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_206800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCcw8XcjbONdjjXSOLGzPSGBy7kqw",
+          "time_start": 205
+        },
+        {
+          "title": "Iterate",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_458766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAxqsTlMmIzXG8uqj6kPuomiHYs9w",
+          "time_start": 445
+        },
+        {
+          "title": "Context Management",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_653866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAwbYuoK984iPOqSifDG5u0fB6RxA",
+          "time_start": 653
+        },
+        {
+          "title": "CLAUDE.md",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_713033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3ykz9ulZXqiTmx4DgbRPITRj5QQ",
+          "time_start": 698
+        },
+        {
+          "title": "Model Selection",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_824733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLACIzvU8w5sXU2ogiQd-Xvh3gduAg",
+          "time_start": 823
+        },
+        {
+          "title": "Parallel Sessions: Builds 2,3, and 4",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_920700.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBxf40zerbIyYgRe3FhPQSHNG92rw",
+          "time_start": 909
+        },
+        {
+          "title": "MCPs: connect to tools",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_1270633.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCAeCZis3lucgl8ARwQ_7dsqzy7jA",
+          "time_start": 1260
+        },
+        {
+          "title": "Build 5 with connectors",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_1375200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDWbndEETbIShp295YvsbBOGrnEDg",
+          "time_start": 1363
+        },
+        {
+          "title": "Connect AI to Your Build",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_1486000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCafJ_eWb9sTby4Cb2tDvR4jmlSng",
+          "time_start": 1461
+        },
+        {
+          "title": "How to add an API key",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_1611033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCl54A8tDurvRL9JkTfmnHR-eCBPQ",
+          "time_start": 1600
+        },
+        {
+          "title": "Testing Build 6",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_1793333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBD79qLU5eJ0jFxnAkbJt4RjOs5uA",
+          "time_start": 1764
+        },
+        {
+          "title": "Connect to GitHub",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_1819633.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCwguPeo5sH0B3B-04yZx05CzzQYA",
+          "time_start": 1804
+        },
+        {
+          "title": "Skills and Plugins",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_2043300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBnIW3soOzVIgEP0HdLiBYpyhYfCQ",
+          "time_start": 2040
+        },
+        {
+          "title": "Security Review",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_2105900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDu6cowT1u-R93Z03UU_DJDgNDLTQ",
+          "time_start": 2097
+        },
+        {
+          "title": "Deploy to the Web",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_2199833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZBFNrScMNO9YCfDvlmwantAuaIw",
+          "time_start": 2196
+        },
+        {
+          "title": "Using it on your phone",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_2364933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBCUSoJozJSQkhU5he-aczl_CIbmw",
+          "time_start": 2364
+        },
+        {
+          "title": "Outro: Start Building!",
+          "thumbnail": "https://i.ytimg.com/vi/bqJzIWAEn40/hqdefault_2421200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD7KOEooiky476ng1x_yBvWlwVKxg",
+          "time_start": 2419
+        }
+      ]
+    },
+    {
+      "position_on_page": 20,
+      "title": "FULL Claude Code Tutorial For Beginners in 2026! (Become a PRO)",
+      "link": "https://www.youtube.com/watch?v=X_zVY3-mbM8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=X_zVY3-mbM8",
+      "video_id": "X_zVY3-mbM8",
+      "channel": {
+        "name": "AI Foundations",
+        "channel_id": "UCWZwfV3ICOt3uEPpW6hYK4g",
+        "link": "https://www.youtube.com/@ai-foundations",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/T6VX2AMTq3WCNFJ5vvFOUW1dBY3gPcOIhP_QM_cd9Lc49lzD0jMIFtMomiUv8tO2TlG8aLElgw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5mo ago",
+      "views": 198963,
+      "length": "1:00:55",
+      "description": "Automate and grow your business with AI: https://aifoundations.io/go/c-suite-3 ✓ Claude Code Prompts: ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/X_zVY3-mbM8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj-4JDSBhjg6gQg4KgB&rs=AOn4CLBSXUH9FgY0E2Rt_S7HW94ifibLWg",
+        "rich": "https://i.ytimg.com/an_webp/X_zVY3-mbM8/mqdefault_6s.webp?du=3000&sqp=COzj89gG&rs=AOn4CLAgmzc7GFpXKhb0c_2X5UihSG4h1g"
+      },
+      "chapters": [
+        {
+          "title": "Claude Code Full Tutorial",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_29500.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD6dfemvXBdM73-tEUqkzKbZ1qvXQ",
+          "time_start": 0
+        },
+        {
+          "title": "Pricing and Download",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_52233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCJBV2ygVja8fUCcHlCl6fpFc478g",
+          "time_start": 52
+        },
+        {
+          "title": "Installing Git",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_204833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB4vpK2lRVp9WFDp424K36722Q2ZA",
+          "time_start": 180
+        },
+        {
+          "title": "Claude Code Working Folder",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_330866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAFNgTrQV-NSrKqXi6lq2H1z2lSgA",
+          "time_start": 316
+        },
+        {
+          "title": "Prompting Claude Code",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_419233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD8RkJbYoA_q8rNdmebGJFP4RDf-A",
+          "time_start": 410
+        },
+        {
+          "title": "Outcome Prompting",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_438233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDBG-smn3AptBA2xSpSObLr7cbyHw",
+          "time_start": 438
+        },
+        {
+          "title": "Pointing Claude at Your Files",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_586833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBhLX6koWfhBoSrarocUIp6o1hnrg",
+          "time_start": 586
+        },
+        {
+          "title": "Understanding Markdown",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_727200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCBeK3i4WNqyq9dK5nEhhhza93Edw",
+          "time_start": 715
+        },
+        {
+          "title": "Slash Commands",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_763133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCXVq8Vv93fIgS7bMRHHvsJOHWPDA",
+          "time_start": 762
+        },
+        {
+          "title": "Subagents in Claude Code",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_984200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAuhm3X23BNdjCEAkbwOhJMRZFj6A",
+          "time_start": 957
+        },
+        {
+          "title": "Creating Artifacts in Claude Code",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_1133066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLATfFmLCv4M9CZEZUrg_-r8Jh_XvQ",
+          "time_start": 1133
+        },
+        {
+          "title": "Organizing Your Directory",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_1303066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCBx8GFObrJ_D0vPfd1fax8xFwmwg",
+          "time_start": 1290
+        },
+        {
+          "title": "Claude Code Operating System",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_1425100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB9-bUe6zGUC-Pta_ODQ2Ard1sjpA",
+          "time_start": 1420
+        },
+        {
+          "title": "Connecting Your Tools",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_1848000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCKnfehxJ-8GiP7wgI0yRCptQKPWA",
+          "time_start": 1834
+        },
+        {
+          "title": "Claude Tool Permissions",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_2001933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBDRTGsB4ayVRK7tEPWHv_b_zDLBQ",
+          "time_start": 1995
+        },
+        {
+          "title": "Using Tools in Claude Code",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_2110033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAKYouJtjbS4cF0X9W3FxFjjpuq4Q",
+          "time_start": 2085
+        },
+        {
+          "title": "Creating Automations (Claude Routines)",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_2379000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCIY6RAYp0LFb5FJmLQx1EKSKzZOw",
+          "time_start": 2368
+        },
+        {
+          "title": "How to Master Claude Automation",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_2736833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDAKpuX-PyIiNhx4WNv3n4QNvIN4A",
+          "time_start": 2715
+        },
+        {
+          "title": "Deploying Websites in Claude",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_2833966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDDsSCg_z8C-OGHqJSRcxCR_3FLYw",
+          "time_start": 2806
+        },
+        {
+          "title": "Plan Mode with Claude",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_2933766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAhRXBFhEA_oxoysIIBJ6SYTEDFLw",
+          "time_start": 2905
+        },
+        {
+          "title": "Claude Design Systems",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_3063800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAFIsreGE_U0TCBYDudawH7nmculg",
+          "time_start": 3060
+        },
+        {
+          "title": "Reviewing Website Plan",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_3140833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCJ3kDe8tpj4KchRg5aN4Mrj1Xfog",
+          "time_start": 3120
+        },
+        {
+          "title": "Restyling the Website",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_3258200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBHa0jNuKNyErvkr6k5nZAE1bWCEw",
+          "time_start": 3230
+        },
+        {
+          "title": "Deploying my Website on Netlify",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_3339133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCsj6XkhGUBNvdPVt9JfWde9d1WNw",
+          "time_start": 3335
+        },
+        {
+          "title": "The Next Steps",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_3547000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAS4LyN_kV4rdSqeBiZFbEVeG_vNg",
+          "time_start": 3522
+        },
+        {
+          "title": "Prayer",
+          "thumbnail": "https://i.ytimg.com/vi/X_zVY3-mbM8/hqdefault_3578333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBwhNOOy1nbsgi7-UutukokAdKO-g",
+          "time_start": 3561
+        }
+      ]
+    },
+    {
+      "position_on_page": 21,
+      "title": "Master 95% of Claude Code in 36 Mins (as a beginner)",
+      "link": "https://www.youtube.com/watch?v=saggDHHnmtQ",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=saggDHHnmtQ",
+      "video_id": "saggDHHnmtQ",
+      "channel": {
+        "name": "Nate Herk | AI Automation",
+        "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+        "link": "https://www.youtube.com/@nateherk",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/rjiskq1h4EjTgsqvP_BOsnpwCdHUHKvSo00RmUraoWqDuHQN6RAUMdo1ircHs0ZcKQrrWNvukEs=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "10mo ago",
+      "views": 480699,
+      "length": "36:58",
+      "description": "My FREE AI OS Course: ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/saggDHHnmtQ/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi3ioLNBhjg6gQg4KgB&rs=AOn4CLB7Hr6hQjjl_zkmXYmifsPkXpsVEA",
+        "rich": "https://i.ytimg.com/an_webp/saggDHHnmtQ/mqdefault_6s.webp?du=3000&sqp=CLT_89gG&rs=AOn4CLDmU9XtrI7mJYSjX4ZYXdlK7AIMwQ"
+      },
+      "chapters": [
+        {
+          "title": "Today’s Agenda",
+          "thumbnail": "https://i.ytimg.com/vi/saggDHHnmtQ/hqdefault_17933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB_gEelI4tF-1f-LHWzLl77KvMmkQ",
+          "time_start": 0
+        },
+        {
+          "title": "1) Interface / Setup",
+          "thumbnail": "https://i.ytimg.com/vi/saggDHHnmtQ/hqdefault_108933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBME6-93-bwvdYeOKzE3qwNsaUTwA",
+          "time_start": 82
+        },
+        {
+          "title": "2) WAT Framework",
+          "thumbnail": "https://i.ytimg.com/vi/saggDHHnmtQ/hqdefault_319800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBMZlJIaJ7vC2HQpMTXm5LR8VHFQw",
+          "time_start": 298
+        },
+        {
+          "title": "3) Planning the Automation",
+          "thumbnail": "https://i.ytimg.com/vi/saggDHHnmtQ/hqdefault_633766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDqGPxigzuMZmaufE5y9C2pPKPIwQ",
+          "time_start": 630
+        },
+        {
+          "title": "4) Superpowers (MCPs & Skills)",
+          "thumbnail": "https://i.ytimg.com/vi/saggDHHnmtQ/hqdefault_1146733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCBF5jRbw9ZwDofhfExTxkRIdXZIw",
+          "time_start": 1133
+        },
+        {
+          "title": "5) Testing & Optimization",
+          "thumbnail": "https://i.ytimg.com/vi/saggDHHnmtQ/hqdefault_1434766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBm_-PUnmJJhEZHmRc82sdCYJtUfQ",
+          "time_start": 1420
+        },
+        {
+          "title": "6) Deploying the Automation",
+          "thumbnail": "https://i.ytimg.com/vi/saggDHHnmtQ/hqdefault_1752300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCVkueHaNta2WKduZfkkywoBbVrDA",
+          "time_start": 1735
+        },
+        {
+          "title": "Final Thoughts / Want to Dive Deeper?",
+          "thumbnail": "https://i.ytimg.com/vi/saggDHHnmtQ/hqdefault_2131133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAjWonvRoowQ_ROq1kDAu6yJPHdLQ",
+          "time_start": 2121
+        }
+      ]
+    },
+    {
+      "position_on_page": 22,
+      "title": "The Ultimate Claude Code Tutorial (Beginner to Pro)",
+      "link": "https://www.youtube.com/watch?v=OVm2AGTxYuE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=OVm2AGTxYuE",
+      "video_id": "OVm2AGTxYuE",
+      "channel": {
+        "name": "Zinho Automates",
+        "channel_id": "UC3i3qKQ5aR_guegQj5bhOMw",
+        "link": "https://www.youtube.com/@zinhoautomates",
+        "thumbnail": "https://yt3.ggpht.com/ShkeF1ugzI3FmmsB98ToRNXKaecxedRwAdXEuEgUD2xKSfQXiZdR-I8g_PldNWjWDBPadsbI1A=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3mo ago",
+      "views": 156546,
+      "length": "20:21",
+      "description": "The Ultimate Claude Code Tutorial (Beginner to Pro). Join our FREE community with the guide & free prompts & tips and tricks: ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/OVm2AGTxYuE/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjrs4zUBhjg6gQg4KgB&rs=AOn4CLCdp4pnEL5sXdjgt2oshWza4sF1rg",
+        "rich": "https://i.ytimg.com/an_webp/OVm2AGTxYuE/mqdefault_6s.webp?du=3000&sqp=CNju89gG&rs=AOn4CLBAHQrCgTtAPNaQDpqB9r7FY8165Q"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/OVm2AGTxYuE/hqdefault_20333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA__SIYVEVZdgTFUO3Uqo7nKLGqLA",
+          "time_start": 0
+        },
+        {
+          "title": "Interface & Setup",
+          "thumbnail": "https://i.ytimg.com/vi/OVm2AGTxYuE/hqdefault_89966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDmCalH0HMRBofiX_Km76MO3tuCjA",
+          "time_start": 84
+        },
+        {
+          "title": "Prompting",
+          "thumbnail": "https://i.ytimg.com/vi/OVm2AGTxYuE/hqdefault_213266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCurGtjFDf_ps4TvSZi6As29R_WuQ",
+          "time_start": 209
+        },
+        {
+          "title": "Voice & Plan",
+          "thumbnail": "https://i.ytimg.com/vi/OVm2AGTxYuE/hqdefault_336233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDqfeiH4FOiWeI4lNAgZIN3NIVmdg",
+          "time_start": 317
+        },
+        {
+          "title": "Build & Preview",
+          "thumbnail": "https://i.ytimg.com/vi/OVm2AGTxYuE/hqdefault_415800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAMrK8wm1VLu5IDbyY-aQ_YILHZ1w",
+          "time_start": 414
+        },
+        {
+          "title": "Iteration",
+          "thumbnail": "https://i.ytimg.com/vi/OVm2AGTxYuE/hqdefault_452066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA5qrulTNMQYUG10fMLi2gYNoxNPw",
+          "time_start": 447
+        },
+        {
+          "title": "Review like a manager",
+          "thumbnail": "https://i.ytimg.com/vi/OVm2AGTxYuE/hqdefault_495166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZDkPJ5-zP4GQznsUgt6R8joJRvw",
+          "time_start": 491
+        },
+        {
+          "title": "init",
+          "thumbnail": "https://i.ytimg.com/vi/OVm2AGTxYuE/hqdefault_575933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC7IvpT0agsy2IfFRM7CIaJ0GRIOQ",
+          "time_start": 571
+        },
+        {
+          "title": "Skills",
+          "thumbnail": "https://i.ytimg.com/vi/OVm2AGTxYuE/hqdefault_690166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDlYPbjS0c_nECPibHDDqSmOSX5Xg",
+          "time_start": 684
+        },
+        {
+          "title": "MCP & Connectors",
+          "thumbnail": "https://i.ytimg.com/vi/OVm2AGTxYuE/hqdefault_749066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD8Rkmnu25uBZagCXYMQwBVlv-NIQ",
+          "time_start": 745
+        },
+        {
+          "title": "Parallel & Walking away",
+          "thumbnail": "https://i.ytimg.com/vi/OVm2AGTxYuE/hqdefault_810066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDrfODOBnFZxAyWyaKW9Mk0Wu7mVQ",
+          "time_start": 804
+        },
+        {
+          "title": "compact & /clear & /doctor",
+          "thumbnail": "https://i.ytimg.com/vi/OVm2AGTxYuE/hqdefault_876066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-O0vXiBPy1oYuUUFArUwOQBvtag",
+          "time_start": 867
+        },
+        {
+          "title": "Gauntlet loop",
+          "thumbnail": "https://i.ytimg.com/vi/OVm2AGTxYuE/hqdefault_957733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDPsAKRbouqI_HfgxSTqgNTNYgiDg",
+          "time_start": 954
+        },
+        {
+          "title": "Ship it & What's next",
+          "thumbnail": "https://i.ytimg.com/vi/OVm2AGTxYuE/hqdefault_1056266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBjz5hD45UodYyXqJFaq_ERkltSXw",
+          "time_start": 1050
+        },
+        {
+          "title": "Rules",
+          "thumbnail": "https://i.ytimg.com/vi/OVm2AGTxYuE/hqdefault_1097966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLATAFOzbwzusRQhhxYE40_iisYP3Q",
+          "time_start": 1088
+        },
+        {
+          "title": "Outro",
+          "thumbnail": "https://i.ytimg.com/vi/OVm2AGTxYuE/hqdefault_1178866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBLyJrTFg6sUhMGQp153pU8cNvL_w",
+          "time_start": 1158
+        }
+      ]
+    },
+    {
+      "position_on_page": 23,
+      "title": "The Ultimate Beginner's Guide to Claude Code",
+      "link": "https://www.youtube.com/watch?v=qLMYOhaKcZs",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=qLMYOhaKcZs",
+      "video_id": "qLMYOhaKcZs",
+      "channel": {
+        "name": "Ali Abdaal",
+        "channel_id": "UCoOae5nYA7VqaXzerajD0lg",
+        "link": "https://www.youtube.com/@aliabdaal",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_m2xx6mCZwsyjARnkwBKJxEv0FqGxGS2NwWNkjWH__Smw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "7mo ago",
+      "views": 383547,
+      "length": "1:06:47",
+      "description": "Grab 10% off Hostinger Horizons with code ALIABDAAL at checkout: https://www.hostg.xyz/SHJI3 Get the free AI learning guide ...",
+      "extensions": [
+        "4 products",
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/qLMYOhaKcZs/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiv6OvPBhjg6gQg4KgB&rs=AOn4CLD1AkFX7h1V-ZjmQ0y32o7IzpWQaA",
+        "rich": "https://i.ytimg.com/an_webp/qLMYOhaKcZs/mqdefault_6s.webp?du=3000&sqp=CKfQ89gG&rs=AOn4CLDV7h3WY3vSJqB9TpkJCGAW0PbEgw"
+      },
+      "chapters": [
+        {
+          "title": "The AI Flywheel",
+          "thumbnail": "https://i.ytimg.com/vi/qLMYOhaKcZs/hqdefault_28166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBFxwcMrPS1o4Wp0U6baNqRWgHocQ",
+          "time_start": 0
+        },
+        {
+          "title": "Prerequisites",
+          "thumbnail": "https://i.ytimg.com/vi/qLMYOhaKcZs/hqdefault_100000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBaInrchpQcl5DI0oN-XUdk9FA3BQ",
+          "time_start": 94
+        },
+        {
+          "title": "Ask AI what to build",
+          "thumbnail": "https://i.ytimg.com/vi/qLMYOhaKcZs/hqdefault_164033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCH-MLJzyufvxcT4ppdrL25qWpOFA",
+          "time_start": 149
+        },
+        {
+          "title": "Learning as you build (APIs, MCP servers, etc.)",
+          "thumbnail": "https://i.ytimg.com/vi/qLMYOhaKcZs/hqdefault_579766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBW66n4Nyu0PT12fCXrWR0cj72q_g",
+          "time_start": 574
+        },
+        {
+          "title": "Real examples of what I've built with Claude Code",
+          "thumbnail": "https://i.ytimg.com/vi/qLMYOhaKcZs/hqdefault_899833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA_qYDivir7VeV0957H1nxcceyu2g",
+          "time_start": 888
+        },
+        {
+          "title": "Understanding Claude Code & the terminal",
+          "thumbnail": "https://i.ytimg.com/vi/qLMYOhaKcZs/hqdefault_1447000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBDwSMYWAmv8fjeAorfugnItReu4Q",
+          "time_start": 1422
+        },
+        {
+          "title": "Installing Claude Code",
+          "thumbnail": "https://i.ytimg.com/vi/qLMYOhaKcZs/hqdefault_1617933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAkcNF88K-7LFpm6pUZDEn4MfC9RA",
+          "time_start": 1602
+        },
+        {
+          "title": "Running Claude Code for the first time",
+          "thumbnail": "https://i.ytimg.com/vi/qLMYOhaKcZs/hqdefault_1829366.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBHDK5dYVQo8SQyoXhhPNxiPc5wvA",
+          "time_start": 1807
+        },
+        {
+          "title": "Building the YouTube competitor tracker",
+          "thumbnail": "https://i.ytimg.com/vi/qLMYOhaKcZs/hqdefault_2258200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBX1Emmonvlb3TP__17RoA1t9IY1w",
+          "time_start": 2258
+        },
+        {
+          "title": "Getting the YouTube API Key",
+          "thumbnail": "https://i.ytimg.com/vi/qLMYOhaKcZs/hqdefault_2479733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA1T9F9eSXxVhIx05ngWB0AZtqATQ",
+          "time_start": 2469
+        },
+        {
+          "title": "Building and running the tracker",
+          "thumbnail": "https://i.ytimg.com/vi/qLMYOhaKcZs/hqdefault_2926866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBpviq0BzixuJ6wUmJEoyA47_a9TQ",
+          "time_start": 2909
+        },
+        {
+          "title": "Seeing the dashboard come to life",
+          "thumbnail": "https://i.ytimg.com/vi/qLMYOhaKcZs/hqdefault_3364133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOit2BFdjarE5cpeOZzkMFJv3TwQ",
+          "time_start": 3335
+        },
+        {
+          "title": "Running multiple Claude Code instances",
+          "thumbnail": "https://i.ytimg.com/vi/qLMYOhaKcZs/hqdefault_3661266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAMYazWP51v5w45XA-L61I3KmJLVQ",
+          "time_start": 3654
+        },
+        {
+          "title": "What to build next & real-world impact",
+          "thumbnail": "https://i.ytimg.com/vi/qLMYOhaKcZs/hqdefault_3771133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQsHW9so5ojZh7Ua8BK-BihVLwSg",
+          "time_start": 3764
+        }
+      ]
+    },
+    {
+      "position_on_page": 24,
+      "title": "10 Ways You're Making Claude Code Worse (According to Anthropic)",
+      "link": "https://www.youtube.com/watch?v=YqFgQoJkxuE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=YqFgQoJkxuE",
+      "video_id": "YqFgQoJkxuE",
+      "channel": {
+        "name": "Chase AI",
+        "channel_id": "UCoy6cTJ7Tg0dqS-DI-_REsA",
+        "link": "https://www.youtube.com/@Chase-H-AI",
+        "thumbnail": "https://yt3.ggpht.com/o0F_q2m371fwgW87G8R8BA8zvg5-Y5xreztte36ga2xm4uPgwByxhi1OM5UO1P8C-gSpPHzLMg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5h ago",
+      "views": 2738,
+      "length": "2:59",
+      "description": "Anthropic tested the habits that make Claude Code worse on modern models: scripting every step, narrow tools, forced ...",
+      "extensions": [
+        "New"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/YqFgQoJkxuE/hq720_2.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhlIFIoTjAP&rs=AOn4CLBch1N2SibzLRq1DzNPpE1SFX75sQ",
+        "rich": "https://i.ytimg.com/an_webp/YqFgQoJkxuE/mqdefault_6s.webp?du=3000&sqp=CNeH9NgG&rs=AOn4CLCPURwKu1MUsgNprTrXQwch6t227A"
+      }
+    },
+    {
+      "position_on_page": 25,
+      "title": "Claude Code Crash Course For Developers",
+      "link": "https://www.youtube.com/watch?v=C2GpeepcmYs",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=C2GpeepcmYs",
+      "video_id": "C2GpeepcmYs",
+      "channel": {
+        "name": "Traversy Media",
+        "channel_id": "UC29ju8bIPH5as8OGnQzwJyA",
+        "link": "https://www.youtube.com/@TraversyMedia",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mLysKc36lc_FVk2j777olWvLOjgDz6NCNGdiQBnAKRENM=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5mo ago",
+      "views": 395447,
+      "length": "1:03:23",
+      "description": "An overview and starting point for Claude Code. Want to learn more about coding with AI? Check out my course: ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/C2GpeepcmYs/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiQx-TRBhjg6gQg4KgB&rs=AOn4CLBBDSSiRmTDm2llebWrpKecG01Xrw",
+        "rich": "https://i.ytimg.com/an_webp/C2GpeepcmYs/mqdefault_6s.webp?du=3000&sqp=CNaX9NgG&rs=AOn4CLAfwRC_lzxJkknN1OmH0Ahb97wb5w"
+      },
+      "chapters": [
+        {
+          "title": "intro",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_19000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBKllTjS9TrXS3Y4w3SxUq-9ofOVA",
+          "time_start": 0
+        },
+        {
+          "title": "What Is Claude Code",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_143233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBCw2IGbxmLJnoLJCcGJspWw_efTQ",
+          "time_start": 143
+        },
+        {
+          "title": "Installing Claude",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_254900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDusHHtd0s8zWYv6VaQvR3H6qQiWw",
+          "time_start": 236
+        },
+        {
+          "title": "First Launch",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_432033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBf_gyy2iau7T3pApZvykZrCPPDTA",
+          "time_start": 403
+        },
+        {
+          "title": "Models & Usage Limits",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_446233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAHDYRnQCQiYN5IYkJ6HAkItt2iMA",
+          "time_start": 446
+        },
+        {
+          "title": "Effort",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_658966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBhDB-0WwsFHRmS8cOfqR-irr7mfw",
+          "time_start": 644
+        },
+        {
+          "title": "Using Claude In VS Code",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_680066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAQPWza5KCDOECYLh6tFkjIFfdKUA",
+          "time_start": 674
+        },
+        {
+          "title": "The First Prompt",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_738766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB8tP2RTdfmlhUrd2BMS1llPvUlJw",
+          "time_start": 736
+        },
+        {
+          "title": "Shell Mode",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_972933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCvz54aOUWtDF9iwDT0Qq_3hiU9RA",
+          "time_start": 970
+        },
+        {
+          "title": "Modes",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_1054866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDlSElvbAOQXZVYrSxSdpc8PgIOJA",
+          "time_start": 1050
+        },
+        {
+          "title": "Settings & Permissions",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_1180066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAj1ksZgW_5baM7Di7V7gGvPxa3dw",
+          "time_start": 1155
+        },
+        {
+          "title": "VS Code Extension",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_1404666.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB1CeQjkRrqp1xWOQFtxvcmUxAvvg",
+          "time_start": 1375
+        },
+        {
+          "title": "Refactoring Code",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_1455066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAZzAnfhRuQAGQdnqeEnDbOAW5Fdw",
+          "time_start": 1445
+        },
+        {
+          "title": "Context, Tokens & Clearing",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_1638000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQo8Vwm2YPzGETCr1jL5UPlsIkoQ",
+          "time_start": 1623
+        },
+        {
+          "title": "Global Sessions",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_1768166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCoT92F8DYuy7gazxl7I51g4Fh2Ag",
+          "time_start": 1760
+        },
+        {
+          "title": "Working on an Existing Project",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_1997033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAUr5fY5ZEa1OSNUu7R93CvVYP5LA",
+          "time_start": 1994
+        },
+        {
+          "title": "Claude.md File & /init",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_2157000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAWp2DcBOWimm50u9Yi8-fWwxqzqg",
+          "time_start": 2148
+        },
+        {
+          "title": "Plan Mode",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_2380200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBAzg_Y0gO6vGIbWlKCmEdqIeWasA",
+          "time_start": 2368
+        },
+        {
+          "title": "Adding Favorites Feature",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_2721866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDTITkCb8-ZYoPnSSW82NP2By9eaA",
+          "time_start": 2698
+        },
+        {
+          "title": "Skills",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_2907100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAXpzcp1YX87S6kt4LuULNAT7D9_w",
+          "time_start": 2885
+        },
+        {
+          "title": "MCPs",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_3218900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLABe-P-6zvN6Wcg6GnbQzDL3Ppu3g",
+          "time_start": 3207
+        },
+        {
+          "title": "Sub-Agents",
+          "thumbnail": "https://i.ytimg.com/vi/C2GpeepcmYs/hqdefault_3487833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-AJRE63A17k-l_jnQDW7Tzcfl9A",
+          "time_start": 3471
+        }
+      ]
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 11,
+      "title": "Claude Code Tutorial",
+      "link": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9g4YJeBqChhFJwKQ9TRiivY",
+      "channel": {
+        "name": "Net Ninja",
+        "channel_id": "UCW5YeuERMmlnqo4oq8vwUpg",
+        "link": "https://www.youtube.com/@NetNinja"
+      },
+      "videos": [
+        {
+          "title": "Claude Code Tutorial #1 - Introduction & Setup",
+          "length": "10:11",
+          "link": "https://www.youtube.com/watch?v=SUysp3sJHbA&list=PL4cUxeGkcC9g4YJeBqChhFJwKQ9TRiivY"
+        },
+        {
+          "title": "Claude Code Tutorial #2 - CLAUDE.md Files & /init",
+          "length": "12:18",
+          "link": "https://www.youtube.com/watch?v=i_OHQH4-M2Y&list=PL4cUxeGkcC9g4YJeBqChhFJwKQ9TRiivY&pp=0gcJCSQF0aJEHMZM"
+        }
+      ],
+      "video_count": 11,
+      "thumbnail": "https://i.ytimg.com/vi/SUysp3sJHbA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAVMVZo5VjGj6-O7nFHk7yuV5Ut_Q"
+    }
+  ],
+  "channel_results": [
+    {
+      "position_on_page": 16,
+      "title": "Claude",
+      "channel_id": "UCV03SRZXJEz-hchIAogeJOg",
+      "link": "https://www.youtube.com/@claude",
+      "verified": true,
+      "handle": "@claude",
+      "subscribers": 829000,
+      "description": "The AI for problem solvers. Built by Anthropic to be safe, accurate, and secure. Talk to Claude on claude.ai or download the app ...",
+      "thumbnail": "https://yt3.ggpht.com/_AYZE3VGGjlD8tLScyYLu9jQ_mUQYpCoeUNb4mP1hjGO-xaZr5_X4bhL3Zv9wHdnuU4rnycSTg=s88-c-k-c0x00ffffff-no-rj-mo"
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=Claude+Code+tutorial&gl=us&hl=en",
+    "next": "https://www.youtube.com/results?gl=us&hl=en&search_query=Claude%20Code%20tutorial&sp=SBSCAQtvcldxcDdEX2FzZ4IBC000QUVzUDVFWDRZggELQ20tYU9kNXFTeVmCAQtXZFpqb01pNlc3WYIBC250REl4YWVvM1dnggELM2FLVkFydXRpSVWCAQszVHdiRTdndjZxb4IBIlBMNGNVeGVHa2NDOWc0WUplQnFDaGhGSndLUTlUUmlpdlmCAQs2ZUJTSGJMS3VOMIIBC2ZsMURTbXdRS0tZggELNmJzNWI0Rmx0Q1WCARhVQ1YwM1NSWlhKRXotaGNoSUFvZ2VKT2eCAQtRb1FCelIxTklxSYIBC2JxSnpJV0FFbjQwggELWF96VlkzLW1iTTiCAQtzYWdnREhIbm10UYIBC09WbTJBR1R4WXVFggELcUxNWU9oYUtjWnOCAQtZcUZnUW9Ka3h1RYIBC0MyR3BlZXBjbVlzsgEGCgQIGRAC",
+    "next_page_token": "SBSCAQtvcldxcDdEX2FzZ4IBC000QUVzUDVFWDRZggELQ20tYU9kNXFTeVmCAQtXZFpqb01pNlc3WYIBC250REl4YWVvM1dnggELM2FLVkFydXRpSVWCAQszVHdiRTdndjZxb4IBIlBMNGNVeGVHa2NDOWc0WUplQnFDaGhGSndLUTlUUmlpdlmCAQs2ZUJTSGJMS3VOMIIBC2ZsMURTbXdRS0tZggELNmJzNWI0Rmx0Q1WCARhVQ1YwM1NSWlhKRXotaGNoSUFvZ2VKT2eCAQtRb1FCelIxTklxSYIBC2JxSnpJV0FFbjQwggELWF96VlkzLW1iTTiCAQtzYWdnREhIbm10UYIBC09WbTJBR1R4WXVFggELcUxNWU9oYUtjWnOCAQtZcUZnUW9Ka3h1RYIBC0MyR3BlZXBjbVlzsgEGCgQIGRAC"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&gl=us&hl=en&search_query=Claude+Code+tutorial",
+    "next": "https://serpapi.com/search.json?engine=youtube&gl=us&hl=en&search_query=Claude+Code+tutorial&sp=SBSCAQtvcldxcDdEX2FzZ4IBC000QUVzUDVFWDRZggELQ20tYU9kNXFTeVmCAQtXZFpqb01pNlc3WYIBC250REl4YWVvM1dnggELM2FLVkFydXRpSVWCAQszVHdiRTdndjZxb4IBIlBMNGNVeGVHa2NDOWc0WUplQnFDaGhGSndLUTlUUmlpdlmCAQs2ZUJTSGJMS3VOMIIBC2ZsMURTbXdRS0tZggELNmJzNWI0Rmx0Q1WCARhVQ1YwM1NSWlhKRXotaGNoSUFvZ2VKT2eCAQtRb1FCelIxTklxSYIBC2JxSnpJV0FFbjQwggELWF96VlkzLW1iTTiCAQtzYWdnREhIbm10UYIBC09WbTJBR1R4WXVFggELcUxNWU9oYUtjWnOCAQtZcUZnUW9Ka3h1RYIBC0MyR3BlZXBjbVlzsgEGCgQIGRAC",
+    "next_page_token": "SBSCAQtvcldxcDdEX2FzZ4IBC000QUVzUDVFWDRZggELQ20tYU9kNXFTeVmCAQtXZFpqb01pNlc3WYIBC250REl4YWVvM1dnggELM2FLVkFydXRpSVWCAQszVHdiRTdndjZxb4IBIlBMNGNVeGVHa2NDOWc0WUplQnFDaGhGSndLUTlUUmlpdlmCAQs2ZUJTSGJMS3VOMIIBC2ZsMURTbXdRS0tZggELNmJzNWI0Rmx0Q1WCARhVQ1YwM1NSWlhKRXotaGNoSUFvZ2VKT2eCAQtRb1FCelIxTklxSYIBC2JxSnpJV0FFbjQwggELWF96VlkzLW1iTTiCAQtzYWdnREhIbm10UYIBC09WbTJBR1R4WXVFggELcUxNWU9oYUtjWnOCAQtZcUZnUW9Ka3h1RYIBC0MyR3BlZXBjbVlzsgEGCgQIGRAC"
+  }
+}

@@ -1,0 +1,786 @@
+{
+  "status": "ok",
+  "totalResults": 118,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Aaron Perris",
+      "title": "Discord Rolling Out Rebuilt App With Faster Performance",
+      "description": "Discord today announced the early-access launch of Project Phoenix, a rebuilt version of its app that promises faster performance and reduced memory usage. The overhaul uses the Rust programming language, replacing Electron on the Mac and React Native on the …",
+      "url": "https://www.macrumors.com/2026/12/10/discord-rebuilt-app/",
+      "urlToImage": "https://images.macrumors.com/t/3ZStz0Jd7tva-Ksk-exKgaegC5g=/1600x0/article-new/2026/12/discord-phoenix.jpg",
+      "publishedAt": "2026-12-10T21:44:52Z",
+      "content": "Discord today announced the early-access launch of Project Phoenix, a rebuilt version of its app that promises faster performance and reduced memory usage. The overhaul uses the Rust programming lang… [+281 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Clojuriststogether.org"
+      },
+      "author": "Clojurists Together",
+      "title": "Vote on 2027 Annual Funding",
+      "description": "It Is Up To You to Decide Who Will Receive Funding",
+      "url": "https://www.clojuriststogether.org/news/vote-on-2027-annual-funding/",
+      "urlToImage": "https://www.clojuriststogether.org/logos/ct-logo-cropped.png",
+      "publishedAt": "2026-12-10T02:00:00Z",
+      "content": "Greetings Clojurists Together Members!\nWe put out the call - and were inundated with applications for 2027 Annual Funding! We received 29 applications. The board reviewed and has decided to present 1… [+68970 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Zed.dev"
+      },
+      "author": "Nathan Sobo",
+      "title": "GPUI Has Its Own Repository",
+      "description": "From the Zed Blog: GPUI, the Rust UI framework behind Zed and Delta, now lives in its own repository under Apache 2.0, with a new release on crates.io.",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "urlToImage": "https://images.zed.dev/blog/gpui-repo/thumbnail-check.webp",
+      "publishedAt": "2026-12-09T19:05:35Z",
+      "content": "I have a complicated relationship with Electron. I helped create it while we were building Atom, and it let a small team ship a desktop app on three platforms using technology everyone already knew. … [+5244 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thanosapollo.org"
+      },
+      "author": null,
+      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+      "description": "I have lived in Emacs for years. Lately GNU Emacs could not keep up, and I was spending more time in T3 Code (a multi-agent coding UI) than in Emacs. I almost ported my workflow into T3. Instead I built Romacs: a Rust Emacs Lisp machine meant to do everything…",
+      "url": "https://thanosapollo.org/posts/romacs-intro/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T14:48:54Z",
+      "content": "I have lived in Emacs for years. Lately GNU Emacs could not keep up,\r\nand I was spending more time in T3 Code (a multi-agent coding UI) than\r\nin Emacs. I almost ported my workflow into T3. Instead I … [+6653 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Sinisa Markovic",
+      "title": "Hackers stockpiled hundreds of GitHub accounts for months before flooding the site with malware",
+      "description": "GitHub accounts left dormant for months were used to spread Mops Stealer, a fairly recent infostealer, through fake game cheats and cracked software, software supply chain security company Socket reported. “In total we identified more than 3,500 malicious rep…",
+      "url": "https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/09092051/fake-error-software-1500.webp",
+      "publishedAt": "2026-12-09T12:50:53Z",
+      "content": "GitHub accounts left dormant for months were used to spread Mops Stealer, a fairly recent infostealer, through fake game cheats and cracked software, software supply chain security company Socket rep… [+3630 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yasaichi.com"
+      },
+      "author": "Yuichi Sato",
+      "title": "ソフトウェアの信頼性は「お金」で買えるようになるのか",
+      "description": "GitHub Octoverse 2026 によると、2026年に作成されたAIエージェントが関わる新規リポジトリの35%がTypeScriptでした（非関与では24%）。また、Rustの月間コントリビューター数の前年比成長率は162%に達しており、TypeScript（134%）やPython（118%）を上回っています。マージ済みPRへのAI関与率も、TypeScriptが44.1%、...",
+      "url": "https://blog.yasaichi.com/ja-can-money-buy-software-reliability",
+      "urlToImage": "https://blog.yasaichi.com/api/og/post?og=eyJhdXRob3IiOiJZdWljaGklMjBTYXRvIiwicmVhZFRpbWUiOjEsImNvbW1lbnRzIjowLCJyZWFjdGlvbnMiOjAsImRvbWFpbiI6ImJsb2cueWFzYWljaGkuY29tIiwidGl0bGUiOiIlRTMlODIlQkQlRTMlODMlOTUlRTMlODMlODglRTMlODIlQTYlRTMlODIlQTclRTMlODIlQTIlRTMlODElQUUlRTQlQkYlQTElRTklQTAlQkMlRTYlODAlQTclRTMlODElQUYlRTMlODAlOEMlRTMlODElOEElRTklODclOTElRTMlODAlOEQlRTMlODElQTclRTglQjIlQjclRTMlODElODglRTMlODIlOEIlRTMlODIlODglRTMlODElODYlRTMlODElQUIlRTMlODElQUElRTMlODIlOEIlRTMlODElQUUlRTMlODElOEIiLCJwaG90byI6Imh0dHBzOi8vY2RuLmhhc2hub2RlLmNvbS9yZXMvaGFzaG5vZGUvaW1hZ2UvdXBsb2FkL3YxNzU3NDUxNzQwMjY5L2E3ZWUzNWFmLTY0MGYtNGI1ZC1iOGE0LTVhNjg1MjVkZjAyMy5wbmc/dz01MDAmaD01MDAmZml0PWNyb3AmY3JvcD1lbnRyb3B5JmF1dG89Y29tcHJlc3MsZm9ybWF0JmZvcm1hdD13ZWJwIiwibG9nbyI6bnVsbCwiZmF2aWNvbiI6Imh0dHBzOi8vY2RuLmhhc2hub2RlLmNvbS9yZXMvaGFzaG5vZGUvaW1hZ2UvdXBsb2FkL3YxNzQyMTAyNDc4MjYxLzQ4OTU0YTg2LTYxNzctNDFhMi1iNWU1LTAyZDg4OGMxM2RiOC5wbmciLCJwdWJsaXNoZWRBdCI6IjIwMjYtMTItMDhUMTk6NTA6MjAuMDA5WiIsInVwZGF0ZWRBdCI6IjIwMjYtMTItMDhUMjA6MzQ6MzMuMjg1WiIsImJsb2dOYW1lIjoid2ViJTIwY29tcGxleCJ9",
+      "publishedAt": "2026-12-08T23:31:02Z",
+      "content": "Presentation (JA): TSKaigi 2025\r\nDeck\r\nhttps://decks.yasaichi.com/20250524/pragmatic-functional-programming-in-typescript\r\nAbstract\r\nFunctional programming concepts such as pure functions, immutabili… [+114 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "What's on Netflix"
+      },
+      "author": "Kasey Moore",
+      "title": "Every Netflix Show Canceled in 2026: ‘The Boroughs’, ‘Sweet Magnolias’ and 21 More",
+      "description": "We're tracking every Netflix Original series and movie officially canceled throughout 2026.",
+      "url": "https://www.whats-on-netflix.com/news/netflix-show-cancellations-2026-full-list-12-2026/",
+      "urlToImage": "https://www.whats-on-netflix.com/wp-content/uploads/2026/07/netflix-cancelations-2026-list.jpg",
+      "publishedAt": "2026-12-08T18:59:21Z",
+      "content": "Picture Credits: Netflix\r\n2026 is almost in the books, and the streaming giants cancellation axe didnt slow down in the back half of the year. From highly anticipated original series that failed to f… [+17324 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Windows Central"
+      },
+      "author": "c.cale.hunt@gmail.com (Cale Hunt) , Cale Hunt",
+      "title": "Windows 11 version of open-source NVIDIA driver enters development",
+      "description": "Sick of NVIDIA's official drivers? Ready to test out something free and open-source, without limitations? The developer behind the Linux-based nvdriver is now working on a Windows 11 version, but it's not quite ready for prime time.",
+      "url": "https://www.windowscentral.com/hardware/nvidia/nvdriver-windows-nvidia-gpus",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/ch6p7e4WEMqvqHMbFnh7DD-1134-80.jpg",
+      "publishedAt": "2026-12-08T16:00:12Z",
+      "content": "There's a new GitHub project worth paying attention to, and this time, it aims to give Windows 11 users something that NVIDIA has never offered: an open-source GPU driver that anyone can read and mod… [+3425 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thurrott.com"
+      },
+      "author": "Paul Thurrott",
+      "title": "Tip: Get This Free Rust-Based File Explorer Replacement",
+      "description": "Arke is a new File Explorer replacement for Windows that's built with Rust and a GPU-accelerated UI framework.\nThe post Tip: Get This Free Rust-Based File Explorer Replacement appeared first on Thurrott.com.",
+      "url": "https://www.thurrott.com/windows/windows-11/344630/tip-get-this-free-rust-based-file-explorer-replacement",
+      "urlToImage": "https://thurrott-assets.nyc3.digitaloceanspaces.com/web/wp-content/uploads/sites/2/2026/12/arke-thumb.jpg",
+      "publishedAt": "2026-12-08T14:47:24Z",
+      "content": "Arke is a new File Explorer replacement for Windows that’s built with Rust and a GPU-accelerated UI framework. Unlike every other File Explorer alternative out there–and I am looking at you, Files–Ar… [+2115 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Openchannels.fm"
+      },
+      "author": "Bob Dunn",
+      "title": "Open Channels FM: It Was Never About the Language",
+      "description": "Zach Stepek and Carl Alexander talk Laravel Rust, cloud coding agents, security pressure and why open source projects are about ethos, not language.",
+      "url": "https://openchannels.fm/it-was-never-about-the-language/",
+      "urlToImage": "https://i0.wp.com/openchannels.fm/wp-content/uploads/2026/04/Open-Web-Conversations-on-Open-Channels-FM-Podcast-Network.jpg?fit=1500%2C1500&quality=89&ssl=1",
+      "publishedAt": "2026-12-08T11:28:47Z",
+      "content": "Zach StepekHey, so we’re here for another month, huh?\r\nCarl AlexanderYeah, yeah, yeah, a bit delayed. You know, it was American Thanksgiving last week, so…\r\nZach StepekIt was, yeah.\r\nCarl AlexanderYo… [+52654 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Sprite Fusion Skipped Fake Terrain and Turned Real Kerguelen Island Data Into a 60fps Engraved Game Dev Atlas",
+      "description": "Built with a headless C engine, SvelteKit routing, and Mapzen elevation tiles, this interactive browser map turns game programming tricks into illustrated 16th-century towns.",
+      "url": "https://lockergnome.com/sprite-fusion-kerguelen-islands-engraved-game-dev-atlas/",
+      "urlToImage": "https://lockergnome.com/_astro/sprite-fusion-kerguelen-islands-engraved-game-dev-atlas.430tb0IR_ZEffnF.jpg",
+      "publishedAt": "2026-12-08T06:54:58Z",
+      "content": "TL;DR\r\nSprite Fusion shipped The Game Dev Atlas, an interactive web reference built from real Kerguelen topography, real-time engraving shaders, procedural towns, and a 60fps night mode.\r\nIllustratio… [+4841 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ibtimes.com.au"
+      },
+      "author": "George Anton",
+      "title": "Android 18 Beta 1 Is Here: Google Rolls Out Smarter Memory Management, Faster Apps and Photo Picker Upgrades",
+      "description": "Google has released Android 18 Beta 1 for eligible Pixel devices, introducing improved memory management, smoother multitasking, Photo Picker upgrades and technical changes ahead of an expected 2027 launch.",
+      "url": "https://www.ibtimes.com.au/android-18-beta-1-memory-multitasking-features-1879979",
+      "urlToImage": "https://d.ibtimes.com.au/en/full/1866178/us-antitrust-attorneys-want-judge-keep-option-forcing-google-also-sell-its-android-mobile.jpg?w=1600&h=900&q=88&f=2bcbfaf53e8872dc4e4bf4c313b99992",
+      "publishedAt": "2026-12-07T14:42:49Z",
+      "content": "MOUNTAIN VIEW, Calif. — Google has released the first beta of Android 18, giving Pixel owners and developers an early look at the next major version of the world's most widely used mobile operating s… [+3501 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sachachua.com"
+      },
+      "author": "Sacha Chua",
+      "title": "2026-12-07 Emacs news",
+      "description": "<ul>\n<li>Upcoming events (iCal file, Org):\n<ul>\n<li>Emacs.si (in person): Emacs.si meetup #12 2026 (v #živo) https://dogodki.kompot.si/events/148efe99-a8bf-42d6-b613-01ce8a3b5f8e Mon Dec 7 1900 CET</li>\n<li>London Emacs (in person): Emacs London meetup https:…",
+      "url": "https://sachachua.com/blog/2026/12/2026-12-07-emacs-news/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T14:13:01Z",
+      "content": "<ul><li>Upcoming events (iCal file, Org):\r\n</li><li>Beginner:\r\n</li><li>Emacs configuration:\r\n</li><li>Emacs Lisp:\r\n</li><li>Appearance:\r\n</li><li>Navigation:\r\n</li><li>Hyperbole:\r\n</li><li>Dired:\r\n<… [+891 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Albertoarena.it"
+      },
+      "author": "Alberto Arena",
+      "title": "What Laravel Rust means for a PHP developer",
+      "description": "Laravel announced a Rust version of the framework, now in beta. Here is what I think stays the same for PHP developers, what worries me, and what we can do today.",
+      "url": "https://albertoarena.it/posts/what-laravel-rust-means-for-a-php-developer/",
+      "urlToImage": "https://albertoarena.it/images/posts/what-laravel-rust-means-for-a-php-developer/cover.jpg",
+      "publishedAt": "2026-12-07T11:00:00Z",
+      "content": "On the evening of 1 December, Laravel announced Laravel Rust during Laravel Presents. I posted about it live, and I wrote that I wanted to see what stays the same for us PHP developers. This article … [+9105 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nature.com"
+      },
+      "author": "Dhruv Shenai",
+      "title": "Will vibe-coded software help your research?",
+      "description": "Scientists are using large language models to create open-source software programs, including free versions of existing commercial tools.",
+      "url": "https://www.nature.com/articles/d41586-026-03814-5",
+      "urlToImage": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03814-5/d41586-026-03814-5_54037328.jpg",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "content": "Vibe coding allows researchers who do not have extensive coding experience to create software by prompting AI models using plain language.Credit: Sashkinw/iStock via Getty\r\nIn October, a vibe-coded p… [+4955 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Freelock.com"
+      },
+      "author": null,
+      "title": "Freelock Blog: A Vibe-Coded App Is a Puppy, Not a Sandwich",
+      "description": "A Vibe-Coded App Is a Puppy, Not a Sandwich\n\n \n \n \n \n Image\r\n\n \n\n\n\r\n\n \r\n\n\n \r\n\n\n Anonymous (not verified)\nSun, 12/06/2026 - 09:00\n\n\n \n Door image\r\n\n \n\n\n\r\n\n \n\n Puppy\n \n AI has made a new app nearly free to build. The bill comes later: security, testing, updates…",
+      "url": "https://www.freelock.com/advent/2026/6-vibe-coded-app-puppy-not-sandwich",
+      "urlToImage": "https://www.freelock.com/sites/default/files/2026-12/door6-door-512%281%29.png",
+      "publishedAt": "2026-12-06T17:00:00Z",
+      "content": "Need an app? Just describe it. An AI will build you a customer portal, a booking tool or a donor dashboard over a weekend, for the price of a subscription. Why pay a developer for weeks of work, or s… [+11051 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Grandimam.net"
+      },
+      "author": null,
+      "title": "I'm Done Playing with My Python",
+      "description": "Article URL: https://grandimam.net/posts/i-m-done-playing-with-my-python/\nComments URL: https://news.ycombinator.com/item?id=50772373\nPoints: 5\n# Comments: 1",
+      "url": "https://grandimam.net/posts/i-m-done-playing-with-my-python/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T11:21:20Z",
+      "content": "Now that I have your attention.\r\nPlease bear with me. I need to get a lot of things off my chest about the state of software in Python, whats been bothering me, and why I think developers should cons… [+8338 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Codeberg.org"
+      },
+      "author": "UnchartedWorlds",
+      "title": "ethical-foss/ai-free-foss-alternatives: Alternatives to FOSS projects choosing to use and/or support LLMs/AI, as well as tips for requesting better policies or forking. - Codeberg.org",
+      "description": "Alternatives to FOSS projects choosing to use and/or support LLMs/AI, as well as tips for requesting better policies or forking.",
+      "url": "https://codeberg.org/ethical-foss/ai-free-foss-alternatives",
+      "urlToImage": "https://codeberg.org/ethical-foss/ai-free-foss-alternatives/-/summary-card",
+      "publishedAt": "2026-12-05T05:47:01Z",
+      "content": "Note\r\nThis repo will be in Vacation Mode from the morning of 20 October 2026 until the morning of 3 November 2026 for Halloween break. During this time, Pull Requests and Issues will be hidden, but a… [+82645 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Willcrichton.net"
+      },
+      "author": "foodbaby",
+      "title": "Proof-Oriented Programming in Verus vs. Lean",
+      "description": "An in-depth case study on how to implement a verified bitset using Verus and Lean.",
+      "url": "https://willcrichton.net/notes/verus-lean-bitset/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T05:47:01Z",
+      "content": "Proof-Oriented Programming in Verus vs. Lean\r\nWill CrichtonDecember 2, 2026\r\nA lot of people are now interested in software verification, both\r\nbecause AI is finding many bugs, and because\r\nAI is low… [+31594 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Substack.com"
+      },
+      "author": "crephoto",
+      "title": "Friday Links #48: JavaScript Releases, AI and Dev Tools",
+      "description": "Friday Links #48: Fresh Updates from the Web Ecosystem",
+      "url": "https://jsdevspace.substack.com/p/friday-links-48-javascript-releases",
+      "urlToImage": "https://substackcdn.com/image/fetch/$s_!IMMG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23ecbbbf-6414-45fe-b9b1-1e40ed051c82_800x614.png",
+      "publishedAt": "2026-12-05T05:47:01Z",
+      "content": "Its time for another Friday Links. The past two weeks have brought plenty of interesting updates, from major framework releases and performance improvements to new ways of working with AI coding agen… [+20422 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Superdurable.io"
+      },
+      "author": "qlong-seattle",
+      "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+      "description": "Hi HN - I am Long here with my co-founder Zane Zheng. \nToday we want to share our durable execution engine. We launched it last month, then a few companies using it production now and gave us really good feedback.https://github.com/superdurable/dexIt's zero d…",
+      "url": "https://superdurable.io/",
+      "urlToImage": "https://superdurable.io/og-731efd27.png",
+      "publishedAt": "2026-12-04T21:39:40Z",
+      "content": "My team was among the first engineering teams at Indeed to adopt Indeed Workflow (iWF) [the predecessor of Dex]. At the time, we were building a refund system, one of the most business-critical syste… [+115 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "hackernoon.com"
+      },
+      "author": "Bruce Li",
+      "title": "The Last Human Release of SQLite",
+      "description": "SQLite runs on billions of devices, and its creator Richard Hipp promised to support it until 2050. Then, AI-generated bug reports started pouring in.",
+      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "urlToImage": "https://hackernoon.imgix.net/images/bI3BzyBanbVxEZqmLV7jRnw6d9o2-eg83e04.jpeg",
+      "publishedAt": "2026-12-04T19:00:28Z",
+      "content": "D. Richard Hipp built the world's most deployed database to last for decades. In a new interview, he explains why that deliberate work is exactly what lets his tiny team keep up with the flood. I. Th… [+37887 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Liam Proven",
+      "title": "FyshOS 0.1: A first glimpse of Tyde's all-new, all Go desktop",
+      "description": "Although the environment is new, some of the components have been in the works for years",
+      "url": "https://www.theregister.com/os-platforms/2026/12/04/fyshos-01-a-first-glimpse-of-tydes-all-new-all-go-desktop/5314728",
+      "urlToImage": "https://image.theregister.com/?imageId=5314735&width=1200",
+      "publishedAt": "2026-12-04T18:33:00Z",
+      "content": "If you want to try Tyde, a new Linux desktop built entirely in Go and not based on Wayland FyshOS is for you.\r\nFyshOS 0.1 is the first shipping version of a desktop whose development this vulture has… [+2549 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Talkpython.fm"
+      },
+      "author": "Michael Kennedy",
+      "title": "Talk Python to Me: #571: Hello Python 3.15, now we can use 3.11",
+      "description": "When a new Python ships, which what’s new doc do you read? For library maintainers, it’s two. Python 3.15 just landed. That pushed 3.10 out of support. So 3.11 is finally the floor. Simon Willison is back to cover both. He co-created Django and built Datasett…",
+      "url": "https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11",
+      "urlToImage": "https://cdn-podcast.talkpython.fm/episodes/youtube_image/wklLUXO6Nfg/hello-python-3.15-now-we-can-use-3.11.jpg?v=1",
+      "publishedAt": "2026-12-04T18:07:49Z",
+      "content": "Collapse transcript\r\n00:00 When a new version of Python ships, which What's New Doc do you read?\r\n00:04 For library maintainers, it's often two.\r\n00:07 Python 3.15 just landed, and that pushed Python… [+75861 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Timdbg.com"
+      },
+      "author": "Tim Misiak",
+      "title": "An OS with no threads: The Actor Model",
+      "description": "If you read my last post, you know that I’m making my own OS, DbgOS. If you haven’t read that, the short version is that I’m making an OS from scratch in Rust so I can try different ideas in OS design and learn new things by making strange choices. This time …",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T09:34:13Z",
+      "content": "If you read my last post, you know that I’m making my own OS, DbgOS. If you haven’t read that, the short version is that I’m making an OS from scratch in Rust so I can try different ideas in OS desig… [+17312 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Joachim-breitner.de"
+      },
+      "author": "Joachim Breitner",
+      "title": "Joachim Breitner: Riemann con leche",
+      "description": "Earlier this November, an AI-written proof of the Riemann Hypothesis was published by Alpöge, written in the language of the Lean theorem prover and when the community rushed to check its validity, it reached for con-leche, a formally verified checker for Lea…",
+      "url": "https://www.joachim-breitner.de/blog/820-Riemann_con_leche",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T22:43:53Z",
+      "content": "Earlier this November, an AI-written proof of the Riemann Hypothesis was published by Alpöge, written in the language of the Lean theorem prover and when the community rushed to check its validity, i… [+28743 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Linuxjournal.com"
+      },
+      "author": "George Whittaker",
+      "title": "Alpine Linux 3.25 Modernizes Its Lightweight Foundation With Kernel 7.3 and PostgreSQL 19",
+      "description": "by George Whittaker\r\n\n \n Alpine Linux has released Alpine Linux 3.25.0, introducing a substantial collection of kernel, database, desktop, development, and infrastructure updates to its lightweight Linux distribution. Released on December 3, 2026, the first v…",
+      "url": "https://www.linuxjournal.com/content/alpine-linux-325-modernizes-its-lightweight-foundation-kernel-73-and-postgresql-19",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T17:00:00Z",
+      "content": "Alpine Linux has released Alpine Linux 3.25.0, introducing a substantial collection of kernel, database, desktop, development, and infrastructure updates to its lightweight Linux distribution. Releas… [+50645 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Remobjects.com"
+      },
+      "author": "David Millington",
+      "title": "What Could Object Pascal Look Like in 2030?",
+      "description": "Transcript of one of the most important tech talks ever given for Pascal: What could the Pascal language look like in 2030?\n\nWatch or read David's talk from EKON 2026 on the current state of Object Pascal, our vision, and a call to action to keep it relevant …",
+      "url": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
+      "urlToImage": "https://blogs.remobjects.com/content/images/size/w1200/2026/12/a-vision-for-pascal-dave-video-banner-no-text-01.jpeg",
+      "publishedAt": "2026-12-03T13:50:02Z",
+      "content": "Transcript of one of the most important tech talks ever given for Pascal: What could the Pascal language look like in 2030?Watch or read David's talk from EKON 2026 on the current state of Object Pas… [+63927 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mjtsai.com"
+      },
+      "author": "billyok",
+      "title": "Comment on WriteRoom 4 by billyok",
+      "description": "Not a fan of how long Writeroom 3 was left up for sale as abandonware, but I did love Writeroom and have been looking for something less annoying than Ulysses so I have to give it a shot. Thank you for the heads up.",
+      "url": "https://mjtsai.com/blog/2026/12/02/writeroom-4/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T21:47:09Z",
+      "content": "Jesse Grosjean:\r\nThe new WriteRoom is here!\r\nDistraction-free writing, rebuilt for today’s Mac.\r\nThe editor’s core has been rewritten in Rust, and it now supports Markdown, images, themes, folding, s… [+453 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Good Men Project"
+      },
+      "author": "Harvard Gazette",
+      "title": "‘Harvard Thinking’: Disagreement Doesn’t Have to Be Toxic",
+      "description": "Breaking out of your bubble and engaging with different points of view gets easier with practice, say experts, who offer tips on shaking off rust.\nThe post ‘Harvard Thinking’: Disagreement Doesn’t Have to Be Toxic appeared first on The Good Men Project.",
+      "url": "https://goodmenproject.com/featured-content/harvard-thinking-disagreement-doesnt-have-to-be-toxic/",
+      "urlToImage": "https://goodmenproject.com/wp-content/uploads/2026/11/two-women-converse-at-a-cafe-DVoh8VY4NTQ.jpg",
+      "publishedAt": "2026-12-02T16:00:12Z",
+      "content": "By Samantha Laine Perfas, Harvard Gazette\r\nMore than half of Americans have stopped talking to certain people about political news because of something they said, according to Pew Research Center. Fo… [+33560 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Strata-lang.dev"
+      },
+      "author": "anonx3247",
+      "title": "Show HN: Strata, a Proved Language for Agents",
+      "description": "I've been working a lot with agents as they've become more and more capable over the last year or so and its clear agents have predictable failure modes: they write endless tests that they then update on each PR (thus invalidating our trusts in tests), they w…",
+      "url": "https://strata-lang.dev/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T11:42:18Z",
+      "content": "How is this different from Dafny, F* or Liquid Haskell?\r\nThe contracts are the same idea: refinement types, requires and ensures, checked by an SMT solver. Strata adds three things around them. Where… [+2410 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "This-week-in-rust.org"
+      },
+      "author": null,
+      "title": "This Week In Rust: This Week in Rust 680",
+      "description": "Hello and welcome to another issue of This Week in Rust!\nRust is a programming language empowering everyone to build reliable and efficient software.\nThis is a weekly summary of its progress and community.\nWant something mentioned? Tag us at\n@thisweekinrust.b…",
+      "url": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T05:00:00Z",
+      "content": "Hello and welcome to another issue of This Week in Rust!\r\nRust is a programming language empowering everyone to build reliable and efficient software.\r\nThis is a weekly summary of its progress and co… [+6115 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "hackernoon.com"
+      },
+      "author": "Text Mining",
+      "title": "20 Repos, 486K Stars: The Open Source Tools That Transcribe, Dub and Take Notes",
+      "description": "From whisper.cpp to VoiceStudio and Handy: 20 open source speech and voice repos with 486K GitHub stars for transcribing, dubbing and dictating.",
+      "url": "https://hackernoon.com/20-repos-486k-stars-the-open-source-tools-that-transcribe-dub-and-take-notes",
+      "urlToImage": "https://hackernoon.imgix.net/images/QdWX77c6s5Skk99abuNLlG6AEZZ2-ii03fq9.png",
+      "publishedAt": "2026-12-01T15:30:24Z",
+      "content": "Introduction VoiceStudio bills itself as a fully local, open source alternative to ElevenLabs. It has 120.8K GitHub stars, second only to Hugging Face Transformers in the speech category, and it adde… [+23576 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Mike Wheatley",
+      "title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents",
+      "description": "Artificial intelligence agents come a long way in a short space of time, but Amazon Web Services Inc. believes there’s still room for improvement. Not only should they be able to generate more code, faster, but they should also make sure their code doesn’t br…",
+      "url": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/Screenshot-from-2026-12-01-09-57-08.png",
+      "publishedAt": "2026-12-01T03:30:24Z",
+      "content": "Artificial intelligence agents come a long way in a short space of time, but Amazon Web Services Inc. believes theres still room for improvement. Not only should they be able to generate more code, f… [+7355 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thurrott.com"
+      },
+      "author": "Paul Thurrott",
+      "title": "The Markdown Book: Typecraft, Rebuilt in Rust ⭐",
+      "description": "It's so easy to create apps with AI now that I decided to restart with native cross-platform versions of Typecraft built on Rust. \nThe post The Markdown Book: Typecraft, Rebuilt in Rust ⭐ appeared first on Thurrott.com.",
+      "url": "https://www.thurrott.com/a-i/344376/the-markdown-book-typecraft-rebuilt-in-rust",
+      "urlToImage": "https://thurrott-assets.nyc3.digitaloceanspaces.com/web/wp-content/uploads/sites/2/2026/11/typecraft-mac-in-rust.jpg",
+      "publishedAt": "2026-11-30T22:36:18Z",
+      "content": "After posting my latest weekly AI update, I set out to consolidate the codebases for my vibe-coded Markdown editor, Typecraft.\r\nBut as I wrote in that post, I also had this idea in the back of my bra… [+2778 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Go.dev"
+      },
+      "author": "Rick Hudson",
+      "title": "Getting to Go: The Journey of Go's Garbage Collector",
+      "description": "A technical talk about the structure and details of the new, low-latency Go garbage collector.",
+      "url": "https://go.dev/blog/ismmkeynote",
+      "urlToImage": "https://go.dev/doc/gopher/gopher5logo.jpg",
+      "publishedAt": "2026-11-30T16:14:14Z",
+      "content": "This is the transcript from the keynote I gave at the International Symposium\r\non Memory Management (ISMM) on June 18, 2018.\r\nFor the past 25 years ISMM has been the premier venue for publishing memo… [+34709 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Myhn.dev"
+      },
+      "author": "someone__else",
+      "title": "Show HN: A modern reader for Hacker News",
+      "description": "Article URL: https://myhn.dev\nComments URL: https://news.ycombinator.com/item?id=50699171\nPoints: 4\n# Comments: 2",
+      "url": "https://myhn.dev",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T12:56:14Z",
+      "content": "Skip to contentMHNLight\r\n<ol><li>1.I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)(weights-as-code.pages.dev)</li><li>2.Nvdriver is a clean-room, open-source Rust Linux… [+2262 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rtfeldman.com"
+      },
+      "author": "DrDeadCrash",
+      "title": "Roc version 0.1.0, eight years in the making",
+      "description": "Article URL: https://rtfeldman.com/roc-0.1.0\nComments URL: https://news.ycombinator.com/item?id=50698834\nPoints: 22\n# Comments: 2",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T12:15:41Z",
+      "content": "November 30, 2026\r\nAfter eight years of development, the Roc programming language has its first numbered release: version 0.1.0!\r\nThere are too many contributors to thank for all their incredible wor… [+25397 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Uberto Barbini",
+      "title": "Podcast: Do Functional Programming and Agents Play Well Together Towards Improved Code Quality and Testing?",
+      "description": "In this episode, Uberto Barbini discusses how clean functional programming can help AI Agents to generate better code. He explains how immutable data and pure functions enhance code quality, maintainability, and testability. By Uberto Barbini",
+      "url": "https://www.infoq.com/podcasts/improved-code-quality-testing/",
+      "urlToImage": "https://res.infoq.com/podcasts/improved-code-quality-testing/en/card_header_image/twitterCard-1795590653648.jpg",
+      "publishedAt": "2026-11-30T11:00:00Z",
+      "content": "<ul><li>Functional programming emphasises immutable data and pure functions, making code explicit, easier to compose, and less prone to side effects.</li><li>Functional programming makes property-bas… [+24816 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Uberto Barbini",
+      "title": "Podcast: Do Functional Programming and Agents Play Well Together Towards Improved Code Quality and Testing?",
+      "description": "In this episode, Uberto Barbini discusses how clean functional programming can help AI Agents to generate better code. He explains how immutable data and pure functions enhance code quality, maintainability, and testability. By Uberto Barbini",
+      "url": "https://www.infoq.com/podcasts/improved-code-quality-testing/",
+      "urlToImage": "https://res.infoq.com/podcasts/improved-code-quality-testing/en/card_header_image/twitterCard-1795590653648.jpg",
+      "publishedAt": "2026-11-30T11:00:00Z",
+      "content": "<ul><li>Functional programming emphasises immutable data and pure functions, making code explicit, easier to compose, and less prone to side effects.</li><li>Functional programming makes property-bas… [+24816 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "GeekWire"
+      },
+      "author": "Todd Bishop",
+      "title": "Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, spreadsheets and slides",
+      "description": "AWS is unveiling AI-native documents, spreadsheets and presentations inside its Quick AI assistant, with previews starting in December. More than 150,000 Amazon employees already use the technology behind the docs app each month. Read More",
+      "url": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/",
+      "urlToImage": "https://cdn.geekwire.com/wp-content/uploads/2026/11/aws-quick-sphere.jpg",
+      "publishedAt": "2026-11-30T08:04:34Z",
+      "content": "AWS Quick lit up the Sphere in Las Vegas on Sunday night, ahead of AWS re:Invent. (GeekWire Photo / Todd Bishop)\r\nLAS VEGAS Amazon Web Services is pushing further than ever into the everyday software… [+7533 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Danilafe.com"
+      },
+      "author": null,
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "description": "My thoughts on relevant ideas for would-be creators of formally verifiable programming languages",
+      "url": "https://danilafe.com/blog/verifiable_language/",
+      "urlToImage": "https://danilafe.com/banner.png",
+      "publishedAt": "2026-11-29T11:37:24Z",
+      "content": "OpenAIs advances are all in the news these days, and so are Anthropics. All of a\r\nsudden we are getting hit by a never-ending stream of new mathematical\r\ndiscoveries mediated by large language models… [+40880 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Weeklyosm.eu"
+      },
+      "author": "weeklyOSM",
+      "title": "weeklyOSM: weeklyOSM 853",
+      "description": "19/11/2026-25/11/2026\nAbout us\n\n\n   Erratum: In the last issue we mistakenly reported that the 2027 State of the Map in Colombia would be the first SotM held in …",
+      "url": "https://weeklyosm.eu/archives/0853/",
+      "urlToImage": "https://weeklyosm.eu/images/2026/853.jpg",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "content": "[1] Panoramax is being enhanced with 3D functionality\r\n 19/11/2026-25/11/2026\nAbout us\n<ul>\n<li>\n Erratum: In the last issue we mistakenly reported that the 2027 State of the Map in Colombia would be… [+18333 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Madrigalgames.com"
+      },
+      "author": null,
+      "title": "So, I rewrote my game in C3",
+      "description": "Traction Point is now written in the C3 programming language, and uses both native code and a custom bytecode + VM for maximum flexibility.",
+      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-27T20:29:30Z",
+      "content": "Posted on 27 Nov 2026 by Sebastian\r\nIf you are wondering, I wrote this myself with my own two hands. Writing is a nice way to organize my thoughts, I should do it more.\r\nOver the past few months I’ve… [+11845 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Linuxjournal.com"
+      },
+      "author": "George Whittaker",
+      "title": "systemd Enters the Rust Era With Version 263-rc1 and New Linux Security Tools",
+      "description": "by George Whittaker\r\n\n \n The systemd project has reached a significant development milestone with the release of systemd 263-rc1, introducing its first component written in Rust alongside a substantial collection of improvements to Linux service management, s…",
+      "url": "https://www.linuxjournal.com/content/systemd-enters-rust-era-version-263-rc1-and-new-linux-security-tools",
+      "urlToImage": null,
+      "publishedAt": "2026-11-27T17:00:00Z",
+      "content": "The systemd project has reached a significant development milestone with the release of systemd 263-rc1, introducing its first component written in Rust alongside a substantial collection of improvem… [+43087 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fedoraproject.org"
+      },
+      "author": "Hamza Tauqeer",
+      "title": "TWIF: November 16 to 22, 2026",
+      "description": "In this week’s Fedora update (Nov 16–22, 2026): FESCo conditionally approves retiring DNF4 and Modularity, Fedora CoreOS 45 reaches the stable stream, FESCo election nominations open through Dec 2, and teams weigh Bugzilla replacement workflows.\nThe post TWIF…",
+      "url": "https://communityblog.fedoraproject.org/this-week-in-fedora-2026-11-16/",
+      "urlToImage": "https://communityblog.fedoraproject.org/wp-content/uploads/2026/11/this-week-in-fedora.jpg",
+      "publishedAt": "2026-11-27T09:39:45Z",
+      "content": "This Week in Fedora (TWIF) is the Fedora community’s weekly report on project news, decisions, and contribution opportunities. Across Fedora groups, the focus shifted from outlining Fedora Linux 46 w… [+31201 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rust-lang.org"
+      },
+      "author": "The Rust Release Team",
+      "title": "Announcing Rust 1.100.1",
+      "description": "Empowering everyone to build reliable and efficient software.",
+      "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
+      "urlToImage": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "content": "The Rust team has published a new point release of Rust, 1.100.1. Rust is a programming language that is empowering everyone to build reliable and efficient software.\nIf you have a previous version o… [+892 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hadess.net"
+      },
+      "author": null,
+      "title": "Bastien Nocera: bluez news 2026",
+      "description": "It's been a while since I've been able to post about something I've been working on, such is the fate of a software “maintenance” engineer[1]. Here are some things that I've been working on, on the bluez side of Linux Bluetooth. My colleague David Marlin and …",
+      "url": "https://www.hadess.net/2026/11/bluez-news-2026.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxW0WmYODMpRPZt1zCROcMq8WcIhQ8pG0BCWY_nnG38VWwa98vZH8eu1_KkqVbq1jjnU9DaHOuqDzW0bTAdbRJ23T1p6ZmQ2wD5l7MbAWwl2sLF6DnMYG7Q3adrbk0gIQrEBmpl1kn4TlHsGFFu0TPzP28ZF9gjeLxQFmQDg2uiU6ZIlbu2Jg5JJwh3knqM718zwHcsQ/w1200-h630-p-k-no-nu/image.png",
+      "publishedAt": "2026-11-26T12:06:49Z",
+      "content": "It's been a while since I've been able to post about something I've been working on, such is the fate of a software “maintenance” engineer[1].\r\n Here are some things that I've been working on, on the… [+6829 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Talkpython.fm"
+      },
+      "author": "Michael Kennedy",
+      "title": "Talk Python to Me: #570: Free-Threaded Python",
+      "description": "NumPy already releases the GIL. So threads should already pay off for your NumPy code, right? Christopher Ariza tested that. He summed the rows of a 10,000 by 10,000 array on Python 3.14. Sequential took 360 milliseconds. A thread pool took 373, slower than d…",
+      "url": "https://talkpython.fm/episodes/show/570/free-threaded-python",
+      "urlToImage": "https://cdn-podcast.talkpython.fm/episodes/youtube_image/9PhWaXMOjqw/free-threaded-python.jpg?v=3",
+      "publishedAt": "2026-11-26T00:17:34Z",
+      "content": "Chris is the creator of StaticFrame and its C extension library ArrayKit. We dig into when threads beat plain NumPy, how to tell if youre actually running free-threaded, and conditional-futures, his … [+67472 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "R-bloggers.com"
+      },
+      "author": "rOpenSci",
+      "title": "rOpenSci News Digest, November 2026",
+      "description": "Dear rOpenSci friends, it’s time for our monthly news roundup! You can read this post on our blog. Now let’s dive into the activity at and around rOpenSci!\nrOpenSci HQ\nNew release: rOpenSci Champions Program Mentor Guidelines\nWe’v...\nContinue reading: rOpenSc…",
+      "url": "https://www.r-bloggers.com/2026/11/ropensci-news-digest-november-2026/",
+      "urlToImage": "https://ropensci.org/blog/2026/11/26/news-november-2026/soy-plot-1.png",
+      "publishedAt": "2026-11-26T00:00:00Z",
+      "content": "Dear rOpenSci friends, it’s time for our monthly news roundup! You can read this post on our blog. Now let’s dive into the activity at and around rOpenSci! rOpenSci HQ New release: rOpenSci Champions… [+10572 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tinyai.run"
+      },
+      "author": "tinyairun",
+      "title": "Show HN: A never-ending programming contest for chess and shogi engines",
+      "description": "How small can an AI be and still beat you? tinyai.run ranks tiny chess and shogi AIs written in WebAssembly: every move gets 4 billion counted instructions, and size, memory and energy all count.",
+      "url": "https://tinyai.run/",
+      "urlToImage": "https://tinyai.run/brand/og-card.jpg",
+      "publishedAt": "2026-11-25T23:18:10Z",
+      "content": "How small can an AI be and still beat you? tinyai.run ranks tiny chess and shogi AIs written in WebAssembly: every move gets 4 billion counted instructions, and size, memory and energy all count.\r\nAI… [+3168 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Vulture"
+      },
+      "author": "Savannah Salazar",
+      "title": "The 18 Best Movies, TV Shows, and Games to Watch Thanksgiving Weekend",
+      "description": "This long Thanksgiving weekend has a lot of fantastic at-home options, from sports, to ‘You Can See Everything,’ to ‘Club Kid,’ to Ariana Grande in ‘Focker In-Law,’ and more.",
+      "url": "https://www.vulture.com/article/what-to-watch-this-weekend-best-new-movies-tv-football-thanksgiving-2026.html",
+      "urlToImage": "https://pyxis.nymag.com/v1/imgs/939/8b0/ed815a80d4a14324559cdcd8bf1e410ad8-streamliner-11-25-2026.1x.rsocial.w1200.jpg",
+      "publishedAt": "2026-11-25T18:58:13Z",
+      "content": "Happy Thanksgiving! There are many things that can be said about the holiday, but one of them is that its a prime opportunity to laze around after you prepare the huge food spread, that is. Lets give… [+6451 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kalzumeus.com"
+      },
+      "author": "few",
+      "title": "Multiagent coding is the future",
+      "description": "Comments",
+      "url": "https://www.kalzumeus.com/2026/11/25/multiagent-coding-is-the-future/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-25T18:20:11Z",
+      "content": "dusts blog off Its been a while.\r\nLike many people with engineering degrees, I didnt make it to thirty as an engineer. Doctors who manage doctors are doctors; lawyers who manage lawyers are lawyers; … [+23648 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Diego Almada Lopez",
+      "title": "Anthropic moves its Messages API from Python to Rust with help from Claude",
+      "description": "The migration to Rust, aided by AI, highlights a shift towards more efficient, scalable AI infrastructure, reducing costs and improving performance.\nThe post Anthropic moves its Messages API from Python to Rust with help from Claude appeared first on Crypto B…",
+      "url": "https://cryptobriefing.com/anthropic-messages-api-python-to-rust/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/25113011/library-anthropic-moves-its-messages-api-from-python-to-rust-wit-800x450.jpg",
+      "publishedAt": "2026-11-25T16:30:20Z",
+      "content": "The company says AI agents found and fixed behavioral differences, cutting CPU use per request by about 70%Anthropic has rewritten the backbone of its developer business in a new programming language… [+3766 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donsz.nl"
+      },
+      "author": "jdonszelmann, read time: 30 minutes",
+      "title": "Optimizing Rustc's next trait solver",
+      "description": "<p>The next rust trait solver, a large subsystem of the rust compiler that we've been trying to replace, will finally land in rust 1.102.0.\nIn the last stages, before stabilizing it, its performance was a major blocker.\nBut what is &quot;a trait solver&quot;?…",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "urlToImage": null,
+      "publishedAt": "2026-11-25T13:23:58Z",
+      "content": "The next rust trait solver, a large subsystem of the rust compiler that we've been trying to replace, will finally land in rust 1.102.0.\r\nIn the last stages, before stabilizing it, its performance wa… [+30286 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Laura Savino",
+      "title": "Presentation: Learning Out Loud (Under Near-Existential Pressure)",
+      "description": "Laura Savino discusses the psychological friction of AI adoption for senior engineers & architects. She explains how shifting from static expertise to learning in public lowers anxiety, accelerates tooling fluency, and prevents burnout. Leaders will discover …",
+      "url": "https://www.infoq.com/presentations/ai-engineering-culture/",
+      "urlToImage": "https://res.infoq.com/presentations/ai-engineering-culture/en/mediumimage/LauraSavino-medium-1793278596285.jpeg",
+      "publishedAt": "2026-11-25T11:00:00Z",
+      "content": "Transcript\r\nLaura Savino: Several friends and colleagues have come to me to tell me recently that they are pregnant with their first child, and have taken comfort from a really odd bit of perspective… [+40498 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Daniel Curtis",
+      "title": "Rust 1.100 Ships the Never Type After Ten Years and Five Failed Attempts",
+      "description": "Rust 1.100.0, released 12 November 2026, stabilises the never type (!) after ten years of work and makes Infallible an alias for it. The release also stabilises the core of the allocator API, adds DropGuard, and gives Cargo an opt-in dependency cooldown setti…",
+      "url": "https://www.infoq.com/news/2026/11/rust-1-100-never-types/",
+      "urlToImage": "https://res.infoq.com/news/2026/11/rust-1-100-never-types/en/headerimage/generatedHeaderImage-1795523502483.jpg",
+      "publishedAt": "2026-11-25T07:29:00Z",
+      "content": "The Rust team has released Rust 1.100.0, the language's first three-digit stable version, with a release that finally lands the never type after a decade of work. Announced on 12 November 2026, the r… [+3628 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Duncan Riley",
+      "title": "Formal verification startup Sequent raises $2.2M to prove code obeys its safety rules",
+      "description": "Formal verification startup Sequent Inc. today announced that it has raised $2.2 million in new funding to take its Alan proof platform out of early access. Founded in London in January, Sequent offers a platform that uses artificial intelligence to find math…",
+      "url": "https://siliconangle.com/2026/11/25/formal-verification-startup-sequent-raises-2-2m-to-prove-code-obeys-its-safety-rules/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/Sequent-scaled.jpg",
+      "publishedAt": "2026-11-25T07:00:19Z",
+      "content": "Formal verification startup Sequent Inc. today announced that it has raised $2.2 million in new funding to take its Alan proof platform out of early access.\r\nFounded in London in January, Sequent off… [+4050 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pythonbytes.fm"
+      },
+      "author": "Michael Kennedy, Calvin Hendryx-Parker",
+      "title": "Python Bytes: #506 Raft, Rust, and release day",
+      "description": "Episode 506 of Python Bytes, hosted by Michael Kennedy and Calvin Hendryx-Parker.",
+      "url": "https://pythonbytes.fm/episodes/show/506/raft-rust-and-release-day",
+      "urlToImage": "https://cdn.pythonbytes.fm/episodes/youtube_image/8PUItSzSkBo?v=1",
+      "publishedAt": "2026-11-25T06:28:49Z",
+      "content": "Sponsored by LongLink: Open-source platform for building and running custom business applications with Python and FastAPIJoin us on YouTube at pythonbytes.fm/live to be part of the audience. Usually … [+36584 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Marginalia.nu"
+      },
+      "author": null,
+      "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
+      "description": "Title possibly signs checks the article doesn’t have backing for. This is just a brief pro forma project update.\nNot much new functionality or anything to announce, last few months have mostly been bug fixes and technical debt cleanup. Most big parts of the s…",
+      "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-25T03:47:42Z",
+      "content": "Title possibly signs checks the article doesn’t have backing for. This is just a brief pro forma project update.\r\nNot much new functionality or anything to announce, last few months have mostly been … [+8953 chars]"
+    }
+  ]
+}

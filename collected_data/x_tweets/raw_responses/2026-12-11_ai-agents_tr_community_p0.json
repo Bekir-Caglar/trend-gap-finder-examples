@@ -1,0 +1,31 @@
+{
+  "search_metadata": {
+    "id": "6b1c146065b949c52ea592c6",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/mZmZUFpUDIY7wxbA9Pf7vx3uswIqyH1tJbmjHSyeIpw/6b1c146065b949c52ea592c6.json",
+    "markdown_endpoint": "https://serpapi.com/searches/mZmZUFpUDIY7wxbA9Pf7vx3uswIqyH1tJbmjHSyeIpw/6b1c146065b949c52ea592c6.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/mZmZUFpUDIY7wxbA9Pf7vx3uswIqyH1tJbmjHSyeIpw/6b1c146065b949c52ea592c6.json_with_pixel_position",
+    "created_at": "2026-12-11 15:18:56 UTC",
+    "processed_at": "2026-12-11 15:18:56 UTC",
+    "google_url": "https://www.google.com/search?q=site%3Ax.com%2F%2A%2Fstatus+%28%22Yapay+Zeka+Ajanlar%C4%B1%22+OR+%22AI+Agents%22%29+%28yapay+zeka+OR+geli%C5%9Ftirici+OR+kurulum+OR+rehber+OR+ajan+OR+mimari+OR+kod%29&oq=site%3Ax.com%2F%2A%2Fstatus+%28%22Yapay+Zeka+Ajanlar%C4%B1%22+OR+%22AI+Agents%22%29+%28yapay+zeka+OR+geli%C5%9Ftirici+OR+kurulum+OR+rehber+OR+ajan+OR+mimari+OR+kod%29&hl=tr&gl=tr&tbs=qdr:y&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/mZmZUFpUDIY7wxbA9Pf7vx3uswIqyH1tJbmjHSyeIpw/6b1c146065b949c52ea592c6.html",
+    "total_time_taken": 3.92
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "site:x.com/*/status (\"Yapay Zeka Ajanları\" OR \"AI Agents\") (yapay zeka OR geliştirici OR kurulum OR rehber OR ajan OR mimari OR kod)",
+    "google_domain": "google.com",
+    "hl": "tr",
+    "gl": "tr",
+    "device": "desktop",
+    "tbs": "qdr:y",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "site:x.com/*/status (\"Yapay Zeka Ajanları\" OR \"AI Agents\") (yapay zeka OR geliştirici OR kurulum OR rehber OR ajan OR mimari OR kod)",
+    "total_results": 0,
+    "time_taken_displayed": 0.13,
+    "organic_results_state": "Fully empty"
+  },
+  "error": "Google hasn't returned any results for this query."
+}

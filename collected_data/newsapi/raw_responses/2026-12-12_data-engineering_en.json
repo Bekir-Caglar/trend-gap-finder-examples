@@ -1,0 +1,84 @@
+{
+  "status": "ok",
+  "totalResults": 6,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Slickdeals.net"
+      },
+      "author": "bitcool",
+      "title": "Practical Data Engineering with Apache Projects $17.99",
+      "description": "Both eBook and print copy are available at $17.99\n\nPractical Data Engineering with Apache Projects\nSolving Everyday Data Challenges with Spark, Iceberg, Kafka, Flink, and More\n\nhttps://link.springer.c",
+      "url": "https://slickdeals.net/f/20430990-practical-data-engineering-with-apache-projects-17-99",
+      "urlToImage": "https://slickdeals.net/attachment/2/9/2/7/5/1/5/0/450x450/22671285.thumb",
+      "publishedAt": "2026-11-29T01:19:36Z",
+      "content": "Both eBook and print copy are available at $17.99Practical Data Engineering with Apache ProjectsSolving Everyday Data Challenges with Spark, Iceberg, Kafka, Flink, and More\r\nhttps://link.springer.c\r\n… [+22 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Sean McKibben",
+      "title": "How Twilio modernized billing at 70% lower cost with Amazon Redshift",
+      "description": "How Twilio's Commerce Platform team modernized their billing pipeline on Amazon Redshift Serverless, cutting infrastructure costs 70% and speeding billing recalculations 12x with streaming ingestion from Amazon MSK and Zero-ETL from Amazon Aurora MySQL.",
+      "url": "https://aws.amazon.com/blogs/big-data/how-twilio-modernized-billing-at-70-lower-cost-with-amazon-redshift/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/11/16/BDB-6180-featured-image.png",
+      "publishedAt": "2026-11-19T22:24:02Z",
+      "content": "This post is co-written with Sean McKibben from Twilio.\r\nThis post describes how Twilios Commerce Platform team modernized their billing pipeline by migrating from a legacy MySQL system to a modern d… [+16647 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Jabez Eliezer Manuel",
+      "title": "Presentation: Behind Booking.com's AI Evolution: The Unpolished Story",
+      "description": "Jabez Eliezer Manuel discusses the 20-year evolution of Booking.com’s data management and ML platforms. He explains how they scaled MySQL topologies, sunset Hadoop for cloud architecture, and built high-throughput model serving and feature stores operating at…",
+      "url": "https://www.infoq.com/presentations/bookingcom-ml-data-platform-evolution/",
+      "urlToImage": "https://res.infoq.com/presentations/bookingcom-ml-data-platform-evolution/en/mediumimage/jabez-eliezer-manuel-medium-1792654383362.jpg",
+      "publishedAt": "2026-11-18T11:00:00Z",
+      "content": "Transcript\r\nJabez Eliezer Manuel: Today, Booking.com impacts billions of travel decisions, and behind each of those travel decisions is actually a bunch of ML platforms working behind the scenes. I'm… [+37251 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Mazrim Mehrtens",
+      "title": "Choose the right streaming ingestion path for Apache Iceberg tables on AWS",
+      "description": "Choosing the right streaming ingestion path for Apache Iceberg tables shapes your data lake's latency, cost, and capabilities. This post compares five AWS paths against eight technical criteria and closes with a decision framework you can apply to your own wo…",
+      "url": "https://aws.amazon.com/blogs/big-data/choose-the-right-streaming-ingestion-path-for-apache-iceberg-tables-on-aws/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/11/12/BDB-6225-featured-image-1.png",
+      "publishedAt": "2026-11-13T18:12:57Z",
+      "content": "Choosing the streaming ingestion path to write to Apache Iceberg tables is a key step in building low-latency, high value data lakes. Organizations are building AI agents, operational dashboards, and… [+28419 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Adrien Lebret",
+      "title": "Build a data foundation for agentic AI on AWS: From lakehouse to MCP",
+      "description": "Building a data foundation ready for agentic AI relies on a unified lakehouse and interoperability protocols like Model Context Protocol (MCP). This post walks through four pillars for building an agentic AI data foundation on AWS: a unified lakehouse, contex…",
+      "url": "https://aws.amazon.com/blogs/big-data/build-a-data-foundation-for-agentic-ai-on-aws-from-lakehouse-to-mcp/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/11/11/BDB-6373-featured-image.png",
+      "publishedAt": "2026-11-11T21:03:43Z",
+      "content": "Building a data foundation ready for agentic AI is becoming a priority for organizations deploying AWS. This foundation relies on a unified lakehouse and interoperability protocols like Model Context… [+12145 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Srinivasan Krishnasamy",
+      "title": "How Intuit migrated from Apache Hive Metastore to AWS Glue Data Catalog",
+      "description": "How Intuit migrated its data catalog from Apache Hive Metastore to AWS Glue Data Catalog on its journey to an open, secure lakehouse. This post covers the challenges, the phased bidirectional-sync solution, and the benefits: reduced operational overhead, impr…",
+      "url": "https://aws.amazon.com/blogs/big-data/how-intuit-migrated-from-apache-hive-metastore-to-aws-glue-data-catalog/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/11/05/BDB-6194-featured-image.png",
+      "publishedAt": "2026-11-11T15:43:26Z",
+      "content": "Migrating from Apache Hive Metastore (HMS) to AWS Glue Data Catalog (GDC) is a priority for many organizations as they scale their data analytics operations. At enterprise scale, maintaining an effic… [+23237 chars]"
+    }
+  ]
+}

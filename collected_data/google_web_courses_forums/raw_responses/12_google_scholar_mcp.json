@@ -1,0 +1,717 @@
+{
+  "search_metadata": {
+    "id": "6b0dc10e79ac9ad2128cec20",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/rk9sBQQ54TWimaBp1mfToULzDoGDW661gLt_fc_6xBE/6b0dc10e79ac9ad2128cec20.json",
+    "markdown_endpoint": "https://serpapi.com/searches/rk9sBQQ54TWimaBp1mfToULzDoGDW661gLt_fc_6xBE/6b0dc10e79ac9ad2128cec20.md",
+    "created_at": "2026-11-30 18:31:42 UTC",
+    "processed_at": "2026-11-30 18:31:42 UTC",
+    "google_scholar_url": "https://scholar.google.com/scholar?q=%22Model+Context+Protocol%22+LLM&hl=en",
+    "raw_html_file": "https://serpapi.com/searches/rk9sBQQ54TWimaBp1mfToULzDoGDW661gLt_fc_6xBE/6b0dc10e79ac9ad2128cec20.html",
+    "total_time_taken": 1.41
+  },
+  "search_parameters": {
+    "engine": "google_scholar",
+    "q": "\"Model Context Protocol\" LLM",
+    "hl": "en"
+  },
+  "search_information": {
+    "organic_results_state": "Results for exact spelling",
+    "total_results": 9230,
+    "time_taken_displayed": 0.78,
+    "query_displayed": "\"Model Context Protocol\" LLM"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "A survey on model context protocol: Architecture, state-of-the-art, challenges and future directions",
+      "result_id": "aWTvEBRc3W4J",
+      "link": "https://www.techrxiv.org/doi/abs/10.36227/techrxiv.174495492.22752319/v1",
+      "snippet": "… In contrast, LLMbased systems require more than mere data transmission; they require the … but also redefines the communication blueprint for LLM-centered systems [13], [14]. …",
+      "publication_info": {
+        "summary": "PP Ray - 2025 - techrxiv.org",
+        "authors": [
+          {
+            "name": "PP Ray",
+            "link": "https://scholar.google.com/citations?user=ioplfagAAAAJ&hl=en&oi=sra",
+            "author_id": "ioplfagAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=ioplfagAAAAJ&engine=google_scholar_author&hl=en"
+          }
+        ]
+      },
+      "resources": [
+        {
+          "title": "",
+          "file_format": "PDF",
+          "link": null
+        },
+        {
+          "title": "techrxiv.org",
+          "file_format": "PDF",
+          "link": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.174495492.22752319/v1"
+        }
+      ],
+      "inline_links": {
+        "serpapi_cite_link": "https://serpapi.com/search.json?engine=google_scholar_cite&hl=en&q=aWTvEBRc3W4J",
+        "cited_by": {
+          "total": 178,
+          "link": "https://scholar.google.com/scholar?cites=7988642555278353513&as_sdt=2005&sciodt=0,5&hl=en",
+          "cites_id": "7988642555278353513",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=2005&cites=7988642555278353513&engine=google_scholar&hl=en"
+        },
+        "related_pages_link": "https://scholar.google.com/scholar?q=related:aWTvEBRc3W4J:scholar.google.com/&scioq=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+        "serpapi_related_pages_link": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=related%3AaWTvEBRc3W4J%3Ascholar.google.com%2F",
+        "versions": {
+          "total": 2,
+          "link": "https://scholar.google.com/scholar?cluster=7988642555278353513&hl=en&as_sdt=0,5",
+          "cluster_id": "7988642555278353513",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=0%2C5&cluster=7988642555278353513&engine=google_scholar&hl=en"
+        }
+      }
+    },
+    {
+      "position": 2,
+      "title": "Mcp security bench (msb): Benchmarking attacks against model context protocol in llm agents",
+      "result_id": "QQPJ32Y-JUgJ",
+      "link": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/5fc47800ee5b30b8777fdd30abcaaf3b-Abstract-Conference.html",
+      "snippet": "… (MCP) standardizes how large language model (LLM) … suite that systematically measures how well LLM agents resist MCP-… We evaluate ten popular LLM agents across 10 domains and …",
+      "publication_info": {
+        "summary": "D Zhang, Z Li, X Luo, X Liu, P Li… - … Conference on Learning …, 2026 - proceedings.iclr.cc",
+        "authors": [
+          {
+            "name": "D Zhang",
+            "link": "https://scholar.google.com/citations?user=Qw5l25sAAAAJ&hl=en&oi=sra",
+            "author_id": "Qw5l25sAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=Qw5l25sAAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "Z Li",
+            "link": "https://scholar.google.com/citations?user=MD61m08AAAAJ&hl=en&oi=sra",
+            "author_id": "MD61m08AAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=MD61m08AAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "X Luo"
+          },
+          {
+            "name": "X Liu",
+            "link": "https://scholar.google.com/citations?user=ddbkQoIAAAAJ&hl=en&oi=sra",
+            "author_id": "ddbkQoIAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=ddbkQoIAAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "P Li",
+            "link": "https://scholar.google.com/citations?user=A0khpKYAAAAJ&hl=en&oi=sra",
+            "author_id": "A0khpKYAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=A0khpKYAAAAJ&engine=google_scholar_author&hl=en"
+          }
+        ]
+      },
+      "resources": [
+        {
+          "title": "",
+          "file_format": "PDF",
+          "link": null
+        },
+        {
+          "title": "iclr.cc",
+          "file_format": "PDF",
+          "link": "https://proceedings.iclr.cc/paper_files/paper/2026/file/5fc47800ee5b30b8777fdd30abcaaf3b-Paper-Conference.pdf"
+        }
+      ],
+      "inline_links": {
+        "serpapi_cite_link": "https://serpapi.com/search.json?engine=google_scholar_cite&hl=en&q=QQPJ32Y-JUgJ",
+        "cited_by": {
+          "total": 77,
+          "link": "https://scholar.google.com/scholar?cites=5198629956431184705&as_sdt=2005&sciodt=0,5&hl=en",
+          "cites_id": "5198629956431184705",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=2005&cites=5198629956431184705&engine=google_scholar&hl=en"
+        },
+        "related_pages_link": "https://scholar.google.com/scholar?q=related:QQPJ32Y-JUgJ:scholar.google.com/&scioq=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+        "serpapi_related_pages_link": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=related%3AQQPJ32Y-JUgJ%3Ascholar.google.com%2F",
+        "versions": {
+          "total": 4,
+          "link": "https://scholar.google.com/scholar?cluster=5198629956431184705&hl=en&as_sdt=0,5",
+          "cluster_id": "5198629956431184705",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=0%2C5&cluster=5198629956431184705&engine=google_scholar&hl=en"
+        },
+        "cached_page_link": "https://scholar.googleusercontent.com/scholar?q=cache:QQPJ32Y-JUgJ:scholar.google.com/+%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5"
+      }
+    },
+    {
+      "position": 3,
+      "title": "Scalemcp: Dynamic and auto-synchronizing model context protocol tools for llm agents",
+      "result_id": "QD8awNB2yCUJ",
+      "link": "https://link.springer.com/chapter/10.1007/978-3-032-15632-7_2",
+      "snippet": "… Finally, the LLM agent returns a successful final … LLM invocation in prior work, three critical limitations remain. First, existing frameworks have not adopted the Model Context Protocol …",
+      "publication_info": {
+        "summary": "E Lumer, A Gulati, VK Subbiah, PH Basavaraju… - … Joint Conference on …, 2025 - Springer",
+        "authors": [
+          {
+            "name": "E Lumer",
+            "link": "https://scholar.google.com/citations?user=529_DB0AAAAJ&hl=en&oi=sra",
+            "author_id": "529_DB0AAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=529_DB0AAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "A Gulati",
+            "link": "https://scholar.google.com/citations?user=2l0cGNgAAAAJ&hl=en&oi=sra",
+            "author_id": "2l0cGNgAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=2l0cGNgAAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "VK Subbiah"
+          },
+          {
+            "name": "PH Basavaraju"
+          }
+        ]
+      },
+      "resources": [
+        {
+          "title": "",
+          "file_format": "PDF",
+          "link": null
+        },
+        {
+          "title": "arxiv.org",
+          "file_format": "PDF",
+          "link": "https://arxiv.org/pdf/2505.06416?"
+        }
+      ],
+      "inline_links": {
+        "serpapi_cite_link": "https://serpapi.com/search.json?engine=google_scholar_cite&hl=en&q=QD8awNB2yCUJ",
+        "cited_by": {
+          "total": 58,
+          "link": "https://scholar.google.com/scholar?cites=2722556613693685568&as_sdt=2005&sciodt=0,5&hl=en",
+          "cites_id": "2722556613693685568",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=2005&cites=2722556613693685568&engine=google_scholar&hl=en"
+        },
+        "related_pages_link": "https://scholar.google.com/scholar?q=related:QD8awNB2yCUJ:scholar.google.com/&scioq=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+        "serpapi_related_pages_link": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=related%3AQD8awNB2yCUJ%3Ascholar.google.com%2F",
+        "versions": {
+          "total": 3,
+          "link": "https://scholar.google.com/scholar?cluster=2722556613693685568&hl=en&as_sdt=0,5",
+          "cluster_id": "2722556613693685568",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=0%2C5&cluster=2722556613693685568&engine=google_scholar&hl=en"
+        }
+      }
+    },
+    {
+      "position": 4,
+      "title": "HARMONY: A Framework for Multimodal LLM-Powered AI Agents in Smart Homes via the Model Context Protocol",
+      "result_id": "6l1cLzSDP7YJ",
+      "link": "https://ieeexplore.ieee.org/abstract/document/11348026/",
+      "snippet": "… It employs Anthropic’s Model Context Protocol (MCP) for standardized orchestration, … a significant evolution in Large Language Models (LLM) orchestration capabilities from basic single-…",
+      "publication_info": {
+        "summary": "K Mohanaprasad, G Rohith, A Mondal, S Singh… - IEEE …, 2026 - ieeexplore.ieee.org",
+        "authors": [
+          {
+            "name": "K Mohanaprasad",
+            "link": "https://scholar.google.com/citations?user=kRVcg_cAAAAJ&hl=en&oi=sra",
+            "author_id": "kRVcg_cAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=kRVcg_cAAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "G Rohith",
+            "link": "https://scholar.google.com/citations?user=BWQQQTgAAAAJ&hl=en&oi=sra",
+            "author_id": "BWQQQTgAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=BWQQQTgAAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "A Mondal"
+          },
+          {
+            "name": "S Singh"
+          }
+        ]
+      },
+      "resources": [
+        {
+          "title": "",
+          "file_format": "PDF",
+          "link": null
+        },
+        {
+          "title": "ieee.org",
+          "file_format": "PDF",
+          "link": "https://ieeexplore.ieee.org/iel8/6287639/6514899/11348026.pdf"
+        }
+      ],
+      "inline_links": {
+        "serpapi_cite_link": "https://serpapi.com/search.json?engine=google_scholar_cite&hl=en&q=6l1cLzSDP7YJ",
+        "cited_by": {
+          "total": 17,
+          "link": "https://scholar.google.com/scholar?cites=13132359298591776234&as_sdt=2005&sciodt=0,5&hl=en",
+          "cites_id": "13132359298591776234",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=2005&cites=13132359298591776234&engine=google_scholar&hl=en"
+        },
+        "related_pages_link": "https://scholar.google.com/scholar?q=related:6l1cLzSDP7YJ:scholar.google.com/&scioq=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+        "serpapi_related_pages_link": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=related%3A6l1cLzSDP7YJ%3Ascholar.google.com%2F",
+        "versions": {
+          "total": 2,
+          "link": "https://scholar.google.com/scholar?cluster=13132359298591776234&hl=en&as_sdt=0,5",
+          "cluster_id": "13132359298591776234",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=0%2C5&cluster=13132359298591776234&engine=google_scholar&hl=en"
+        }
+      }
+    },
+    {
+      "position": 5,
+      "title": "NetMCP: Network-aware model context protocol platform for LLM capability extension",
+      "result_id": "8R9M15lGL0QJ",
+      "link": "https://arxiv.org/abs/2510.13467",
+      "snippet": "… The Model Context Protocol (MCP) has emerged as a standard interface for such … , LLM-based baselines, demonstrating the value of network-aware design for production-scale LLM …",
+      "publication_info": {
+        "summary": "E Li, H Du, K Huang - arXiv preprint arXiv:2510.13467, 2025 - arxiv.org",
+        "authors": [
+          {
+            "name": "E Li",
+            "link": "https://scholar.google.com/citations?user=IKkqR9QAAAAJ&hl=en&oi=sra",
+            "author_id": "IKkqR9QAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=IKkqR9QAAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "H Du",
+            "link": "https://scholar.google.com/citations?user=QI3vo-YAAAAJ&hl=en&oi=sra",
+            "author_id": "QI3vo-YAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=QI3vo-YAAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "K Huang",
+            "link": "https://scholar.google.com/citations?user=HfuA3uIAAAAJ&hl=en&oi=sra",
+            "author_id": "HfuA3uIAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=HfuA3uIAAAAJ&engine=google_scholar_author&hl=en"
+          }
+        ]
+      },
+      "resources": [
+        {
+          "title": "",
+          "file_format": "PDF",
+          "link": null
+        },
+        {
+          "title": "arxiv.org",
+          "file_format": "PDF",
+          "link": "https://arxiv.org/pdf/2510.13467"
+        }
+      ],
+      "inline_links": {
+        "serpapi_cite_link": "https://serpapi.com/search.json?engine=google_scholar_cite&hl=en&q=8R9M15lGL0QJ",
+        "cited_by": {
+          "total": 16,
+          "link": "https://scholar.google.com/scholar?cites=4913223345040531441&as_sdt=2005&sciodt=0,5&hl=en",
+          "cites_id": "4913223345040531441",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=2005&cites=4913223345040531441&engine=google_scholar&hl=en"
+        },
+        "related_pages_link": "https://scholar.google.com/scholar?q=related:8R9M15lGL0QJ:scholar.google.com/&scioq=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+        "serpapi_related_pages_link": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=related%3A8R9M15lGL0QJ%3Ascholar.google.com%2F",
+        "versions": {
+          "total": 2,
+          "link": "https://scholar.google.com/scholar?cluster=4913223345040531441&hl=en&as_sdt=0,5",
+          "cluster_id": "4913223345040531441",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=0%2C5&cluster=4913223345040531441&engine=google_scholar&hl=en"
+        },
+        "cached_page_link": "https://scholar.googleusercontent.com/scholar?q=cache:8R9M15lGL0QJ:scholar.google.com/+%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5"
+      }
+    },
+    {
+      "position": 6,
+      "title": "A survey of the model context protocol (mcp): Standardizing context to enhance large language models (llms)",
+      "result_id": "IMuoU0l9O6IJ",
+      "type": "Pdf",
+      "link": "https://www.preprints.org/frontend/manuscript/b45407370ad06ed48b5ebc462c1d8a2c/download_pub",
+      "snippet": "The Model Context Protocol (MCP), recently introduced by Anthropic, proposes a standardized framework for integrating large language models (LLMs) with dynamic external systems. …",
+      "publication_info": {
+        "summary": "A Singh, A Ehtesham, S Kumar, TT Khoei - 2025 - preprints.org",
+        "authors": [
+          {
+            "name": "A Singh",
+            "link": "https://scholar.google.com/citations?user=az0wOaoAAAAJ&hl=en&oi=sra",
+            "author_id": "az0wOaoAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=az0wOaoAAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "A Ehtesham",
+            "link": "https://scholar.google.com/citations?user=QaJ56B8AAAAJ&hl=en&oi=sra",
+            "author_id": "QaJ56B8AAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=QaJ56B8AAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "S Kumar",
+            "link": "https://scholar.google.com/citations?user=cQ7kok0AAAAJ&hl=en&oi=sra",
+            "author_id": "cQ7kok0AAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=cQ7kok0AAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "TT Khoei",
+            "link": "https://scholar.google.com/citations?user=brrxtdUAAAAJ&hl=en&oi=sra",
+            "author_id": "brrxtdUAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=brrxtdUAAAAJ&engine=google_scholar_author&hl=en"
+          }
+        ]
+      },
+      "resources": [
+        {
+          "title": "",
+          "file_format": "PDF",
+          "link": null
+        },
+        {
+          "title": "preprints.org",
+          "file_format": "PDF",
+          "link": "https://www.preprints.org/frontend/manuscript/b45407370ad06ed48b5ebc462c1d8a2c/download_pub"
+        }
+      ],
+      "inline_links": {
+        "serpapi_cite_link": "https://serpapi.com/search.json?engine=google_scholar_cite&hl=en&q=IMuoU0l9O6IJ",
+        "cited_by": {
+          "total": 73,
+          "link": "https://scholar.google.com/scholar?cites=11690075011659909920&as_sdt=2005&sciodt=0,5&hl=en",
+          "cites_id": "11690075011659909920",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=2005&cites=11690075011659909920&engine=google_scholar&hl=en"
+        },
+        "related_pages_link": "https://scholar.google.com/scholar?q=related:IMuoU0l9O6IJ:scholar.google.com/&scioq=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+        "serpapi_related_pages_link": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=related%3AIMuoU0l9O6IJ%3Ascholar.google.com%2F",
+        "versions": {
+          "total": 3,
+          "link": "https://scholar.google.com/scholar?cluster=11690075011659909920&hl=en&as_sdt=0,5",
+          "cluster_id": "11690075011659909920",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=0%2C5&cluster=11690075011659909920&engine=google_scholar&hl=en"
+        },
+        "cached_page_link": "https://scholar.googleusercontent.com/scholar?q=cache:IMuoU0l9O6IJ:scholar.google.com/+%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5"
+      }
+    },
+    {
+      "position": 7,
+      "title": "Breaking the protocol: Security analysis of the model context protocol specification and prompt injection vulnerabilities in tool-integrated llm agents",
+      "result_id": "NFwKQiFGDQ8J",
+      "link": "https://arxiv.org/abs/2601.17549",
+      "snippet": "The Model Context Protocol (MCP) has emerged as a de facto standard for integrating Large Language Models with external tools, yet no formal security analysis of the protocol …",
+      "publication_info": {
+        "summary": "N Maloyan, D Namiot - arXiv preprint arXiv:2601.17549, 2026 - arxiv.org",
+        "authors": [
+          {
+            "name": "N Maloyan",
+            "link": "https://scholar.google.com/citations?user=GlL1G24AAAAJ&hl=en&oi=sra",
+            "author_id": "GlL1G24AAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=GlL1G24AAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "D Namiot",
+            "link": "https://scholar.google.com/citations?user=nWLG068AAAAJ&hl=en&oi=sra",
+            "author_id": "nWLG068AAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=nWLG068AAAAJ&engine=google_scholar_author&hl=en"
+          }
+        ]
+      },
+      "resources": [
+        {
+          "title": "",
+          "file_format": "PDF",
+          "link": null
+        },
+        {
+          "title": "arxiv.org",
+          "file_format": "PDF",
+          "link": "https://arxiv.org/pdf/2601.17549"
+        }
+      ],
+      "inline_links": {
+        "serpapi_cite_link": "https://serpapi.com/search.json?engine=google_scholar_cite&hl=en&q=NFwKQiFGDQ8J",
+        "cited_by": {
+          "total": 56,
+          "link": "https://scholar.google.com/scholar?cites=1084600193921997876&as_sdt=2005&sciodt=0,5&hl=en",
+          "cites_id": "1084600193921997876",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=2005&cites=1084600193921997876&engine=google_scholar&hl=en"
+        },
+        "related_pages_link": "https://scholar.google.com/scholar?q=related:NFwKQiFGDQ8J:scholar.google.com/&scioq=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+        "serpapi_related_pages_link": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=related%3ANFwKQiFGDQ8J%3Ascholar.google.com%2F",
+        "versions": {
+          "total": 3,
+          "link": "https://scholar.google.com/scholar?cluster=1084600193921997876&hl=en&as_sdt=0,5",
+          "cluster_id": "1084600193921997876",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=0%2C5&cluster=1084600193921997876&engine=google_scholar&hl=en"
+        },
+        "cached_page_link": "https://scholar.googleusercontent.com/scholar?q=cache:NFwKQiFGDQ8J:scholar.google.com/+%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5"
+      }
+    },
+    {
+      "position": 8,
+      "title": "Enhancing model context protocol (mcp) with context-aware server collaboration",
+      "result_id": "-c39_YaAc9AJ",
+      "link": "https://arxiv.org/abs/2601.11595",
+      "snippet": "… LLM as Central LLM of the MCP protocol and it effectively acts as an orchestrator. The Model Context Protocol … by specifying how a central LLM can communicate with external tool …",
+      "publication_info": {
+        "summary": "MA Jayanti, XY Han - arXiv preprint arXiv:2601.11595, 2026 - arxiv.org",
+        "authors": [
+          {
+            "name": "MA Jayanti"
+          },
+          {
+            "name": "XY Han",
+            "link": "https://scholar.google.com/citations?user=VAJtX-0AAAAJ&hl=en&oi=sra",
+            "author_id": "VAJtX-0AAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=VAJtX-0AAAAJ&engine=google_scholar_author&hl=en"
+          }
+        ]
+      },
+      "resources": [
+        {
+          "title": "",
+          "file_format": "PDF",
+          "link": null
+        },
+        {
+          "title": "arxiv.org",
+          "file_format": "PDF",
+          "link": "https://arxiv.org/pdf/2601.11595"
+        }
+      ],
+      "inline_links": {
+        "serpapi_cite_link": "https://serpapi.com/search.json?engine=google_scholar_cite&hl=en&q=-c39_YaAc9AJ",
+        "cited_by": {
+          "total": 9,
+          "link": "https://scholar.google.com/scholar?cites=15020490499485978105&as_sdt=2005&sciodt=0,5&hl=en",
+          "cites_id": "15020490499485978105",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=2005&cites=15020490499485978105&engine=google_scholar&hl=en"
+        },
+        "related_pages_link": "https://scholar.google.com/scholar?q=related:-c39_YaAc9AJ:scholar.google.com/&scioq=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+        "serpapi_related_pages_link": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=related%3A-c39_YaAc9AJ%3Ascholar.google.com%2F",
+        "cached_page_link": "https://scholar.googleusercontent.com/scholar?q=cache:-c39_YaAc9AJ:scholar.google.com/+%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5"
+      }
+    },
+    {
+      "position": 9,
+      "title": "Understanding How Enterprises Adopt the Model Context Protocol for LLM-Driven Software Engineering",
+      "result_id": "TtiMbpBtWvkJ",
+      "link": "https://arxiv.org/abs/2606.09182",
+      "snippet": "… have driven growing interest in the Model Context Protocol (MCP). Existing research has … , task decoupling, and knowledge reuse in LLM-based workflows, but its adoption remains …",
+      "publication_info": {
+        "summary": "K Chen, Y Sun, J Keung, Z Mao, X Ma - arXiv preprint arXiv:2606.09182, 2026 - arxiv.org",
+        "authors": [
+          {
+            "name": "K Chen",
+            "link": "https://scholar.google.com/citations?user=ToSNzsUAAAAJ&hl=en&oi=sra",
+            "author_id": "ToSNzsUAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=ToSNzsUAAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "Y Sun"
+          },
+          {
+            "name": "J Keung",
+            "link": "https://scholar.google.com/citations?user=UpuYcQoAAAAJ&hl=en&oi=sra",
+            "author_id": "UpuYcQoAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=UpuYcQoAAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "Z Mao",
+            "link": "https://scholar.google.com/citations?user=yZPWhgsAAAAJ&hl=en&oi=sra",
+            "author_id": "yZPWhgsAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=yZPWhgsAAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "X Ma",
+            "link": "https://scholar.google.com/citations?user=SD77yYkAAAAJ&hl=en&oi=sra",
+            "author_id": "SD77yYkAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=SD77yYkAAAAJ&engine=google_scholar_author&hl=en"
+          }
+        ]
+      },
+      "resources": [
+        {
+          "title": "",
+          "file_format": "PDF",
+          "link": null
+        },
+        {
+          "title": "arxiv.org",
+          "file_format": "PDF",
+          "link": "https://arxiv.org/pdf/2606.09182"
+        }
+      ],
+      "inline_links": {
+        "serpapi_cite_link": "https://serpapi.com/search.json?engine=google_scholar_cite&hl=en&q=TtiMbpBtWvkJ",
+        "cited_by": {
+          "total": 3,
+          "link": "https://scholar.google.com/scholar?cites=17967794130445457486&as_sdt=2005&sciodt=0,5&hl=en",
+          "cites_id": "17967794130445457486",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=2005&cites=17967794130445457486&engine=google_scholar&hl=en"
+        },
+        "related_pages_link": "https://scholar.google.com/scholar?q=related:TtiMbpBtWvkJ:scholar.google.com/&scioq=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+        "serpapi_related_pages_link": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=related%3ATtiMbpBtWvkJ%3Ascholar.google.com%2F",
+        "versions": {
+          "total": 3,
+          "link": "https://scholar.google.com/scholar?cluster=17967794130445457486&hl=en&as_sdt=0,5",
+          "cluster_id": "17967794130445457486",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=0%2C5&cluster=17967794130445457486&engine=google_scholar&hl=en"
+        },
+        "cached_page_link": "https://scholar.googleusercontent.com/scholar?q=cache:TtiMbpBtWvkJ:scholar.google.com/+%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5"
+      }
+    },
+    {
+      "position": 10,
+      "title": "MCPmed: a call for Model Context Protocol-enabled bioinformatics web services for LLM-driven discovery",
+      "result_id": "oPLxP9qNisYJ",
+      "link": "https://academic.oup.com/bib/article-abstract/27/1/bbag076/8495038",
+      "snippet": "… We address this gap by adapting model context protocol (MCP) to bioinformatics web server backends, a standardized, machine-actionable layer that explicitly associates web service …",
+      "publication_info": {
+        "summary": "M Flotho, IF Diks, P Flotho, LAG Molano… - Briefings in …, 2026 - academic.oup.com",
+        "authors": [
+          {
+            "name": "M Flotho",
+            "link": "https://scholar.google.com/citations?user=U3WSDyIAAAAJ&hl=en&oi=sra",
+            "author_id": "U3WSDyIAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=U3WSDyIAAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "IF Diks",
+            "link": "https://scholar.google.com/citations?user=ZbLddQ0AAAAJ&hl=en&oi=sra",
+            "author_id": "ZbLddQ0AAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=ZbLddQ0AAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "P Flotho",
+            "link": "https://scholar.google.com/citations?user=yPR-u5oAAAAJ&hl=en&oi=sra",
+            "author_id": "yPR-u5oAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=yPR-u5oAAAAJ&engine=google_scholar_author&hl=en"
+          },
+          {
+            "name": "LAG Molano",
+            "link": "https://scholar.google.com/citations?user=JOI7IscAAAAJ&hl=en&oi=sra",
+            "author_id": "JOI7IscAAAAJ",
+            "serpapi_scholar_link": "https://serpapi.com/search.json?author_id=JOI7IscAAAAJ&engine=google_scholar_author&hl=en"
+          }
+        ]
+      },
+      "resources": [
+        {
+          "title": "",
+          "file_format": "PDF",
+          "link": null
+        },
+        {
+          "title": "oup.com",
+          "file_format": "PDF",
+          "link": "https://academic.oup.com/bib/article-pdf/27/1/bbag076/67075824/bbag076.pdf"
+        }
+      ],
+      "inline_links": {
+        "serpapi_cite_link": "https://serpapi.com/search.json?engine=google_scholar_cite&hl=en&q=oPLxP9qNisYJ",
+        "cited_by": {
+          "total": 28,
+          "link": "https://scholar.google.com/scholar?cites=14306403134811009696&as_sdt=2005&sciodt=0,5&hl=en",
+          "cites_id": "14306403134811009696",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=2005&cites=14306403134811009696&engine=google_scholar&hl=en"
+        },
+        "related_pages_link": "https://scholar.google.com/scholar?q=related:oPLxP9qNisYJ:scholar.google.com/&scioq=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+        "serpapi_related_pages_link": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=related%3AoPLxP9qNisYJ%3Ascholar.google.com%2F",
+        "versions": {
+          "total": 8,
+          "link": "https://scholar.google.com/scholar?cluster=14306403134811009696&hl=en&as_sdt=0,5",
+          "cluster_id": "14306403134811009696",
+          "serpapi_scholar_link": "https://serpapi.com/search.json?as_sdt=0%2C5&cluster=14306403134811009696&engine=google_scholar&hl=en"
+        }
+      }
+    }
+  ],
+  "related_searches": [
+    {
+      "query": "model context protocol llm agents",
+      "link": "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&qsp=1&q=model+context+protocol+llm+agents&qst=br"
+    },
+    {
+      "query": "model context protocol servers",
+      "link": "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&qsp=2&q=model+context+protocol+servers&qst=br"
+    },
+    {
+      "query": "model context protocol ecosystem",
+      "link": "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&qsp=3&q=model+context+protocol+ecosystem&qst=br"
+    },
+    {
+      "query": "model context protocol tools",
+      "link": "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&qsp=4&q=model+context+protocol+tools&qst=br"
+    },
+    {
+      "query": "model context protocol attack vectors",
+      "link": "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&qsp=5&q=model+context+protocol+attack+vectors&qst=br"
+    },
+    {
+      "query": "model context protocol iot mcp",
+      "link": "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&qsp=6&q=model+context+protocol+iot+mcp&qst=br"
+    },
+    {
+      "query": "model context protocol security and maintainability",
+      "link": "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&qsp=7&q=model+context+protocol+security+and+maintainability&qst=br"
+    },
+    {
+      "query": "model context protocol software engineering",
+      "link": "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&qsp=8&q=model+context+protocol+software+engineering&qst=br"
+    },
+    {
+      "query": "model context protocol security exploits",
+      "link": "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&qsp=9&q=model+context+protocol+security+exploits&qst=br"
+    },
+    {
+      "query": "model context protocol security threats",
+      "link": "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&qsp=10&q=model+context+protocol+security+threats&qst=br"
+    },
+    {
+      "query": "model context protocol benchmarking attacks",
+      "link": "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&qsp=11&q=model+context+protocol+benchmarking+attacks&qst=br"
+    },
+    {
+      "query": "model context protocol token flows",
+      "link": "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&qsp=12&q=model+context+protocol+token+flows&qst=br"
+    },
+    {
+      "query": "model context protocol first glance",
+      "link": "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&qsp=13&q=model+context+protocol+first+glance&qst=br"
+    },
+    {
+      "query": "model context protocol large language model",
+      "link": "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&qsp=14&q=model+context+protocol+large+language+model&qst=bl"
+    },
+    {
+      "query": "model context protocol gpt",
+      "link": "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&qsp=15&q=model+context+protocol+gpt&qst=bl"
+    },
+    {
+      "query": "modelcontext protocol llm",
+      "link": "https://scholar.google.com/scholar?hl=en&as_sdt=0,5&qsp=16&q=modelcontext+protocol+llm&qst=bl"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://scholar.google.com/scholar?start=10&q=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+    "other_pages": {
+      "2": "https://scholar.google.com/scholar?start=10&q=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+      "3": "https://scholar.google.com/scholar?start=20&q=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+      "4": "https://scholar.google.com/scholar?start=30&q=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+      "5": "https://scholar.google.com/scholar?start=40&q=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+      "6": "https://scholar.google.com/scholar?start=50&q=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+      "7": "https://scholar.google.com/scholar?start=60&q=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+      "8": "https://scholar.google.com/scholar?start=70&q=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+      "9": "https://scholar.google.com/scholar?start=80&q=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5",
+      "10": "https://scholar.google.com/scholar?start=90&q=%22Model+Context+Protocol%22+LLM&hl=en&as_sdt=0,5"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=%22Model+Context+Protocol%22+LLM&start=10",
+    "next": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=%22Model+Context+Protocol%22+LLM&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=%22Model+Context+Protocol%22+LLM&start=10",
+      "3": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=%22Model+Context+Protocol%22+LLM&start=20",
+      "4": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=%22Model+Context+Protocol%22+LLM&start=30",
+      "5": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=%22Model+Context+Protocol%22+LLM&start=40",
+      "6": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=%22Model+Context+Protocol%22+LLM&start=50",
+      "7": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=%22Model+Context+Protocol%22+LLM&start=60",
+      "8": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=%22Model+Context+Protocol%22+LLM&start=70",
+      "9": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=%22Model+Context+Protocol%22+LLM&start=80",
+      "10": "https://serpapi.com/search.json?as_sdt=0%2C5&engine=google_scholar&hl=en&q=%22Model+Context+Protocol%22+LLM&start=90"
+    }
+  }
+}

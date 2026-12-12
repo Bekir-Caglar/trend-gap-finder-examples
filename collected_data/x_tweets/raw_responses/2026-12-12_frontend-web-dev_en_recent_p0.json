@@ -1,0 +1,33 @@
+{
+  "search_metadata": {
+    "id": "6b1d1d79ec900d46eccd5785",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/Mcr-JAL7608-3WlIpeLKQyCH8hs0QQUjcpfubGdwk3A/6b1d1d79ec900d46eccd5785.json",
+    "markdown_endpoint": "https://serpapi.com/searches/Mcr-JAL7608-3WlIpeLKQyCH8hs0QQUjcpfubGdwk3A/6b1d1d79ec900d46eccd5785.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/Mcr-JAL7608-3WlIpeLKQyCH8hs0QQUjcpfubGdwk3A/6b1d1d79ec900d46eccd5785.json_with_pixel_position",
+    "created_at": "2026-12-12 10:10:01 UTC",
+    "processed_at": "2026-12-12 10:10:01 UTC",
+    "google_url": "https://www.google.com/search?q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22React+Next.js+TypeScript%22&oq=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22React+Next.js+TypeScript%22&hl=en&gl=us&tbs=qdr:m&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/Mcr-JAL7608-3WlIpeLKQyCH8hs0QQUjcpfubGdwk3A/6b1d1d79ec900d46eccd5785.html",
+    "total_time_taken": 22.1
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "(site:x.com OR site:twitter.com) inurl:status \"React Next.js TypeScript\"",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop",
+    "tbs": "qdr:m",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "(site:x.com OR site:twitter.com) inurl:status \"React Next.js TypeScript\"",
+    "total_results": 0,
+    "time_taken_displayed": 0.25,
+    "organic_results_state": "Fully empty",
+    "showing_results_for": "(site:x.com OR site:twitter.com) inurl:status React Next.js TypeScript",
+    "spelling_fix": "(site:x.com OR site:twitter.com) inurl:status React Next.js TypeScript"
+  },
+  "error": "Google hasn't returned any results for this query."
+}

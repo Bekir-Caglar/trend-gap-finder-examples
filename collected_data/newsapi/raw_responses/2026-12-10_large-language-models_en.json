@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "totalResults": 1898,
+  "articles": [
+    {
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "author": "Tim Fernholz",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots | TechCrunch",
+      "description": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800",
+      "publishedAt": "2026-12-09T21:17:22Z",
+      "content": "Understanding what goes on inside a deep learning model remains a challenge. It gets more interesting when the fundamental building blocks of that model aren’t text.\r\nAs engineers work to put generat… [+7930 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ubergizmo"
+      },
+      "author": "AE Bot",
+      "title": "HP Unveils Z series Laptop And Mini Desktop That Run AI Models On-Device, With Up To 192GB Of Memory",
+      "description": "HP unveiled the ZBook Ultra G3a 14 laptop and Z2 Mini G3a desktop, built to run large AI models locally with up to 192GB of memory.",
+      "url": "https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/",
+      "urlToImage": "https://i0.wp.com/cdnbunny.ubergizmo.com/wp-content/uploads/2026/12/hp-zbook-ultra-g3a-14.jpg",
+      "publishedAt": "2026-12-09T20:30:24Z",
+      "content": "HP ZBook Ultra G3a 14 laptop – AI workstation\r\n HP wants more AI work to run on the machine in front of you instead of in the cloud. On Dec. 9, at its Amplify conference in Seattle, HP announced two … [+5451 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Bill Toulas",
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "description": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/10/21/robot.jpg",
+      "publishedAt": "2026-12-09T20:11:08Z",
+      "content": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems.\r\nThe att… [+3488 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Atlantic"
+      },
+      "author": "Alex Reisner",
+      "title": "The Hackers Proving That AI Safety Guardrails Are a Joke",
+      "description": "Tricking chatbots into breaking their own rules sometimes just takes a bit of roleplaying.",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-jailbreakers-hackers/689673/?utm_source=feed",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T20:00:45Z",
+      "content": "Editor’s Note: This is one of two stories published in relation to the work of an “AI jailbreaker” named Jim Nightingale. The other story is here. AI giants including Anthropic and OpenAI often highl… [+8168 chars]"
+    }
+  ]
+}

@@ -1,0 +1,1331 @@
+[
+  {
+    "search_metadata": {
+      "id": "6b0dc0de8b841612efdbdb12",
+      "status": "Success",
+      "json_endpoint": "https://serpapi.com/searches/67QvX1pjaQB3cM_wLlzKbXcaszWZQ4VzBgNvkk9P8z4/6b0dc0de8b841612efdbdb12.json",
+      "markdown_endpoint": "https://serpapi.com/searches/67QvX1pjaQB3cM_wLlzKbXcaszWZQ4VzBgNvkk9P8z4/6b0dc0de8b841612efdbdb12.md",
+      "created_at": "2026-11-30 18:30:54 UTC",
+      "processed_at": "2026-11-30 18:30:54 UTC",
+      "youtube_video_url": "https://www.youtube.com/watch?v=u1PYSKqfHEw",
+      "raw_html_file": "https://serpapi.com/searches/67QvX1pjaQB3cM_wLlzKbXcaszWZQ4VzBgNvkk9P8z4/6b0dc0de8b841612efdbdb12.html",
+      "prettify_html_file": "https://serpapi.com/searches/67QvX1pjaQB3cM_wLlzKbXcaszWZQ4VzBgNvkk9P8z4/6b0dc0de8b841612efdbdb12.prettify",
+      "total_time_taken": 1.24
+    },
+    "search_parameters": {
+      "engine": "youtube_video",
+      "v": "u1PYSKqfHEw",
+      "gl": "us",
+      "hl": "en"
+    },
+    "video_id": "u1PYSKqfHEw",
+    "title": "What the hell is this? - Model Context Protocol (MCP)",
+    "thumbnail": "https://i.ytimg.com/vi/u1PYSKqfHEw/maxresdefault.jpg",
+    "channel": {
+      "name": "fatih loves to simplify",
+      "handle": "@fatihlovestosimplify",
+      "thumbnail": "https://yt3.ggpht.com/YC67DQ5YSwPdSRTYhrRQ20x2NPKGE7_Zr5CE0eO0j2yUfK7ZCUDgugpOcnlZVHJLhLnJSVHUt6w=s176-c-k-c0x00ffffff-no-rj",
+      "channel_id": "UCYcZ0G9v4ZSYK2wIsQwdVJg",
+      "link": "https://www.youtube.com/@fatihlovestosimplify",
+      "subscribers": "14.2K subscribers",
+      "extracted_subscribers": 14200
+    },
+    "views": "62,351 views",
+    "extracted_views": 62351,
+    "likes": "3.1K",
+    "extracted_likes": 3100,
+    "published_date": "Jun 1, 2025",
+    "length": "13:25",
+    "length_seconds": 805,
+    "category": "People & Blogs",
+    "description": {
+      "content": "Continuing the \"Heard of, but Unknown\" series, we discuss Model Context Protocol (MCP).\n\nAn open standard, an open-source framework. So why does it exist? What problem does it solve? Why is it so hyped? We've covered all of it.\n\nAnd here's \"What the heck is this? - Model Context Protocol (MCP).\"\n\nEnjoy!\n\nYou can find the sample code we wrote in the video and other videos in this playlist here:\nhttps://github.com/fatihguzeldev/fati...\n\nContact: hello@fatihguzel.dev\n\n  / fatihguzeldev  \n  / fatih-guzel  \nhttps://fatihguzel.dev\n\n0:00 Intro\n0:18 What is Model Context Protocol (MCP)?\n1:40 How did Model Context Protocol (MCP) come about? What exactly does it solve?\n3:37 Model Context Protocol (MCP) Architecture\n6:31 How does Model Context Protocol (MCP) work? MCP Sequence Diagram\n8:43 We're Writing Our Own Model Context Protocol (MCP) Server (Demo)\n12:06 We're Testing Our Model Context Protocol (MCP) Server with Claude Desktop\n13:03 Closing\n\n#mcp #modelcontextprotocol #neulanbu #ai #claude #chatgpt #openai",
+      "links": [
+        {
+          "start_index": 397,
+          "length": 40,
+          "text": "https://github.com/fatihguzeldev/fati...",
+          "url": "https://github.com/fatihguzeldev/fatihlovestosimplify"
+        },
+        {
+          "start_index": 470,
+          "length": 19,
+          "text": "  / fatihguzeldev  ",
+          "url": "https://twitter.com/fatihguzeldev"
+        },
+        {
+          "start_index": 490,
+          "length": 17,
+          "text": "  / fatih-guzel  ",
+          "url": "https://linkedin.com/in/fatih-guzel"
+        },
+        {
+          "start_index": 508,
+          "length": 22,
+          "text": "https://fatihguzel.dev",
+          "url": "https://fatihguzel.dev/"
+        },
+        {
+          "start_index": 532,
+          "length": 4,
+          "text": "0:00",
+          "url": "https://www.youtube.com/watch?v=u1PYSKqfHEw",
+          "type": "watch"
+        },
+        {
+          "start_index": 543,
+          "length": 4,
+          "text": "0:18",
+          "url": "https://www.youtube.com/watch?v=u1PYSKqfHEw&t=18s&pp=0gcJCWMAwfN6Pr3D",
+          "type": "watch"
+        },
+        {
+          "start_index": 586,
+          "length": 4,
+          "text": "1:40",
+          "url": "https://www.youtube.com/watch?v=u1PYSKqfHEw&t=100s",
+          "type": "watch"
+        },
+        {
+          "start_index": 668,
+          "length": 4,
+          "text": "3:37",
+          "url": "https://www.youtube.com/watch?v=u1PYSKqfHEw&t=217s",
+          "type": "watch"
+        },
+        {
+          "start_index": 715,
+          "length": 4,
+          "text": "6:31",
+          "url": "https://www.youtube.com/watch?v=u1PYSKqfHEw&t=391s",
+          "type": "watch"
+        },
+        {
+          "start_index": 785,
+          "length": 4,
+          "text": "8:43",
+          "url": "https://www.youtube.com/watch?v=u1PYSKqfHEw&t=523s",
+          "type": "watch"
+        },
+        {
+          "start_index": 855,
+          "length": 5,
+          "text": "12:06",
+          "url": "https://www.youtube.com/watch?v=u1PYSKqfHEw&t=726s",
+          "type": "watch"
+        },
+        {
+          "start_index": 935,
+          "length": 5,
+          "text": "13:03",
+          "url": "https://www.youtube.com/watch?v=u1PYSKqfHEw&t=783s",
+          "type": "watch"
+        },
+        {
+          "start_index": 950,
+          "length": 4,
+          "text": "#mcp",
+          "url": "https://www.youtube.com/hashtag/mcp",
+          "type": "browse"
+        },
+        {
+          "start_index": 955,
+          "length": 21,
+          "text": "#modelcontextprotocol",
+          "url": "https://www.youtube.com/hashtag/modelcontextprotocol",
+          "type": "browse"
+        },
+        {
+          "start_index": 977,
+          "length": 9,
+          "text": "#neulanbu",
+          "url": "https://www.youtube.com/hashtag/neulanbu",
+          "type": "browse"
+        },
+        {
+          "start_index": 987,
+          "length": 3,
+          "text": "#ai",
+          "url": "https://www.youtube.com/hashtag/ai",
+          "type": "browse"
+        },
+        {
+          "start_index": 991,
+          "length": 7,
+          "text": "#claude",
+          "url": "https://www.youtube.com/hashtag/claude",
+          "type": "browse"
+        },
+        {
+          "start_index": 999,
+          "length": 8,
+          "text": "#chatgpt",
+          "url": "https://www.youtube.com/hashtag/chatgpt",
+          "type": "browse"
+        },
+        {
+          "start_index": 1008,
+          "length": 7,
+          "text": "#openai",
+          "url": "https://www.youtube.com/hashtag/openai",
+          "type": "browse"
+        }
+      ]
+    },
+    "chapters": [
+      {
+        "title": "intro",
+        "thumbnail": "https://i.ytimg.com/vi/u1PYSKqfHEw/hqdefault_15000.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDtiKDu7VhdPtdh-a17XA1_ExOTag",
+        "time_start": 0
+      },
+      {
+        "title": "nedir bu model context protocol (mcp)?",
+        "thumbnail": "https://i.ytimg.com/vi/u1PYSKqfHEw/hqdefault_19000.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCj3y2Ban4JF0ZCIqDAFqlrdwmnrg",
+        "time_start": 18
+      },
+      {
+        "title": "model context protocol (mcp) nasıl ortaya çıktı? tam olarak neye çözüm oldu?",
+        "thumbnail": "https://i.ytimg.com/vi/u1PYSKqfHEw/hqdefault_100333.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAFPuqSaopw_cnSE8icmtOCr89QBA",
+        "time_start": 100
+      },
+      {
+        "title": "model context protocol (mcp) mimarisi",
+        "thumbnail": "https://i.ytimg.com/vi/u1PYSKqfHEw/hqdefault_240833.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBipzvKGV4IX0j4QzOuhdeXcEmsSg",
+        "time_start": 217
+      },
+      {
+        "title": "model context protocol (mcp) nasıl çalışıyor? mcp sequence diagram",
+        "thumbnail": "https://i.ytimg.com/vi/u1PYSKqfHEw/hqdefault_391266.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDpEyBYuxa_NUzI75dnqBmdNJWAXQ",
+        "time_start": 391
+      },
+      {
+        "title": "kendi model context protocol (mcp) server'ımızı yazıyoruz (demo)",
+        "thumbnail": "https://i.ytimg.com/vi/u1PYSKqfHEw/hqdefault_523233.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLA-xk5xdoWlYjvSPYni7wjnJY2OBQ",
+        "time_start": 523
+      },
+      {
+        "title": "claude desktop ile model context protocol (mcp) server'ımızı test ediyoruz",
+        "thumbnail": "https://i.ytimg.com/vi/u1PYSKqfHEw/hqdefault_732200.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBE6yl9VRu8L950HljvjVsEJ8HiKA",
+        "time_start": 726
+      },
+      {
+        "title": "kapanış",
+        "thumbnail": "https://i.ytimg.com/vi/u1PYSKqfHEw/hqdefault_783266.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAAirPzzmNHhFU9gP_hfknpA0Omfw",
+        "time_start": 783
+      }
+    ],
+    "most_replayed": {
+      "peaks_ms": [
+        725400
+      ],
+      "segments": [
+        {
+          "start_ms": 0,
+          "end_ms": 8060,
+          "intensity": 0.1338
+        },
+        {
+          "start_ms": 8060,
+          "end_ms": 16120,
+          "intensity": 0.1028
+        },
+        {
+          "start_ms": 16120,
+          "end_ms": 24180,
+          "intensity": 0.3509
+        },
+        {
+          "start_ms": 24180,
+          "end_ms": 32240,
+          "intensity": 0.3624
+        },
+        {
+          "start_ms": 32240,
+          "end_ms": 40300,
+          "intensity": 0.2499
+        },
+        {
+          "start_ms": 40300,
+          "end_ms": 48360,
+          "intensity": 0.2181
+        },
+        {
+          "start_ms": 48360,
+          "end_ms": 56420,
+          "intensity": 0.2087
+        },
+        {
+          "start_ms": 56420,
+          "end_ms": 64480,
+          "intensity": 0.1859
+        },
+        {
+          "start_ms": 64480,
+          "end_ms": 72540,
+          "intensity": 0.209
+        },
+        {
+          "start_ms": 72540,
+          "end_ms": 80600,
+          "intensity": 0.2459
+        },
+        {
+          "start_ms": 80600,
+          "end_ms": 88660,
+          "intensity": 0.3631
+        },
+        {
+          "start_ms": 88660,
+          "end_ms": 96720,
+          "intensity": 0.4586
+        },
+        {
+          "start_ms": 96720,
+          "end_ms": 104780,
+          "intensity": 0.4267
+        },
+        {
+          "start_ms": 104780,
+          "end_ms": 112840,
+          "intensity": 0.1858
+        },
+        {
+          "start_ms": 112840,
+          "end_ms": 120900,
+          "intensity": 0.1498
+        },
+        {
+          "start_ms": 120900,
+          "end_ms": 128960,
+          "intensity": 0.1402
+        },
+        {
+          "start_ms": 128960,
+          "end_ms": 137020,
+          "intensity": 0.1137
+        },
+        {
+          "start_ms": 137020,
+          "end_ms": 145080,
+          "intensity": 0.1139
+        },
+        {
+          "start_ms": 145080,
+          "end_ms": 153140,
+          "intensity": 0.1092
+        },
+        {
+          "start_ms": 153140,
+          "end_ms": 161200,
+          "intensity": 0.0814
+        },
+        {
+          "start_ms": 161200,
+          "end_ms": 169260,
+          "intensity": 0.0872
+        },
+        {
+          "start_ms": 169260,
+          "end_ms": 177320,
+          "intensity": 0.0841
+        },
+        {
+          "start_ms": 177320,
+          "end_ms": 185380,
+          "intensity": 0.0994
+        },
+        {
+          "start_ms": 185380,
+          "end_ms": 193440,
+          "intensity": 0.1196
+        },
+        {
+          "start_ms": 193440,
+          "end_ms": 201500,
+          "intensity": 0.1197
+        },
+        {
+          "start_ms": 201500,
+          "end_ms": 209560,
+          "intensity": 0.1276
+        },
+        {
+          "start_ms": 209560,
+          "end_ms": 217620,
+          "intensity": 0.2722
+        },
+        {
+          "start_ms": 217620,
+          "end_ms": 225680,
+          "intensity": 0.3556
+        },
+        {
+          "start_ms": 225680,
+          "end_ms": 233740,
+          "intensity": 0.299
+        },
+        {
+          "start_ms": 233740,
+          "end_ms": 241800,
+          "intensity": 0.2509
+        },
+        {
+          "start_ms": 241800,
+          "end_ms": 249860,
+          "intensity": 0.2213
+        },
+        {
+          "start_ms": 249860,
+          "end_ms": 257920,
+          "intensity": 0.2158
+        },
+        {
+          "start_ms": 257920,
+          "end_ms": 265980,
+          "intensity": 0.2291
+        },
+        {
+          "start_ms": 265980,
+          "end_ms": 274040,
+          "intensity": 0.204
+        },
+        {
+          "start_ms": 274040,
+          "end_ms": 282100,
+          "intensity": 0.157
+        },
+        {
+          "start_ms": 282100,
+          "end_ms": 290160,
+          "intensity": 0.1346
+        },
+        {
+          "start_ms": 290160,
+          "end_ms": 298220,
+          "intensity": 0.1117
+        },
+        {
+          "start_ms": 298220,
+          "end_ms": 306280,
+          "intensity": 0.1203
+        },
+        {
+          "start_ms": 306280,
+          "end_ms": 314340,
+          "intensity": 0.1281
+        },
+        {
+          "start_ms": 314340,
+          "end_ms": 322400,
+          "intensity": 0.1162
+        },
+        {
+          "start_ms": 322400,
+          "end_ms": 330460,
+          "intensity": 0.1306
+        },
+        {
+          "start_ms": 330460,
+          "end_ms": 338520,
+          "intensity": 0.1659
+        },
+        {
+          "start_ms": 338520,
+          "end_ms": 346580,
+          "intensity": 0.2028
+        },
+        {
+          "start_ms": 346580,
+          "end_ms": 354640,
+          "intensity": 0.2604
+        },
+        {
+          "start_ms": 354640,
+          "end_ms": 362700,
+          "intensity": 0.2989
+        },
+        {
+          "start_ms": 362700,
+          "end_ms": 370760,
+          "intensity": 0.3384
+        },
+        {
+          "start_ms": 370760,
+          "end_ms": 378820,
+          "intensity": 0.3597
+        },
+        {
+          "start_ms": 378820,
+          "end_ms": 386880,
+          "intensity": 0.3251
+        },
+        {
+          "start_ms": 386880,
+          "end_ms": 394940,
+          "intensity": 0.3503
+        },
+        {
+          "start_ms": 394940,
+          "end_ms": 403000,
+          "intensity": 0.2305
+        },
+        {
+          "start_ms": 403000,
+          "end_ms": 411060,
+          "intensity": 0.2074
+        },
+        {
+          "start_ms": 411060,
+          "end_ms": 419120,
+          "intensity": 0.2038
+        },
+        {
+          "start_ms": 419120,
+          "end_ms": 427180,
+          "intensity": 0.2321
+        },
+        {
+          "start_ms": 427180,
+          "end_ms": 435240,
+          "intensity": 0.2568
+        },
+        {
+          "start_ms": 435240,
+          "end_ms": 443300,
+          "intensity": 0.2153
+        },
+        {
+          "start_ms": 443300,
+          "end_ms": 451360,
+          "intensity": 0.1783
+        },
+        {
+          "start_ms": 451360,
+          "end_ms": 459420,
+          "intensity": 0.212
+        },
+        {
+          "start_ms": 459420,
+          "end_ms": 467480,
+          "intensity": 0.2626
+        },
+        {
+          "start_ms": 467480,
+          "end_ms": 475540,
+          "intensity": 0.2627
+        },
+        {
+          "start_ms": 475540,
+          "end_ms": 483600,
+          "intensity": 0.191
+        },
+        {
+          "start_ms": 483600,
+          "end_ms": 491660,
+          "intensity": 0.1442
+        },
+        {
+          "start_ms": 491660,
+          "end_ms": 499720,
+          "intensity": 0.1142
+        },
+        {
+          "start_ms": 499720,
+          "end_ms": 507780,
+          "intensity": 0.1092
+        },
+        {
+          "start_ms": 507780,
+          "end_ms": 515840,
+          "intensity": 0.1474
+        },
+        {
+          "start_ms": 515840,
+          "end_ms": 523900,
+          "intensity": 0.5371
+        },
+        {
+          "start_ms": 523900,
+          "end_ms": 531960,
+          "intensity": 0.7318
+        },
+        {
+          "start_ms": 531960,
+          "end_ms": 540020,
+          "intensity": 0.4547
+        },
+        {
+          "start_ms": 540020,
+          "end_ms": 548080,
+          "intensity": 0.2596
+        },
+        {
+          "start_ms": 548080,
+          "end_ms": 556140,
+          "intensity": 0.2165
+        },
+        {
+          "start_ms": 556140,
+          "end_ms": 564200,
+          "intensity": 0.2136
+        },
+        {
+          "start_ms": 564200,
+          "end_ms": 572260,
+          "intensity": 0.1989
+        },
+        {
+          "start_ms": 572260,
+          "end_ms": 580320,
+          "intensity": 0.2724
+        },
+        {
+          "start_ms": 580320,
+          "end_ms": 588380,
+          "intensity": 0.3359
+        },
+        {
+          "start_ms": 588380,
+          "end_ms": 596440,
+          "intensity": 0.2463
+        },
+        {
+          "start_ms": 596440,
+          "end_ms": 604500,
+          "intensity": 0.2062
+        },
+        {
+          "start_ms": 604500,
+          "end_ms": 612560,
+          "intensity": 0.1495
+        },
+        {
+          "start_ms": 612560,
+          "end_ms": 620620,
+          "intensity": 0.1478
+        },
+        {
+          "start_ms": 620620,
+          "end_ms": 628680,
+          "intensity": 0.1629
+        },
+        {
+          "start_ms": 628680,
+          "end_ms": 636740,
+          "intensity": 0.1859
+        },
+        {
+          "start_ms": 636740,
+          "end_ms": 644800,
+          "intensity": 0.2088
+        },
+        {
+          "start_ms": 644800,
+          "end_ms": 652860,
+          "intensity": 0.2179
+        },
+        {
+          "start_ms": 652860,
+          "end_ms": 660920,
+          "intensity": 0.2051
+        },
+        {
+          "start_ms": 660920,
+          "end_ms": 668980,
+          "intensity": 0.2029
+        },
+        {
+          "start_ms": 668980,
+          "end_ms": 677040,
+          "intensity": 0.2342
+        },
+        {
+          "start_ms": 677040,
+          "end_ms": 685100,
+          "intensity": 0.1763
+        },
+        {
+          "start_ms": 685100,
+          "end_ms": 693160,
+          "intensity": 0.1791
+        },
+        {
+          "start_ms": 693160,
+          "end_ms": 701220,
+          "intensity": 0.1848
+        },
+        {
+          "start_ms": 701220,
+          "end_ms": 709280,
+          "intensity": 0.2815
+        },
+        {
+          "start_ms": 709280,
+          "end_ms": 717340,
+          "intensity": 0.3105
+        },
+        {
+          "start_ms": 717340,
+          "end_ms": 725400,
+          "intensity": 0.3971
+        },
+        {
+          "start_ms": 725400,
+          "end_ms": 733460,
+          "intensity": 1.0
+        },
+        {
+          "start_ms": 733460,
+          "end_ms": 741520,
+          "intensity": 0.8056
+        },
+        {
+          "start_ms": 741520,
+          "end_ms": 749580,
+          "intensity": 0.5045
+        },
+        {
+          "start_ms": 749580,
+          "end_ms": 757640,
+          "intensity": 0.2569
+        },
+        {
+          "start_ms": 757640,
+          "end_ms": 765700,
+          "intensity": 0.1771
+        },
+        {
+          "start_ms": 765700,
+          "end_ms": 773760,
+          "intensity": 0.1987
+        },
+        {
+          "start_ms": 773760,
+          "end_ms": 781820,
+          "intensity": 0.2183
+        },
+        {
+          "start_ms": 781820,
+          "end_ms": 789880,
+          "intensity": 0.1787
+        },
+        {
+          "start_ms": 789880,
+          "end_ms": 797940,
+          "intensity": 0.0188
+        },
+        {
+          "start_ms": 797940,
+          "end_ms": 806000,
+          "intensity": 0.0
+        }
+      ]
+    },
+    "related_videos": [
+      {
+        "video_id": "2deg-7tj1dQ",
+        "link": "https://www.youtube.com/watch?v=2deg-7tj1dQ&pp=ugUHEgVlbi1VUw%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=2deg-7tj1dQ",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/2deg-7tj1dQ/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAL6O77MpE5AG806x0tFDy5i2Uwug"
+        },
+        "title": "ne ulan bu? - retrieval-augmented generation (rag)",
+        "published_date": "1y ago",
+        "views": "16K",
+        "extracted_views": 16000,
+        "channel": {
+          "name": "fatih loves to simplify",
+          "channel_id": "UCYcZ0G9v4ZSYK2wIsQwdVJg",
+          "link": "https://www.youtube.com/@fatihlovestosimplify",
+          "thumbnail": "https://yt3.ggpht.com/YC67DQ5YSwPdSRTYhrRQ20x2NPKGE7_Zr5CE0eO0j2yUfK7ZCUDgugpOcnlZVHJLhLnJSVHUt6w=s68-c-k-c0x00ffffff-no-rj"
+        },
+        "extensions": [
+          "Auto-dubbed"
+        ]
+      },
+      {
+        "video_id": "kOhLoixrJXo",
+        "link": "https://www.youtube.com/watch?v=kOhLoixrJXo&pp=ugUHEgVlbi1VUw%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=kOhLoixrJXo",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/kOhLoixrJXo/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAOK8nU4HTqfHFX1hAvUXc4SZ6xNw",
+          "rich": "https://i.ytimg.com/an_webp/kOhLoixrJXo/mqdefault_6s.webp?du=3000&sqp=CJLnttgG&rs=AOn4CLD3KST6algnUeD46uLpgSwUTTTAIA"
+        },
+        "title": "MCP In 26 Minutes (Model Context Protocol)",
+        "published_date": "1y ago",
+        "views": "275K",
+        "extracted_views": 275000,
+        "channel": {
+          "name": "Tina Huang",
+          "channel_id": "UC2UXDak6o7rBm23k3Vv5dww",
+          "link": "https://www.youtube.com/@TinaHuang1",
+          "thumbnail": "https://yt3.ggpht.com/5Eyvt8Lqdea_DD_YRQoZ1EPrROHQuhbqfZmBfiiXrqYBv1PGU2cHAWGR0QzXKp3O9NVxTtOd=s68-c-k-c0x00ffffff-no-rj",
+          "verified": true
+        }
+      },
+      {
+        "video_id": "oblaHqULUHk",
+        "link": "https://www.youtube.com/watch?v=oblaHqULUHk",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=oblaHqULUHk",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/oblaHqULUHk/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC8x5kN0zsQGQlP_ppbfnGdAcC2TQ",
+          "rich": "https://i.ytimg.com/an_webp/oblaHqULUHk/mqdefault_6s.webp?du=3000&sqp=CJPpttgG&rs=AOn4CLAoST7vVSzyZaT0Yr2y8_2ZfJEIKw"
+        },
+        "title": "MCP Explained Simply — What It Is and Why It Exists",
+        "published_date": "2mo ago",
+        "views": "652K",
+        "extracted_views": 652000,
+        "channel": {
+          "name": "TechWorld with Nana",
+          "channel_id": "UCdngmbVKX1Tgre699-XLlUA",
+          "link": "https://www.youtube.com/@TechWorldwithNana",
+          "thumbnail": "https://yt3.ggpht.com/ZAuMKdMcyV3mhX857oCGWzQAQ4AqZhiDIO76MTC_DqckrujSNg5Mh2AQh6ngWYv7bzfu7TBoj24=s68-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      {
+        "video_id": "CQywdSdi5iA",
+        "link": "https://www.youtube.com/watch?v=CQywdSdi5iA&pp=ugUEEgJlbg%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=CQywdSdi5iA",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/CQywdSdi5iA/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC25dcDQpflDn2Gs4c-DDqQciuGiw",
+          "rich": "https://i.ytimg.com/an_webp/CQywdSdi5iA/mqdefault_6s.webp?du=3000&sqp=CJDXttgG&rs=AOn4CLCYptQrqbHk2k6i7DuL-vHONQ86Bg"
+        },
+        "title": "The Model Context Protocol (MCP)",
+        "published_date": "1y ago",
+        "views": "259K",
+        "extracted_views": 259000,
+        "channel": {
+          "name": "Anthropic",
+          "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+          "link": "https://www.youtube.com/@anthropic-ai",
+          "thumbnail": "https://yt3.ggpht.com/ux-GXUpB4PkI-qXVOpj9gGEiCkytT0Q78ka4srlxOm_Y3m1gEh5qy8Vu6vTjGSDztMT0NybtC7I=s68-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      {
+        "video_id": "bzaIqDrpqXM",
+        "link": "https://www.youtube.com/watch?v=bzaIqDrpqXM",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=bzaIqDrpqXM",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/bzaIqDrpqXM/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBbUX9dTSOMD0SfWTBlOoM_faF8sw"
+        },
+        "title": "AI-Native ve AI-Enabled: LLM Özellik mi, Bileşen mi? | AI-Native Mimari",
+        "published_date": "6d ago",
+        "views": "257",
+        "extracted_views": 257,
+        "channel": {
+          "name": "M. Kadir Varıcı",
+          "channel_id": "UCP1uEsahB1lOMO5gikcQeNQ",
+          "link": "https://www.youtube.com/@Unidity",
+          "thumbnail": "https://yt3.ggpht.com/wDljqOa0pDCWcIUoq4_mTAYmx4STIvtI-5Cg7M7NQhNpzx2roCdN0Ex-NS1fsVkNZoC5USQppg8=s68-c-k-c0x00ffffff-no-rj"
+        },
+        "extensions": [
+          "New"
+        ]
+      },
+      {
+        "video_id": "PjYcrCEzV6M",
+        "link": "https://www.youtube.com/watch?v=PjYcrCEzV6M&pp=ugUEEgJlbg%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=PjYcrCEzV6M",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/PjYcrCEzV6M/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLASpeMKQqrtCDghj8HeB_K05u6iIA",
+          "rich": "https://i.ytimg.com/an_webp/PjYcrCEzV6M/mqdefault_6s.webp?du=3000&sqp=CM_MttgG&rs=AOn4CLAgq7WjKjW6GiAUmdoBdgcnJKzJeQ"
+        },
+        "title": "MCP Crash Course: Everything You Need to Know",
+        "published_date": "2w ago",
+        "views": "59K",
+        "extracted_views": 59000,
+        "channel": {
+          "name": "Traversy Media",
+          "channel_id": "UC29ju8bIPH5as8OGnQzwJyA",
+          "link": "https://www.youtube.com/@TraversyMedia",
+          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mLysKc36lc_FVk2j777olWvLOjgDz6NCNGdiQBnAKRENM=s68-c-k-c0x00ffffff-no-rj",
+          "verified": true
+        }
+      },
+      {
+        "video_id": "j1_Emk-8mz0",
+        "link": "https://www.youtube.com/watch?v=j1_Emk-8mz0",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=j1_Emk-8mz0",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLB2L_AuLhcAtbu-KIlwuQn2j3OHhA",
+          "rich": "https://i.ytimg.com/an_webp/j1_Emk-8mz0/mqdefault_6s.webp?du=3000&sqp=CLjqttgG&rs=AOn4CLDreUn-4bZpkCZvOKzXY-Z0f-u_Sg"
+        },
+        "title": "30 Dakikada Claude Code Eğitimi | İLK AJANINI KUR.",
+        "published_date": "2w ago",
+        "views": "35K",
+        "extracted_views": 35000,
+        "channel": {
+          "name": "Fatih Demirel",
+          "channel_id": "UCeV4loGiv5O6N5JYSvYLfJw",
+          "link": "https://www.youtube.com/@fatihdemirelai",
+          "thumbnail": "https://yt3.ggpht.com/qhRM7lixInMUhAQXMqUWzDxPzmz4ZDYVvDRHDr-6YcNsubTmwI_2IVPafpj7zzKfBFX-3Nt3aQ=s68-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      {
+        "video_id": "N3vHJcHBS-w",
+        "link": "https://www.youtube.com/watch?v=N3vHJcHBS-w&pp=ugUHEgVlbi1VUw%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=N3vHJcHBS-w",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/N3vHJcHBS-w/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDK2tP5WPwfsne8UiMAo_FyOAxLGA"
+        },
+        "title": "Model Context Protocol (MCP) Explained in 20 Minutes",
+        "published_date": "1y ago",
+        "views": "226K",
+        "extracted_views": 226000,
+        "channel": {
+          "name": "Shaw Talebi",
+          "channel_id": "UCa9gErQ9AE5jT2DZLjXBIdA",
+          "link": "https://www.youtube.com/@ShawhinTalebi",
+          "thumbnail": "https://yt3.ggpht.com/Cphhdw-7U6BwRazQzEQn9wpZJMAEtmyQ9BpBhqhx6VxTeWtcaIUIF0PGe8fY7twIPcqPu3u6eQ=s68-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      {
+        "video_id": "u7sniJ9ufpo",
+        "link": "https://www.youtube.com/watch?v=u7sniJ9ufpo&pp=ugUHEgVlbi1VUw%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=u7sniJ9ufpo",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/u7sniJ9ufpo/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCfGvJdbKxMXHfp-kGGkQ9qS9OQBg"
+        },
+        "title": "How do services communicate in distributed architectures? - What the hell is gRPC?",
+        "published_date": "10mo ago",
+        "views": "5.1K",
+        "extracted_views": 5100,
+        "channel": {
+          "name": "fatih loves to simplify",
+          "channel_id": "UCYcZ0G9v4ZSYK2wIsQwdVJg",
+          "link": "https://www.youtube.com/@fatihlovestosimplify",
+          "thumbnail": "https://yt3.ggpht.com/YC67DQ5YSwPdSRTYhrRQ20x2NPKGE7_Zr5CE0eO0j2yUfK7ZCUDgugpOcnlZVHJLhLnJSVHUt6w=s68-c-k-c0x00ffffff-no-rj"
+        },
+        "extensions": [
+          "Auto-dubbed"
+        ]
+      },
+      {
+        "video_id": "kn6dxL53NkM",
+        "link": "https://www.youtube.com/watch?v=kn6dxL53NkM&pp=ugUHEgVlbi1HQtIHCQk3CAGHKiGM7w%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=kn6dxL53NkM",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/kn6dxL53NkM/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBJkvldgefXYv3AliQazzkj_EzxzA"
+        },
+        "title": "MCP vs API Explained: Do You Really Need MCP?",
+        "published_date": "4mo ago",
+        "views": "357K",
+        "extracted_views": 357000,
+        "channel": {
+          "name": "KodeKloud",
+          "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
+          "link": "https://www.youtube.com/@KodeKloud",
+          "thumbnail": "https://yt3.ggpht.com/_pHLjGmYVp9Qv6r57IhDnEsej2tgpxSyBzD8kUUvDetLLPLGSkDlh77JLxtchccZhBwG8iqq=s68-c-k-c0x00ffffff-no-rj",
+          "verified": true
+        }
+      },
+      {
+        "video_id": "VHZqI5uC-Pw",
+        "link": "https://www.youtube.com/watch?v=VHZqI5uC-Pw",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=VHZqI5uC-Pw",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/VHZqI5uC-Pw/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCsV7B__cn8UM8StOCvf6WgNbqMXQ",
+          "rich": "https://i.ytimg.com/an_webp/VHZqI5uC-Pw/mqdefault_6s.webp?du=3000&sqp=COT4ttgG&rs=AOn4CLDOUtYYvMEnnB3-2fhMEgygPFK-iw"
+        },
+        "title": "Use Artificial Intelligence CORRECTLY! (I Explain the Entire Logic in 13 Minutes)",
+        "published_date": "6mo ago",
+        "views": "204K",
+        "extracted_views": 204000,
+        "channel": {
+          "name": "Görkem Sakınmaz",
+          "channel_id": "UCkqAMdsO6e7C6C4j1Btuk2Q",
+          "link": "https://www.youtube.com/@Gorkem.Sakinmaz",
+          "thumbnail": "https://yt3.ggpht.com/AclV_fe76QCBGZjYHiHewa5-63nrrYcnSyVgzMYdo9ValU8mBrBl3AqB1VOg-PM3Jx7sj-MoWA=s68-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      {
+        "video_id": "_asauXpV-bk",
+        "link": "https://www.youtube.com/watch?v=_asauXpV-bk",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=_asauXpV-bk",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/_asauXpV-bk/hqdefault.jpg?sqp=-oaymwFBCNACELwBSFryq4qpAzMIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB8AEB-AH-CYAC0AWKAgwIABABGHIgXigzMA8=&rs=AOn4CLAIZ4hUKKDZY_2-oDV8U85277pexw",
+          "rich": "https://i.ytimg.com/an_webp/_asauXpV-bk/mqdefault_6s.webp?du=3000&sqp=CNrfttgG&rs=AOn4CLAHq6EB9N9XoDeuBi8kq_pPVNgJHw"
+        },
+        "title": "Architecture and Explanation for Vault Program and Escrow Program",
+        "published_date": "2w ago",
+        "views": "45",
+        "extracted_views": 45,
+        "channel": {
+          "name": "Utkarsh Saxena",
+          "channel_id": "UCYnuZhGiVg6lQaADFbggp5A",
+          "link": "https://www.youtube.com/@utkarsh_codes",
+          "thumbnail": "https://yt3.ggpht.com/ZvPWAK3AiGbAvLc7AWRbSIA2Fmu_Ki3VoFCwTKPtCYFiDfmdD9xm8KPbwoGHApXUK_4L7dPo9Q=s68-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      {
+        "video_id": "f6F58pP_AnA",
+        "link": "https://www.youtube.com/watch?v=f6F58pP_AnA",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=f6F58pP_AnA",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/f6F58pP_AnA/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLA1xy3Gn6sYo5AxDjWmeJei5VfEwQ",
+          "rich": "https://i.ytimg.com/an_webp/f6F58pP_AnA/mqdefault_6s.webp?du=3000&sqp=CKDuttgG&rs=AOn4CLC4lEexafJS3z96LSoHB5Wje-K0mQ"
+        },
+        "title": "AI Agent Nedir ve Nasıl Kurulur ? (Bugün Başlasaydım #5)",
+        "published_date": "1mo ago",
+        "views": "39K",
+        "extracted_views": 39000,
+        "channel": {
+          "name": "İsa Nurdoğdu",
+          "channel_id": "UCm-y1LbSTb46c22u1fdpKSQ",
+          "link": "https://www.youtube.com/@isanurdogdu",
+          "thumbnail": "https://yt3.ggpht.com/0-wOY_8M-QlvSiR8Xy3neWQjlyXeTbhSkX9kKQms_BeLg14-yGkwieYwEH581YgzegW5Skf6vAo=s68-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      {
+        "video_id": "GuTcle5edjk",
+        "link": "https://www.youtube.com/watch?v=GuTcle5edjk&pp=ugUEEgJlbg%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=GuTcle5edjk",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/GuTcle5edjk/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBSyo1Ze4NgiU6_9dZL6QituT6pRQ",
+          "rich": "https://i.ytimg.com/an_webp/GuTcle5edjk/mqdefault_6s.webp?du=3000&sqp=CK7attgG&rs=AOn4CLAJx48gmZQv65LlXImus8hVmgHrRg"
+        },
+        "title": "you need to learn MCP RIGHT NOW!! (Model Context Protocol)",
+        "published_date": "1y ago",
+        "views": "1.8M",
+        "extracted_views": 1800000,
+        "channel": {
+          "name": "NetworkChuck",
+          "channel_id": "UC9x0AN7BWHpCDHSm9NiJFJQ",
+          "link": "https://www.youtube.com/@NetworkChuck",
+          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_k01-_GpvVZW8w4ULtaQaa55ls8aMf2a5dXhIe56pjMvG0=s68-c-k-c0x00ffffff-no-rj",
+          "verified": true
+        }
+      },
+      {
+        "video_id": "E2DEHOEbzks",
+        "link": "https://www.youtube.com/watch?v=E2DEHOEbzks&pp=ugUHEgVlbi1HQg%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=E2DEHOEbzks",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/E2DEHOEbzks/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAIs8pjP2170VzRH4PshBqAbqzs4w",
+          "rich": "https://i.ytimg.com/an_webp/E2DEHOEbzks/mqdefault_6s.webp?du=3000&sqp=CKjxttgG&rs=AOn4CLAwTtozLTAO9KJoav5mbXsXLIYb6A"
+        },
+        "title": "Model Context Protocol (MCP) Explained for Beginners: AI Flight Booking Demo!",
+        "published_date": "1y ago",
+        "views": "1.3M",
+        "extracted_views": 1300000,
+        "channel": {
+          "name": "KodeKloud",
+          "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
+          "link": "https://www.youtube.com/@KodeKloud",
+          "thumbnail": "https://yt3.ggpht.com/_pHLjGmYVp9Qv6r57IhDnEsej2tgpxSyBzD8kUUvDetLLPLGSkDlh77JLxtchccZhBwG8iqq=s68-c-k-c0x00ffffff-no-rj",
+          "verified": true
+        }
+      },
+      {
+        "video_id": "7j_NE6Pjv-E",
+        "link": "https://www.youtube.com/watch?v=7j_NE6Pjv-E&pp=ugUEEgJlbg%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=7j_NE6Pjv-E",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/7j_NE6Pjv-E/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDadIloN7O5RvLlOXCJwjdCJxSIsg",
+          "rich": "https://i.ytimg.com/an_webp/7j_NE6Pjv-E/mqdefault_6s.webp?du=3000&sqp=CI_ettgG&rs=AOn4CLBLotwu6NE7kFOAHcAprquEEKp4Zw"
+        },
+        "title": "Model Context Protocol (MCP), clearly explained (why it matters)",
+        "published_date": "1y ago",
+        "views": "1.3M",
+        "extracted_views": 1300000,
+        "channel": {
+          "name": "Greg Isenberg",
+          "channel_id": "UCPjNBjflYl0-HQtUvOx0Ibw",
+          "link": "https://www.youtube.com/@GregIsenberg",
+          "thumbnail": "https://yt3.ggpht.com/5wiiTxMamM0NnCmGOt0iJ6eoVRmFLNIGF-BEiTZ_AVqaS02YIxAsB-2XY6xwLCUWQfoENG1MHKo=s68-c-k-c0x00ffffff-no-rj",
+          "verified": true
+        }
+      },
+      {
+        "video_id": "MKD-sCZWpZQ",
+        "link": "https://www.youtube.com/watch?v=MKD-sCZWpZQ&pp=ugUHEgVlbi1VUw%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=MKD-sCZWpZQ",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/MKD-sCZWpZQ/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDyGJkwP8RlQh2DHp6Cxs355pDhFg",
+          "rich": "https://i.ytimg.com/an_webp/MKD-sCZWpZQ/mqdefault_6s.webp?du=3000&sqp=CLDxttgG&rs=AOn4CLAG7WyTDK-EF9svb8lfnRTfr-NeTg"
+        },
+        "title": "Beginner's Guide to Building a MCP Server with C# and .NET",
+        "published_date": "1y ago",
+        "views": "81K",
+        "extracted_views": 81000,
+        "channel": {
+          "name": "James Montemagno",
+          "channel_id": "UCENTmbKaTphpWV2R2evVz2A",
+          "link": "https://www.youtube.com/@JamesMontemagno",
+          "thumbnail": "https://yt3.ggpht.com/zhjjuxzZqxIrj2ndJ2G0XzRm4q6-teJNFeaPA-0BhV3hYo_lOqpWdPxk8MSpP4xQXF5FgTgj=s68-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      {
+        "video_id": "7j1t3UZA1TY",
+        "link": "https://www.youtube.com/watch?v=7j1t3UZA1TY",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=7j1t3UZA1TY",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/7j1t3UZA1TY/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAU0QarMwcOLcEk6PchzA2wS_jt_w",
+          "rich": "https://i.ytimg.com/an_webp/7j1t3UZA1TY/mqdefault_6s.webp?du=3000&sqp=CIS-ttgG&rs=AOn4CLAomKCgFiCxoFQh_-7wCbKWxJXInw"
+        },
+        "title": "MCP vs API: Simplifying AI Agent Integration with External Data",
+        "published_date": "1y ago",
+        "views": "1.3M",
+        "extracted_views": 1300000,
+        "channel": {
+          "name": "IBM Technology",
+          "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+          "link": "https://www.youtube.com/@IBMTechnology",
+          "thumbnail": "https://yt3.ggpht.com/7qCmNHAsFvD6RSINuJ1WoGZYoKmm7TDnhORKFqLb8QoeOFh2qFXal8brkzoxNrwqmJTuvOLs=s68-c-k-c0x00ffffff-no-rj",
+          "verified": true
+        }
+      },
+      {
+        "video_id": "froGt70yUmc",
+        "link": "https://www.youtube.com/watch?v=froGt70yUmc",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=froGt70yUmc",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/froGt70yUmc/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBIZ9yctaLa90wg6bn7uuoZWnpD5Q"
+        },
+        "title": "ne ulan bu? - docker vs virtual machines",
+        "published_date": "1y ago",
+        "views": "14K",
+        "extracted_views": 14000,
+        "channel": {
+          "name": "fatih loves to simplify",
+          "channel_id": "UCYcZ0G9v4ZSYK2wIsQwdVJg",
+          "link": "https://www.youtube.com/@fatihlovestosimplify",
+          "thumbnail": "https://yt3.ggpht.com/YC67DQ5YSwPdSRTYhrRQ20x2NPKGE7_Zr5CE0eO0j2yUfK7ZCUDgugpOcnlZVHJLhLnJSVHUt6w=s68-c-k-c0x00ffffff-no-rj"
+        }
+      },
+      {
+        "video_id": "yEvG_wCG26g",
+        "link": "https://www.youtube.com/watch?v=yEvG_wCG26g&pp=ugUHEgVlbi1VUw%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=yEvG_wCG26g",
+        "thumbnail": {
+          "static": "https://i.ytimg.com/vi/yEvG_wCG26g/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLA1XBB5ICvkVtWxjjutBU1s3Mvpww",
+          "rich": "https://i.ytimg.com/an_webp/yEvG_wCG26g/mqdefault_6s.webp?du=3000&sqp=CMD_ttgG&rs=AOn4CLDEvIeozx8-w4zLs7Zu83PLED58zQ"
+        },
+        "title": "What is MCP and How to Install It? (If I Were Starting Today #4)",
+        "published_date": "1mo ago",
+        "views": "23K",
+        "extracted_views": 23000,
+        "channel": {
+          "name": "İsa Nurdoğdu",
+          "channel_id": "UCm-y1LbSTb46c22u1fdpKSQ",
+          "link": "https://www.youtube.com/@isanurdogdu",
+          "thumbnail": "https://yt3.ggpht.com/0-wOY_8M-QlvSiR8Xy3neWQjlyXeTbhSkX9kKQms_BeLg14-yGkwieYwEH581YgzegW5Skf6vAo=s68-c-k-c0x00ffffff-no-rj"
+        },
+        "extensions": [
+          "Auto-dubbed"
+        ]
+      }
+    ],
+    "related_videos_next_page_token": "CBQSKRILdTFQWVNLcWZIRXfAAQDIAQDgAQGiAg0o____________AUAA-AIAGAAqnAZNZ3NJcUxlYmhQRGY4YVhJQWRyT2ktc013UVFLdmdRS0FfSS1BQW9Pd2o0TENOU3JqOXU3bi1qcjJRRUtBX0ktQUFvT3dqNExDUHJLck9PaTlKTDBrQUVLQV9JLUFBb093ajRMQ1BtZ3JhanF3OWJjb1FFS0FfSS1BQW9Od2o0S0NLRE1pN3ZTanF5R0NRb0Q4ajRBQ2czQ1Bnb0k4OUttMTRPVm9wdHZDZ1B5UGdBS0RjSS1DZ2lqcjgySndwV0htejRLQV9JLUFBb093ajRMQ0wyMjh2MmtrX0d2andFS0FfSS1BQW9Od2o0S0NPeVhoWTdjNVBHOU53b0Q4ajRBQ2c3Q1Bnc0ltdjI1LTRueHlkMjdBUW9EOGo0QUNnN0NQZ3NJdy16Yzg4dTRwNy1TQVFvRDhqNEFDZzNDUGdvSV9QR0wzTG5FbXJ0VUNnUHlQZ0FLRHNJLUN3aTU4OWZTbDlmRzFmMEJDZ1B5UGdBS0RjSS1DZ2p3aFB5ZnFiN2UwSDhLQV9JLUFBb053ajRLQ0xucy1mTGVrcmZ5R2dvRDhqNEFDZzNDUGdvSXk1enZpTTZEc2JBVENnUHlQZ0FLRHNJLUN3amhfNDZmdXFMem4tNEJDZ1B5UGdBS0RjSS1DZ2lVeTlxeWd0YV8wREFLQV9JLUFBb093ajRMQ0xhcWc3TFV1OXVlN2dFS0FfSS1BQW9Od2o0S0NPZWt5ZW43MW9IZGZnb0Q4ajRBQ2c3Q1Bnc0lxTGViaFBEZjhhWElBUklVQUFJRUJnZ0tEQTRRRWhRV0dCb2NIaUFpSkNZYUJBZ0FFQUVhQkFnQ0VBTWFCQWdFRUFVYUJBZ0dFQWNhQkFnSUVBa2FCQWdLRUFzYUJBZ01FQTBhQkFnT0VBOGFCQWdRRUJFYUJBZ1NFQk1hQkFnVUVCVWFCQWdXRUJjYUJBZ1lFQmthQkFnYUVCc2FCQWdjRUIwYUJBZ2VFQjhhQkFnZ0VDRWFCQWdpRUNNYUJBZ2tFQ1VhQkFnbUVDY3FGQUFDQkFZSUNnd09FQklVRmhnYUhCNGdJaVFtag93YXRjaC1uZXh0LWZlZWQ%3D",
+    "end_screen_videos": [
+      {
+        "video_id": "2deg-7tj1dQ",
+        "link": "https://www.youtube.com/watch?v=2deg-7tj1dQ&pp=ugUHEgVlbi1VUw%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=2deg-7tj1dQ",
+        "thumbnail": "https://i.ytimg.com/vi/2deg-7tj1dQ/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAL6O77MpE5AG806x0tFDy5i2Uwug",
+        "title": "ne ulan bu? - retrieval-augmented generation (rag)",
+        "published_date": "1 year ago",
+        "views": "16K views",
+        "extracted_views": 16000,
+        "length": "22:04",
+        "channel": {
+          "name": "fatih loves to simplify",
+          "channel_id": "UCYcZ0G9v4ZSYK2wIsQwdVJg",
+          "link": "https://www.youtube.com/@fatihlovestosimplify"
+        }
+      },
+      {
+        "video_id": "kOhLoixrJXo",
+        "link": "https://www.youtube.com/watch?v=kOhLoixrJXo&pp=ugUHEgVlbi1VUw%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=kOhLoixrJXo",
+        "thumbnail": "https://i.ytimg.com/vi/kOhLoixrJXo/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAOK8nU4HTqfHFX1hAvUXc4SZ6xNw",
+        "title": "MCP In 26 Minutes (Model Context Protocol)",
+        "published_date": "1 year ago",
+        "views": "275K views",
+        "extracted_views": 275000,
+        "length": "26:23",
+        "channel": {
+          "name": "Tina Huang",
+          "channel_id": "UC2UXDak6o7rBm23k3Vv5dww",
+          "link": "https://www.youtube.com/@TinaHuang1"
+        }
+      },
+      {
+        "video_id": "oblaHqULUHk",
+        "link": "https://www.youtube.com/watch?v=oblaHqULUHk",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=oblaHqULUHk",
+        "thumbnail": "https://i.ytimg.com/vi/oblaHqULUHk/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC8x5kN0zsQGQlP_ppbfnGdAcC2TQ",
+        "title": "MCP Explained Simply — What It Is and Why It Exists",
+        "published_date": "2 months ago",
+        "views": "652K views",
+        "extracted_views": 652000,
+        "length": "30:06",
+        "channel": {
+          "name": "TechWorld with Nana",
+          "channel_id": "UCdngmbVKX1Tgre699-XLlUA",
+          "link": "https://www.youtube.com/@TechWorldwithNana"
+        }
+      },
+      {
+        "video_id": "CQywdSdi5iA",
+        "link": "https://www.youtube.com/watch?v=CQywdSdi5iA&pp=ugUEEgJlbg%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=CQywdSdi5iA",
+        "thumbnail": "https://i.ytimg.com/vi/CQywdSdi5iA/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC25dcDQpflDn2Gs4c-DDqQciuGiw",
+        "title": "The Model Context Protocol (MCP)",
+        "published_date": "1 year ago",
+        "views": "259K views",
+        "extracted_views": 259000,
+        "length": "19:35",
+        "channel": {
+          "name": "Anthropic",
+          "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+          "link": "https://www.youtube.com/@anthropic-ai"
+        }
+      },
+      {
+        "video_id": "bzaIqDrpqXM",
+        "link": "https://www.youtube.com/watch?v=bzaIqDrpqXM",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=bzaIqDrpqXM",
+        "thumbnail": "https://i.ytimg.com/vi/bzaIqDrpqXM/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBbUX9dTSOMD0SfWTBlOoM_faF8sw",
+        "title": "AI-Native ve AI-Enabled: LLM Özellik mi, Bileşen mi? | AI-Native Mimari",
+        "published_date": "6 days ago",
+        "views": "257 views",
+        "extracted_views": 257,
+        "length": "39:38",
+        "channel": {
+          "name": "M. Kadir Varıcı",
+          "channel_id": "UCP1uEsahB1lOMO5gikcQeNQ",
+          "link": "https://www.youtube.com/@Unidity"
+        }
+      },
+      {
+        "video_id": "PjYcrCEzV6M",
+        "link": "https://www.youtube.com/watch?v=PjYcrCEzV6M&pp=ugUEEgJlbg%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=PjYcrCEzV6M",
+        "thumbnail": "https://i.ytimg.com/vi/PjYcrCEzV6M/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLASpeMKQqrtCDghj8HeB_K05u6iIA",
+        "title": "MCP Crash Course: Everything You Need to Know",
+        "published_date": "2 weeks ago",
+        "views": "59K views",
+        "extracted_views": 59000,
+        "length": "34:32",
+        "channel": {
+          "name": "Traversy Media",
+          "channel_id": "UC29ju8bIPH5as8OGnQzwJyA",
+          "link": "https://www.youtube.com/@TraversyMedia"
+        }
+      },
+      {
+        "video_id": "j1_Emk-8mz0",
+        "link": "https://www.youtube.com/watch?v=j1_Emk-8mz0",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=j1_Emk-8mz0",
+        "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLB2L_AuLhcAtbu-KIlwuQn2j3OHhA",
+        "title": "30 Dakikada Claude Code Eğitimi | İLK AJANINI KUR.",
+        "published_date": "2 weeks ago",
+        "views": "35K views",
+        "extracted_views": 35000,
+        "length": "31:36",
+        "channel": {
+          "name": "Fatih Demirel",
+          "channel_id": "UCeV4loGiv5O6N5JYSvYLfJw",
+          "link": "https://www.youtube.com/@fatihdemirelai"
+        }
+      },
+      {
+        "video_id": "N3vHJcHBS-w",
+        "link": "https://www.youtube.com/watch?v=N3vHJcHBS-w&pp=ugUHEgVlbi1VUw%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=N3vHJcHBS-w",
+        "thumbnail": "https://i.ytimg.com/vi/N3vHJcHBS-w/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDK2tP5WPwfsne8UiMAo_FyOAxLGA",
+        "title": "Model Context Protocol (MCP) Explained in 20 Minutes",
+        "published_date": "1 year ago",
+        "views": "226K views",
+        "extracted_views": 226000,
+        "length": "19:49",
+        "channel": {
+          "name": "Shaw Talebi",
+          "channel_id": "UCa9gErQ9AE5jT2DZLjXBIdA",
+          "link": "https://www.youtube.com/@ShawhinTalebi"
+        }
+      },
+      {
+        "video_id": "u7sniJ9ufpo",
+        "link": "https://www.youtube.com/watch?v=u7sniJ9ufpo&pp=ugUHEgVlbi1VUw%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=u7sniJ9ufpo",
+        "thumbnail": "https://i.ytimg.com/vi/u7sniJ9ufpo/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCfGvJdbKxMXHfp-kGGkQ9qS9OQBg",
+        "title": "How do services communicate in distributed architectures? - What the hell is gRPC?",
+        "published_date": "10 months ago",
+        "views": "5.1K views",
+        "extracted_views": 5100,
+        "length": "22:36",
+        "channel": {
+          "name": "fatih loves to simplify",
+          "channel_id": "UCYcZ0G9v4ZSYK2wIsQwdVJg",
+          "link": "https://www.youtube.com/@fatihlovestosimplify"
+        }
+      },
+      {
+        "video_id": "kn6dxL53NkM",
+        "link": "https://www.youtube.com/watch?v=kn6dxL53NkM&pp=ugUHEgVlbi1HQg%3D%3D",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=kn6dxL53NkM",
+        "thumbnail": "https://i.ytimg.com/vi/kn6dxL53NkM/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBJkvldgefXYv3AliQazzkj_EzxzA",
+        "title": "MCP vs API Explained: Do You Really Need MCP?",
+        "published_date": "4 months ago",
+        "views": "357K views",
+        "extracted_views": 357000,
+        "length": "17:18",
+        "channel": {
+          "name": "KodeKloud",
+          "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
+          "link": "https://www.youtube.com/@KodeKloud"
+        }
+      },
+      {
+        "video_id": "VHZqI5uC-Pw",
+        "link": "https://www.youtube.com/watch?v=VHZqI5uC-Pw",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=VHZqI5uC-Pw",
+        "thumbnail": "https://i.ytimg.com/vi/VHZqI5uC-Pw/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCsV7B__cn8UM8StOCvf6WgNbqMXQ",
+        "title": "Use Artificial Intelligence CORRECTLY! (I Explain the Entire Logic in 13 Minutes)",
+        "published_date": "6 months ago",
+        "views": "204K views",
+        "extracted_views": 204000,
+        "length": "13:01",
+        "channel": {
+          "name": "Görkem Sakınmaz",
+          "channel_id": "UCkqAMdsO6e7C6C4j1Btuk2Q",
+          "link": "https://www.youtube.com/@Gorkem.Sakinmaz"
+        }
+      },
+      {
+        "video_id": "_asauXpV-bk",
+        "link": "https://www.youtube.com/watch?v=_asauXpV-bk",
+        "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=_asauXpV-bk",
+        "thumbnail": "https://i.ytimg.com/vi/_asauXpV-bk/hqdefault.jpg?sqp=-oaymwFBCNACELwBSFryq4qpAzMIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB8AEB-AH-CYAC0AWKAgwIABABGHIgXigzMA8=&rs=AOn4CLAIZ4hUKKDZY_2-oDV8U85277pexw",
+        "title": "Architecture and Explanation for Vault Program and Escrow Program",
+        "published_date": "2 weeks ago",
+        "views": "45 views",
+        "extracted_views": 45,
+        "length": "17:57",
+        "channel": {
+          "name": "Utkarsh Saxena",
+          "channel_id": "UCYnuZhGiVg6lQaADFbggp5A",
+          "link": "https://www.youtube.com/@utkarsh_codes"
+        }
+      }
+    ],
+    "comment_count": "126",
+    "extracted_comment_count": 126,
+    "comments_next_page_token": "Eg0SC3UxUFlTS3FmSEV3GAYyJSIRIgt1MVBZU0txZkhFdzAAeAJCEGNvbW1lbnRzLXNlY3Rpb24%3D",
+    "comments_sorting_token": [
+      {
+        "title": "Top",
+        "token": "Eg0SC3UxUFlTS3FmSEV3GAYyOCIRIgt1MVBZU0txZkhFdzAAeAIwAUIhZW5nYWdlbWVudC1wYW5lbC1jb21tZW50cy1zZWN0aW9u"
+      },
+      {
+        "title": "Newest",
+        "token": "Eg0SC3UxUFlTS3FmSEV3GAYyOCIRIgt1MVBZU0txZkhFdzABeAIwAUIhZW5nYWdlbWVudC1wYW5lbC1jb21tZW50cy1zZWN0aW9u"
+      }
+    ],
+    "transcript": {
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video_transcript&language_code=en&v=u1PYSKqfHEw"
+    }
+  }
+]

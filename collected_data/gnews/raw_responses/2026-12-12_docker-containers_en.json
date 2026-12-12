@@ -1,0 +1,79 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "articlesRemovedFromResponse": {
+    "historicalArticles": {
+      "message": "6 articles were left out because the Free plan covers the last 30 days only. Paid plans include historical data since 2020: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 125,
+  "articles": [
+    {
+      "id": "e7d627cbb1c1a537c17d260f9cf711b0",
+      "title": "I finally understood Docker networking once I realized my containers only need three network types",
+      "description": "The other four drivers can wait.",
+      "content": "Last month I was migrating from Trilium to Wiki.js as my homelab’s central hub, and while deploying, it threw a \"failed to create network wikijs_wikinet: ... all predefined address pools have been fully subnetted\" error. After going through my notes,... [6046 chars]",
+      "url": "https://www.xda-developers.com/understood-docker-networking-realized-containers-need-three-network-types/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/docker-networking-docs-on-monitor.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-04T18:00:22Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "dbdd7db9e99aa6f5d2cadd8e7f18ceb9",
+      "title": "4 Docker containers I've never once had to fix, and they're the ones I'd tell any beginner to start with",
+      "description": "A compact toolkit, private password vault, minimalist PDF suite, and gentle GUI manager running smoothly on tiny SBCs.",
+      "content": "I started self-hosting by trying out individual apps, and the first one was easy. All it took was a few commands to set the whole thing up and access its web page via a browser. But as I matured in the DIY realm, Docker replaced individual packages. ... [5715 chars]",
+      "url": "https://www.xda-developers.com/docker-containers-i-never-once-had-to-fix/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/omnitools-docker.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-11-26T12:31:22Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "715883ef9db532a8c7884688f0735ace",
+      "title": "I installed 5 free Docker containers to manage my entire household, and I'm never going back",
+      "description": "Less household chaos, more digital control",
+      "content": "When I first started self-hosting, most of my Docker containers were dedicated to improving my productivity, managing files, and experimenting with open-source software. However, it didn’t take long for me to realize that my home server could solve s... [5880 chars]",
+      "url": "https://www.xda-developers.com/self-hosted-apps-that-made-managing-my-household-surprisingly-easy/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/self-hosting-apps-to-manage-household.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-11-25T22:31:22Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "ee83a7e5f89c67b84994f33feb2b3443",
+      "title": "Docker troubleshooting got easier once I handed the logs to Claude Code",
+      "description": "My Docker containers have a new troubleshooting partner, and it's surprisingly good at spotting trouble.",
+      "content": "I enjoy experimenting with self-hosted applications, but I don't want to spend all my free time maintaining them. I have other work and projects to focus on, so I'd rather spend my time exploring new tools than figuring out why an existing container ... [4649 chars]",
+      "url": "https://www.xda-developers.com/docker-troubleshooting-got-easier-once-i-handed-the-logs-to-claude-code/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/img_6563.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-11-23T00:00:20Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    }
+  ]
+}

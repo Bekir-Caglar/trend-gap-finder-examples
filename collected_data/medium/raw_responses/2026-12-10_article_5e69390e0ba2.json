@@ -1,0 +1,34 @@
+{
+  "id": "5e69390e0ba2",
+  "title": "I Built a Read-Only Detector for CVE-2026–142748 (NemesIIS) Here’s How and Why",
+  "subtitle": "When NemesIIS dropped, my first instinct wasn’t to write an exploit. It was to answer a much more boring, much more useful question for the…",
+  "author": "6cd6c31bc021",
+  "publication_id": "*Self-Published*",
+  "published_at": "2026-12-10 14:16:40",
+  "last_modified_at": "2026-12-10 14:16:40",
+  "boosted_at": "",
+  "tags": [
+    "cybersecurity",
+    "vulnerability",
+    "dotnet",
+    "infosec",
+    "python"
+  ],
+  "topics": [
+    "cybersecurity",
+    "programming"
+  ],
+  "claps": 3,
+  "voters": 2,
+  "word_count": 1180,
+  "responses_count": 1,
+  "reading_time": 4.652830188679245,
+  "url": "https://medium.com/@hashir14k/i-built-a-read-only-detector-for-cve-2026-142748-nemesiis-heres-how-and-why-5e69390e0ba2",
+  "unique_slug": "i-built-a-read-only-detector-for-cve-2026-142748-nemesiis-heres-how-and-why-5e69390e0ba2",
+  "image_url": "https://miro.medium.com/1*QuSM_1Ccc5mZHYawHom5Yw.png",
+  "lang": "en",
+  "is_series": false,
+  "is_locked": false,
+  "is_shortform": false,
+  "top_highlight": ""
+}

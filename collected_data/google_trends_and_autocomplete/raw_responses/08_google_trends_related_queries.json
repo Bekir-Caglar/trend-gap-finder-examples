@@ -1,0 +1,217 @@
+{
+  "search_metadata": {
+    "id": "6b0dc0e576f9c3fa9b0e6d57",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/paKaud0gXE8KGexu9cyVxItwnGswzdlL2ycuahCgQ9s/6b0dc0e576f9c3fa9b0e6d57.json",
+    "markdown_endpoint": "https://serpapi.com/searches/paKaud0gXE8KGexu9cyVxItwnGswzdlL2ycuahCgQ9s/6b0dc0e576f9c3fa9b0e6d57.md",
+    "created_at": "2026-11-30 18:31:01 UTC",
+    "processed_at": "2026-11-30 18:31:01 UTC",
+    "google_trends_url": "https://trends.google.com/trends/embed/explore/RELATED_QUERIES?hl=en&tz=420&req=%7B%22comparisonItem%22%3A%5B%7B%22keyword%22%3A%22Model+Context+Protocol%22%2C%22geo%22%3A%22%22%2C%22time%22%3A%22today+3-m%22%7D%5D%2C%22category%22%3A0%2C%22property%22%3A%22%22%7D",
+    "raw_html_file": "https://serpapi.com/searches/paKaud0gXE8KGexu9cyVxItwnGswzdlL2ycuahCgQ9s/6b0dc0e576f9c3fa9b0e6d57.html",
+    "prettify_html_file": "https://serpapi.com/searches/paKaud0gXE8KGexu9cyVxItwnGswzdlL2ycuahCgQ9s/6b0dc0e576f9c3fa9b0e6d57.prettify",
+    "total_time_taken": 2.92
+  },
+  "search_parameters": {
+    "engine": "google_trends",
+    "q": "Model Context Protocol",
+    "hl": "en",
+    "date": "today 3-m",
+    "tz": "420",
+    "data_type": "RELATED_QUERIES"
+  },
+  "related_queries": {
+    "rising": [
+      {
+        "query": "esphome device builder model context protocol",
+        "value": "Breakout",
+        "extracted_value": 36050,
+        "link": "https://trends.google.com/trends/explore?q=esphome+device+builder+model+context+protocol&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=esphome+device+builder+model+context+protocol&tz=420"
+      },
+      {
+        "query": "how to bake a cake",
+        "value": "Breakout",
+        "extracted_value": 35150,
+        "link": "https://trends.google.com/trends/explore?q=how+to+bake+a+cake&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=how+to+bake+a+cake&tz=420"
+      },
+      {
+        "query": "best laptop for work",
+        "value": "Breakout",
+        "extracted_value": 31200,
+        "link": "https://trends.google.com/trends/explore?q=best+laptop+for+work&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=best+laptop+for+work&tz=420"
+      },
+      {
+        "query": "how to make sushi",
+        "value": "Breakout",
+        "extracted_value": 29900,
+        "link": "https://trends.google.com/trends/explore?q=how+to+make+sushi&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=how+to+make+sushi&tz=420"
+      },
+      {
+        "query": "best time to visit maldives",
+        "value": "Breakout",
+        "extracted_value": 16400,
+        "link": "https://trends.google.com/trends/explore?q=best+time+to+visit+maldives&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=best+time+to+visit+maldives&tz=420"
+      },
+      {
+        "query": "hc andersen født",
+        "value": "Breakout",
+        "extracted_value": 10750,
+        "link": "https://trends.google.com/trends/explore?q=hc+andersen+f%C3%B8dt&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=hc+andersen+f%C3%B8dt&tz=420"
+      },
+      {
+        "query": "хабр",
+        "value": "Breakout",
+        "extracted_value": 6550,
+        "link": "https://trends.google.com/trends/explore?q=%D1%85%D0%B0%D0%B1%D1%80&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=%D1%85%D0%B0%D0%B1%D1%80&tz=420"
+      },
+      {
+        "query": "cheapest flights to tokyo",
+        "value": "+2,300%",
+        "extracted_value": 2300,
+        "link": "https://trends.google.com/trends/explore?q=cheapest+flights+to+tokyo&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=cheapest+flights+to+tokyo&tz=420"
+      },
+      {
+        "query": "what is model context protocol",
+        "value": "+50%",
+        "extracted_value": 50,
+        "link": "https://trends.google.com/trends/explore?q=what+is+model+context+protocol&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=what+is+model+context+protocol&tz=420"
+      }
+    ],
+    "top": [
+      {
+        "query": "mcp",
+        "value": "100",
+        "extracted_value": 100,
+        "link": "https://trends.google.com/trends/explore?q=mcp&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=mcp&tz=420"
+      },
+      {
+        "query": "model context protocol mcp",
+        "value": "96",
+        "extracted_value": 96,
+        "link": "https://trends.google.com/trends/explore?q=model+context+protocol+mcp&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=model+context+protocol+mcp&tz=420"
+      },
+      {
+        "query": "model context protocol server",
+        "value": "36",
+        "extracted_value": 36,
+        "link": "https://trends.google.com/trends/explore?q=model+context+protocol+server&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=model+context+protocol+server&tz=420"
+      },
+      {
+        "query": "what is model context protocol",
+        "value": "27",
+        "extracted_value": 27,
+        "link": "https://trends.google.com/trends/explore?q=what+is+model+context+protocol&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=what+is+model+context+protocol&tz=420"
+      },
+      {
+        "query": "mcp server",
+        "value": "27",
+        "extracted_value": 27,
+        "link": "https://trends.google.com/trends/explore?q=mcp+server&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=mcp+server&tz=420"
+      },
+      {
+        "query": "model context protocol anthropic",
+        "value": "20",
+        "extracted_value": 20,
+        "link": "https://trends.google.com/trends/explore?q=model+context+protocol+anthropic&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=model+context+protocol+anthropic&tz=420"
+      },
+      {
+        "query": "model context protocol github",
+        "value": "15",
+        "extracted_value": 15,
+        "link": "https://trends.google.com/trends/explore?q=model+context+protocol+github&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=model+context+protocol+github&tz=420"
+      },
+      {
+        "query": "model context protocol servers",
+        "value": "14",
+        "extracted_value": 14,
+        "link": "https://trends.google.com/trends/explore?q=model+context+protocol+servers&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=model+context+protocol+servers&tz=420"
+      },
+      {
+        "query": "claude model context protocol",
+        "value": "11",
+        "extracted_value": 11,
+        "link": "https://trends.google.com/trends/explore?q=claude+model+context+protocol&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=claude+model+context+protocol&tz=420"
+      },
+      {
+        "query": "github mcp",
+        "value": "9",
+        "extracted_value": 9,
+        "link": "https://trends.google.com/trends/explore?q=github+mcp&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=github+mcp&tz=420"
+      },
+      {
+        "query": "esphome device builder model context protocol",
+        "value": "1",
+        "extracted_value": 1,
+        "link": "https://trends.google.com/trends/explore?q=esphome+device+builder+model+context+protocol&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=esphome+device+builder+model+context+protocol&tz=420"
+      },
+      {
+        "query": "how to bake a cake",
+        "value": "1",
+        "extracted_value": 1,
+        "link": "https://trends.google.com/trends/explore?q=how+to+bake+a+cake&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=how+to+bake+a+cake&tz=420"
+      },
+      {
+        "query": "best laptop for work",
+        "value": "1",
+        "extracted_value": 1,
+        "link": "https://trends.google.com/trends/explore?q=best+laptop+for+work&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=best+laptop+for+work&tz=420"
+      },
+      {
+        "query": "how to make sushi",
+        "value": "1",
+        "extracted_value": 1,
+        "link": "https://trends.google.com/trends/explore?q=how+to+make+sushi&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=how+to+make+sushi&tz=420"
+      },
+      {
+        "query": "cheapest flights to tokyo",
+        "value": "1",
+        "extracted_value": 1,
+        "link": "https://trends.google.com/trends/explore?q=cheapest+flights+to+tokyo&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=cheapest+flights+to+tokyo&tz=420"
+      },
+      {
+        "query": "best time to visit maldives",
+        "value": "<1",
+        "extracted_value": 0,
+        "link": "https://trends.google.com/trends/explore?q=best+time+to+visit+maldives&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=best+time+to+visit+maldives&tz=420"
+      },
+      {
+        "query": "hc andersen født",
+        "value": "<1",
+        "extracted_value": 0,
+        "link": "https://trends.google.com/trends/explore?q=hc+andersen+f%C3%B8dt&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=hc+andersen+f%C3%B8dt&tz=420"
+      },
+      {
+        "query": "хабр",
+        "value": "<1",
+        "extracted_value": 0,
+        "link": "https://trends.google.com/trends/explore?q=%D1%85%D0%B0%D0%B1%D1%80&date=today+3-m",
+        "serpapi_link": "https://serpapi.com/search.json?data_type=RELATED_QUERIES&date=today+3-m&engine=google_trends&hl=en&q=%D1%85%D0%B0%D0%B1%D1%80&tz=420"
+      }
+    ]
+  }
+}

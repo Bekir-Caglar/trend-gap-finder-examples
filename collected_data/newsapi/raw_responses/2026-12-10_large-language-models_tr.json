@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "totalResults": 43,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Sabah.com.tr"
+      },
+      "author": "TİMUR SIRT",
+      "title": "TİMUR SIRT / Yapay zekâ ev internetinde arızayı azaltıyor",
+      "description": "Yapay zekâ destekli arıza analizi sabit internet kullanıcılarının destek deneyimini değiştiriyor. Türk Telekom saha denetimlerinde süre yüzde 98’e varan oranda azaldıDevamı için tıklayınız",
+      "url": "https://www.sabah.com.tr/yazarlar/sirt/2026/12/10/yapay-zeka-ev-internetinde-arizayi-azaltiyor",
+      "urlToImage": "https://iasbh.tmgrup.com.tr/e3154a/1200/675/0/0/2048/1150?u=https://isbh.tmgrup.com.tr/sbh/2026/12/09/yapay-zeka-ev-internetinde-arizayi-azaltiyor-1796836598732.jpeg",
+      "publishedAt": "2026-12-09T17:19:35Z",
+      "content": "Yapay zekâ destekli arıza analizi sabit internet kullanıcılarının destek deneyimini değiştiriyor. Türk Telekom saha denetimlerinde süre yüzde 98’e varan oranda azaldı Türk Telekom'un yapay zeka ve ot… [+9948 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Webrazzi.com"
+      },
+      "author": "Tuğçe İçözü",
+      "title": "Webrazzi Fintech 2026'da neler yaşandı?",
+      "description": "Türkiye'nin lider fintech konferansı Webrazzi Fintech 2026, 9 Aralık'ta yani bugün Wyndham Grand İstanbul Levent'te gerçekleşti. Webrazzi Fintech 2026'da, finans sektöründe teknolojinin açtığı büyüme alanlarını ve güvenin bu dönüşümdeki rolü konuşuldu. Fintec…",
+      "url": "https://webrazzi.com/2026/12/09/webrazzi-fintech-2026-da-neler-yasandi/",
+      "urlToImage": "https://cdn.webrazzi.com/uploads/2026/12/fintech-2026-218.png",
+      "publishedAt": "2026-12-09T14:52:23Z",
+      "content": "Türkiye'nin lider fintech konferans Webrazzi Fintech 2026, 9 Aralk'ta yani bugün Wyndham Grand stanbul Levent'te gerçekleti. Webrazzi Fintech 2026'da, finans sektöründe teknolojinin açt büyüme alanla… [+26484 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Haber7.com"
+      },
+      "author": "Ekrem Öztürk",
+      "title": "Turkcell Teknoloji’nin patent sayısı 1.200’ü aştı",
+      "description": "Turkcell’in araştırma ve geliştirme faaliyetlerini yürüten bağlı ortaklığı Turkcell Teknoloji, güçlü Ar-Ge birikimi ve uluslararası başarılarıyla dolu 20 yılı geride bıraktı.",
+      "url": "https://www.haber7.com/teknoloji/haber/3683510-turkcell-teknolojinin-patent-sayisi-1200u-asti",
+      "urlToImage": "https://i12.haber7.net//haber/haber7/og_image/2026/50/turkcell_teknolojinin_patent_sayisi_1200u_asti_1796824100_2072.jpg",
+      "publishedAt": "2026-12-09T13:48:00Z",
+      "content": "Kasım 2006’da kurularak Ar-Ge faaliyetlerine başlayan Turkcell Teknoloji, bugüne kadar 5 binin üzerinde ulusal ve 300’ün üzerinde uluslararası patent başvurusu ile 1.200’ü aşkın patent tesciline ulaş… [+5041 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "Yapay zeka sayesinde Güneş Sistemi’nde yeni bir cüce gezegen keşfedildi",
+      "description": "Anthropic'in Claude modeli, NASA'nın yıllardır arşivinde bulunan teleskop görüntülerini inceleyerek Neptün'ün ötesinde yeni bir cüce gezegen adayı tespit etti: TESS TNO-2",
+      "url": "https://www.donanimhaber.com/yapay-zeka-ile-gunes-sistemi-nde-yeni-bir-cuce-gezegen-kesfedildi--213942",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213942/1200x675yapay-zeka-ile-gunes-sistemi-nde-yeni-bir-cuce-gezegen-kesfedildi.jpg",
+      "publishedAt": "2026-12-09T13:36:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta GörYapay zeka modelleri bilimsel aratrmalardaki yeteneklerini astronomiye de tayor. Toronto Üniversitesinde doktora yapan bir aratrmac, Anthropic'… [+5787 chars]"
+    }
+  ]
+}

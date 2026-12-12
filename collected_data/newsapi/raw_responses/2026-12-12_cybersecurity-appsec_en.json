@@ -1,0 +1,786 @@
+{
+  "status": "ok",
+  "totalResults": 711,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Sergiu Gatlan",
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "description": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/10/19/F5-headpic.jpg",
+      "publishedAt": "2026-12-11T09:34:17Z",
+      "content": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks.\r\nTracked as CVE-2026-145717, the BIG-IP APM flaw affe… [+2451 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ibtimes.com.au"
+      },
+      "author": "George Anton",
+      "title": "Microsoft Rushes Emergency Patch for Actively Exploited IIS Flaw as NemesIIS Attacks Hit Thousands of Servers",
+      "description": "Microsoft has released an emergency update for an actively exploited IIS vulnerability, urging organisations to prioritise internet-facing servers and check for exposed machine keys or sensitive data.",
+      "url": "https://www.ibtimes.com.au/microsoft-emergency-iis-security-update-active-exploitation-1880287",
+      "urlToImage": "https://d.ibtimes.com.au/en/full/1845820/microsoft-ai-chip.jpg?w=1600&h=900&q=88&f=112e367067de65961e606231ee3bfcf5",
+      "publishedAt": "2026-12-11T09:05:42Z",
+      "content": "REDMOND, Wash. — Microsoft has released an emergency security update for its widely used Internet Information Services web server software. The company said attackers are already exploiting the flaw.… [+4013 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityweek.com"
+      },
+      "author": "Ionut Arghire",
+      "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+      "description": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties.\nThe post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek.",
+      "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+      "urlToImage": "https://www.securityweek.com/wp-content/uploads/2026/06/vulnerability-software-bug.webp",
+      "publishedAt": "2026-12-11T08:56:38Z",
+      "content": "Microsoft on Thursday rolled out emergency patches for a high-severity vulnerability in Internet Information Services (IIS) that has been exploited as a zero-day.\r\nTracked as CVE-2026-105519 (CVSS sc… [+3547 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BusinessLine"
+      },
+      "author": "AP- PTI",
+      "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
+      "description": "Cyber attacks in at least 17 US states over the last week have affected state payroll systems and prevented people from collecting unemployment on time",
+      "url": "https://www.thehindubusinessline.com/news/world/cyberattacks-are-hitting-state-agencies-many-have-lost-grant-funding-for-web-security/article71802841.ece",
+      "urlToImage": "https://bl-i.thgim.com/public/incoming/o7eb7e/article71701417.ece/alternates/LANDSCAPE_1200/IMG_Cyber_security_IT_en_2_1_5RDQ8R98.jpg",
+      "publishedAt": "2026-12-11T08:48:01Z",
+      "content": "Cyberattacks disrupting government agencies around the US are highlighting the vulnerability of the state and local websites, portals and systems that run daily life in the US, from paying unemployed… [+5728 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Twistedsifter.com"
+      },
+      "author": "Chris Allen",
+      "title": "His Personal Road Trip Turned Into A Billable Job After He Found A Flaw In A Client’s Equipment",
+      "description": "Road trip, pending reimbursement.\nThe post His Personal Road Trip Turned Into A Billable Job After He Found A Flaw In A Client’s Equipment appeared first on TwistedSifter.",
+      "url": "https://twistedsifter.com/2026/12/his-personal-road-trip-turned-into-a-billable-job-after-he-found-a-flaw-in-a-clients-equipment/",
+      "urlToImage": "https://twistedsifter.com/wp-content/uploads/2026/12/road-trip-1024x576.png",
+      "publishedAt": "2026-12-11T08:47:25Z",
+      "content": "Canva\r\nA work trip can feel like a getaway when youd happily make the drive anyway.\r\nOf course, an urgent assignment can find you before youve even packed.\r\nDays before leaving, one cybersecurity con… [+7382 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "7NEWS.com.au"
+      },
+      "author": "Bryce Luff",
+      "title": "NAB customer says more than $110,000 wiped from accounts amid Australia’s cyberattack crisis",
+      "description": "NAB customer says more than $110,000 wiped from accounts amid Australia’s cyberattack crisis7news.com.au",
+      "url": "https://7news.com.au/news/nab-customer-says-more-than-110000-wiped-from-accounts-amid-australias-cyberattack-crisis-c-23286234",
+      "urlToImage": "https://images.7news.com.au/publication/C-23286234/36cc37e3c6438789b3b491db71ae4b601b9065bc-16x9-x0y0w1280h720.jpg?imwidth=1200",
+      "publishedAt": "2026-12-11T08:25:21Z",
+      "content": "A business owners Christmas is in tatters after more than $113,000 in savings were wiped clean from his accounts amid the onslaught of cyberattacks and hack attempts against Australian firms, retaile… [+5683 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityaffairs.com"
+      },
+      "author": "Pierluigi Paganini",
+      "title": "Vulnerability Findings Management and Remediation Tracking Tools: What Earns a Ticket, and What Closes One?",
+      "description": "Closing a ticket doesn’t prove a vulnerability is fixed. Only successful retesting confirms remediation and provides evidence that the fix works. Vulnerability findings management and remediation tracking tools are systems that collect findings from scanners …",
+      "url": "https://securityaffairs.com/205244/security/vulnerability-findings-management-and-remediation-tracking-tools-what-earns-a-ticket-and-what-closes-one.html",
+      "urlToImage": "https://securityaffairs.com/wp-content/uploads/2026/12/image-15.png",
+      "publishedAt": "2026-12-11T08:21:10Z",
+      "content": "Vulnerability Findings Management and Remediation Tracking Tools: What Earns a Ticket, and What Closes One?\r\nVulnerability findings management and remediation tracking tools are systems that collect … [+10493 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityaffairs.com"
+      },
+      "author": "Pierluigi Paganini",
+      "title": "U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog",
+      "description": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds JetBrains TeamCity, Fortinet, Microsoft Windows, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (C…",
+      "url": "https://securityaffairs.com/205223/hacking/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+      "urlToImage": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg",
+      "publishedAt": "2026-12-11T07:45:43Z",
+      "content": "U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog\r\nThe U.S. Cybersecurity and Infrastructure Security Agency (CISA) added… [+4418 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityaffairs.com"
+      },
+      "author": "Pierluigi Paganini",
+      "title": "U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog",
+      "description": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds JetBrains TeamCity, Fortinet, Microsoft Windows, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (C…",
+      "url": "https://securityaffairs.com/205223/uncategorized/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+      "urlToImage": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg",
+      "publishedAt": "2026-12-11T07:45:43Z",
+      "content": "U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog\r\nThe U.S. Cybersecurity and Infrastructure Security Agency (CISA) added… [+4418 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Subhadra Srivastava",
+      "title": "China-linked code found in Pentagon software: US Air Force restricts access to key platform",
+      "description": "The US Air Force has restricted access to its flagship software delivery platform, Platform One, after an AI firm discovered Chinese-made code in some of",
+      "url": "https://timesofindia.indiatimes.com/defence/international/china-linked-code-found-in-pentagon-software-us-air-force-restricts-access-to-key-platform/articleshow/136645578.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136645775/136645775.jpg",
+      "publishedAt": "2026-12-11T06:45:21Z",
+      "content": "The US Air Force has restricted access to its flagship software delivery platform, Platform One, after an AI firm discovered Chinese-made code in some of its programmes, raising fresh cybersecurity c… [+3160 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Abcnews.com"
+      },
+      "author": "BARBARA ORTUTAY",
+      "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
+      "description": "Cyberattacks disrupting government agencies around the country are highlighting the vulnerability of the state and local websites, portals and systems that run daily life in the U.S., from paying unemployed people to running utilities, emergency call c...",
+      "url": "https://abcnews.com/Business/wireStory/cyberattacks-hitting-state-agencies-lost-grant-funding-web-138839196",
+      "urlToImage": "https://i.abcnewsfe.com/a/13f5bbb5-6b96-4a05-8cf9-741e4567d991/wirestory_e8eeb570a6fc22d015c21898e498d609_16x9.jpg?w=1600",
+      "publishedAt": "2026-12-11T06:20:19Z",
+      "content": "Cyberattacks disrupting government agencies around the country are highlighting the vulnerability of the state and local websites, portals and systems that run daily life in the U.S., from paying une… [+5614 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Abcnews.com"
+      },
+      "author": "BARBARA ORTUTAY",
+      "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
+      "description": "Cyberattacks disrupting government agencies around the country are highlighting the vulnerability of the state and local websites, portals and systems that run daily life in the U.S., from paying unemployed people to running utilities, emergency call c...",
+      "url": "https://abcnews.com/Technology/wireStory/cyberattacks-hitting-state-agencies-lost-grant-funding-web-138839200",
+      "urlToImage": "https://i.abcnewsfe.com/a/13f5bbb5-6b96-4a05-8cf9-741e4567d991/wirestory_e8eeb570a6fc22d015c21898e498d609_16x9.jpg?w=1600",
+      "publishedAt": "2026-12-11T06:20:14Z",
+      "content": "Cyberattacks disrupting government agencies around the country are highlighting the vulnerability of the state and local websites, portals and systems that run daily life in the U.S., from paying une… [+5614 chars]"
+    },
+    {
+      "source": {
+        "id": "next-big-future",
+        "name": "Next Big Future"
+      },
+      "author": "Brian Wang",
+      "title": "Insignary Launches Clarity RX to Show Which Vulnerable Software Is Running and Exposed",
+      "description": "New Insignary Clarity module shows which vulnerable components are in use and potentially reachable from the internet, so teams can focus remediation where the risk is highest Insignary today announced Clarity RX (Runtime eXposure), a new module for its Insig…",
+      "url": "https://www.nextbigfuture.com/2026/12/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T06:10:29Z",
+      "content": "New Insignary Clarity module shows which vulnerable components are in use and potentially reachable from the internet, so teams can focus remediation where the risk is highest\r\nInsignary today announ… [+5484 chars]"
+    },
+    {
+      "source": {
+        "id": "abc-news-au",
+        "name": "ABC News (AU)"
+      },
+      "author": "Paige Cockburn",
+      "title": "Attorney-general's department apologises for family law cyber attack",
+      "description": "Family law practitioners have been advised to consider their safety as a register containing their personal information becomes the latest database to fall victim to a cyber attack.",
+      "url": "https://www.abc.net.au/news/2026-12-11/australian-attorney-general-department-hit-by-cyber-attack/107489054",
+      "urlToImage": "https://live-production.wcms.abc-cdn.net.au/c21712ae390f1a272bdbe4c26e3c74a5?impolicy=wcms_crop_resize&cropH=576&cropW=1024&xPos=0&yPos=53&width=862&height=485",
+      "publishedAt": "2026-12-11T04:57:13Z",
+      "content": "The Australian attorney-general's department is the latest to be hit by a wave of cyber attacks and legal practitioners are being warned about potential risks to their personal safety.\r\nMillions of A… [+5030 chars]"
+    },
+    {
+      "source": {
+        "id": "abc-news-au",
+        "name": "ABC News (AU)"
+      },
+      "author": "Nelli Saarinen",
+      "title": "What to know about the hacks on Australian businesses",
+      "description": "An escalating number of cybersecurity breaches has seen the data of millions of Australians compromised in the past few weeks.",
+      "url": "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198",
+      "urlToImage": "https://live-production.wcms.abc-cdn.net.au/4f7326755898c981c2712fa815aa254f?impolicy=wcms_crop_resize&cropH=3942&cropW=7008&xPos=0&yPos=1&width=862&height=485",
+      "publishedAt": "2026-12-11T04:29:14Z",
+      "content": "An escalating number of cybersecurity breaches has seen the data of millions of Australians compromised in the past few weeks.\r\nSeveral Australian businesses have been subject to serious cyber incide… [+7308 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Business Standard"
+      },
+      "author": "Bloomberg",
+      "title": "Australia cyberattack wave widens as govt department suffers data breach",
+      "description": "Hackers may have accessed personal details of 2,500 people held by the Attorney-General's Department, while Woolworths' online shopping remains disrupted for a fourth day amid mounting cyberattacks",
+      "url": "https://www.business-standard.com/world-news/australia-cyberattack-wave-widens-as-govt-department-suffers-data-breach-126121100166_1.html",
+      "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/11/full/1796961470-2234.jpg",
+      "publishedAt": "2026-12-11T04:00:57Z",
+      "content": "Hackers may have accessed personal details of 2,500 people held by the Attorney-General's Department, while Woolworths' online shopping remains disrupted for a fourth day amid mounting cyberattacks\r\n… [+4478 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dailymail.com"
+      },
+      "author": "Alasdair Belling, Caitlin Powell",
+      "title": "From passport numbers to credit card details: The Australian companies that put your personal information in the hands of hackers",
+      "description": "There have been 202 incidents of cyber breaches across Australia in 2026, according to monitoring service CyberSecurity Hunter.",
+      "url": "https://www.dailymail.com/news/article-16361147/cyber-attacks-australia-bunnings-woolworths-nab-monash.html",
+      "urlToImage": "https://i.dailymail.com/1s/2026/12/11/00/113024421-0-image-a-6_1796947954793.jpg",
+      "publishedAt": "2026-12-11T03:45:58Z",
+      "content": "A wave of cyber-attacks has struck companies across Australia, with thousands of records stolen and, in one instance, bank customers unable to access their accounts. \r\nThere have been 203 incidents o… [+8554 chars]"
+    },
+    {
+      "source": {
+        "id": "abc-news-au",
+        "name": "ABC News (AU)"
+      },
+      "author": "Ian Verrender",
+      "title": "Motives behind cyber attacks are more than just data",
+      "description": "Make no mistake, these attacks are about more than just accessing people's data, and what's worse is companies have long been on notice.",
+      "url": "https://www.abc.net.au/news/2026-12-11/no-longer-just-data-why-hackers-are-targeting-infrastructure/107488138",
+      "urlToImage": "https://live-production.wcms.abc-cdn.net.au/6ae00b71d665283dca2cc14fbdfda585?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
+      "publishedAt": "2026-12-11T02:51:55Z",
+      "content": "Why us? Why now?\r\nOnce relatively rare, cyber attacks on Australian corporations and institutions have, in just the past three months, dramatically escalated as swarms of cyber criminals simultaneous… [+7948 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "Microsoft Rushes Emergency Patch as Attackers Target Windows Web Servers",
+      "description": "Microsoft has announced a security update for Internet Information Systems (IIS) on supported versions of Windows and Windows Server, saying in a blog post that it has rated this vulnerability Critical because it is being actively exploited. The security issu…",
+      "url": "https://www.pymnts.com/cybersecurity/2026/microsoft-rushes-emergency-patch-as-attackers-target-windows-web-servers/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/01/Microsoft-earnings.jpeg",
+      "publishedAt": "2026-12-11T01:13:38Z",
+      "content": "Microsoft has announced a security update for Internet Information Systems (IIS) on supported versions of Windows and Windows Server, saying in a blog post that it has rated this vulnerability Critic… [+2427 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sans.edu"
+      },
+      "author": null,
+      "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+      "description": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVS…",
+      "url": "https://isc.sans.edu/diary/33604",
+      "urlToImage": "https://isc.sans.edu/diaryimages/images/Dec_2026_1_1.png",
+      "publishedAt": "2026-12-11T00:05:04Z",
+      "content": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first d… [+5628 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Lawrence Abrams",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "description": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2024/12/10/hacker-box.jpg",
+      "publishedAt": "2026-12-10T23:15:51Z",
+      "content": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate n… [+5973 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "iTnews"
+      },
+      "author": "Juha Saarinen",
+      "title": "Microsoft rushes out second IIS fix for another exploited bug",
+      "description": "Out-of-band emergency update follows patch for exploited NemesIIS vulnerability.",
+      "url": "https://www.itnews.com.au/news/microsoft-rushes-out-second-iis-fix-for-another-exploited-bug-631049",
+      "urlToImage": "https://i.nextmedia.com.au/News/avalanche.jpg",
+      "publishedAt": "2026-12-10T23:05:39Z",
+      "content": "Microsoft has released an emergency security update for a second actively exploited vulnerability in its IIS web server, just two days after patching the mass exploited NemesIIS flaw.\r\nThe out-of-ban… [+3078 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Bill Toulas",
+      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+      "description": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/11/25/paloalto.jpg",
+      "publishedAt": "2026-12-10T22:37:40Z",
+      "content": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances.\r\nThe vulnerability is tracked as CVE-2026-0342 and… [+2836 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PCMag.com"
+      },
+      "author": "Michael Kan",
+      "title": "Not Just NemesIIS: Microsoft Discloses Similar Flaw Also Being Exploited",
+      "description": "Microsoft just released an emergency patch for a new vulnerability, which it lists as an 8.1 for severity with a 'high' attack complexity.\nWhen it rains, it pours: Microsoft has just released an emergency patch for another serious flaw in its server software …",
+      "url": "https://uk.pcmag.com/security/168997/not-just-nemesiis-microsoft-discloses-similar-flaw-also-being-exploited",
+      "urlToImage": "https://sm.pcmag.com/pcmag_uk/news/n/not-just-n/not-just-nemesiis-microsoft-discloses-similar-flaw-also-bein_dr7d.jpg",
+      "publishedAt": "2026-12-10T22:10:22Z",
+      "content": "When it rains, it pours: Microsoft has just released an emergency patch for another serious flaw in its server software thats similar to the NemesIIS vulnerability already under attack. \r\nThe new fla… [+2952 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "KeyScope",
+      "description": "How AI turns password attacks from blind enumeration into adaptive campaigns - and the detection rules and countermeasures that stop them. Research and defenses, no working attack code.",
+      "url": "https://kitploit.com/en/tools/github/insider77circle/keyscope",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/65871/4d0092f8b931054920502b6aedd5340bce5f6c148d1fcac2b9877f88c4339f3a-social-v1.webp",
+      "publishedAt": "2026-12-10T22:01:03Z",
+      "content": "LEGAL DISCLAIMER &amp; RESEARCH PURPOSE\r\nTHIS REPOSITORY IS FOR DEFENSIVE CYBERSECURITY RESEARCH AND EDUCATIONAL PURPOSES ONLY\r\n<ul><li>NO EXPLOITABLE CODE - This repository contains only theoretical… [+7412 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Forrester.com"
+      },
+      "author": "Erik Nost",
+      "title": "We Mean It. NemesIIS Changes Everything, Again. (But For Real This Time).",
+      "description": "I don’t like blogging about specific vulnerabilities because we’re industry analysts, not threat analysts. We have amazing perspectives on cyber programs, what your peers are doing, and how the market is responding. There are hundreds of incredible threat res…",
+      "url": "https://www.forrester.com/blogs/we-mean-it-nemesiis-changes-everything-again-but-for-real-this-time/",
+      "urlToImage": "https://go.forrester.com/wp-content/uploads/2026/12/We-Mean-It.-NemesIIS-Changes-Everything-Again.-But-For-Real-This-Time.--scaled.jpg",
+      "publishedAt": "2026-12-10T22:00:34Z",
+      "content": "I dont like blogging about specific vulnerabilities because were industry analysts, not threat analysts. We have amazing perspectives on cyber programs, what your peers are doing, and how the market … [+5053 chars]"
+    },
+    {
+      "source": {
+        "id": "cbc-news",
+        "name": "CBC News"
+      },
+      "author": "Oliver Pearson",
+      "title": "N.B. government websites impacted by ‘global cyber security threat’ getting back online",
+      "description": "The majority of the New Brunswick government’s webpages impacted on Wednesday have been restored and no government or personal data has been compromised, according to the province.",
+      "url": "https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-cyber-security-threat-webpages-9.7456452",
+      "urlToImage": "https://i.cbc.ca/ais/8f941959-4385-42f8-8dde-f063266e1b83,1762198528882/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+      "publishedAt": "2026-12-10T21:56:26Z",
+      "content": "The majority of the New Brunswick governments webpages impacted by a global cyber security threat on Wednesday have been restored, according to the province.\r\nAaron Kennedy, the minister responsible … [+2488 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNA"
+      },
+      "author": null,
+      "title": "Australian government says wave of cyberattacks to weigh on sentiment and economy",
+      "description": "SYDNEY, Dec 11 : A wave of cyberattacks across retail, banking and service sectors will hurt Australia's economy, the government said on Friday, as the country's biggest grocer remained offline for a fourth day during the key pre-Christmas shopping period.In …",
+      "url": "https://www.channelnewsasia.com/business/australian-government-says-wave-cyberattacks-weigh-sentiment-and-economy-6708931",
+      "urlToImage": "https://dam.mediacorp.sg/image/upload/s--UlCHcfJt--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-10T214504Z_1_LYNXMPEMB92H3_RTROPTP_3_AUSTRALIA-NORTHERNMINERALS-LAWSUIT.JPG?itok=A2WPcHBn",
+      "publishedAt": "2026-12-10T21:45:04Z",
+      "content": "SYDNEY, Dec 11 : A wave of cyberattacks across retail, banking and service sectors will hurt Australia's economy, the government said on Friday, as the country's biggest grocer remained offline for a… [+2359 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Bill Toulas",
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "description": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2023/08/11/industrial-control-system.jpg",
+      "publishedAt": "2026-12-10T21:38:10Z",
+      "content": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogi… [+4012 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Lawrence Abrams",
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "description": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/05/27/FBI.jpg",
+      "publishedAt": "2026-12-10T19:39:59Z",
+      "content": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affe… [+5546 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "HackRead"
+      },
+      "author": "Deeba Ahmed",
+      "title": "Hackers Exploit Critical NemesIIS Flaw to Breach Microsoft IIS Servers",
+      "description": "Attackers are exploiting the critical NemesIIS flaw in Microsoft IIS. See which servers need patching and how to check for signs of a past compromise.",
+      "url": "https://hackread.com/hackers-exploit-nemesiis-flaw-breach-microsoft-iis-servers/",
+      "urlToImage": "https://hackread.com/wp-content/uploads/2026/12/hackers-exploit-nemesiis-flaw-breach-microsoft-iis-servers.jpg",
+      "publishedAt": "2026-12-10T19:24:47Z",
+      "content": "Attackers are exploiting a critical vulnerability known as NemesIIS to run code on vulnerable Microsoft IIS web servers without logging in. Microsoft issued a fix on 8 December, but researchers have … [+3369 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Radaronline.com"
+      },
+      "author": "Radar Staff",
+      "title": "Kash Patel Faces Demand to Testify After Congressman Accuses FBI Chief of Trying to Conceal Major Cybersecurity Breach",
+      "description": "A House Democrat claimed that Kash Patel ordered employees not to document the investigation into a hack of the National Crime Information Center.",
+      "url": "https://radaronline.com/p/kash-patel-testify-congressman-accuses-trying-conceal-cybersecurity-breach/",
+      "urlToImage": "https://media.radaronline.com/brand-img/BTZYygNFB/0x0/kash-patel-testify-congressman-accuses-trying-conceal-cybersecurity-breach-1796915265640.jpg",
+      "publishedAt": "2026-12-10T19:01:41Z",
+      "content": "FBI Director Kash Patel is facing a demand to appear before Congress after a top House Democrat accused him of trying to conceal a major cybersecurity breach involving the bureau's national crime dat… [+3346 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Talosintelligence.com"
+      },
+      "author": "Pierre Cadieux",
+      "title": "Planning for the holidays, and your next cybersecurity event",
+      "description": "Pierre offers tips on staying ahead of new security threats while making sure to acknowledge your team's hard work during this busy season.",
+      "url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
+      "urlToImage": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/size/w1200/2026/12/threat_source-1.jpg",
+      "publishedAt": "2026-12-10T19:00:00Z",
+      "content": "It that time of the year for many of us where we are planning, shopping, and thinking of seasonal dishes, celebrations, and distractions. I know my family and I are already planning what to do weeks … [+6882 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PCMag.com"
+      },
+      "author": "Michael Kan",
+      "title": "NemesIIS Flaw in Windows Server Software Now Widely Exploited",
+      "description": "Researchers have seen a surge in exploitation attempts, including efforts to deploy malware and ransomware on affected web servers, thanks to the easy-to-abuse NemesIIS flaw.\nAs experts feared, the newly disclosed critical flaw in Microsoft’s web server softw…",
+      "url": "https://uk.pcmag.com/security/168993/nemesiis-flaw-in-windows-server-software-now-widely-exploited",
+      "urlToImage": "https://sm.pcmag.com/pcmag_uk/news/n/nemesiis-f/nemesiis-flaw-in-windows-server-software-now-widely-exploite_vcy2.jpg",
+      "publishedAt": "2026-12-10T18:50:17Z",
+      "content": "As experts feared, the newly disclosed critical flaw in Microsofts web server software has been widely exploited by hackers, who are using it to remotely hijack systems, steal digital keys to maintai… [+3265 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "HackRead"
+      },
+      "author": "CyberNewswire",
+      "title": "Insignary Launches Clarity RX to Show Which Vulnerable Software Is Running and Exposed",
+      "description": "Toronto, Canada, 10th December 2026, CyberNewswire",
+      "url": "https://hackread.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/",
+      "urlToImage": "https://hackread.com/wp-content/uploads/2026/10/insignary_logo_1791211062PNrqmaRSIt.jpg",
+      "publishedAt": "2026-12-10T17:30:06Z",
+      "content": "Toronto, Canada, December 10th, 2026, CyberNewswire\r\nNew Insignary Clarity module shows which vulnerable components are in use and potentially reachable from the internet, so teams can focus remediat… [+4780 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Bill Toulas",
+      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+      "description": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/06/19/Fortinet.jpg",
+      "publishedAt": "2026-12-10T17:14:11Z",
+      "content": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer.\r\nThe flaw is in the authentication mechan… [+2418 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Insurance Journal"
+      },
+      "author": "Karen Leigh, Brandon Livesay, Ainslie Chandler",
+      "title": "Why Australia’s Corporate Giants Make Juicy Targets for Hackers",
+      "description": "Hackers are wreaking havoc in Australia in an unprecedented wave of cyberattacks, disrupting operations everywhere from banks to supermarkets. Retail giant Wesfarmers Ltd. became the latest victim on Thursday as the company said it was investigating a cyberse…",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/10/895360.htm",
+      "urlToImage": "https://www.insurancejournal.com/app/uploads/2026/12/woolworths-app-on-smartphone-bloomberg-scaled.jpg",
+      "publishedAt": "2026-12-10T17:05:47Z",
+      "content": "Hackers are wreaking havoc in Australia in an unprecedented wave of cyberattacks, disrupting operations everywhere from banks to supermarkets.\r\nRetail giant Wesfarmers Ltd. became the latest victim o… [+6652 chars]"
+    },
+    {
+      "source": {
+        "id": "techradar",
+        "name": "TechRadar"
+      },
+      "author": "Sead Fadilpašić",
+      "title": "NemesIIS exploitation surges as attackers target vulnerable IIS systems",
+      "description": "NemesIIS exploitation surges as hackers target more than 2,200 servers running Microsoft's IIS software, stealing credentials and deploying malicious software.",
+      "url": "https://www.techradar.com/pro/security/nemesiis-exploitation-surges-as-attackers-target-vulnerable-iis-systems",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/pVCXKrhThqmUjYVSZBjV5Z-2560-80.jpg",
+      "publishedAt": "2026-12-10T16:45:45Z",
+      "content": "<ul><li>Attackers rapidly began exploiting the critical NemesIIS vulnerability in ASP.NET, with researchers observing more than 2,200 affected hosts</li><li>Post-compromise activity included credenti… [+4665 chars]"
+    },
+    {
+      "source": {
+        "id": "techradar",
+        "name": "TechRadar"
+      },
+      "author": "Sead Fadilpašić",
+      "title": "Cisco patches actively exploited Secure Email Gateway zero-day",
+      "description": "Cisco warns hackers are actively exploiting a new Secure Email Gateway zero-day that could ultimately give attackers root-level access.",
+      "url": "https://www.techradar.com/pro/security/cisco-patches-new-zero-day-in-secure-email-gateway-urges-users-to-apply-the-fix",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/HNekN3koBpwwwTby8U44ik-970-80.jpg",
+      "publishedAt": "2026-12-10T16:25:38Z",
+      "content": "<ul><li>Cisco warned that a zero-day flaw in Secure Email Gateway is being actively exploited</li><li>The vulnerability affects certain AsyncOS Anti-Spam deployments and is triggered through speciall… [+4558 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "MopMonk-DS-1.0-Preview",
+      "description": "Cybersecurity-specialized LLM built on DeepSeek V4.1 Flash, post-trained for vulnerability discovery, vulnerability analysis, and exploit development across binary and web targets.",
+      "url": "https://kitploit.com/en/tools/github/mopmonkai/mopmonk-ds-1.0-preview",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/65861/dc9dab87a88511a18ed2f2aa049f8fcc1dd148d5ea311e2d2674cef265877732-social-v1.webp",
+      "publishedAt": "2026-12-10T16:09:31Z",
+      "content": "MopMonk-DS-1.0-Preview is a cybersecurity-specialized large language model built on DeepSeek V4.1 Flash, a 40-layer mixture-of-experts model. Through large-scale domain data construction and speciali… [+3782 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Orcwg.org"
+      },
+      "author": "Shanda Giacomoni",
+      "title": "ORC Monthly: New SBOM Course, Cyber Manual Movement Launches, and the Road to FOSDEM",
+      "description": "ORC Monthly: New SBOM Course, Cyber Manual Movement Launches, and the Road to FOSDEM\n\nShanda Giacomoni\n\nThu, 2026-12-10 11:04\n\n\n As 2026 draws to a close, we want to thank everyone who contributed to the ORC community this year. In this combined November and …",
+      "url": "https://orcwg.org/blog/orc-monthly-nov-dec-2026/",
+      "urlToImage": "https://orcwg.org/_og/s/o_bee3aab4fd1a0ac1.png",
+      "publishedAt": "2026-12-10T16:04:56Z",
+      "content": "As 2026 draws to a close, we want to thank everyone who contributed to the ORC community this year. In this combined November and December edition, we cover the launch of new resources from the Cyber… [+2913 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Logisticsviewpoints.com"
+      },
+      "author": "Jim Frazer",
+      "title": "The AI Supply Chain Is Becoming Systemically Fragile",
+      "description": "The convergence of computational concentration, financial interdependence, geopolitical competition and accelerating cryptographic research requires a fundamental reassessment of enterprise supply chain resilience.\nThe post The AI Supply Chain Is Becoming Sys…",
+      "url": "https://logisticsviewpoints.com/2026/12/10/the-ai-supply-chain-is-becoming-systemically-fragile/",
+      "urlToImage": "https://logisticsviewpoints.com/wp-content/uploads/2026/12/6f8f606e-be98-49bf-8e50-447cb9bddb59.jpg",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "content": "The convergence of computational concentration, financial interdependence, geopolitical competition and accelerating cryptographic research requires a fundamental reassessment of enterprise supply ch… [+11752 chars]"
+    },
+    {
+      "source": {
+        "id": "the-irish-times",
+        "name": "The Irish Times"
+      },
+      "author": "Ciara O'Brien",
+      "title": "Teagasc takes platforms offline following cyber incident",
+      "description": "Situation linked to a vulnerability in Microsoft systems",
+      "url": "https://www.irishtimes.com/business/2026/12/10/teagasc-takes-platforms-offline-following-cyber-incident/",
+      "urlToImage": "https://www.irishtimes.com/resizer/v2/274T53YOWCHBEJMMNEUT36DR7M.JPG?auth=e7599859b9952621794b447038dff9f4d2a38812a68b201cbfefd5a11144fe3e&smart=true&width=1600&height=900",
+      "publishedAt": "2026-12-10T15:05:19Z",
+      "content": "State agri-food agency Teagasc has taken some of its systems offline following a cybersecurity incident linked to a vulnerability in Microsoft systems. \r\nThe agency said it was investigating the expl… [+1419 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The New Republic"
+      },
+      "author": "Edith Olmsted",
+      "title": "Kash Patel Accused of Mass Cover-up After FBI Hacked a Third Time",
+      "description": "Did FBI Director Kash Patel try to cover up a cyber breach into a sensitive agency database?In a letter obtained by MS NOW Thursday, Democratic Representative Jamie Raskin, the incoming chair of the House Judiciary Committee, accused Patel of impeding an inve…",
+      "url": "https://newrepublic.com/post/218844/kash-patel-accused-cover-up-fbi-hacked-third-time",
+      "urlToImage": "https://images.newrepublic.com/fc2358d8bb21a575343dbb2ab4a5fb9d95607d02.jpeg?w=1200&h=630&crop=faces&fit=crop&fm=jpg",
+      "publishedAt": "2026-12-10T14:54:00Z",
+      "content": "The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America, Trump started. Rather than raising Rates, they should lower them, with all of that… [+675 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Zeljka Zorz",
+      "title": "Fortinet, F5 and Palo Alto Networks confirm attacks on their products",
+      "description": "NemesIIS isn’t the only vulnerability attackers are exploiting this week: Fortinet, F5, and Palo Alto Networks have all confirmed in-the-wild attacks on their products. Fortinet has flagged exploitation of CVE-2026-147577 in FortiManager. F5 has warned that i…",
+      "url": "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2025/09/23124652/attack-ddos-threat-1500.webp",
+      "publishedAt": "2026-12-10T14:50:46Z",
+      "content": "NemesIIS isn’t the only vulnerability attackers are exploiting this week: Fortinet, F5, and Palo Alto Networks have all confirmed in-the-wild attacks on their products.\r\nFortinet has flagged exploita… [+4334 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "WDIV ClickOnDetroit"
+      },
+      "author": "Geoff Mulvihill",
+      "title": "US Labor Department says it's investigating AI attacks that hit state unemployment systems",
+      "description": "US Labor Department says it's investigating AI attacks that hit state unemployment systemsclickondetroit.com",
+      "url": "https://www.clickondetroit.com/business/2026/12/10/us-labor-department-says-its-investigating-ai-attacks-that-hit-state-unemployment-systems/",
+      "urlToImage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/44VIDOIFEJBQVDBYXRP5JKDEBE.jpg?api_key=clickondetroit_06f87fefb2123598",
+      "publishedAt": "2026-12-10T14:42:56Z",
+      "content": "Cyberattacks have impacted government payroll and unemployment insurance benefit systems in multiple states, possibly delaying some employee paychecks and changing the way unemployment claims must be… [+7776 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Business Standard"
+      },
+      "author": "Aashish Aryan",
+      "title": "Cybersecurity must be foundational to digital operations: MeitY secretary",
+      "description": "MeitY Secretary S Krishnan stressed the need for government and private enterprises to embed cybersecurity into digital systems from the outset and address human vulnerabilities",
+      "url": "https://www.business-standard.com/technology/tech-news/cybersecurity-must-be-foundational-to-digital-operations-meity-secretary-126121001286_1.html",
+      "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/24/full/1790269565-0015.jpg",
+      "publishedAt": "2026-12-10T14:41:03Z",
+      "content": "MeitY Secretary S Krishnan stressed the need for government and private enterprises to embed cybersecurity into digital systems from the outset and address human vulnerabilities\r\nS Krishnan, Meity se… [+1790 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Duncan Riley",
+      "title": "Most new open-source framework flaws also hit versions with no fix coming, HeroDevs finds",
+      "description": "A new report out today from open-source support provider HeroDevs Inc. finds that close to three-quarters of the vulnerabilities disclosed this year in eight popular open-source frameworks also affect older versions that no longer receive security fixes. The …",
+      "url": "https://siliconangle.com/2026/12/10/most-new-open-source-framework-flaws-also-hit-versions-with-no-fix-coming-herodevs-finds/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/herodevs.png",
+      "publishedAt": "2026-12-10T14:00:55Z",
+      "content": "A new report out today from open-source support provider HeroDevs Inc. finds that close to three-quarters of the vulnerabilities disclosed this year in eight popular open-source frameworks also affec… [+5351 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Straits Times"
+      },
+      "author": null,
+      "title": "Governments, Citizens Urged to Go Offline...",
+      "description": "Tonis Saar said the web is no longer a safe place in the age of artificial intelligence. Read more at straitstimes.com.",
+      "url": "https://www.straitstimes.com/world/europe/nato-cyber-chief-urges-governments-and-citizens-to-go-offline",
+      "urlToImage": "https://cassette.sphdigital.com.sg/image/straitstimes/7bd1e400a5191ea4a3e5a4e9b40e1f5e0ad2e0b1af78e7a826048f9aa3542dc9",
+      "publishedAt": "2026-12-10T14:00:12Z",
+      "content": "TALLINN Governments, businesses and consumers should move more of their sensitive data offline in response to growing hacking threats, according to the director of NATOs cyberdefence training centre.… [+2844 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dailymail.com"
+      },
+      "author": "Nicholas Comino, Kylie Stevens, Caitlin Powell",
+      "title": "'Cancel your credit cards': Expert warns the scale of Woolworths cyberattack might be much bigger than first thought - as more companies are hacked and government is accused of being caught off guard",
+      "description": "Psyber chief executive Chantelle Strauts still believes anyone who have ever purchased from the Woolworths app or website should implement proactive measures to protect their own security.",
+      "url": "https://www.dailymail.com/news/article-16358753/woolworths-hack-customers-cancel-bank-cards.html",
+      "urlToImage": "https://i.dailymail.com/1s/2026/12/10/12/113003499-0-image-m-30_1796906085443.jpg",
+      "publishedAt": "2026-12-10T13:48:43Z",
+      "content": "Australians have been warned to cancel their bank cards by a cyber-security expert if they have ever made an online purchase from Woolworths in the wake of the hack on the supermarket giant. \r\nThe co… [+10665 chars]"
+    },
+    {
+      "source": {
+        "id": "nbc-news",
+        "name": "NBC News"
+      },
+      "author": "Reuters",
+      "title": "Unemployment insurance websites down in several states after suspected cyberattack",
+      "description": "Unemployment insurance websites in several U.S. states were down, with one of the affected states saying ​the disruption was caused by a cybersecurity incident.",
+      "url": "https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867",
+      "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-12/261210-laptop-rs-ab8fda.jpg",
+      "publishedAt": "2026-12-10T12:41:50Z",
+      "content": "NEW YORK — Unemployment insurance websites in several U.S. states were down Wednesday, with one affected state saying the disruption was caused by a cybersecurity incident. The outage came at ‌a time… [+3171 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Hayley Cuccinello",
+      "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
+      "description": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
+      "url": "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108567750-1796853451263-gettyimages-2216739512-029a8767copy.jpeg?v=1796853457&w=1200&h=675",
+      "publishedAt": "2026-12-10T12:39:53Z",
+      "content": "A version of this article appeared in CNBC's Inside Wealth newsletter, a weekly guide to the high-net-worth investor and consumer. Sign up to receive future editions straight to your inbox.\r\nCybersec… [+4353 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Zeljka Zorz",
+      "title": "Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)",
+      "description": "As predicted, it didn’t take long for opportunistic attackers to start probing and lobbing NemesIIS (CVE-2026-142748) exploits at vulnerable internet-facing hosts. Exploitation attempts began less than a day after Microsoft released fixes for the critical ASP…",
+      "url": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/10100602/microsoft-iis-1500.webp",
+      "publishedAt": "2026-12-10T12:24:19Z",
+      "content": "As predicted, it didn’t take long for opportunistic attackers to start probing and lobbing NemesIIS (CVE-2026-142748) exploits at vulnerable internet-facing hosts.\r\nExploitation attempts began less t… [+5667 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityweek.com"
+      },
+      "author": "Eduard Kovacs",
+      "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+      "description": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide.\nThe post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek.",
+      "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+      "urlToImage": "https://www.securityweek.com/wp-content/uploads/2026/12/ICS-malware.jpg",
+      "publishedAt": "2026-12-10T12:14:25Z",
+      "content": "Industrial cybersecurity firm Dragos has uncovered Turntag, a new industrial control systems (ICS) malware that an attacker used to target hundreds of Rockwell Automation programmable logic controlle… [+6529 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisa.gov"
+      },
+      "author": "CISA",
+      "title": "Sunhillo Sureline",
+      "description": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device.\nThe following versions of Sunhillo Sureline are affected:\n<ul>\n<li>Sureline…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "content": "6 Affected Products\r\nSunhillo Sureline &lt;9.1.5\r\nProduct Status: known_affected\r\nRemediations\r\nVendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends th… [+2164 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisa.gov"
+      },
+      "author": "CISA",
+      "title": "Systerel S2OPC",
+      "description": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability may allow an attacker to forge a discovery entry.\nThe following versions of Systerel S2OPC are affected:\n<ul>\n<li>S2OPC >=1.0.0|\r\n</li>\n</ul>\n\n<table>\n\n<tr>\n<th>CVSS</th>\n<th>Vendor</th>\n<th>Equi…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "content": "View CSAF\r\nSummary\r\nSuccessful exploitation of this vulnerability may allow an attacker to forge a discovery entry.\r\nThe following versions of Systerel S2OPC are affected:\r\n<ul><li>S2OPC &gt;=1.0.0|&… [+3506 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisa.gov"
+      },
+      "author": "CISA",
+      "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+      "description": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code.\nThe following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected:\n<ul>\n<li>PowerPanel Business 4.12.4 …",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "content": "View CSAF\r\nSummary\r\nSuccessful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code.\r\nThe following versions of CyberPower Systems PowerPanel Business Ed… [+4672 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "CSM Technologies gets CERT-In empanelment for information security audits",
+      "description": "Bhubanewar-based IT company has been officially added to the list of organisations that can carry out information security audits and assessments, including vulnerability assessment and penetration testing, for government bodies and other organisations within…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/csm-technologies-gets-cert-in-empanelment-for-information-security-audits/articleshow/136620846.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-47529300/47529300.jpg",
+      "publishedAt": "2026-12-10T11:09:09Z",
+      "content": "Bhubaneswar-based CSM Technologies Limited has been empanelled by the Indian Computer Emergency Response Team (CERT-In), under the Ministry of Electronics and Information Technology, as an Informatio… [+1718 chars]"
+    },
+    {
+      "source": {
+        "id": "fox-news",
+        "name": "Fox News"
+      },
+      "author": "Efrat Lachter",
+      "title": "EXCLUSIVE: Russian documents reveal Moscow's push to deepen Iran ties after war began",
+      "description": "Russian government documents obtained by Fox News Digital reveal a directive to expand nuclear financing and oil and gas deals with Iran during the war.",
+      "url": "https://www.foxnews.com/world/exclusive-russian-documents-reveal-moscows-push-deepen-iran-ties-after-war-began",
+      "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/09/putin-pezeshkian-sco-bishkek_001.jpg",
+      "publishedAt": "2026-12-10T11:00:11Z",
+      "content": "Russian government documents obtained by Fox News Digital reveal how Moscow moved to expand its economic and technological cooperation with Iran after the outbreak of the U.S.-Israeli war, pursuing n… [+7424 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Business Standard"
+      },
+      "author": "Sweta Kumari",
+      "title": "Enterprise security in 2026: AI reshapes threats, puts businesses to test",
+      "description": "From automated vulnerability discovery to cyber intrusions with limited human involvement, AI reshaped cybersecurity threats in 2026, putting existing safeguards to the test",
+      "url": "https://www.business-standard.com/technology/artificial-intelligence/enterprise-security-in-2026-ai-reshapes-threats-puts-businesses-to-test-126121000826_1.html",
+      "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-10/14/full/1791977222-4609.jpg",
+      "publishedAt": "2026-12-10T10:54:29Z",
+      "content": "From automated vulnerability discovery to cyber intrusions with limited human involvement, AI reshaped cybersecurity threats in 2026, putting existing safeguards to the test\r\nAI-powered cyber threats… [+9594 chars]"
+    }
+  ]
+}

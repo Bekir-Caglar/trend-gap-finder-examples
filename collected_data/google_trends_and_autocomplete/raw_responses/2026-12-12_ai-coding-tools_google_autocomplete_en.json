@@ -1,0 +1,116 @@
+{
+  "search_metadata": {
+    "id": "6b1d0dc70ef33024417e2d88",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/PVN7fQwfZ0_Ygwz4RRjXwXoCiqEf7hwsNE9b5WuSBdQ/6b1d0dc70ef33024417e2d88.json",
+    "markdown_endpoint": "https://serpapi.com/searches/PVN7fQwfZ0_Ygwz4RRjXwXoCiqEf7hwsNE9b5WuSBdQ/6b1d0dc70ef33024417e2d88.md",
+    "created_at": "2026-12-12 09:03:03 UTC",
+    "processed_at": "2026-12-12 09:03:03 UTC",
+    "google_autocomplete_url": "https://www.google.com/complete/search?q=Claude+Code&gl=us&hl=en&client=chrome&dpr=1",
+    "raw_html_file": "https://serpapi.com/searches/PVN7fQwfZ0_Ygwz4RRjXwXoCiqEf7hwsNE9b5WuSBdQ/6b1d0dc70ef33024417e2d88.html",
+    "prettify_html_file": "https://serpapi.com/searches/PVN7fQwfZ0_Ygwz4RRjXwXoCiqEf7hwsNE9b5WuSBdQ/6b1d0dc70ef33024417e2d88.prettify",
+    "total_time_taken": 0.45
+  },
+  "search_parameters": {
+    "engine": "google_autocomplete",
+    "q": "Claude Code",
+    "gl": "us",
+    "hl": "en"
+  },
+  "search_information": {
+    "autocomplete_results_state": "Showing completion results."
+  },
+  "suggestions": [
+    {
+      "value": "claude code download",
+      "relevance": 601,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+download"
+    },
+    {
+      "value": "claude code pricing",
+      "relevance": 600,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+pricing"
+    },
+    {
+      "value": "claude code ai",
+      "relevance": 562,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+ai"
+    },
+    {
+      "value": "claude code install",
+      "relevance": 561,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+install"
+    },
+    {
+      "value": "claude code cli",
+      "relevance": 560,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+cli"
+    },
+    {
+      "value": "claude code review",
+      "relevance": 559,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+review"
+    },
+    {
+      "value": "claude code vs codex",
+      "relevance": 558,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+vs+codex"
+    },
+    {
+      "value": "claude code desktop",
+      "relevance": 557,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+desktop"
+    },
+    {
+      "value": "claude code mods",
+      "relevance": 556,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+mods"
+    },
+    {
+      "value": "claude code docs",
+      "relevance": 555,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+docs"
+    },
+    {
+      "value": "claude code free",
+      "relevance": 554,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+free"
+    },
+    {
+      "value": "claude code projects",
+      "relevance": 553,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+projects"
+    },
+    {
+      "value": "claude code subscription",
+      "relevance": 552,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+subscription"
+    },
+    {
+      "value": "claude code mode",
+      "relevance": 551,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+code+mode"
+    },
+    {
+      "value": "claude codex",
+      "relevance": 550,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=claude+codex"
+    }
+  ],
+  "verbatim_relevance": 1300
+}

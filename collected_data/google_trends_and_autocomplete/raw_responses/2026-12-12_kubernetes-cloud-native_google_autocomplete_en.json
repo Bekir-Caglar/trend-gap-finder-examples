@@ -1,0 +1,116 @@
+{
+  "search_metadata": {
+    "id": "6b1d1c97e1bead50b3c35c05",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/_YaHhiG-2tkj8KODSQ65rQ55teDYoyHtRxmyA3Xesio/6b1d1c97e1bead50b3c35c05.json",
+    "markdown_endpoint": "https://serpapi.com/searches/_YaHhiG-2tkj8KODSQ65rQ55teDYoyHtRxmyA3Xesio/6b1d1c97e1bead50b3c35c05.md",
+    "created_at": "2026-12-12 10:06:15 UTC",
+    "processed_at": "2026-12-12 10:06:15 UTC",
+    "google_autocomplete_url": "https://www.google.com/complete/search?q=Kubernetes+DevOps&gl=us&hl=en&client=chrome&dpr=1",
+    "raw_html_file": "https://serpapi.com/searches/_YaHhiG-2tkj8KODSQ65rQ55teDYoyHtRxmyA3Xesio/6b1d1c97e1bead50b3c35c05.html",
+    "prettify_html_file": "https://serpapi.com/searches/_YaHhiG-2tkj8KODSQ65rQ55teDYoyHtRxmyA3Xesio/6b1d1c97e1bead50b3c35c05.prettify",
+    "total_time_taken": 5.45
+  },
+  "search_parameters": {
+    "engine": "google_autocomplete",
+    "q": "Kubernetes DevOps",
+    "gl": "us",
+    "hl": "en"
+  },
+  "search_information": {
+    "autocomplete_results_state": "Showing completion results."
+  },
+  "suggestions": [
+    {
+      "value": "kubernetes devops engineer",
+      "relevance": 1250,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+engineer"
+    },
+    {
+      "value": "kubernetes devops interview questions",
+      "relevance": 601,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+interview+questions"
+    },
+    {
+      "value": "kubernetes devops jobs",
+      "relevance": 600,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+jobs"
+    },
+    {
+      "value": "kubernetes devops certification",
+      "relevance": 561,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+certification"
+    },
+    {
+      "value": "kubernetes devops salary",
+      "relevance": 560,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+salary"
+    },
+    {
+      "value": "kubernetes devops course",
+      "relevance": 559,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+course"
+    },
+    {
+      "value": "kubernetes devops tools",
+      "relevance": 558,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+tools"
+    },
+    {
+      "value": "kubernetes devops interview questions and answers",
+      "relevance": 557,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+interview+questions+and+answers"
+    },
+    {
+      "value": "kubernetes devops handbook",
+      "relevance": 556,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+handbook"
+    },
+    {
+      "value": "kubernetes devops engineer salary",
+      "relevance": 555,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+engineer+salary"
+    },
+    {
+      "value": "kubernetes devops project",
+      "relevance": 554,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+project"
+    },
+    {
+      "value": "kubernetes devops engineer jobs",
+      "relevance": 553,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+engineer+jobs"
+    },
+    {
+      "value": "kubernetes devopscube",
+      "relevance": 552,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devopscube"
+    },
+    {
+      "value": "kubernetes devops directive",
+      "relevance": 551,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+directive"
+    },
+    {
+      "value": "kubernetes devops agent",
+      "relevance": 550,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=kubernetes+devops+agent"
+    }
+  ],
+  "verbatim_relevance": 1300
+}

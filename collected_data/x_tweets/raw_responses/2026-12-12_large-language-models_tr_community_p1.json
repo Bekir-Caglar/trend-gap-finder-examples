@@ -1,0 +1,322 @@
+{
+  "search_metadata": {
+    "id": "6b1d0eb7e52c054c9f2d8c57",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/1Z2BUo-AOsqlQEWlSxJEbAjLA4lHb7H0Na6zP8G3Tu8/6b1d0eb7e52c054c9f2d8c57.json",
+    "markdown_endpoint": "https://serpapi.com/searches/1Z2BUo-AOsqlQEWlSxJEbAjLA4lHb7H0Na6zP8G3Tu8/6b1d0eb7e52c054c9f2d8c57.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/1Z2BUo-AOsqlQEWlSxJEbAjLA4lHb7H0Na6zP8G3Tu8/6b1d0eb7e52c054c9f2d8c57.json_with_pixel_position",
+    "created_at": "2026-12-12 09:07:03 UTC",
+    "processed_at": "2026-12-12 09:07:03 UTC",
+    "google_url": "https://www.google.com/search?q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22B%C3%BCy%C3%BCk+Dil+Modelleri%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&oq=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22B%C3%BCy%C3%BCk+Dil+Modelleri%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&hl=tr&gl=tr&start=10&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/1Z2BUo-AOsqlQEWlSxJEbAjLA4lHb7H0Na6zP8G3Tu8/6b1d0eb7e52c054c9f2d8c57.html",
+    "total_time_taken": 21.82
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "(site:x.com OR site:twitter.com) inurl:status \"Büyük Dil Modelleri\" (yapay zeka OR yazılım OR geliştirici OR rehber)",
+    "google_domain": "google.com",
+    "hl": "tr",
+    "gl": "tr",
+    "start": 10,
+    "device": "desktop",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "(site:x.com OR site:twitter.com) inurl:status \"Büyük Dil Modelleri\" (yapay zeka OR yazılım OR geliştirici OR rehber)",
+    "total_results": 239000,
+    "page_number": 2,
+    "time_taken_displayed": 0.21,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Dil modelleri neden halüsinasyon görüyor?",
+      "link": "https://openai.com/tr-TR/index/why-language-models-hallucinate/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://openai.com/tr-TR/index/why-language-models-hallucinate/&sa=U&ved=2ahUKEwiRmemYws2YAxXTlYkEHVdbDaM4ChAWegQIFxAB&usg=AOvVaw1NT9dob_HxyZ9zZBkfl0ZU",
+      "displayed_link": "https://openai.com › why-language-models-hallucinate",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABEElEQVR4AbTJIWyDQACG0d-rWsxENQ6Jwi0YFLIWRTKFxecc6pIzJzF4QTKDT23lSby5BPUt6ZJe2i1ze_aJP_x_-ly5_z2PU7ne1rIYm4_tR9YDsNeaFqP3l9wFx6AJgPLylLN6rrpEcBaiQko6dR_YDq4659po55SL8D1ujI0MLGpbl_K84nr8SWbSCBj5lNrvWewQCy1wU0gZsDV-ABi603nHtI9sJ0KW9d_paCxBjwy6wawyQiwdg2VPiZeBY5S10j3XjJRNoxWMqn20DB4tKeeWTUWhDfqJsX9rSRl0gLUQe20McpCSSwWAUxdBgaek0rQ6lQEwFS_JZ1cNebWFrVaElInLlNmv0TNpYgIAMy6KDbFgKo8AAAAASUVORK5CYII.png",
+      "date": "5 Eyl 2025",
+      "snippet": "Halüsinasyonlar bütün büyük dil modelleri için hâlâ temel bir sıkıntı ama azaltmak için çok uğraşıyoruz. Halüsinasyon nedir? Halüsinasyonlar ...",
+      "snippet_highlighted_words": [
+        "büyük dil modelleri"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Halüsinasyonlar bütün büyük dil modelleri için hâlâ temel bir sıkıntı ama azaltmak için çok uğraşıyoruz. Halüsinasyon nedir? Halüsinasyonlar ...",
+          "source_info_link": "https://openai.com/tr-TR/index/why-language-models-hallucinate/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABEElEQVR4AbTJIWyDQACG0d-rWsxENQ6Jwi0YFLIWRTKFxecc6pIzJzF4QTKDT23lSby5BPUt6ZJe2i1ze_aJP_x_-ly5_z2PU7ne1rIYm4_tR9YDsNeaFqP3l9wFx6AJgPLylLN6rrpEcBaiQko6dR_YDq4659po55SL8D1ujI0MLGpbl_K84nr8SWbSCBj5lNrvWewQCy1wU0gZsDV-ABi603nHtI9sJ0KW9d_paCxBjwy6wawyQiwdg2VPiZeBY5S10j3XjJRNoxWMqn20DB4tKeeWTUWhDfqJsX9rSRl0gLUQe20McpCSSwWAUxdBgaek0rQ6lQEwFS_JZ1cNebWFrVaElInLlNmv0TNpYgIAMy6KDbFgKo8AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cj9odHRwczovL29wZW5haS5jb20vdHItVFIvaW5kZXgvd2h5LWxhbmd1YWdlLW1vZGVscy1oYWxsdWNpbmF0ZS8SBBoCCAAa8AMSAggAGgAiACoAMgYIARICdHI6AEIECAEQIUoAWgByAHoAgkDKAwghEAAYACAAKgwKBWludXJsFeCrlkAqiAEKBnN0YXR1cxUA9pBAGgVjaGVjaxoEaW5mbxoIcHJvZ3Jlc3MaBHN0YXQaBXN0YXRlGgZzdGF0ZXMaBnN0YXRpcxoFc3RhdHMaBXN0YXR1GghzdGF0dXNlcxoGc3RhdMO8GgdzdGF0w7xzGglzdGF0w7xzw7waB3N0cmF0dXMaCHN0cmF0ZWppMj9odHRwczovL29wZW5haS5jb20vdHItVFIvaW5kZXgvd2h5LWxhbmd1YWdlLW1vZGVscy1oYWxsdWNpbmF0ZS86NURpbCBtb2RlbGxlcmkgbmVkZW4gaGFsw7xzaW5hc3lvbiBnw7Zyw7x5b3I_IC0gT3BlbkFJQq4BSGFsw7xzaW5hc3lvbmxhciBiw7x0w7xuIDxiPmLDvHnDvGsgZGlsIG1vZGVsbGVyaTwvYj4gacOnaW4gaMOibMOiIHRlbWVsIGJpciBzxLFrxLFudMSxIGFtYSBhemFsdG1hayBpw6dpbiDDp29rIHXEn3JhxZ_EsXlvcnV6LiBIYWzDvHNpbmFzeW9uIG5lZGlyPyBIYWzDvHNpbmFzeW9ubGFyJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cj9odHRwczovL29wZW5haS5jb20vdHItVFIvaW5kZXgvd2h5LWxhbmd1YWdlLW1vZGVscy1oYWxsdWNpbmF0ZS8SBBoCCAAa8AMSAggAGgAiACoAMgYIARICdHI6AEIECAEQIUoAWgByAHoAgkDKAwghEAAYACAAKgwKBWludXJsFeCrlkAqiAEKBnN0YXR1cxUA9pBAGgVjaGVjaxoEaW5mbxoIcHJvZ3Jlc3MaBHN0YXQaBXN0YXRlGgZzdGF0ZXMaBnN0YXRpcxoFc3RhdHMaBXN0YXR1GghzdGF0dXNlcxoGc3RhdMO8GgdzdGF0w7xzGglzdGF0w7xzw7waB3N0cmF0dXMaCHN0cmF0ZWppMj9odHRwczovL29wZW5haS5jb20vdHItVFIvaW5kZXgvd2h5LWxhbmd1YWdlLW1vZGVscy1oYWxsdWNpbmF0ZS86NURpbCBtb2RlbGxlcmkgbmVkZW4gaGFsw7xzaW5hc3lvbiBnw7Zyw7x5b3I_IC0gT3BlbkFJQq4BSGFsw7xzaW5hc3lvbmxhciBiw7x0w7xuIDxiPmLDvHnDvGsgZGlsIG1vZGVsbGVyaTwvYj4gacOnaW4gaMOibMOiIHRlbWVsIGJpciBzxLFrxLFudMSxIGFtYSBhemFsdG1hayBpw6dpbiDDp29rIHXEn3JhxZ_EsXlvcnV6LiBIYWzDvHNpbmFzeW9uIG5lZGlyPyBIYWzDvHNpbmFzeW9ubGFyJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "OpenAI"
+    },
+    {
+      "position": 2,
+      "title": "Evliya Çelebi Seyahatnamesi'nden Botanik Bilgi Çıkarımı",
+      "link": "https://dergipark.org.tr/tr/pub/akusosbil/article/1843063",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://dergipark.org.tr/tr/pub/akusosbil/article/1843063&sa=U&ved=2ahUKEwiRmemYws2YAxXTlYkEHVdbDaM4ChAWegQIGhAB&usg=AOvVaw3u56Px2rqVtQh5LWt4Oo2k",
+      "displayed_link": "https://dergipark.org.tr › pub › akusosbil › article",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAUVBMVEVHcEyiCD6iCD6iCD6iCD6iCD4zAhOiCD6iCD6iCD6iCD6iCD6iCD4-AxiiCD6iCD6iCD6iCD4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD6TUXeAAAAG3RSTlMAosnSbBoKkTz_SarkAyT1vBMTHzJfg3pCmI7exU8vAAAA1klEQVR4Ac2NVULAMBQEt5Z0q_HK_Q8KMRy-sInumwj-IU3btl3XNf0Qk2hTlGOWLclmakjOMS4k5VLCupEshxYAE9kBO9kDwEDuKHckMCYpSfVK9iSLXN_J-P6WJRQp38kpy_zxWzlmKVWP13J8_rPyLGdy_kCyvoq3sicpIXpy3wA0JNfqNhaWvn7MBRUxJGpch0HjS1Y8Y_ITYl0NVgsDZ0yuWY-wAgfcGYwHAoK5vEXmwhEErHfnbbyAd1GePku3OnECp7GrcCIWhLOx8hnr4_gpHgA8bQvwx6nopwAAAABJRU5ErkJggg.png",
+      "author": "yazan: GE Nas",
+      "snippet": "Büyük Dil Modelleri ile Tarihî Metinlerde Adlandırılmış Varlık Tanıma: Evliya Çelebi Seyahatnamesi'nden Botanik Bilgi Çıkarımı. Cilt: 28 Sayı ...",
+      "snippet_highlighted_words": [
+        "Büyük Dil Modelleri"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Büyük Dil Modelleri ile Tarihî Metinlerde Adlandırılmış Varlık Tanıma: Evliya Çelebi Seyahatnamesi'nden Botanik Bilgi Çıkarımı. Cilt: 28 Sayı ...",
+          "source_info_link": "https://dergipark.org.tr/tr/pub/akusosbil/article/1843063",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAUVBMVEVHcEyiCD6iCD6iCD6iCD6iCD4zAhOiCD6iCD6iCD6iCD6iCD6iCD4-AxiiCD6iCD6iCD6iCD4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD6TUXeAAAAG3RSTlMAosnSbBoKkTz_SarkAyT1vBMTHzJfg3pCmI7exU8vAAAA1klEQVR4Ac2NVULAMBQEt5Z0q_HK_Q8KMRy-sInumwj-IU3btl3XNf0Qk2hTlGOWLclmakjOMS4k5VLCupEshxYAE9kBO9kDwEDuKHckMCYpSfVK9iSLXN_J-P6WJRQp38kpy_zxWzlmKVWP13J8_rPyLGdy_kCyvoq3sicpIXpy3wA0JNfqNhaWvn7MBRUxJGpch0HjS1Y8Y_ITYl0NVgsDZ0yuWY-wAgfcGYwHAoK5vEXmwhEErHfnbbyAd1GePku3OnECp7GrcCIWhLOx8hnr4_gpHgA8bQvwx6nopwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjlodHRwczovL2RlcmdpcGFyay5vcmcudHIvdHIvcHViL2FrdXNvc2JpbC9hcnRpY2xlLzE4NDMwNjMSBBoCCAAa9wMSAggAGgAiACoAMgYIARICdHI6AEIECAEQIUoAWgByAHoAgkDRAwghEAAYACAAKgwKBWludXJsFVmXlUAqiAEKBnN0YXR1cxVwOY9AGgVjaGVjaxoEaW5mbxoIcHJvZ3Jlc3MaBHN0YXQaBXN0YXRlGgZzdGF0ZXMaBnN0YXRpcxoFc3RhdHMaBXN0YXR1GghzdGF0dXNlcxoGc3RhdMO8GgdzdGF0w7xzGglzdGF0w7xzw7waB3N0cmF0dXMaCHN0cmF0ZWppMjlodHRwczovL2RlcmdpcGFyay5vcmcudHIvdHIvcHViL2FrdXNvc2JpbC9hcnRpY2xlLzE4NDMwNjM6QEV2bGl5YSDDh2VsZWJpIFNleWFoYXRuYW1lc2kmIzM5O25kZW4gQm90YW5payBCaWxnaSDDh8Sxa2FyxLFtxLFCsAE8Yj5Cw7x5w7xrIERpbCBNb2RlbGxlcmk8L2I-IGlsZSBUYXJpaMOuIE1ldGlubGVyZGUgQWRsYW5kxLFyxLFsbcSxxZ8gVmFybMSxayBUYW7EsW1hOiBFdmxpeWEgw4dlbGViaSBTZXlhaGF0bmFtZXNpJiMzOTtuZGVuIEJvdGFuaWsgQmlsZ2kgw4fEsWthcsSxbcSxLiBDaWx0OiAyOCBTYXnEsSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjlodHRwczovL2RlcmdpcGFyay5vcmcudHIvdHIvcHViL2FrdXNvc2JpbC9hcnRpY2xlLzE4NDMwNjMSBBoCCAAa9wMSAggAGgAiACoAMgYIARICdHI6AEIECAEQIUoAWgByAHoAgkDRAwghEAAYACAAKgwKBWludXJsFVmXlUAqiAEKBnN0YXR1cxVwOY9AGgVjaGVjaxoEaW5mbxoIcHJvZ3Jlc3MaBHN0YXQaBXN0YXRlGgZzdGF0ZXMaBnN0YXRpcxoFc3RhdHMaBXN0YXR1GghzdGF0dXNlcxoGc3RhdMO8GgdzdGF0w7xzGglzdGF0w7xzw7waB3N0cmF0dXMaCHN0cmF0ZWppMjlodHRwczovL2RlcmdpcGFyay5vcmcudHIvdHIvcHViL2FrdXNvc2JpbC9hcnRpY2xlLzE4NDMwNjM6QEV2bGl5YSDDh2VsZWJpIFNleWFoYXRuYW1lc2kmIzM5O25kZW4gQm90YW5payBCaWxnaSDDh8Sxa2FyxLFtxLFCsAE8Yj5Cw7x5w7xrIERpbCBNb2RlbGxlcmk8L2I-IGlsZSBUYXJpaMOuIE1ldGlubGVyZGUgQWRsYW5kxLFyxLFsbcSxxZ8gVmFybMSxayBUYW7EsW1hOiBFdmxpeWEgw4dlbGViaSBTZXlhaGF0bmFtZXNpJiMzOTtuZGVuIEJvdGFuaWsgQmlsZ2kgw4fEsWthcsSxbcSxLiBDaWx0OiAyOCBTYXnEsSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "DergiPark"
+    },
+    {
+      "position": 3,
+      "title": "Radeon V620 32GB, büyük dil modelleri (LLM) için alınır mı?",
+      "link": "https://www.reddit.com/r/ROCm/comments/1tx1iha/is_the_radeon_v620_32gb_good_buy_for_llm/?tl=tr",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.reddit.com/r/ROCm/comments/1tx1iha/is_the_radeon_v620_32gb_good_buy_for_llm/%3Ftl%3Dtr&sa=U&ved=2ahUKEwiRmemYws2YAxXTlYkEHVdbDaM4ChAWegQIHhAB&usg=AOvVaw0NjVc3_m6djWnqS0KB2Z4X",
+      "displayed_link": "20+ yorum",
+      "date": "6 ay önce",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png",
+      "snippet": "Bu satışla bir ilgim yok ama düşündüm de, yatırım yapmak için ucuz ve iyi bir kart mı? 6800 XT ile tecrübem var. https://www.reddit.com/r/homelabsa ...",
+      "about_this_result": {
+        "source": {
+          "description": "Radeon V620 32GB, büyük dil modelleri (LLM) için alınır mı? Bu satışla bir ilgim yok ama düşündüm de, yatırım yapmak için ucuz ve iyi bir ...",
+          "source_info_link": "https://www.reddit.com/r/ROCm/comments/1tx1iha/is_the_radeon_v620_32gb_good_buy_for_llm/?tl=tr",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cl5odHRwczovL3d3dy5yZWRkaXQuY29tL3IvUk9DbS9jb21tZW50cy8xdHgxaWhhL2lzX3RoZV9yYWRlb25fdjYyMF8zMmdiX2dvb2RfYnV5X2Zvcl9sbG0vP3RsPXRyEgQaAggAGpoEEgAaACIAKgAyBggDEgJ0cjoAQgQIARAhSgBaAHIAegCCQPYDCCEQABgAIAAqDAoFaW51cmwV4mJuQCqIAQoGc3RhdHVzFYhudEAaBWNoZWNrGgRpbmZvGghwcm9ncmVzcxoEc3RhdBoFc3RhdGUaBnN0YXRlcxoGc3RhdGlzGgVzdGF0cxoFc3RhdHUaCHN0YXR1c2VzGgZzdGF0w7waB3N0YXTDvHMaCXN0YXTDvHPDvBoHc3RyYXR1cxoIc3RyYXRlamkyXmh0dHBzOi8vd3d3LnJlZGRpdC5jb20vci9ST0NtL2NvbW1lbnRzLzF0eDFpaGEvaXNfdGhlX3JhZGVvbl92NjIwXzMyZ2JfZ29vZF9idXlfZm9yX2xsbS8_dGw9dHI6SFJhZGVvbiBWNjIwIDMyR0IsIDxiPmLDvHnDvGsgZGlsIG1vZGVsbGVyaTwvYj4gKExMTSkgacOnaW4gYWzEsW7EsXIgbcSxP0KoAVJhZGVvbiBWNjIwIDMyR0IsIDxiPmLDvHnDvGsgZGlsIG1vZGVsbGVyaTwvYj4gKExMTSkgacOnaW4gYWzEsW7EsXIgbcSxPyBCdSBzYXTEscWfbGEgYmlyIGlsZ2ltIHlvayBhbWEgZMO8xZ_DvG5kw7xtIGRlLCB5YXTEsXLEsW0geWFwbWFrIGnDp2luIHVjdXogdmUgaXlpIGJpciZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cl5odHRwczovL3d3dy5yZWRkaXQuY29tL3IvUk9DbS9jb21tZW50cy8xdHgxaWhhL2lzX3RoZV9yYWRlb25fdjYyMF8zMmdiX2dvb2RfYnV5X2Zvcl9sbG0vP3RsPXRyEgQaAggAGpoEEgAaACIAKgAyBggDEgJ0cjoAQgQIARAhSgBaAHIAegCCQPYDCCEQABgAIAAqDAoFaW51cmwV4mJuQCqIAQoGc3RhdHVzFYhudEAaBWNoZWNrGgRpbmZvGghwcm9ncmVzcxoEc3RhdBoFc3RhdGUaBnN0YXRlcxoGc3RhdGlzGgVzdGF0cxoFc3RhdHUaCHN0YXR1c2VzGgZzdGF0w7waB3N0YXTDvHMaCXN0YXTDvHPDvBoHc3RyYXR1cxoIc3RyYXRlamkyXmh0dHBzOi8vd3d3LnJlZGRpdC5jb20vci9ST0NtL2NvbW1lbnRzLzF0eDFpaGEvaXNfdGhlX3JhZGVvbl92NjIwXzMyZ2JfZ29vZF9idXlfZm9yX2xsbS8_dGw9dHI6SFJhZGVvbiBWNjIwIDMyR0IsIDxiPmLDvHnDvGsgZGlsIG1vZGVsbGVyaTwvYj4gKExMTSkgacOnaW4gYWzEsW7EsXIgbcSxP0KoAVJhZGVvbiBWNjIwIDMyR0IsIDxiPmLDvHnDvGsgZGlsIG1vZGVsbGVyaTwvYj4gKExMTSkgacOnaW4gYWzEsW7EsXIgbcSxPyBCdSBzYXTEscWfbGEgYmlyIGlsZ2ltIHlvayBhbWEgZMO8xZ_DvG5kw7xtIGRlLCB5YXTEsXLEsW0geWFwbWFrIGnDp2luIHVjdXogdmUgaXlpIGJpciZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "Reddit · r/ROCm"
+    },
+    {
+      "position": 4,
+      "title": "Büyük Dil Modelleri (LLM) ile Sesli Asistan Atölyesi",
+      "link": "https://www.btkakademi.gov.tr/portal/course/buyuk-dil-modelleri-llm-ile-sesli-asistan-atolyesi-58679",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.btkakademi.gov.tr/portal/course/buyuk-dil-modelleri-llm-ile-sesli-asistan-atolyesi-58679&sa=U&ved=2ahUKEwiRmemYws2YAxXTlYkEHVdbDaM4ChAWegQIFhAB&usg=AOvVaw2xk3wQd_Ij9D89-dFI5-f4",
+      "displayed_link": "https://www.btkakademi.gov.tr › portal › course › buyu...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEVHcEw0nrQ0nrQ0nrQ0nrQ0nrQ0nrQ0nrQ0nrQ0nrQ0nrQ0nrQ0nrQ0nrQ0nrSzfJDaAAAAD3RSTlMADS-6_4cbrVLDaKHLQur7fLqhAAAAlElEQVR4AWMAAkYGFKAsgMJVCUPlljagcMvNULlTE7iQubMP7kHh-vpQwHVG5T5LQuZ6xO5AkQ15BfdHClB2iV8gjMu1fbbH1lkX4aovz_ZgaAqFqxYGchn6FsC4yWDuAxRuiBuC6-ul7uIE40rP9nVxcYHLclmDuHC9bKtBXLjJDKJArjcitBmXufgsRA5NQUEwBQC32zRvH6Vu8QAAAABJRU5ErkJggg.png",
+      "snippet": "Program boyunca önce LLM (büyük dil modelleri) kavramları, avantajları ve sesli asistanların temel çalışma akışı anlatılır. Ardından Python ortamının kurulumu, ...",
+      "snippet_highlighted_words": [
+        "büyük dil modelleri"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Program boyunca önce LLM (büyük dil modelleri) kavramları, avantajları ve sesli asistanların temel çalışma akışı anlatılır. Ardından Python ortamının kurulumu, ...",
+          "source_info_link": "https://www.btkakademi.gov.tr/portal/course/buyuk-dil-modelleri-llm-ile-sesli-asistan-atolyesi-58679",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAALVBMVEVHcEw0nrQ0nrQ0nrQ0nrQ0nrQ0nrQ0nrQ0nrQ0nrQ0nrQ0nrQ0nrQ0nrQ0nrSzfJDaAAAAD3RSTlMADS-6_4cbrVLDaKHLQur7fLqhAAAAlElEQVR4AWMAAkYGFKAsgMJVCUPlljagcMvNULlTE7iQubMP7kHh-vpQwHVG5T5LQuZ6xO5AkQ15BfdHClB2iV8gjMu1fbbH1lkX4aovz_ZgaAqFqxYGchn6FsC4yWDuAxRuiBuC6-ul7uIE40rP9nVxcYHLclmDuHC9bKtBXLjJDKJArjcitBmXufgsRA5NQUEwBQC32zRvH6Vu8QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmRodHRwczovL3d3dy5idGtha2FkZW1pLmdvdi50ci9wb3J0YWwvY291cnNlL2J1eXVrLWRpbC1tb2RlbGxlcmktbGxtLWlsZS1zZXNsaS1hc2lzdGFuLWF0b2x5ZXNpLTU4Njc5EgQaAggAGrgEEgAaACIAKgAyBggBEgJ0cjoAQgQIARAhSgBaAHIAegCCQJQECCEQABgAIAAqDAoFaW51cmwVaMxSQCqIAQoGc3RhdHVzFYvmKUAaBWNoZWNrGgRpbmZvGghwcm9ncmVzcxoEc3RhdBoFc3RhdGUaBnN0YXRlcxoGc3RhdGlzGgVzdGF0cxoFc3RhdHUaCHN0YXR1c2VzGgZzdGF0w7waB3N0YXTDvHMaCXN0YXTDvHPDvBoHc3RyYXR1cxoIc3RyYXRlamkyZGh0dHBzOi8vd3d3LmJ0a2FrYWRlbWkuZ292LnRyL3BvcnRhbC9jb3Vyc2UvYnV5dWstZGlsLW1vZGVsbGVyaS1sbG0taWxlLXNlc2xpLWFzaXN0YW4tYXRvbHllc2ktNTg2Nzk6SDxiPkLDvHnDvGsgRGlsIE1vZGVsbGVyaTwvYj4gKExMTSkgaWxlIFNlc2xpIEFzaXN0YW4gQXTDtmx5ZXNpIC0gQWthZGVtaULAAVByb2dyYW0gYm95dW5jYSDDtm5jZSBMTE0gKDxiPmLDvHnDvGsgZGlsIG1vZGVsbGVyaTwvYj4pIGthdnJhbWxhcsSxLCBhdmFudGFqbGFyxLEgdmUgc2VzbGkgYXNpc3RhbmxhcsSxbiB0ZW1lbCDDp2FsxLHFn21hIGFrxLHFn8SxIGFubGF0xLFsxLFyLiBBcmTEsW5kYW4gUHl0aG9uIG9ydGFtxLFuxLFuIGt1cnVsdW11LCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmRodHRwczovL3d3dy5idGtha2FkZW1pLmdvdi50ci9wb3J0YWwvY291cnNlL2J1eXVrLWRpbC1tb2RlbGxlcmktbGxtLWlsZS1zZXNsaS1hc2lzdGFuLWF0b2x5ZXNpLTU4Njc5EgQaAggAGrgEEgAaACIAKgAyBggBEgJ0cjoAQgQIARAhSgBaAHIAegCCQJQECCEQABgAIAAqDAoFaW51cmwVaMxSQCqIAQoGc3RhdHVzFYvmKUAaBWNoZWNrGgRpbmZvGghwcm9ncmVzcxoEc3RhdBoFc3RhdGUaBnN0YXRlcxoGc3RhdGlzGgVzdGF0cxoFc3RhdHUaCHN0YXR1c2VzGgZzdGF0w7waB3N0YXTDvHMaCXN0YXTDvHPDvBoHc3RyYXR1cxoIc3RyYXRlamkyZGh0dHBzOi8vd3d3LmJ0a2FrYWRlbWkuZ292LnRyL3BvcnRhbC9jb3Vyc2UvYnV5dWstZGlsLW1vZGVsbGVyaS1sbG0taWxlLXNlc2xpLWFzaXN0YW4tYXRvbHllc2ktNTg2Nzk6SDxiPkLDvHnDvGsgRGlsIE1vZGVsbGVyaTwvYj4gKExMTSkgaWxlIFNlc2xpIEFzaXN0YW4gQXTDtmx5ZXNpIC0gQWthZGVtaULAAVByb2dyYW0gYm95dW5jYSDDtm5jZSBMTE0gKDxiPmLDvHnDvGsgZGlsIG1vZGVsbGVyaTwvYj4pIGthdnJhbWxhcsSxLCBhdmFudGFqbGFyxLEgdmUgc2VzbGkgYXNpc3RhbmxhcsSxbiB0ZW1lbCDDp2FsxLHFn21hIGFrxLHFn8SxIGFubGF0xLFsxLFyLiBBcmTEsW5kYW4gUHl0aG9uIG9ydGFtxLFuxLFuIGt1cnVsdW11LCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "BTK Akademi"
+    },
+    {
+      "position": 5,
+      "title": "LLM- GENİŞ DİL MODELLERİ NEDİR?",
+      "link": "https://www.youtube.com/watch?v=SJayRsmT6n4",
+      "displayed_link": "1,3 B+ görüntüleme",
+      "date": "1 yıl önce",
+      "thumbnail": "https://serpapi.com/searches/6b1d0eb7e52c054c9f2d8c57/images/Y9qsOvHxFmGDrLSL5MjP0u4C_RpDxhfmNFmyJLdQniI.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "How Does AI Work? · Ders 1: LLM ile İlgili Temel Terminoloji, Önemli Makaleler ve Siteler · LLM Nedir? · Büyük Dil Modelleri: Yapay Zeka Nasıl ...",
+      "duration": "15:39",
+      "about_this_result": {
+        "source": {
+          "description": "How Does AI Work? · Ders 1: LLM ile İlgili Temel Terminoloji, Önemli Makaleler ve Siteler · LLM Nedir? · Büyük Dil Modelleri: Yapay Zeka Nasıl ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PVNKYXlSc21UNm40EhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PVNKYXlSc21UNm40EhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "source": "YouTube · statsankara"
+    },
+    {
+      "position": 6,
+      "title": "Açık kaynak kodlu Büyük Dil Modelleri'ni (LLM) ticari olarak ...",
+      "link": "https://www.reddit.com/r/LocalLLaMA/comments/1cub6sg/who_is_using_opensource_llms_commercially/?tl=tr",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.reddit.com/r/LocalLLaMA/comments/1cub6sg/who_is_using_opensource_llms_commercially/%3Ftl%3Dtr&sa=U&ved=2ahUKEwiRmemYws2YAxXTlYkEHVdbDaM4ChAWegQIMBAB&usg=AOvVaw3cQ2EAfkR_1BxyFQVn-NzF",
+      "displayed_link": "70+ yorum",
+      "date": "2 yıl önce",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png",
+      "snippet": "Açık kaynak kodlu LLM'leri ticari bir ortamda kullanan (bir ürün/hizmet satıyorsunuz ve perde arkasında açık kaynak kodlu LLM'ler kullanılıyor) ...",
+      "about_this_result": {
+        "source": {
+          "description": "Büyük dil modelleri (LLM'ler) keyfi metin üretebiliyor, bu yüzden model eğitim çiftlerini, çıktı tarihinin her zaman 1 gün eklenmiş olarak ...",
+          "source_info_link": "https://www.reddit.com/r/LocalLLaMA/comments/1cub6sg/who_is_using_opensource_llms_commercially/?tl=tr",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmVodHRwczovL3d3dy5yZWRkaXQuY29tL3IvTG9jYWxMTGFNQS9jb21tZW50cy8xY3ViNnNnL3dob19pc191c2luZ19vcGVuc291cmNlX2xsbXNfY29tbWVyY2lhbGx5Lz90bD10chIEGgIIABqpBBIAGgAiACoAMgYIAxICdHI6AEIECAEQIUoAWgByAHoAgkCFBAghEAAYACAAKgwKBWludXJsFdqveUAqiAEKBnN0YXR1cxXF4HhAGgVjaGVjaxoEaW5mbxoIcHJvZ3Jlc3MaBHN0YXQaBXN0YXRlGgZzdGF0ZXMaBnN0YXRpcxoFc3RhdHMaBXN0YXR1GghzdGF0dXNlcxoGc3RhdMO8GgdzdGF0w7xzGglzdGF0w7xzw7waB3N0cmF0dXMaCHN0cmF0ZWppMmVodHRwczovL3d3dy5yZWRkaXQuY29tL3IvTG9jYWxMTGFNQS9jb21tZW50cy8xY3ViNnNnL3dob19pc191c2luZ19vcGVuc291cmNlX2xsbXNfY29tbWVyY2lhbGx5Lz90bD10cjpPQcOnxLFrIGtheW5hayBrb2RsdSA8Yj5Cw7x5w7xrIERpbCBNb2RlbGxlcmk8L2I-JiMzOTtuaSAoTExNKSB0aWNhcmkgb2xhcmFrIC4uLkKpATxiPkLDvHnDvGsgZGlsIG1vZGVsbGVyaTwvYj4gKExMTSYjMzk7bGVyKSBrZXlmaSBtZXRpbiDDvHJldGViaWxpeW9yLCBidSB5w7x6ZGVuIG1vZGVsIGXEn2l0aW0gw6dpZnRsZXJpbmksIMOnxLFrdMSxIHRhcmloaW5pbiBoZXIgemFtYW4gMSBnw7xuIGVrbGVubWnFnyBvbGFyYWsmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmVodHRwczovL3d3dy5yZWRkaXQuY29tL3IvTG9jYWxMTGFNQS9jb21tZW50cy8xY3ViNnNnL3dob19pc191c2luZ19vcGVuc291cmNlX2xsbXNfY29tbWVyY2lhbGx5Lz90bD10chIEGgIIABqpBBIAGgAiACoAMgYIAxICdHI6AEIECAEQIUoAWgByAHoAgkCFBAghEAAYACAAKgwKBWludXJsFdqveUAqiAEKBnN0YXR1cxXF4HhAGgVjaGVjaxoEaW5mbxoIcHJvZ3Jlc3MaBHN0YXQaBXN0YXRlGgZzdGF0ZXMaBnN0YXRpcxoFc3RhdHMaBXN0YXR1GghzdGF0dXNlcxoGc3RhdMO8GgdzdGF0w7xzGglzdGF0w7xzw7waB3N0cmF0dXMaCHN0cmF0ZWppMmVodHRwczovL3d3dy5yZWRkaXQuY29tL3IvTG9jYWxMTGFNQS9jb21tZW50cy8xY3ViNnNnL3dob19pc191c2luZ19vcGVuc291cmNlX2xsbXNfY29tbWVyY2lhbGx5Lz90bD10cjpPQcOnxLFrIGtheW5hayBrb2RsdSA8Yj5Cw7x5w7xrIERpbCBNb2RlbGxlcmk8L2I-JiMzOTtuaSAoTExNKSB0aWNhcmkgb2xhcmFrIC4uLkKpATxiPkLDvHnDvGsgZGlsIG1vZGVsbGVyaTwvYj4gKExMTSYjMzk7bGVyKSBrZXlmaSBtZXRpbiDDvHJldGViaWxpeW9yLCBidSB5w7x6ZGVuIG1vZGVsIGXEn2l0aW0gw6dpZnRsZXJpbmksIMOnxLFrdMSxIHRhcmloaW5pbiBoZXIgemFtYW4gMSBnw7xuIGVrbGVubWnFnyBvbGFyYWsmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "Reddit · r/LocalLLaMA"
+    },
+    {
+      "position": 7,
+      "title": "Çalıştay: Osmanlı ve Türkiye Çalışmalarında Doğal Dil İşleme ...",
+      "link": "https://gk.iyte.edu.tr/etkinlik/calistay-osmanli-ve-turkiye-calismalarinda-dogal-dil-isleme-ve-buyuk-dil-modelleri/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://gk.iyte.edu.tr/etkinlik/calistay-osmanli-ve-turkiye-calismalarinda-dogal-dil-isleme-ve-buyuk-dil-modelleri/&sa=U&ved=2ahUKEwiRmemYws2YAxXTlYkEHVdbDaM4ChAWegQIJBAB&usg=AOvVaw2TO09IVRRbQ9VSPtUojQxl",
+      "displayed_link": "https://gk.iyte.edu.tr › etkinlik › calistay-osmanli-ve-tur...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEX____t7-_m5OTb2dnYsrW0YGjEeoHKkZb19_fHysrQo6ewUluvsrLjx8rHhougIi2WAAqZDB2bEyGpQkrAcXiZBxqmN0Bu5okxAAABgElEQVR4AW1SB2LEIAwD2wybsMf_n1qguz1lR3gJqR_QgAhavYAmY6xz1hj6y3tnCD1rBkAy4n9yGAiR4UEEZlQU4JuLAfcClGRtEmBkCPgd5x8Em3bFXTXZyAifsT7go8m6XC6ys4S4Ay7pCHZGU2qrve9bGYlAkRxOG8XRbq62GcJsdbMDAI3eJNGD1pU6cslEreRRi7OshTZpNMSUa82utxhnd_t9JXzAnKzI4kprc8UgFOKarRVH7I1XYEGnnXXmHCQ5CTnPnTchD1DgGK0tPVCUVEqSSKGXZLVPm0xKjXeSXNn5PkjkQ1qPN22r72lru2kBdlpv-KHTUOmnoR77bUi8Nv6MgjGtM8rKMdb1MQqzOSKI_hBhHhHmuwgIQlc-cGhHmZ_yzSMfY7iGEAItafwQ3kbWIupd-fctW-ViuUGs42nnAIJmH89mp3tFzxzg2wpAS4EcJxCoFb9tsgHmVPCIyCebGFA_4MWI98CI-r6-MPVIabww9YWHjZ9Bb-kUFxriPFqHAAAAAElFTkSuQmCC.png",
+      "snippet": "GENEL KÜLTÜR DERSLERİ BÖLÜMÜ · Çalıştay: Osmanlı ve Türkiye Çalışmalarında Doğal Dil İşleme ve Büyük Dil Modelleri (10 Ekim 2025) · Duyurular.",
+      "snippet_highlighted_words": [
+        "Büyük Dil Modelleri"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "GENEL KÜLTÜR DERSLERİ BÖLÜMÜ · Çalıştay: Osmanlı ve Türkiye Çalışmalarında Doğal Dil İşleme ve Büyük Dil Modelleri (10 Ekim 2025) · Duyurular.",
+          "source_info_link": "https://gk.iyte.edu.tr/etkinlik/calistay-osmanli-ve-turkiye-calismalarinda-dogal-dil-isleme-ve-buyuk-dil-modelleri/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEX____t7-_m5OTb2dnYsrW0YGjEeoHKkZb19_fHysrQo6ewUluvsrLjx8rHhougIi2WAAqZDB2bEyGpQkrAcXiZBxqmN0Bu5okxAAABgElEQVR4AW1SB2LEIAwD2wybsMf_n1qguz1lR3gJqR_QgAhavYAmY6xz1hj6y3tnCD1rBkAy4n9yGAiR4UEEZlQU4JuLAfcClGRtEmBkCPgd5x8Em3bFXTXZyAifsT7go8m6XC6ys4S4Ay7pCHZGU2qrve9bGYlAkRxOG8XRbq62GcJsdbMDAI3eJNGD1pU6cslEreRRi7OshTZpNMSUa82utxhnd_t9JXzAnKzI4kprc8UgFOKarRVH7I1XYEGnnXXmHCQ5CTnPnTchD1DgGK0tPVCUVEqSSKGXZLVPm0xKjXeSXNn5PkjkQ1qPN22r72lru2kBdlpv-KHTUOmnoR77bUi8Nv6MgjGtM8rKMdb1MQqzOSKI_hBhHhHmuwgIQlc-cGhHmZ_yzSMfY7iGEAItafwQ3kbWIupd-fctW-ViuUGs42nnAIJmH89mp3tFzxzg2wpAS4EcJxCoFb9tsgHmVPCIyCebGFA_4MWI98CI-r6-MPVIabww9YWHjZ9Bb-kUFxriPFqHAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CnNodHRwczovL2drLml5dGUuZWR1LnRyL2V0a2lubGlrL2NhbGlzdGF5LW9zbWFubGktdmUtdHVya2l5ZS1jYWxpc21hbGFyaW5kYS1kb2dhbC1kaWwtaXNsZW1lLXZlLWJ1eXVrLWRpbC1tb2RlbGxlcmkvEgQaAggAGsIEEgAaACIAKgAyBggBEgJ0cjoAQgQIARAhSgBaAHIAegCCQJ4ECCEQABgAIAAqDAoFaW51cmwVzC6rQCqIAQoGc3RhdHVzFcdFj0AaBWNoZWNrGgRpbmZvGghwcm9ncmVzcxoEc3RhdBoFc3RhdGUaBnN0YXRlcxoGc3RhdGlzGgVzdGF0cxoFc3RhdHUaCHN0YXR1c2VzGgZzdGF0w7waB3N0YXTDvHMaCXN0YXTDvHPDvBoHc3RyYXR1cxoIc3RyYXRlamkyc2h0dHBzOi8vZ2suaXl0ZS5lZHUudHIvZXRraW5saWsvY2FsaXN0YXktb3NtYW5saS12ZS10dXJraXllLWNhbGlzbWFsYXJpbmRhLWRvZ2FsLWRpbC1pc2xlbWUtdmUtYnV5dWstZGlsLW1vZGVsbGVyaS86TMOHYWzEscWfdGF5OiBPc21hbmzEsSB2ZSBUw7xya2l5ZSDDh2FsxLHFn21hbGFyxLFuZGEgRG_En2FsIERpbCDEsMWfbGVtZSAuLi5CtwFHRU5FTCBLw5xMVMOcUiBERVJTTEVSxLAgQsOWTMOcTcOcICZtaWRkb3Q7IMOHYWzEscWfdGF5OiBPc21hbmzEsSB2ZSBUw7xya2l5ZSDDh2FsxLHFn21hbGFyxLFuZGEgRG_En2FsIERpbCDEsMWfbGVtZSB2ZSA8Yj5Cw7x5w7xrIERpbCBNb2RlbGxlcmk8L2I-ICgxMCBFa2ltIDIwMjUpICZtaWRkb3Q7IER1eXVydWxhci4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CnNodHRwczovL2drLml5dGUuZWR1LnRyL2V0a2lubGlrL2NhbGlzdGF5LW9zbWFubGktdmUtdHVya2l5ZS1jYWxpc21hbGFyaW5kYS1kb2dhbC1kaWwtaXNsZW1lLXZlLWJ1eXVrLWRpbC1tb2RlbGxlcmkvEgQaAggAGsIEEgAaACIAKgAyBggBEgJ0cjoAQgQIARAhSgBaAHIAegCCQJ4ECCEQABgAIAAqDAoFaW51cmwVzC6rQCqIAQoGc3RhdHVzFcdFj0AaBWNoZWNrGgRpbmZvGghwcm9ncmVzcxoEc3RhdBoFc3RhdGUaBnN0YXRlcxoGc3RhdGlzGgVzdGF0cxoFc3RhdHUaCHN0YXR1c2VzGgZzdGF0w7waB3N0YXTDvHMaCXN0YXTDvHPDvBoHc3RyYXR1cxoIc3RyYXRlamkyc2h0dHBzOi8vZ2suaXl0ZS5lZHUudHIvZXRraW5saWsvY2FsaXN0YXktb3NtYW5saS12ZS10dXJraXllLWNhbGlzbWFsYXJpbmRhLWRvZ2FsLWRpbC1pc2xlbWUtdmUtYnV5dWstZGlsLW1vZGVsbGVyaS86TMOHYWzEscWfdGF5OiBPc21hbmzEsSB2ZSBUw7xya2l5ZSDDh2FsxLHFn21hbGFyxLFuZGEgRG_En2FsIERpbCDEsMWfbGVtZSAuLi5CtwFHRU5FTCBLw5xMVMOcUiBERVJTTEVSxLAgQsOWTMOcTcOcICZtaWRkb3Q7IMOHYWzEscWfdGF5OiBPc21hbmzEsSB2ZSBUw7xya2l5ZSDDh2FsxLHFn21hbGFyxLFuZGEgRG_En2FsIERpbCDEsMWfbGVtZSB2ZSA8Yj5Cw7x5w7xrIERpbCBNb2RlbGxlcmk8L2I-ICgxMCBFa2ltIDIwMjUpICZtaWRkb3Q7IER1eXVydWxhci4iAhABSABYAGgA",
+      "source": "İzmir Yüksek Teknoloji Enstitüsü"
+    },
+    {
+      "position": 8,
+      "title": "Eski ekran kartı (RTX 3070), onu kendi kendine barındırılan ...",
+      "link": "https://www.reddit.com/r/selfhosted/comments/1tpbhab/old_gpu_rtx_3070_how_can_i_repurpose_it_for/?tl=tr",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.reddit.com/r/selfhosted/comments/1tpbhab/old_gpu_rtx_3070_how_can_i_repurpose_it_for/%3Ftl%3Dtr&sa=U&ved=2ahUKEwiRmemYws2YAxXTlYkEHVdbDaM4ChAWegQIKRAB&usg=AOvVaw0v1v3xHMW2t5TyOO_cer93",
+      "displayed_link": "10+ yorum",
+      "date": "6 ay önce",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png",
+      "snippet": "Kendi sunucumda yapay zeka/büyük dil modelleri işlerine biraz dalmak istiyorum, başlamak için iyi bir yol önerir misiniz? Bunu, eski bir 8 ...",
+      "snippet_highlighted_words": [
+        "yapay zeka",
+        "büyük dil modelleri"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Kendi sunucumda yapay zeka/büyük dil modelleri işlerine biraz dalmak istiyorum, başlamak için iyi bir yol önerir misiniz? Bunu, eski bir 8 ...",
+          "source_info_link": "https://www.reddit.com/r/selfhosted/comments/1tpbhab/old_gpu_rtx_3070_how_can_i_repurpose_it_for/?tl=tr",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmdodHRwczovL3d3dy5yZWRkaXQuY29tL3Ivc2VsZmhvc3RlZC9jb21tZW50cy8xdHBiaGFiL29sZF9ncHVfcnR4XzMwNzBfaG93X2Nhbl9pX3JlcHVycG9zZV9pdF9mb3IvP3RsPXRyEgQaAggAGp0EEgAaACIAKgAyBggDEgJ0cjoAQgQIARAhSgBaAHIAegCCQPkDCCEQABgAIAAqDAoFaW51cmwVDliAQCqIAQoGc3RhdHVzFVLEjUAaBWNoZWNrGgRpbmZvGghwcm9ncmVzcxoEc3RhdBoFc3RhdGUaBnN0YXRlcxoGc3RhdGlzGgVzdGF0cxoFc3RhdHUaCHN0YXR1c2VzGgZzdGF0w7waB3N0YXTDvHMaCXN0YXTDvHPDvBoHc3RyYXR1cxoIc3RyYXRlamkyZ2h0dHBzOi8vd3d3LnJlZGRpdC5jb20vci9zZWxmaG9zdGVkL2NvbW1lbnRzLzF0cGJoYWIvb2xkX2dwdV9ydHhfMzA3MF9ob3dfY2FuX2lfcmVwdXJwb3NlX2l0X2Zvci8_dGw9dHI6Q0Vza2kgZWtyYW4ga2FydMSxIChSVFggMzA3MCksIG9udSBrZW5kaSBrZW5kaW5lIGJhcsSxbmTEsXLEsWxhbiAuLi5CpwFLZW5kaSBzdW51Y3VtZGEgPGI-eWFwYXkgemVrYTwvYj4vPGI-YsO8ecO8ayBkaWwgbW9kZWxsZXJpPC9iPiBpxZ9sZXJpbmUgYmlyYXogZGFsbWFrIGlzdGl5b3J1bSwgYmHFn2xhbWFrIGnDp2luIGl5aSBiaXIgeW9sIMO2bmVyaXIgbWlzaW5pej8gQnVudSwgZXNraSBiaXIgOCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmdodHRwczovL3d3dy5yZWRkaXQuY29tL3Ivc2VsZmhvc3RlZC9jb21tZW50cy8xdHBiaGFiL29sZF9ncHVfcnR4XzMwNzBfaG93X2Nhbl9pX3JlcHVycG9zZV9pdF9mb3IvP3RsPXRyEgQaAggAGp0EEgAaACIAKgAyBggDEgJ0cjoAQgQIARAhSgBaAHIAegCCQPkDCCEQABgAIAAqDAoFaW51cmwVDliAQCqIAQoGc3RhdHVzFVLEjUAaBWNoZWNrGgRpbmZvGghwcm9ncmVzcxoEc3RhdBoFc3RhdGUaBnN0YXRlcxoGc3RhdGlzGgVzdGF0cxoFc3RhdHUaCHN0YXR1c2VzGgZzdGF0w7waB3N0YXTDvHMaCXN0YXTDvHPDvBoHc3RyYXR1cxoIc3RyYXRlamkyZ2h0dHBzOi8vd3d3LnJlZGRpdC5jb20vci9zZWxmaG9zdGVkL2NvbW1lbnRzLzF0cGJoYWIvb2xkX2dwdV9ydHhfMzA3MF9ob3dfY2FuX2lfcmVwdXJwb3NlX2l0X2Zvci8_dGw9dHI6Q0Vza2kgZWtyYW4ga2FydMSxIChSVFggMzA3MCksIG9udSBrZW5kaSBrZW5kaW5lIGJhcsSxbmTEsXLEsWxhbiAuLi5CpwFLZW5kaSBzdW51Y3VtZGEgPGI-eWFwYXkgemVrYTwvYj4vPGI-YsO8ecO8ayBkaWwgbW9kZWxsZXJpPC9iPiBpxZ9sZXJpbmUgYmlyYXogZGFsbWFrIGlzdGl5b3J1bSwgYmHFn2xhbWFrIGnDp2luIGl5aSBiaXIgeW9sIMO2bmVyaXIgbWlzaW5pej8gQnVudSwgZXNraSBiaXIgOCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "Reddit · r/selfhosted"
+    },
+    {
+      "position": 9,
+      "title": "Kurumlar için Açık Kaynak Büyük Dil Modelleri",
+      "link": "https://www.youtube.com/watch?v=UIKGMaWSFv8",
+      "displayed_link": "2 B+ görüntüleme",
+      "date": "1 yıl önce",
+      "thumbnail": "https://serpapi.com/searches/6b1d0eb7e52c054c9f2d8c57/images/Y9qsOvHxFmGDrLSL5MjP0s_5uXPGWlbdnhppeQsQDpQ.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "... Yapay Zeka Destekli Yazılım Geliştirme: https://www.youtube.com/playlist?list=PLQflnv_s49v_5XP2W1xnAR-UDjRvb-Zux Açık Kaynak Büyük Dil Modelleri ...",
+      "duration": "2:39:46",
+      "about_this_result": {
+        "source": {
+          "description": "... Yapay Zeka Destekli Yazılım Geliştirme: https://www.youtube.com/playlist?list=PLQflnv_s49v_5XP2W1xnAR-UDjRvb-Zux Açık Kaynak Büyük Dil Modelleri ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PVVJS0dNYVdTRnY4EhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PVVJS0dNYVdTRnY4EhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "source": "YouTube · Murat Karakaya Akademi"
+    },
+    {
+      "position": 10,
+      "title": "Dijital Diplomaside Büyük Dil Modelleri: Fırsatlar ve Riskler",
+      "link": "https://dergipark.org.tr/en/pub/insanvetoplum/article/1597520",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://dergipark.org.tr/en/pub/insanvetoplum/article/1597520&sa=U&ved=2ahUKEwiRmemYws2YAxXTlYkEHVdbDaM4ChAWegQILBAB&usg=AOvVaw1ts1MP9vLbxtuFVG75jjE2",
+      "displayed_link": "https://dergipark.org.tr › pub › insanvetoplum › article",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAUVBMVEVHcEyiCD6iCD6iCD6iCD6iCD4zAhOiCD6iCD6iCD6iCD6iCD6iCD4-AxiiCD6iCD6iCD6iCD4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD6TUXeAAAAG3RSTlMAosnSbBoKkTz_SarkAyT1vBMTHzJfg3pCmI7exU8vAAAA1klEQVR4Ac2NVULAMBQEt5Z0q_HK_Q8KMRy-sInumwj-IU3btl3XNf0Qk2hTlGOWLclmakjOMS4k5VLCupEshxYAE9kBO9kDwEDuKHckMCYpSfVK9iSLXN_J-P6WJRQp38kpy_zxWzlmKVWP13J8_rPyLGdy_kCyvoq3sicpIXpy3wA0JNfqNhaWvn7MBRUxJGpch0HjS1Y8Y_ITYl0NVgsDZ0yuWY-wAgfcGYwHAoK5vEXmwhEErHfnbbyAd1GePku3OnECp7GrcCIWhLOx8hnr4_gpHgA8bQvwx6nopwAAAABJRU5ErkJggg.png",
+      "author": "yazan: E Akıllı",
+      "snippet": "Dijital Diplomaside Büyük Dil Modelleri: Fırsatlar ve Riskler. Volume: 14 Number: 4 December 9, 2024. Erman Akıllı · Murat Şimşek.",
+      "snippet_highlighted_words": [
+        "Büyük Dil Modelleri"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Dijital Diplomaside Büyük Dil Modelleri: Fırsatlar ve Riskler. Volume: 14 Number: 4 December 9, 2024. Erman Akıllı · Murat Şimşek.",
+          "source_info_link": "https://dergipark.org.tr/en/pub/insanvetoplum/article/1597520",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAUVBMVEVHcEyiCD6iCD6iCD6iCD6iCD4zAhOiCD6iCD6iCD6iCD6iCD6iCD4-AxiiCD6iCD6iCD6iCD4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD6TUXeAAAAG3RSTlMAosnSbBoKkTz_SarkAyT1vBMTHzJfg3pCmI7exU8vAAAA1klEQVR4Ac2NVULAMBQEt5Z0q_HK_Q8KMRy-sInumwj-IU3btl3XNf0Qk2hTlGOWLclmakjOMS4k5VLCupEshxYAE9kBO9kDwEDuKHckMCYpSfVK9iSLXN_J-P6WJRQp38kpy_zxWzlmKVWP13J8_rPyLGdy_kCyvoq3sicpIXpy3wA0JNfqNhaWvn7MBRUxJGpch0HjS1Y8Y_ITYl0NVgsDZ0yuWY-wAgfcGYwHAoK5vEXmwhEErHfnbbyAd1GePku3OnECp7GrcCIWhLOx8hnr4_gpHgA8bQvwx6nopwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cj1odHRwczovL2RlcmdpcGFyay5vcmcudHIvZW4vcHViL2luc2FudmV0b3BsdW0vYXJ0aWNsZS8xNTk3NTIwEgQaAggAGukDEgIIABoAIgAqADIGCAESAnRyOgBCBAgBECFKAFoAcgB6AIJAwwMIIRAAGAAgACoMCgVpbnVybBXDjpRAKogBCgZzdGF0dXMVbLKNQBoFY2hlY2saBGluZm8aCHByb2dyZXNzGgRzdGF0GgVzdGF0ZRoGc3RhdGVzGgZzdGF0aXMaBXN0YXRzGgVzdGF0dRoIc3RhdHVzZXMaBnN0YXTDvBoHc3RhdMO8cxoJc3RhdMO8c8O8GgdzdHJhdHVzGghzdHJhdGVqaTI9aHR0cHM6Ly9kZXJnaXBhcmsub3JnLnRyL2VuL3B1Yi9pbnNhbnZldG9wbHVtL2FydGljbGUvMTU5NzUyMDpHRGlqaXRhbCBEaXBsb21hc2lkZSA8Yj5Cw7x5w7xrIERpbCBNb2RlbGxlcmk8L2I-OiBGxLFyc2F0bGFyIHZlIFJpc2tsZXJClwFEaWppdGFsIERpcGxvbWFzaWRlIDxiPkLDvHnDvGsgRGlsIE1vZGVsbGVyaTwvYj46IEbEsXJzYXRsYXIgdmUgUmlza2xlci4gVm9sdW1lOiAxNCBOdW1iZXI6IDQgRGVjZW1iZXIgOSwgMjAyNC4gRXJtYW4gQWvEsWxsxLEgJm1pZGRvdDsgTXVyYXQgxZ5pbcWfZWsuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cj1odHRwczovL2RlcmdpcGFyay5vcmcudHIvZW4vcHViL2luc2FudmV0b3BsdW0vYXJ0aWNsZS8xNTk3NTIwEgQaAggAGukDEgIIABoAIgAqADIGCAESAnRyOgBCBAgBECFKAFoAcgB6AIJAwwMIIRAAGAAgACoMCgVpbnVybBXDjpRAKogBCgZzdGF0dXMVbLKNQBoFY2hlY2saBGluZm8aCHByb2dyZXNzGgRzdGF0GgVzdGF0ZRoGc3RhdGVzGgZzdGF0aXMaBXN0YXRzGgVzdGF0dRoIc3RhdHVzZXMaBnN0YXTDvBoHc3RhdMO8cxoJc3RhdMO8c8O8GgdzdHJhdHVzGghzdHJhdGVqaTI9aHR0cHM6Ly9kZXJnaXBhcmsub3JnLnRyL2VuL3B1Yi9pbnNhbnZldG9wbHVtL2FydGljbGUvMTU5NzUyMDpHRGlqaXRhbCBEaXBsb21hc2lkZSA8Yj5Cw7x5w7xrIERpbCBNb2RlbGxlcmk8L2I-OiBGxLFyc2F0bGFyIHZlIFJpc2tsZXJClwFEaWppdGFsIERpcGxvbWFzaWRlIDxiPkLDvHnDvGsgRGlsIE1vZGVsbGVyaTwvYj46IEbEsXJzYXRsYXIgdmUgUmlza2xlci4gVm9sdW1lOiAxNCBOdW1iZXI6IDQgRGVjZW1iZXIgOSwgMjAyNC4gRXJtYW4gQWvEsWxsxLEgJm1pZGRvdDsgTXVyYXQgxZ5pbcWfZWsuIgIQAUgAWABoAA",
+      "source": "DergiPark"
+    }
+  ],
+  "pagination": {
+    "current": 2,
+    "previous": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22B%C3%BCy%C3%BCk+Dil+Modelleri%22+(yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber)&sca_esv=5d075511ddb09502&hl=tr&gl=tr&sxsrf=AKL5yDjaRmSqd5T6aD6UQ9Lbyfn5xuDZFg:1797066445186&ei=zQ4da9H-CtOrptQP17a1mAo&start=0&sa=N&filter=0&ved=2ahUKEwiRmemYws2YAxXTlYkEHVdbDaM4ChDx0wN6BAgiEAI",
+    "next": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22B%C3%BCy%C3%BCk+Dil+Modelleri%22+(yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber)&sca_esv=5d075511ddb09502&hl=tr&gl=tr&sxsrf=AKL5yDjaRmSqd5T6aD6UQ9Lbyfn5xuDZFg:1797066445186&ei=zQ4da9H-CtOrptQP17a1mAo&start=20&sa=N&filter=0&ved=2ahUKEwiRmemYws2YAxXTlYkEHVdbDaM4ChDw0wN6BAgiEA0",
+    "other_pages": {
+      "1": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22B%C3%BCy%C3%BCk+Dil+Modelleri%22+(yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber)&sca_esv=5d075511ddb09502&hl=tr&gl=tr&sxsrf=AKL5yDjaRmSqd5T6aD6UQ9Lbyfn5xuDZFg:1797066445186&ei=zQ4da9H-CtOrptQP17a1mAo&start=0&sa=N&filter=0&ved=2ahUKEwiRmemYws2YAxXTlYkEHVdbDaM4ChDy0wN6BAgiEAQ",
+      "3": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22B%C3%BCy%C3%BCk+Dil+Modelleri%22+(yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber)&sca_esv=5d075511ddb09502&hl=tr&gl=tr&sxsrf=AKL5yDjaRmSqd5T6aD6UQ9Lbyfn5xuDZFg:1797066445186&ei=zQ4da9H-CtOrptQP17a1mAo&start=20&sa=N&filter=0&ved=2ahUKEwiRmemYws2YAxXTlYkEHVdbDaM4ChDy0wN6BAgiEAc",
+      "4": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22B%C3%BCy%C3%BCk+Dil+Modelleri%22+(yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber)&sca_esv=5d075511ddb09502&hl=tr&gl=tr&sxsrf=AKL5yDjaRmSqd5T6aD6UQ9Lbyfn5xuDZFg:1797066445186&ei=zQ4da9H-CtOrptQP17a1mAo&start=30&sa=N&filter=0&ved=2ahUKEwiRmemYws2YAxXTlYkEHVdbDaM4ChDy0wN6BAgiEAk",
+      "5": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22B%C3%BCy%C3%BCk+Dil+Modelleri%22+(yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber)&sca_esv=5d075511ddb09502&hl=tr&gl=tr&sxsrf=AKL5yDjaRmSqd5T6aD6UQ9Lbyfn5xuDZFg:1797066445186&ei=zQ4da9H-CtOrptQP17a1mAo&start=40&sa=N&filter=0&ved=2ahUKEwiRmemYws2YAxXTlYkEHVdbDaM4ChDy0wN6BAgiEAs"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 2,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=tr&google_domain=google.com&hl=tr&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22B%C3%BCy%C3%BCk+Dil+Modelleri%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&start=0",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=tr&google_domain=google.com&hl=tr&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22B%C3%BCy%C3%BCk+Dil+Modelleri%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&start=0",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=tr&google_domain=google.com&hl=tr&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22B%C3%BCy%C3%BCk+Dil+Modelleri%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&start=20",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=tr&google_domain=google.com&hl=tr&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22B%C3%BCy%C3%BCk+Dil+Modelleri%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&start=20",
+    "other_pages": {
+      "1": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=tr&google_domain=google.com&hl=tr&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22B%C3%BCy%C3%BCk+Dil+Modelleri%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&start=0",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=tr&google_domain=google.com&hl=tr&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22B%C3%BCy%C3%BCk+Dil+Modelleri%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=tr&google_domain=google.com&hl=tr&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22B%C3%BCy%C3%BCk+Dil+Modelleri%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=tr&google_domain=google.com&hl=tr&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22B%C3%BCy%C3%BCk+Dil+Modelleri%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&start=40"
+    }
+  }
+}

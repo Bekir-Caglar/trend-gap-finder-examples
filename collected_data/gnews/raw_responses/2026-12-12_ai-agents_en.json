@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 12735,
+  "articles": [
+    {
+      "id": "44d77df1ea0a1592e6c646723d33a58c",
+      "title": "AI-led cyber threats open new business for IT firms",
+      "description": "Companies deploy AI agents to detect vulnerabilities and strengthen cyber defences",
+      "content": "As attacks become more sophisticated and spread across networks, applications and cloud infrastructure, companies are moving beyond periodic security assessments towards continuous, automated monitoring and remediation.\nThe shift comes amid an increa... [3408 chars]",
+      "url": "https://www.financialexpress.com/business/news/ai-led-cyber-threats-open-new-business-for-it-firms/4407890/",
+      "image": "https://images.financialexpressdigital.com/2026/12/ai-hack-canada-govt_20261211184514.jpg",
+      "publishedAt": "2026-12-11T18:49:10Z",
+      "lang": "en",
+      "source": {
+        "id": "63361c66f51ee0c82a5325ba1c7b8d06",
+        "name": "The Financial Express",
+        "url": "https://www.financialexpress.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "2633beea4a1ce31c6c5b6408cdc2fca3",
+      "title": "Databricks builds a small AI model to search company data for its agents",
+      "description": "Databricks’ Instructed-Retriever-2 searches tables, documents and apps like Slack for Genie agents. It says the model rivals frontier AI in its own tests.",
+      "content": "Databricks has released Instructed-Retriever-2, a search model that its Genie agents call to find evidence in tables, documents and apps such as Slack and Jira. In Databricks’ own tests it beats GPT-6 Luna and Claude Haiku 5.5 at about half their lat... [1994 chars]",
+      "url": "https://thenextweb.com/news/databricks-instructed-retriever-2-search-model-genie-agents",
+      "image": "https://media.thenextweb.com/2026/11/databricks-data-ai-company-banner-cannes-lions-2026.jpg",
+      "publishedAt": "2026-12-11T18:05:36Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "ca50ff6fb5e8b395b528e3c3a585ef9b",
+      "title": "What the world's largest enterprises are asking before they trust AI agents in production",
+      "description": "By Jenny Medeiros for Redpanda Most enterprises have proved that AI agents can do useful work. The harder question comes next: how do you keep autonomous agents under control once they’re in production and touching real data, money, and customers? That question now sits squarely with the CIO. Redpanda offers insight into the challenges large enterprises",
+      "content": "By Jenny Medeiros for Redpanda\nMost enterprises have proved that AI agents can do useful work. The harder question comes next: how do you keep autonomous agents under control once they’re in production and touching real data, money, and customers?\nTh... [6147 chars]",
+      "url": "https://abc17news.com/stacker-ai/2026/12/11/what-the-worlds-largest-enterprises-are-asking-before-they-trust-ai-agents-in-production/",
+      "image": "https://abc17news.b-cdn.net/abc17news.com/2026/12/Redpanda-What-the-world-s-largest.jpg",
+      "publishedAt": "2026-12-11T17:40:13Z",
+      "lang": "en",
+      "source": {
+        "id": "d5a02d07558c5563d72576efc406e608",
+        "name": "ABC17News.com",
+        "url": "https://abc17news.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "ad55c2e1c09dd16faf6ccd161f093051",
+      "title": "A Limassol-based technology holding Marks Five Years by Moving Product Development to a Multi-Agent AI System",
+      "description": "Every change that the Limassol holding's AI agents make is reviewed by an engineer before it reaches a client product.",
+      "content": "LIMASSOL, Cyprus, December 7, 2026. A Limassol-based technology holding led by Maryna Levkovych marks its fifth anniversary by running product development on its own multi-agent AI system. Over the past year, the company has moved its teams from AI c... [1836 chars]",
+      "url": "https://www.ibtimes.com/limassol-holding-multi-agent-ai-development-system-3810794",
+      "image": "https://d.ibtimes.com/en/full/4654993/maryna-levkovych.png",
+      "publishedAt": "2026-12-11T16:16:23Z",
+      "lang": "en",
+      "source": {
+        "id": "933344203c2b862af768b5e662a162a4",
+        "name": "International Business Times",
+        "url": "https://www.ibtimes.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "82b79f0ccdb999d1a7c5efb121050401",
+      "title": "NoSQL Database Market to Hit USD 78.50 Billion by 2034 as AI Agents Need Real-Time Memory: Maximize Market Research",
+      "description": "/PRNewswire/ -- The Global NoSQL Database Market is valued at USD 17.60 billion in 2026 and is projected to reach USD 78.50 billion by 2034, growing at a CAGR...",
+      "content": "NoSQL database market size, share and forecast: document, key-value, wide-column, graph and multi-model databases, vector search and AI agent memory, database-as-a-service, MongoDB Atlas, Amazon DynamoDB, Azure Cosmos DB, Redis and Valkey, DRAM cost ... [14641 chars]",
+      "url": "https://www.prnewswire.co.uk/news-releases/nosql-database-market-to-hit-usd-78-50-billion-by-2034-as-ai-agents-need-real-time-memory-maximize-market-research-302964645.html",
+      "image": "https://mmx.prnewswire.com/media/MS2052532/NoSQL-Database-Market.jpg?id=OA3127514&p=facebook",
+      "publishedAt": "2026-12-11T15:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "f4d035ae0463df22c36ae97972a33ba6",
+        "name": "PR Newswire UK",
+        "url": "https://www.prnewswire.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "251d57ead38385fb01ffce5edf3664be",
+      "title": "I use AI agents instead of staff for my business - it's saving me £100,000 a year",
+      "description": "Dougal says an AI agent does the job of three people, but he's still planning on hiring a staff member later this year",
+      "content": "Dougal Hutley, 40, says employing AI agents saves his business around £100,000 a year.\nHe launched his business OffAgent – which allows people to sell their property without an estate agent – in 2024.\nBased in Shropshire, Dougal runs the business by ... [3607 chars]",
+      "url": "https://inews.co.uk/inews-lifestyle/money/use-ai-instead-staff-business-saving-100000-4968111",
+      "image": "https://inews.co.uk/wp-content/uploads/2026/12/SEI_323856113.jpg?crop=0px,138px,1440px,814px&resize=1200,675",
+      "publishedAt": "2026-12-11T14:37:58Z",
+      "lang": "en",
+      "source": {
+        "id": "3fd81fec6996d2b507b61bb0ac5fbca0",
+        "name": "The i Paper",
+        "url": "https://inews.co.uk",
+        "country": "gb"
+      }
+    },
+    {
+      "id": "c5919142e9061b5fd6589204e4bf5ced",
+      "title": "Amazon Plans ‘Slew’ of Mobile Devices for Alexa Agent Starting in 2027",
+      "description": "The effort is part of a broader push by technology companies to develop hardware built around AI agents",
+      "content": "Amazon is developing a variety of mobile devices for release starting in 2027, seeking to take a more agent-like version of the Alexa assistant beyond the home and establish a new hardware ecosystem.\nThe company’s hardware unit, known for its Kindle ... [6689 chars]",
+      "url": "https://www.deccanchronicle.com/technology/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027-2012962",
+      "image": "https://www.deccanchronicle.com/h-upload/2026/12/11/2125245-478184886.jpg",
+      "publishedAt": "2026-12-11T12:53:29Z",
+      "lang": "en",
+      "source": {
+        "id": "214d496d625fc657723cf4da80cff8ce",
+        "name": "Deccan Chronicle",
+        "url": "https://www.deccanchronicle.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "23c364c91f6149a6d17be1c020fe91c8",
+      "title": "Making stablecoin payments work for institutions: Takeaways from Coinspaid’s hosted lunch",
+      "description": "Coinspaid's Money20/20 lunch breaks down the hold, move, or convert decisions behind institutional stablecoin payments, and where AI agents fit in.",
+      "content": "On 20 October 2026, Coinspaid hosted a lunch at The Venetian Expo during Money20/20 USA in Las Vegas. Featuring Pavel Kashuba, Co-founder and Strategic Leader at Coinspaid Solutions, and Jim Marous, publisher of the Digital Banking Report, the sessio... [2392 chars]",
+      "url": "https://finbold.com/making-stablecoin-payments-work-for-institutions-takeaways-from-coinspaids-hosted-lunch/",
+      "image": "https://finbold.com/cdn-cgi/image/format=auto,quality=90,width=1600,height=900,fit=cover/https://assets.finbold.com/uploads/2026/12/Making-stablecoin-payments-work-for-institutions-Takeaways-from-Coinspaids-hosted-lunch.jpeg",
+      "publishedAt": "2026-12-11T12:40:15Z",
+      "lang": "en",
+      "source": {
+        "id": "72ea416416ab0eec8fe687d6262961e8",
+        "name": "Finbold",
+        "url": "https://finbold.com",
+        "country": "bg"
+      }
+    },
+    {
+      "id": "012a7ab4ea4a9ac39ee4160d7233bef4",
+      "title": "JPMorgan Chase CEO Jamie Dimon says AI upgrades exhaust staff",
+      "description": "Two months after blocking external AI agents, JPMorgan CEO Jamie Dimon highlights the rapid pace of system upgrades leading to increased human error and employee fatigue.",
+      "content": "JPMorgan Chase CEO Jamie Dimon just admitted that the rush to upgrade systems against AI threats is leaving staff pretty exhausted.\nSpeaking at a recent defense forum, he explained these upgrades are all about fighting off cyber threats:\n\"We're telli... [456 chars]",
+      "url": "https://www.newsbytesapp.com/news/business/jpmorgan-chase-ceo-jamie-dimon-says-ai-upgrades-exhaust-staff/tldr",
+      "image": "https://i.cdn.newsbytesapp.com/images/l144_2171796987823.jpg",
+      "publishedAt": "2026-12-11T11:18:16Z",
+      "lang": "en",
+      "source": {
+        "id": "eba2f6a49db29efc8343807ba675665f",
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "cafa6b50b947809c37c812d2a1a149f9",
+      "title": "Two months after JP Morgan announced that it was blocking external AI agents, CEO Jamie Dimon admits that with rush to patch systems against AI threats, we are telling people to get this work done qui",
+      "description": "Two months after JPMorgan Chase announced it would block external AI agents from accessing customer accounts, CEO Jamie Dimon has warned that the rapid",
+      "content": "JP Morgan CEO Jamie Dimon\nTwo months after JPMorgan Chase announced it would block external AI agents from accessing customer accounts, CEO Jamie Dimon has warned that the rapid pace of technology upgrades designed to defend against AI-driven cyberse... [4858 chars]",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/two-months-after-jp-morgan-announced-that-it-was-blocking-external-ai-agents-ceo-jamie-dimon-admits-that-with-rush-to-patch-systems-against-ai-threats-we-are-telling-people-to-get-this-work-done-quickly-and-they-are-tired/articleshow/136652387.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136652423,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-11T10:58:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

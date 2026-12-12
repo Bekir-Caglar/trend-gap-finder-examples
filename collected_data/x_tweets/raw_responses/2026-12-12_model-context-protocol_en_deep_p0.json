@@ -1,0 +1,332 @@
+{
+  "search_metadata": {
+    "id": "6b1d0e3867e833b2a88b0915",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/YlH-Dn85CERUvM2uMyHrWFIqTNll1iSQT9KkK9R3sCc/6b1d0e3867e833b2a88b0915.json",
+    "markdown_endpoint": "https://serpapi.com/searches/YlH-Dn85CERUvM2uMyHrWFIqTNll1iSQT9KkK9R3sCc/6b1d0e3867e833b2a88b0915.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/YlH-Dn85CERUvM2uMyHrWFIqTNll1iSQT9KkK9R3sCc/6b1d0e3867e833b2a88b0915.json_with_pixel_position",
+    "created_at": "2026-12-12 09:04:56 UTC",
+    "processed_at": "2026-12-12 09:04:56 UTC",
+    "google_url": "https://www.google.com/search?q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Model+Context+Protocol%22+%28github+OR+SDK+OR+release+OR+benchmark%29&oq=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Model+Context+Protocol%22+%28github+OR+SDK+OR+release+OR+benchmark%29&hl=en&gl=us&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/YlH-Dn85CERUvM2uMyHrWFIqTNll1iSQT9KkK9R3sCc/6b1d0e3867e833b2a88b0915.html",
+    "total_time_taken": 5.01
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "(site:x.com OR site:twitter.com) inurl:status \"Model Context Protocol\" (github OR SDK OR release OR benchmark)",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "(site:x.com OR site:twitter.com) inurl:status \"Model Context Protocol\" (github OR SDK OR release OR benchmark)",
+    "total_results": 286,
+    "time_taken_displayed": 0.27,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Releases · modelcontextprotocol/ ...",
+      "link": "https://github.com/modelcontextprotocol/modelcontextprotocol/releases",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://github.com/modelcontextprotocol/modelcontextprotocol/releases&sa=U&ved=2ahUKEwjjgYvUwc2YAxVgF1kFHbr-BPQQFnoECCMQAQ&usg=AOvVaw1YVZH5uQbHhGiN5gg7bTzj",
+      "displayed_link": "https://github.com › modelcontextprotocol › releases",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png",
+      "snippet": "This release marks the final 2024-11-05 revision of the Model Context Protocol, including all backwards compatible ...",
+      "snippet_highlighted_words": [
+        "release",
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This release marks the final 2024-11-05 revision of the Model Context Protocol, including all backwards compatible ...",
+          "source_info_link": "https://github.com/modelcontextprotocol/modelcontextprotocol/releases",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkVodHRwczovL2dpdGh1Yi5jb20vbW9kZWxjb250ZXh0cHJvdG9jb2wvbW9kZWxjb250ZXh0cHJvdG9jb2wvcmVsZWFzZXMSBBoCCAAahwQSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWg4IARIKZ2l0aHViLmNvbXIAegCCQNMDCAAQABgAIAAqOAoFaW51cmwVAAAAABoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsKhcKBnN0YXR1cxXsUIo9GghzdGF0dXNlcyoMCgVtb2RlbBVhhKU_Kg4KB2NvbnRleHQVYYSlPyoPCghwcm90b2NvbBUMcK0_KjQKBmdpdGh1YhUYBwlBGgtpdjtwO2dpdGh1YhoIaXY7cDtzZGsaDml2O3A7YmVuY2htYXJrMkVodHRwczovL2dpdGh1Yi5jb20vbW9kZWxjb250ZXh0cHJvdG9jb2wvbW9kZWxjb250ZXh0cHJvdG9jb2wvcmVsZWFzZXM6PlJlbGVhc2VzIMK3IG1vZGVsY29udGV4dHByb3RvY29sL21vZGVsY29udGV4dHByb3RvY29sIC0gR2l0SHViQokBVGhpcyA8Yj5yZWxlYXNlPC9iPiBtYXJrcyB0aGUgZmluYWwgMjAyNC0xMS0wNSByZXZpc2lvbiBvZiB0aGUgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4sIGluY2x1ZGluZyBhbGwgYmFja3dhcmRzIGNvbXBhdGlibGUmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkVodHRwczovL2dpdGh1Yi5jb20vbW9kZWxjb250ZXh0cHJvdG9jb2wvbW9kZWxjb250ZXh0cHJvdG9jb2wvcmVsZWFzZXMSBBoCCAAahwQSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWg4IARIKZ2l0aHViLmNvbXIAegCCQNMDCAAQABgAIAAqOAoFaW51cmwVAAAAABoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsKhcKBnN0YXR1cxXsUIo9GghzdGF0dXNlcyoMCgVtb2RlbBVhhKU_Kg4KB2NvbnRleHQVYYSlPyoPCghwcm90b2NvbBUMcK0_KjQKBmdpdGh1YhUYBwlBGgtpdjtwO2dpdGh1YhoIaXY7cDtzZGsaDml2O3A7YmVuY2htYXJrMkVodHRwczovL2dpdGh1Yi5jb20vbW9kZWxjb250ZXh0cHJvdG9jb2wvbW9kZWxjb250ZXh0cHJvdG9jb2wvcmVsZWFzZXM6PlJlbGVhc2VzIMK3IG1vZGVsY29udGV4dHByb3RvY29sL21vZGVsY29udGV4dHByb3RvY29sIC0gR2l0SHViQokBVGhpcyA8Yj5yZWxlYXNlPC9iPiBtYXJrcyB0aGUgZmluYWwgMjAyNC0xMS0wNSByZXZpc2lvbiBvZiB0aGUgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4sIGluY2x1ZGluZyBhbGwgYmFja3dhcmRzIGNvbXBhdGlibGUmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "GitHub",
+      "read_more_link": "https://github.com/modelcontextprotocol/modelcontextprotocol/releases#:~:text=This%20release%20marks%20the%20final,since%20the%20initial%202024%2D11%2D05%20release."
+    },
+    {
+      "position": 2,
+      "title": "EvalsOne/mcp-servers: Model Context Protocol Servers",
+      "link": "https://github.com/EvalsOne/mcp-servers",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://github.com/EvalsOne/mcp-servers&sa=U&ved=2ahUKEwjjgYvUwc2YAxVgF1kFHbr-BPQQFnoECB8QAQ&usg=AOvVaw1rN5tTgZ12VZvf2SOGgpru",
+      "displayed_link": "https://github.com › EvalsOne › mcp-servers",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png",
+      "snippet": "This repository is a collection of reference implementations for the Model Context Protocol (MCP), as well as references to community built servers and ...",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This repository is a collection of reference implementations for the Model Context Protocol (MCP), as well as references to community built servers and ...",
+          "source_info_link": "https://github.com/EvalsOne/mcp-servers",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CidodHRwczovL2dpdGh1Yi5jb20vRXZhbHNPbmUvbWNwLXNlcnZlcnMSBBoCCAAaiwQSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoOCAESCmdpdGh1Yi5jb21yAHoAgkDZAwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybCoXCgZzdGF0dXMVrFIcOBoIc3RhdHVzZXMqDAoFbW9kZWwVZnJ8QCoOCgdjb250ZXh0FWZyfEAqDwoIcHJvdG9jb2wVZnJ8QCo0CgZnaXRodWIVNhcFQRoLaXY7cDtnaXRodWIaCGl2O3A7c2RrGg5pdjtwO2JlbmNobWFyazInaHR0cHM6Ly9naXRodWIuY29tL0V2YWxzT25lL21jcC1zZXJ2ZXJzOkRFdmFsc09uZS9tY3Atc2VydmVyczogPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gU2VydmVycyAtIEdpdEh1YkKnAVRoaXMgcmVwb3NpdG9yeSBpcyBhIGNvbGxlY3Rpb24gb2YgcmVmZXJlbmNlIGltcGxlbWVudGF0aW9ucyBmb3IgdGhlIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApLCBhcyB3ZWxsIGFzIHJlZmVyZW5jZXMgdG8gY29tbXVuaXR5IGJ1aWx0IHNlcnZlcnMgYW5kJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CidodHRwczovL2dpdGh1Yi5jb20vRXZhbHNPbmUvbWNwLXNlcnZlcnMSBBoCCAAaiwQSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoOCAESCmdpdGh1Yi5jb21yAHoAgkDZAwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybCoXCgZzdGF0dXMVrFIcOBoIc3RhdHVzZXMqDAoFbW9kZWwVZnJ8QCoOCgdjb250ZXh0FWZyfEAqDwoIcHJvdG9jb2wVZnJ8QCo0CgZnaXRodWIVNhcFQRoLaXY7cDtnaXRodWIaCGl2O3A7c2RrGg5pdjtwO2JlbmNobWFyazInaHR0cHM6Ly9naXRodWIuY29tL0V2YWxzT25lL21jcC1zZXJ2ZXJzOkRFdmFsc09uZS9tY3Atc2VydmVyczogPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gU2VydmVycyAtIEdpdEh1YkKnAVRoaXMgcmVwb3NpdG9yeSBpcyBhIGNvbGxlY3Rpb24gb2YgcmVmZXJlbmNlIGltcGxlbWVudGF0aW9ucyBmb3IgdGhlIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApLCBhcyB3ZWxsIGFzIHJlZmVyZW5jZXMgdG8gY29tbXVuaXR5IGJ1aWx0IHNlcnZlcnMgYW5kJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "GitHub",
+      "read_more_link": "https://github.com/EvalsOne/mcp-servers#:~:text=This%20repository%20is%20a%20collection,built%20servers%20and%20additional%20resources."
+    },
+    {
+      "position": 3,
+      "title": "modelcontextprotocol repositories",
+      "link": "https://github.com/orgs/modelcontextprotocol/repositories",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://github.com/orgs/modelcontextprotocol/repositories&sa=U&ved=2ahUKEwjjgYvUwc2YAxVgF1kFHbr-BPQQFnoECCAQAQ&usg=AOvVaw1VwJ1rEunPrjOecnYMOv-E",
+      "displayed_link": "https://github.com › orgs › repositories",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png",
+      "date": "7 hours ago",
+      "snippet": "An open protocol that enables seamless integration between LLM applications and external data sources and tools. - Model Context Protocol.",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "An open protocol that enables seamless integration between LLM applications and external data sources and tools. - Model Context Protocol.",
+          "source_info_link": "https://github.com/orgs/modelcontextprotocol/repositories",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjlodHRwczovL2dpdGh1Yi5jb20vb3Jncy9tb2RlbGNvbnRleHRwcm90b2NvbC9yZXBvc2l0b3JpZXMSBBoCCAAa8QMSAggBGgAiAggBKgAyBggDEgJ1czoAQgQIARAASgBaDggBEgpnaXRodWIuY29tcgB6AIJAuwMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqFwoGc3RhdHVzFcbGsD0aCHN0YXR1c2VzKgwKBW1vZGVsFa6zF0AqDgoHY29udGV4dBWusxdAKg8KCHByb3RvY29sFck1HUAqNAoGZ2l0aHViFZVGGUEaC2l2O3A7Z2l0aHViGghpdjtwO3NkaxoOaXY7cDtiZW5jaG1hcmsyOWh0dHBzOi8vZ2l0aHViLmNvbS9vcmdzL21vZGVsY29udGV4dHByb3RvY29sL3JlcG9zaXRvcmllczoqbW9kZWxjb250ZXh0cHJvdG9jb2wgcmVwb3NpdG9yaWVzIC0gR2l0SHViQpEBQW4gb3BlbiBwcm90b2NvbCB0aGF0IGVuYWJsZXMgc2VhbWxlc3MgaW50ZWdyYXRpb24gYmV0d2VlbiBMTE0gYXBwbGljYXRpb25zIGFuZCBleHRlcm5hbCBkYXRhIHNvdXJjZXMgYW5kIHRvb2xzLiAtIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-LiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjlodHRwczovL2dpdGh1Yi5jb20vb3Jncy9tb2RlbGNvbnRleHRwcm90b2NvbC9yZXBvc2l0b3JpZXMSBBoCCAAa8QMSAggBGgAiAggBKgAyBggDEgJ1czoAQgQIARAASgBaDggBEgpnaXRodWIuY29tcgB6AIJAuwMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqFwoGc3RhdHVzFcbGsD0aCHN0YXR1c2VzKgwKBW1vZGVsFa6zF0AqDgoHY29udGV4dBWusxdAKg8KCHByb3RvY29sFck1HUAqNAoGZ2l0aHViFZVGGUEaC2l2O3A7Z2l0aHViGghpdjtwO3NkaxoOaXY7cDtiZW5jaG1hcmsyOWh0dHBzOi8vZ2l0aHViLmNvbS9vcmdzL21vZGVsY29udGV4dHByb3RvY29sL3JlcG9zaXRvcmllczoqbW9kZWxjb250ZXh0cHJvdG9jb2wgcmVwb3NpdG9yaWVzIC0gR2l0SHViQpEBQW4gb3BlbiBwcm90b2NvbCB0aGF0IGVuYWJsZXMgc2VhbWxlc3MgaW50ZWdyYXRpb24gYmV0d2VlbiBMTE0gYXBwbGljYXRpb25zIGFuZCBleHRlcm5hbCBkYXRhIHNvdXJjZXMgYW5kIHRvb2xzLiAtIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-LiICEAFIAFgAaAA",
+      "source": "GitHub"
+    },
+    {
+      "position": 4,
+      "title": "Twitter MCP Server - Rakibulislamsarkar",
+      "link": "https://github.com/Rakibulislamsarkar/twitter-mcp",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://github.com/Rakibulislamsarkar/twitter-mcp&sa=U&ved=2ahUKEwjjgYvUwc2YAxVgF1kFHbr-BPQQFnoECB0QAQ&usg=AOvVaw0Uo60bRqRqzFM0jvezDCKX",
+      "displayed_link": "https://github.com › Rakibulislamsarkar › twitter-mcp",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png",
+      "snippet": "A Model Context Protocol server allows to interact with Twitter, enabling posting tweets and searching Twitter. - Rakibulislamsarkar/twitter-mcp.",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A Model Context Protocol server allows to interact with Twitter, enabling posting tweets and searching Twitter. - Rakibulislamsarkar/twitter-mcp.",
+          "source_info_link": "https://github.com/Rakibulislamsarkar/twitter-mcp",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjFodHRwczovL2dpdGh1Yi5jb20vUmFraWJ1bGlzbGFtc2Fya2FyL3R3aXR0ZXItbWNwEgQaAggAGvQDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoOCAESCmdpdGh1Yi5jb21yAHoAgkDAAwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybCoXCgZzdGF0dXMV_KytPRoIc3RhdHVzZXMqDAoFbW9kZWwVNdpkQCoOCgdjb250ZXh0FTXaZEAqDwoIcHJvdG9jb2wVNdpkQCo0CgZnaXRodWIVFI0TQRoLaXY7cDtnaXRodWIaCGl2O3A7c2RrGg5pdjtwO2JlbmNobWFyazIxaHR0cHM6Ly9naXRodWIuY29tL1Jha2lidWxpc2xhbXNhcmthci90d2l0dGVyLW1jcDowVHdpdHRlciBNQ1AgU2VydmVyIC0gUmFraWJ1bGlzbGFtc2Fya2FyIC0gR2l0SHViQpgBQSA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiBzZXJ2ZXIgYWxsb3dzIHRvIGludGVyYWN0IHdpdGggVHdpdHRlciwgZW5hYmxpbmcgcG9zdGluZyB0d2VldHMgYW5kIHNlYXJjaGluZyBUd2l0dGVyLiAtIFJha2lidWxpc2xhbXNhcmthci90d2l0dGVyLW1jcC4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjFodHRwczovL2dpdGh1Yi5jb20vUmFraWJ1bGlzbGFtc2Fya2FyL3R3aXR0ZXItbWNwEgQaAggAGvQDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoOCAESCmdpdGh1Yi5jb21yAHoAgkDAAwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybCoXCgZzdGF0dXMV_KytPRoIc3RhdHVzZXMqDAoFbW9kZWwVNdpkQCoOCgdjb250ZXh0FTXaZEAqDwoIcHJvdG9jb2wVNdpkQCo0CgZnaXRodWIVFI0TQRoLaXY7cDtnaXRodWIaCGl2O3A7c2RrGg5pdjtwO2JlbmNobWFyazIxaHR0cHM6Ly9naXRodWIuY29tL1Jha2lidWxpc2xhbXNhcmthci90d2l0dGVyLW1jcDowVHdpdHRlciBNQ1AgU2VydmVyIC0gUmFraWJ1bGlzbGFtc2Fya2FyIC0gR2l0SHViQpgBQSA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiBzZXJ2ZXIgYWxsb3dzIHRvIGludGVyYWN0IHdpdGggVHdpdHRlciwgZW5hYmxpbmcgcG9zdGluZyB0d2VldHMgYW5kIHNlYXJjaGluZyBUd2l0dGVyLiAtIFJha2lidWxpc2xhbXNhcmthci90d2l0dGVyLW1jcC4iAhABSABYAGgA",
+      "source": "GitHub"
+    },
+    {
+      "position": 5,
+      "title": "EnesCinr/twitter-mcp: A Model Context Protocol server ...",
+      "link": "https://github.com/EnesCinr/twitter-mcp",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://github.com/EnesCinr/twitter-mcp&sa=U&ved=2ahUKEwjjgYvUwc2YAxVgF1kFHbr-BPQQFnoECDIQAQ&usg=AOvVaw21qfcv2p7_9YT-Zx3_chg9",
+      "displayed_link": "https://github.com › EnesCinr › twitter-mcp",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png",
+      "date": "Jan 1, 2024",
+      "snippet": "A Model Context Protocol server allows to interact with Twitter, enabling posting tweets and searching Twitter. - EnesCinr/twitter-mcp.",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A Model Context Protocol server allows to interact with Twitter, enabling posting tweets and searching Twitter. - EnesCinr/twitter-mcp.",
+          "source_info_link": "https://github.com/EnesCinr/twitter-mcp",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CidodHRwczovL2dpdGh1Yi5jb20vRW5lc0NpbnIvdHdpdHRlci1tY3ASBBoCCAAa9wMSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWg4IARIKZ2l0aHViLmNvbXIAegCCQMMDCAAQABgAIAAqOAoFaW51cmwVAAAAABoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsKhcKBnN0YXR1cxVMYak9GghzdGF0dXNlcyoMCgVtb2RlbBW7fGNAKg4KB2NvbnRleHQVu3xjQCoPCghwcm90b2NvbBW7fGNAKjQKBmdpdGh1YhVwlhVBGgtpdjtwO2dpdGh1YhoIaXY7cDtzZGsaDml2O3A7YmVuY2htYXJrMidodHRwczovL2dpdGh1Yi5jb20vRW5lc0NpbnIvdHdpdHRlci1tY3A6R0VuZXNDaW5yL3R3aXR0ZXItbWNwOiBBIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IHNlcnZlciBhbGxvd3MgLi4uQo4BQSA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiBzZXJ2ZXIgYWxsb3dzIHRvIGludGVyYWN0IHdpdGggVHdpdHRlciwgZW5hYmxpbmcgcG9zdGluZyB0d2VldHMgYW5kIHNlYXJjaGluZyBUd2l0dGVyLiAtIEVuZXNDaW5yL3R3aXR0ZXItbWNwLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CidodHRwczovL2dpdGh1Yi5jb20vRW5lc0NpbnIvdHdpdHRlci1tY3ASBBoCCAAa9wMSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWg4IARIKZ2l0aHViLmNvbXIAegCCQMMDCAAQABgAIAAqOAoFaW51cmwVAAAAABoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsKhcKBnN0YXR1cxVMYak9GghzdGF0dXNlcyoMCgVtb2RlbBW7fGNAKg4KB2NvbnRleHQVu3xjQCoPCghwcm90b2NvbBW7fGNAKjQKBmdpdGh1YhVwlhVBGgtpdjtwO2dpdGh1YhoIaXY7cDtzZGsaDml2O3A7YmVuY2htYXJrMidodHRwczovL2dpdGh1Yi5jb20vRW5lc0NpbnIvdHdpdHRlci1tY3A6R0VuZXNDaW5yL3R3aXR0ZXItbWNwOiBBIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IHNlcnZlciBhbGxvd3MgLi4uQo4BQSA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiBzZXJ2ZXIgYWxsb3dzIHRvIGludGVyYWN0IHdpdGggVHdpdHRlciwgZW5hYmxpbmcgcG9zdGluZyB0d2VldHMgYW5kIHNlYXJjaGluZyBUd2l0dGVyLiAtIEVuZXNDaW5yL3R3aXR0ZXItbWNwLiICEAFIAFgAaAA",
+      "source": "GitHub"
+    },
+    {
+      "position": 6,
+      "title": "MCP servers for the X API and X developer docs",
+      "link": "https://docs.x.com/tools/mcp",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://docs.x.com/tools/mcp&sa=U&ved=2ahUKEwjjgYvUwc2YAxVgF1kFHbr-BPQQFnoECDEQAQ&usg=AOvVaw2gcwpbj2KPDUH2hyuKH-Th",
+      "displayed_link": "https://docs.x.com › Getting Started › Agent Resources",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABFklEQVR4AaWSIYzEIBBFP7Y-qVhXX7XmxEr0ujV1-PWprqoPWZ96gxyLrETWoBHjUJhecum1tMHtU8Bk4M__4BvEsSjwMmSt1dipPqbCxs-yznZZh71Vrea4TcYe7czPrfrkCRljlHgFAgCBR5hv-fuV8zV0GgCBamGJE4_4AeYggZsNL1wYYoc7E2qKCldqCi36NOp0iM4UewKm5DVK9Dyg8Vw2CuQlVDJlhxtvBCbuIArF2q0jWueagiJB7KJEx1MhNs09vAN0ULgyBA2oNAHO33FGJQIAnTrIRNXZW3Z_STR2qfFO71PN_2tUkQAT7tkQS9x3Og5oA2Wmc3dEO_NseR2x0Zp3NpMia4l0_iPF3rmffsMv9_R8MaLZP34AAAAASUVORK5CYII.png",
+      "snippet": "Connect Grok, Cursor, and other AI tools to the X API and X developer docs through hosted Model Context Protocol servers.",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Connect Grok, Cursor, and other AI tools to the X API and X developer docs through hosted Model Context Protocol servers.",
+          "source_info_link": "https://docs.x.com/tools/mcp",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABFklEQVR4AaWSIYzEIBBFP7Y-qVhXX7XmxEr0ujV1-PWprqoPWZ96gxyLrETWoBHjUJhecum1tMHtU8Bk4M__4BvEsSjwMmSt1dipPqbCxs-yznZZh71Vrea4TcYe7czPrfrkCRljlHgFAgCBR5hv-fuV8zV0GgCBamGJE4_4AeYggZsNL1wYYoc7E2qKCldqCi36NOp0iM4UewKm5DVK9Dyg8Vw2CuQlVDJlhxtvBCbuIArF2q0jWueagiJB7KJEx1MhNs09vAN0ULgyBA2oNAHO33FGJQIAnTrIRNXZW3Z_STR2qfFO71PN_2tUkQAT7tkQS9x3Og5oA2Wmc3dEO_NseR2x0Zp3NpMia4l0_iPF3rmffsMv9_R8MaLZP34AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChxodHRwczovL2RvY3MueC5jb20vdG9vbHMvbWNwEgQaAggAGrsDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAlQMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqFwoGc3RhdHVzFaUhVjoaCHN0YXR1c2VzKgwKBW1vZGVsFfOqxj8qDgoHY29udGV4dBWEnKU_Kg8KCHByb3RvY29sFbnapT8qNAoGZ2l0aHViFaOmLjwaC2l2O3A7Z2l0aHViGghpdjtwO3NkaxoOaXY7cDtiZW5jaG1hcmsyHGh0dHBzOi8vZG9jcy54LmNvbS90b29scy9tY3A6Mk1DUCBzZXJ2ZXJzIGZvciB0aGUgWCBBUEkgYW5kIFggZGV2ZWxvcGVyIGRvY3MgLSBYQoABQ29ubmVjdCBHcm9rLCBDdXJzb3IsIGFuZCBvdGhlciBBSSB0b29scyB0byB0aGUgWCBBUEkgYW5kIFggZGV2ZWxvcGVyIGRvY3MgdGhyb3VnaCBob3N0ZWQgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gc2VydmVycy4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChxodHRwczovL2RvY3MueC5jb20vdG9vbHMvbWNwEgQaAggAGrsDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAlQMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqFwoGc3RhdHVzFaUhVjoaCHN0YXR1c2VzKgwKBW1vZGVsFfOqxj8qDgoHY29udGV4dBWEnKU_Kg8KCHByb3RvY29sFbnapT8qNAoGZ2l0aHViFaOmLjwaC2l2O3A7Z2l0aHViGghpdjtwO3NkaxoOaXY7cDtiZW5jaG1hcmsyHGh0dHBzOi8vZG9jcy54LmNvbS90b29scy9tY3A6Mk1DUCBzZXJ2ZXJzIGZvciB0aGUgWCBBUEkgYW5kIFggZGV2ZWxvcGVyIGRvY3MgLSBYQoABQ29ubmVjdCBHcm9rLCBDdXJzb3IsIGFuZCBvdGhlciBBSSB0b29scyB0byB0aGUgWCBBUEkgYW5kIFggZGV2ZWxvcGVyIGRvY3MgdGhyb3VnaCBob3N0ZWQgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gc2VydmVycy4iAhABSABYAGgA",
+      "source": "X"
+    },
+    {
+      "position": 7,
+      "title": "\"The Perplexity API Model Context Protocol (MCP) is now ...",
+      "link": "https://x.com/perplexity_ai/status/1899849114583765356",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/perplexity_ai/status/1899849114583765356&sa=U&ved=2ahUKEwjjgYvUwc2YAxVgF1kFHbr-BPQQFnoECEAQAQ&usg=AOvVaw1xTDmPet7Wz8fD5Y0UAiCz",
+      "displayed_link": "2.2K+ likes",
+      "date": "1 year ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "The Perplexity API Model Context Protocol (MCP) is now available. We've built an MCP server for Sonar, giving AI assistants real-time, web ...",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The Perplexity API Model Context Protocol (MCP) is now available. We've built an MCP server for Sonar, giving AI assistants real-time, web ...",
+          "source_info_link": "https://x.com/perplexity_ai/status/1899849114583765356",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3guY29tL3BlcnBsZXhpdHlfYWkvc3RhdHVzLzE4OTk4NDkxMTQ1ODM3NjUzNTYSBBoCCAAa2QMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkCqAwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybCoXCgZzdGF0dXMVAAAAPxoIc3RhdHVzZXMqDAoFbW9kZWwV4xtaQCoOCgdjb250ZXh0FeMbWkAqDwoIcHJvdG9jb2wV4xtaQCo0CgZnaXRodWIVCvKgPhoLaXY7cDtnaXRodWIaCGl2O3A7c2RrGg5pdjtwO2JlbmNobWFyazI2aHR0cHM6Ly94LmNvbS9wZXJwbGV4aXR5X2FpL3N0YXR1cy8xODk5ODQ5MTE0NTgzNzY1MzU2Og9QZXJwbGV4aXR5IG9uIFhCngFUaGUgUGVycGxleGl0eSBBUEkgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gKE1DUCkgaXMgbm93IGF2YWlsYWJsZS4gV2UmIzM5O3ZlIGJ1aWx0IGFuIE1DUCBzZXJ2ZXIgZm9yIFNvbmFyLCBnaXZpbmcgQUkgYXNzaXN0YW50cyByZWFsLXRpbWUsIHdlYiZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjZodHRwczovL3guY29tL3BlcnBsZXhpdHlfYWkvc3RhdHVzLzE4OTk4NDkxMTQ1ODM3NjUzNTYSBBoCCAAa2QMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkCqAwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybCoXCgZzdGF0dXMVAAAAPxoIc3RhdHVzZXMqDAoFbW9kZWwV4xtaQCoOCgdjb250ZXh0FeMbWkAqDwoIcHJvdG9jb2wV4xtaQCo0CgZnaXRodWIVCvKgPhoLaXY7cDtnaXRodWIaCGl2O3A7c2RrGg5pdjtwO2JlbmNobWFyazI2aHR0cHM6Ly94LmNvbS9wZXJwbGV4aXR5X2FpL3N0YXR1cy8xODk5ODQ5MTE0NTgzNzY1MzU2Og9QZXJwbGV4aXR5IG9uIFhCngFUaGUgUGVycGxleGl0eSBBUEkgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gKE1DUCkgaXMgbm93IGF2YWlsYWJsZS4gV2UmIzM5O3ZlIGJ1aWx0IGFuIE1DUCBzZXJ2ZXIgZm9yIFNvbmFyLCBnaXZpbmcgQUkgYXNzaXN0YW50cyByZWFsLXRpbWUsIHdlYiZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X · perplexity_ai",
+      "read_more_link": "https://x.com/perplexity_ai/status/1899849114583765356#:~:text=The%20Perplexity%20API%20Model%20Context,real%2Dtime%2C%20web%20search%20research%20capabilities."
+    },
+    {
+      "position": 8,
+      "title": "theo-nash/twitter-mcp-server: Model Context Protocol ...",
+      "link": "https://github.com/theo-nash/twitter-mcp-server",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://github.com/theo-nash/twitter-mcp-server&sa=U&ved=2ahUKEwjjgYvUwc2YAxVgF1kFHbr-BPQQFnoECDYQAQ&usg=AOvVaw20bGqz4B6u2Xe3VaW7g4_-",
+      "displayed_link": "https://github.com › theo-nash › twitter-mcp-server",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png",
+      "snippet": "A Model Context Protocol (MCP) server that integrates with Twitter using the agent-twitter-client package, allowing AI models to interact with Twitter without ...",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A Model Context Protocol (MCP) server that integrates with Twitter using the agent-twitter-client package, allowing AI models to interact with Twitter without ...",
+          "source_info_link": "https://github.com/theo-nash/twitter-mcp-server",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci9odHRwczovL2dpdGh1Yi5jb20vdGhlby1uYXNoL3R3aXR0ZXItbWNwLXNlcnZlchIEGgIIABqnBBICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaDggBEgpnaXRodWIuY29tcgB6AIJA8wMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqFwoGc3RhdHVzFYkWezwaCHN0YXR1c2VzKgwKBW1vZGVsFV4CVUAqDgoHY29udGV4dBVeAlVAKg8KCHByb3RvY29sFV4CVUAqNAoGZ2l0aHViFbMlAUEaC2l2O3A7Z2l0aHViGghpdjtwO3NkaxoOaXY7cDtiZW5jaG1hcmsyL2h0dHBzOi8vZ2l0aHViLmNvbS90aGVvLW5hc2gvdHdpdHRlci1tY3Atc2VydmVyOk88Yj5HaXRIdWI8L2I-IC0gdGhlby1uYXNoL3R3aXR0ZXItbWNwLXNlcnZlcjogPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gLi4uQq4BQSA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiAoTUNQKSBzZXJ2ZXIgdGhhdCBpbnRlZ3JhdGVzIHdpdGggVHdpdHRlciB1c2luZyB0aGUgYWdlbnQtdHdpdHRlci1jbGllbnQgcGFja2FnZSwgYWxsb3dpbmcgQUkgbW9kZWxzIHRvIGludGVyYWN0IHdpdGggVHdpdHRlciB3aXRob3V0Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci9odHRwczovL2dpdGh1Yi5jb20vdGhlby1uYXNoL3R3aXR0ZXItbWNwLXNlcnZlchIEGgIIABqnBBICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaDggBEgpnaXRodWIuY29tcgB6AIJA8wMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqFwoGc3RhdHVzFYkWezwaCHN0YXR1c2VzKgwKBW1vZGVsFV4CVUAqDgoHY29udGV4dBVeAlVAKg8KCHByb3RvY29sFV4CVUAqNAoGZ2l0aHViFbMlAUEaC2l2O3A7Z2l0aHViGghpdjtwO3NkaxoOaXY7cDtiZW5jaG1hcmsyL2h0dHBzOi8vZ2l0aHViLmNvbS90aGVvLW5hc2gvdHdpdHRlci1tY3Atc2VydmVyOk88Yj5HaXRIdWI8L2I-IC0gdGhlby1uYXNoL3R3aXR0ZXItbWNwLXNlcnZlcjogPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gLi4uQq4BQSA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiAoTUNQKSBzZXJ2ZXIgdGhhdCBpbnRlZ3JhdGVzIHdpdGggVHdpdHRlciB1c2luZyB0aGUgYWdlbnQtdHdpdHRlci1jbGllbnQgcGFja2FnZSwgYWxsb3dpbmcgQUkgbW9kZWxzIHRvIGludGVyYWN0IHdpdGggVHdpdHRlciB3aXRob3V0Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "GitHub",
+      "read_more_link": "https://github.com/theo-nash/twitter-mcp-server#:~:text=A%20Model%20Context%20Protocol%20(MCP),Twitter%20without%20direct%20API%20access."
+    },
+    {
+      "position": 9,
+      "title": "2/n What is MCP ? The Model Context Protocol ...",
+      "link": "https://x.com/rohanpaul_ai/status/1894447765230686552",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/rohanpaul_ai/status/1894447765230686552&sa=U&ved=2ahUKEwjjgYvUwc2YAxVgF1kFHbr-BPQQFnoECDgQAQ&usg=AOvVaw3dR-Ya_bhGDlSXECpvk47d",
+      "displayed_link": "20+ likes",
+      "date": "1 year ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "The Model Context Protocol (MCP) is essentially a standardized framework designed to bridge large language models (LLMs) with the myriad ...",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The Model Context Protocol (MCP) is essentially a standardized framework designed to bridge large language models (LLMs) with the myriad ...",
+          "source_info_link": "https://x.com/rohanpaul_ai/status/1894447765230686552",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjVodHRwczovL3guY29tL3JvaGFucGF1bF9haS9zdGF0dXMvMTg5NDQ0Nzc2NTIzMDY4NjU1MhIEGgIIABqIBBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkDbAwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybCoXCgZzdGF0dXMVuT8GPxoIc3RhdHVzZXMqDAoFbW9kZWwVtGGcQCoOCgdjb250ZXh0FRtmYUAqDwoIcHJvdG9jb2wVkyFJQCo0CgZnaXRodWIVawNjPxoLaXY7cDtnaXRodWIaCGl2O3A7c2RrGg5pdjtwO2JlbmNobWFyazI1aHR0cHM6Ly94LmNvbS9yb2hhbnBhdWxfYWkvc3RhdHVzLzE4OTQ0NDc3NjUyMzA2ODY1NTI6R1JvaGFuIFBhdWwgb24gWDogJnF1b3Q7ICAyL24gV2hhdCBpcyBNQ1AgPyBUaGUgPGI-TW9kZWwgQ29udGV4dDwvYj4gLi4uQpgBVGhlIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApIGlzIGVzc2VudGlhbGx5IGEgc3RhbmRhcmRpemVkIGZyYW1ld29yayBkZXNpZ25lZCB0byBicmlkZ2UgbGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzIChMTE1zKSB3aXRoIHRoZSBteXJpYWQmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjVodHRwczovL3guY29tL3JvaGFucGF1bF9haS9zdGF0dXMvMTg5NDQ0Nzc2NTIzMDY4NjU1MhIEGgIIABqIBBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkDbAwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybCoXCgZzdGF0dXMVuT8GPxoIc3RhdHVzZXMqDAoFbW9kZWwVtGGcQCoOCgdjb250ZXh0FRtmYUAqDwoIcHJvdG9jb2wVkyFJQCo0CgZnaXRodWIVawNjPxoLaXY7cDtnaXRodWIaCGl2O3A7c2RrGg5pdjtwO2JlbmNobWFyazI1aHR0cHM6Ly94LmNvbS9yb2hhbnBhdWxfYWkvc3RhdHVzLzE4OTQ0NDc3NjUyMzA2ODY1NTI6R1JvaGFuIFBhdWwgb24gWDogJnF1b3Q7ICAyL24gV2hhdCBpcyBNQ1AgPyBUaGUgPGI-TW9kZWwgQ29udGV4dDwvYj4gLi4uQpgBVGhlIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApIGlzIGVzc2VudGlhbGx5IGEgc3RhbmRhcmRpemVkIGZyYW1ld29yayBkZXNpZ25lZCB0byBicmlkZ2UgbGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzIChMTE1zKSB3aXRoIHRoZSBteXJpYWQmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "X · rohanpaul_ai",
+      "read_more_link": "https://x.com/rohanpaul_ai/status/1894447765230686552#:~:text=The%20Model%20Context%20Protocol%20(MCP),increasingly%20need%20to%20interact%20with."
+    },
+    {
+      "position": 10,
+      "title": "Give your agents tools that scale down to zero or up to infinity",
+      "link": "https://x.com/GoogleCloudTech/status/2092757828511379468",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/GoogleCloudTech/status/2092757828511379468&sa=U&ved=2ahUKEwjjgYvUwc2YAxVgF1kFHbr-BPQQFnoECDcQAQ&usg=AOvVaw36Kr_N5uh6E8ntvjRm5bH9",
+      "displayed_link": "130+ likes",
+      "date": "3 months ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "The 2026-07-28 Model Context Protocol specification fixes this at the source. It deletes transport sessions, makes every tool call independent, ...",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The 2026-07-28 Model Context Protocol specification fixes this at the source. It deletes transport sessions, makes every tool call independent, ...",
+          "source_info_link": "https://x.com/GoogleCloudTech/status/2092757828511379468",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3guY29tL0dvb2dsZUNsb3VkVGVjaC9zdGF0dXMvMjA5Mjc1NzgyODUxMTM3OTQ2OBIEGgIIABqRBBICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaCQgBEgV4LmNvbXIAegCCQOIDCAAQABgAIAAqOAoFaW51cmwVAAAAABoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsKhcKBnN0YXR1cxXuaQM_GghzdGF0dXNlcyoMCgVtb2RlbBWnt5Y_Kg4KB2NvbnRleHQVpJOYPyoPCghwcm90b2NvbBVA0q4_KjQKBmdpdGh1YhXymEA_GgtpdjtwO2dpdGh1YhoIaXY7cDtzZGsaDml2O3A7YmVuY2htYXJrMjhodHRwczovL3guY29tL0dvb2dsZUNsb3VkVGVjaC9zdGF0dXMvMjA5Mjc1NzgyODUxMTM3OTQ2ODpER2l2ZSB5b3VyIGFnZW50cyB0b29scyB0aGF0IHNjYWxlIGRvd24gdG8gemVybyBvciB1cCB0byBpbmZpbml0eSAtIFhCnwFUaGUgMjAyNi0wNy0yOCA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiBzcGVjaWZpY2F0aW9uIGZpeGVzIHRoaXMgYXQgdGhlIHNvdXJjZS4gSXQgZGVsZXRlcyB0cmFuc3BvcnQgc2Vzc2lvbnMsIG1ha2VzIGV2ZXJ5IHRvb2wgY2FsbCBpbmRlcGVuZGVudCwmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjhodHRwczovL3guY29tL0dvb2dsZUNsb3VkVGVjaC9zdGF0dXMvMjA5Mjc1NzgyODUxMTM3OTQ2OBIEGgIIABqRBBICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaCQgBEgV4LmNvbXIAegCCQOIDCAAQABgAIAAqOAoFaW51cmwVAAAAABoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsKhcKBnN0YXR1cxXuaQM_GghzdGF0dXNlcyoMCgVtb2RlbBWnt5Y_Kg4KB2NvbnRleHQVpJOYPyoPCghwcm90b2NvbBVA0q4_KjQKBmdpdGh1YhXymEA_GgtpdjtwO2dpdGh1YhoIaXY7cDtzZGsaDml2O3A7YmVuY2htYXJrMjhodHRwczovL3guY29tL0dvb2dsZUNsb3VkVGVjaC9zdGF0dXMvMjA5Mjc1NzgyODUxMTM3OTQ2ODpER2l2ZSB5b3VyIGFnZW50cyB0b29scyB0aGF0IHNjYWxlIGRvd24gdG8gemVybyBvciB1cCB0byBpbmZpbml0eSAtIFhCnwFUaGUgMjAyNi0wNy0yOCA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiBzcGVjaWZpY2F0aW9uIGZpeGVzIHRoaXMgYXQgdGhlIHNvdXJjZS4gSXQgZGVsZXRlcyB0cmFuc3BvcnQgc2Vzc2lvbnMsIG1ha2VzIGV2ZXJ5IHRvb2wgY2FsbCBpbmRlcGVuZGVudCwmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "X · GoogleCloudTech",
+      "read_more_link": "https://x.com/GoogleCloudTech/status/2092757828511379468#:~:text=The%202026%2D07%2D28%20Model%20Context%20Protocol,serverless%20platforms%20like%20Cloud%20Run."
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22Model+Context+Protocol%22+(github+OR+SDK+OR+release+OR+benchmark)&sca_esv=5d075511ddb09502&hl=en&gl=us&sxsrf=AKL5yDi4I_Rbvl6V2adLI5--jaWuj0I39A:1797066301037&ei=PQ4da6PvAeCu5NoPuv2ToA8&start=10&sa=N&filter=0&sstk=AYl2yk-tMrvVa-j0m2tuOYe1v6l9U29qTVrK7fqJ4v3li4Mbs92ZtKYoCg4euqE0nljFWQtqT7M79j8yx2gXVye9Izqd58HKT8kyLA&ved=2ahUKEwjjgYvUwc2YAxVgF1kFHbr-BPQQ8NMDegQIKRAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Model+Context+Protocol%22+%28github+OR+SDK+OR+release+OR+benchmark%29&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Model+Context+Protocol%22+%28github+OR+SDK+OR+release+OR+benchmark%29&start=10"
+  }
+}

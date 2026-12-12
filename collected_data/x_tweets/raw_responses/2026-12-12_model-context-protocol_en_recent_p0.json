@@ -1,0 +1,33 @@
+{
+  "search_metadata": {
+    "id": "6b1d0e31eabc4d5df29e30fb",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/p1j9pyplDfE_KbGFBpU5CyYSZP_LHf1h6-PbOihbfEc/6b1d0e31eabc4d5df29e30fb.json",
+    "markdown_endpoint": "https://serpapi.com/searches/p1j9pyplDfE_KbGFBpU5CyYSZP_LHf1h6-PbOihbfEc/6b1d0e31eabc4d5df29e30fb.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/p1j9pyplDfE_KbGFBpU5CyYSZP_LHf1h6-PbOihbfEc/6b1d0e31eabc4d5df29e30fb.json_with_pixel_position",
+    "created_at": "2026-12-12 09:04:49 UTC",
+    "processed_at": "2026-12-12 09:04:49 UTC",
+    "google_url": "https://www.google.com/search?q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Model+Context+Protocol%22&oq=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Model+Context+Protocol%22&hl=en&gl=us&tbs=qdr:m&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/p1j9pyplDfE_KbGFBpU5CyYSZP_LHf1h6-PbOihbfEc/6b1d0e31eabc4d5df29e30fb.html",
+    "total_time_taken": 6.22
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "(site:x.com OR site:twitter.com) inurl:status \"Model Context Protocol\"",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop",
+    "tbs": "qdr:m",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "(site:x.com OR site:twitter.com) inurl:status \"Model Context Protocol\"",
+    "total_results": 0,
+    "time_taken_displayed": 0.26,
+    "organic_results_state": "Fully empty",
+    "showing_results_for": "(site:x.com OR site:twitter.com) inurl:status Model Context Protocol",
+    "spelling_fix": "(site:x.com OR site:twitter.com) inurl:status Model Context Protocol"
+  },
+  "error": "Google hasn't returned any results for this query."
+}

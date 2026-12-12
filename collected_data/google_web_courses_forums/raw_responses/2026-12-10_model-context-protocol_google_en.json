@@ -1,0 +1,585 @@
+{
+  "search_metadata": {
+    "id": "6b1b17594f19eea279f3838f",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/mfH1W3zPRL_f4VIm6-lW1GrI34NcsQpnDMtEIOI0BqE/6b1b17594f19eea279f3838f.json",
+    "markdown_endpoint": "https://serpapi.com/searches/mfH1W3zPRL_f4VIm6-lW1GrI34NcsQpnDMtEIOI0BqE/6b1b17594f19eea279f3838f.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/mfH1W3zPRL_f4VIm6-lW1GrI34NcsQpnDMtEIOI0BqE/6b1b17594f19eea279f3838f.json_with_pixel_position",
+    "created_at": "2026-12-10 21:19:21 UTC",
+    "processed_at": "2026-12-10 21:19:21 UTC",
+    "google_url": "https://www.google.com/search?q=%22Model+Context+Protocol%22+tutorial&oq=%22Model+Context+Protocol%22+tutorial&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/mfH1W3zPRL_f4VIm6-lW1GrI34NcsQpnDMtEIOI0BqE/6b1b17594f19eea279f3838f.html",
+    "total_time_taken": 0.51
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "\"Model Context Protocol\" tutorial",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "\"Model Context Protocol\" tutorial",
+    "total_results": 254000,
+    "time_taken_displayed": 0.24,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Model Context Protocol (MCP) Explained for Beginners",
+      "link": "https://www.youtube.com/watch?v=E2DEHOEbzks",
+      "thumbnail": "https://serpapi.com/searches/6b1b17594f19eea279f3838f/images/8MwWaA58Sa1xlpd0f6_MlKDYrJJyKyXEcjUi_6zplfA.jpg",
+      "channel": "KodeKloud",
+      "duration": "24:10",
+      "platform": "YouTube",
+      "date": "Jul 7, 2025",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRcYam15a8XCIoc1NAG2i_8mu2G7SvFEuEv2g",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Introduction to AI Agents & MCPs",
+          "link": "https://www.youtube.com/watch?v=E2DEHOEbzks&t=0"
+        },
+        {
+          "time": "00:40",
+          "title": "ChatGPT Breakdown",
+          "link": "https://www.youtube.com/watch?v=E2DEHOEbzks&t=40"
+        },
+        {
+          "time": "01:23",
+          "title": "Why LLMs Can't Take Action",
+          "link": "https://www.youtube.com/watch?v=E2DEHOEbzks&t=83"
+        },
+        {
+          "time": "03:08",
+          "title": "What Are AI Agents? The Game-Changing Solution",
+          "link": "https://www.youtube.com/watch?v=E2DEHOEbzks&t=188"
+        },
+        {
+          "time": "03:48",
+          "title": "Real-world Agent Examples: IDEs, Cursor, GitHub Copilot",
+          "link": "https://www.youtube.com/watch?v=E2DEHOEbzks&t=228"
+        },
+        {
+          "time": "04:55",
+          "title": "How to get started with AI Agents?",
+          "link": "https://www.youtube.com/watch?v=E2DEHOEbzks&t=295"
+        },
+        {
+          "time": "05:47",
+          "title": "Understanding APIs & Tools",
+          "link": "https://www.youtube.com/watch?v=E2DEHOEbzks&t=347"
+        },
+        {
+          "time": "09:47",
+          "title": "Model Context Protocols (MCPs): The Universal Solution",
+          "link": "https://www.youtube.com/watch?v=E2DEHOEbzks&t=587"
+        },
+        {
+          "time": "12:42",
+          "title": "A2A Protocol: The Next Level",
+          "link": "https://www.youtube.com/watch?v=E2DEHOEbzks&t=762"
+        },
+        {
+          "time": "13:59",
+          "title": "Real-world Use Cases",
+          "link": "https://www.youtube.com/watch?v=E2DEHOEbzks&t=839"
+        },
+        {
+          "time": "15:25",
+          "title": "Setting Up Your First MCP - Hands on Demo",
+          "link": "https://www.youtube.com/watch?v=E2DEHOEbzks&t=925"
+        },
+        {
+          "time": "19:08",
+          "title": "Lab Demo: Configuring Client with Flight MCP",
+          "link": "https://www.youtube.com/watch?v=E2DEHOEbzks&t=1148"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Build Your First MCP Server and Client from Scratch (Free Labs)",
+      "link": "https://www.youtube.com/watch?v=RhTiAOGwbYE",
+      "thumbnail": "https://serpapi.com/searches/6b1b17594f19eea279f3838f/images/xzo-RkWm7NgeTiL0ip0k8NAVypgyne36Qf2c9mYYV6k.jpg",
+      "channel": "KodeKloud",
+      "duration": "40:14",
+      "platform": "YouTube",
+      "date": "Jul 21, 2025",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTtZUL63eTNjSA89vzKcZnx_1CU-YD4GtQTpg",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Introduction to Model Context Protocol",
+          "link": "https://www.youtube.com/watch?v=RhTiAOGwbYE&t=0"
+        },
+        {
+          "time": "00:42",
+          "title": "Why We Need MCPs",
+          "link": "https://www.youtube.com/watch?v=RhTiAOGwbYE&t=42"
+        },
+        {
+          "time": "02:10",
+          "title": "Understanding AI Agents",
+          "link": "https://www.youtube.com/watch?v=RhTiAOGwbYE&t=130"
+        },
+        {
+          "time": "07:54",
+          "title": "MCP Architecture Explained",
+          "link": "https://www.youtube.com/watch?v=RhTiAOGwbYE&t=474"
+        },
+        {
+          "time": "08:37",
+          "title": "MCP Use Cases",
+          "link": "https://www.youtube.com/watch?v=RhTiAOGwbYE&t=517"
+        },
+        {
+          "time": "10:30",
+          "title": "Lab Environment Setup",
+          "link": "https://www.youtube.com/watch?v=RhTiAOGwbYE&t=630"
+        },
+        {
+          "time": "13:12",
+          "title": "What is Model Context Protocol (MCP)? Components Breakdown",
+          "link": "https://www.youtube.com/watch?v=RhTiAOGwbYE&t=792"
+        },
+        {
+          "time": "14:37",
+          "title": "MCP Architecture Explained",
+          "link": "https://www.youtube.com/watch?v=RhTiAOGwbYE&t=877"
+        },
+        {
+          "time": "17:53",
+          "title": "Protocol - JSON-RPC(2.0)",
+          "link": "https://www.youtube.com/watch?v=RhTiAOGwbYE&t=1073"
+        },
+        {
+          "time": "19:50",
+          "title": "How to Use an Existing MCP Server? - Demo",
+          "link": "https://www.youtube.com/watch?v=RhTiAOGwbYE&t=1190"
+        },
+        {
+          "time": "26:44",
+          "title": "Building an MCP Server - Demo",
+          "link": "https://www.youtube.com/watch?v=RhTiAOGwbYE&t=1604"
+        },
+        {
+          "time": "35:52",
+          "title": "Building MCP Clients",
+          "link": "https://www.youtube.com/watch?v=RhTiAOGwbYE&t=2152"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Full Course (Lessons 1-11) MCP for Beginners",
+      "link": "https://www.youtube.com/watch?v=VfZlglOWWZw",
+      "thumbnail": "https://serpapi.com/searches/6b1b17594f19eea279f3838f/images/TRFvS23ToQzsjiQRFLbdQmLahLJtQEs2yNY8b0auHpQ.jpg",
+      "channel": "Microsoft Developer",
+      "duration": "50:46",
+      "platform": "YouTube",
+      "date": "Jul 28, 2025",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQJsfXAORS596N04vq2PIhLpiYucFKXBQr8VQ",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Introduction",
+          "link": "https://www.youtube.com/watch?v=VfZlglOWWZw&t=0"
+        },
+        {
+          "time": "00:03",
+          "title": "Lesson 1: Introduction to Model Context Protocol (MCP)",
+          "link": "https://www.youtube.com/watch?v=VfZlglOWWZw&t=3"
+        },
+        {
+          "time": "05:04",
+          "title": "Lesson 2: MCP core concepts",
+          "link": "https://www.youtube.com/watch?v=VfZlglOWWZw&t=304"
+        },
+        {
+          "time": "09:33",
+          "title": "Lesson 3: MCP security best practices",
+          "link": "https://www.youtube.com/watch?v=VfZlglOWWZw&t=573"
+        },
+        {
+          "time": "15:07",
+          "title": "Lesson 4: Build your first MCP server",
+          "link": "https://www.youtube.com/watch?v=VfZlglOWWZw&t=907"
+        },
+        {
+          "time": "18:27",
+          "title": "Lesson 5: How to build, test & deploy MCP apps with real tools and workflows",
+          "link": "https://www.youtube.com/watch?v=VfZlglOWWZw&t=1107"
+        },
+        {
+          "time": "23:05",
+          "title": "Lesson 6: Advanced MCP: Secure, scalable, and multi-modal AI agents",
+          "link": "https://www.youtube.com/watch?v=VfZlglOWWZw&t=1385"
+        },
+        {
+          "time": "27:02",
+          "title": "Lesson 7: How to contribute to MCP: Tools, docs, code & more",
+          "link": "https://www.youtube.com/watch?v=VfZlglOWWZw&t=1622"
+        },
+        {
+          "time": "32:09",
+          "title": "Lesson 8: Lessons from MCP early adopters",
+          "link": "https://www.youtube.com/watch?v=VfZlglOWWZw&t=1929"
+        },
+        {
+          "time": "36:39",
+          "title": "Lesson 9: MCP development best practices",
+          "link": "https://www.youtube.com/watch?v=VfZlglOWWZw&t=2199"
+        },
+        {
+          "time": "41:55",
+          "title": "Lesson 10: MCP in action: Real-world case studies",
+          "link": "https://www.youtube.com/watch?v=VfZlglOWWZw&t=2515"
+        },
+        {
+          "time": "46:51",
+          "title": "Lesson 11: Build AI agents in VS Code: 4 hands-on labs with MCP + AI Toolkit",
+          "link": "https://www.youtube.com/watch?v=VfZlglOWWZw&t=2811"
+        }
+      ]
+    }
+  ],
+  "ai_overview": {
+    "error": "An AI Overview is not available for this search"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Build an MCP server",
+      "link": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server&sa=U&ved=2ahUKEwiM7L6I4smYAxVDEFkFHZxSF6kQFnoECB8QAQ&usg=AOvVaw0LpasVJj6osyeIixF2ZLbJ",
+      "displayed_link": "https://modelcontextprotocol.io › docs › develop › buil...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAPFBMVEVHcEwAAAAAAAAAAAAvLy93d3dgYGDExMT___-Kiora2tqYmJgPDw_w8PDj4-OlpaW3t7eioqJKSkpVVVXYjPktAAAAA3RSTlMALsf0cZrhAAAAtklEQVR4AXTOWxKDIBBE0cEBaVB87n-vAVOSaZP0H3XqAiJu0J8bXDW182HUPifURdSl3oq1jJwmINxnIYuqOqMQGltW3cDYrWDSiD3NhLft6tGWDJJtYygIDcnWZqn_Sri77LgevpG6ahg1X0hdtxP5jb5ZxEqGw_wWme3UD57Ylc1gu3oiM6hLzXTsxuiBUsgM6ryVEj1ZRRrZAw-yB2ayLwz_0YNUhqdq3yBOWU3p5DV82QEAXX4Pi4L84ykAAAAASUVORK5CYII.png",
+      "date": "Jul 28, 2026",
+      "snippet": "This tutorial will primarily focus on tools. Python. TypeScript ... Model Context Protocol a Series of LF Projects, LLC. For web site ...",
+      "snippet_highlighted_words": [
+        "tutorial",
+        "Model Context Protocol"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Core MCP Concepts",
+            "link": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server#core-mcp-concepts"
+          },
+          {
+            "title": "Set up your environment",
+            "link": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server#set-up-your-environment"
+          },
+          {
+            "title": "Building your server",
+            "link": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server#building-your-server"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "This tutorial will primarily focus on tools. Python. TypeScript ... Model Context Protocol a Series of LF Projects, LLC. For web site ...",
+          "source_info_link": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAPFBMVEVHcEwAAAAAAAAAAAAvLy93d3dgYGDExMT___-Kiora2tqYmJgPDw_w8PDj4-OlpaW3t7eioqJKSkpVVVXYjPktAAAAA3RSTlMALsf0cZrhAAAAtklEQVR4AXTOWxKDIBBE0cEBaVB87n-vAVOSaZP0H3XqAiJu0J8bXDW182HUPifURdSl3oq1jJwmINxnIYuqOqMQGltW3cDYrWDSiD3NhLft6tGWDJJtYygIDcnWZqn_Sri77LgevpG6ahg1X0hdtxP5jb5ZxEqGw_wWme3UD57Ylc1gu3oiM6hLzXTsxuiBUsgM6ryVEj1ZRRrZAw-yB2ayLwz_0YNUhqdq3yBOWU3p5DV82QEAXX4Pi4L84ykAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkRodHRwczovL21vZGVsY29udGV4dHByb3RvY29sLmlvL2RvY3MvMjAyNi0wNy0yOC9kZXZlbG9wL2J1aWxkLXNlcnZlchIEGgIIABq9AxICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaGwgBEhdtb2RlbGNvbnRleHRwcm90b2NvbC5pb3IAegCCQPwCCAAQABgAIAAqDAoFbW9kZWwVH5QnQSoOCgdjb250ZXh0FWO7KEEqDwoIcHJvdG9jb2wVKoMoQSopCgh0dXRvcmlhbBXOYnc-GgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyRGh0dHBzOi8vbW9kZWxjb250ZXh0cHJvdG9jb2wuaW8vZG9jcy8yMDI2LTA3LTI4L2RldmVsb3AvYnVpbGQtc2VydmVyOjNCdWlsZCBhbiBNQ1Agc2VydmVyIC0gPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj5CnAFUaGlzIDxiPnR1dG9yaWFsPC9iPiB3aWxsIHByaW1hcmlseSBmb2N1cyBvbiB0b29scy4gUHl0aG9uLiBUeXBlU2NyaXB0IC4uLiA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiBhIFNlcmllcyBvZiBMRiBQcm9qZWN0cywgTExDLiBGb3Igd2ViIHNpdGUmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkRodHRwczovL21vZGVsY29udGV4dHByb3RvY29sLmlvL2RvY3MvMjAyNi0wNy0yOC9kZXZlbG9wL2J1aWxkLXNlcnZlchIEGgIIABq9AxICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaGwgBEhdtb2RlbGNvbnRleHRwcm90b2NvbC5pb3IAegCCQPwCCAAQABgAIAAqDAoFbW9kZWwVH5QnQSoOCgdjb250ZXh0FWO7KEEqDwoIcHJvdG9jb2wVKoMoQSopCgh0dXRvcmlhbBXOYnc-GgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyRGh0dHBzOi8vbW9kZWxjb250ZXh0cHJvdG9jb2wuaW8vZG9jcy8yMDI2LTA3LTI4L2RldmVsb3AvYnVpbGQtc2VydmVyOjNCdWlsZCBhbiBNQ1Agc2VydmVyIC0gPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj5CnAFUaGlzIDxiPnR1dG9yaWFsPC9iPiB3aWxsIHByaW1hcmlseSBmb2N1cyBvbiB0b29scy4gUHl0aG9uLiBUeXBlU2NyaXB0IC4uLiA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiBhIFNlcmllcyBvZiBMRiBQcm9qZWN0cywgTExDLiBGb3Igd2ViIHNpdGUmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "Model Context Protocol",
+      "read_more_link": "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server#:~:text=This%20tutorial%20will%20primarily%20focus,TypeScript&text=Copyright%20%C2%A9%20Model%20Context%20Protocol,project%20policies%20please%20see%20https%3A%2F%2Flfprojects.org."
+    },
+    {
+      "position": 2,
+      "title": "What is Model Context Protocol (MCP)? A guide",
+      "link": "https://cloud.google.com/discover/what-is-model-context-protocol",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://cloud.google.com/discover/what-is-model-context-protocol&sa=U&ved=2ahUKEwiM7L6I4smYAxVDEFkFHZxSF6kQFnoECC4QAQ&usg=AOvVaw2GrjTGMbkog27JQxpoQ_bv",
+      "displayed_link": "https://cloud.google.com › discover › what-is-model-co...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAACOUlEQVR4AdTVQ9wbQQCG8dmwtm3bbi-1jUtt81Tb7qW2bdu27UttbN7-3g_zbSaY1O3hiZN_BrsrKnar9kf7P0CUjGNjPwdqgE8F6ndE5oKHkDsjUCyVBxUTAA1jAK2cp9Db1uuXgYSQPi8YMueHD9jRCfQzgHEGPu4UzX4K5IgIhQpiiQC2is0_BBIjEDI4Q4SDG4Ojgacxdw0CzD9YKdEHCY6LAIntEcBRoUyvBkS5PiDIvEeYazRyZIolP1cvRgz0cU6U02kBPWcFdKDcjQT315uJ-S22gPExXw-0g2_sc5QmaMUYzot92hEO7XX9mhgBiFGWxoTfO4d7NosRiOsPxWYxVQXZ10visQrKL8Ubbl4hpiv-sK-FVdSzW8SzYm8uRfX6itjtAyqYrm4qyN6eMq5boXtXDBmnPQzkyGINN6v8LMbqn0vk4g8TOHrV4dXWa47tcoSBRuccgYkEnCO_vtRh6iZadDkm2JQrUUkwlHVSMG0dLyQ11TgDwj3sSzwV44h-9jJU4WT25-VOZYW1EqczxxRJBryOSUTtZ7BYe6sXSnGoDJSCTymPuR_FHHtqgVkx5-562-UujdgcYI7hplecXjVj2nPTNfPSW2PxQdO2dtZXY-No09ja55PY1YSQ3_hH5AjlOgZJnnEmfgJBMfs2CIqVayDB7e1BVIHl6CTIgh6Lo4KDkaMkqKJid92nAc-lRHWYFQwwSonKkamgGteUa2XFdKB1LQl9GyzO0PHQb5eOWggA0k_3DEULrkYAAAAASUVORK5CYII.png",
+      "snippet": "Learn how the Model Context Protocol (MCP) standard allows LLMs to safely access external data and use tools, making AI more powerful and reliable.",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Learn how the Model Context Protocol (MCP) standard allows LLMs to safely access external data and use tools, making AI more powerful and reliable.",
+          "source_info_link": "https://cloud.google.com/discover/what-is-model-context-protocol",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAACOUlEQVR4AdTVQ9wbQQCG8dmwtm3bbi-1jUtt81Tb7qW2bdu27UttbN7-3g_zbSaY1O3hiZN_BrsrKnar9kf7P0CUjGNjPwdqgE8F6ndE5oKHkDsjUCyVBxUTAA1jAK2cp9Db1uuXgYSQPi8YMueHD9jRCfQzgHEGPu4UzX4K5IgIhQpiiQC2is0_BBIjEDI4Q4SDG4Ojgacxdw0CzD9YKdEHCY6LAIntEcBRoUyvBkS5PiDIvEeYazRyZIolP1cvRgz0cU6U02kBPWcFdKDcjQT315uJ-S22gPExXw-0g2_sc5QmaMUYzot92hEO7XX9mhgBiFGWxoTfO4d7NosRiOsPxWYxVQXZ10visQrKL8Ubbl4hpiv-sK-FVdSzW8SzYm8uRfX6itjtAyqYrm4qyN6eMq5boXtXDBmnPQzkyGINN6v8LMbqn0vk4g8TOHrV4dXWa47tcoSBRuccgYkEnCO_vtRh6iZadDkm2JQrUUkwlHVSMG0dLyQ11TgDwj3sSzwV44h-9jJU4WT25-VOZYW1EqczxxRJBryOSUTtZ7BYe6sXSnGoDJSCTymPuR_FHHtqgVkx5-562-UujdgcYI7hplecXjVj2nPTNfPSW2PxQdO2dtZXY-No09ja55PY1YSQ3_hH5AjlOgZJnnEmfgJBMfs2CIqVayDB7e1BVIHl6CTIgh6Lo4KDkaMkqKJid92nAc-lRHWYFQwwSonKkamgGteUa2XFdKB1LQl9GyzO0PHQb5eOWggA0k_3DEULrkYAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkBodHRwczovL2Nsb3VkLmdvb2dsZS5jb20vZGlzY292ZXIvd2hhdC1pcy1tb2RlbC1jb250ZXh0LXByb3RvY29sEgQaAggAGrMDEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAjQMIABAAGAAgACoMCgVtb2RlbBWGop9AKg4KB2NvbnRleHQVxHyiQCoPCghwcm90b2NvbBV2np1AKikKCHR1dG9yaWFsFQAAAAAaBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFsczJAaHR0cHM6Ly9jbG91ZC5nb29nbGUuY29tL2Rpc2NvdmVyL3doYXQtaXMtbW9kZWwtY29udGV4dC1wcm90b2NvbDpKV2hhdCBpcyA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiAoTUNQKT8gQSA8Yj5ndWlkZTwvYj4gfCBHb29nbGUgQ2xvdWRCmgFMZWFybiBob3cgdGhlIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApIHN0YW5kYXJkIGFsbG93cyBMTE1zIHRvIHNhZmVseSBhY2Nlc3MgZXh0ZXJuYWwgZGF0YSBhbmQgdXNlIHRvb2xzLCBtYWtpbmcgQUkgbW9yZSBwb3dlcmZ1bCBhbmQgcmVsaWFibGUuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkBodHRwczovL2Nsb3VkLmdvb2dsZS5jb20vZGlzY292ZXIvd2hhdC1pcy1tb2RlbC1jb250ZXh0LXByb3RvY29sEgQaAggAGrMDEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAjQMIABAAGAAgACoMCgVtb2RlbBWGop9AKg4KB2NvbnRleHQVxHyiQCoPCghwcm90b2NvbBV2np1AKikKCHR1dG9yaWFsFQAAAAAaBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFsczJAaHR0cHM6Ly9jbG91ZC5nb29nbGUuY29tL2Rpc2NvdmVyL3doYXQtaXMtbW9kZWwtY29udGV4dC1wcm90b2NvbDpKV2hhdCBpcyA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiAoTUNQKT8gQSA8Yj5ndWlkZTwvYj4gfCBHb29nbGUgQ2xvdWRCmgFMZWFybiBob3cgdGhlIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApIHN0YW5kYXJkIGFsbG93cyBMTE1zIHRvIHNhZmVseSBhY2Nlc3MgZXh0ZXJuYWwgZGF0YSBhbmQgdXNlIHRvb2xzLCBtYWtpbmcgQUkgbW9yZSBwb3dlcmZ1bCBhbmQgcmVsaWFibGUuIgIQAUgAWABoAA",
+      "source": "Google Cloud"
+    },
+    {
+      "position": 3,
+      "title": "Introducing MCP · Introduction to Model Context Protocol",
+      "link": "https://academy.claude.com/courses/introduction-to-model-context-protocol/introducing-mcp",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://academy.claude.com/courses/introduction-to-model-context-protocol/introducing-mcp&sa=U&ved=2ahUKEwiM7L6I4smYAxVDEFkFHZxSF6kQFnoECCgQAQ&usg=AOvVaw0SmxlUUfzi3EWUVFRlM_HK",
+      "displayed_link": "https://academy.claude.com › courses › introducing-mcp",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJFBMVEVHcEzad1jZd1fbd1jZd1fZd1fZd1fZd1fZd1fZd1fad1fZd1fbrWicAAAADHRSTlMAEToF0P6vViLrdZYsQhntAAABJUlEQVR4AU3OA2-DYRSG4Wd1G8xbPNu2V4XTmW3bwWyjDGYGtf7dPkx3eL08YPKLApCJn0TNAZCO_jKvbRYh7X-7ZEOoAYJVngK6xl41kswssiOFro7MOI1M2cwyqQNHbZtLvSFkYBlLVQqyvliH6J6lVNmWONTq-qQOcJ3o2j86fD6q4SlcJG2bUtcWCSH_kYuY2mXr7j7OBUqGzbU6usKeSTXx9kxs-scAlNSaiMccvvNbZFhbq5qI5Jhi0hGND-qoldWxcuKWyCxLdtu4scyL5ibSWSHLBGS-pkTXeovSzQ-poHtFR0n9S4NrgKVsDksa0WVYk7Rpkx_SNBt6KdBZY-855rYjrhIvrX4BHOPu8dKLsAbwhWdiyMq-8dvLLP5XCL4vsXRUiqvTPF0AAAAASUVORK5CYII.png",
+      "snippet": "Model Context Protocol (MCP) is a communication layer that provides Claude with context and tools without requiring you to write a bunch of tedious integration ...",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Model Context Protocol (MCP) is a communication layer that provides Claude with context and tools without requiring you to write a bunch of tedious integration ...",
+          "source_info_link": "https://academy.claude.com/courses/introduction-to-model-context-protocol/introducing-mcp",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJFBMVEVHcEzad1jZd1fbd1jZd1fZd1fZd1fZd1fZd1fZd1fad1fZd1fbrWicAAAADHRSTlMAEToF0P6vViLrdZYsQhntAAABJUlEQVR4AU3OA2-DYRSG4Wd1G8xbPNu2V4XTmW3bwWyjDGYGtf7dPkx3eL08YPKLApCJn0TNAZCO_jKvbRYh7X-7ZEOoAYJVngK6xl41kswssiOFro7MOI1M2cwyqQNHbZtLvSFkYBlLVQqyvliH6J6lVNmWONTq-qQOcJ3o2j86fD6q4SlcJG2bUtcWCSH_kYuY2mXr7j7OBUqGzbU6usKeSTXx9kxs-scAlNSaiMccvvNbZFhbq5qI5Jhi0hGND-qoldWxcuKWyCxLdtu4scyL5ibSWSHLBGS-pkTXeovSzQ-poHtFR0n9S4NrgKVsDksa0WVYk7Rpkx_SNBt6KdBZY-855rYjrhIvrX4BHOPu8dKLsAbwhWdiyMq-8dvLLP5XCL4vsXRUiqvTPF0AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CllodHRwczovL2FjYWRlbXkuY2xhdWRlLmNvbS9jb3Vyc2VzL2ludHJvZHVjdGlvbi10by1tb2RlbC1jb250ZXh0LXByb3RvY29sL2ludHJvZHVjaW5nLW1jcBIEGgIIABrXAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLEDCAAQABgAIAAqDAoFbW9kZWwVcEytQCoOCgdjb250ZXh0FYQotUAqDwoIcHJvdG9jb2wVcEytQCopCgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyWWh0dHBzOi8vYWNhZGVteS5jbGF1ZGUuY29tL2NvdXJzZXMvaW50cm9kdWN0aW9uLXRvLW1vZGVsLWNvbnRleHQtcHJvdG9jb2wvaW50cm9kdWNpbmctbWNwOkBJbnRyb2R1Y2luZyBNQ1AgwrcgSW50cm9kdWN0aW9uIHRvIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-Qq8BPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gKE1DUCkgaXMgYSBjb21tdW5pY2F0aW9uIGxheWVyIHRoYXQgcHJvdmlkZXMgQ2xhdWRlIHdpdGggY29udGV4dCBhbmQgdG9vbHMgd2l0aG91dCByZXF1aXJpbmcgeW91IHRvIHdyaXRlIGEgYnVuY2ggb2YgdGVkaW91cyBpbnRlZ3JhdGlvbiZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CllodHRwczovL2FjYWRlbXkuY2xhdWRlLmNvbS9jb3Vyc2VzL2ludHJvZHVjdGlvbi10by1tb2RlbC1jb250ZXh0LXByb3RvY29sL2ludHJvZHVjaW5nLW1jcBIEGgIIABrXAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLEDCAAQABgAIAAqDAoFbW9kZWwVcEytQCoOCgdjb250ZXh0FYQotUAqDwoIcHJvdG9jb2wVcEytQCopCgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyWWh0dHBzOi8vYWNhZGVteS5jbGF1ZGUuY29tL2NvdXJzZXMvaW50cm9kdWN0aW9uLXRvLW1vZGVsLWNvbnRleHQtcHJvdG9jb2wvaW50cm9kdWNpbmctbWNwOkBJbnRyb2R1Y2luZyBNQ1AgwrcgSW50cm9kdWN0aW9uIHRvIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-Qq8BPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gKE1DUCkgaXMgYSBjb21tdW5pY2F0aW9uIGxheWVyIHRoYXQgcHJvdmlkZXMgQ2xhdWRlIHdpdGggY29udGV4dCBhbmQgdG9vbHMgd2l0aG91dCByZXF1aXJpbmcgeW91IHRvIHdyaXRlIGEgYnVuY2ggb2YgdGVkaW91cyBpbnRlZ3JhdGlvbiZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "claude.com",
+      "read_more_link": "https://academy.claude.com/courses/introduction-to-model-context-protocol/introducing-mcp#:~:text=Model%20Context%20Protocol%20(MCP)%20is,bunch%20of%20tedious%20integration%20code."
+    },
+    {
+      "position": 4,
+      "title": "Introducing the Model Context Protocol",
+      "link": "https://www.anthropic.com/news/model-context-protocol",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.anthropic.com/news/model-context-protocol&sa=U&ved=2ahUKEwiM7L6I4smYAxVDEFkFHZxSF6kQFnoECCoQAQ&usg=AOvVaw2wS2Y5t6yNF0EnfPYoNhbX",
+      "displayed_link": "https://www.anthropic.com › news › model-context-pro...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAY1BMVEX6-vf___y-vrzAwL7S0s_19fIAAADKysj___-tratxcXALCwwYGBhqamkUFBQ-Pj2UlJLa2tempqSioqDo6OWAgH81NTQuLi5bW1qzs7F3d3ZERESOjo2Hh4UwMC8eHh5YWFfq-iHVAAAAsElEQVR4AdWRhQGDMBBFib1-iktd91-yroEFiJz7JVM9xpgXGNFZZxPjrQ0jOg_MZCEd-mqe5VkhlVmlgTKQ325QDU3salpooVMPi9hVy2z1-FpnjJTTqQV_L2nzH1dbCEpgLpNlO0XllKv9YX8sCdpHJZmUPAOynPZe0uHXVVV2Wp_P5_WpXErnjF_HBva6nzoq6VVO_6B6KGSg0teza1PzSt52xri2C3_bivc2vXMFd3UIkcH3xnEAAAAASUVORK5CYII.png",
+      "date": "Nov 25, 2024",
+      "snippet": "Today, we're introducing three major components of the Model Context Protocol for developers: The Model Context Protocol specification and SDKs ...",
+      "snippet_highlighted_words": [
+        "Model Context Protocol",
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Today, we're introducing three major components of the Model Context Protocol for developers: The Model Context Protocol specification and SDKs ...",
+          "source_info_link": "https://www.anthropic.com/news/model-context-protocol",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAY1BMVEX6-vf___y-vrzAwL7S0s_19fIAAADKysj___-tratxcXALCwwYGBhqamkUFBQ-Pj2UlJLa2tempqSioqDo6OWAgH81NTQuLi5bW1qzs7F3d3ZERESOjo2Hh4UwMC8eHh5YWFfq-iHVAAAAsElEQVR4AdWRhQGDMBBFib1-iktd91-yroEFiJz7JVM9xpgXGNFZZxPjrQ0jOg_MZCEd-mqe5VkhlVmlgTKQ325QDU3salpooVMPi9hVy2z1-FpnjJTTqQV_L2nzH1dbCEpgLpNlO0XllKv9YX8sCdpHJZmUPAOynPZe0uHXVVV2Wp_P5_WpXErnjF_HBva6nzoq6VVO_6B6KGSg0teza1PzSt52xri2C3_bivc2vXMFd3UIkcH3xnEAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjVodHRwczovL3d3dy5hbnRocm9waWMuY29tL25ld3MvbW9kZWwtY29udGV4dC1wcm90b2NvbBIEGgIIABqnAxICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIEDCAAQABgAIAAqDAoFbW9kZWwVGBezQCoOCgdjb250ZXh0FZ8RskAqDwoIcHJvdG9jb2wVJkC0QCopCgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyNWh0dHBzOi8vd3d3LmFudGhyb3BpYy5jb20vbmV3cy9tb2RlbC1jb250ZXh0LXByb3RvY29sOjlJbnRyb2R1Y2luZyB0aGUgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gLSBBbnRocm9waWNCqgFUb2RheSwgd2UmIzM5O3JlIGludHJvZHVjaW5nIHRocmVlIG1ham9yIGNvbXBvbmVudHMgb2YgdGhlIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IGZvciBkZXZlbG9wZXJzOiBUaGUgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gc3BlY2lmaWNhdGlvbiBhbmQgU0RLcyZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjVodHRwczovL3d3dy5hbnRocm9waWMuY29tL25ld3MvbW9kZWwtY29udGV4dC1wcm90b2NvbBIEGgIIABqnAxICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIEDCAAQABgAIAAqDAoFbW9kZWwVGBezQCoOCgdjb250ZXh0FZ8RskAqDwoIcHJvdG9jb2wVJkC0QCopCgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyNWh0dHBzOi8vd3d3LmFudGhyb3BpYy5jb20vbmV3cy9tb2RlbC1jb250ZXh0LXByb3RvY29sOjlJbnRyb2R1Y2luZyB0aGUgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gLSBBbnRocm9waWNCqgFUb2RheSwgd2UmIzM5O3JlIGludHJvZHVjaW5nIHRocmVlIG1ham9yIGNvbXBvbmVudHMgb2YgdGhlIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IGZvciBkZXZlbG9wZXJzOiBUaGUgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gc3BlY2lmaWNhdGlvbiBhbmQgU0RLcyZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "Anthropic",
+      "read_more_link": "https://www.anthropic.com/news/model-context-protocol#:~:text=Today%2C%20we're%20introducing%20three%20major,Context%20Protocol%20specification%20and%20SDKs"
+    },
+    {
+      "position": 5,
+      "title": "microsoft/mcp-for-beginners: This open-source curriculum ...",
+      "link": "https://github.com/microsoft/mcp-for-beginners/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://github.com/microsoft/mcp-for-beginners/&sa=U&ved=2ahUKEwiM7L6I4smYAxVDEFkFHZxSF6kQFnoECDAQAQ&usg=AOvVaw1Xx4NTLEnUbcOUhoOzDQce",
+      "displayed_link": "https://github.com › microsoft › mcp-for-beginners",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png",
+      "date": "4 days ago",
+      "snippet": "This open-source curriculum introduces the fundamentals of the Model Context Protocol (MCP) through real-world, cross-language examples in .NET ...",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This open-source curriculum introduces the fundamentals of the Model Context Protocol (MCP) through real-world, cross-language examples in .NET ...",
+          "source_info_link": "https://github.com/microsoft/mcp-for-beginners/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci9odHRwczovL2dpdGh1Yi5jb20vbWljcm9zb2Z0L21jcC1mb3ItYmVnaW5uZXJzLxIEGgIIABqZAxICCAAaACICCAEqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA8QIIABAAGAAgACoMCgVtb2RlbBVOUeM_Kg4KB2NvbnRleHQV-2PQPyoPCghwcm90b2NvbBXpPdc_KikKCHR1dG9yaWFsFQAAAAAaBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFsczIvaHR0cHM6Ly9naXRodWIuY29tL21pY3Jvc29mdC9tY3AtZm9yLWJlZ2lubmVycy86Om1pY3Jvc29mdC9tY3AtZm9yLWJlZ2lubmVyczogVGhpcyBvcGVuLXNvdXJjZSAuLi4gLSBHaXRIdWJCnwFUaGlzIG9wZW4tc291cmNlIGN1cnJpY3VsdW0gaW50cm9kdWNlcyB0aGUgZnVuZGFtZW50YWxzIG9mIHRoZSA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiAoTUNQKSB0aHJvdWdoIHJlYWwtd29ybGQsIGNyb3NzLWxhbmd1YWdlIGV4YW1wbGVzIGluIC5ORVQmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci9odHRwczovL2dpdGh1Yi5jb20vbWljcm9zb2Z0L21jcC1mb3ItYmVnaW5uZXJzLxIEGgIIABqZAxICCAAaACICCAEqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA8QIIABAAGAAgACoMCgVtb2RlbBVOUeM_Kg4KB2NvbnRleHQV-2PQPyoPCghwcm90b2NvbBXpPdc_KikKCHR1dG9yaWFsFQAAAAAaBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFsczIvaHR0cHM6Ly9naXRodWIuY29tL21pY3Jvc29mdC9tY3AtZm9yLWJlZ2lubmVycy86Om1pY3Jvc29mdC9tY3AtZm9yLWJlZ2lubmVyczogVGhpcyBvcGVuLXNvdXJjZSAuLi4gLSBHaXRIdWJCnwFUaGlzIG9wZW4tc291cmNlIGN1cnJpY3VsdW0gaW50cm9kdWNlcyB0aGUgZnVuZGFtZW50YWxzIG9mIHRoZSA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiAoTUNQKSB0aHJvdWdoIHJlYWwtd29ybGQsIGNyb3NzLWxhbmd1YWdlIGV4YW1wbGVzIGluIC5ORVQmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "GitHub",
+      "read_more_link": "https://github.com/microsoft/mcp-for-beginners/#:~:text=This%20open%2Dsource%20curriculum%20introduces%20the,TypeScript%2C%20JavaScript%2C%20Rust%2C%20and%20Python."
+    },
+    {
+      "position": 6,
+      "title": "Introduction to Model Context Protocol",
+      "link": "https://anthropic.skilljar.com/introduction-to-model-context-protocol",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://anthropic.skilljar.com/introduction-to-model-context-protocol&sa=U&ved=2ahUKEwiM7L6I4smYAxVDEFkFHZxSF6kQFnoECCkQAQ&usg=AOvVaw1jLCfJtC4XRYu9wu68K0MD",
+      "displayed_link": "https://anthropic.skilljar.com › introduction-to-model-c...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJFBMVEVHcEzad1jZd1fbd1jZd1fZd1fZd1fZd1fZd1fZd1fad1fZd1fbrWicAAAADHRSTlMAEToF0P6vViLrdZYsQhntAAABJUlEQVR4AU3OA2-DYRSG4Wd1G8xbPNu2V4XTmW3bwWyjDGYGtf7dPkx3eL08YPKLApCJn0TNAZCO_jKvbRYh7X-7ZEOoAYJVngK6xl41kswssiOFro7MOI1M2cwyqQNHbZtLvSFkYBlLVQqyvliH6J6lVNmWONTq-qQOcJ3o2j86fD6q4SlcJG2bUtcWCSH_kYuY2mXr7j7OBUqGzbU6usKeSTXx9kxs-scAlNSaiMccvvNbZFhbq5qI5Jhi0hGND-qoldWxcuKWyCxLdtu4scyL5ibSWSHLBGS-pkTXeovSzQ-poHtFR0n9S4NrgKVsDksa0WVYk7Rpkx_SNBt6KdBZY-855rYjrhIvrX4BHOPu8dKLsAbwhWdiyMq-8dvLLP5XCL4vsXRUiqvTPF0AAAAASUVORK5CYII.png",
+      "snippet": "This course provides comprehensive coverage of the Model Context Protocol (MCP), focusing on building both MCP servers and clients using the Python SDK.",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This course provides comprehensive coverage of the Model Context Protocol (MCP), focusing on building both MCP servers and clients using the Python SDK.",
+          "source_info_link": "https://anthropic.skilljar.com/introduction-to-model-context-protocol",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJFBMVEVHcEzad1jZd1fbd1jZd1fZd1fZd1fZd1fZd1fZd1fad1fZd1fbrWicAAAADHRSTlMAEToF0P6vViLrdZYsQhntAAABJUlEQVR4AU3OA2-DYRSG4Wd1G8xbPNu2V4XTmW3bwWyjDGYGtf7dPkx3eL08YPKLApCJn0TNAZCO_jKvbRYh7X-7ZEOoAYJVngK6xl41kswssiOFro7MOI1M2cwyqQNHbZtLvSFkYBlLVQqyvliH6J6lVNmWONTq-qQOcJ3o2j86fD6q4SlcJG2bUtcWCSH_kYuY2mXr7j7OBUqGzbU6usKeSTXx9kxs-scAlNSaiMccvvNbZFhbq5qI5Jhi0hGND-qoldWxcuKWyCxLdtu4scyL5ibSWSHLBGS-pkTXeovSzQ-poHtFR0n9S4NrgKVsDksa0WVYk7Rpkx_SNBt6KdBZY-855rYjrhIvrX4BHOPu8dKLsAbwhWdiyMq-8dvLLP5XCL4vsXRUiqvTPF0AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkVodHRwczovL2FudGhyb3BpYy5za2lsbGphci5jb20vaW50cm9kdWN0aW9uLXRvLW1vZGVsLWNvbnRleHQtcHJvdG9jb2wSBBoCCAAatQMSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCPAwgAEAAYACAAKgwKBW1vZGVsFWcUnkAqDgoHY29udGV4dBWulp1AKg8KCHByb3RvY29sFSZWmUAqKQoIdHV0b3JpYWwVAAAAABoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMkVodHRwczovL2FudGhyb3BpYy5za2lsbGphci5jb20vaW50cm9kdWN0aW9uLXRvLW1vZGVsLWNvbnRleHQtcHJvdG9jb2w6QkludHJvZHVjdGlvbiB0byA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiAtIEFudGhyb3BpYyBTa2lsbGphckKfAVRoaXMgY291cnNlIHByb3ZpZGVzIGNvbXByZWhlbnNpdmUgY292ZXJhZ2Ugb2YgdGhlIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApLCBmb2N1c2luZyBvbiBidWlsZGluZyBib3RoIE1DUCBzZXJ2ZXJzIGFuZCBjbGllbnRzIHVzaW5nIHRoZSBQeXRob24gU0RLLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkVodHRwczovL2FudGhyb3BpYy5za2lsbGphci5jb20vaW50cm9kdWN0aW9uLXRvLW1vZGVsLWNvbnRleHQtcHJvdG9jb2wSBBoCCAAatQMSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCPAwgAEAAYACAAKgwKBW1vZGVsFWcUnkAqDgoHY29udGV4dBWulp1AKg8KCHByb3RvY29sFSZWmUAqKQoIdHV0b3JpYWwVAAAAABoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMkVodHRwczovL2FudGhyb3BpYy5za2lsbGphci5jb20vaW50cm9kdWN0aW9uLXRvLW1vZGVsLWNvbnRleHQtcHJvdG9jb2w6QkludHJvZHVjdGlvbiB0byA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiAtIEFudGhyb3BpYyBTa2lsbGphckKfAVRoaXMgY291cnNlIHByb3ZpZGVzIGNvbXByZWhlbnNpdmUgY292ZXJhZ2Ugb2YgdGhlIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApLCBmb2N1c2luZyBvbiBidWlsZGluZyBib3RoIE1DUCBzZXJ2ZXJzIGFuZCBjbGllbnRzIHVzaW5nIHRoZSBQeXRob24gU0RLLiICEAFIAFgAaAA",
+      "source": "Skilljar",
+      "read_more_link": "https://anthropic.skilljar.com/introduction-to-model-context-protocol#:~:text=This%20course%20provides%20comprehensive%20coverage,clients%20using%20the%20Python%20SDK."
+    },
+    {
+      "position": 7,
+      "title": "Welcome to the 🤗 Model Context Protocol (MCP) Course",
+      "link": "https://huggingface.co/learn/mcp-course/en/unit0/introduction",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://huggingface.co/learn/mcp-course/en/unit0/introduction&sa=U&ved=2ahUKEwiM7L6I4smYAxVDEFkFHZxSF6kQFnoECC0QAQ&usg=AOvVaw26R9brkMG_RDLfagmkK5Kk",
+      "displayed_link": "https://huggingface.co › mcp-course › unit0 › introduction",
+      "favicon": "https://serpapi.com/searches/6b1b17594f19eea279f3838f/images/S0L2OLKLa4xhsovBskxQbpaUN8wjolffBwyE6hQOvuk.png",
+      "snippet": "Study Model Context Protocol in theory, design, and practice. ‍ Learn to use established MCP SDKs and frameworks. Share your projects and explore ...",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Study Model Context Protocol in theory, design, and practice. ‍ Learn to use established MCP SDKs and frameworks. Share your projects and explore ...",
+          "source_info_link": "https://huggingface.co/learn/mcp-course/en/unit0/introduction",
+          "icon": "https://serpapi.com/searches/6b1b17594f19eea279f3838f/images/S0L2OLKLa4xhsovBskxQbiw8FlTXt3pIgOOYUexYL6kMzrvEOVLpLIg3cl5-wmIb.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cj1odHRwczovL2h1Z2dpbmdmYWNlLmNvL2xlYXJuL21jcC1jb3Vyc2UvZW4vdW5pdDAvaW50cm9kdWN0aW9uEgQaAggAGqoDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAhAMIABAAGAAgACoMCgVtb2RlbBWE9H5AKg4KB2NvbnRleHQV7caCQCoPCghwcm90b2NvbBWE9H5AKikKCHR1dG9yaWFsFQAAAAAaBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFsczI9aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9sZWFybi9tY3AtY291cnNlL2VuL3VuaXQwL2ludHJvZHVjdGlvbjo5V2VsY29tZSB0byB0aGUgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gKE1DUCkgQ291cnNlQqUBU3R1ZHkgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gaW4gdGhlb3J5LCBkZXNpZ24sIGFuZCBwcmFjdGljZS4g4oCNICAgTGVhcm4gdG8gdXNlIGVzdGFibGlzaGVkIE1DUCBTREtzIGFuZCBmcmFtZXdvcmtzLiBTaGFyZSB5b3VyIHByb2plY3RzIGFuZCBleHBsb3JlJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cj1odHRwczovL2h1Z2dpbmdmYWNlLmNvL2xlYXJuL21jcC1jb3Vyc2UvZW4vdW5pdDAvaW50cm9kdWN0aW9uEgQaAggAGqoDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAhAMIABAAGAAgACoMCgVtb2RlbBWE9H5AKg4KB2NvbnRleHQV7caCQCoPCghwcm90b2NvbBWE9H5AKikKCHR1dG9yaWFsFQAAAAAaBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFsczI9aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9sZWFybi9tY3AtY291cnNlL2VuL3VuaXQwL2ludHJvZHVjdGlvbjo5V2VsY29tZSB0byB0aGUgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gKE1DUCkgQ291cnNlQqUBU3R1ZHkgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gaW4gdGhlb3J5LCBkZXNpZ24sIGFuZCBwcmFjdGljZS4g4oCNICAgTGVhcm4gdG8gdXNlIGVzdGFibGlzaGVkIE1DUCBTREtzIGFuZCBmcmFtZXdvcmtzLiBTaGFyZSB5b3VyIHByb2plY3RzIGFuZCBleHBsb3JlJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Hugging Face",
+      "read_more_link": "https://huggingface.co/learn/mcp-course/en/unit0/introduction#:~:text=%F0%9F%93%96%20Study%20Model%20Context%20Protocol,applications%20created%20by%20the%20community."
+    },
+    {
+      "position": 8,
+      "title": "The Model Context Protocol (MCP) — A Complete Tutorial",
+      "link": "https://medium.com/@nimritakoul01/the-model-context-protocol-mcp-a-complete-tutorial-a3abe8a7f4ef",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://medium.com/%40nimritakoul01/the-model-context-protocol-mcp-a-complete-tutorial-a3abe8a7f4ef&sa=U&ved=2ahUKEwiM7L6I4smYAxVDEFkFHZxSF6kQFnoECCsQAQ&usg=AOvVaw3i37CesRV27UDrWfybwuB0",
+      "displayed_link": "1 year ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAABwcHCoqKifn58bGxt8fHzKysr___8rKyv5-fnW1tbp6emQkJCsrKxaWlq0tLTBwcE-Pj777dpoAAAABnRSTlMAS8D5_5mXKh4CAAAA3ElEQVR4AXzRUQ6EIAwEUNRZClgFQb3_UbfQEDUbd76qL5WMGGOGccJPpnEwkg9e8pE9vGYw4zuOZnrHyeBPFC055zw0wTkKN8TMzEHHZWWOuCMJJh03QXpgrlr0IzLmB-6L4KzHZ0Ub947-EF3q4rI3zByuzSLogDOiYeCICxGZVxmsYuR8x9DaJFQkL3UoX-iTvNg2xbPVvrB37ZgfeGr7_tl0Q_2HXjEjSe0HWnlWJGz1DEXEAsla2lyXcIj2K6O6Wvr1kQXCnL7DG9l4kwneBIY3aeJN1HizAwDOfRO3mlC3PQAAAABJRU5ErkJggg.png",
+      "snippet": "Context is the key · Model Context Protocol (MCP) solves this problem of fragmented data access.",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Context is the key",
+            "link": "https://medium.com/@nimritakoul01/the-model-context-protocol-mcp-a-complete-tutorial-a3abe8a7f4ef#c4d1"
+          },
+          {
+            "title": "Architecture of MCP",
+            "link": "https://medium.com/@nimritakoul01/the-model-context-protocol-mcp-a-complete-tutorial-a3abe8a7f4ef#35e8"
+          },
+          {
+            "title": "MCP Features",
+            "link": "https://medium.com/@nimritakoul01/the-model-context-protocol-mcp-a-complete-tutorial-a3abe8a7f4ef#be59"
+          },
+          {
+            "title": "MCP Design Principles",
+            "link": "https://medium.com/@nimritakoul01/the-model-context-protocol-mcp-a-complete-tutorial-a3abe8a7f4ef#4b87"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Context is the key · Model Context Protocol (MCP) solves this problem of fragmented data access.",
+          "source_info_link": "https://medium.com/@nimritakoul01/the-model-context-protocol-mcp-a-complete-tutorial-a3abe8a7f4ef",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAABwcHCoqKifn58bGxt8fHzKysr___8rKyv5-fnW1tbp6emQkJCsrKxaWlq0tLTBwcE-Pj777dpoAAAABnRSTlMAS8D5_5mXKh4CAAAA3ElEQVR4AXzRUQ6EIAwEUNRZClgFQb3_UbfQEDUbd76qL5WMGGOGccJPpnEwkg9e8pE9vGYw4zuOZnrHyeBPFC055zw0wTkKN8TMzEHHZWWOuCMJJh03QXpgrlr0IzLmB-6L4KzHZ0Ub947-EF3q4rI3zByuzSLogDOiYeCICxGZVxmsYuR8x9DaJFQkL3UoX-iTvNg2xbPVvrB37ZgfeGr7_tl0Q_2HXjEjSe0HWnlWJGz1DEXEAsla2lyXcIj2K6O6Wvr1kQXCnL7DG9l4kwneBIY3aeJN1HizAwDOfRO3mlC3PQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmFodHRwczovL21lZGl1bS5jb20vQG5pbXJpdGFrb3VsMDEvdGhlLW1vZGVsLWNvbnRleHQtcHJvdG9jb2wtbWNwLWEtY29tcGxldGUtdHV0b3JpYWwtYTNhYmU4YTdmNGVmEgQaAggAGqMDEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA_QIIABAAGAAgACoMCgVtb2RlbBUoEm9AKg4KB2NvbnRleHQVngCGQCoPCghwcm90b2NvbBVhi19AKikKCHR1dG9yaWFsFRhApj8aBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFsczJhaHR0cHM6Ly9tZWRpdW0uY29tL0BuaW1yaXRha291bDAxL3RoZS1tb2RlbC1jb250ZXh0LXByb3RvY29sLW1jcC1hLWNvbXBsZXRlLXR1dG9yaWFsLWEzYWJlOGE3ZjRlZjpGVGhlIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApIOKAlCBBIENvbXBsZXRlIDxiPlR1dG9yaWFsPC9iPkJuQ29udGV4dCBpcyB0aGUga2V5ICZtaWRkb3Q7IDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApIHNvbHZlcyB0aGlzIHByb2JsZW0gb2YgZnJhZ21lbnRlZCBkYXRhIGFjY2Vzcy4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmFodHRwczovL21lZGl1bS5jb20vQG5pbXJpdGFrb3VsMDEvdGhlLW1vZGVsLWNvbnRleHQtcHJvdG9jb2wtbWNwLWEtY29tcGxldGUtdHV0b3JpYWwtYTNhYmU4YTdmNGVmEgQaAggAGqMDEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA_QIIABAAGAAgACoMCgVtb2RlbBUoEm9AKg4KB2NvbnRleHQVngCGQCoPCghwcm90b2NvbBVhi19AKikKCHR1dG9yaWFsFRhApj8aBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFsczJhaHR0cHM6Ly9tZWRpdW0uY29tL0BuaW1yaXRha291bDAxL3RoZS1tb2RlbC1jb250ZXh0LXByb3RvY29sLW1jcC1hLWNvbXBsZXRlLXR1dG9yaWFsLWEzYWJlOGE3ZjRlZjpGVGhlIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApIOKAlCBBIENvbXBsZXRlIDxiPlR1dG9yaWFsPC9iPkJuQ29udGV4dCBpcyB0aGUga2V5ICZtaWRkb3Q7IDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApIHNvbHZlcyB0aGlzIHByb2JsZW0gb2YgZnJhZ21lbnRlZCBkYXRhIGFjY2Vzcy4iAhABSABYAGgA",
+      "source": "Medium · Dr. Nimrita Koul",
+      "read_more_link": "https://medium.com/@nimritakoul01/the-model-context-protocol-mcp-a-complete-tutorial-a3abe8a7f4ef#:~:text=Context%20is%20the%20key&text=Model%20Context%20Protocol%20(MCP)%20solves,problem%20of%20fragmented%20data%20access."
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Model context protocol tutorial pdf",
+      "link": "https://www.google.com/search?sca_esv=4209ef7912207ba1&hl=en&gl=us&sxsrf=AKL5yDgvmp3T-5bPXRQq82MHiW2xerjnxQ:1796937561921&q=Model+context+protocol+tutorial+pdf&sa=X&ved=2ahUKEwiM7L6I4smYAxVDEFkFHZxSF6kQ1QJ6BAglEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Model+context+protocol+tutorial+pdf"
+    },
+    {
+      "block_position": 1,
+      "query": "Model context protocol tutorial for beginners",
+      "link": "https://www.google.com/search?sca_esv=4209ef7912207ba1&hl=en&gl=us&sxsrf=AKL5yDgvmp3T-5bPXRQq82MHiW2xerjnxQ:1796937561921&q=Model+context+protocol+tutorial+for+beginners&sa=X&ved=2ahUKEwiM7L6I4smYAxVDEFkFHZxSF6kQ1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Model+context+protocol+tutorial+for+beginners"
+    },
+    {
+      "block_position": 1,
+      "query": "Model context protocol tutorial github",
+      "link": "https://www.google.com/search?sca_esv=4209ef7912207ba1&hl=en&gl=us&sxsrf=AKL5yDgvmp3T-5bPXRQq82MHiW2xerjnxQ:1796937561921&q=Model+context+protocol+tutorial+github&sa=X&ved=2ahUKEwiM7L6I4smYAxVDEFkFHZxSF6kQ1QJ6BAgzEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Model+context+protocol+tutorial+github"
+    },
+    {
+      "block_position": 1,
+      "query": "Model Context Protocol examples",
+      "link": "https://www.google.com/search?sca_esv=4209ef7912207ba1&hl=en&gl=us&sxsrf=AKL5yDgvmp3T-5bPXRQq82MHiW2xerjnxQ:1796937561921&q=Model+Context+Protocol+examples&sa=X&ved=2ahUKEwiM7L6I4smYAxVDEFkFHZxSF6kQ1QJ6BAgxEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Model+Context+Protocol+examples"
+    },
+    {
+      "block_position": 1,
+      "query": "Model context protocol tutorial mcp",
+      "link": "https://www.google.com/search?sca_esv=4209ef7912207ba1&hl=en&gl=us&sxsrf=AKL5yDgvmp3T-5bPXRQq82MHiW2xerjnxQ:1796937561921&q=Model+context+protocol+tutorial+mcp&sa=X&ved=2ahUKEwiM7L6I4smYAxVDEFkFHZxSF6kQ1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Model+context+protocol+tutorial+mcp"
+    },
+    {
+      "block_position": 1,
+      "query": "Model Context Protocol explained",
+      "link": "https://www.google.com/search?sca_esv=4209ef7912207ba1&hl=en&gl=us&sxsrf=AKL5yDgvmp3T-5bPXRQq82MHiW2xerjnxQ:1796937561921&q=Model+Context+Protocol+explained&sa=X&ved=2ahUKEwiM7L6I4smYAxVDEFkFHZxSF6kQ1QJ6BAgsEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Model+Context+Protocol+explained"
+    },
+    {
+      "block_position": 1,
+      "query": "Google Model Context Protocol",
+      "link": "https://www.google.com/search?sca_esv=4209ef7912207ba1&hl=en&gl=us&sxsrf=AKL5yDgvmp3T-5bPXRQq82MHiW2xerjnxQ:1796937561921&q=Google+Model+Context+Protocol&sa=X&ved=2ahUKEwiM7L6I4smYAxVDEFkFHZxSF6kQ1QJ6BAgnEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Google+Model+Context+Protocol"
+    },
+    {
+      "block_position": 1,
+      "query": "Model Context Protocol servers",
+      "link": "https://www.google.com/search?sca_esv=4209ef7912207ba1&hl=en&gl=us&sxsrf=AKL5yDgvmp3T-5bPXRQq82MHiW2xerjnxQ:1796937561921&q=Model+Context+Protocol+servers&sa=X&ved=2ahUKEwiM7L6I4smYAxVDEFkFHZxSF6kQ1QJ6BAgmEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Model+Context+Protocol+servers"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=%22Model+Context+Protocol%22+tutorial&sca_esv=4209ef7912207ba1&hl=en&gl=us&sxsrf=AKL5yDgvmp3T-5bPXRQq82MHiW2xerjnxQ:1796937561921&ei=WRcba8zbN8Og5NoPnKXdyAo&start=10&sa=N&sstk=AYl2yk-HJgNatysnXy4_HBzemzCUgCXasphhCvIqZVZck_-Wm1ISpLzBpN_Z_a3XADtx854H2gsD39xk_r3-fHCBFq3OM9BlMY3yKg&ved=2ahUKEwiM7L6I4smYAxVDEFkFHZxSF6kQ8NMDegQIMhAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%22Model+Context+Protocol%22+tutorial&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%22Model+Context+Protocol%22+tutorial&start=10"
+  }
+}

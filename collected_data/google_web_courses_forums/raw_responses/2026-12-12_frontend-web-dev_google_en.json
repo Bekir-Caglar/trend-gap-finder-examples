@@ -1,0 +1,557 @@
+{
+  "search_metadata": {
+    "id": "6b1d1cab691fe07577465981",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/oOvCZk6ZlobxCG3Prjh0yY8_ppDg4pX1XVt2qFN9vkY/6b1d1cab691fe07577465981.json",
+    "markdown_endpoint": "https://serpapi.com/searches/oOvCZk6ZlobxCG3Prjh0yY8_ppDg4pX1XVt2qFN9vkY/6b1d1cab691fe07577465981.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/oOvCZk6ZlobxCG3Prjh0yY8_ppDg4pX1XVt2qFN9vkY/6b1d1cab691fe07577465981.json_with_pixel_position",
+    "created_at": "2026-12-12 10:06:35 UTC",
+    "processed_at": "2026-12-12 10:06:35 UTC",
+    "google_url": "https://www.google.com/search?q=%22React+Next.js+TypeScript%22+tutorial&oq=%22React+Next.js+TypeScript%22+tutorial&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/oOvCZk6ZlobxCG3Prjh0yY8_ppDg4pX1XVt2qFN9vkY/6b1d1cab691fe07577465981.html",
+    "total_time_taken": 0.87
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "\"React Next.js TypeScript\" tutorial",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "\"React Next.js TypeScript\" tutorial",
+    "total_results": 10900,
+    "time_taken_displayed": 0.24,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Next.js Tutorial for Beginners | React + TypeScript + Fetch API",
+      "link": "https://www.youtube.com/watch?v=IdolfHS-_Lo",
+      "thumbnail": "https://serpapi.com/searches/6b1d1cab691fe07577465981/images/9hZ99Q--gzThef52JOmzhtWpXshTngQuBAYi2HTinaE.jpg",
+      "channel": "Praveen-tech@",
+      "duration": "8:09",
+      "platform": "YouTube",
+      "date": "Oct 10, 2026",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQC_w8g-TDiFojpe3j_w3ryOvIuXIol4o5lzg"
+    },
+    {
+      "position": 2,
+      "title": "Build and Deploy a Full Stack Next.js Application",
+      "link": "https://www.youtube.com/watch?v=986hztrfaSQ",
+      "thumbnail": "https://serpapi.com/searches/6b1d1cab691fe07577465981/images/kx04PJS83zAj6IFjM3zQbLob7Y9iEIjWARZkvvbwNCw.jpg",
+      "channel": "JavaScript Mastery",
+      "duration": "4:41:34",
+      "platform": "YouTube",
+      "date": "Jun 24, 2023",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRSwxc_rrfRKsLRycEMW4Ec35vs_6KLm0pk5g",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Intro",
+          "link": "https://www.youtube.com/watch?v=986hztrfaSQ&t=0"
+        },
+        {
+          "time": "12:54",
+          "title": "Homepage",
+          "link": "https://www.youtube.com/watch?v=986hztrfaSQ&t=774"
+        },
+        {
+          "time": "18:12",
+          "title": "Navbar",
+          "link": "https://www.youtube.com/watch?v=986hztrfaSQ&t=1092"
+        },
+        {
+          "time": "26:23",
+          "title": "Footer",
+          "link": "https://www.youtube.com/watch?v=986hztrfaSQ&t=1583"
+        },
+        {
+          "time": "36:22",
+          "title": "Grafbase",
+          "link": "https://www.youtube.com/watch?v=986hztrfaSQ&t=2182"
+        },
+        {
+          "time": "46:33",
+          "title": "Authentication",
+          "link": "https://www.youtube.com/watch?v=986hztrfaSQ&t=2793"
+        },
+        {
+          "time": "01:46:49",
+          "title": "Create Project",
+          "link": "https://www.youtube.com/watch?v=986hztrfaSQ&t=6409"
+        },
+        {
+          "time": "03:04:22",
+          "title": "Displaying posts",
+          "link": "https://www.youtube.com/watch?v=986hztrfaSQ&t=11062"
+        },
+        {
+          "time": "04:27:31",
+          "title": "Deployment",
+          "link": "https://www.youtube.com/watch?v=986hztrfaSQ&t=16051"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "React Beginner Course 2025 (Vite, Tailwind CSS, TypeScript)",
+      "link": "https://www.youtube.com/watch?v=siTUv1L9ymM",
+      "thumbnail": "https://serpapi.com/searches/6b1d1cab691fe07577465981/images/I8N6wNy_PnB3GEgz6sWR_wCKEF1bSZvPte4POkVCtDE.jpg",
+      "channel": "Coding in Flow",
+      "duration": "1:44:19",
+      "platform": "YouTube",
+      "date": "Feb 11, 2024",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQrHGtvCPHU6EsyuSRS6xDX2y04tlOTWCi5PQ",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Introduction",
+          "link": "https://www.youtube.com/watch?v=siTUv1L9ymM&t=0"
+        },
+        {
+          "time": "02:29",
+          "title": "React project setup (VS Code, Node.js, Create Vite) + What is TypeScript?",
+          "link": "https://www.youtube.com/watch?v=siTUv1L9ymM&t=149"
+        },
+        {
+          "time": "12:05",
+          "title": "Imperative vs declarative explained",
+          "link": "https://www.youtube.com/watch?v=siTUv1L9ymM&t=725"
+        },
+        {
+          "time": "15:53",
+          "title": "Tailwind CSS setup (with Vite) + Tailwind CSS IntelliSense setup",
+          "link": "https://www.youtube.com/watch?v=siTUv1L9ymM&t=953"
+        },
+        {
+          "time": "26:17",
+          "title": "Rendering lists with map (+ React project structure)",
+          "link": "https://www.youtube.com/watch?v=siTUv1L9ymM&t=1577"
+        },
+        {
+          "time": "33:55",
+          "title": "Components & props explained, conditional className",
+          "link": "https://www.youtube.com/watch?v=siTUv1L9ymM&t=2035"
+        },
+        {
+          "time": "44:11",
+          "title": "Unidirectional data flow explained, callback props",
+          "link": "https://www.youtube.com/watch?v=siTUv1L9ymM&t=2651"
+        },
+        {
+          "time": "51:28",
+          "title": "useState + updating state in React",
+          "link": "https://www.youtube.com/watch?v=siTUv1L9ymM&t=3088"
+        },
+        {
+          "time": "58:08",
+          "title": "Add to state in React, form, controlled vs uncontrolled input",
+          "link": "https://www.youtube.com/watch?v=siTUv1L9ymM&t=3488"
+        },
+        {
+          "time": "01:11:31",
+          "title": "Derive state (sort), component rendering explained, prop drilling, conditional rendering",
+          "link": "https://www.youtube.com/watch?v=siTUv1L9ymM&t=4291"
+        },
+        {
+          "time": "01:25:53",
+          "title": "Todo summary sibling component, filter, delete all completed todos",
+          "link": "https://www.youtube.com/watch?v=siTUv1L9ymM&t=5153"
+        },
+        {
+          "time": "01:33:07",
+          "title": "useEffect (side effects), local storage, useState initializer function",
+          "link": "https://www.youtube.com/watch?v=siTUv1L9ymM&t=5587"
+        },
+        {
+          "time": "01:38:22",
+          "title": "Custom hook + What are hooks in React?",
+          "link": "https://www.youtube.com/watch?v=siTUv1L9ymM&t=5902"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Pass Props to Component Next.js Typescript",
+      "link": "https://www.youtube.com/watch?v=soHmokNeZ5E",
+      "thumbnail": "https://serpapi.com/searches/6b1d1cab691fe07577465981/images/5uSeRNBEkd0fuDnFe0qppYZgE3vOGt3lRKq_dhA4Sq8.jpg",
+      "channel": "Dr Vipin Classes",
+      "duration": "11:08",
+      "platform": "YouTube",
+      "date": "Feb 11, 2024",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcR0mF_QLUax_d48S48BaTUi79Nu6Q-WRQaTQg",
+      "key_moments": [
+        {
+          "time": "00:11",
+          "title": "What Is Props",
+          "link": "https://www.youtube.com/watch?v=soHmokNeZ5E&t=11"
+        },
+        {
+          "time": "04:57",
+          "title": "Destructuring",
+          "link": "https://www.youtube.com/watch?v=soHmokNeZ5E&t=297"
+        },
+        {
+          "time": "05:23",
+          "title": "Pass Multiple Parameters",
+          "link": "https://www.youtube.com/watch?v=soHmokNeZ5E&t=323"
+        },
+        {
+          "time": "06:42",
+          "title": "How To Pass Array and Object",
+          "link": "https://www.youtube.com/watch?v=soHmokNeZ5E&t=402"
+        }
+      ]
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Can I use TypeScript with NextJS?",
+      "type": "ai_overview",
+      "page_token": "sIPMjnicHdBBctowGEDh6T3abZYBW407YYbpxFiKYYyJZf0S9iYjJIOCZWyIwC7LnqWr9i49QE-TpDd43_v5y74c6n-fLsa57nUyGvV9f7tr252tblXbjOTrj4MaKWntRqp6EnwLvO9bNcXneTg7zsMMKC6stqK5a4uGL1NGC95onvsmSf3hukSLxwx1x5LxrVirKyBrc-zWK7ZgxZoMiqW9jMhX8MKBAfRlbO8AEZMSfpJRmkjojrQxANFirmNCy9obb7A95weayDG50nHvyX1pE3FvRMx9sPdpvsc-RNwKbMyG6SW_0llWu5US9CkX9CysncvHRcoxv6wiPqvABnofxiV58N49Q8ZChI0eqljXBeNW1k6CR5GOwkxGZVCtU8po-5KBWS0xINroKAHXpaJrFbNOf3R7JMgRERt_OELjnSG72arLFN38_zl93jZu0p3a3W91qqSr9LN0f-svn_-8AdBfie8",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=sIPMjnicHdBBctowGEDh6T3abZYBW407YYbpxFiKYYyJZf0S9iYjJIOCZWyIwC7LnqWr9i49QE-TpDd43_v5y74c6n-fLsa57nUyGvV9f7tr252tblXbjOTrj4MaKWntRqp6EnwLvO9bNcXneTg7zsMMKC6stqK5a4uGL1NGC95onvsmSf3hukSLxwx1x5LxrVirKyBrc-zWK7ZgxZoMiqW9jMhX8MKBAfRlbO8AEZMSfpJRmkjojrQxANFirmNCy9obb7A95weayDG50nHvyX1pE3FvRMx9sPdpvsc-RNwKbMyG6SW_0llWu5US9CkX9CysncvHRcoxv6wiPqvABnofxiV58N49Q8ZChI0eqljXBeNW1k6CR5GOwkxGZVCtU8po-5KBWS0xINroKAHXpaJrFbNOf3R7JMgRERt_OELjnSG72arLFN38_zl93jZu0p3a3W91qqSr9LN0f-svn_-8AdBfie8",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVpYWlpPV1YxVlhCMldrNHpTbmhZVG5OclYyUmZVV1pCWWtOVU9IbEJlbmN5UkVGT2ExcHJTVXBwVTJkRmJXUjVUVVJNYm14MWJsODFibWxPYjBVMVNFSXdTelZQWmtzeE1VeE1RakJmU1VoaVVIWlFWREk1UXprdFp4SVhjWGgzWkdFMVpXcExXbE5VZDNRd1VHZzJlbmx6VVUwYUlrRklUakJGTjBjelQxOXROVEZZVUZWeFZFTk9WRVZNVEZWemVHdDVNazVQUlVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpRnlaV0ZqZENCdVpYaDBJR3B6SUhSNWNHVnpZM0pwY0hRZ2RIVjBiM0pwWVd3UUFIMDgxeElfIiwicXVlc3Rpb24iOiJDYW4gSSB1c2UgVHlwZVNjcmlwdCB3aXRoIE5leHRKUz8iLCJsayI6IkdpQmpZVzRnYVNCMWMyVWdkSGx3WlhOamNtbHdkQ0IzYVhSb0lHNWxlSFJxY3ciLCJicyI6ImMyM09zUXJDTUJTRllWenY1RnhhUGZvSWNUZUlnOVRCd2ZvQ29RU1NvbW5KdlVWOWUwdmFRYVg3eDM4T25XaHpOQUVsZXJhNHZUdGIxZEYzZ3FjWGg0dDl5Ym5TYXB1aEhwQlBTQWJFWHlnTXFHRTYwR29NM2EySkFWZHJhb0VQMk9IUkJuR3MxVG9yeHNvbzRyLWdQZVVsVDZPd2hyMk5FR2VtbUZhckxQZWM5dER3RDBndDBsVE1YbEJ3YlI4NUJXWWZUR0M1LUFBIiwiaWQiOiJmY19xeHdkYTVlaktaU1R3dDBQaDZ6eXNRTV81In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVpYWlpPV1YxVlhCMldrNHpTbmhZVG5OclYyUmZVV1pCWWtOVU9IbEJlbmN5UkVGT2ExcHJTVXBwVTJkRmJXUjVUVVJNYm14MWJsODFibWxPYjBVMVNFSXdTelZQWmtzeE1VeE1RakJmU1VoaVVIWlFWREk1UXprdFp4SVhjWGgzWkdFMVpXcExXbE5VZDNRd1VHZzJlbmx6VVUwYUlrRklUakJGTjBjelQxOXROVEZZVUZWeFZFTk9WRVZNVEZWemVHdDVNazVQUlVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpRnlaV0ZqZENCdVpYaDBJR3B6SUhSNWNHVnpZM0pwY0hRZ2RIVjBiM0pwWVd3UUFIMDgxeElfIiwicXVlc3Rpb24iOiJDYW4gSSB1c2UgVHlwZVNjcmlwdCB3aXRoIE5leHRKUz8iLCJsayI6IkdpQmpZVzRnYVNCMWMyVWdkSGx3WlhOamNtbHdkQ0IzYVhSb0lHNWxlSFJxY3ciLCJicyI6ImMyM09zUXJDTUJTRllWenY1RnhhUGZvSWNUZUlnOVRCd2ZvQ29RU1NvbW5KdlVWOWUwdmFRYVg3eDM4T25XaHpOQUVsZXJhNHZUdGIxZEYzZ3FjWGg0dDl5Ym5TYXB1aEhwQlBTQWJFWHlnTXFHRTYwR29NM2EySkFWZHJhb0VQMk9IUkJuR3MxVG9yeHNvbzRyLWdQZVVsVDZPd2hyMk5FR2VtbUZhckxQZWM5dER3RDBndDBsVE1YbEJ3YlI4NUJXWWZUR0M1LUFBIiwiaWQiOiJmY19xeHdkYTVlaktaU1R3dDBQaDZ6eXNRTV81In0%3D"
+    },
+    {
+      "question": "Can I learn React in 3 months?",
+      "type": "ai_overview",
+      "page_token": "WEnL4XicHdBLTsJAAADQeA_dsqQ_wEhCTNrMtFZawrQzbWdDhpl-sNMPMNLi0rO40rt4AE-j8QBv894_5KGtf27SSqn-vNS0YRimZdeVMp_yrtHY-dpyjTMp94zXy8X9wngs-AqcB9vpBnuLEcikkInszK2uTGpiK0_8Ux7bTxt3vtlAeMTAV7ELQQ6Ek-Oxxy0Z2ZtQ-_ohzZtsxIlfRV6mJ1JWCaGYwgc_08OA1_DKZYX3BK1RLV9RU85Zixqi04yZKqNYAYqr2Z95Trwe8JdKIkyCKDIaIsVxE8MLcqUZYMOhJFxHDT0gIgvkCkAhjqAFZ8JEVZiQY2T0MfGEHkC7C9t-zg0YugffjsBsQLGAcVqtt21voTZMUz10WIpGEQuGwMgwDq6RR61JwS8ra_I_ttoVjVr2p6785KecqVzsmPqu726_fgHxdYAn",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=WEnL4XicHdBLTsJAAADQeA_dsqQ_wEhCTNrMtFZawrQzbWdDhpl-sNMPMNLi0rO40rt4AE-j8QBv894_5KGtf27SSqn-vNS0YRimZdeVMp_yrtHY-dpyjTMp94zXy8X9wngs-AqcB9vpBnuLEcikkInszK2uTGpiK0_8Ux7bTxt3vtlAeMTAV7ELQQ6Ek-Oxxy0Z2ZtQ-_ohzZtsxIlfRV6mJ1JWCaGYwgc_08OA1_DKZYX3BK1RLV9RU85Zixqi04yZKqNYAYqr2Z95Trwe8JdKIkyCKDIaIsVxE8MLcqUZYMOhJFxHDT0gIgvkCkAhjqAFZ8JEVZiQY2T0MfGEHkC7C9t-zg0YugffjsBsQLGAcVqtt21voTZMUz10WIpGEQuGwMgwDq6RR61JwS8ra_I_ttoVjVr2p6785KecqVzsmPqu726_fgHxdYAn",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVpYWlpPV1YxVlhCMldrNHpTbmhZVG5OclYyUmZVV1pCWWtOVU9IbEJlbmN5UkVGT2ExcHJTVXBwVTJkRmJXUjVUVVJNYm14MWJsODFibWxPYjBVMVNFSXdTelZQWmtzeE1VeE1RakJmU1VoaVVIWlFWREk1UXprdFp4SVhjWGgzWkdFMVpXcExXbE5VZDNRd1VHZzJlbmx6VVUwYUlrRklUakJGTjBjelQxOXROVEZZVUZWeFZFTk9WRVZNVEZWemVHdDVNazVQUlVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpRnlaV0ZqZENCdVpYaDBJR3B6SUhSNWNHVnpZM0pwY0hRZ2RIVjBiM0pwWVd3UUFIMDgxeElfIiwicXVlc3Rpb24iOiJDYW4gSSBsZWFybiBSZWFjdCBpbiAzIG1vbnRocz8iLCJsayI6IkdoMWpZVzRnYVNCc1pXRnliaUJ5WldGamRDQnBiaUF6SUcxdmJuUm9jdyIsImJzIjoiYzIzT3NRckNNQlNGWVZ6djVGeGFQZm9JY1RlSWc5VEJ3Zm9Db1FTU29tbkp2VVY5ZTB2YVFhWDd4MzhPbldoek5BRWxlcmE0dlR0YjFkRjNncWNYaDR0OXliblNhcHVoSHBCUFNBYkVYeWdNcUdFNjBHb00zYTJKQVZkcmFvRVAyT0hSQm5HczFUb3J4c29vNHItZ1BlVWxUNk93aHIyTkVHZW1tRmFyTFBlYzl0RHdEMGd0MGxUTVhsQndiUjg1QldZZlRHQzUtQUEiLCJpZCI6ImZjX3F4d2RhNWVqS1pTVHd0MFBoNnp5c1FNXzUifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVpYWlpPV1YxVlhCMldrNHpTbmhZVG5OclYyUmZVV1pCWWtOVU9IbEJlbmN5UkVGT2ExcHJTVXBwVTJkRmJXUjVUVVJNYm14MWJsODFibWxPYjBVMVNFSXdTelZQWmtzeE1VeE1RakJmU1VoaVVIWlFWREk1UXprdFp4SVhjWGgzWkdFMVpXcExXbE5VZDNRd1VHZzJlbmx6VVUwYUlrRklUakJGTjBjelQxOXROVEZZVUZWeFZFTk9WRVZNVEZWemVHdDVNazVQUlVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpRnlaV0ZqZENCdVpYaDBJR3B6SUhSNWNHVnpZM0pwY0hRZ2RIVjBiM0pwWVd3UUFIMDgxeElfIiwicXVlc3Rpb24iOiJDYW4gSSBsZWFybiBSZWFjdCBpbiAzIG1vbnRocz8iLCJsayI6IkdoMWpZVzRnYVNCc1pXRnliaUJ5WldGamRDQnBiaUF6SUcxdmJuUm9jdyIsImJzIjoiYzIzT3NRckNNQlNGWVZ6djVGeGFQZm9JY1RlSWc5VEJ3Zm9Db1FTU29tbkp2VVY5ZTB2YVFhWDd4MzhPbldoek5BRWxlcmE0dlR0YjFkRjNncWNYaDR0OXliblNhcHVoSHBCUFNBYkVYeWdNcUdFNjBHb00zYTJKQVZkcmFvRVAyT0hSQm5HczFUb3J4c29vNHItZ1BlVWxUNk93aHIyTkVHZW1tRmFyTFBlYzl0RHdEMGd0MGxUTVhsQndiUjg1QldZZlRHQzUtQUEiLCJpZCI6ImZjX3F4d2RhNWVqS1pTVHd0MFBoNnp5c1FNXzUifQ%3D%3D"
+    },
+    {
+      "question": "Is NextJS easier than React?",
+      "type": "ai_overview",
+      "page_token": "Z9cRxnicHdBBTuMwFABQcY9hy5LGKYWZStVIbuKEILtTJ_5us0GpnbSQnybTGNJ2yVlYwV04AKcZad4R3ts7Pu3r74vVzrmun45GwzBcb9t2i-W1aZtR0Z_2ZmQKxE1h6unt3S35XZlZ2A903g50qWS4Rot6xR5EgHMb0CBDc1yoXz4HqWXDvGXdnwTk90CkbyN3XhH5sIg6t0ZxlDHOU537GpIs9eGFA62NN5wgkhVvkOhn24Mn_VJNFjzOoYyRLRGrNIRJwUTBA_BsgzuNdLmuwSn182xDEnBMelXfnzOSLGScd4IAgZQICbsJ3yPNUy9lY3ZjfbkTGv6mpMsgth5ntBX7bmIIE9FTQtPwZpCZjdWJHDaa5TY8_uHQkSx0oDE8KpaginO6iez4qjKvs_HV_7HZY9W4aXdotx_mUBautI-F-6ovf3z-A3MQfgw",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Z9cRxnicHdBBTuMwFABQcY9hy5LGKYWZStVIbuKEILtTJ_5us0GpnbSQnybTGNJ2yVlYwV04AKcZad4R3ts7Pu3r74vVzrmun45GwzBcb9t2i-W1aZtR0Z_2ZmQKxE1h6unt3S35XZlZ2A903g50qWS4Rot6xR5EgHMb0CBDc1yoXz4HqWXDvGXdnwTk90CkbyN3XhH5sIg6t0ZxlDHOU537GpIs9eGFA62NN5wgkhVvkOhn24Mn_VJNFjzOoYyRLRGrNIRJwUTBA_BsgzuNdLmuwSn182xDEnBMelXfnzOSLGScd4IAgZQICbsJ3yPNUy9lY3ZjfbkTGv6mpMsgth5ntBX7bmIIE9FTQtPwZpCZjdWJHDaa5TY8_uHQkSx0oDE8KpaginO6iez4qjKvs_HV_7HZY9W4aXdotx_mUBautI-F-6ovf3z-A3MQfgw",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVpYWlpPV1YxVlhCMldrNHpTbmhZVG5OclYyUmZVV1pCWWtOVU9IbEJlbmN5UkVGT2ExcHJTVXBwVTJkRmJXUjVUVVJNYm14MWJsODFibWxPYjBVMVNFSXdTelZQWmtzeE1VeE1RakJmU1VoaVVIWlFWREk1UXprdFp4SVhjWGgzWkdFMVpXcExXbE5VZDNRd1VHZzJlbmx6VVUwYUlrRklUakJGTjBjelQxOXROVEZZVUZWeFZFTk9WRVZNVEZWemVHdDVNazVQUlVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpRnlaV0ZqZENCdVpYaDBJR3B6SUhSNWNHVnpZM0pwY0hRZ2RIVjBiM0pwWVd3UUFIMDgxeElfIiwicXVlc3Rpb24iOiJJcyBOZXh0SlMgZWFzaWVyIHRoYW4gUmVhY3Q/IiwibGsiOiJHaHhwY3lCdVpYaDBJR3B6SUdWaGMybGxjaUIwYUdGdUlISmxZV04wIiwiYnMiOiJjMjNPc1FyQ01CU0ZZVnp2NUZ4YVBmb0ljVGVJZzlUQndmb0NvUVNTb21uSnZVVjllMHZhUWFYN3gzOE9uV2h6TkFFbGVyYTR2VHRiMWRGM2dxY1hoNHQ5eWJuU2FwdWhIcEJQU0FiRVh5Z01xR0U2MEdvTTNhMkpBVmRyYW9FUDJPSFJCbkdzMVRvcnhzb280ci1nUGVVbFQ2T3docjJORUdlbW1GYXJMUGVjOXREd0QwZ3QwbFRNWGxCd2JSODVCV1lmVEdDNS1BQSIsImlkIjoiZmNfcXh3ZGE1ZWpLWlNUd3QwUGg2enlzUU1fNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVpYWlpPV1YxVlhCMldrNHpTbmhZVG5OclYyUmZVV1pCWWtOVU9IbEJlbmN5UkVGT2ExcHJTVXBwVTJkRmJXUjVUVVJNYm14MWJsODFibWxPYjBVMVNFSXdTelZQWmtzeE1VeE1RakJmU1VoaVVIWlFWREk1UXprdFp4SVhjWGgzWkdFMVpXcExXbE5VZDNRd1VHZzJlbmx6VVUwYUlrRklUakJGTjBjelQxOXROVEZZVUZWeFZFTk9WRVZNVEZWemVHdDVNazVQUlVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpRnlaV0ZqZENCdVpYaDBJR3B6SUhSNWNHVnpZM0pwY0hRZ2RIVjBiM0pwWVd3UUFIMDgxeElfIiwicXVlc3Rpb24iOiJJcyBOZXh0SlMgZWFzaWVyIHRoYW4gUmVhY3Q%2FIiwibGsiOiJHaHhwY3lCdVpYaDBJR3B6SUdWaGMybGxjaUIwYUdGdUlISmxZV04wIiwiYnMiOiJjMjNPc1FyQ01CU0ZZVnp2NUZ4YVBmb0ljVGVJZzlUQndmb0NvUVNTb21uSnZVVjllMHZhUWFYN3gzOE9uV2h6TkFFbGVyYTR2VHRiMWRGM2dxY1hoNHQ5eWJuU2FwdWhIcEJQU0FiRVh5Z01xR0U2MEdvTTNhMkpBVmRyYW9FUDJPSFJCbkdzMVRvcnhzb280ci1nUGVVbFQ2T3docjJORUdlbW1GYXJMUGVjOXREd0QwZ3QwbFRNWGxCd2JSODVCV1lmVEdDNS1BQSIsImlkIjoiZmNfcXh3ZGE1ZWpLWlNUd3QwUGg2enlzUU1fNSJ9"
+    },
+    {
+      "question": "Can I learn React in 2 hours?",
+      "type": "ai_overview",
+      "page_token": "UgzWi3icHdBdTsIwAADgeA999VFacBhJiMmgRcEW6dq69YWMdj-wbiswHe7Rs_ikd_EAnkbjDb587x92WxU_Z2HeNO446vXatr3K6jqzyZWuy158fKt0T8fWbmJdjIY3Q3iX6jE6tv6kbv2VYCiyxkY72kQFTMM-3iqUwZjbcBWalSghegzVQnbqhc7gInn2nghWbwzVrRG4o5VTDIFGlkZwKx0DJ2XALV4Kz8WVWyYVBWSAF5td3qnSq4JpvueCAYGZU_I2IFhuCc_zpGSpmMEdDf0hCc1LDEwnoVuQLj9pG53I1HSkEh5HFESl6rhoAzzA16bPcvos9wF0XN4bQLBf_5k8DTGdbed-gK5bxs3DEtmJGtilLhxnfVVSPp-LIoOyk4DtTEAsY5epfh0PLv_Hxuu0bEbuUGef-pDETWLWcfNdXJx__QL-loAz",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=UgzWi3icHdBdTsIwAADgeA999VFacBhJiMmgRcEW6dq69YWMdj-wbiswHe7Rs_ikd_EAnkbjDb587x92WxU_Z2HeNO446vXatr3K6jqzyZWuy158fKt0T8fWbmJdjIY3Q3iX6jE6tv6kbv2VYCiyxkY72kQFTMM-3iqUwZjbcBWalSghegzVQnbqhc7gInn2nghWbwzVrRG4o5VTDIFGlkZwKx0DJ2XALV4Kz8WVWyYVBWSAF5td3qnSq4JpvueCAYGZU_I2IFhuCc_zpGSpmMEdDf0hCc1LDEwnoVuQLj9pG53I1HSkEh5HFESl6rhoAzzA16bPcvos9wF0XN4bQLBf_5k8DTGdbed-gK5bxs3DEtmJGtilLhxnfVVSPp-LIoOyk4DtTEAsY5epfh0PLv_Hxuu0bEbuUGef-pDETWLWcfNdXJx__QL-loAz",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVpYWlpPV1YxVlhCMldrNHpTbmhZVG5OclYyUmZVV1pCWWtOVU9IbEJlbmN5UkVGT2ExcHJTVXBwVTJkRmJXUjVUVVJNYm14MWJsODFibWxPYjBVMVNFSXdTelZQWmtzeE1VeE1RakJmU1VoaVVIWlFWREk1UXprdFp4SVhjWGgzWkdFMVpXcExXbE5VZDNRd1VHZzJlbmx6VVUwYUlrRklUakJGTjBjelQxOXROVEZZVUZWeFZFTk9WRVZNVEZWemVHdDVNazVQUlVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpRnlaV0ZqZENCdVpYaDBJR3B6SUhSNWNHVnpZM0pwY0hRZ2RIVjBiM0pwWVd3UUFIMDgxeElfIiwicXVlc3Rpb24iOiJDYW4gSSBsZWFybiBSZWFjdCBpbiAyIGhvdXJzPyIsImxrIjoiR2h4allXNGdhU0JzWldGeWJpQnlaV0ZqZENCcGJpQXlJR2h2ZFhKeiIsImJzIjoiYzIzT3NRckNNQlNGWVZ6djVGeGFQZm9JY1RlSWc5VEJ3Zm9Db1FTU29tbkp2VVY5ZTB2YVFhWDd4MzhPbldoek5BRWxlcmE0dlR0YjFkRjNncWNYaDR0OXliblNhcHVoSHBCUFNBYkVYeWdNcUdFNjBHb00zYTJKQVZkcmFvRVAyT0hSQm5HczFUb3J4c29vNHItZ1BlVWxUNk93aHIyTkVHZW1tRmFyTFBlYzl0RHdEMGd0MGxUTVhsQndiUjg1QldZZlRHQzUtQUEiLCJpZCI6ImZjX3F4d2RhNWVqS1pTVHd0MFBoNnp5c1FNXzUifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVpYWlpPV1YxVlhCMldrNHpTbmhZVG5OclYyUmZVV1pCWWtOVU9IbEJlbmN5UkVGT2ExcHJTVXBwVTJkRmJXUjVUVVJNYm14MWJsODFibWxPYjBVMVNFSXdTelZQWmtzeE1VeE1RakJmU1VoaVVIWlFWREk1UXprdFp4SVhjWGgzWkdFMVpXcExXbE5VZDNRd1VHZzJlbmx6VVUwYUlrRklUakJGTjBjelQxOXROVEZZVUZWeFZFTk9WRVZNVEZWemVHdDVNazVQUlVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpRnlaV0ZqZENCdVpYaDBJR3B6SUhSNWNHVnpZM0pwY0hRZ2RIVjBiM0pwWVd3UUFIMDgxeElfIiwicXVlc3Rpb24iOiJDYW4gSSBsZWFybiBSZWFjdCBpbiAyIGhvdXJzPyIsImxrIjoiR2h4allXNGdhU0JzWldGeWJpQnlaV0ZqZENCcGJpQXlJR2h2ZFhKeiIsImJzIjoiYzIzT3NRckNNQlNGWVZ6djVGeGFQZm9JY1RlSWc5VEJ3Zm9Db1FTU29tbkp2VVY5ZTB2YVFhWDd4MzhPbldoek5BRWxlcmE0dlR0YjFkRjNncWNYaDR0OXliblNhcHVoSHBCUFNBYkVYeWdNcUdFNjBHb00zYTJKQVZkcmFvRVAyT0hSQm5HczFUb3J4c29vNHItZ1BlVWxUNk93aHIyTkVHZW1tRmFyTFBlYzl0RHdEMGd0MGxUTVhsQndiUjg1QldZZlRHQzUtQUEiLCJpZCI6ImZjX3F4d2RhNWVqS1pTVHd0MFBoNnp5c1FNXzUifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "qqcRinicjZFLrptAEEWlrCMZpid-2GDwV2pFbfx7GPOMP8F4gpqmDdjgxnSbj4dZS0bJXrKArCboJQvI4OpKp66qSlXfvifx7fr7gxkJkfFxp1OWZTtkLExom7C0g3l9I50zS3hOoi-cPXJC4wCSKGcpBVEC6Q38pf9Ym_kgTOCDg7qAKiAcyoDG8F6VAe7Ry-q025dC3kT9Z83tNXjvD71zKsYpDpIXLw7Gk64h6uDFawAb0wDc4edud0sxES2LVqJ94a19ndEdyeNMNKWWeAiWxzgBaZIzKOOezu3FtFivv57rMMFbrYx6r2L4MIuKFhepWmQ-9QYnSXczPZSl2NcHJyK08_ZZX6kvmXi-sTJ9YJuWuIZ765gG99XTnFfIs1h_Q52F5w6M5S6uzsuuY12ZofPLYdafzzzVFd0-NaThc7hU5t5QcTQpiXRru_RL1zPzS3QavR03_fdNObQXqrEz83JvlCDNCdQR0kJk2chBCKNJiYxwglaoUeNm4yabIHvpInsaNmLIRoAT7FFeQE0hRO2N_JGqyCpVByANRZ1BTQP8lkMFECxoyPIacoqbX0qKrICCBs25osNqVl6O2dtdeQ67LqqcQ-yj-dKmzmbq2j0ttJukgMp_Rdvt-AfJaTMt8LD4df308ecf1kDQnA",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=qqcRinicjZFLrptAEEWlrCMZpid-2GDwV2pFbfx7GPOMP8F4gpqmDdjgxnSbj4dZS0bJXrKArCboJQvI4OpKp66qSlXfvifx7fr7gxkJkfFxp1OWZTtkLExom7C0g3l9I50zS3hOoi-cPXJC4wCSKGcpBVEC6Q38pf9Ym_kgTOCDg7qAKiAcyoDG8F6VAe7Ry-q025dC3kT9Z83tNXjvD71zKsYpDpIXLw7Gk64h6uDFawAb0wDc4edud0sxES2LVqJ94a19ndEdyeNMNKWWeAiWxzgBaZIzKOOezu3FtFivv57rMMFbrYx6r2L4MIuKFhepWmQ-9QYnSXczPZSl2NcHJyK08_ZZX6kvmXi-sTJ9YJuWuIZ765gG99XTnFfIs1h_Q52F5w6M5S6uzsuuY12ZofPLYdafzzzVFd0-NaThc7hU5t5QcTQpiXRru_RL1zPzS3QavR03_fdNObQXqrEz83JvlCDNCdQR0kJk2chBCKNJiYxwglaoUeNm4yabIHvpInsaNmLIRoAT7FFeQE0hRO2N_JGqyCpVByANRZ1BTQP8lkMFECxoyPIacoqbX0qKrICCBs25osNqVl6O2dtdeQ67LqqcQ-yj-dKmzmbq2j0ttJukgMp_Rdvt-AfJaTMt8LD4df308ecf1kDQnA"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "React/Next.js(Typescript) Project Architecture Setup",
+      "link": "https://medium.com/@TGod-Ajayi/react-next-js-tyepscript-project-architecture-setup-a-beginners-guide-a63d8469805b",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://medium.com/%40TGod-Ajayi/react-next-js-tyepscript-project-architecture-setup-a-beginners-guide-a63d8469805b&sa=U&ved=2ahUKEwjXpOq1z82YAxWUibAFHQeWPDYQFnoECCQQAQ&usg=AOvVaw0WQzq4Vuv1lrNtfIjNveRl",
+      "displayed_link": "60+ likes",
+      "date": "3 years ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAABwcHCoqKifn58bGxt8fHzKysr___8rKyv5-fnW1tbp6emQkJCsrKxaWlq0tLTBwcE-Pj777dpoAAAABnRSTlMAS8D5_5mXKh4CAAAA3ElEQVR4AXzRUQ6EIAwEUNRZClgFQb3_UbfQEDUbd76qL5WMGGOGccJPpnEwkg9e8pE9vGYw4zuOZnrHyeBPFC055zw0wTkKN8TMzEHHZWWOuCMJJh03QXpgrlr0IzLmB-6L4KzHZ0Ub947-EF3q4rI3zByuzSLogDOiYeCICxGZVxmsYuR8x9DaJFQkL3UoX-iTvNg2xbPVvrB37ZgfeGr7_tl0Q_2HXjEjSe0HWnlWJGz1DEXEAsla2lyXcIj2K6O6Wvr1kQXCnL7DG9l4kwneBIY3aeJN1HizAwDOfRO3mlC3PQAAAABJRU5ErkJggg.png",
+      "snippet": "React/Next.js(Typescript) Project Architecture Setup: A Beginner's Guide Introduction This Guide is to show you the best architecture or ...",
+      "snippet_highlighted_words": [
+        "React/Next.js(Typescript"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "React/Next.js(Typescript) Project Architecture Setup: A Beginner's Guide Introduction This Guide is to show you the best architecture or ...",
+          "source_info_link": "https://medium.com/@TGod-Ajayi/react-next-js-tyepscript-project-architecture-setup-a-beginners-guide-a63d8469805b",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAABwcHCoqKifn58bGxt8fHzKysr___8rKyv5-fnW1tbp6emQkJCsrKxaWlq0tLTBwcE-Pj777dpoAAAABnRSTlMAS8D5_5mXKh4CAAAA3ElEQVR4AXzRUQ6EIAwEUNRZClgFQb3_UbfQEDUbd76qL5WMGGOGccJPpnEwkg9e8pE9vGYw4zuOZnrHyeBPFC055zw0wTkKN8TMzEHHZWWOuCMJJh03QXpgrlr0IzLmB-6L4KzHZ0Ub947-EF3q4rI3zByuzSLogDOiYeCICxGZVxmsYuR8x9DaJFQkL3UoX-iTvNg2xbPVvrB37ZgfeGr7_tl0Q_2HXjEjSe0HWnlWJGz1DEXEAsla2lyXcIj2K6O6Wvr1kQXCnL7DG9l4kwneBIY3aeJN1HizAwDOfRO3mlC3PQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CnFodHRwczovL21lZGl1bS5jb20vQFRHb2QtQWpheWkvcmVhY3QtbmV4dC1qcy10eWVwc2NyaXB0LXByb2plY3QtYXJjaGl0ZWN0dXJlLXNldHVwLWEtYmVnaW5uZXJzLWd1aWRlLWE2M2Q4NDY5ODA1YhIEGgIIABrZAxIAGgAiACoAMgYIAhICdXM6AEIECAEQAEoAWgByAHoAgkC1AwgAEAAYACAAKgwKBXJlYWN0FQlhy0AqCwoEbmV4dBXeosBAKgkKAmpzFTsDzUAqEQoKdHlwZXNjcmlwdBVk-6ZAKhoKCHR1dG9yaWFsFQAAAAAaCXR1dG9yaWFsczJxaHR0cHM6Ly9tZWRpdW0uY29tL0BUR29kLUFqYXlpL3JlYWN0LW5leHQtanMtdHllcHNjcmlwdC1wcm9qZWN0LWFyY2hpdGVjdHVyZS1zZXR1cC1hLWJlZ2lubmVycy1ndWlkZS1hNjNkODQ2OTgwNWI6RDxiPlJlYWN0L05leHQuanMoVHlwZXNjcmlwdDwvYj4pIFByb2plY3QgQXJjaGl0ZWN0dXJlIFNldHVwIC0gTWVkaXVtQpwBPGI-UmVhY3QvTmV4dC5qcyhUeXBlc2NyaXB0PC9iPikgUHJvamVjdCBBcmNoaXRlY3R1cmUgU2V0dXA6IEEgQmVnaW5uZXImIzM5O3MgR3VpZGUgSW50cm9kdWN0aW9uIFRoaXMgR3VpZGUgaXMgdG8gc2hvdyB5b3UgdGhlIGJlc3QgYXJjaGl0ZWN0dXJlIG9yJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CnFodHRwczovL21lZGl1bS5jb20vQFRHb2QtQWpheWkvcmVhY3QtbmV4dC1qcy10eWVwc2NyaXB0LXByb2plY3QtYXJjaGl0ZWN0dXJlLXNldHVwLWEtYmVnaW5uZXJzLWd1aWRlLWE2M2Q4NDY5ODA1YhIEGgIIABrZAxIAGgAiACoAMgYIAhICdXM6AEIECAEQAEoAWgByAHoAgkC1AwgAEAAYACAAKgwKBXJlYWN0FQlhy0AqCwoEbmV4dBXeosBAKgkKAmpzFTsDzUAqEQoKdHlwZXNjcmlwdBVk-6ZAKhoKCHR1dG9yaWFsFQAAAAAaCXR1dG9yaWFsczJxaHR0cHM6Ly9tZWRpdW0uY29tL0BUR29kLUFqYXlpL3JlYWN0LW5leHQtanMtdHllcHNjcmlwdC1wcm9qZWN0LWFyY2hpdGVjdHVyZS1zZXR1cC1hLWJlZ2lubmVycy1ndWlkZS1hNjNkODQ2OTgwNWI6RDxiPlJlYWN0L05leHQuanMoVHlwZXNjcmlwdDwvYj4pIFByb2plY3QgQXJjaGl0ZWN0dXJlIFNldHVwIC0gTWVkaXVtQpwBPGI-UmVhY3QvTmV4dC5qcyhUeXBlc2NyaXB0PC9iPikgUHJvamVjdCBBcmNoaXRlY3R1cmUgU2V0dXA6IEEgQmVnaW5uZXImIzM5O3MgR3VpZGUgSW50cm9kdWN0aW9uIFRoaXMgR3VpZGUgaXMgdG8gc2hvdyB5b3UgdGhlIGJlc3QgYXJjaGl0ZWN0dXJlIG9yJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Medium · ThankGod Ajayi"
+    },
+    {
+      "position": 2,
+      "title": "I Learned React + Next.js in Three Months Without ...",
+      "link": "https://dev.to/toboreeee/i-learned-react-nextjs-in-three-months-without-watching-a-single-tutorial-3m01",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://dev.to/toboreeee/i-learned-react-nextjs-in-three-months-without-watching-a-single-tutorial-3m01&sa=U&ved=2ahUKEwjXpOq1z82YAxWUibAFHQeWPDYQFnoECDIQAQ&usg=AOvVaw31IZaJ7RxeDFtsZsY6Fd0O",
+      "displayed_link": "https://dev.to › toboreeee › i-learned-react-nextjs-in-thr...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAbCAMAAABY1h8eAAAAS1BMVEUAAAAAAAAAAAAAAAAGBgYAAAC6urr39_f19fXT09NKSkrj4-P___-wsLCdnZ1cXFzHx8cXFxdlZWV4eHgfHx-RkZGHh4empqYmJiaIq-h1AAAABnRSTlMl6f_T_v6d86gKAAAAp0lEQVR4AcXSRQKEMBAF0VCD9w9u97_ouKFbavsg7lzAToFzl3APw8CF7Oc4wugcjJM0zXJCS9NUeBWAqXxhpUd1o0e0MugkPpgTq28UA4QSDMq-WDKoeCGYGir1SzRfAKM8ifIlSgaUskkpS6zKHEAqFLM552v17Q_7xtTe_2yaNoT-juEP7xnla7vPTWZ8cPDeD0Dv74VA6evzrowjDI_w8N0evfgbpM4OMGs0DpUAAAAASUVORK5CYII.png",
+      "date": "Nov 14, 2025",
+      "snippet": "Fullstack Developer & Technical Writer | React · Next.js · TypeScript | Google I/O 2026 Tech Writing Winner | DEV React Top Author. Location.",
+      "snippet_highlighted_words": [
+        "React · Next.js · TypeScript"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Fullstack Developer & Technical Writer | React · Next.js · TypeScript | Google I/O 2026 Tech Writing Winner | DEV React Top Author. Location.",
+          "source_info_link": "https://dev.to/toboreeee/i-learned-react-nextjs-in-three-months-without-watching-a-single-tutorial-3m01",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAbCAMAAABY1h8eAAAAS1BMVEUAAAAAAAAAAAAAAAAGBgYAAAC6urr39_f19fXT09NKSkrj4-P___-wsLCdnZ1cXFzHx8cXFxdlZWV4eHgfHx-RkZGHh4empqYmJiaIq-h1AAAABnRSTlMl6f_T_v6d86gKAAAAp0lEQVR4AcXSRQKEMBAF0VCD9w9u97_ouKFbavsg7lzAToFzl3APw8CF7Oc4wugcjJM0zXJCS9NUeBWAqXxhpUd1o0e0MugkPpgTq28UA4QSDMq-WDKoeCGYGir1SzRfAKM8ifIlSgaUskkpS6zKHEAqFLM552v17Q_7xtTe_2yaNoT-juEP7xnla7vPTWZ8cPDeD0Dv74VA6evzrowjDI_w8N0evfgbpM4OMGs0DpUAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmdodHRwczovL2Rldi50by90b2JvcmVlZWUvaS1sZWFybmVkLXJlYWN0LW5leHRqcy1pbi10aHJlZS1tb250aHMtd2l0aG91dC13YXRjaGluZy1hLXNpbmdsZS10dXRvcmlhbC0zbTAxEgQaAggAGssDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJApQMIABAAGAAgACoMCgVyZWFjdBX21KlAKgsKBG5leHQVRw6NQCoJCgJqcxVHDo1AKhEKCnR5cGVzY3JpcHQV5jiuPioaCgh0dXRvcmlhbBX_fiFAGgl0dXRvcmlhbHMyZ2h0dHBzOi8vZGV2LnRvL3RvYm9yZWVlZS9pLWxlYXJuZWQtcmVhY3QtbmV4dGpzLWluLXRocmVlLW1vbnRocy13aXRob3V0LXdhdGNoaW5nLWEtc2luZ2xlLXR1dG9yaWFsLTNtMDE6QEkgTGVhcm5lZCBSZWFjdCArIE5leHQuanMgaW4gVGhyZWUgTW9udGhzIFdpdGhvdXQgV2F0Y2hpbmcgYSAuLi5CmgFGdWxsc3RhY2sgRGV2ZWxvcGVyICZhbXA7IFRlY2huaWNhbCBXcml0ZXIgfCA8Yj5SZWFjdCDCtyBOZXh0LmpzIMK3IFR5cGVTY3JpcHQ8L2I-IHwgR29vZ2xlIEkvTyAyMDI2IFRlY2ggV3JpdGluZyBXaW5uZXIgfCBERVYgUmVhY3QgVG9wIEF1dGhvci4gTG9jYXRpb24uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmdodHRwczovL2Rldi50by90b2JvcmVlZWUvaS1sZWFybmVkLXJlYWN0LW5leHRqcy1pbi10aHJlZS1tb250aHMtd2l0aG91dC13YXRjaGluZy1hLXNpbmdsZS10dXRvcmlhbC0zbTAxEgQaAggAGssDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJApQMIABAAGAAgACoMCgVyZWFjdBX21KlAKgsKBG5leHQVRw6NQCoJCgJqcxVHDo1AKhEKCnR5cGVzY3JpcHQV5jiuPioaCgh0dXRvcmlhbBX_fiFAGgl0dXRvcmlhbHMyZ2h0dHBzOi8vZGV2LnRvL3RvYm9yZWVlZS9pLWxlYXJuZWQtcmVhY3QtbmV4dGpzLWluLXRocmVlLW1vbnRocy13aXRob3V0LXdhdGNoaW5nLWEtc2luZ2xlLXR1dG9yaWFsLTNtMDE6QEkgTGVhcm5lZCBSZWFjdCArIE5leHQuanMgaW4gVGhyZWUgTW9udGhzIFdpdGhvdXQgV2F0Y2hpbmcgYSAuLi5CmgFGdWxsc3RhY2sgRGV2ZWxvcGVyICZhbXA7IFRlY2huaWNhbCBXcml0ZXIgfCA8Yj5SZWFjdCDCtyBOZXh0LmpzIMK3IFR5cGVTY3JpcHQ8L2I-IHwgR29vZ2xlIEkvTyAyMDI2IFRlY2ggV3JpdGluZyBXaW5uZXIgfCBERVYgUmVhY3QgVG9wIEF1dGhvci4gTG9jYXRpb24uIgIQAUgAWABoAA",
+      "source": "DEV Community",
+      "read_more_link": "https://dev.to/toboreeee/i-learned-react-nextjs-in-three-months-without-watching-a-single-tutorial-3m01#:~:text=Fullstack%20Developer%20%26%20Technical%20Writer,Location"
+    },
+    {
+      "position": 3,
+      "title": "Build and Deploy a Modern Next.js Application",
+      "link": "https://www.youtube.com/watch?v=pUNSHPyVryU",
+      "displayed_link": "1.2M+ views",
+      "date": "3 years ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdDQ0YuIFIFgBfn2KQTSekJFG-7ur6JJJPmusxSVz1tdULJXoQs7UYLg&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "Build and Deploy a Modern Next.js Application | React, Next JS, TypeScript, Tailwind CSS · Comments.",
+      "duration": "3:26:10",
+      "key_moments": [
+        {
+          "time": "04:59",
+          "title": "Rapid Api",
+          "link": "https://www.youtube.com/watch?v=pUNSHPyVryU&t=299"
+        },
+        {
+          "time": "08:56",
+          "title": "Tailwind Css",
+          "link": "https://www.youtube.com/watch?v=pUNSHPyVryU&t=536"
+        },
+        {
+          "time": "13:41",
+          "title": "Utility Classes",
+          "link": "https://www.youtube.com/watch?v=pUNSHPyVryU&t=821"
+        },
+        {
+          "time": "28:54",
+          "title": "The Navigation Bar and the Footer",
+          "link": "https://www.youtube.com/watch?v=pUNSHPyVryU&t=1734"
+        },
+        {
+          "time": "29:32",
+          "title": "Metadata",
+          "link": "https://www.youtube.com/watch?v=pUNSHPyVryU&t=1772"
+        },
+        {
+          "time": "34:25",
+          "title": "Custom Button",
+          "link": "https://www.youtube.com/watch?v=pUNSHPyVryU&t=2065"
+        },
+        {
+          "time": "46:29",
+          "title": "Hero Section",
+          "link": "https://www.youtube.com/watch?v=pUNSHPyVryU&t=2789"
+        },
+        {
+          "time": "58:34",
+          "title": "Layout",
+          "link": "https://www.youtube.com/watch?v=pUNSHPyVryU&t=3514"
+        },
+        {
+          "time": "01:50:32",
+          "title": "Dialogue Modal",
+          "link": "https://www.youtube.com/watch?v=pUNSHPyVryU&t=6632"
+        },
+        {
+          "time": "01:58:29",
+          "title": "Container",
+          "link": "https://www.youtube.com/watch?v=pUNSHPyVryU&t=7109"
+        }
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Build and Deploy a Modern Next.js Application | React, Next JS, TypeScript, Tailwind CSS · Comments.",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PXBVTlNIUHlWcnlVEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PXBVTlNIUHlWcnlVEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "source": "YouTube · JavaScript Mastery"
+    },
+    {
+      "position": 4,
+      "title": "Free Video: Full Stack Next.js, Typescript, Firebase Tutorial",
+      "link": "https://www.classcentral.com/course/freecodecamp-full-stack-next-js-typescript-firebase-tutorial-google-drive-clone-206967",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.classcentral.com/course/freecodecamp-full-stack-next-js-typescript-firebase-tutorial-google-drive-clone-206967&sa=U&ved=2ahUKEwjXpOq1z82YAxWUibAFHQeWPDYQFnoECC4QAQ&usg=AOvVaw1VehmGfDXjIW8MrUNMyHPG",
+      "displayed_link": "https://www.classcentral.com › ... › React › Next.js",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEUHITwFIDsADjEABi58g42IjpgAGzgAACnFyMz____l5-kAACYAACPy8_RUXmxhaXbe4OMAAB0AFjW6vsMAACsADDCssLYAABikqbCPlJ1pcX2YnaWfpKvR09YAAAIvPlIhM0ooN00AAC1GUWEUKUIQNXBEAAAArklEQVR4Ac2RhQHDIBAA_wtF4u6e7L9i3Fkgh3M48E3w9wJvjtD_E3ZZLuQLTT-lYWqWfcMSkuMlHde7YfhPqQMGuk7mzAgheEvkvpRRPGcJUWSYyiTNclnkmadIXsqKuI5ZEQ8UOXfUjAjZAKIiWT1fT7Rz5neKBI9RCh78KaAqlwdGRnRd3dNgC16f57nl8ZdkzcJQLHsC3uV8jRfm9fA4JNGTmt0_tHtAGHySCSXgEj7vZ_K-AAAAAElFTkSuQmCC.png",
+      "snippet": "Build and Deploy a LeetCode Clone with React, Next JS, TypeScript, Tailwind CSS, Firebase. freeCodeCamp. Code a Reddit Clone with React, Next.js, Firebase v9 ...",
+      "snippet_highlighted_words": [
+        "React, Next JS, TypeScript"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Build and Deploy a LeetCode Clone with React, Next JS, TypeScript, Tailwind CSS, Firebase. freeCodeCamp. Code a Reddit Clone with React, Next.js, Firebase v9 ...",
+          "source_info_link": "https://www.classcentral.com/course/freecodecamp-full-stack-next-js-typescript-firebase-tutorial-google-drive-clone-206967",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEUHITwFIDsADjEABi58g42IjpgAGzgAACnFyMz____l5-kAACYAACPy8_RUXmxhaXbe4OMAAB0AFjW6vsMAACsADDCssLYAABikqbCPlJ1pcX2YnaWfpKvR09YAAAIvPlIhM0ooN00AAC1GUWEUKUIQNXBEAAAArklEQVR4Ac2RhQHDIBAA_wtF4u6e7L9i3Fkgh3M48E3w9wJvjtD_E3ZZLuQLTT-lYWqWfcMSkuMlHde7YfhPqQMGuk7mzAgheEvkvpRRPGcJUWSYyiTNclnkmadIXsqKuI5ZEQ8UOXfUjAjZAKIiWT1fT7Rz5neKBI9RCh78KaAqlwdGRnRd3dNgC16f57nl8ZdkzcJQLHsC3uV8jRfm9fA4JNGTmt0_tHtAGHySCSXgEj7vZ_K-AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CnpodHRwczovL3d3dy5jbGFzc2NlbnRyYWwuY29tL2NvdXJzZS9mcmVlY29kZWNhbXAtZnVsbC1zdGFjay1uZXh0LWpzLXR5cGVzY3JpcHQtZmlyZWJhc2UtdHV0b3JpYWwtZ29vZ2xlLWRyaXZlLWNsb25lLTIwNjk2NxIEGgIIABrzAxIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDPAwgAEAAYACAAKgwKBXJlYWN0FXi39z8qCwoEbmV4dBW2xqZAKgkKAmpzFea2qUAqEQoKdHlwZXNjcmlwdBVhHKRAKhoKCHR1dG9yaWFsFZCwjUAaCXR1dG9yaWFsczJ6aHR0cHM6Ly93d3cuY2xhc3NjZW50cmFsLmNvbS9jb3Vyc2UvZnJlZWNvZGVjYW1wLWZ1bGwtc3RhY2stbmV4dC1qcy10eXBlc2NyaXB0LWZpcmViYXNlLXR1dG9yaWFsLWdvb2dsZS1kcml2ZS1jbG9uZS0yMDY5Njc6REZyZWUgVmlkZW86IEZ1bGwgU3RhY2sgTmV4dC5qcywgVHlwZXNjcmlwdCwgRmlyZWJhc2UgPGI-VHV0b3JpYWw8L2I-Qq0BQnVpbGQgYW5kIERlcGxveSBhIExlZXRDb2RlIENsb25lIHdpdGggPGI-UmVhY3QsIE5leHQgSlMsIFR5cGVTY3JpcHQ8L2I-LCBUYWlsd2luZCBDU1MsIEZpcmViYXNlLiBmcmVlQ29kZUNhbXAuIENvZGUgYSBSZWRkaXQgQ2xvbmUgd2l0aCBSZWFjdCwgTmV4dC5qcywgRmlyZWJhc2UgdjkmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CnpodHRwczovL3d3dy5jbGFzc2NlbnRyYWwuY29tL2NvdXJzZS9mcmVlY29kZWNhbXAtZnVsbC1zdGFjay1uZXh0LWpzLXR5cGVzY3JpcHQtZmlyZWJhc2UtdHV0b3JpYWwtZ29vZ2xlLWRyaXZlLWNsb25lLTIwNjk2NxIEGgIIABrzAxIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDPAwgAEAAYACAAKgwKBXJlYWN0FXi39z8qCwoEbmV4dBW2xqZAKgkKAmpzFea2qUAqEQoKdHlwZXNjcmlwdBVhHKRAKhoKCHR1dG9yaWFsFZCwjUAaCXR1dG9yaWFsczJ6aHR0cHM6Ly93d3cuY2xhc3NjZW50cmFsLmNvbS9jb3Vyc2UvZnJlZWNvZGVjYW1wLWZ1bGwtc3RhY2stbmV4dC1qcy10eXBlc2NyaXB0LWZpcmViYXNlLXR1dG9yaWFsLWdvb2dsZS1kcml2ZS1jbG9uZS0yMDY5Njc6REZyZWUgVmlkZW86IEZ1bGwgU3RhY2sgTmV4dC5qcywgVHlwZXNjcmlwdCwgRmlyZWJhc2UgPGI-VHV0b3JpYWw8L2I-Qq0BQnVpbGQgYW5kIERlcGxveSBhIExlZXRDb2RlIENsb25lIHdpdGggPGI-UmVhY3QsIE5leHQgSlMsIFR5cGVTY3JpcHQ8L2I-LCBUYWlsd2luZCBDU1MsIEZpcmViYXNlLiBmcmVlQ29kZUNhbXAuIENvZGUgYSBSZWRkaXQgQ2xvbmUgd2l0aCBSZWFjdCwgTmV4dC5qcywgRmlyZWJhc2UgdjkmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "Class Central",
+      "read_more_link": "https://www.classcentral.com/course/freecodecamp-full-stack-next-js-typescript-firebase-tutorial-google-drive-clone-206967#:~:text=Build%20and%20Deploy%20a%20LeetCode,Chakra%20UI%20%E2%80%93%20Full%20Course"
+    },
+    {
+      "position": 5,
+      "title": "Master Next.js by Building Real Apps",
+      "link": "https://www.youtube.com/playlist?list=PL6QREj8te1P7gixBDSU8JLvQndTEEX3c3",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.youtube.com/playlist%3Flist%3DPL6QREj8te1P7gixBDSU8JLvQndTEEX3c3&sa=U&ved=2ahUKEwjXpOq1z82YAxWUibAFHQeWPDYQFnoECC8QAQ&usg=AOvVaw3J-NbgG3CtkFmkKipvDYJg",
+      "displayed_link": "1.3M+ followers",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "... 3 years ago. 3:26:10. Build and Deploy a Modern Next.js Application | React, Next JS, TypeScript, Tailwind CSS. JavaScript Mastery. 1.2M views • 3 years ago.",
+      "snippet_highlighted_words": [
+        "React, Next JS, TypeScript"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "... 3 years ago. 3:26:10. Build and Deploy a Modern Next.js Application | React, Next JS, TypeScript, Tailwind CSS. JavaScript Mastery. 1.2M views • 3 years ago.",
+          "source_info_link": "https://www.youtube.com/playlist?list=PL6QREj8te1P7gixBDSU8JLvQndTEEX3c3",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkhodHRwczovL3d3dy55b3V0dWJlLmNvbS9wbGF5bGlzdD9saXN0PVBMNlFSRWo4dGUxUDdnaXhCRFNVOEpMdlFuZFRFRVgzYzMSBBoCCAAaqgMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCEAwgAEAAYACAAKgwKBXJlYWN0FXSfPkAqCwoEbmV4dBX4AsNAKgkKAmpzFcQ0wkAqEQoKdHlwZXNjcmlwdBXoIApAKhoKCHR1dG9yaWFsFQAAAAAaCXR1dG9yaWFsczJIaHR0cHM6Ly93d3cueW91dHViZS5jb20vcGxheWxpc3Q_bGlzdD1QTDZRUkVqOHRlMVA3Z2l4QkRTVThKTHZRbmRURUVYM2MzOi5NYXN0ZXIgTmV4dC5qcyBieSBCdWlsZGluZyBSZWFsIEFwcHMgLSBZb3VUdWJlQqoBLi4uIDMgeWVhcnMgYWdvLiAzOjI2OjEwLiBCdWlsZCBhbmQgRGVwbG95IGEgTW9kZXJuIE5leHQuanMgQXBwbGljYXRpb24gfCA8Yj5SZWFjdCwgTmV4dCBKUywgVHlwZVNjcmlwdDwvYj4sIFRhaWx3aW5kIENTUy4gSmF2YVNjcmlwdCBNYXN0ZXJ5LiAxLjJNIHZpZXdzIOKAoiAzIHllYXJzIGFnby4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkhodHRwczovL3d3dy55b3V0dWJlLmNvbS9wbGF5bGlzdD9saXN0PVBMNlFSRWo4dGUxUDdnaXhCRFNVOEpMdlFuZFRFRVgzYzMSBBoCCAAaqgMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCEAwgAEAAYACAAKgwKBXJlYWN0FXSfPkAqCwoEbmV4dBX4AsNAKgkKAmpzFcQ0wkAqEQoKdHlwZXNjcmlwdBXoIApAKhoKCHR1dG9yaWFsFQAAAAAaCXR1dG9yaWFsczJIaHR0cHM6Ly93d3cueW91dHViZS5jb20vcGxheWxpc3Q_bGlzdD1QTDZRUkVqOHRlMVA3Z2l4QkRTVThKTHZRbmRURUVYM2MzOi5NYXN0ZXIgTmV4dC5qcyBieSBCdWlsZGluZyBSZWFsIEFwcHMgLSBZb3VUdWJlQqoBLi4uIDMgeWVhcnMgYWdvLiAzOjI2OjEwLiBCdWlsZCBhbmQgRGVwbG95IGEgTW9kZXJuIE5leHQuanMgQXBwbGljYXRpb24gfCA8Yj5SZWFjdCwgTmV4dCBKUywgVHlwZVNjcmlwdDwvYj4sIFRhaWx3aW5kIENTUy4gSmF2YVNjcmlwdCBNYXN0ZXJ5LiAxLjJNIHZpZXdzIOKAoiAzIHllYXJzIGFnby4iAhABSABYAGgA",
+      "source": "YouTube · JavaScript Mastery",
+      "read_more_link": "https://www.youtube.com/playlist?list=PL6QREj8te1P7gixBDSU8JLvQndTEEX3c3#:~:text=252K%20views%20%E2%80%A2%203%20years,views%20%E2%80%A2%203%20years%20ago"
+    },
+    {
+      "position": 6,
+      "title": "How I Learned React + Next.js Without Watching a Single ...",
+      "link": "https://www.linkedin.com/posts/ighotobore-ayarah-721aa1267_reactjs-nextjs-frontenddevelopment-activity-7395247417056653312-L3gA",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.linkedin.com/posts/ighotobore-ayarah-721aa1267_reactjs-nextjs-frontenddevelopment-activity-7395247417056653312-L3gA&sa=U&ved=2ahUKEwjXpOq1z82YAxWUibAFHQeWPDYQFnoECDEQAQ&usg=AOvVaw0b8F-qNe1tkW0H3uDU4_IV",
+      "displayed_link": "40+ reactions",
+      "date": "1 year ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAm0lEQVR4AWP4__8_RRhMyLfs3sNQvOk_KRikB24ATNB2yhEQJtoQuAEwzVAAYtPVAMJe4Cjf8l-0bsd_RkIGQAGc_ej9t_-TDt_7_-vPXzD_6Yfv_-2nHSXWAAT49P33_z9__4HZl559JM2Aqm3XwXyXGcfA_H___pFmgFj9DjCfp3IrTIgkA5ADbbAbQA6mKDPp9x7YBTOAIgwAVba5DGceMlQAAAAASUVORK5CYII.png",
+      "snippet": "Fullstack Developer & Technical Writer | React · Next.js · TypeScript | Google I/O 2026 Tech Writing Winner | DEV React Top Author. 10mo.",
+      "snippet_highlighted_words": [
+        "React · Next.js · TypeScript"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Fullstack Developer & Technical Writer | React · Next.js · TypeScript | Google I/O 2026 Tech Writing Winner | DEV React Top Author. 10mo.",
+          "source_info_link": "https://www.linkedin.com/posts/ighotobore-ayarah-721aa1267_reactjs-nextjs-frontenddevelopment-activity-7395247417056653312-L3gA",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAm0lEQVR4AWP4__8_RRhMyLfs3sNQvOk_KRikB24ATNB2yhEQJtoQuAEwzVAAYtPVAMJe4Cjf8l-0bsd_RkIGQAGc_ej9t_-TDt_7_-vPXzD_6Yfv_-2nHSXWAAT49P33_z9__4HZl559JM2Aqm3XwXyXGcfA_H___pFmgFj9DjCfp3IrTIgkA5ADbbAbQA6mKDPp9x7YBTOAIgwAVba5DGceMlQAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cn9odHRwczovL3d3dy5saW5rZWRpbi5jb20vcG9zdHMvaWdob3RvYm9yZS1heWFyYWgtNzIxYWExMjY3X3JlYWN0anMtbmV4dGpzLWZyb250ZW5kZGV2ZWxvcG1lbnQtYWN0aXZpdHktNzM5NTI0NzQxNzA1NjY1MzMxMi1MM2dBEgQaAggAGtYDEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLIDCAAQABgAIAAqDAoFcmVhY3QVVm2jQCoLCgRuZXh0FdT9i0AqCQoCanMVpsuUQCoRCgp0eXBlc2NyaXB0FYu4kD8qGgoIdHV0b3JpYWwVOPtPQBoJdHV0b3JpYWxzMn9odHRwczovL3d3dy5saW5rZWRpbi5jb20vcG9zdHMvaWdob3RvYm9yZS1heWFyYWgtNzIxYWExMjY3X3JlYWN0anMtbmV4dGpzLWZyb250ZW5kZGV2ZWxvcG1lbnQtYWN0aXZpdHktNzM5NTI0NzQxNzA1NjY1MzMxMi1MM2dBOjlMZWFybmVkIFJlYWN0ICsgTmV4dC5qcyBieSBEb2luZywgTm90IFdhdGNoaW5nIC0gTGlua2VkSW5ClgFGdWxsc3RhY2sgRGV2ZWxvcGVyICZhbXA7IFRlY2huaWNhbCBXcml0ZXIgfCA8Yj5SZWFjdCDCtyBOZXh0LmpzIMK3IFR5cGVTY3JpcHQ8L2I-IHwgR29vZ2xlIEkvTyAyMDI2IFRlY2ggV3JpdGluZyBXaW5uZXIgfCBERVYgUmVhY3QgVG9wIEF1dGhvci4gMTBtby4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cn9odHRwczovL3d3dy5saW5rZWRpbi5jb20vcG9zdHMvaWdob3RvYm9yZS1heWFyYWgtNzIxYWExMjY3X3JlYWN0anMtbmV4dGpzLWZyb250ZW5kZGV2ZWxvcG1lbnQtYWN0aXZpdHktNzM5NTI0NzQxNzA1NjY1MzMxMi1MM2dBEgQaAggAGtYDEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLIDCAAQABgAIAAqDAoFcmVhY3QVVm2jQCoLCgRuZXh0FdT9i0AqCQoCanMVpsuUQCoRCgp0eXBlc2NyaXB0FYu4kD8qGgoIdHV0b3JpYWwVOPtPQBoJdHV0b3JpYWxzMn9odHRwczovL3d3dy5saW5rZWRpbi5jb20vcG9zdHMvaWdob3RvYm9yZS1heWFyYWgtNzIxYWExMjY3X3JlYWN0anMtbmV4dGpzLWZyb250ZW5kZGV2ZWxvcG1lbnQtYWN0aXZpdHktNzM5NTI0NzQxNzA1NjY1MzMxMi1MM2dBOjlMZWFybmVkIFJlYWN0ICsgTmV4dC5qcyBieSBEb2luZywgTm90IFdhdGNoaW5nIC0gTGlua2VkSW5ClgFGdWxsc3RhY2sgRGV2ZWxvcGVyICZhbXA7IFRlY2huaWNhbCBXcml0ZXIgfCA8Yj5SZWFjdCDCtyBOZXh0LmpzIMK3IFR5cGVTY3JpcHQ8L2I-IHwgR29vZ2xlIEkvTyAyMDI2IFRlY2ggV3JpdGluZyBXaW5uZXIgfCBERVYgUmVhY3QgVG9wIEF1dGhvci4gMTBtby4iAhABSABYAGgA",
+      "source": "LinkedIn · Ighotobore Ayarah",
+      "read_more_link": "https://www.linkedin.com/posts/ighotobore-ayarah-721aa1267_reactjs-nextjs-frontenddevelopment-activity-7395247417056653312-L3gA#:~:text=Fullstack%20Developer%20%26%20Technical%20Writer,10mo"
+    },
+    {
+      "position": 7,
+      "title": "React Advance Component Composition-Next JS- ...",
+      "link": "https://www.udemy.com/course/react-compound-components/?srsltid=AY6E963c_baX6dHKkHFZghWZX-f3LV-oBw7Dj46jW0VUBC-lMHcwV4DI",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.udemy.com/course/react-compound-components/%3Fsrsltid%3DAY6E963c_baX6dHKkHFZghWZX-f3LV-oBw7Dj46jW0VUBC-lMHcwV4DI&sa=U&ved=2ahUKEwjXpOq1z82YAxWUibAFHQeWPDYQFnoECDAQAQ&usg=AOvVaw3mVRmloIpoL95HsVbj1le2",
+      "displayed_link": "https://www.udemy.com › react-compound-components",
+      "favicon": "https://serpapi.com/searches/6b1d1cab691fe07577465981/images/5ZOAmiV0GJiIlYMtgr_JE8S1kuSowoZakEWkb5qJwXs.png",
+      "snippet": "Demonstrate building a composable product card UI with the compound component pattern in a React Next.js TypeScript course, highlighting clean, scalable ...",
+      "snippet_highlighted_words": [
+        "React Next.js TypeScript"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Demonstrate building a composable product card UI with the compound component pattern in a React Next.js TypeScript course, highlighting clean, scalable ...",
+          "source_info_link": "https://www.udemy.com/course/react-compound-components/?srsltid=AY6E963c_baX6dHKkHFZghWZX-f3LV-oBw7Dj46jW0VUBC-lMHcwV4DI",
+          "icon": "https://serpapi.com/searches/6b1d1cab691fe07577465981/images/5ZOAmiV0GJiIlYMtgr_JE-a5iG7s5MiEas75uk3t0DdeMLVO3685-dwTZUCSsAU4.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CnhodHRwczovL3d3dy51ZGVteS5jb20vY291cnNlL3JlYWN0LWNvbXBvdW5kLWNvbXBvbmVudHMvP3Nyc2x0aWQ9QVk2RTk2M2NfYmFYNmRIS2tIRlpnaFdaWC1mM0xWLW9CdzdEajQ2alcwVlVCQy1sTUhjd1Y0REkSBBoCCAAaowMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkD9AggAEAAYACAAKgwKBXJlYWN0FdgQs0AqCwoEbmV4dBXuUI9AKgkKAmpzFV93lkAqEQoKdHlwZXNjcmlwdBWGlZNAKhoKCHR1dG9yaWFsFVcz2TwaCXR1dG9yaWFsczI3aHR0cHM6Ly93d3cudWRlbXkuY29tL2NvdXJzZS9yZWFjdC1jb21wb3VuZC1jb21wb25lbnRzLzo6UmVhY3QgQWR2YW5jZSBDb21wb25lbnQgQ29tcG9zaXRpb24tTmV4dCBKUy1UeXBlc2NyaXB0IC4uLkKoAURlbW9uc3RyYXRlIGJ1aWxkaW5nIGEgY29tcG9zYWJsZSBwcm9kdWN0IGNhcmQgVUkgd2l0aCB0aGUgY29tcG91bmQgY29tcG9uZW50IHBhdHRlcm4gaW4gYSA8Yj5SZWFjdCBOZXh0LmpzIFR5cGVTY3JpcHQ8L2I-IGNvdXJzZSwgaGlnaGxpZ2h0aW5nIGNsZWFuLCBzY2FsYWJsZSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CnhodHRwczovL3d3dy51ZGVteS5jb20vY291cnNlL3JlYWN0LWNvbXBvdW5kLWNvbXBvbmVudHMvP3Nyc2x0aWQ9QVk2RTk2M2NfYmFYNmRIS2tIRlpnaFdaWC1mM0xWLW9CdzdEajQ2alcwVlVCQy1sTUhjd1Y0REkSBBoCCAAaowMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkD9AggAEAAYACAAKgwKBXJlYWN0FdgQs0AqCwoEbmV4dBXuUI9AKgkKAmpzFV93lkAqEQoKdHlwZXNjcmlwdBWGlZNAKhoKCHR1dG9yaWFsFVcz2TwaCXR1dG9yaWFsczI3aHR0cHM6Ly93d3cudWRlbXkuY29tL2NvdXJzZS9yZWFjdC1jb21wb3VuZC1jb21wb25lbnRzLzo6UmVhY3QgQWR2YW5jZSBDb21wb25lbnQgQ29tcG9zaXRpb24tTmV4dCBKUy1UeXBlc2NyaXB0IC4uLkKoAURlbW9uc3RyYXRlIGJ1aWxkaW5nIGEgY29tcG9zYWJsZSBwcm9kdWN0IGNhcmQgVUkgd2l0aCB0aGUgY29tcG91bmQgY29tcG9uZW50IHBhdHRlcm4gaW4gYSA8Yj5SZWFjdCBOZXh0LmpzIFR5cGVTY3JpcHQ8L2I-IGNvdXJzZSwgaGlnaGxpZ2h0aW5nIGNsZWFuLCBzY2FsYWJsZSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "Udemy",
+      "read_more_link": "https://www.udemy.com/course/react-compound-components/?srsltid=AY6E963c_baX6dHKkHFZghWZX-f3LV-oBw7Dj46jW0VUBC-lMHcwV4DI#:~:text=Analyzing%20Figma%20Design"
+    },
+    {
+      "position": 8,
+      "title": "Learning JS quickly : r/nextjs",
+      "link": "https://www.reddit.com/r/nextjs/comments/1s3e833/learning_js_quickly/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.reddit.com/r/nextjs/comments/1s3e833/learning_js_quickly/&sa=U&ved=2ahUKEwjXpOq1z82YAxWUibAFHQeWPDYQFnoECDMQAQ&usg=AOvVaw3vLuqgGkYR-VPg-MtntqQL",
+      "displayed_link": "3 comments",
+      "date": "8 months ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png",
+      "snippet": "... React, Next.js, TypeScript and JavaScript. The job would be perfect, but tbh I know very little about this stuff. Any advice? Upvote 6. Downvote",
+      "snippet_highlighted_words": [
+        "React, Next.js, TypeScript"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "... React, Next.js, TypeScript and JavaScript. The job would be perfect, but tbh I know very little about this stuff. Any advice? Upvote 6. Downvote",
+          "source_info_link": "https://www.reddit.com/r/nextjs/comments/1s3e833/learning_js_quickly/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkVodHRwczovL3d3dy5yZWRkaXQuY29tL3IvbmV4dGpzL2NvbW1lbnRzLzFzM2U4MzMvbGVhcm5pbmdfanNfcXVpY2tseS8SBBoCCAAajwMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA6wIIABAAGAAgACoMCgVyZWFjdBV8syZAKgsKBG5leHQVsPWIQCoJCgJqcxXOVcRAKhEKCnR5cGVzY3JpcHQVx0_CPyoaCgh0dXRvcmlhbBWdjkw_Ggl0dXRvcmlhbHMyRWh0dHBzOi8vd3d3LnJlZGRpdC5jb20vci9uZXh0anMvY29tbWVudHMvMXMzZTgzMy9sZWFybmluZ19qc19xdWlja2x5LzonTGVhcm5pbmcgSlMgcXVpY2tseSA6IHIvbmV4dGpzIC0gUmVkZGl0QpsBLi4uIDxiPlJlYWN0LCBOZXh0LmpzLCBUeXBlU2NyaXB0PC9iPiBhbmQgSmF2YVNjcmlwdC4gVGhlIGpvYiB3b3VsZCBiZSBwZXJmZWN0LCBidXQgdGJoIEkga25vdyB2ZXJ5IGxpdHRsZSBhYm91dCB0aGlzIHN0dWZmLiBBbnkgYWR2aWNlPyBVcHZvdGUgNi4gRG93bnZvdGUiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkVodHRwczovL3d3dy5yZWRkaXQuY29tL3IvbmV4dGpzL2NvbW1lbnRzLzFzM2U4MzMvbGVhcm5pbmdfanNfcXVpY2tseS8SBBoCCAAajwMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA6wIIABAAGAAgACoMCgVyZWFjdBV8syZAKgsKBG5leHQVsPWIQCoJCgJqcxXOVcRAKhEKCnR5cGVzY3JpcHQVx0_CPyoaCgh0dXRvcmlhbBWdjkw_Ggl0dXRvcmlhbHMyRWh0dHBzOi8vd3d3LnJlZGRpdC5jb20vci9uZXh0anMvY29tbWVudHMvMXMzZTgzMy9sZWFybmluZ19qc19xdWlja2x5LzonTGVhcm5pbmcgSlMgcXVpY2tseSA6IHIvbmV4dGpzIC0gUmVkZGl0QpsBLi4uIDxiPlJlYWN0LCBOZXh0LmpzLCBUeXBlU2NyaXB0PC9iPiBhbmQgSmF2YVNjcmlwdC4gVGhlIGpvYiB3b3VsZCBiZSBwZXJmZWN0LCBidXQgdGJoIEkga25vdyB2ZXJ5IGxpdHRsZSBhYm91dCB0aGlzIHN0dWZmLiBBbnkgYWR2aWNlPyBVcHZvdGUgNi4gRG93bnZvdGUiAhABSABYAGgA",
+      "source": "Reddit · r/nextjs",
+      "read_more_link": "https://www.reddit.com/r/nextjs/comments/1s3e833/learning_js_quickly/#:~:text=React%2C%20Next.js%2C%20TypeScript%20and%20JavaScript.,Downvote"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "React next js typescript tutorial for beginners",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDjgTcrY3SvMSY5Ikah16LZkP2NFvQ:1797069995684&q=React+next+js+typescript+tutorial+for+beginners&sa=X&ved=2ahUKEwjXpOq1z82YAxWUibAFHQeWPDYQ1QJ6BAgoEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=React+next+js+typescript+tutorial+for+beginners"
+    },
+    {
+      "block_position": 1,
+      "query": "React next js typescript tutorial github",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDjgTcrY3SvMSY5Ikah16LZkP2NFvQ:1797069995684&q=React+next+js+typescript+tutorial+github&sa=X&ved=2ahUKEwjXpOq1z82YAxWUibAFHQeWPDYQ1QJ6BAgsEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=React+next+js+typescript+tutorial+github"
+    },
+    {
+      "block_position": 1,
+      "query": "React JS",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDjgTcrY3SvMSY5Ikah16LZkP2NFvQ:1797069995684&q=React+JS&sa=X&ved=2ahUKEwjXpOq1z82YAxWUibAFHQeWPDYQ1QJ6BAgrEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=React+JS"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=%22React+Next.js+TypeScript%22+tutorial&sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDjgTcrY3SvMSY5Ikah16LZkP2NFvQ:1797069995684&ei=qxwda5ejKZSTwt0Ph6zysQM&start=10&sa=N&sstk=AYl2yk91POTbaohrIW8LNuoGrAToiQlDBV0DeOwNdW_pEriYlsWtz1SNeBhuxyaNTFp4sO6r6FPpTOJxdX1ubI_qxDAtCJYIaadI4g&ved=2ahUKEwjXpOq1z82YAxWUibAFHQeWPDYQ8NMDegQINBAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%22React+Next.js+TypeScript%22+tutorial&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%22React+Next.js+TypeScript%22+tutorial&start=10"
+  }
+}

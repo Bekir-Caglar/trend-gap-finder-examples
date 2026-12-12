@@ -1,0 +1,800 @@
+{
+  "search_metadata": {
+    "id": "6b1d1c9f76f9c35189a42145",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/Kln1x6z3pgcdupzAbK5PWlsg2w9uDAyzGxBQz6wNna8/6b1d1c9f76f9c35189a42145.json",
+    "markdown_endpoint": "https://serpapi.com/searches/Kln1x6z3pgcdupzAbK5PWlsg2w9uDAyzGxBQz6wNna8/6b1d1c9f76f9c35189a42145.md",
+    "created_at": "2026-12-12 10:06:23 UTC",
+    "processed_at": "2026-12-12 10:06:23 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=Siber+g%C3%BCvenlik+zafiyet+e%C4%9Fitimi&gl=tr&hl=tr",
+    "raw_html_file": "https://serpapi.com/searches/Kln1x6z3pgcdupzAbK5PWlsg2w9uDAyzGxBQz6wNna8/6b1d1c9f76f9c35189a42145.html",
+    "total_time_taken": 2.04
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Siber güvenlik zafiyet eğitimi",
+    "gl": "tr",
+    "hl": "tr"
+  },
+  "search_information": {
+    "total_results": 2887,
+    "video_results_state": "Results for exact spelling"
+  },
+  "shorts_results": [
+    {
+      "position_on_page": 1,
+      "shorts": [
+        {
+          "title": "Siber Güvenlik Eğitimi",
+          "link": "https://www.youtube.com/shorts/s1_GceaO9PI",
+          "thumbnail": "https://i.ytimg.com/vi/s1_GceaO9PI/frame0.jpg",
+          "views_original": "228 görüntüleme",
+          "views": 228,
+          "video_id": "s1_GceaO9PI"
+        },
+        {
+          "title": "Siber Güvenlik Eğitimi",
+          "link": "https://www.youtube.com/shorts/cUWv1MJoslQ",
+          "thumbnail": "https://i.ytimg.com/vi/cUWv1MJoslQ/frame0.jpg",
+          "views_original": "108 görüntüleme",
+          "views": 108,
+          "video_id": "cUWv1MJoslQ"
+        },
+        {
+          "title": "Siber güvenlikte Zafiyet, Exploit ve Payload nedir? #shorts  #cybersecurity #sibergüvenlik",
+          "link": "https://www.youtube.com/shorts/nN5Plyf_OPU",
+          "thumbnail": "https://i.ytimg.com/vi/nN5Plyf_OPU/frame0.jpg",
+          "views_original": "423 görüntüleme",
+          "views": 423,
+          "video_id": "nN5Plyf_OPU"
+        },
+        {
+          "title": "Kurumsal SOC'leri Vuran FortiSIEM Kritik Zafiyeti: Path Traversal ile Uzaktan Kod Çalıştırma",
+          "link": "https://www.youtube.com/shorts/7MvKobPo6g4",
+          "thumbnail": "https://i.ytimg.com/vi/7MvKobPo6g4/frame0.jpg",
+          "views_original": "68 görüntüleme",
+          "views": 68,
+          "video_id": "7MvKobPo6g4"
+        },
+        {
+          "title": "👀 “Siber güvenlik zaten IT’nin işi…” diye mi düşünüyorsunuz?",
+          "link": "https://www.youtube.com/shorts/3SOxMmZn8cQ",
+          "thumbnail": "https://i.ytimg.com/vi/3SOxMmZn8cQ/frame0.jpg",
+          "views_original": "217 görüntüleme",
+          "views": 217,
+          "video_id": "3SOxMmZn8cQ"
+        }
+      ]
+    },
+    {
+      "position_on_page": 5,
+      "shorts": [
+        {
+          "title": "Saldırı Yüzeyi: İşletmeler İçin Siber Güvenlik",
+          "link": "https://www.youtube.com/shorts/mc4whTm06hM",
+          "thumbnail": "https://i.ytimg.com/vi/mc4whTm06hM/frame0.jpg",
+          "views_original": "480 görüntüleme",
+          "views": 480,
+          "video_id": "mc4whTm06hM"
+        },
+        {
+          "title": "SİBER GÜVENLİK EĞİTİMİ",
+          "link": "https://www.youtube.com/shorts/JrPywFY7DeQ",
+          "thumbnail": "https://i.ytimg.com/vi/JrPywFY7DeQ/frame0.jpg",
+          "views_original": "995 görüntüleme",
+          "views": 995,
+          "video_id": "JrPywFY7DeQ"
+        },
+        {
+          "title": "Ağ Sızma Testinde İleri Düzey Port Tarama: Nmap SYN Gizli Tarama ile Güvenlik Duvarı Atl #Shorts",
+          "link": "https://www.youtube.com/shorts/LYy-nmWEO3Y",
+          "thumbnail": "https://i.ytimg.com/vi/LYy-nmWEO3Y/frame0.jpg",
+          "views_original": "119 görüntüleme",
+          "views": 119,
+          "video_id": "LYy-nmWEO3Y"
+        },
+        {
+          "title": "\"Python ile Siber Güvenlik Uygulamaları Eğitimi\" BTK Akademi'de Ücretsiz",
+          "link": "https://www.youtube.com/shorts/dDmPv3iYYqA",
+          "thumbnail": "https://i.ytimg.com/vi/dDmPv3iYYqA/frame0.jpg",
+          "views_original": "10 B görüntüleme",
+          "views": 10000,
+          "video_id": "dDmPv3iYYqA"
+        },
+        {
+          "title": "Siber Güvenlik Uzmanlığı Sertifika Programı: Dijital Dünyada Güvenliği Sağlayın!",
+          "link": "https://www.youtube.com/shorts/Ya0wa4HACRk",
+          "thumbnail": "https://i.ytimg.com/vi/Ya0wa4HACRk/frame0.jpg",
+          "views_original": "100 görüntüleme",
+          "views": 100,
+          "video_id": "Ya0wa4HACRk"
+        },
+        {
+          "title": "Vatan Haini | 500 Videoda Siber Güvenlik Eğitimi",
+          "link": "https://www.youtube.com/shorts/k4D6CZZ_kEo",
+          "thumbnail": "https://i.ytimg.com/vi/k4D6CZZ_kEo/frame0.jpg",
+          "views_original": "10 B görüntüleme",
+          "views": 10000,
+          "video_id": "k4D6CZZ_kEo"
+        },
+        {
+          "title": "Siber Güvenlik Farkındalığını Artırmanın Yolları: Eğitim ve Bilgilendirme | Bilgi Veri Yorum",
+          "link": "https://www.youtube.com/shorts/CESvZ7pc3UI",
+          "thumbnail": "https://i.ytimg.com/vi/CESvZ7pc3UI/frame0.jpg",
+          "views_original": "42 görüntüleme",
+          "views": 42,
+          "video_id": "CESvZ7pc3UI"
+        },
+        {
+          "title": "Wireshark Filtreleri ile Ağda Saldırı Tespiti | Siber Güvenlik",
+          "link": "https://www.youtube.com/shorts/k-4U0yECAeI",
+          "thumbnail": "https://i.ytimg.com/vi/k-4U0yECAeI/frame0.jpg",
+          "views_original": "20 görüntüleme",
+          "views": 20,
+          "video_id": "k-4U0yECAeI"
+        },
+        {
+          "title": "Siber güvenlik için bugün yapmanız gerekenler #siberguvenlik",
+          "link": "https://www.youtube.com/shorts/5W5r5cAjX5M",
+          "thumbnail": "https://i.ytimg.com/vi/5W5r5cAjX5M/frame0.jpg",
+          "views_original": "1,1 B görüntüleme",
+          "views": 1100,
+          "video_id": "5W5r5cAjX5M"
+        },
+        {
+          "title": "Tehdit mi, Zafiyet mi, Risk mi? Siber 101 · Ders 02 #sibergüvenlik#shorts",
+          "link": "https://www.youtube.com/shorts/UKmWWOZ7LLg",
+          "thumbnail": "https://i.ytimg.com/vi/UKmWWOZ7LLg/frame0.jpg",
+          "views_original": "140 görüntüleme",
+          "views": 140,
+          "video_id": "UKmWWOZ7LLg"
+        },
+        {
+          "title": "2023 Temel Siber Güvenlik: Ücretsiz Başlangıç Dersi ve Konular",
+          "link": "https://www.youtube.com/shorts/K0DRdpwARiI",
+          "thumbnail": "https://i.ytimg.com/vi/K0DRdpwARiI/frame0.jpg",
+          "views_original": "1,5 B görüntüleme",
+          "views": 1500,
+          "video_id": "K0DRdpwARiI"
+        },
+        {
+          "title": "Conan O'Brien Siber Güvenlik Eğitiminde!",
+          "link": "https://www.youtube.com/shorts/BrdcN5XILHw",
+          "thumbnail": "https://i.ytimg.com/vi/BrdcN5XILHw/frame0.jpg",
+          "views_original": "305 görüntüleme",
+          "views": 305,
+          "video_id": "BrdcN5XILHw"
+        },
+        {
+          "title": "🔐 OzzAcademy | 3’lü Dev Siber Güvenlik Paketi Mart Ayında Başlıyor🚀  380 saatlik, sıfırdan başlaya",
+          "link": "https://www.youtube.com/shorts/Hfe93MAGCS0",
+          "thumbnail": "https://i.ytimg.com/vi/Hfe93MAGCS0/frame0.jpg",
+          "views_original": "2,2 B görüntüleme",
+          "views": 2200,
+          "video_id": "Hfe93MAGCS0"
+        },
+        {
+          "title": "⚡ Günün Siber Güvenlik Özeti — 6 Mayıs 2026",
+          "link": "https://www.youtube.com/shorts/7E_V-e4uqA0",
+          "thumbnail": "https://i.ytimg.com/vi/7E_V-e4uqA0/frame0.jpg",
+          "views_original": "70 görüntüleme",
+          "views": 70,
+          "video_id": "7E_V-e4uqA0"
+        },
+        {
+          "title": "MEGA SİBER GÜVENLİK EĞİTİM SETİ #cybersecurity  #sibergüvenlik  #kalilinux #hackinfo #sibersaldırı",
+          "link": "https://www.youtube.com/shorts/QIHAnytr2MY",
+          "thumbnail": "https://i.ytimg.com/vi/QIHAnytr2MY/frame0.jpg",
+          "views_original": "250 görüntüleme",
+          "views": 250,
+          "video_id": "QIHAnytr2MY"
+        },
+        {
+          "title": "🤨 Koddaki Zafiyeti Bul Part 2 | Sizce Zafiyet Ne? #shorts #sibergüvenlik  #cybersecurity",
+          "link": "https://www.youtube.com/shorts/TRErQB9Trgg",
+          "thumbnail": "https://i.ytimg.com/vi/TRErQB9Trgg/frame0.jpg",
+          "views_original": "812 görüntüleme",
+          "views": 812,
+          "video_id": "TRErQB9Trgg"
+        },
+        {
+          "title": "Zafiyeti Gör, Riski Önceliklendir",
+          "link": "https://www.youtube.com/shorts/S-O9D9knvXo",
+          "thumbnail": "https://i.ytimg.com/vi/S-O9D9knvXo/frame0.jpg",
+          "views_original": "14 görüntüleme",
+          "views": 14,
+          "video_id": "S-O9D9knvXo"
+        },
+        {
+          "title": "Zafiyet Tarama Sonuçları Nasıl İncelenir? CVE ve Riskler #shorts",
+          "link": "https://www.youtube.com/shorts/X9ozJRZeFfQ",
+          "thumbnail": "https://i.ytimg.com/vi/X9ozJRZeFfQ/frame0.jpg",
+          "views_original": "248 görüntüleme",
+          "views": 248,
+          "video_id": "X9ozJRZeFfQ"
+        },
+        {
+          "title": "CTF İle Siber Güvenlik Öğrenmenin 3 Etkili Yolu | Capture The Flag Taktikleri",
+          "link": "https://www.youtube.com/shorts/_8RqK41g-u4",
+          "thumbnail": "https://i.ytimg.com/vi/_8RqK41g-u4/frame0.jpg",
+          "views_original": "11 B görüntüleme",
+          "views": 11000,
+          "video_id": "_8RqK41g-u4"
+        },
+        {
+          "title": "Siber Güvenlik Başlangıç  En İyi Eğitim ve Yollar",
+          "link": "https://www.youtube.com/shorts/jUfMMcoFIe4",
+          "thumbnail": "https://i.ytimg.com/vi/jUfMMcoFIe4/frame0.jpg",
+          "views_original": "71 B görüntüleme",
+          "views": 71000,
+          "video_id": "jUfMMcoFIe4"
+        }
+      ]
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 2,
+      "title": "Sıfırdan İleri Seviye Siber Güvenlik & Sızma Testi Eğitimi | Etik Hacker Eğitimi / Siber Güvenlik Eğitimi | Sıfırdan Siber Güvenlik Öğren 3. Kurs",
+      "link": "https://www.youtube.com/playlist?list=PL5e6atpW70fdEh7HbIevnEEBvYK5lDu9Y",
+      "channel": {
+        "name": "Sixpon",
+        "channel_id": "UCnP8xAlZaoMke_3ZW2WhQdA",
+        "link": "https://www.youtube.com/@Sixpon"
+      },
+      "videos": [
+        {
+          "title": "Siber Güvenliğe Giriş | Etik Hacker Eğitimi #1 - 👉 Sixpon.com/egitim 👈",
+          "length": "21:35",
+          "link": "https://www.youtube.com/watch?v=qkhYqBYRp-g&list=PL5e6atpW70fdEh7HbIevnEEBvYK5lDu9Y"
+        },
+        {
+          "title": "Siber Güvenlikte Aktif ve Pasif Bilgi Toplama | Etik Hacker Eğitimi #2",
+          "length": "14:45",
+          "link": "https://www.youtube.com/watch?v=jFwBH0nODrE&list=PL5e6atpW70fdEh7HbIevnEEBvYK5lDu9Y&pp=0gcJCSQF0aJEHMZM"
+        }
+      ],
+      "video_count": 40,
+      "thumbnail": "https://i.ytimg.com/vi/qkhYqBYRp-g/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBGArEcEUe0ZTGFtOvuEJOo-75jhA"
+    },
+    {
+      "position_on_page": 6,
+      "title": "Etik Hacking Kursu: Siber Güvenlik Dünyasına Giriş",
+      "link": "https://www.youtube.com/playlist?list=PLiIij0hhaiJEJhNCKS-7bKNuUWS-Rls1w",
+      "channel": {
+        "name": "KZY Bilişim & Teknoloji Akademi",
+        "channel_id": "UC3w0i24QRuEjsqm5UQCaR0g",
+        "link": "https://www.youtube.com/@KZYEGITIMPLATFORMLARI"
+      },
+      "videos": [
+        {
+          "title": "Sahte Yetkilendirme | Siber Güvenlik & Kali Linux",
+          "length": "8:28",
+          "link": "https://www.youtube.com/watch?v=3YKdcTggMok&list=PLiIij0hhaiJEJhNCKS-7bKNuUWS-Rls1w"
+        },
+        {
+          "title": "98  Hedefi Oltaya Takmak",
+          "length": "6:50",
+          "link": "https://www.youtube.com/watch?v=jHUx8s0dAFw&list=PLiIij0hhaiJEJhNCKS-7bKNuUWS-Rls1w"
+        }
+      ],
+      "video_count": 153,
+      "thumbnail": "https://i.ytimg.com/vi/3YKdcTggMok/hq720.jpg?sqp=-oaymwExCNAFEJQDSFryq4qpAyMIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYEyBjKH8wDw==&rs=AOn4CLCSP1isFO73dSRNIiaKKQlnkrNcow"
+    },
+    {
+      "position_on_page": 15,
+      "title": "Etik Hacker Eğitimi | Siber Güvenlik Dersleri | Uygulamalı",
+      "link": "https://www.youtube.com/playlist?list=PL_Dg4ySjnD8OLHw2v49wyEk_KtrElVV9F",
+      "channel": {
+        "name": "Osman Bayraktar",
+        "channel_id": "UCs9Xg1SKZY0TkLJfFeNFopQ",
+        "link": "https://www.youtube.com/@OsmanBayraktar001"
+      },
+      "videos": [
+        {
+          "title": "Siber güvenlik uzmanlarının oluştuğu mekan",
+          "length": "6:50",
+          "link": "https://www.youtube.com/watch?v=gX48xpPKdUg&list=PL_Dg4ySjnD8OLHw2v49wyEk_KtrElVV9F"
+        },
+        {
+          "title": "Etik Hacker Temelleri  | Bankalar nasıl hackleniyor ? | Tryhackme Ders 1",
+          "length": "15:58",
+          "link": "https://www.youtube.com/watch?v=spqpcMda-lo&list=PL_Dg4ySjnD8OLHw2v49wyEk_KtrElVV9F"
+        }
+      ],
+      "video_count": 60,
+      "thumbnail": "https://i.ytimg.com/vi/gX48xpPKdUg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBUH9YShUOObBpI4O4d5iQ_kR5SaQ"
+    },
+    {
+      "position_on_page": 17,
+      "title": "SİBER GÜVENLİK  DERSLERİ",
+      "link": "https://www.youtube.com/playlist?list=PLGWmuqrfJZRtsnlik14O9JscT4cuDKwJy",
+      "channel": {
+        "name": "Siber Kampüs",
+        "channel_id": "UCfvjRxayLujZbc_JWTYhbMg",
+        "link": "https://www.youtube.com/@SiberKamp%C3%BCs"
+      },
+      "videos": [
+        {
+          "title": "Kali Linux ile Sıfırdan Hack Dersleri (Ethical Hacking)",
+          "length": "8:53",
+          "link": "https://www.youtube.com/watch?v=Hml8OAO0RY8&list=PLGWmuqrfJZRtsnlik14O9JscT4cuDKwJy"
+        },
+        {
+          "title": "Disk Bölme , Disk Birleştirme ve Disk Silme Nasıl Yapılır?",
+          "length": "4:45",
+          "link": "https://www.youtube.com/watch?v=ojB5oUvsLhk&list=PLGWmuqrfJZRtsnlik14O9JscT4cuDKwJy"
+        }
+      ],
+      "video_count": 24,
+      "thumbnail": "https://i.ytimg.com/vi/Hml8OAO0RY8/hq720.jpg?sqp=-oaymwEdCNAFEJQDSFryq4qpAw8IARUAAIhCGAHtAWZmZkI=&rs=AOn4CLBo6xQDamoIv96d4g-FAnwQl0NWNA"
+    },
+    {
+      "position_on_page": 18,
+      "title": "Sıfırdan Etik Hacker Olma Eğitimi",
+      "link": "https://www.youtube.com/playlist?list=PLGWmuqrfJZRtILSgqBaa7Ur1IegoQCrDU",
+      "channel": {
+        "name": "Siber Kampüs",
+        "channel_id": "UCfvjRxayLujZbc_JWTYhbMg",
+        "link": "https://www.youtube.com/@SiberKamp%C3%BCs"
+      },
+      "videos": [
+        {
+          "title": "1-)Siber Güvenlik Nedir? | Siber Güvenliğe Giriş",
+          "length": "4:40",
+          "link": "https://www.youtube.com/watch?v=dfbGXcTD6Ac&list=PLGWmuqrfJZRtILSgqBaa7Ur1IegoQCrDU"
+        },
+        {
+          "title": "2-) Çevrimiçi Çevrimdışı Kimlik Nedir | Siber Güvenliğe Giriş",
+          "length": "2:27",
+          "link": "https://www.youtube.com/watch?v=LsyHQOE2nhA&list=PLGWmuqrfJZRtILSgqBaa7Ur1IegoQCrDU"
+        }
+      ],
+      "video_count": 184,
+      "thumbnail": "https://i.ytimg.com/vi/dfbGXcTD6Ac/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDm2Vu3M4whOBIhi66c6EYstvDMXg"
+    },
+    {
+      "position_on_page": 21,
+      "title": "SİBER GÜVENLİK - ETİK HACKER EĞİTİMİ",
+      "link": "https://www.youtube.com/playlist?list=PLUROeisA5LvCLC4jbz4azI0uTO-iuIiNA",
+      "channel": {
+        "name": "Yasin Toyga ",
+        "channel_id": "UCJUw_D49VPLRCFnqLcv1Jpw",
+        "link": "https://www.youtube.com/@yasintoyga1"
+      },
+      "videos": [
+        {
+          "title": "Etik Hacker- Armitage ile Bilgisayarlara Sızalım",
+          "length": "24:28",
+          "link": "https://www.youtube.com/watch?v=7ANyCQxAuBo&list=PLUROeisA5LvCLC4jbz4azI0uTO-iuIiNA"
+        },
+        {
+          "title": "Etik Hacker - Konum Bilgilerini Öğrenelim",
+          "length": "8:42",
+          "link": "https://www.youtube.com/watch?v=Ds-9UjF_7dM&list=PLUROeisA5LvCLC4jbz4azI0uTO-iuIiNA&pp=0gcJCSQF0aJEHMZM"
+        }
+      ],
+      "video_count": 35,
+      "thumbnail": "https://i.ytimg.com/vi/7ANyCQxAuBo/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBDDoSA-CZ5KcEnhmRnDgaerKMHzw"
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 3,
+      "title": "SİBER GÜVENLİK FARKINDALIK EĞİTİMİ",
+      "link": "https://www.youtube.com/watch?v=pXLWyaBdIBs",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=pXLWyaBdIBs",
+      "video_id": "pXLWyaBdIBs",
+      "channel": {
+        "name": "Kanal 23",
+        "channel_id": "UC-WlcfmOcXj_9lTfh_MbVIw",
+        "link": "https://www.youtube.com/@kanal23tvhaber",
+        "thumbnail": "https://yt3.ggpht.com/vD8YRdxxoTgeKPzhen4Ab4TRISlqqHShkGD3QLIskLOHHq067BECbfoACKXmTngsZsvJTvXBeA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 ay önce",
+      "views": 18,
+      "length": "2:09",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/pXLWyaBdIBs/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARh_ID8oHzAP&rs=AOn4CLAGv4qGGUT6v4eFdYKq81mEZdjR1g",
+        "rich": "https://i.ytimg.com/an_webp/pXLWyaBdIBs/mqdefault_6s.webp?du=3000&sqp=CPiz9NgG&rs=AOn4CLBj5AieCWEGGNQAwOktQ_ORwBKTzw"
+      }
+    },
+    {
+      "position_on_page": 4,
+      "title": "Siber Güvenlik Eğitimi: Temelden Zirveye | Başlangıçtan İleri Seviye Adım Adım Rehber | Bölüm 1",
+      "link": "https://www.youtube.com/watch?v=TvJu6NkfDLM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=TvJu6NkfDLM",
+      "video_id": "TvJu6NkfDLM",
+      "channel": {
+        "name": "Mert Örnek",
+        "channel_id": "UC-0Beyn578OkxX39SKgLwtw",
+        "link": "https://www.youtube.com/@mert_%C3%B6rnek1",
+        "thumbnail": "https://yt3.ggpht.com/KsshymQbOviJz9OExWd7ljBp3Esda2TJKQWAG4sCrn7WN8AegJZsJ383o6yA5cThZ_6QZSGO=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 55119,
+      "length": "6:56:03",
+      "description": "Siber Güvenlik Eğitimi: Temelden Zirveye - Başlangıçtan İleri Seviye Adım Adım Rehber | Bölüm 1 Bu video, siber güvenlik ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/TvJu6NkfDLM/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiJt4e7Bhjg6gQg4KgB&rs=AOn4CLC8BtKT_g0WLwmIcabNC4NCCkHwbQ",
+        "rich": "https://i.ytimg.com/an_webp/TvJu6NkfDLM/mqdefault_6s.webp?du=3000&sqp=CO-l9NgG&rs=AOn4CLChXeP9n5HxTHSqGu0dnITSGMYeyQ"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "Mr.Robot’tan Siber Güvenlik Dersleri",
+      "link": "https://www.youtube.com/watch?v=biOpGkPG_Ho",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=biOpGkPG_Ho",
+      "video_id": "biOpGkPG_Ho",
+      "channel": {
+        "name": "Barış Özcan",
+        "channel_id": "UCv6jcPwFujuTIwFQ11jt1Yw",
+        "link": "https://www.youtube.com/@Bar%C4%B1%C5%9F%C3%96zcan",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mdtLLPQnErbtjn6tO4tKFLvOEE-jYjYRbhNvzrcFJZh8xd=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "9 yıl önce",
+      "views": 1366547,
+      "length": "12:54",
+      "description": "Video sponsoru Kaspersky Lab Cumhuriyet Bayramınızı Kutlar. Promosyon koduyla aşağıdaki ürünleri %15 indirimli alabilirsiniz.",
+      "extensions": [
+        "4K",
+        "Altyazılar"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/biOpGkPG_Ho/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjdqNTPBRjg6gQg4KgB&rs=AOn4CLA8BZFP0Py-DL6fl7BjcjCZBPEvWw",
+        "rich": "https://i.ytimg.com/an_webp/biOpGkPG_Ho/mqdefault_6s.webp?du=3000&sqp=CNCV9NgG&rs=AOn4CLC3dqk2_Qvk8gDgzLfX1-lSCT1gTA"
+      }
+    },
+    {
+      "position_on_page": 8,
+      "title": "Neden Siber Güvenlik Uzmanı Olmamalısın? | Behçet Yalın Özkara - Burak Altun | Deniz Akademi",
+      "link": "https://www.youtube.com/watch?v=if5UQ1pliZw",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=if5UQ1pliZw",
+      "video_id": "if5UQ1pliZw",
+      "channel": {
+        "name": "Deniz Akademi",
+        "channel_id": "UC3gCVBUKoSIJ1rUdJOqaPkA",
+        "link": "https://www.youtube.com/@DenizBankDenizAkademi",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/hImfrknsg9zezKmMckWQInciITJxbXRggUTdz9sEwjf_OEbE3yOUyFc3kukvR7L5AS6-ItMA2Cg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 yıl önce",
+      "views": 81365,
+      "length": "30:55",
+      "description": "Siber güvenlik, teknoloji dünyasının en kritik ve hızla büyüyen alanlarından biri. Ancak, bu alanda çalışmak göründüğü kadar ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/if5UQ1pliZw/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjq4Ly2Bhjg6gQg4KgB&rs=AOn4CLAYl-QegWQewwf7D1_kvtHzhOTYmw",
+        "rich": "https://i.ytimg.com/an_webp/if5UQ1pliZw/mqdefault_6s.webp?du=3000&sqp=CPij9NgG&rs=AOn4CLAOKJBjFx1kh66deuGHINxMXORLXA"
+      }
+    },
+    {
+      "position_on_page": 9,
+      "title": "Siber Güvenlik Prensipleri #02 | Varlık, Zafiyet, Tehdit ve Artık Risk",
+      "link": "https://www.youtube.com/watch?v=zlBYoA74T-8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=zlBYoA74T-8",
+      "video_id": "zlBYoA74T-8",
+      "channel": {
+        "name": "AcEdumyTR | EngineeringTR",
+        "channel_id": "UCQjYD1OD9T9wJE6nJMvpB7w",
+        "link": "https://www.youtube.com/@AcEdumyTR",
+        "thumbnail": "https://yt3.ggpht.com/BC5H6J1NBSd_f6baPtq93J-StZT4syL-gLi_HblgE3CVRE-H63-ffD-Ql-eJcEvv6312DD8Rgw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4 hf. önce",
+      "views": 72,
+      "length": "12:26",
+      "description": "Sınavda şöyle gelir: atölyenin özel rezervasyon kaydına iki yol uzanıyor; birinci yola bir kapı konuyor. Kayıt artık güvende mi?",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/zlBYoA74T-8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjK6tzXBhjg6gQg4KgB&rs=AOn4CLCZdq_tSpyy0PRuLCYPH59gF_G-sw",
+        "rich": "https://i.ytimg.com/an_webp/zlBYoA74T-8/mqdefault_6s.webp?du=3000&sqp=CKqJ9NgG&rs=AOn4CLCpasdfY7XMT5xSRaLpL_rCIWrAig"
+      },
+      "chapters": [
+        {
+          "title": "Kapı Konunca Kayıt Güvende mi?",
+          "thumbnail": "https://i.ytimg.com/vi/zlBYoA74T-8/hqdefault_1966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAFUR6wEUPzaCKWKfhyxHwQq2mxaA",
+          "time_start": 0
+        },
+        {
+          "title": "Güvenlik Neden Zor",
+          "thumbnail": "https://i.ytimg.com/vi/zlBYoA74T-8/hqdefault_51400.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCXA54jz5OIP_Xe84MhMu1bA5GdTg",
+          "time_start": 51
+        },
+        {
+          "title": "Dört Varlık Grubu",
+          "thumbnail": "https://i.ytimg.com/vi/zlBYoA74T-8/hqdefault_106866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3SIeYHFao4qVok0ZiL_TU0cM_Hg",
+          "time_start": 79
+        },
+        {
+          "title": "Zafiyet Türleri",
+          "thumbnail": "https://i.ytimg.com/vi/zlBYoA74T-8/hqdefault_121800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA8VJnrH-xEedj8MIos0l9MsgOmEA",
+          "time_start": 115
+        },
+        {
+          "title": "Tehdit ve Saldırı",
+          "thumbnail": "https://i.ytimg.com/vi/zlBYoA74T-8/hqdefault_166766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBysx-OkvTxWUg5t3bRepHXkgtU_w",
+          "time_start": 147
+        },
+        {
+          "title": "Aktif ve Pasif, İçeriden ve Dışarıdan",
+          "thumbnail": "https://i.ytimg.com/vi/zlBYoA74T-8/hqdefault_173800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAhs-keQXlJmRxsVg7JrmpwaRXL2Q",
+          "time_start": 173
+        },
+        {
+          "title": "Güvenlik Modeli: Önleme, Tespit, Kurtarma",
+          "thumbnail": "https://i.ytimg.com/vi/zlBYoA74T-8/hqdefault_237800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAdYBgd3Nd8gLadsBaJbYMcWT9a_w",
+          "time_start": 211
+        },
+        {
+          "title": "Soru 1: Beş Yol, Etkin Yol ve Artık Risk",
+          "thumbnail": "https://i.ytimg.com/vi/zlBYoA74T-8/hqdefault_256733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC6e844180F8R3MAnySV87T5-skIQ",
+          "time_start": 253
+        },
+        {
+          "title": "Soru 2: Hangisi?",
+          "thumbnail": "https://i.ytimg.com/vi/zlBYoA74T-8/hqdefault_581166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA_ox7Fr5aU7DHTOsD2Y_095hK6og",
+          "time_start": 565
+        },
+        {
+          "title": "Bu Derste Öğrendiklerimiz",
+          "thumbnail": "https://i.ytimg.com/vi/zlBYoA74T-8/hqdefault_710200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCyRKzOnK3mjAVp31jfqZRXgbpkGw",
+          "time_start": 693
+        },
+        {
+          "title": "Akılda Kalan Kural ve Sıradaki Ders",
+          "thumbnail": "https://i.ytimg.com/vi/zlBYoA74T-8/hqdefault_738133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAcJIZK1OjMpla1Se6Cvdtuz4sjTA",
+          "time_start": 727
+        }
+      ]
+    },
+    {
+      "position_on_page": 10,
+      "title": "Hackerların Favori Zafiyet Tarama Aracı - Nessus | Etik Hacker Eğitimi #5",
+      "link": "https://www.youtube.com/watch?v=-9VF3uouwmU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=-9VF3uouwmU",
+      "video_id": "-9VF3uouwmU",
+      "channel": {
+        "name": "Sixpon",
+        "channel_id": "UCnP8xAlZaoMke_3ZW2WhQdA",
+        "link": "https://www.youtube.com/@Sixpon",
+        "thumbnail": "https://yt3.ggpht.com/qo4e8fD0PbMdg1_f6DmDQvzlDx4ueo9XeoVw-U08ha81SRMLKsvDl2B20lgsy4JX0fQH2G2m9g=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 8380,
+      "length": "22:28",
+      "description": "Bu videoda, hackerların en iyi zafiyet tarama aracı olan Nessus'u öğreneceksiniz. Etik hacker eğitimi için bu aracı nasıl ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/-9VF3uouwmU/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjlivK8Bhjg6gQg4KgB&rs=AOn4CLCvJ5km1mNP8OhA5ZmkKLcKfpm-1g",
+        "rich": "https://i.ytimg.com/an_webp/-9VF3uouwmU/mqdefault_6s.webp?du=3000&sqp=CPmv9NgG&rs=AOn4CLADiF5pOJ11BzcspO-GPj_VgWFn0w"
+      }
+    },
+    {
+      "position_on_page": 11,
+      "title": "Siber Güvenlik Öğrenme Süreci ve Sertifikalar",
+      "link": "https://www.youtube.com/watch?v=cCqZBBZUkYs",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=cCqZBBZUkYs",
+      "video_id": "cCqZBBZUkYs",
+      "channel": {
+        "name": "Atil Samancioglu",
+        "channel_id": "UCnmAu7FF7LeoyTozrMVtTxQ",
+        "link": "https://www.youtube.com/@samanciogluatil",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mmYCEwb64ARkzHuTL42NQCJlMhc1dSrmx_aX-HW5UHzrs=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "6 yıl önce",
+      "views": 80119,
+      "length": "14:41",
+      "description": "Sırasıyla Etik Hacker Olma ve Siber Güvenlik Eğitimleri: https://www.udemy.com/course/etik-hacker-olma-kursu/?",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/cCqZBBZUkYs/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD_cuEsp7DUYCZudpkX6katkoScDA",
+        "rich": "https://i.ytimg.com/an_webp/cCqZBBZUkYs/mqdefault_6s.webp?du=3000&sqp=CLDp89gG&rs=AOn4CLBQnfn4Nnzv6_5de9sg2sC08qO0nw"
+      }
+    },
+    {
+      "position_on_page": 12,
+      "title": "SİBER GÜVENLİK TEMELLERİ | Zafiyet Taraması",
+      "link": "https://www.youtube.com/watch?v=yNLutgh1-tA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=yNLutgh1-tA",
+      "video_id": "yNLutgh1-tA",
+      "channel": {
+        "name": "osimhen oyunda",
+        "channel_id": "UCJr7CT6nSGuneMgAdjT5EmQ",
+        "link": "https://www.youtube.com/@hasandogan2742",
+        "thumbnail": "https://yt3.ggpht.com/lCzkpjUhnQGFYMqGSvq5jXUGn-uQ5FhWhDn5MGNQyKcyTV6NCDBBKY5Jh_Lud1KTh7FbaKx83Q=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5 ay önce",
+      "views": 10,
+      "length": "5:19",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/yNLutgh1-tA/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhlIGUoZTAP&rs=AOn4CLAl14lGSp6t38B8KwjSr70yXwH-OA"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "Siber Güvenlik Sertifika Eğitim Serisi - Season One: CompTIA Security+ eps1.4",
+      "link": "https://www.youtube.com/watch?v=LEXG2IGKUjw",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=LEXG2IGKUjw",
+      "video_id": "LEXG2IGKUjw",
+      "channel": {
+        "name": "Alican Kiraz",
+        "channel_id": "UCEAiUT9FMFemDtcKo9G9nUQ",
+        "link": "https://www.youtube.com/@AlicanKiraz0",
+        "thumbnail": "https://yt3.ggpht.com/fV5HrJAejSfACv9BSMfa9JfrCjroe-eTLbd84mX01LmC7pFvWR0HKhyz311TU4PAX5NCKgatDQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 yıl önce",
+      "views": 4703,
+      "length": "21:35",
+      "description": "Selamlar Dostlar, CompTIA Security+ eğitim serimizin dördüncü videosunda Operations and Incident Response başlığına ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/LEXG2IGKUjw/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi35cmrBhjg6gQg4KgB&rs=AOn4CLAKz4wAc1uz8JbDgXdOvcQB23l2mg",
+        "rich": "https://i.ytimg.com/an_webp/LEXG2IGKUjw/mqdefault_6s.webp?du=3000&sqp=CPSe9NgG&rs=AOn4CLBapIvC7iJncbRFJZ0nifHhvgIBDA"
+      }
+    },
+    {
+      "position_on_page": 14,
+      "title": "Ramazan Eğitimleri | Siber Güvenlik 101 Haftası & Blue Team'e Giriş (6. Gün)",
+      "link": "https://www.youtube.com/watch?v=n_ESfNBU8-I",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=n_ESfNBU8-I",
+      "video_id": "n_ESfNBU8-I",
+      "channel": {
+        "name": "Siber Kulüpler Birliği",
+        "channel_id": "UCVeSme7qk44jvntDe23qzBA",
+        "link": "https://www.youtube.com/@SiberKulupler",
+        "thumbnail": "https://yt3.ggpht.com/0w5QdyIaVfcvZtUj6kv0aDNtDytvduQpniy9RZdfM2CH2x1E6ABrrwvZKr3GUQURzaad_LisrGs=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "7 ay önce",
+      "views": 68,
+      "length": "58:50",
+      "description": "Siber güvenliğin savunma tarafı olan Blue Team konusuna giriş yapıyoruz. Eğitmen: Batuhan Yeşil (PAUSEC) 24 Şubat ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/n_ESfNBU8-I/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgicqIjPBhjg6gQg4KgB&rs=AOn4CLCuOD8yZDOjxSgyyRC0Ek3GUjldDA",
+        "rich": "https://i.ytimg.com/an_webp/n_ESfNBU8-I/mqdefault_6s.webp?du=3000&sqp=CKSk9NgG&rs=AOn4CLBHlZvElLqmtn8YqjbhXRrlnLWXfw"
+      }
+    },
+    {
+      "position_on_page": 16,
+      "title": "Siber Güvenliğe Nereden Başlamalısın? (Yeni Başlayanlar İçin)",
+      "link": "https://www.youtube.com/watch?v=ajQVIk5JyTM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=ajQVIk5JyTM",
+      "video_id": "ajQVIk5JyTM",
+      "channel": {
+        "name": "Furares",
+        "channel_id": "UC3XuQ-pqj-l9aOlHHamz7IQ",
+        "link": "https://www.youtube.com/@furares",
+        "thumbnail": "https://yt3.ggpht.com/WDxX6K0V98lk0g21x-3UxA4he5_GOH2L9N1fwCECtLKiJtjs9zrBvf9Z-IaVtims34t43MiN=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "11 ay önce",
+      "views": 14813,
+      "length": "15:56",
+      "description": "Bu videoda siber güvenliğe nereden başlanır, siber güvenlik nasıl öğrenilir ve yeni başlayanlar için siber güvenlik konularını ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/ajQVIk5JyTM/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgivgrDKBhjg6gQg4KgB&rs=AOn4CLCuqTKu6eU1fy85iU40IxDn7Zr9eQ",
+        "rich": "https://i.ytimg.com/an_webp/ajQVIk5JyTM/mqdefault_6s.webp?du=3000&sqp=CNmq9NgG&rs=AOn4CLBnlvAy9Ch1dKOWOlSaHhoOiPTtXA"
+      },
+      "chapters": [
+        {
+          "title": "Giriş",
+          "thumbnail": "https://i.ytimg.com/vi/ajQVIk5JyTM/hqdefault.jpg",
+          "time_start": 0
+        },
+        {
+          "title": "Linux Ve Yazılım Dilleri",
+          "thumbnail": "https://i.ytimg.com/vi/ajQVIk5JyTM/hqdefault.jpg",
+          "time_start": 22
+        },
+        {
+          "title": "Ubuntu Server Kurulumu",
+          "thumbnail": "https://i.ytimg.com/vi/ajQVIk5JyTM/hqdefault.jpg",
+          "time_start": 153
+        },
+        {
+          "title": "Linux Dağıtımları",
+          "thumbnail": "https://i.ytimg.com/vi/ajQVIk5JyTM/hqdefault.jpg",
+          "time_start": 474
+        },
+        {
+          "title": "Programlama Dilleri",
+          "thumbnail": "https://i.ytimg.com/vi/ajQVIk5JyTM/hqdefault.jpg",
+          "time_start": 585
+        },
+        {
+          "title": "Kaynaklar",
+          "thumbnail": "https://i.ytimg.com/vi/ajQVIk5JyTM/hqdefault.jpg",
+          "time_start": 660
+        },
+        {
+          "title": "Network",
+          "thumbnail": "https://i.ytimg.com/vi/ajQVIk5JyTM/hqdefault.jpg",
+          "time_start": 750
+        },
+        {
+          "title": "Uygulamalı Siber Güvenlik",
+          "thumbnail": "https://i.ytimg.com/vi/ajQVIk5JyTM/hqdefault.jpg",
+          "time_start": 860
+        },
+        {
+          "title": "Kapanış",
+          "thumbnail": "https://i.ytimg.com/vi/ajQVIk5JyTM/hqdefault.jpg",
+          "time_start": 930
+        }
+      ]
+    },
+    {
+      "position_on_page": 19,
+      "title": "SİBER GÜVENLİK UZMANLIK EĞİTİMİ",
+      "link": "https://www.youtube.com/watch?v=r8PNk93rgRQ",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=r8PNk93rgRQ",
+      "video_id": "r8PNk93rgRQ",
+      "channel": {
+        "name": "Kariyer Evim",
+        "channel_id": "UC_lfy21nKjaQirIyIaMbIag",
+        "link": "https://www.youtube.com/@kariyerevim7514",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_myK3zfZW_rxShQdw7_90KHPRVISH_JpMPqZM7Kuu560g=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5 yıl önce",
+      "views": 67,
+      "length": "0:22",
+      "description": "Siber Güvenlik Uzmanlık Eğitimi Siber Güvenlik Uzmanlık Eğitimi, bilgi güvenliği, bilgisayar güvenliği, ağ güvenliğinden ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/r8PNk93rgRQ/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB1AaAAuADigIMCAAQARg5IFYocjAP&rs=AOn4CLDKEWidL8Y2lNCJ-y0REOuFEIkC4Q",
+        "rich": "https://i.ytimg.com/an_webp/r8PNk93rgRQ/mqdefault_6s.webp?du=3000&sqp=CPib9NgG&rs=AOn4CLDuaV3DFE5uk97FF14g1gCsab1q1Q"
+      }
+    },
+    {
+      "position_on_page": 20,
+      "title": "Siber Güvenlik: Temelden Kariyere Etkinliği",
+      "link": "https://www.youtube.com/watch?v=Xu3LlNsjbUM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=Xu3LlNsjbUM",
+      "video_id": "Xu3LlNsjbUM",
+      "channel": {
+        "name": "Kodluyoruz",
+        "channel_id": "UCSnIf-v95OSGIv9H7d2R2lw",
+        "link": "https://www.youtube.com/@Kodluyoruz",
+        "thumbnail": "https://yt3.ggpht.com/g32qqtWPZ6lfbIOj9fwtnQmOkUYWGrXqQNRwPNm4l7CVGy_fU0WE5wugQp98_qepkDBKMVw2=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 ay önce yayınlandı",
+      "views": 2082,
+      "length": "1:57:28",
+      "description": "Siber Güvenlik: Temelden Kariyere Dijital dünyada güvenlik neden her zamankinden daha önemli? Siber güvenlik alanında ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/Xu3LlNsjbUM/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiSr-fTBhjg6gQg4KgB&rs=AOn4CLD8kgNyaktoJro7VGKSIcu8yYAV1A",
+        "rich": "https://i.ytimg.com/an_webp/Xu3LlNsjbUM/mqdefault_6s.webp?du=3000&sqp=CLSj9NgG&rs=AOn4CLDWtzEZ9_WxCp7grMJb3aoJYUQ0Hw"
+      }
+    }
+  ],
+  "channel_results": [
+    {
+      "position_on_page": 22,
+      "title": "Ahmet GÜLER - Cyber Security",
+      "channel_id": "UCtA4xrnMX4tpRrcZqvxyy3w",
+      "link": "https://www.youtube.com/@ahmetgulercyber",
+      "handle": "@ahmetgulercyber",
+      "subscribers": 112,
+      "description": "Ahmet GÜLER | Hacking & Cyber Security Siber güvenliği karmaşıklaştırmadan, sade ve anlaşılır şekilde anlatıyorum. Siber ...",
+      "thumbnail": "https://yt3.ggpht.com/EIqn2o7gRZBZ6PsGmLWNsucR0inJjkUhmXKMbK9509XeFk6qi3fXPAM2coOBPv0nXUreN0v3Bw=s88-c-k-c0x00ffffff-no-rj-mo"
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=Siber+g%C3%BCvenlik+zafiyet+e%C4%9Fitimi&gl=tr&hl=tr",
+    "next": "https://www.youtube.com/results?gl=tr&hl=tr&search_query=Siber%20g%C3%BCvenlik%20zafiyet%20e%C4%9Fitimi&sp=SBSCASJQTDVlNmF0cFc3MGZkRWg3SGJJZXZuRUVCdllLNWxEdTlZggELcFhMV3lhQmRJQnOCAQtUdkp1Nk5rZkRMTYIBIlBMaUlpajBoaGFpSkVKaE5DS1MtN2JLTnVVV1MtUmxzMXeCAQtiaU9wR2tQR19Ib4IBC2lmNVVRMXBsaVp3ggELemxCWW9BNzRULTiCAQstOVZGM3VvdXdtVYIBC2NDcVpCQlpVa1lzggELeU5MdXRnaDEtdEGCAQtMRVhHMklHS1Vqd4IBC25fRVNmTkJVOC1JggEiUExfRGc0eVNqbkQ4T0xIdzJ2NDl3eUVrX0t0ckVsVlY5RoIBC2FqUVZJazVKeVRNggEiUExHV211cXJmSlpSdHNubGlrMTRPOUpzY1Q0Y3VES3dKeYIBIlBMR1dtdXFyZkpaUnRJTFNncUJhYTdVcjFJZWdvUUNyRFWCAQtyOFBOazkzcmdSUYIBC1h1M0xsTnNqYlVNggEiUExVUk9laXNBNUx2Q0xDNGpiejRhekkwdVRPLWl1SWlOQYIBGFVDdEE0eHJuTVg0dHBScmNacXZ4eXkzd7IBBgoECBcQAuoBBAgCEBk%253D",
+    "next_page_token": "SBSCASJQTDVlNmF0cFc3MGZkRWg3SGJJZXZuRUVCdllLNWxEdTlZggELcFhMV3lhQmRJQnOCAQtUdkp1Nk5rZkRMTYIBIlBMaUlpajBoaGFpSkVKaE5DS1MtN2JLTnVVV1MtUmxzMXeCAQtiaU9wR2tQR19Ib4IBC2lmNVVRMXBsaVp3ggELemxCWW9BNzRULTiCAQstOVZGM3VvdXdtVYIBC2NDcVpCQlpVa1lzggELeU5MdXRnaDEtdEGCAQtMRVhHMklHS1Vqd4IBC25fRVNmTkJVOC1JggEiUExfRGc0eVNqbkQ4T0xIdzJ2NDl3eUVrX0t0ckVsVlY5RoIBC2FqUVZJazVKeVRNggEiUExHV211cXJmSlpSdHNubGlrMTRPOUpzY1Q0Y3VES3dKeYIBIlBMR1dtdXFyZkpaUnRJTFNncUJhYTdVcjFJZWdvUUNyRFWCAQtyOFBOazkzcmdSUYIBC1h1M0xsTnNqYlVNggEiUExVUk9laXNBNUx2Q0xDNGpiejRhekkwdVRPLWl1SWlOQYIBGFVDdEE0eHJuTVg0dHBScmNacXZ4eXkzd7IBBgoECBcQAuoBBAgCEBk%3D"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=Siber+g%C3%BCvenlik+zafiyet+e%C4%9Fitimi",
+    "next": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=Siber+g%C3%BCvenlik+zafiyet+e%C4%9Fitimi&sp=SBSCASJQTDVlNmF0cFc3MGZkRWg3SGJJZXZuRUVCdllLNWxEdTlZggELcFhMV3lhQmRJQnOCAQtUdkp1Nk5rZkRMTYIBIlBMaUlpajBoaGFpSkVKaE5DS1MtN2JLTnVVV1MtUmxzMXeCAQtiaU9wR2tQR19Ib4IBC2lmNVVRMXBsaVp3ggELemxCWW9BNzRULTiCAQstOVZGM3VvdXdtVYIBC2NDcVpCQlpVa1lzggELeU5MdXRnaDEtdEGCAQtMRVhHMklHS1Vqd4IBC25fRVNmTkJVOC1JggEiUExfRGc0eVNqbkQ4T0xIdzJ2NDl3eUVrX0t0ckVsVlY5RoIBC2FqUVZJazVKeVRNggEiUExHV211cXJmSlpSdHNubGlrMTRPOUpzY1Q0Y3VES3dKeYIBIlBMR1dtdXFyZkpaUnRJTFNncUJhYTdVcjFJZWdvUUNyRFWCAQtyOFBOazkzcmdSUYIBC1h1M0xsTnNqYlVNggEiUExVUk9laXNBNUx2Q0xDNGpiejRhekkwdVRPLWl1SWlOQYIBGFVDdEE0eHJuTVg0dHBScmNacXZ4eXkzd7IBBgoECBcQAuoBBAgCEBk%253D",
+    "next_page_token": "SBSCASJQTDVlNmF0cFc3MGZkRWg3SGJJZXZuRUVCdllLNWxEdTlZggELcFhMV3lhQmRJQnOCAQtUdkp1Nk5rZkRMTYIBIlBMaUlpajBoaGFpSkVKaE5DS1MtN2JLTnVVV1MtUmxzMXeCAQtiaU9wR2tQR19Ib4IBC2lmNVVRMXBsaVp3ggELemxCWW9BNzRULTiCAQstOVZGM3VvdXdtVYIBC2NDcVpCQlpVa1lzggELeU5MdXRnaDEtdEGCAQtMRVhHMklHS1Vqd4IBC25fRVNmTkJVOC1JggEiUExfRGc0eVNqbkQ4T0xIdzJ2NDl3eUVrX0t0ckVsVlY5RoIBC2FqUVZJazVKeVRNggEiUExHV211cXJmSlpSdHNubGlrMTRPOUpzY1Q0Y3VES3dKeYIBIlBMR1dtdXFyZkpaUnRJTFNncUJhYTdVcjFJZWdvUUNyRFWCAQtyOFBOazkzcmdSUYIBC1h1M0xsTnNqYlVNggEiUExVUk9laXNBNUx2Q0xDNGpiejRhekkwdVRPLWl1SWlOQYIBGFVDdEE0eHJuTVg0dHBScmNacXZ4eXkzd7IBBgoECBcQAuoBBAgCEBk%3D"
+  }
+}

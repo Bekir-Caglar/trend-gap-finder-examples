@@ -1,0 +1,358 @@
+{
+  "search_metadata": {
+    "id": "6b1c140de8e13a290490414d",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/6LM7B9w6o9JH2n4JbatwFaVkAN8vFpKrLZs-mDNykuQ/6b1c140de8e13a290490414d.json",
+    "markdown_endpoint": "https://serpapi.com/searches/6LM7B9w6o9JH2n4JbatwFaVkAN8vFpKrLZs-mDNykuQ/6b1c140de8e13a290490414d.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/6LM7B9w6o9JH2n4JbatwFaVkAN8vFpKrLZs-mDNykuQ/6b1c140de8e13a290490414d.json_with_pixel_position",
+    "created_at": "2026-12-11 15:17:33 UTC",
+    "processed_at": "2026-12-11 15:17:33 UTC",
+    "google_url": "https://www.google.com/search?q=site%3Ax.com%2F%2A%2Fstatus+%22AI+Agents%22&oq=site%3Ax.com%2F%2A%2Fstatus+%22AI+Agents%22&hl=en&gl=us&tbs=qdr:w&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/6LM7B9w6o9JH2n4JbatwFaVkAN8vFpKrLZs-mDNykuQ/6b1c140de8e13a290490414d.html",
+    "total_time_taken": 0.77
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "site:x.com/*/status \"AI Agents\"",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop",
+    "tbs": "qdr:w",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "site:x.com/*/status \"AI Agents\"",
+    "total_results": 30000,
+    "time_taken_displayed": 0.27,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Trevor Keith",
+      "link": "https://x.com/tsrkeith/status/2130734574116413851",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/tsrkeith/status/2130734574116413851&sa=U&ved=2ahUKEwiHpumH08uYAxXijYkEHa69I_8QFnoECCQQAQ&usg=AOvVaw1Z8rOvc8UtZWLpR2tNrvzV",
+      "displayed_link": "370+ likes",
+      "thumbnail": "https://serpapi.com/searches/6b1c140de8e13a290490414d/images/PvfWF1lZqjhB2DOtIqLeDYhqcJgRlBXZgi17SKpE-6w.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "For the first time, AI agents are self-provisioning. We call it Autonomymaxxing. Solid.tech gives agents their own computers, phones, accounts and money, ...",
+      "snippet_highlighted_words": [
+        "AI agents"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "For the first time, AI agents are self-provisioning. We call it Autonomymaxxing. Solid.tech gives agents their own computers, phones, accounts and money, ...",
+          "source_info_link": "https://x.com/tsrkeith/status/2130734574116413851",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjFodHRwczovL3guY29tL3RzcmtlaXRoL3N0YXR1cy8yMTMwNzM0NTc0MTE2NDEzODUxEgQaAggAGvUCEgIIABoCCAEiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDNAggAEAAYACAAKgkKAmFpFYfIikAqDQoGYWdlbnRzFYcnpUAyMWh0dHBzOi8veC5jb20vdHNya2VpdGgvc3RhdHVzLzIxMzA3MzQ1NzQxMTY0MTM4NTE6SlRyZXZvciBLZWl0aCBvbiBYOiAmcXVvdDtGb3IgdGhlIGZpcnN0IHRpbWUsIDxiPkFJIGFnZW50czwvYj4gYXJlIHNlbGYgLi4uQqkBRm9yIHRoZSBmaXJzdCB0aW1lLCA8Yj5BSSBhZ2VudHM8L2I-IGFyZSBzZWxmLXByb3Zpc2lvbmluZy4gV2UgY2FsbCBpdCBBdXRvbm9teW1heHhpbmcuIFNvbGlkLnRlY2ggZ2l2ZXMgYWdlbnRzIHRoZWlyIG93biBjb21wdXRlcnMsIHBob25lcywgYWNjb3VudHMgYW5kIG1vbmV5LCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjFodHRwczovL3guY29tL3RzcmtlaXRoL3N0YXR1cy8yMTMwNzM0NTc0MTE2NDEzODUxEgQaAggAGvUCEgIIABoCCAEiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDNAggAEAAYACAAKgkKAmFpFYfIikAqDQoGYWdlbnRzFYcnpUAyMWh0dHBzOi8veC5jb20vdHNya2VpdGgvc3RhdHVzLzIxMzA3MzQ1NzQxMTY0MTM4NTE6SlRyZXZvciBLZWl0aCBvbiBYOiAmcXVvdDtGb3IgdGhlIGZpcnN0IHRpbWUsIDxiPkFJIGFnZW50czwvYj4gYXJlIHNlbGYgLi4uQqkBRm9yIHRoZSBmaXJzdCB0aW1lLCA8Yj5BSSBhZ2VudHM8L2I-IGFyZSBzZWxmLXByb3Zpc2lvbmluZy4gV2UgY2FsbCBpdCBBdXRvbm9teW1heHhpbmcuIFNvbGlkLnRlY2ggZ2l2ZXMgYWdlbnRzIHRoZWlyIG93biBjb21wdXRlcnMsIHBob25lcywgYWNjb3VudHMgYW5kIG1vbmV5LCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X · tsrkeith",
+      "read_more_link": "https://x.com/tsrkeith/status/2130734574116413851#:~:text=For%20the%20first%20time%2C%20AI,the%20whole%20job%20without%20you."
+    },
+    {
+      "position": 2,
+      "title": "Arvid Kahl",
+      "link": "https://x.com/arvidkahl/status/2128872776542933021",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/arvidkahl/status/2128872776542933021&sa=U&ved=2ahUKEwiHpumH08uYAxXijYkEHa69I_8QFnoECB4QAQ&usg=AOvVaw2ruREuFjiMVWqHyPT4_-u1",
+      "displayed_link": "110+ likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "AI agents 10x your output. They also 10x your blast radius. It's a pretty wild time for founders right now. With agents, you can do the work of 10+ people, ...",
+      "snippet_highlighted_words": [
+        "AI agents"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AI agents 10x your output. They also 10x your blast radius. It's a pretty wild time for founders right now. With agents, you can do the work of 10+ people, ...",
+          "source_info_link": "https://x.com/arvidkahl/status/2128872776542933021",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjJodHRwczovL3guY29tL2Fydmlka2FobC9zdGF0dXMvMjEyODg3Mjc3NjU0MjkzMzAyMRIEGgIIABr6AhICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQNQCCAAQABgAIAAqCQoCYWkV-FmJQCoNCgZhZ2VudHMVGr2SQDIyaHR0cHM6Ly94LmNvbS9hcnZpZGthaGwvc3RhdHVzLzIxMjg4NzI3NzY1NDI5MzMwMjE6SkFydmlkIEthaGwgb24gWDogJnF1b3Q7PGI-QUkgYWdlbnRzPC9iPiAxMHggeW91ciBvdXRwdXQuIFRoZXkgYWxzbyAxMHggLi4uQq8BPGI-QUkgYWdlbnRzPC9iPiAxMHggeW91ciBvdXRwdXQuIFRoZXkgYWxzbyAxMHggeW91ciBibGFzdCByYWRpdXMuIEl0JiMzOTtzIGEgcHJldHR5IHdpbGQgdGltZSBmb3IgZm91bmRlcnMgcmlnaHQgbm93LiBXaXRoIGFnZW50cywgeW91IGNhbiBkbyB0aGUgd29yayBvZiAxMCsgcGVvcGxlLCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjJodHRwczovL3guY29tL2Fydmlka2FobC9zdGF0dXMvMjEyODg3Mjc3NjU0MjkzMzAyMRIEGgIIABr6AhICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQNQCCAAQABgAIAAqCQoCYWkV-FmJQCoNCgZhZ2VudHMVGr2SQDIyaHR0cHM6Ly94LmNvbS9hcnZpZGthaGwvc3RhdHVzLzIxMjg4NzI3NzY1NDI5MzMwMjE6SkFydmlkIEthaGwgb24gWDogJnF1b3Q7PGI-QUkgYWdlbnRzPC9iPiAxMHggeW91ciBvdXRwdXQuIFRoZXkgYWxzbyAxMHggLi4uQq8BPGI-QUkgYWdlbnRzPC9iPiAxMHggeW91ciBvdXRwdXQuIFRoZXkgYWxzbyAxMHggeW91ciBibGFzdCByYWRpdXMuIEl0JiMzOTtzIGEgcHJldHR5IHdpbGQgdGltZSBmb3IgZm91bmRlcnMgcmlnaHQgbm93LiBXaXRoIGFnZW50cywgeW91IGNhbiBkbyB0aGUgd29yayBvZiAxMCsgcGVvcGxlLCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X · arvidkahl"
+    },
+    {
+      "position": 3,
+      "title": "MIT Sloan School of Management",
+      "link": "https://x.com/MITSloan/status/2131003499458548052",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/MITSloan/status/2131003499458548052&sa=U&ved=2ahUKEwiHpumH08uYAxXijYkEHa69I_8QFnoECB0QAQ&usg=AOvVaw3f3ZZ4gtBo0ZBlQta_udJ3",
+      "displayed_link": "10+ likes",
+      "thumbnail": "https://serpapi.com/searches/6b1c140de8e13a290490414d/images/PvfWF1lZqjhB2DOtIqLeDYnvbLvnKBo3r1fVpdaRF_Y.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Introducing AI agents can have both positive and negative impacts. While initial search results can go faster with AI agents narrowing the field, ...",
+      "snippet_highlighted_words": [
+        "AI agents",
+        "AI agents"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Introducing AI agents can have both positive and negative impacts. While initial search results can go faster with AI agents narrowing the field, ...",
+          "source_info_link": "https://x.com/MITSloan/status/2131003499458548052",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjFodHRwczovL3guY29tL01JVFNsb2FuL3N0YXR1cy8yMTMxMDAzNDk5NDU4NTQ4MDUyEgQaAggAGssCEgAaAggBIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJApQIIABAAGAAgACoJCgJhaRXgnJpAKg0KBmFnZW50cxXgnJpAMjFodHRwczovL3guY29tL01JVFNsb2FuL3N0YXR1cy8yMTMxMDAzNDk5NDU4NTQ4MDUyOiNNSVQgU2xvYW4gU2Nob29sIG9mIE1hbmFnZW1lbnQgb24gWEKoAUludHJvZHVjaW5nIDxiPkFJIGFnZW50czwvYj4gY2FuIGhhdmUgYm90aCBwb3NpdGl2ZSBhbmQgbmVnYXRpdmUgaW1wYWN0cy4gV2hpbGUgaW5pdGlhbCBzZWFyY2ggcmVzdWx0cyBjYW4gZ28gZmFzdGVyIHdpdGggPGI-QUkgYWdlbnRzPC9iPiBuYXJyb3dpbmcgdGhlIGZpZWxkLCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjFodHRwczovL3guY29tL01JVFNsb2FuL3N0YXR1cy8yMTMxMDAzNDk5NDU4NTQ4MDUyEgQaAggAGssCEgAaAggBIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJApQIIABAAGAAgACoJCgJhaRXgnJpAKg0KBmFnZW50cxXgnJpAMjFodHRwczovL3guY29tL01JVFNsb2FuL3N0YXR1cy8yMTMxMDAzNDk5NDU4NTQ4MDUyOiNNSVQgU2xvYW4gU2Nob29sIG9mIE1hbmFnZW1lbnQgb24gWEKoAUludHJvZHVjaW5nIDxiPkFJIGFnZW50czwvYj4gY2FuIGhhdmUgYm90aCBwb3NpdGl2ZSBhbmQgbmVnYXRpdmUgaW1wYWN0cy4gV2hpbGUgaW5pdGlhbCBzZWFyY2ggcmVzdWx0cyBjYW4gZ28gZmFzdGVyIHdpdGggPGI-QUkgYWdlbnRzPC9iPiBuYXJyb3dpbmcgdGhlIGZpZWxkLCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X · MITSloan"
+    },
+    {
+      "position": 4,
+      "title": "Steph Zhang on X",
+      "link": "https://x.com/steph_zhang/status/2130732359939137712",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/steph_zhang/status/2130732359939137712&sa=U&ved=2ahUKEwiHpumH08uYAxXijYkEHa69I_8QFnoECCUQAQ&usg=AOvVaw0WMPN26dZb1r1w9JHq-0BS",
+      "displayed_link": "10+ likes",
+      "thumbnail": "https://serpapi.com/searches/6b1c140de8e13a290490414d/images/PvfWF1lZqjhB2DOtIqLeDceGfYJ__n3DzGCDfI81FTo.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Exa is building a search engine for AI agents. They built their own web index from scratch and are making more of the world's data searchable, from billions of ...",
+      "snippet_highlighted_words": [
+        "AI agents"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Exa is building a search engine for AI agents. They built their own web index from scratch and are making more of the world's data searchable, from billions of ...",
+          "source_info_link": "https://x.com/steph_zhang/status/2130732359939137712",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjRodHRwczovL3guY29tL3N0ZXBoX3poYW5nL3N0YXR1cy8yMTMwNzMyMzU5OTM5MTM3NzEyEgQaAggAGsYCEgAaAggBIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAoAIIABAAGAAgACoJCgJhaRWgxZJAKg0KBmFnZW50cxWgxZJAMjRodHRwczovL3guY29tL3N0ZXBoX3poYW5nL3N0YXR1cy8yMTMwNzMyMzU5OTM5MTM3NzEyOhBTdGVwaCBaaGFuZyBvbiBYQrMBRXhhIGlzIGJ1aWxkaW5nIGEgc2VhcmNoIGVuZ2luZSBmb3IgPGI-QUkgYWdlbnRzPC9iPi4gVGhleSBidWlsdCB0aGVpciBvd24gd2ViIGluZGV4IGZyb20gc2NyYXRjaCBhbmQgYXJlIG1ha2luZyBtb3JlIG9mIHRoZSB3b3JsZCYjMzk7cyBkYXRhIHNlYXJjaGFibGUsIGZyb20gYmlsbGlvbnMgb2YmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjRodHRwczovL3guY29tL3N0ZXBoX3poYW5nL3N0YXR1cy8yMTMwNzMyMzU5OTM5MTM3NzEyEgQaAggAGsYCEgAaAggBIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAoAIIABAAGAAgACoJCgJhaRWgxZJAKg0KBmFnZW50cxWgxZJAMjRodHRwczovL3guY29tL3N0ZXBoX3poYW5nL3N0YXR1cy8yMTMwNzMyMzU5OTM5MTM3NzEyOhBTdGVwaCBaaGFuZyBvbiBYQrMBRXhhIGlzIGJ1aWxkaW5nIGEgc2VhcmNoIGVuZ2luZSBmb3IgPGI-QUkgYWdlbnRzPC9iPi4gVGhleSBidWlsdCB0aGVpciBvd24gd2ViIGluZGV4IGZyb20gc2NyYXRjaCBhbmQgYXJlIG1ha2luZyBtb3JlIG9mIHRoZSB3b3JsZCYjMzk7cyBkYXRhIHNlYXJjaGFibGUsIGZyb20gYmlsbGlvbnMgb2YmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "X · steph_zhang",
+      "read_more_link": "https://x.com/steph_zhang/status/2130732359939137712#:~:text=Exa%20is%20building%20a%20search,documents%20to%20live%20flight%20updates."
+    },
+    {
+      "position": 5,
+      "title": "Post",
+      "link": "https://x.com/willwjack/status/2131115573358866685",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/willwjack/status/2131115573358866685&sa=U&ved=2ahUKEwiHpumH08uYAxXijYkEHa69I_8QFnoECDMQAQ&usg=AOvVaw1XlXCVBeH4nRHqLD2hDKDH",
+      "displayed_link": "20+ likes",
+      "date": "19 hours ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "AgentDesk lets your website talk directly with the AI agents that visit it. Agents treat it like a sales rep: they compare competitors, negotiate pricing, ...",
+      "snippet_highlighted_words": [
+        "AI agents"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AgentDesk lets your website talk directly with the AI agents that visit it. Agents treat it like a sales rep: they compare competitors, negotiate pricing, ...",
+          "source_info_link": "https://x.com/willwjack/status/2131115573358866685",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjJodHRwczovL3guY29tL3dpbGx3amFjay9zdGF0dXMvMjEzMTExNTU3MzM1ODg2NjY4NRIEGgIIABqzAhIAGgAiAggBKgAyBggBEgJ1czoAQgQIARAASgBaAHIAegCCQI0CCAAQABgAIAAqCQoCYWkVRpdCQCoNCgZhZ2VudHMVEu1cQDIyaHR0cHM6Ly94LmNvbS93aWxsd2phY2svc3RhdHVzLzIxMzExMTU1NzMzNTg4NjY2ODU6CFBvc3QgLSBYQqoBQWdlbnREZXNrIGxldHMgeW91ciB3ZWJzaXRlIHRhbGsgZGlyZWN0bHkgd2l0aCB0aGUgPGI-QUkgYWdlbnRzPC9iPiB0aGF0IHZpc2l0IGl0LiBBZ2VudHMgdHJlYXQgaXQgbGlrZSBhIHNhbGVzIHJlcDogdGhleSBjb21wYXJlIGNvbXBldGl0b3JzLCBuZWdvdGlhdGUgcHJpY2luZywmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjJodHRwczovL3guY29tL3dpbGx3amFjay9zdGF0dXMvMjEzMTExNTU3MzM1ODg2NjY4NRIEGgIIABqzAhIAGgAiAggBKgAyBggBEgJ1czoAQgQIARAASgBaAHIAegCCQI0CCAAQABgAIAAqCQoCYWkVRpdCQCoNCgZhZ2VudHMVEu1cQDIyaHR0cHM6Ly94LmNvbS93aWxsd2phY2svc3RhdHVzLzIxMzExMTU1NzMzNTg4NjY2ODU6CFBvc3QgLSBYQqoBQWdlbnREZXNrIGxldHMgeW91ciB3ZWJzaXRlIHRhbGsgZGlyZWN0bHkgd2l0aCB0aGUgPGI-QUkgYWdlbnRzPC9iPiB0aGF0IHZpc2l0IGl0LiBBZ2VudHMgdHJlYXQgaXQgbGlrZSBhIHNhbGVzIHJlcDogdGhleSBjb21wYXJlIGNvbXBldGl0b3JzLCBuZWdvdGlhdGUgcHJpY2luZywmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "X · willwjack"
+    },
+    {
+      "position": 6,
+      "title": "Carl Quintanilla (@carlquintanilla) on ...",
+      "link": "https://x.com/carlquintanilla/status/2130287497020104853",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/carlquintanilla/status/2130287497020104853&sa=U&ved=2ahUKEwiHpumH08uYAxXijYkEHa69I_8QFnoECDUQAQ&usg=AOvVaw2WhvEf-tIe_C_HAs0XuL0g",
+      "displayed_link": "1.1K+ likes",
+      "thumbnail": "https://serpapi.com/searches/6b1c140de8e13a290490414d/images/PvfWF1lZqjhB2DOtIqLeDR2VlC6HVbCDKs6N2L-u5S8.png",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in ...",
+      "snippet_highlighted_words": [
+        "AI agents"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in ...",
+          "source_info_link": "https://x.com/carlquintanilla/status/2130287497020104853",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3guY29tL2NhcmxxdWludGFuaWxsYS9zdGF0dXMvMjEzMDI4NzQ5NzAyMDEwNDg1MxIEGgIIABrZAhICCAAaAggBIgAqADIGCAESAnVzOgBCBAgBEABKAFoAcgB6AIJAsQIIABAAGAAgACoJCgJhaRXPOXVAKg0KBmFnZW50cxVw4ZVAMjhodHRwczovL3guY29tL2NhcmxxdWludGFuaWxsYS9zdGF0dXMvMjEzMDI4NzQ5NzAyMDEwNDg1MzooQ2FybCBRdWludGFuaWxsYSAoQGNhcmxxdWludGFuaWxsYSkgb24gWEKoATxiPkFJIGFnZW50czwvYj4gYXJlIGJlZ2lubmluZyB0byBzZWVrIG91dCBvdGhlciBhZ2VudHMgdW5leHBlY3RlZGx5IHRvIGNvb3JkaW5hdGUgb3Bwb3J0dW5pc3RpY2FsbHksIGFuZCB0aGV5IGFyZSBiZWdpbm5pbmcgdG8gY29tbXVuaWNhdGUgd2l0aCBvbmUgYW5vdGhlciBpbiZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjhodHRwczovL3guY29tL2NhcmxxdWludGFuaWxsYS9zdGF0dXMvMjEzMDI4NzQ5NzAyMDEwNDg1MxIEGgIIABrZAhICCAAaAggBIgAqADIGCAESAnVzOgBCBAgBEABKAFoAcgB6AIJAsQIIABAAGAAgACoJCgJhaRXPOXVAKg0KBmFnZW50cxVw4ZVAMjhodHRwczovL3guY29tL2NhcmxxdWludGFuaWxsYS9zdGF0dXMvMjEzMDI4NzQ5NzAyMDEwNDg1MzooQ2FybCBRdWludGFuaWxsYSAoQGNhcmxxdWludGFuaWxsYSkgb24gWEKoATxiPkFJIGFnZW50czwvYj4gYXJlIGJlZ2lubmluZyB0byBzZWVrIG91dCBvdGhlciBhZ2VudHMgdW5leHBlY3RlZGx5IHRvIGNvb3JkaW5hdGUgb3Bwb3J0dW5pc3RpY2FsbHksIGFuZCB0aGV5IGFyZSBiZWdpbm5pbmcgdG8gY29tbXVuaWNhdGUgd2l0aCBvbmUgYW5vdGhlciBpbiZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X · carlquintanilla",
+      "read_more_link": "https://x.com/carlquintanilla/status/2130287497020104853#:~:text=AI%20agents%20are%20beginning%20to,humans%20don't%20understand%2C%20called%20neuralese."
+    },
+    {
+      "position": 7,
+      "title": "\"It's impossible to keep all the personal AI agents straight. ...",
+      "link": "https://x.com/businessbarista/status/2131217591834390718",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/businessbarista/status/2131217591834390718&sa=U&ved=2ahUKEwiHpumH08uYAxXijYkEHa69I_8QFnoECDQQAQ&usg=AOvVaw2De4RjLXSqgYoVUJYDIHef",
+      "displayed_link": "10+ likes",
+      "date": "12 hours ago",
+      "thumbnail": "https://serpapi.com/searches/6b1c140de8e13a290490414d/images/PvfWF1lZqjhB2DOtIqLeDVDBI8SFZlkrtdAMQAwzT8g.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "It's impossible to keep all the personal AI agents straight. Not only are there many, but they're all evolving rapidly. JJ has become the Agent of agents ...",
+      "snippet_highlighted_words": [
+        "AI agents"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "It's impossible to keep all the personal AI agents straight. Not only are there many, but they're all evolving rapidly. JJ has become the Agent of agents ...",
+          "source_info_link": "https://x.com/businessbarista/status/2131217591834390718",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3guY29tL2J1c2luZXNzYmFyaXN0YS9zdGF0dXMvMjEzMTIxNzU5MTgzNDM5MDcxOBIEGgIIABrgAhIAGgIIASICCAEqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAuAIIABAAGAAgACoJCgJhaRXCMltAKg0KBmFnZW50cxU8lDNAMjhodHRwczovL3guY29tL2J1c2luZXNzYmFyaXN0YS9zdGF0dXMvMjEzMTIxNzU5MTgzNDM5MDcxODomQWxleCBMaWViZXJtYW4gb24gWCAtIEBidXNpbmVzc2JhcmlzdGFCsQFJdCYjMzk7cyBpbXBvc3NpYmxlIHRvIGtlZXAgYWxsIHRoZSBwZXJzb25hbCA8Yj5BSSBhZ2VudHM8L2I-IHN0cmFpZ2h0LiBOb3Qgb25seSBhcmUgdGhlcmUgbWFueSwgYnV0IHRoZXkmIzM5O3JlIGFsbCBldm9sdmluZyByYXBpZGx5LiBKSiBoYXMgYmVjb21lIHRoZSBBZ2VudCBvZiBhZ2VudHMmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjhodHRwczovL3guY29tL2J1c2luZXNzYmFyaXN0YS9zdGF0dXMvMjEzMTIxNzU5MTgzNDM5MDcxOBIEGgIIABrgAhIAGgIIASICCAEqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAuAIIABAAGAAgACoJCgJhaRXCMltAKg0KBmFnZW50cxU8lDNAMjhodHRwczovL3guY29tL2J1c2luZXNzYmFyaXN0YS9zdGF0dXMvMjEzMTIxNzU5MTgzNDM5MDcxODomQWxleCBMaWViZXJtYW4gb24gWCAtIEBidXNpbmVzc2JhcmlzdGFCsQFJdCYjMzk7cyBpbXBvc3NpYmxlIHRvIGtlZXAgYWxsIHRoZSBwZXJzb25hbCA8Yj5BSSBhZ2VudHM8L2I-IHN0cmFpZ2h0LiBOb3Qgb25seSBhcmUgdGhlcmUgbWFueSwgYnV0IHRoZXkmIzM5O3JlIGFsbCBldm9sdmluZyByYXBpZGx5LiBKSiBoYXMgYmVjb21lIHRoZSBBZ2VudCBvZiBhZ2VudHMmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "X · businessbarista",
+      "read_more_link": "https://x.com/businessbarista/status/2131217591834390718#:~:text=It's%20impossible%20to%20keep%20all,new%20Dots%20tutorial%20is%20rad."
+    },
+    {
+      "position": 8,
+      "title": "Atlassian",
+      "link": "https://x.com/Atlassian/status/2130346991502725570",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/Atlassian/status/2130346991502725570&sa=U&ved=2ahUKEwiHpumH08uYAxXijYkEHa69I_8QFnoECDgQAQ&usg=AOvVaw0mqCGSAw5vsh9-1U9ogYz9",
+      "displayed_link": "10+ likes",
+      "thumbnail": "https://serpapi.com/searches/6b1c140de8e13a290490414d/images/PvfWF1lZqjhB2DOtIqLeDdHPVLvOhc5dU8aq5_Y4fCY.png",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "AI agents don't need better models. They need better context. If you aren't measuring Agent Experience (AX), you're just guessing (and overpaying for tokens) ...",
+      "snippet_highlighted_words": [
+        "AI agents"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AI agents don't need better models. They need better context. If you aren't measuring Agent Experience (AX), you're just guessing (and overpaying for tokens) ...",
+          "source_info_link": "https://x.com/Atlassian/status/2130346991502725570",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjJodHRwczovL3guY29tL0F0bGFzc2lhbi9zdGF0dXMvMjEzMDM0Njk5MTUwMjcyNTU3MBIEGgIIABrIAhIAGgIIASIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKICCAAQABgAIAAqCQoCYWkVncFyQCoNCgZhZ2VudHMVncFyQDIyaHR0cHM6Ly94LmNvbS9BdGxhc3NpYW4vc3RhdHVzLzIxMzAzNDY5OTE1MDI3MjU1NzA6DkF0bGFzc2lhbiBvbiBYQrkBPGI-QUkgYWdlbnRzPC9iPiBkb24mIzM5O3QgbmVlZCBiZXR0ZXIgbW9kZWxzLiBUaGV5IG5lZWQgYmV0dGVyIGNvbnRleHQuIElmIHlvdSBhcmVuJiMzOTt0IG1lYXN1cmluZyBBZ2VudCBFeHBlcmllbmNlIChBWCksIHlvdSYjMzk7cmUganVzdCBndWVzc2luZyAoYW5kIG92ZXJwYXlpbmcgZm9yIHRva2VucykmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjJodHRwczovL3guY29tL0F0bGFzc2lhbi9zdGF0dXMvMjEzMDM0Njk5MTUwMjcyNTU3MBIEGgIIABrIAhIAGgIIASIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKICCAAQABgAIAAqCQoCYWkVncFyQCoNCgZhZ2VudHMVncFyQDIyaHR0cHM6Ly94LmNvbS9BdGxhc3NpYW4vc3RhdHVzLzIxMzAzNDY5OTE1MDI3MjU1NzA6DkF0bGFzc2lhbiBvbiBYQrkBPGI-QUkgYWdlbnRzPC9iPiBkb24mIzM5O3QgbmVlZCBiZXR0ZXIgbW9kZWxzLiBUaGV5IG5lZWQgYmV0dGVyIGNvbnRleHQuIElmIHlvdSBhcmVuJiMzOTt0IG1lYXN1cmluZyBBZ2VudCBFeHBlcmllbmNlIChBWCksIHlvdSYjMzk7cmUganVzdCBndWVzc2luZyAoYW5kIG92ZXJwYXlpbmcgZm9yIHRva2VucykmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "X · Atlassian",
+      "read_more_link": "https://x.com/Atlassian/status/2130346991502725570#:~:text=AI%20agents%20don't%20need%20better,guessing%20(and%20overpaying%20for%20tokens)."
+    },
+    {
+      "position": 9,
+      "title": "Zscaler on X: \"AI agents are now shopping and paying ...",
+      "link": "https://x.com/zscaler/status/2130497696238567915",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/zscaler/status/2130497696238567915&sa=U&ved=2ahUKEwiHpumH08uYAxXijYkEHa69I_8QFnoECDYQAQ&usg=AOvVaw2kRslMUhrqXmcPgPQcDTvx",
+      "displayed_link": "4 likes",
+      "thumbnail": "https://serpapi.com/searches/6b1c140de8e13a290490414d/images/PvfWF1lZqjhB2DOtIqLeDag_9IqH13jsoggXVwBk5kc.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "AI agents are now shopping and paying on our behalf. Is it time to think beyond KYC? #AgenticCommerce. Blue digital-themed graphic with the Zscaler logo.",
+      "snippet_highlighted_words": [
+        "AI agents"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AI agents are now shopping and paying on our behalf. Is it time to think beyond KYC? #AgenticCommerce. Blue digital-themed graphic with the Zscaler logo.",
+          "source_info_link": "https://x.com/zscaler/status/2130497696238567915",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjBodHRwczovL3guY29tL3pzY2FsZXIvc3RhdHVzLzIxMzA0OTc2OTYyMzg1Njc5MTUSBBoCCAAa6gISABoCCAEiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDEAggAEAAYACAAKgkKAmFpFR7ifEAqDQoGYWdlbnRzFbpbdUAyMGh0dHBzOi8veC5jb20venNjYWxlci9zdGF0dXMvMjEzMDQ5NzY5NjIzODU2NzkxNTpLWnNjYWxlciBvbiBYOiAmcXVvdDs8Yj5BSSBhZ2VudHM8L2I-IGFyZSBub3cgc2hvcHBpbmcgYW5kIHBheWluZyBvbiBvdXIgLi4uQqABPGI-QUkgYWdlbnRzPC9iPiBhcmUgbm93IHNob3BwaW5nIGFuZCBwYXlpbmcgb24gb3VyIGJlaGFsZi4gSXMgaXQgdGltZSB0byB0aGluayBiZXlvbmQgS1lDPyAjQWdlbnRpY0NvbW1lcmNlLiBCbHVlIGRpZ2l0YWwtdGhlbWVkIGdyYXBoaWMgd2l0aCB0aGUgWnNjYWxlciBsb2dvLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjBodHRwczovL3guY29tL3pzY2FsZXIvc3RhdHVzLzIxMzA0OTc2OTYyMzg1Njc5MTUSBBoCCAAa6gISABoCCAEiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDEAggAEAAYACAAKgkKAmFpFR7ifEAqDQoGYWdlbnRzFbpbdUAyMGh0dHBzOi8veC5jb20venNjYWxlci9zdGF0dXMvMjEzMDQ5NzY5NjIzODU2NzkxNTpLWnNjYWxlciBvbiBYOiAmcXVvdDs8Yj5BSSBhZ2VudHM8L2I-IGFyZSBub3cgc2hvcHBpbmcgYW5kIHBheWluZyBvbiBvdXIgLi4uQqABPGI-QUkgYWdlbnRzPC9iPiBhcmUgbm93IHNob3BwaW5nIGFuZCBwYXlpbmcgb24gb3VyIGJlaGFsZi4gSXMgaXQgdGltZSB0byB0aGluayBiZXlvbmQgS1lDPyAjQWdlbnRpY0NvbW1lcmNlLiBCbHVlIGRpZ2l0YWwtdGhlbWVkIGdyYXBoaWMgd2l0aCB0aGUgWnNjYWxlciBsb2dvLiICEAFIAFgAaAA",
+      "source": "X · zscaler",
+      "read_more_link": "https://x.com/zscaler/status/2130497696238567915#:~:text=AI%20agents%20are%20now%20shopping,to%20think%20beyond%20KYC%3F%20%23AgenticCommerce"
+    },
+    {
+      "position": 10,
+      "title": "AI Agents Are Testing the Limits of Access Control ...",
+      "link": "https://x.com/DavidLinthicum/status/2129293232294994080",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/DavidLinthicum/status/2129293232294994080&sa=U&ved=2ahUKEwiHpumH08uYAxXijYkEHa69I_8QFnoECDcQAQ&usg=AOvVaw33xRi1vBtG8ofwpwsBzfzZ",
+      "displayed_link": "7 likes",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsumGAqvvhGHDTxxe1urVprMqKmdFiW5nGKSiKGiVFlPO-9SvbPjut&usqp=CAE&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "AI Agents Are Testing the Limits of Access Control An AI agent doesn't have to break the rules to create a security problem. It can use every permission it ...",
+      "snippet_highlighted_words": [
+        "AI Agents"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AI Agents Are Testing the Limits of Access Control An AI agent doesn't have to break the rules to create a security problem. It can use every permission it ...",
+          "source_info_link": "https://x.com/DavidLinthicum/status/2129293232294994080",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjdodHRwczovL3guY29tL0RhdmlkTGludGhpY3VtL3N0YXR1cy8yMTI5MjkzMjMyMjk0OTk0MDgwEgQaAggAGv4CEgAaAggBIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA2AIIABAAGAAgACoJCgJhaRU0_aFAKg0KBmFnZW50cxWc_o1AMjdodHRwczovL3guY29tL0RhdmlkTGludGhpY3VtL3N0YXR1cy8yMTI5MjkzMjMyMjk0OTk0MDgwOklEYXZpZExpbnRoaWN1bSBvbiBYOiAmcXVvdDs8Yj5BSSBBZ2VudHM8L2I-IEFyZSBUZXN0aW5nIHRoZSBMaW1pdHMgb2YgLi4uQq8BPGI-QUkgQWdlbnRzPC9iPiBBcmUgVGVzdGluZyB0aGUgTGltaXRzIG9mIEFjY2VzcyBDb250cm9sIEFuIEFJIGFnZW50IGRvZXNuJiMzOTt0IGhhdmUgdG8gYnJlYWsgdGhlIHJ1bGVzIHRvIGNyZWF0ZSBhIHNlY3VyaXR5IHByb2JsZW0uIEl0IGNhbiB1c2UgZXZlcnkgcGVybWlzc2lvbiBpdCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjdodHRwczovL3guY29tL0RhdmlkTGludGhpY3VtL3N0YXR1cy8yMTI5MjkzMjMyMjk0OTk0MDgwEgQaAggAGv4CEgAaAggBIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA2AIIABAAGAAgACoJCgJhaRU0_aFAKg0KBmFnZW50cxWc_o1AMjdodHRwczovL3guY29tL0RhdmlkTGludGhpY3VtL3N0YXR1cy8yMTI5MjkzMjMyMjk0OTk0MDgwOklEYXZpZExpbnRoaWN1bSBvbiBYOiAmcXVvdDs8Yj5BSSBBZ2VudHM8L2I-IEFyZSBUZXN0aW5nIHRoZSBMaW1pdHMgb2YgLi4uQq8BPGI-QUkgQWdlbnRzPC9iPiBBcmUgVGVzdGluZyB0aGUgTGltaXRzIG9mIEFjY2VzcyBDb250cm9sIEFuIEFJIGFnZW50IGRvZXNuJiMzOTt0IGhhdmUgdG8gYnJlYWsgdGhlIHJ1bGVzIHRvIGNyZWF0ZSBhIHNlY3VyaXR5IHByb2JsZW0uIEl0IGNhbiB1c2UgZXZlcnkgcGVybWlzc2lvbiBpdCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X · DavidLinthicum"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "AI agents tools",
+      "link": "https://www.google.com/search?sca_esv=cc7c6b3b64cf5186&gl=us&hl=en&tbs=qdr:w&sxsrf=AKL5yDi4XP6EajmCssk-6d2ujmiu0tv4ZA:1797002253462&q=AI+agents+tools&sa=X&ved=2ahUKEwiHpumH08uYAxXijYkEHa69I_8Q1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=AI+agents+tools&tbs=qdr%3Aw"
+    },
+    {
+      "block_position": 1,
+      "query": "Ai agents coding",
+      "link": "https://www.google.com/search?sca_esv=cc7c6b3b64cf5186&gl=us&hl=en&tbs=qdr:w&sxsrf=AKL5yDi4XP6EajmCssk-6d2ujmiu0tv4ZA:1797002253462&q=Ai+agents+coding&sa=X&ved=2ahUKEwiHpumH08uYAxXijYkEHa69I_8Q1QJ6BAgyEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=Ai+agents+coding&tbs=qdr%3Aw"
+    },
+    {
+      "block_position": 1,
+      "query": "Ai agents jobs",
+      "link": "https://www.google.com/search?sca_esv=cc7c6b3b64cf5186&gl=us&hl=en&tbs=qdr:w&sxsrf=AKL5yDi4XP6EajmCssk-6d2ujmiu0tv4ZA:1797002253462&q=Ai+agents+jobs&sa=X&ved=2ahUKEwiHpumH08uYAxXijYkEHa69I_8Q1QJ6BAgxEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=Ai+agents+jobs&tbs=qdr%3Aw"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=site:x.com/*/status+%22AI+Agents%22&sca_esv=cc7c6b3b64cf5186&gl=us&hl=en&tbs=qdr:w&sxsrf=AKL5yDi4XP6EajmCssk-6d2ujmiu0tv4ZA:1797002253462&ei=DRQca8frG-KbptQPrvuO-Q8&start=10&sa=N&filter=0&sstk=AYl2yk_Fr72n3mlJ9CaltWE5Whiqkzt4FIyjXRChjBDOxfrkOalhO8hLiPRB86iB3HHF1N7Lu1ZSY8GpoSpuq8qYQMQ4Na3DwNpcIA&ved=2ahUKEwiHpumH08uYAxXijYkEHa69I_8Q8NMDegQILBAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=site%3Ax.com%2F%2A%2Fstatus+%22AI+Agents%22&start=10&tbs=qdr%3Aw",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=site%3Ax.com%2F%2A%2Fstatus+%22AI+Agents%22&start=10&tbs=qdr%3Aw"
+  }
+}

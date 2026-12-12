@@ -1,0 +1,97 @@
+{
+  "search_metadata": {
+    "id": "6b1c140eee3fba1677bd5902",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/X6bbxPn6KVdpOuwrxikNLZzp2GwfaoG0s7zAHEQ6P_w/6b1c140eee3fba1677bd5902.json",
+    "markdown_endpoint": "https://serpapi.com/searches/X6bbxPn6KVdpOuwrxikNLZzp2GwfaoG0s7zAHEQ6P_w/6b1c140eee3fba1677bd5902.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/X6bbxPn6KVdpOuwrxikNLZzp2GwfaoG0s7zAHEQ6P_w/6b1c140eee3fba1677bd5902.json_with_pixel_position",
+    "created_at": "2026-12-11 15:17:34 UTC",
+    "processed_at": "2026-12-11 15:17:34 UTC",
+    "google_url": "https://www.google.com/search?q=site%3Ax.com%2F%2A%2Fstatus+%22AI+Agents%22&oq=site%3Ax.com%2F%2A%2Fstatus+%22AI+Agents%22&hl=en&gl=us&tbs=qdr:w&start=10&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/X6bbxPn6KVdpOuwrxikNLZzp2GwfaoG0s7zAHEQ6P_w/6b1c140eee3fba1677bd5902.html",
+    "total_time_taken": 15.96
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "site:x.com/*/status \"AI Agents\"",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 10,
+    "device": "desktop",
+    "tbs": "qdr:w",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "site:x.com/*/status \"AI Agents\"",
+    "total_results": 2,
+    "page_number": 1,
+    "time_taken_displayed": 0.23,
+    "organic_results_state": "Fully empty"
+  },
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "AI agents tools",
+      "link": "https://www.google.com/search?sca_esv=cc7c6b3b64cf5186&gl=us&hl=en&tbs=qdr:w&sxsrf=AKL5yDhncGUePKMgs30Tru_j-XVSI9WUUQ:1797002269126&q=AI+agents+tools&sa=X&ved=2ahUKEwinqqWP08uYAxU21fACHa2bAwo4ChDVAnoECB8QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=AI+agents+tools&start=10&tbs=qdr%3Aw"
+    },
+    {
+      "block_position": 1,
+      "query": "Best AI agents",
+      "link": "https://www.google.com/search?sca_esv=cc7c6b3b64cf5186&gl=us&hl=en&tbs=qdr:w&sxsrf=AKL5yDhncGUePKMgs30Tru_j-XVSI9WUUQ:1797002269126&q=Best+AI+agents&sa=X&ved=2ahUKEwinqqWP08uYAxU21fACHa2bAwo4ChDVAnoECB4QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=Best+AI+agents&start=10&tbs=qdr%3Aw"
+    },
+    {
+      "block_position": 1,
+      "query": "Top AI agents",
+      "link": "https://www.google.com/search?sca_esv=cc7c6b3b64cf5186&gl=us&hl=en&tbs=qdr:w&sxsrf=AKL5yDhncGUePKMgs30Tru_j-XVSI9WUUQ:1797002269126&q=Top+AI+agents&sa=X&ved=2ahUKEwinqqWP08uYAxU21fACHa2bAwo4ChDVAnoECBwQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=Top+AI+agents&start=10&tbs=qdr%3Aw"
+    },
+    {
+      "block_position": 1,
+      "query": "AI agents for business",
+      "link": "https://www.google.com/search?sca_esv=cc7c6b3b64cf5186&gl=us&hl=en&tbs=qdr:w&sxsrf=AKL5yDhncGUePKMgs30Tru_j-XVSI9WUUQ:1797002269126&q=AI+agents+for+business&sa=X&ved=2ahUKEwinqqWP08uYAxU21fACHa2bAwo4ChDVAnoECB0QAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=AI+agents+for+business&start=10&tbs=qdr%3Aw"
+    },
+    {
+      "block_position": 1,
+      "query": "AI agents platform",
+      "link": "https://www.google.com/search?sca_esv=cc7c6b3b64cf5186&gl=us&hl=en&tbs=qdr:w&sxsrf=AKL5yDhncGUePKMgs30Tru_j-XVSI9WUUQ:1797002269126&q=AI+agents+platform&sa=X&ved=2ahUKEwinqqWP08uYAxU21fACHa2bAwo4ChDVAnoECBsQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=AI+agents+platform&start=10&tbs=qdr%3Aw"
+    },
+    {
+      "block_position": 1,
+      "query": "Popular AI agents",
+      "link": "https://www.google.com/search?sca_esv=cc7c6b3b64cf5186&gl=us&hl=en&tbs=qdr:w&sxsrf=AKL5yDhncGUePKMgs30Tru_j-XVSI9WUUQ:1797002269126&q=Popular+AI+agents&sa=X&ved=2ahUKEwinqqWP08uYAxU21fACHa2bAwo4ChDVAnoECBoQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=Popular+AI+agents&start=10&tbs=qdr%3Aw"
+    },
+    {
+      "block_position": 1,
+      "query": "AI agents book",
+      "link": "https://www.google.com/search?sca_esv=cc7c6b3b64cf5186&gl=us&hl=en&tbs=qdr:w&sxsrf=AKL5yDhncGUePKMgs30Tru_j-XVSI9WUUQ:1797002269126&q=AI+agents+book&sa=X&ved=2ahUKEwinqqWP08uYAxU21fACHa2bAwo4ChDVAnoECBkQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=AI+agents+book&start=10&tbs=qdr%3Aw"
+    },
+    {
+      "block_position": 1,
+      "query": "Best AI agents for personal use",
+      "link": "https://www.google.com/search?sca_esv=cc7c6b3b64cf5186&gl=us&hl=en&tbs=qdr:w&sxsrf=AKL5yDhncGUePKMgs30Tru_j-XVSI9WUUQ:1797002269126&q=Best+AI+agents+for+personal+use&sa=X&ved=2ahUKEwinqqWP08uYAxU21fACHa2bAwo4ChDVAnoECCAQAQ",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=Best+AI+agents+for+personal+use&start=10&tbs=qdr%3Aw"
+    }
+  ],
+  "pagination": {
+    "current": 2,
+    "previous": "https://www.google.com/search?q=site:x.com/*/status+%22AI+Agents%22&sca_esv=cc7c6b3b64cf5186&gl=us&hl=en&tbs=qdr:w&sxsrf=AKL5yDhncGUePKMgs30Tru_j-XVSI9WUUQ:1797002269126&ei=HRQca-enB7aqw8cPrbeOUA&start=0&sa=N&filter=0&ved=2ahUKEwinqqWP08uYAxU21fACHa2bAwo4ChDx0wN6BAghEAI",
+    "other_pages": {
+      "1": "https://www.google.com/search?q=site:x.com/*/status+%22AI+Agents%22&sca_esv=cc7c6b3b64cf5186&gl=us&hl=en&tbs=qdr:w&sxsrf=AKL5yDhncGUePKMgs30Tru_j-XVSI9WUUQ:1797002269126&ei=HRQca-enB7aqw8cPrbeOUA&start=0&sa=N&filter=0&ved=2ahUKEwinqqWP08uYAxU21fACHa2bAwo4ChDy0wN6BAghEAQ"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 2,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=site%3Ax.com%2F%2A%2Fstatus+%22AI+Agents%22&start=0&tbs=qdr%3Aw",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=site%3Ax.com%2F%2A%2Fstatus+%22AI+Agents%22&start=0&tbs=qdr%3Aw",
+    "other_pages": {
+      "1": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=site%3Ax.com%2F%2A%2Fstatus+%22AI+Agents%22&start=0&tbs=qdr%3Aw"
+    }
+  }
+}

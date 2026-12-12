@@ -1,0 +1,74 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 2221,
+  "articles": [
+    {
+      "id": "6e9b02467694dfae42956a7d9c9c9c13",
+      "title": "powered office solutions at GITEX GLOBAL 2026",
+      "description": "iFLYTEK, a global AI company specializing in intelligent speech and large language models, will showcase its AI-powered office solutions at GITEX GLOBAL 2026, highlighting advances in everyday productivity, multilingual communication and AI-powered workflows. The showcase will feature iFLYTEK AINOTE 2, a Guinness World Records-recognized E Ink tablet measuring just 4.2 mm thick.",
+      "content": "Dubai [UAE], December 9 (ANI): iFLYTEK, a global AI company specializing in intelligent speech and large language models, will showcase its AI-powered office solutions at GITEX GLOBAL 2026, highlighting advances in everyday productivity, multilingual... [4416 chars]",
+      "url": "https://www.tribuneindia.com/news/business/iflytek-to-showcase-ainote-2-and-ai-powered-office-solutions-at-gitex-global-2026/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWJiMDQ5YmEwLWYzYTktMTFmMS04MGQ5LWYxMjM0ZDkwYTIyNS5qcGc=",
+      "publishedAt": "2026-12-09T08:22:46Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "e2cda77a4c518562a6d89914cbebddad",
+      "title": "iFLYTEK showcases AI applications for Real",
+      "description": "iFLYTEK, a global AI company specializing in intelligent speech and large language models, is showcasing its latest AI products and solutions at GITEX GLOBAL 2026 (S3-C20) under the theme “AI for Use, AI for Trust.” Spanning public services, smart living and the workplace, the company is demonstrating how multilingual AI, intelligent agents and smart space solutions are being applied to everyday tasks, service delivery and business operations across the Middle East.",
+      "content": "Dubai [UAE], December 9 (ANI): iFLYTEK, a global AI company specializing in intelligent speech and large language models, is showcasing its latest AI products and solutions at GITEX GLOBAL 2026 (S3-C20) under the theme “AI for Use, AI for Trust.” Spa... [4354 chars]",
+      "url": "https://www.tribuneindia.com/news/business/iflytek-showcases-ai-applications-for-real-world-impact-at-gitex-global-2026/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTFkZmExNWYwLWYzNzgtMTFmMS04MGQ5LWYxMjM0ZDkwYTIyNS5qcGc=",
+      "publishedAt": "2026-12-09T02:27:38Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "34f474158b4015a250c1ef66df02737f",
+      "title": "TN mulls expanding AI computing access beyond Chennai",
+      "description": "The state is developing Tamil large language models and expanding digital learning through the Tamil Virtual Academy. It also plans to leverage the centre’s `10",
+      "content": "CHENNAI: Tamil Nadu plans to expand access to artificial intelligence (AI) computing resources for start-ups and researchers beyond Chennai, with a focus on developing regional-language AI models and strengthening local computing capacity to support ... [1191 chars]",
+      "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/08/tn-mulls-expanding-ai-computing-access-beyond-chennai",
+      "image": "https://cf-images.assettype.com/newindianexpress%2F2026-12-07%2Fgi3n0b4n%2Fmulls-expanding.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "publishedAt": "2026-12-08T01:38:13Z",
+      "lang": "en",
+      "source": {
+        "id": "448094ed3f9461bb87a99a218cdaecfe",
+        "name": "The New Indian Express",
+        "url": "https://www.newindianexpress.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "7884c14de6343c7594dfa83fec8235b9",
+      "title": "'A railroad to nowhere': Satya Nadella on race to build intelligent models",
+      "description": "In one of his sharpest criticisms of the mad race to build ever powerful large language models (LLM), Nadella cautioned that intelligence is an input to economic growth and not a measure of it",
+      "content": "In one of his sharpest criticisms of the mad race to build ever powerful large language models (LLM), Nadella cautioned that intelligence is an input to economic growth and not a measure of it\nSatya Nadella, chief executive officer of Microsoft Corp ... [2677 chars]",
+      "url": "https://www.business-standard.com/technology/tech-news/a-railroad-to-nowhere-satya-nadella-on-race-to-build-intelligent-models-126120701278_1.html",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-10/11/thumb/fitandfill/1200X628/1791687975-226.jpg",
+      "publishedAt": "2026-12-07T14:43:36Z",
+      "lang": "en",
+      "source": {
+        "id": "44d394a4e765f82b49b452e4302a72b0",
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com",
+        "country": "in"
+      }
+    }
+  ]
+}

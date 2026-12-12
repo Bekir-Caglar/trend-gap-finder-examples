@@ -1,0 +1,1217 @@
+{
+  "search_metadata": {
+    "id": "6b1b17741736b756a295edff",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/CdWTj0PA6gWi7o3qBB2MmD4Zrcn-SpJESn8WqqQWlvQ/6b1b17741736b756a295edff.json",
+    "markdown_endpoint": "https://serpapi.com/searches/CdWTj0PA6gWi7o3qBB2MmD4Zrcn-SpJESn8WqqQWlvQ/6b1b17741736b756a295edff.md",
+    "created_at": "2026-12-10 21:19:48 UTC",
+    "processed_at": "2026-12-10 21:19:48 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=Large+Language+Models+tutorial&gl=us&hl=en",
+    "raw_html_file": "https://serpapi.com/searches/CdWTj0PA6gWi7o3qBB2MmD4Zrcn-SpJESn8WqqQWlvQ/6b1b17741736b756a295edff.html",
+    "total_time_taken": 2.23
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Large Language Models tutorial",
+    "gl": "us",
+    "hl": "en"
+  },
+  "search_information": {
+    "total_results": 8011536,
+    "video_results_state": "Results for exact spelling"
+  },
+  "ads_results": [
+    {
+      "position_on_page": 1,
+      "title": "Airo builds your site with one AI conversation. No tech skills required.",
+      "link": "https://www.youtube.com/watch?v=vgU5sAvK-rw",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=vgU5sAvK-rw",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CtDrxdBcba8irM-ih2OMPxsnAgQPrnuexiwGKp97euRawkB8QASAAYMne6IbIo5AZggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAdyzgP4DqAMEyAMKqgSvAk_QP3RtSQ7gG5GJWllEZ6XrZtYSJRGAeFdsGzTWQVVN2z5s9z1dcUrx5t1n7lobpst1VvRZeeCbNFSqN7rgUyixkyW_DJS1k9W91QTW3_AtlsOt5g_tvaxxMAPz-y8kQM03Gbxun0EbSCz15Ztq7Y6ancsKCxgSj_wKL3mKY0m5J3JDhlZWmRxWFmMf35LEjAU3rv4xs0ZIDCm1uevBS5ER1HJiSqEeoPXjQWiPXAR_XXbBbgG7X_92fTeCn0We2kMHmz2I34lWQvWZA3We07YYWHLz3Q0M7lxo32cS-s6Bf1J8opwFw9TXHr4-4mYMUGfC9GJXt0T9O4FKKHS4grzrkiIzOx_Yro50dkmyMh0MEBL3YGlO98Mdo7ExfFytXgz9GL_2bM1-oDSRcLiF-ogFlMr1l1iSBQcIE3jPzcMqoAahAYAHt6ncK5AHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgH-dOxAqgHydqxAqgHqeCxAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECkggLdmdVNXNBdkstcneoCAHSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRY2KSqleLJmANgAZoJJ2h0dHBzOi8vd3d3LmdvZGFkZHkuY29tL2Fpcm8vYWktYnVpbGRlcrEJ3ooenND_0yTICRfICY8ByAnCAZgLAboLOggDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIFugMFdmlkbHPQCxKiDC5iFAoSY29tLmdvcG90bHVjay5vdmVyahEKD2FwcC5vdmVyLmVkaXRvcngAiAEA0gwCEAHaDCUKChDw6PPfwODFwF8SAgEDGg0YlMr1l1ggqIrll9YFQAFKAhAfmg0BEqoNAlVTyA0B0g2RAWh0dHBzOi8vd3d3LmdvZGFkZHkuY29tL2Fpcm8vYWktYnVpbGRlcj9jZHRsPWN0dl95dHYmY2R0bD1jXzIzNjcyNDgxMDQ0LmdfMTk0OTM0MDMxNjU2LmFfODIyODY1NDgyNzE3LmRfYyZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM2NzI0ODEwNDS4E____________wGwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXIhiOkEu8-zK6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIyLWqleLJmAMV6BB2Bh3GJDAwEAEYASAAEgIyE_D_BwE&num=1&cid=CAASwgHkaB-0liwMhLZAwt1VkvmL5bX9NUJDL8UzDJ_8aOouxEjLkxGYetd7h5olPsNdu9LnCsze7SGQ6Ni_oc_x8edUXF7Qco9_LbAQEtMr30_mnckFcY7HbqxhiKT5jrYIsUbFoUxm4VfahU1ewqw3X8WImhUakX7wses4UOY-4seu-ICxI5gH7NQTi9pyTL1Z4IRNRIRFh4fUKFceG40qUD6GYn9kxZ0XQ4sStMf4av0CuKSpOXKl-1AqCiLRT4afI_Gayw&ad_cpn=%5BCPN%5D&sig=AOD64_3zHnrtGlGXpe8PhtIRklwpETEmOw&ctype=110&video_id=vgU5sAvK-rw&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "GoDaddy",
+        "thumbnail": "https://yt3.ggpht.com/proxy/ju1dWAzLvNOpU4KiZVwOSN53Ob0O_SyhV20o5EOzbwOOJ7xkSN9AABQKJ-2Tzd-vUrX7pxt_hMr0ZmpdN-J9tMV-0qc_a7L37GyiYTym3_fe_UwUMLD7bhWO91Swf6yzXV1ocUbu7ZQEiXklKzLi6QhJgG-hGQli3FeUpuLM-etSo3uW1fs3_jyhcmFVJdiX4i1kJWMVDhSYbaF5AumaRexqqnwWb_roCFXB5O-QLdkcjiZWk1FKuoPJJvriAjvzudfl=w68-h68-nd"
+      },
+      "description": "No experience needed. No coding skills or templates required. It's cake.",
+      "thumbnail": {
+        "static": "https://tpc.googlesyndication.com/simgad/17512346246839099947"
+      }
+    },
+    {
+      "position_on_page": 4,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CCv_MdBcba8irM-ih2OMPxsnAgQPQyae6iwGQmufQ2xawkB8QAiAAYMne6IbIo5AZggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYKFjtYDqAMEyAMKqgSqAk_QP3RtSQ7gG5GJWllEZ6XrZtYSJRGAeFdsGzTWQVVN2z5s9z1dcUrx5t1n7lobpst1VvRZeeCbNFSqN7rgUyixkyW_DJS1k9W91QTW3_AtlsOt5g_tvaxxMAPz-y8kQM03Gbxun0EbSCz15Ztq7Y6ancsKCxgSj_wKL3mKY0m5J3JDhlZWmRxWFmMf35LEjAU3rv4xs0ZIDCm1uevBS5ER1HJiSqEeoPXjQWiPXAR_XXbBbgG7X_92fTeCn0We2kMHmz2I34lWQvWZA3We07YYWHLz3Q0M7lxo32cS-s6Bf1J8opwFw9TXHsoS4mYMUGeZ3Bs9t0T9YsNiK3S4fvUFkSIzOwXbAW2XJrYMKLQgOFp1VM3-dEcph_Tuxqc5cqJEuTXapA-DOjaIBajs_7RbkgUHCBN4lo_rKaAGboAH5vrxKZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgH-dOxAqgHydqxAqgHqeCxAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB77ZsQKoB7_ZsQKoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQLSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRY2KSqleLJmANgAZoJYGh0dHBzOi8vd3d3LmVsYXN0aWMuY28vcmVzb3VyY2VzL3NlYXJjaC9lYm9vay9haS13b3JrZmxvd3MtYWktYWdlbnRzLWZyb20tYXV0b21hdGlvbi10by1hdXRvbm9tebEJzmXpcLYBvUvICQDICYoCmAsBugs6CAMQBRgEIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6AwV2aWRsc9ALEtIMAhAB2gwlCgoQ0O3PntX14v56EgIBAxoNGKjs_7RbIIXRzKfxBUABSgIQH5oNARKqDQJVU8gNAdINuwJodHRwczovL3d3dy5lbGFzdGljLmNvL3Jlc291cmNlcy9zZWFyY2gvZWJvb2svYWktd29ya2Zsb3dzLWFpLWFnZW50cy1mcm9tLWF1dG9tYXRpb24tdG8tYXV0b25vbXk_dXRtX2NhbXBhaWduPUctRGVtYW5kX0dlbi1BTUVSLU5BLVNlYXJjaC1FTi1SZXRhcmdldGluZy1TTEdfTVFMLVgmdXRtX2NvbnRlbnQ9UXVpY2stUXVlc3Rpb24tVmlld2VycyZ1dG1fc291cmNlPWdvb2dsZSZ1dG1fbWVkaXVtPWNwYyZkZXZpY2U9YyZ1dG1fdGVybT0mdXRtX2lkPTcwMVZ2MDAwMDBoOVpZc0lBTSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjQ1Mzg3NzMwMzK4E____________wGIFAKwFAPAFYGAgEDQFQHYFQHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakX25SZ5QXA-Qy6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIyLWqleLJmAMV6BB2Bh3GJDAwEAEYAiAAEgKP0_D_BwE&num=2&cid=CAASwgHkaB-0liwMhLZAwt1VkvmL5bX9NUJDL8UzDJ_8aOouxEjLkxGYetd7h5olPsNdu9LnCsze7SGQ6Ni_oc_x8edUXF7Qco9_LbAQEtMr30_mnckFcY7HbqxhiKT5jrYIsUbFoUxm4VfahU1ewqw3X8WImhUakX7wses4UOY-4seu-ICxI5gH7NQTi9pyTL1Z4IRNRIRFh4fUKFceG40qUD6GYn9kxZ0XQ4sStMf4av0CuKSpOXKl-1AqCiLRT4afI_Gayw&sig=AOD64_1eaT0p2G2u0C7oqfwFk_fFq6OWYA&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "#1 Cost-Effective ERP",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CXcB1dBcba8irM-ih2OMPxsnAgQPvkq69iwHb2N7zsxawkB8QAyAAYMne6IbIo5AZggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAbDz1O4DqAMEyAMKqgStAk_QvIbvchdLIhIiC6IzZLn8R9AbFhSLekFicxTCHFZRzB9q_g5YekXy8sdn9H4Sqs98HNBFJOOHI3WsPovRfUCzrHi4FJaBmu-x_C7htecQz8at5ib6qoJ2MAHytSUkNNosGbNx61kfBzD36J1529zUu45FFxofie8VKW6jNBXUJW5Hh1ZQkABXH2Me3g71s8BB1qc_qx1FFj6k4urLCCh_-t8UfvgQuK7uW3-eBwV1HjrcZl28VvhwLjCUwUSY024VhgeL09FoWrqyByy11_MzTH3zzUcm5BNA3HBc4sjeZFVhrILsoLnPHhG1IGjJmm2OKyouJGL5FEozkxigZUo4VmR74ZfTuW9W5LwbzxnCgkorqX7DfsMgqewTcERKgEnfjRnCTsNmWa_FDDWIBbrJss5bkgUHCBN4upGhEKAGpAGAB7iMqxGQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB_nTsQKoB8nasQKoB6ngsQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAe-2bECqAe_2bECqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWNikqpXiyZgDYAGaCS9odHRwczovL3d3dy5hY3VtYXRpY2EuY29tL2Nsb3VkLWVycC1kZW1vLXZpZGVvL7EJxPfvRC_1kgTICQCYCwG6CzoIAxAFGBYgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBroDBXZpZGxz0AsSogw9YhoKGGNvbS5hY3VtYXRpY2EuaW9zLmNsaWVudGoaChhjb20uYWN1bWF0aWNhLmFuZHJvaWRhcHB4AIgBANIMAhAB2gwmCgsQ0Kq3lomB7rn7ARICAQMaDRi6ybLOWyDMgP7_-AVAAUoCEB-aDQESqg0CVVPIDQHSDacDaHR0cHM6Ly93d3cuYWN1bWF0aWNhLmNvbS9jbG91ZC1lcnAtZGVtby12aWRlby8_Y2FtcGFpZ25pZD0yNDYwMzEwNzc1NSZhZGdyb3VwaWQ9JmFkaWQ9JnV0bV9kZXZpY2U9YyZ1dG1fdGVybT0mdXRtX3NvdXJjZT1nb29nbGUmdXRtX21lZGl1bT1jcGMmdXRtX2NhbXBhaWduPWdvb2dsZS11cy1wbWF4LXVzX3NnX2Jkcm9wZW5fcG1heF9maW5hbmNlX3BlcnNvbmFfc2lnbmFsX3NlYXJjaF90aGVtZXNfMTIwMzI2JnV0bV9jb250ZW50PSZ1dG1faWQ9MjQ2MDMxMDc3NTUmaHNhX2FjYz03MzgxMzM2MjI1JmhzYV9jYW09MjQ2MDMxMDc3NTUmaHNhX2dycD0maHNhX2FkPSZoc2Ffc3JjPXgmaHNhX3RndD0maHNhX2t3PSZoc2FfbXQ9JmhzYV9uZXQ9YWR3b3JkcyZoc2FfdmVyPTMmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0NTkyMDMyOTU0sA7-5NShGbgT____________AbAUA8AVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRc6tcn-sK97UroXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIyLWqleLJmAMV6BB2Bh3GJDAwEAEYAyAAEgIPkvD_BwE&num=3&cid=CAASwgHkaB-0liwMhLZAwt1VkvmL5bX9NUJDL8UzDJ_8aOouxEjLkxGYetd7h5olPsNdu9LnCsze7SGQ6Ni_oc_x8edUXF7Qco9_LbAQEtMr30_mnckFcY7HbqxhiKT5jrYIsUbFoUxm4VfahU1ewqw3X8WImhUakX7wses4UOY-4seu-ICxI5gH7NQTi9pyTL1Z4IRNRIRFh4fUKFceG40qUD6GYn9kxZ0XQ4sStMf4av0CuKSpOXKl-1AqCiLRT4afI_Gayw&sig=AOD64_0T33yXB1LEVzS3sRG1RWPeyeC6Hg&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Acumatica",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/rWPFILYlukwnE5kwPRz26oz_blSn7PZ38qZ632HEwWvEYp_KWe0trbR0o8T-2zDq2RNrdjzI8DGvvVvrj44uRHcKFVWAxruvWElgJWKZju7dA263-0wepFwaC64ibRpYHY8"
+      },
+      "description": "Connect accounting, reporting, and operations on one platform with no per-user fees.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/rWPFILYlukwnE5kwPRz26oz_blSn7PZ38qZ632HEwWvEYp_KWe0trbR0o8T-2zDq2RNrdjzI8DGvvVvrj44uRHcKFVWAxruvWElgJWKZju7dA263-0wepFwaC64ibRpYHY8"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "More confidence in every quote",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C4QNedBcba8irM-ih2OMPxsnAgQPNyc20iwGS9eXj4BZkEAQgAGDJ3uiGyKOQGYIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGZ1N-jKKgDBMgDCqoEygJP0D90bUkO4BuRiVpZRGel62bWEiURgHhXbBs01kFVTds-bPc9XXFK8ebdZ-5aG6bLdVb0WXngmzRUqje64FMosZMlvwyUtZPVvdUE1t_wLZbDreYP7b2scTAD8_svJEDNNxm8bp9BG0gs9eWbau2Omp3LCgsYEo_8Ci95imNJuSdyQ4ZWVpkcVhZjH9-SxIwFN67-MbNGSAwptbnrwUuREdRyYkqhHqD140Foj1wEf112wW4Bu1__dn03gp9FntpDB5s9iN-JVkL1mQN1ntO2GFhy890NDO5caN9nEvrOgX9SfKKcBcPU1x6qA-JmBVBn7fgsZ65W_v8OgAq5oKtqNLC6OtmZKZGm8O-OmLO2prdx7Wp39W1H6XIuzWhcb98TwY07GNlx-5oEvKgINuDKeH_ughmxG8xCR3Wez6Cn2ZMGuXEC6IkPbCyIBfX-5sRakgUICBN4-LLDhQOgBm6AB5mMsIMDkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAf507ECqAfJ2rECqAep4LECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxAtIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjYpKqV4smYA2ABmgkwaHR0cHM6Ly9xdWlja2Jvb2tzLmludHVpdC5jb20vb2EvZ2V0LXF1aWNrYm9va3MvsQnvNcWVOo2qDsgJAMgJigK6CzoIAxAFGAQgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBA4ACAYgCBboDBXZpZGxz0AsS4AsBogw0YhQKEmNvbS5pbnR1aXQuUUJPaVBhZGoXChVjb20uaW50dWl0LnF1aWNrYm9va3N4AIgBANIMAhAB2gwmCgsQgMGR-IPgmPzUARICAQMaDRj1_ubEWiDzzPjGgAZAAUoCEB-aDQESqg0CVVPIDQHSDYoJaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL041NTA2LjU3NDM0MzBLU08tRFYzNjAvQjM2MjQ5ODU5LjQ2MzQzNzQ0OTtkY190cmtfYWlkPTY1ODIzNzQ0OTtkY190cmtfY2lkPTI3MTEyMjU5MTtkY19kYm1fdG9rZW49QU9qZUxORUFBQUJCQ2prS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUk5ZjdteEZxb0F2aXl3NFVEc0FMeXd0anJBMEE3MGdJQ1FBRVF5WV9kaEFPU2EzSUJiYWREQUlnOGVvYWl5OTF2O2RjX2xhdD07ZGNfcmRpZD07dGFnX2Zvcl9jaGlsZF9kaXJlY3RlZF90cmVhdG1lbnQ9O3RmdWE9O2x0ZD07ZGNfdGR2PTE7ZGNfdHJhbnNwYXJlbnQ9MTtkY19ydWk9MTtkY19lcHM9QUhhczhjRDRqZThfWW5ZWjBydjFYYnBVXzZNWDA3T2VzOUdZa1RhU0VGeWg0SldIcmJvYm9lR0I1VzhOTnJkY25ZUzdtUXFyOXg2dno0Mm5aRVE1WlE7ZXBzPUFIYXM4Y0FSWHRiQWl1OE5TblFnLW8wNjVfWWJMc3BPR3FieUpnR0NuTWtpRjB6R05zS1I1TjVxU2xhWlk3dTNTdlFWMUVfMW02bm5ueUV2YThqOGdnYWtTekFxWl9LTDFxQTNzWW1MWHI2YUZWa2E1cTQ7Y2lkPUNBRVNzUUhnOXFvQmtuaGlCVGptNWRGNWFYRktqTm5XZGNoeXRtOFd0Q2VJU21YWUc0Wm1mMTUxckE1cGQ2R1l5TFdKSVJZdm1kV1pPZUtKUzRqeE83emNxWUVEYUtOdHczMV84My0weFRjUGo5N0N3dEhiVmFDT0Q1MzE5eFR3RlZBYm1NcnpGTjBKUGVycl9OZ2dtV3RUTllwSnpjQkU0c05jdDduVUgyeFQwcVFHMXlDWDNlZTZKZVpNaWlpbWxuQTBVd3lVVDFZSEhpaTVna25aVllBTDlxUVowQlduaWFQdF9BMFJ3ZDBsdVI3RUJyODtkY19wdWJpZD02P2h0dHBzOi8vcXVpY2tib29rcy5pbnR1aXQuY29tL29hL2dldC1xdWlja2Jvb2tzLz9leHA9dHJ1ZSZDSUQ9RElTX1VTX1FCT19VU19EVjM2MF9Dcm9zc0RldmljZV9JTklfUUJPX0JPRl9ST0FTX0xBTF80NjM0Mzc0NDlfMjcxMTIyNTkxX1JPQVNPcHRpbWl6ZWQtRlkyNy1MQUwtTkEtRGVtYW5kR2VuLVF1b3RlV2l0aENvbmZpZGVuY2U1MG9mZi1Mb29rYmFja1dpbmRvd0NvbnRyb2w6TkEmZGNsaWQ9Q0tibnN2V2F1SmdERmNLM3JBSWRidndSRVEmZ2FkX3NvdXJjZT03JmdhZF9jYW1wYWlnbmlkPTI0NTYxNTM3Mjg0JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yNDMwMzQ4NDc4ObAThuf9JrgT____________AbAUA8AVgYCAQNAVAdgVAZgWAagWAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRf4fglswXJLK7oXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIyLWqleLJmAMV6BB2Bh3GJDAwEAEYBCAAEgIJtfD_BwE&num=4&cid=CAASwgHkaB-0liwMhLZAwt1VkvmL5bX9NUJDL8UzDJ_8aOouxEjLkxGYetd7h5olPsNdu9LnCsze7SGQ6Ni_oc_x8edUXF7Qco9_LbAQEtMr30_mnckFcY7HbqxhiKT5jrYIsUbFoUxm4VfahU1ewqw3X8WImhUakX7wses4UOY-4seu-ICxI5gH7NQTi9pyTL1Z4IRNRIRFh4fUKFceG40qUD6GYn9kxZ0XQ4sStMf4av0CuKSpOXKl-1AqCiLRT4afI_Gayw&sig=AOD64_1pTCjfB4JPVqn--fuL_31uifG9hw&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Intuit QuickBooks",
+        "thumbnail": "https://lh4.googleusercontent.com/proxy/uburphSlvSTF2aLABn7nfFGwhpP1CK6ifYx7r9hcDya-SNM4Fg1LIh4iR-v9BrQRy1rcUVTTN-U69R5jC_04MzRNDD2eiM43ZOw8T3OOciVBSJKkIfd4PqwRM3HAaSK8lA"
+      },
+      "description": "See whether your costs are trending up or down before you price the next job",
+      "thumbnail": {
+        "static": "https://lh4.googleusercontent.com/proxy/uburphSlvSTF2aLABn7nfFGwhpP1CK6ifYx7r9hcDya-SNM4Fg1LIh4iR-v9BrQRy1rcUVTTN-U69R5jC_04MzRNDD2eiM43ZOw8T3OOciVBSJKkIfd4PqwRM3HAaSK8lA"
+      }
+    },
+    {
+      "position_on_page": 19,
+      "title": "Every company needs its Jobs",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C_jtudBcba8irM-ih2OMPxsnAgQP_4dqLiwH3y7aSxRawkB8QBSAAYMne6IbIo5AZggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAZ_4uvtCqAMEyAMKqgSsAk_QP3RtSQ7gG5GJWllEZ6XrZtYSJRGAeFdsGzTWQVVN2z5s9z1dcUrx5t1n7lobpst1VvRZeeCbNFSqN7rgUyixkyW_DJS1k9W91QTW3_AtlsOt5g_tvaxxMAPz-y8kQM03Gbxun0EbSCz15Ztq7Y6ancsKCxgSj_wKL3mKY0m5J3JDhlZWmRxWFmMf35LEjAU3rv4xs0ZIDCm1uevBS5ER1HJiSqEeoPXjQWiPXAR_XXbBbgG7X_92fTeCn0We2kMHmz2I34lWQvWZA3We07YYWHLz3Q0M7lxo32cS-s6Bf1J8opwFw9TXHtYF4mYMUGe6wDQ2lkT9D7sS_6R9oKDnEcfjMZ1LKUZ9CpVL0YfdTio84tHf0k4Li-wfZLJ_lWN3mzvCQNWyJf26lYgF1uzQzlmSBQgIE3j795v9HaAGboAHn7CL2x2QBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB_nTsQKoB8nasQKoB6ngsQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAe-2bECqAe_2bECqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWNikqpXiyZgDYAGaCRdodHRwczovL3Zpa3Rvci5jb20vam9ic7EJSF-G7Oe0i1LICQDICYoCmAsBugs6CAMQBRgEIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6AwV2aWRsc9ALEtIMAhAB2gwlCgoQwJPMwf3zw5lfEgIBAxoNGNbs0M5ZINvZsveHBkABSgIQH5oNARKqDQJVU8gNAdINwwFodHRwczovL3Zpa3Rvci5jb20vam9icz91dG1fc291cmNlPWdvb2dsZSZ1dG1fbWVkaXVtPWNwYyZ1dG1fY2FtcGFpZ249MjQwNTU2NTgwNzAmdXRtX2NvbnRlbnQ9MjA4Mjg3ODcwMTcxJnV0bV90ZXJtPSZnX2NyZWF0aXZlPTgzMzkxNTgzOTgzNiZnX25ldHdvcms9eXRpZiZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjQwNTU2NTgwNzC4E____________wGwFAPAFYGAgEDQFQHYFQHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXe6uuWozF7K66FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIyLWqleLJmAMV6BB2Bh3GJDAwEAEYBSAAEgLJXPD_BwE&num=5&cid=CAASwgHkaB-0liwMhLZAwt1VkvmL5bX9NUJDL8UzDJ_8aOouxEjLkxGYetd7h5olPsNdu9LnCsze7SGQ6Ni_oc_x8edUXF7Qco9_LbAQEtMr30_mnckFcY7HbqxhiKT5jrYIsUbFoUxm4VfahU1ewqw3X8WImhUakX7wses4UOY-4seu-ICxI5gH7NQTi9pyTL1Z4IRNRIRFh4fUKFceG40qUD6GYn9kxZ0XQ4sStMf4av0CuKSpOXKl-1AqCiLRT4afI_Gayw&sig=AOD64_1na1-XA-ZwqWidE8dswGYomE1djA&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Viktor",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/MCmx_txd3bIZdKJ4fgLETUDqgZSyIhmB48THyx-jX5Hwz89hjXRjm_6nWlWyrf4-th4f8IIPoMGUjhLGQ--SDMjBfhLwz5UwD2ZvcRP28lgwDJeN6BBcE6S7LUs1rEOj-8A"
+      },
+      "description": "Hand Viktor, your AI employee, a job. He will do all the work until it is done.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/MCmx_txd3bIZdKJ4fgLETUDqgZSyIhmB48THyx-jX5Hwz89hjXRjm_6nWlWyrf4-th4f8IIPoMGUjhLGQ--SDMjBfhLwz5UwD2ZvcRP28lgwDJeN6BBcE6S7LUs1rEOj-8A"
+      }
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 2,
+      "title": "How Large Language Models Work",
+      "link": "https://www.youtube.com/watch?v=5sLYAQS9sWQ",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=5sLYAQS9sWQ",
+      "video_id": "5sLYAQS9sWQ",
+      "channel": {
+        "name": "IBM Technology",
+        "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+        "link": "https://www.youtube.com/@IBMTechnology",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/7qCmNHAsFvD6RSINuJ1WoGZYoKmm7TDnhORKFqLb8QoeOFh2qFXal8brkzoxNrwqmJTuvOLs=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3y ago",
+      "views": 1791768,
+      "length": "5:34",
+      "description": "Learn in-demand Machine Learning skills now → https://ibm.biz/BdK65D Learn about watsonx → https://ibm.biz/BdvxRj Large ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/5sLYAQS9sWQ/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBMIu1HBggVmDsm-RVixJEYct57kQ",
+        "rich": "https://i.ytimg.com/an_webp/5sLYAQS9sWQ/mqdefault_6s.webp?du=3000&sqp=CKyi7NgG&rs=AOn4CLCJ1ZMU5kgDlQZpCh8326qPUlXA_Q"
+      }
+    },
+    {
+      "position_on_page": 3,
+      "title": "How to build your own LLM in 5 steps",
+      "link": "https://www.youtube.com/watch?v=TvbtVey8SbA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=TvbtVey8SbA",
+      "video_id": "TvbtVey8SbA",
+      "channel": {
+        "name": "Ray Fu",
+        "channel_id": "UCICk1RFsC2NpDSlvPR427VQ",
+        "link": "https://www.youtube.com/@raycfu",
+        "thumbnail": "https://yt3.ggpht.com/FAI7q8Hi89Uhyi7anzv_g-8ervfIG96MR4ECYU7W635u1xxwGCLwVAEOC2MzPDJ4ZBPxjkKt=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4mo ago",
+      "views": 208111,
+      "length": "1:36",
+      "description": "Check out free guides at raycfu.com.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/TvbtVey8SbA/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhYIGIoZTAP&rs=AOn4CLBuM4OHfBmrlzCfwgn8ZkDllmQIyg",
+        "rich": "https://i.ytimg.com/an_webp/TvbtVey8SbA/mqdefault_6s.webp?du=3000&sqp=CICO7NgG&rs=AOn4CLBPRzcb9It5eQ6CsXlU0LoNj4XIAg"
+      }
+    },
+    {
+      "position_on_page": 5,
+      "title": "Large Language Models explained briefly",
+      "link": "https://www.youtube.com/watch?v=LPZh9BOjkQs",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=LPZh9BOjkQs",
+      "video_id": "LPZh9BOjkQs",
+      "channel": {
+        "name": "3Blue1Brown",
+        "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
+        "link": "https://www.youtube.com/@3blue1brown",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nFzZFPLxPZRHcE3SSwzdrbuWqfoWYwLAu0_2iO6blQYAU=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 8992939,
+      "length": "7:58",
+      "description": "A light intro to LLMs, chatbots, pretraining, and transformers. Dig deeper here: ...",
+      "extensions": [
+        "4K",
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/LPZh9BOjkQs/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLATsTncbvO7P7_ANyrCKHuFAAI6MQ",
+        "rich": "https://i.ytimg.com/an_webp/LPZh9BOjkQs/mqdefault_6s.webp?du=3000&sqp=CI7169gG&rs=AOn4CLBW9uf-v93izmgBAbB6yGldNcWRJg"
+      }
+    },
+    {
+      "position_on_page": 9,
+      "title": "Transformers, the tech behind LLMs | Deep Learning Chapter 5",
+      "link": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=wjZofJX0v4M",
+      "video_id": "wjZofJX0v4M",
+      "channel": {
+        "name": "3Blue1Brown",
+        "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
+        "link": "https://www.youtube.com/@3blue1brown",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nFzZFPLxPZRHcE3SSwzdrbuWqfoWYwLAu0_2iO6blQYAU=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 11891879,
+      "length": "27:14",
+      "description": "Breaking down how Large Language Models work, visualizing how data flows through. Instead of sponsored ad reads, these ...",
+      "extensions": [
+        "4K",
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/wjZofJX0v4M/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBIDBL_vgn5H2zkyjwo32PBmvvU2w",
+        "rich": "https://i.ytimg.com/an_webp/wjZofJX0v4M/mqdefault_6s.webp?du=3000&sqp=COSP7NgG&rs=AOn4CLCtgKqKgOjkzU5LHLqiqskijLytNQ"
+      }
+    },
+    {
+      "position_on_page": 12,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=zjkBMFhNj_g",
+      "video_id": "zjkBMFhNj_g",
+      "channel": {
+        "name": "Andrej Karpathy",
+        "channel_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
+        "link": "https://www.youtube.com/@AndrejKarpathy",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nDvyq2NoPL626bk1IbxQ94SfQsD-B0qgZchghtQNkLWoEz=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3y ago",
+      "views": 4501483,
+      "length": "59:48",
+      "description": "This is a 1 hour general-audience introduction to Large Language Models: the core technical component behind systems like ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/zjkBMFhNj_g/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAWw2ySedLx-WLIbk-T31w2BNRm_Q"
+      },
+      "chapters": [
+        {
+          "title": "Intro: Large Language Model (LLM) talk",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_5866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBILimUumGN540uOuzDIqrpxrUrHw",
+          "time_start": 0
+        },
+        {
+          "title": "LLM Inference",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_22000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCm2_OYVV_eSy4jxtFaWRrq_udRKw",
+          "time_start": 20
+        },
+        {
+          "title": "LLM Training",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_260833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCMSrSizdEmKr6-vQVYgZkoomFYwg",
+          "time_start": 257
+        },
+        {
+          "title": "LLM dreams",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_538366.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAWDvYZ3tBbDkn-NSws84zCEUjiVw",
+          "time_start": 538
+        },
+        {
+          "title": "How do they work?",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_704900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAqC-gcTr1BmdAZeBujQOJxa3cRSg",
+          "time_start": 682
+        },
+        {
+          "title": "Finetuning into an Assistant",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_882266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBq9v3mzY0vBOy64Ab0jW3oTSuaOQ",
+          "time_start": 854
+        },
+        {
+          "title": "Summary so far",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_1075200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBu0v_Sh4WNF8La2mCw5yz_R4bZPg",
+          "time_start": 1072
+        },
+        {
+          "title": "Appendix: Comparisons, Labeling docs, RLHF, Synthetic data, Leaderboard",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_1271166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCuKWX2QZz8DaAoU3gU590PIFtM6w",
+          "time_start": 1265
+        },
+        {
+          "title": "LLM Scaling Laws",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_1550133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCCtDHZQnmb-W7jxvBvVJNBG8459A",
+          "time_start": 1543
+        },
+        {
+          "title": "Tool Use (Browser, Calculator, Interpreter, DALL-E)",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_1663100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDMXmN3HIvPkFB7DqK7r6PpaapBOw",
+          "time_start": 1663
+        },
+        {
+          "title": "Multimodality (Vision, Audio)",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_2017200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDMVrp6HpYfydSqqXoZ8AdA83zMNg",
+          "time_start": 2012
+        },
+        {
+          "title": "Thinking, System 1/2",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_2104000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBjc03Pq2-Qr4U4ECUpbtAZwmMopw",
+          "time_start": 2100
+        },
+        {
+          "title": "Self-improvement, LLM AlphaGo",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_2288000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAQDcFosQh6sNKzKoW4e9J6tZL7iQ",
+          "time_start": 2282
+        },
+        {
+          "title": "LLM Customization, GPTs store",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_2447066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB0ed1mHWgy1lKWAjNg-AuSkvRGUw",
+          "time_start": 2445
+        },
+        {
+          "title": "LLM OS",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_2536933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDOi2lonV6oP6fJMlpxaORjyrpb6g",
+          "time_start": 2535
+        },
+        {
+          "title": "LLM Security Intro",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_2767033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBdqi0KFflqJhAiKqXmFYOh22TRsQ",
+          "time_start": 2743
+        },
+        {
+          "title": "Jailbreaks",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_2803866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBZhRxakNUdtWMB2xe2LeN18JuDSQ",
+          "time_start": 2774
+        },
+        {
+          "title": "Prompt Injection",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_3116866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDBq6xZXPziOaagui14Mhalz9XV9g",
+          "time_start": 3090
+        },
+        {
+          "title": "Data poisoning",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_3396833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAS9x66z1TJh0iAhhYlqKVeXE-j8g",
+          "time_start": 3383
+        },
+        {
+          "title": "LLM Security conclusions",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_3545900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCwKBHeuWTXN_ySCWBCk20W0_kwHA",
+          "time_start": 3517
+        },
+        {
+          "title": "Outro",
+          "thumbnail": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault_3563866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD-xguuW_89s5ZEhsyZ9_z6T4Fw2Q",
+          "time_start": 3563
+        }
+      ]
+    },
+    {
+      "position_on_page": 14,
+      "title": "Large Language Models Explained Simply (In 13 Minutes)",
+      "link": "https://www.youtube.com/watch?v=UgvrrHc5BRY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=UgvrrHc5BRY",
+      "video_id": "UgvrrHc5BRY",
+      "channel": {
+        "name": "The Gradient Descent",
+        "channel_id": "UCI3SUEUrwh-B1fzHuibWrgA",
+        "link": "https://www.youtube.com/@OfficialGradientDescent",
+        "thumbnail": "https://yt3.ggpht.com/y62bD7DyAz1bP9MO9cJ1wxN5URSApTcVT3uaZFA1WkNZIRDh4sbL-vRUeAhDlq-HPVSJqW0mV34=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "9mo ago",
+      "views": 25110,
+      "length": "12:57",
+      "description": "Get Free E-Book “Machine Learning Simplified”: https://thegradientdescent.net/upgrade ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/UgvrrHc5BRY/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCX1njljm0g0nE6oFy93qEFqovPzg",
+        "rich": "https://i.ytimg.com/an_webp/UgvrrHc5BRY/mqdefault_6s.webp?du=3000&sqp=CNyF7NgG&rs=AOn4CLA200tN05ezfhMRyose9HfqBYxTBQ"
+      },
+      "chapters": [
+        {
+          "title": "What Are Large Language Models",
+          "thumbnail": "https://i.ytimg.com/vi/UgvrrHc5BRY/hqdefault_17000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDGqSpPOMc-IDQoWO0fbSstN8BE6g",
+          "time_start": 0
+        },
+        {
+          "title": "The Scale of LLMs",
+          "thumbnail": "https://i.ytimg.com/vi/UgvrrHc5BRY/hqdefault_110833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBM9-gb-8MyNf34TlbduJYfy0T8cQ",
+          "time_start": 86
+        },
+        {
+          "title": "How LLMs Work (Tokenization & Embeddings)",
+          "thumbnail": "https://i.ytimg.com/vi/UgvrrHc5BRY/hqdefault_194200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAuXFmSJfv39EkF1Phg-l-sIpfuaA",
+          "time_start": 189
+        },
+        {
+          "title": "Transformer Architecture",
+          "thumbnail": "https://i.ytimg.com/vi/UgvrrHc5BRY/hqdefault_417766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDXtIP2NkA47MbwCSbBVQvRY0p6uQ",
+          "time_start": 388
+        },
+        {
+          "title": "Attention Mechanism",
+          "thumbnail": "https://i.ytimg.com/vi/UgvrrHc5BRY/hqdefault_522866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBc1t97ANf7UfbeEP4GvmieSMXo3w",
+          "time_start": 522
+        },
+        {
+          "title": "Encoders & Decoders",
+          "thumbnail": "https://i.ytimg.com/vi/UgvrrHc5BRY/hqdefault_589833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQdq05JyXxFbcZ5hqCOJBV7SYmng",
+          "time_start": 582
+        },
+        {
+          "title": "Gradient Descent",
+          "thumbnail": "https://i.ytimg.com/vi/UgvrrHc5BRY/hqdefault_668300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCErmXt92-7PDRgsI4-jAiRTNVRtw",
+          "time_start": 645
+        },
+        {
+          "title": "Conclusion",
+          "thumbnail": "https://i.ytimg.com/vi/UgvrrHc5BRY/hqdefault_703266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDNdMUP9d7_3CYF-_2VbNZMP7lf6w",
+          "time_start": 694
+        }
+      ]
+    },
+    {
+      "position_on_page": 17,
+      "title": "Create a Large Language Model from Scratch with Python – Tutorial",
+      "link": "https://www.youtube.com/watch?v=UU1WVnMk4E8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=UU1WVnMk4E8",
+      "video_id": "UU1WVnMk4E8",
+      "channel": {
+        "name": "freeCodeCamp.org",
+        "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+        "link": "https://www.youtube.com/@freecodecamp",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lGRc-05M2OoE1ejQdxeFhyP7OkJg9h4Y-7CK_5je3QqFI=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3y ago",
+      "views": 1561442,
+      "length": "5:43:41",
+      "description": "Learn how to build your own large language model, from scratch. This course goes into the data handling, math, and transformers ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/UU1WVnMk4E8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDUkLditB21EwA97hdMmoFkwoyfiw",
+        "rich": "https://i.ytimg.com/an_webp/UU1WVnMk4E8/mqdefault_6s.webp?du=3000&sqp=CKf069gG&rs=AOn4CLCCvWYkCA5UyWanQPXlZ3U0HHtASw"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_8233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCi_SoJ4HGt2W8-RqLKMx2ygDdr2A",
+          "time_start": 0
+        },
+        {
+          "title": "Install Libraries",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_205866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDOevFSX3pK1N-lR5XRzRmr-AI7NQ",
+          "time_start": 205
+        },
+        {
+          "title": "Pylzma build tools",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_407800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDK68fsoNswKhgkbRAzhUHkZwveCw",
+          "time_start": 384
+        },
+        {
+          "title": "Jupyter Notebook",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_538333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCuc18vN5NXKNXMQ5deVtQG6fTBAw",
+          "time_start": 538
+        },
+        {
+          "title": "Download wizard of oz",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_751733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDmDY9GIB8S6Va-JC2ZmUJEto1E_Q",
+          "time_start": 731
+        },
+        {
+          "title": "Experimenting with text file",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_905066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBzQkv7EG7eG-u2xUD0gN6RS5lAFg",
+          "time_start": 891
+        },
+        {
+          "title": "Character-level tokenizer",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_1106133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAenU4-HThmQs_LWv_Vw4fSYb7k9w",
+          "time_start": 1078
+        },
+        {
+          "title": "Types of tokenizers",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_1189800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDn55fdIDO2xUsXro4BAJxmS3P2cw",
+          "time_start": 1184
+        },
+        {
+          "title": "Tensors instead of Arrays",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_1279000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDrhzKQ-bONPRpHWOptFLxvREXTPQ",
+          "time_start": 1258
+        },
+        {
+          "title": "Linear Algebra heads up",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_1380033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB_aFZ0Hfpe2n4BK7b0oSo77ooNQA",
+          "time_start": 1357
+        },
+        {
+          "title": "Train and validation splits",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_1426966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDNFzLrmvQ_ahJneQPYDRQezPjFIA",
+          "time_start": 1409
+        },
+        {
+          "title": "Premise of Bigram Model",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_1537133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDm8scUIAnBdiIe6RVvyC_oJaieCg",
+          "time_start": 1530
+        },
+        {
+          "title": "Inputs and Targets",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_1602133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDtafjv8Zuayf_qKvGQmgXfPtBrPw",
+          "time_start": 1601
+        },
+        {
+          "title": "Inputs and Targets Implementation",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_1794966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAdbgQtKAsynJ1plxU8iWcRdNfUkA",
+          "time_start": 1769
+        },
+        {
+          "title": "Batch size hyperparameter",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_1812933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA9hihXxylhJv-BL_HudaItyj8M4Q",
+          "time_start": 1810
+        },
+        {
+          "title": "Switching from CPU to CUDA",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_1933033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBhcmbhZ0etP9QxJ_HqB7DEdfl0rg",
+          "time_start": 1933
+        },
+        {
+          "title": "PyTorch Overview",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_2025866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD4n7PM34oqdZDty6O5ldCcOZwHiQ",
+          "time_start": 2008
+        },
+        {
+          "title": "CPU vs GPU performance in PyTorch",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_2575033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAyWPoWd7o8SZtz05lSJv445ijwUg",
+          "time_start": 2569
+        },
+        {
+          "title": "More PyTorch Functions",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_2888900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBNlOOaCIQ9eGygU0n4CabjshWeGA",
+          "time_start": 2869
+        },
+        {
+          "title": "Embedding Vectors",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_3984866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAtbYHeF8LpnO-2vqd58_jCDylorg",
+          "time_start": 3963
+        },
+        {
+          "title": "Embedding Implementation",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_4312266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCRow-nEtOxX_fRF2lZVEHAxKgKvw",
+          "time_start": 4293
+        },
+        {
+          "title": "Dot Product and Matrix Multiplication",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_4409033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBLpZZ-VEdW0ABP_r75q84K-8_6QQ",
+          "time_start": 4386
+        },
+        {
+          "title": "Matmul Implementation",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_5150133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDLfkSP7JICZndL5_-KRlwjfebAAw",
+          "time_start": 5142
+        },
+        {
+          "title": "Int vs Float",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_5236066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAS9iQzjIfZI6TYm7w6UJYUkopSuA",
+          "time_start": 5216
+        },
+        {
+          "title": "Recap and get_batch",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_5416166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCEsEM0EEGFaKWdrv3VjBUxR_A09Q",
+          "time_start": 5392
+        },
+        {
+          "title": "nnModule subclass",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_5725000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDTF8O5iWPH317Fafmj2NRYwvOaig",
+          "time_start": 5707
+        },
+        {
+          "title": "Gradient Descent",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_5854633.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAg8eSS3ZGo3o4Ofz1_kgHNebVZyQ",
+          "time_start": 5825
+        },
+        {
+          "title": "Logits and Reshaping",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_6666266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDPCUxTm9EH_K3pmIsNXbWL9d42ww",
+          "time_start": 6653
+        },
+        {
+          "title": "Generate function and giving the model some context",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_7170066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDrnbelvoEQFKA5lkP2UeB1c0Oo6A",
+          "time_start": 7168
+        },
+        {
+          "title": "Logits Dimensionality",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_7446033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDKjQSP3uOzVf0fz6iagBt0mKuxuw",
+          "time_start": 7438
+        },
+        {
+          "title": "Training loop + Optimizer + Zerograd explanation",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_7519933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-nOLHUMfPLNalklKWg4OuCuvEgw",
+          "time_start": 7517
+        },
+        {
+          "title": "Optimizers Overview",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_8053166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB45D5_Xb8OWEawRHpg9CiPAJyneg",
+          "time_start": 8036
+        },
+        {
+          "title": "Applications of Optimizers",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_8246933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBX1lY-psQ23gPUVu8KzNZ7etVPsg",
+          "time_start": 8224
+        },
+        {
+          "title": "Loss reporting + Train VS Eval mode",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_8295933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDr1LtFx_3ZQYepvZkUf-O7MbbL-A",
+          "time_start": 8291
+        },
+        {
+          "title": "Normalization Overview",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_9203833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAOswoR7aGfEWp-G8teOM1hHLZYyw",
+          "time_start": 9174
+        },
+        {
+          "title": "ReLU, Sigmoid, Tanh Activations",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_9355166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA7fOR_EXzmyHr_qG6dGKXRiJ9Axg",
+          "time_start": 9345
+        },
+        {
+          "title": "Transformer and Self-Attention",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_9935166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAwWbZk67-bibzIorLqMeszLsXvkQ",
+          "time_start": 9915
+        },
+        {
+          "title": "Transformer Architecture",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_10015233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLARchD4QWx4DD6g9kgHd4QMijEyCA",
+          "time_start": 10015
+        },
+        {
+          "title": "Building a GPT, not Transformer model",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_11878933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCITeoFXTFA48u9DdNN5DDrTZESmQ",
+          "time_start": 11874
+        },
+        {
+          "title": "Self-Attention Deep Dive",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_12006066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC7-gLcSLcxS4FzLFXB-qQWb9DTZw",
+          "time_start": 11986
+        },
+        {
+          "title": "GPT architecture",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_12309033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDXVG38ObXFEDVUexyhRSINJphKHQ",
+          "time_start": 12305
+        },
+        {
+          "title": "Switching to Macbook",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_12429033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDGcYv_aUrBguaXgZFOxOLsbEHOQQ",
+          "time_start": 12427
+        },
+        {
+          "title": "Implementing Positional Encoding",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_12703033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA6FIdRUKxDiAdpj0LStOikzzXhdw",
+          "time_start": 12702
+        },
+        {
+          "title": "GPTLanguageModel initalization",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_13031066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDjulMJEmPW5-vVCKxOrhvYjnbO6Q",
+          "time_start": 13017
+        },
+        {
+          "title": "GPTLanguageModel forward pass",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_13261900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD1JBwXhH8-viNaHAgQPLcanMX_Jw",
+          "time_start": 13252
+        },
+        {
+          "title": "Standard Deviation for model parameters",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_13634900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBLhbIWKXqqUNqGdtsupb3IORmg7w",
+          "time_start": 13616
+        },
+        {
+          "title": "Transformer Blocks",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_14475900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBKaaysw55JVVObNfTG6TtJev3W3A",
+          "time_start": 14450
+        },
+        {
+          "title": "FeedForward network",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_14723933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDXxTg3ROKGG_yTPYHGxS7svM-tFQ",
+          "time_start": 14694
+        },
+        {
+          "title": "Multi-head Attention",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_14887833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB7OG9SrdYJQWI3TCy6-BLWml54vw",
+          "time_start": 14873
+        },
+        {
+          "title": "Dot product attention",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_15177800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBJn-IItNIb1PNCOlljQJC-kphb5A",
+          "time_start": 15169
+        },
+        {
+          "title": "Why we scale by 1/sqrt(dk)",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_15607833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDsCPGMOOMAMkvzLywwtCbArmIk8Q",
+          "time_start": 15583
+        },
+        {
+          "title": "Sequential VS ModuleList Processing",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_16029166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAu8nhwaPboFhLy5qZ8l4uZ2pn5ig",
+          "time_start": 16005
+        },
+        {
+          "title": "Overview Hyperparameters",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_16262933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAMt7_tWDSvWGbDXHWmCO2d0ySuPg",
+          "time_start": 16247
+        },
+        {
+          "title": "Fixing errors, refining",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_16337800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD6vl04laH73KqhrkQVw5TTfU294Q",
+          "time_start": 16334
+        },
+        {
+          "title": "Begin training",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_16443333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBZtsxFZC6I2tcxrTeVQU9SlNf8Rg",
+          "time_start": 16441
+        },
+        {
+          "title": "OpenWebText download and Survey of LLMs paper",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_16555233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDlhG7asS0agLPkqXYPmz6LH2V0gA",
+          "time_start": 16546
+        },
+        {
+          "title": "How the dataloader/batch getter will have to change",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_16680900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAi-kd3WTugmSSpSV_27j52pggVGg",
+          "time_start": 16676
+        },
+        {
+          "title": "Extract corpus with winrar",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_16888933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCvHjVL18rHN2cbY1-mL4E8j2r4SA",
+          "time_start": 16880
+        },
+        {
+          "title": "Python data extractor",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_17040966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLALhX5gN9hpvGganABYuSqJ0zkGYw",
+          "time_start": 17024
+        },
+        {
+          "title": "Adjusting for train and val splits",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_17387333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAhZTp6DonPsOitfDRlzMYz0uFsUg",
+          "time_start": 17363
+        },
+        {
+          "title": "Adding dataloader",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_17893233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDaDLXqSZfQCVtRIvJGkTErjm_3MQ",
+          "time_start": 17875
+        },
+        {
+          "title": "Training on OpenWebText",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_17946866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDyZixoQBc9zBW3SRFwygKU3wHB-g",
+          "time_start": 17944
+        },
+        {
+          "title": "Training works well, model loading/saving",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_18144966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC13Nu9y2KyDf54-2NUNsBeNbNA9A",
+          "time_start": 18142
+        },
+        {
+          "title": "Pickling",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_18260900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBSBOjdZ5hPgMbWOMqTlqLGo0RwNQ",
+          "time_start": 18258
+        },
+        {
+          "title": "Fixing errors + GPU Memory in task manager",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_18353233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBD9XSErvdON28V21ZcF7O8xTd5BQ",
+          "time_start": 18332
+        },
+        {
+          "title": "Command line argument parsing",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_18863933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA6iw9XnNCybBe3Q-qY_vV39m-faQ",
+          "time_start": 18845
+        },
+        {
+          "title": "Porting code to script",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_19095233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLClFnPWJLsfniqGtU3TuEFcnq6i2g",
+          "time_start": 19091
+        },
+        {
+          "title": "Prompt: Completion feature + more errors",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_19353166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDnP8MGf26oLYeLBE_sRfwLrmTlgg",
+          "time_start": 19324
+        },
+        {
+          "title": "nnModule inheritance + generation cropping",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_19484066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDzlnvi93auieF4rpZrQgTr93IIrA",
+          "time_start": 19463
+        },
+        {
+          "title": "Pretraining vs Finetuning",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_19682166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD-11dcI33PQZB2oLoN-pwWJ_CkIg",
+          "time_start": 19674
+        },
+        {
+          "title": "R&D pointers",
+          "thumbnail": "https://i.ytimg.com/vi/UU1WVnMk4E8/hqdefault_20009066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAeqQ117axWuyVBBygl-PXBlYjMIQ",
+          "time_start": 19987
+        }
+      ]
+    },
+    {
+      "position_on_page": 20,
+      "title": "How to Choose Large Language Models: A Developer’s Guide to LLMs",
+      "link": "https://www.youtube.com/watch?v=pYax2rupKEY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=pYax2rupKEY",
+      "video_id": "pYax2rupKEY",
+      "channel": {
+        "name": "IBM Technology",
+        "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+        "link": "https://www.youtube.com/@IBMTechnology",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/7qCmNHAsFvD6RSINuJ1WoGZYoKmm7TDnhORKFqLb8QoeOFh2qFXal8brkzoxNrwqmJTuvOLs=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 133196,
+      "length": "6:57",
+      "description": "Ready to become a certified watsonx AI Assistant Engineer? Register now and use code IBMTechYT20 for 20% off of your exam ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/pYax2rupKEY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBDlRslolxUyq6fLf6_aapxNKdp6Q",
+        "rich": "https://i.ytimg.com/an_webp/pYax2rupKEY/mqdefault_6s.webp?du=3000&sqp=CNCl7NgG&rs=AOn4CLBCSb1WF5xH2ky7C4K60vrbcuj7PQ"
+      }
+    },
+    {
+      "position_on_page": 21,
+      "title": "Large Language Models from scratch",
+      "link": "https://www.youtube.com/watch?v=lnA9DMvHtfI",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=lnA9DMvHtfI",
+      "video_id": "lnA9DMvHtfI",
+      "channel": {
+        "name": "Graphics in 5 Minutes",
+        "channel_id": "UC4r_gpcPz3Us9pmeGDjw_Rg",
+        "link": "https://www.youtube.com/@g5min",
+        "thumbnail": "https://yt3.ggpht.com/SBq6aDcolMtToSQsflO_yZgY9COMMp1uua8xHXUiOIH4QlcoBKfDFR8JKEtNF-Xe-bzjSYn-s50=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4y ago",
+      "views": 376132,
+      "length": "8:25",
+      "description": "How do language models like chatGPT and Palm work? A short cartoon that explains transformers and the tech behind LLMs.",
+      "extensions": [
+        "Overview"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/lnA9DMvHtfI/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCUHcHlIBIbjWsicnTNKGqVcYinxg"
+      },
+      "chapters": [
+        {
+          "title": "intro",
+          "thumbnail": "https://i.ytimg.com/vi/lnA9DMvHtfI/hqdefault_5000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDxfPNNFbwCB9vi9AbHknmJw5U3oA",
+          "time_start": 0
+        },
+        {
+          "title": "autocomplete",
+          "thumbnail": "https://i.ytimg.com/vi/lnA9DMvHtfI/hqdefault_23866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDE2Ph4QrWk7U_rZw9RlcY9Pli8HQ",
+          "time_start": 5
+        },
+        {
+          "title": "search query completion",
+          "thumbnail": "https://i.ytimg.com/vi/lnA9DMvHtfI/hqdefault_51833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA8AIQJbxeVTgdVuHRDvDoWGI0naQ",
+          "time_start": 44
+        },
+        {
+          "title": "language modeling with probabilities",
+          "thumbnail": "https://i.ytimg.com/vi/lnA9DMvHtfI/hqdefault_63833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBRdxuJdFwkvPMYR_MRm5UZBZu-3A",
+          "time_start": 63
+        },
+        {
+          "title": "time series and graphs",
+          "thumbnail": "https://i.ytimg.com/vi/lnA9DMvHtfI/hqdefault_148933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBkajAddVGHY4s9kXXCRjWyw4TlIw",
+          "time_start": 119
+        },
+        {
+          "title": "text generation",
+          "thumbnail": "https://i.ytimg.com/vi/lnA9DMvHtfI/hqdefault_179900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDJ4wz2R_mQ9H9sl58JfyaDHD-35g",
+          "time_start": 154
+        },
+        {
+          "title": "conditional probabilities",
+          "thumbnail": "https://i.ytimg.com/vi/lnA9DMvHtfI/hqdefault_225233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCxn4Y_X_41Wqbmb7pitszmrBnctA",
+          "time_start": 223
+        },
+        {
+          "title": "trigrams",
+          "thumbnail": "https://i.ytimg.com/vi/lnA9DMvHtfI/hqdefault_246800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOWZ1waN8l7mrcLCu2_c-aNz4B2A",
+          "time_start": 232
+        },
+        {
+          "title": "universal function approximation",
+          "thumbnail": "https://i.ytimg.com/vi/lnA9DMvHtfI/hqdefault_313200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLABL35tqa2FQ8X2tUHGmwZaPZcTcg",
+          "time_start": 289
+        },
+        {
+          "title": "neural networks",
+          "thumbnail": "https://i.ytimg.com/vi/lnA9DMvHtfI/hqdefault_326200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA7-5C_28gnmHSxiUH6F6rzEs3ehw",
+          "time_start": 319
+        },
+        {
+          "title": "gradient descent",
+          "thumbnail": "https://i.ytimg.com/vi/lnA9DMvHtfI/hqdefault_394166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLApabcfdYLyuV6NGigngOKdqkn-fw",
+          "time_start": 393
+        },
+        {
+          "title": "back propagation",
+          "thumbnail": "https://i.ytimg.com/vi/lnA9DMvHtfI/hqdefault_424266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCBT_vsI9Ps7-y8MA1g_vnrNI7Osg",
+          "time_start": 423
+        },
+        {
+          "title": "network capacity",
+          "thumbnail": "https://i.ytimg.com/vi/lnA9DMvHtfI/hqdefault_457166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA9ZaHblyh7ctEIO4CXzMBgPnpy-Q",
+          "time_start": 444
+        }
+      ]
+    },
+    {
+      "position_on_page": 22,
+      "title": "Everything You Need To Know About Large Language Models (LLMs)",
+      "link": "https://www.youtube.com/watch?v=osKyvYJ3PRM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=osKyvYJ3PRM",
+      "video_id": "osKyvYJ3PRM",
+      "channel": {
+        "name": "Matthew Berman",
+        "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+        "link": "https://www.youtube.com/@matthew_berman",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/1X83USLZjNCWy21jOEP9rhsLujx6airwI-ANVsBhWMoErFuUkbx6-tDBjM-OAaIwxDv8MoUlHUk=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 528459,
+      "length": "25:20",
+      "description": "A brief introduction to everything you need to know about Large Language Models (LLMs) to go from knowing nothing to having a ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/osKyvYJ3PRM/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAwx0t4f_CX0xlDCVyKSqxpZ2X1hQ",
+        "rich": "https://i.ytimg.com/an_webp/osKyvYJ3PRM/mqdefault_6s.webp?du=3000&sqp=CKOY7NgG&rs=AOn4CLDoewFsMACYwKez53vGlt7NL2MNOQ"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/osKyvYJ3PRM/hqdefault_18000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDA1_JPcP3f_NnawqKhf43eAbgTXg",
+          "time_start": 0
+        },
+        {
+          "title": "What is an LLM?",
+          "thumbnail": "https://i.ytimg.com/vi/osKyvYJ3PRM/hqdefault_75000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDTcdXQxGoEMQ3UIHQT3felH1tL4A",
+          "time_start": 45
+        },
+        {
+          "title": "History of AI/ML",
+          "thumbnail": "https://i.ytimg.com/vi/osKyvYJ3PRM/hqdefault_253800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC_8K7KzcteA4ZyZ92eBJfYzXChsw",
+          "time_start": 224
+        },
+        {
+          "title": "How LLMs Work",
+          "thumbnail": "https://i.ytimg.com/vi/osKyvYJ3PRM/hqdefault_465066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBkrLVUdFVETGfjce3lrlj_HnpzsQ",
+          "time_start": 456
+        },
+        {
+          "title": "Fine-tuning",
+          "thumbnail": "https://i.ytimg.com/vi/osKyvYJ3PRM/hqdefault_980933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDI1imsM4Rtc1juyvkNvwGjAE-4qA",
+          "time_start": 956
+        },
+        {
+          "title": "Challenges of AI",
+          "thumbnail": "https://i.ytimg.com/vi/osKyvYJ3PRM/hqdefault_1143866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAEuhgs6nRWY3zLNEsRP7TZW098dQ",
+          "time_start": 1122
+        }
+      ]
+    },
+    {
+      "position_on_page": 23,
+      "title": "How to Run LLMs Locally - Full Guide",
+      "link": "https://www.youtube.com/watch?v=km5-0jhv0JI",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=km5-0jhv0JI",
+      "video_id": "km5-0jhv0JI",
+      "channel": {
+        "name": "Tech With Tim",
+        "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
+        "link": "https://www.youtube.com/@TechWithTim",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_k15oXl74WcnpdL-uVBv6IHBgAfXEEnpUiS-IoEyV1auyY=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "11mo ago",
+      "views": 219024,
+      "length": "16:07",
+      "description": "Click this link https://boot.dev/?promo=TECHWITHTIM and use my code TECHWITHTIM to get 25% off your first payment for ...",
+      "extensions": [
+        "4K",
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/km5-0jhv0JI/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBBceMNcRWcBtKogeWRzT5p849AUQ",
+        "rich": "https://i.ytimg.com/an_webp/km5-0jhv0JI/mqdefault_6s.webp?du=3000&sqp=CPT169gG&rs=AOn4CLAO-BTGIcrB4F8SJ5uMeAx81Q7FHQ"
+      },
+      "chapters": [
+        {
+          "title": "Overview",
+          "thumbnail": "https://i.ytimg.com/vi/km5-0jhv0JI/hqdefault_3866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQS0npMOwXlNY6ADCbyh5pKE4sAA",
+          "time_start": 0
+        },
+        {
+          "title": "Method 1 - Ollama",
+          "thumbnail": "https://i.ytimg.com/vi/km5-0jhv0JI/hqdefault_38900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB8xzl0UOqq388aSq9Pij1gYO_vDA",
+          "time_start": 38
+        },
+        {
+          "title": "Ollama from Code",
+          "thumbnail": "https://i.ytimg.com/vi/km5-0jhv0JI/hqdefault_297200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBounb6mjFct_OKzSNpO6VfykyVJg",
+          "time_start": 269
+        },
+        {
+          "title": "Method 2 - Docker Model Runner",
+          "thumbnail": "https://i.ytimg.com/vi/km5-0jhv0JI/hqdefault_525766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD3lmzD_cE9A7BBCHHsnDvwV4CSCA",
+          "time_start": 507
+        },
+        {
+          "title": "Docker Model Runner from Code",
+          "thumbnail": "https://i.ytimg.com/vi/km5-0jhv0JI/hqdefault_752866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDqeSVU6vo9ncWJeSoYNjBaIaxOXA",
+          "time_start": 752
+        }
+      ]
+    },
+    {
+      "position_on_page": 24,
+      "title": "How to Fine-Tune Models with LoRA",
+      "link": "https://www.youtube.com/watch?v=YvreHcHCpVA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=YvreHcHCpVA",
+      "video_id": "YvreHcHCpVA",
+      "channel": {
+        "name": "The Synthetic Mind",
+        "channel_id": "UCbQzDyfzx0SFcDSa2LTunnQ",
+        "link": "https://www.youtube.com/@the-synthetic-mind",
+        "thumbnail": "https://yt3.ggpht.com/68eMwjY3xkFpIPX_wAQwuEv7Ky77fr3biWiE3EMJ6_HTT9VfNCaAR5ifPgxKQQ8et91DCyAr=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3w ago",
+      "views": 140806,
+      "length": "2:57",
+      "description": "... we explore how Low-Rank Adaptation (LoRA) dramatically reduces the memory cost of fine-tuning large language models.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/YvreHcHCpVA/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARgxIFAofzAP&rs=AOn4CLCEuUx4ul7gWvGTSDtSHhPbvznVng",
+        "rich": "https://i.ytimg.com/an_webp/YvreHcHCpVA/mqdefault_6s.webp?du=3000&sqp=CICg7NgG&rs=AOn4CLCuPLYtSvLKGODZXxY9SCqUMTKOaw"
+      }
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 6,
+      "title": "Build a Large Language Model (From Scratch)",
+      "link": "https://www.youtube.com/playlist?list=PLTKMiZHVd_2IIEsoJrWACkIxLRdfMlw11",
+      "channel": {
+        "name": "Sebastian Raschka",
+        "channel_id": "UC_CzsS7UTjcxJ-xXp1ftxtA",
+        "link": "https://www.youtube.com/@SebastianRaschka"
+      },
+      "videos": [
+        {
+          "title": "Build an LLM from Scratch 1: Set up your code environment",
+          "length": "21:02",
+          "link": "https://www.youtube.com/watch?v=yAcWnfsZhzo&list=PLTKMiZHVd_2IIEsoJrWACkIxLRdfMlw11"
+        },
+        {
+          "title": "Build an LLM from Scratch 2: Working with text data",
+          "length": "1:28:01",
+          "link": "https://www.youtube.com/watch?v=341Rb8fJxY0&list=PLTKMiZHVd_2IIEsoJrWACkIxLRdfMlw11"
+        }
+      ],
+      "video_count": 7,
+      "thumbnail": "https://i.ytimg.com/vi/yAcWnfsZhzo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB81-tEjMogU0oprzJu6zMPuONCeQ"
+    },
+    {
+      "position_on_page": 8,
+      "title": "Large Language Models (LLMs)",
+      "link": "https://www.youtube.com/playlist?list=PLoROMvodv4rObv1FMizXqumgVVdzX4_05",
+      "channel": {
+        "name": "Stanford Online",
+        "channel_id": "UCBa5G_ESCn8Yd4vw5U-gIcg",
+        "link": "https://www.youtube.com/@stanfordonline"
+      },
+      "videos": [
+        {
+          "title": "Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 8 - Diffusion LLMs",
+          "length": "1:48:07",
+          "link": "https://www.youtube.com/watch?v=rkByitBwAQo&list=PLoROMvodv4rObv1FMizXqumgVVdzX4_05"
+        },
+        {
+          "title": "Is Every AI an LLM? AI vs. LLM Explained by Afshine & Shervine Amidi",
+          "length": "1:15",
+          "link": "https://www.youtube.com/watch?v=JNnUGln7C58&list=PLoROMvodv4rObv1FMizXqumgVVdzX4_05"
+        }
+      ],
+      "video_count": 38,
+      "thumbnail": "https://i.ytimg.com/vi/rkByitBwAQo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBFQ2s5V0VY4X4Ogjj9SUU5SjJAgA"
+    },
+    {
+      "position_on_page": 10,
+      "title": "Large Language Models (LLMs)",
+      "link": "https://www.youtube.com/playlist?list=PLz-ep5RbHosU2hnz5ejezwaYpdMutMVB0",
+      "channel": {
+        "name": "Shaw Talebi",
+        "channel_id": "UCa9gErQ9AE5jT2DZLjXBIdA",
+        "link": "https://www.youtube.com/@ShawhinTalebi"
+      },
+      "videos": [
+        {
+          "title": "A Practical Introduction to Large Language Models (LLMs)",
+          "length": "14:57",
+          "link": "https://www.youtube.com/watch?v=tFHeUSJAYbE&list=PLz-ep5RbHosU2hnz5ejezwaYpdMutMVB0"
+        },
+        {
+          "title": "The OpenAI (Python) API | Introduction & Example Code",
+          "length": "23:46",
+          "link": "https://www.youtube.com/watch?v=czvVibB2lRA&list=PLz-ep5RbHosU2hnz5ejezwaYpdMutMVB0"
+        }
+      ],
+      "video_count": 23,
+      "thumbnail": "https://i.ytimg.com/vi/tFHeUSJAYbE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBeCZOBMjGTvvQGL1_xcZihi3i0Lg"
+    },
+    {
+      "position_on_page": 11,
+      "title": "Building LLMs from scratch",
+      "link": "https://www.youtube.com/playlist?list=PLPTV0NXA_ZSgsLAr8YCgCwhPIJNNtexWu",
+      "channel": {
+        "name": "Vizuara",
+        "channel_id": "UCdEov4L0bpJ_h6W3sJxkfUA",
+        "link": "https://www.youtube.com/@vizuara"
+      },
+      "videos": [
+        {
+          "title": "Lecture 1: Building LLMs from scratch: Series introduction",
+          "length": "16:08",
+          "link": "https://www.youtube.com/watch?v=Xpr8D6LeAtw&list=PLPTV0NXA_ZSgsLAr8YCgCwhPIJNNtexWu"
+        },
+        {
+          "title": "Lecture 2: Large Language Models (LLM) Basics",
+          "length": "33:42",
+          "link": "https://www.youtube.com/watch?v=3dWzNZXA8DY&list=PLPTV0NXA_ZSgsLAr8YCgCwhPIJNNtexWu"
+        }
+      ],
+      "video_count": 43,
+      "thumbnail": "https://i.ytimg.com/vi/Xpr8D6LeAtw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCEa3vp-z0H-DupoapCWWD35bJGYA"
+    },
+    {
+      "position_on_page": 15,
+      "title": "Stanford CME295: Transformers and Large Language Models I Autumn 2025",
+      "link": "https://www.youtube.com/playlist?list=PLoROMvodv4rOCXd21gf0CF4xr35yINeOy",
+      "channel": {
+        "name": "Stanford Online",
+        "channel_id": "UCBa5G_ESCn8Yd4vw5U-gIcg",
+        "link": "https://www.youtube.com/@stanfordonline"
+      },
+      "videos": [
+        {
+          "title": "Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 1 - Transformer",
+          "length": "1:41:59",
+          "link": "https://www.youtube.com/watch?v=Ub3GoFaUcds&list=PLoROMvodv4rOCXd21gf0CF4xr35yINeOy&pp=0gcJCSQF0aJEHMZM"
+        },
+        {
+          "title": "Stanford CME295 Transformers & LLMs | Autumn 2025 | Lecture 2 - Transformer-Based Models & Tricks",
+          "length": "1:47:20",
+          "link": "https://www.youtube.com/watch?v=yT84Y5zCnaA&list=PLoROMvodv4rOCXd21gf0CF4xr35yINeOy"
+        }
+      ],
+      "video_count": 9,
+      "thumbnail": "https://i.ytimg.com/vi/Ub3GoFaUcds/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBS4eSK2le9VgzpDCbtMU3IsSBwiQ"
+    },
+    {
+      "position_on_page": 16,
+      "title": "Introduction to large language models",
+      "link": "https://www.youtube.com/playlist?list=PLZ2ps__7DhBbaMNZoyW2Hizl8DG6ikkjo",
+      "channel": {
+        "name": "IIT Madras - B.S. Degree Programme",
+        "channel_id": "UCvKzzGO37oT83K0FwnUucxw",
+        "link": "https://www.youtube.com/@IITMadrasBSDegreeProgramme"
+      },
+      "videos": [
+        {
+          "title": "L1: Introduction to transformer architecture",
+          "length": "20:08",
+          "link": "https://www.youtube.com/watch?v=qrsNX1Rwle0&list=PLZ2ps__7DhBbaMNZoyW2Hizl8DG6ikkjo"
+        },
+        {
+          "title": "L2: Attention is all you need transformer architecture explained",
+          "length": "20:48",
+          "link": "https://www.youtube.com/watch?v=noDGpTtGhhI&list=PLZ2ps__7DhBbaMNZoyW2Hizl8DG6ikkjo"
+        }
+      ],
+      "video_count": 55,
+      "thumbnail": "https://i.ytimg.com/vi/qrsNX1Rwle0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDs2-tta_qykKbrPQN6lKx3jYWvLg"
+    },
+    {
+      "position_on_page": 18,
+      "title": "Introduction to Large Language Models (LLMs)",
+      "link": "https://www.youtube.com/playlist?list=PLp6ek2hDcoNDDRINFiWGDlPKUwW-g1Hjk",
+      "channel": {
+        "name": "NPTEL IIT Delhi",
+        "channel_id": "UC2f8Yv7uTOwRqecRZbgsAuA",
+        "link": "https://www.youtube.com/@npteliitd"
+      },
+      "videos": [
+        {
+          "title": "Introduction to Large Language Models (LLMs)",
+          "length": "7:14",
+          "link": "https://www.youtube.com/watch?v=-DGMjrOiyO8&list=PLp6ek2hDcoNDDRINFiWGDlPKUwW-g1Hjk"
+        },
+        {
+          "title": "Lec 01 | Introduction and Recent Advances",
+          "length": "49:29",
+          "link": "https://www.youtube.com/watch?v=ayABIBis9Q0&list=PLp6ek2hDcoNDDRINFiWGDlPKUwW-g1Hjk"
+        }
+      ],
+      "video_count": 38,
+      "thumbnail": "https://i.ytimg.com/vi/-DGMjrOiyO8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLANdsCzqh2TWvEbqtHdea2pHaYeOw"
+    },
+    {
+      "position_on_page": 25,
+      "title": "Stanford CS336 Language Modeling from Scratch I 2025",
+      "link": "https://www.youtube.com/playlist?list=PLoROMvodv4rOY23Y0BoGoBGgQ1zmU_MT_",
+      "channel": {
+        "name": "Stanford Online",
+        "channel_id": "UCBa5G_ESCn8Yd4vw5U-gIcg",
+        "link": "https://www.youtube.com/@stanfordonline"
+      },
+      "videos": [
+        {
+          "title": "Stanford CS336 Language Modeling from Scratch | Spring 2025 | Lecture 1: Overview and Tokenization",
+          "length": "1:18:59",
+          "link": "https://www.youtube.com/watch?v=SQ3fZ1sAqXI&list=PLoROMvodv4rOY23Y0BoGoBGgQ1zmU_MT_"
+        },
+        {
+          "title": "Stanford CS336 Language Modeling from Scratch | Spring 2025 | Lec. 2: Pytorch, Resource Accounting",
+          "length": "1:19:22",
+          "link": "https://www.youtube.com/watch?v=msHyYioAyNE&list=PLoROMvodv4rOY23Y0BoGoBGgQ1zmU_MT_"
+        }
+      ],
+      "video_count": 17,
+      "thumbnail": "https://i.ytimg.com/vi/SQ3fZ1sAqXI/hq720.jpg?sqp=-oaymwExCNAFEJQDSFryq4qpAyMIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYZSBlKGUwDw==&rs=AOn4CLCYet8Kj9nNTWAz7aeW6A9StX2ToA"
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=Large+Language+Models+tutorial&gl=us&hl=en",
+    "next": "https://www.youtube.com/results?gl=us&hl=en&search_query=Large%20Language%20Models%20tutorial&sp=SBSCAQs1c0xZQVFTOXNXUYIBC1R2YnRWZXk4U2JBggELTFBaaDlCT2prUXOCASJQTFRLTWlaSFZkXzJJSUVzb0pyV0FDa0l4TFJkZk1sdzExggEiUExvUk9Ndm9kdjRyT2J2MUZNaXpYcXVtZ1ZWZHpYNF8wNYIBC3dqWm9mSlgwdjRNggEiUEx6LWVwNVJiSG9zVTJobno1ZWplendhWXBkTXV0TVZCMIIBIlBMUFRWME5YQV9aU2dzTEFyOFlDZ0N3aFBJSk5OdGV4V3WCAQt6amtCTUZoTmpfZ4IBC1VndnJySGM1QlJZggEiUExvUk9Ndm9kdjRyT0NYZDIxZ2YwQ0Y0eHIzNXlJTmVPeYIBIlBMWjJwc19fN0RoQmJhTU5ab3lXMkhpemw4REc2aWtram-CAQtVVTFXVm5NazRFOIIBIlBMcDZlazJoRGNvTkREUklORmlXR0RsUEtVd1ctZzFIamuCAQtwWWF4MnJ1cEtFWYIBC2xuQTlETXZIdGZJggELb3NLeXZZSjNQUk2CAQtrbTUtMGpodjBKSYIBC1l2cmVIY0hDcFZBggEiUExvUk9Ndm9kdjRyT1kyM1kwQm9Hb0JHZ1Exem1VX01UX7IBBgoECBkQAg%253D%253D",
+    "next_page_token": "SBSCAQs1c0xZQVFTOXNXUYIBC1R2YnRWZXk4U2JBggELTFBaaDlCT2prUXOCASJQTFRLTWlaSFZkXzJJSUVzb0pyV0FDa0l4TFJkZk1sdzExggEiUExvUk9Ndm9kdjRyT2J2MUZNaXpYcXVtZ1ZWZHpYNF8wNYIBC3dqWm9mSlgwdjRNggEiUEx6LWVwNVJiSG9zVTJobno1ZWplendhWXBkTXV0TVZCMIIBIlBMUFRWME5YQV9aU2dzTEFyOFlDZ0N3aFBJSk5OdGV4V3WCAQt6amtCTUZoTmpfZ4IBC1VndnJySGM1QlJZggEiUExvUk9Ndm9kdjRyT0NYZDIxZ2YwQ0Y0eHIzNXlJTmVPeYIBIlBMWjJwc19fN0RoQmJhTU5ab3lXMkhpemw4REc2aWtram-CAQtVVTFXVm5NazRFOIIBIlBMcDZlazJoRGNvTkREUklORmlXR0RsUEtVd1ctZzFIamuCAQtwWWF4MnJ1cEtFWYIBC2xuQTlETXZIdGZJggELb3NLeXZZSjNQUk2CAQtrbTUtMGpodjBKSYIBC1l2cmVIY0hDcFZBggEiUExvUk9Ndm9kdjRyT1kyM1kwQm9Hb0JHZ1Exem1VX01UX7IBBgoECBkQAg%3D%3D"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&gl=us&hl=en&search_query=Large+Language+Models+tutorial",
+    "next": "https://serpapi.com/search.json?engine=youtube&gl=us&hl=en&search_query=Large+Language+Models+tutorial&sp=SBSCAQs1c0xZQVFTOXNXUYIBC1R2YnRWZXk4U2JBggELTFBaaDlCT2prUXOCASJQTFRLTWlaSFZkXzJJSUVzb0pyV0FDa0l4TFJkZk1sdzExggEiUExvUk9Ndm9kdjRyT2J2MUZNaXpYcXVtZ1ZWZHpYNF8wNYIBC3dqWm9mSlgwdjRNggEiUEx6LWVwNVJiSG9zVTJobno1ZWplendhWXBkTXV0TVZCMIIBIlBMUFRWME5YQV9aU2dzTEFyOFlDZ0N3aFBJSk5OdGV4V3WCAQt6amtCTUZoTmpfZ4IBC1VndnJySGM1QlJZggEiUExvUk9Ndm9kdjRyT0NYZDIxZ2YwQ0Y0eHIzNXlJTmVPeYIBIlBMWjJwc19fN0RoQmJhTU5ab3lXMkhpemw4REc2aWtram-CAQtVVTFXVm5NazRFOIIBIlBMcDZlazJoRGNvTkREUklORmlXR0RsUEtVd1ctZzFIamuCAQtwWWF4MnJ1cEtFWYIBC2xuQTlETXZIdGZJggELb3NLeXZZSjNQUk2CAQtrbTUtMGpodjBKSYIBC1l2cmVIY0hDcFZBggEiUExvUk9Ndm9kdjRyT1kyM1kwQm9Hb0JHZ1Exem1VX01UX7IBBgoECBkQAg%253D%253D",
+    "next_page_token": "SBSCAQs1c0xZQVFTOXNXUYIBC1R2YnRWZXk4U2JBggELTFBaaDlCT2prUXOCASJQTFRLTWlaSFZkXzJJSUVzb0pyV0FDa0l4TFJkZk1sdzExggEiUExvUk9Ndm9kdjRyT2J2MUZNaXpYcXVtZ1ZWZHpYNF8wNYIBC3dqWm9mSlgwdjRNggEiUEx6LWVwNVJiSG9zVTJobno1ZWplendhWXBkTXV0TVZCMIIBIlBMUFRWME5YQV9aU2dzTEFyOFlDZ0N3aFBJSk5OdGV4V3WCAQt6amtCTUZoTmpfZ4IBC1VndnJySGM1QlJZggEiUExvUk9Ndm9kdjRyT0NYZDIxZ2YwQ0Y0eHIzNXlJTmVPeYIBIlBMWjJwc19fN0RoQmJhTU5ab3lXMkhpemw4REc2aWtram-CAQtVVTFXVm5NazRFOIIBIlBMcDZlazJoRGNvTkREUklORmlXR0RsUEtVd1ctZzFIamuCAQtwWWF4MnJ1cEtFWYIBC2xuQTlETXZIdGZJggELb3NLeXZZSjNQUk2CAQtrbTUtMGpodjBKSYIBC1l2cmVIY0hDcFZBggEiUExvUk9Ndm9kdjRyT1kyM1kwQm9Hb0JHZ1Exem1VX01UX7IBBgoECBkQAg%3D%3D"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "medium": {
+    "base_url": "https://medium2.p.rapidapi.com",
+    "auth_headers": ["x-rapidapi-key", "x-rapidapi-host"],
+    "request_parameters": {
+      "/tag/{tag}": ["tag (path)"],
+      "/topfeeds/{tag}/{mode}": ["tag (path)", "mode (path: new | hot | top_week | top_month | top_year | top_all_time)"],
+      "/archived_articles/{tag}": ["tag (path)", "year (query: YYYY)", "month (query: MM)", "next (query: cursor)"],
+      "/search/articles": ["query (query)"],
+      "/article/{article_id}": ["article_id (path)"],
+      "/article/{article_id}/markdown": ["article_id (path)"],
+      "/article/{article_id}/content": ["article_id (path)"],
+      "/article/{article_id}/responses": ["article_id (path)"]
+    },
+    "response_fields": {
+      "article": [
+        "id", "title", "subtitle", "author", "publication_id",
+        "published_at", "last_modified_at", "boosted_at",
+        "tags", "topics", "claps", "voters", "word_count",
+        "responses_count", "reading_time", "url", "unique_slug",
+        "image_url", "lang", "is_series", "is_locked",
+        "is_shortform", "top_highlight",
+        "markdown_endpoint_raw.markdown",
+        "content_endpoint_raw.content",
+        "responses_endpoint_raw.responses"
+      ],
+      "tag": [
+        "tag", "name", "followers", "articles_count",
+        "authors_count", "latest_articles_count",
+        "latest_authors_count", "children"
+      ],
+      "feeds_and_archives": [
+        "topfeeds", "articles", "archived_articles", "count", "next", "year", "month"
+      ]
+    }
+  },
+  "x_tweets": {
+    "base_url": "https://serpapi.com/search.json",
+    "request_parameters": ["engine=google", "q=(site:x.com OR site:twitter.com) inurl:status ...", "tbs (qdr:w | qdr:m | qdr:y)", "hl", "gl", "filter=0", "start", "api_key"],
+    "response_fields": [
+      "position", "title", "link", "snippet", "snippet_highlighted_words",
+      "date", "source", "displayed_link", "redirect_link", "thumbnail",
+      "_tweet_meta.tweet_id", "_tweet_meta.handle", "_tweet_meta.canonical_url",
+      "_tweet_meta.snowflake_published_at_utc", "_tweet_meta.query_file", "_tweet_meta.hl"
+    ]
+  },
+  "newsapi": {
+    "base_url": "https://newsapi.org/v2/everything",
+    "auth_headers": ["X-Api-Key"],
+    "request_parameters": ["q", "language (en | tr)", "sortBy (publishedAt | relevancy | popularity)", "pageSize (1..100)", "from (optional)", "to (optional)", "page (optional)"],
+    "response_fields": [
+      "source.id", "source.name", "author", "title",
+      "description", "url", "urlToImage", "publishedAt", "content"
+    ]
+  },
+  "gnews": {
+    "base_url": "https://gnews.io/api/v4/search",
+    "request_parameters": ["q", "lang (en | tr)", "max (1..10 free tier)", "sortby (publishedAt | relevance)", "apikey", "country (optional)", "from (optional)", "to (optional)"],
+    "response_fields": [
+      "id", "title", "description", "content", "url",
+      "image", "publishedAt", "lang", "source.id", "source.name", "source.url", "source.country"
+    ]
+  },
+  "mediastack": {
+    "base_url": "https://api.apilayer.net/mediastack/v1/news",
+    "request_parameters": ["access_key", "keywords", "languages (en)", "limit (1..100)", "sort (published_desc | popularity)", "offset (optional)", "categories (optional)", "countries (optional)", "date (optional)"],
+    "response_fields": [
+      "author", "title", "description", "url", "source",
+      "image", "category", "language", "country", "published_at"
+    ]
+  },
+  "youtube": {
+    "base_url": "https://serpapi.com/search.json",
+    "request_parameters": {
+      "youtube": ["engine=youtube", "search_query", "hl (en | tr)", "gl (us | tr)", "sp (optional cursor/filter)", "api_key"],
+      "youtube_video": ["engine=youtube_video", "v (video_id)", "hl", "gl", "api_key"],
+      "google_videos": ["engine=google_videos", "q", "hl", "gl", "api_key"]
+    },
+    "response_fields": {
+      "video_item": [
+        "position_on_page", "video_id", "title", "link", "description",
+        "channel.name", "channel.channel_id", "channel.link", "channel.verified",
+        "published_date", "views", "length", "extensions", "chapters", "thumbnail"
+      ],
+      "video_detail": [
+        "video_id", "title", "extracted_views", "extracted_likes", "extracted_comment_count",
+        "published_date", "length_seconds", "category", "description",
+        "chapters", "most_replayed", "transcript", "related_videos"
+      ]
+    }
+  },
+  "google_web_courses_forums": {
+    "base_url": "https://serpapi.com/search.json",
+    "request_parameters": {
+      "google_web_and_courses": ["engine=google", "q", "hl", "gl", "num", "api_key"],
+      "google_forums": ["engine=google_forums", "q", "hl", "gl", "api_key"],
+      "google_scholar": ["engine=google_scholar", "q", "hl", "as_ylo (optional)", "api_key"],
+      "google_news": ["engine=google_news", "q", "hl", "gl", "api_key"]
+    },
+    "response_fields": {
+      "organic_results": [
+        "position", "title", "link", "displayed_link", "source", "snippet",
+        "snippet_highlighted_words", "date", "displayed_meta", "sitelinks",
+        "publication_info", "inline_links", "resources"
+      ],
+      "news_results": [
+        "position", "title", "link", "source.name", "source.authors", "date", "iso_date", "thumbnail"
+      ]
+    }
+  },
+  "google_trends_and_autocomplete": {
+    "base_url": "https://serpapi.com/search.json",
+    "request_parameters": {
+      "google_trends": ["engine=google_trends", "q", "data_type (TIMESERIES | RELATED_QUERIES)", "date (today 3-m | today 12-m)", "geo (optional)", "api_key"],
+      "google_trends_trending_now": ["engine=google_trends_trending_now", "geo (US | TR)", "hours (optional)", "api_key"],
+      "google_autocomplete": ["engine=google_autocomplete", "q", "hl", "gl", "api_key"]
+    },
+    "response_fields": {
+      "trends": [
+        "interest_over_time.timeline_data[].date",
+        "interest_over_time.timeline_data[].timestamp",
+        "interest_over_time.timeline_data[].values[].extracted_value",
+        "related_queries.rising[].query",
+        "related_queries.rising[].extracted_value",
+        "related_queries.top[].query",
+        "trending_searches[].query",
+        "trending_searches[].search_volume",
+        "trending_searches[].increase_percentage",
+        "trending_searches[].trend_breakdown"
+      ],
+      "autocomplete": ["value", "relevance", "type", "serpapi_link"]
+    }
+  }
+}

@@ -1,0 +1,400 @@
+{
+  "search_metadata": {
+    "id": "6b1d1cbb1b6c6eb3a529eb3e",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/tzLAGWENm3pJb1mCLPiESPPVfI64xSnAxtXC5Pys3_k/6b1d1cbb1b6c6eb3a529eb3e.json",
+    "markdown_endpoint": "https://serpapi.com/searches/tzLAGWENm3pJb1mCLPiESPPVfI64xSnAxtXC5Pys3_k/6b1d1cbb1b6c6eb3a529eb3e.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/tzLAGWENm3pJb1mCLPiESPPVfI64xSnAxtXC5Pys3_k/6b1d1cbb1b6c6eb3a529eb3e.json_with_pixel_position",
+    "created_at": "2026-12-12 10:06:51 UTC",
+    "processed_at": "2026-12-12 10:06:51 UTC",
+    "google_url": "https://www.google.com/search?q=%22Flutter+React+Native+Swift%22+tutorial&oq=%22Flutter+React+Native+Swift%22+tutorial&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/tzLAGWENm3pJb1mCLPiESPPVfI64xSnAxtXC5Pys3_k/6b1d1cbb1b6c6eb3a529eb3e.html",
+    "total_time_taken": 12.62
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "\"Flutter React Native Swift\" tutorial",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "\"Flutter React Native Swift\" tutorial",
+    "total_results": 65,
+    "time_taken_displayed": 0.23,
+    "organic_results_state": "Empty showing fixed spelling results",
+    "showing_results_for": "Flutter React Native Swift tutorial",
+    "spelling_fix": "Flutter React Native Swift tutorial"
+  },
+  "ai_overview": {
+    "page_token": "RDhJ2XicjVFLbtswFAR6jnbLjeOPIsmxDRDFU-zEkWMnSlp_shEokpJYfWiTlGRlmbN01Sv0Dj1AT1Mh7QG6eHjAm8HMw8zb91yU2e8Py9SYo54Nh03TDBIpk5wPqCyGRLclHcYy14qmn7WsFOWYpkoWfCAjlOS40ijNMS_RX1CwfzBqa2wjqvEIcYHP54aRfuSviHg5muCxz3ZhAhK96-MwLsysICy_CAWbeZe-adlF2B3kjDN0wjd5ZQxXvSdOqOltiBE17z03IjY9UxmpBMlRkSuJR8R9cO37p_E6Ldg2tPk1KRebW2uc-YJ5UI9SG5xspVfyal2ubTebVqP75_o8juxSwmSpjPRuWo9ah0WTZZL4bga6uZ3nxm-O6_Xdvq6vl9Orm3StxIFP29zORK6K5UO2_RJ70XhPgMXJfurXjh6ROqyCefP8UqWv0bYPm0efBFf2-6caHzbbtuZbdrvQqFAUXwM4CWwC2AEQ8BrwEw9W4D2dun0PHkTSg2B5gGCedCMhAKQpCbmusTOlsTuJrOnk0rHtyEVFYtojdhykS4UtRInhiVQt1px0PfatkYVqzrq40q-rRSOK9iWev04uD3DeyW932WIZl6f5GALXSYKOabD1X9TBQPyginduLCTmV_bp488_as3SAw",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=RDhJ2XicjVFLbtswFAR6jnbLjeOPIsmxDRDFU-zEkWMnSlp_shEokpJYfWiTlGRlmbN01Sv0Dj1AT1Mh7QG6eHjAm8HMw8zb91yU2e8Py9SYo54Nh03TDBIpk5wPqCyGRLclHcYy14qmn7WsFOWYpkoWfCAjlOS40ijNMS_RX1CwfzBqa2wjqvEIcYHP54aRfuSviHg5muCxz3ZhAhK96-MwLsysICy_CAWbeZe-adlF2B3kjDN0wjd5ZQxXvSdOqOltiBE17z03IjY9UxmpBMlRkSuJR8R9cO37p_E6Ldg2tPk1KRebW2uc-YJ5UI9SG5xspVfyal2ubTebVqP75_o8juxSwmSpjPRuWo9ah0WTZZL4bga6uZ3nxm-O6_Xdvq6vl9Orm3StxIFP29zORK6K5UO2_RJ70XhPgMXJfurXjh6ROqyCefP8UqWv0bYPm0efBFf2-6caHzbbtuZbdrvQqFAUXwM4CWwC2AEQ8BrwEw9W4D2dun0PHkTSg2B5gGCedCMhAKQpCbmusTOlsTuJrOnk0rHtyEVFYtojdhykS4UtRInhiVQt1px0PfatkYVqzrq40q-rRSOK9iWev04uD3DeyW932WIZl6f5GALXSYKOabD1X9TBQPyginduLCTmV_bp488_as3SAw"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "What should I learn for mobile development: Flutter, React ...",
+      "link": "https://www.reddit.com/r/learnprogramming/comments/1ku1xbe/what_should_i_learn_for_mobile_development/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.reddit.com/r/learnprogramming/comments/1ku1xbe/what_should_i_learn_for_mobile_development/&sa=U&ved=2ahUKEwimyZfDz82YAxWojIkEHfnqD6AQFnoECCEQAQ&usg=AOvVaw3UcF8zDP3aBUV3Lw1ee8_u",
+      "displayed_link": "2 comments",
+      "date": "1 year ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png",
+      "snippet": "What should I learn for mobile development: Flutter, React Native, or native development (Kotlin/Swift)?. I've been trying to learn React Native ...",
+      "snippet_highlighted_words": [
+        "React Native"
+      ],
+      "sitelinks": {
+        "list": [
+          {
+            "title": "Write cross platform apps with Swift and Flutter ... - Reddit",
+            "link": "https://www.reddit.com/r/swift/comments/16hw4yv/write_cross_platform_apps_with_swift_and_flutter/",
+            "answer_count": 3,
+            "date": "Sep 13, 2023"
+          },
+          {
+            "title": "Flutter, Swift or React Native for Mobile programming ...",
+            "link": "https://www.reddit.com/r/learnprogramming/comments/1i041i7/flutter_swift_or_react_native_for_mobile/",
+            "answer_count": 4,
+            "date": "Jan 13, 2025"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "What should I learn for mobile development: Flutter, React Native, or native development (Kotlin/Swift)?. I've been trying to learn React Native ...",
+          "source_info_link": "https://www.reddit.com/r/learnprogramming/comments/1ku1xbe/what_should_i_learn_for_mobile_development/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmZodHRwczovL3d3dy5yZWRkaXQuY29tL3IvbGVhcm5wcm9ncmFtbWluZy9jb21tZW50cy8xa3UxeGJlL3doYXRfc2hvdWxkX2lfbGVhcm5fZm9yX21vYmlsZV9kZXZlbG9wbWVudC8SBBoCCAAawQQSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAnQQIABAAGAAgACocCgdmbHV0dGVyFaIxmEAaDGl2O3A7Zmx1dHRlciolCgVyZWFjdBUMNKJAGgtyZWFjdG5hdGl2ZRoKaXY7cDtyZWFjdConCgZuYXRpdmUVLli7QBoCanMaB25hdGl2ZXMaC3JlYWN0bmF0aXZlKh0KBXN3aWZ0FY38DkAaA2lvcxoKaXY7cDtzd2lmdCopCgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyZmh0dHBzOi8vd3d3LnJlZGRpdC5jb20vci9sZWFybnByb2dyYW1taW5nL2NvbW1lbnRzLzFrdTF4YmUvd2hhdF9zaG91bGRfaV9sZWFybl9mb3JfbW9iaWxlX2RldmVsb3BtZW50LzpMV2hhdCBzaG91bGQgSSBsZWFybiBmb3IgbW9iaWxlIGRldmVsb3BtZW50OiA8Yj5GbHV0dGVyPC9iPiwgPGI-UmVhY3Q8L2I-IC4uLkKkAVdoYXQgc2hvdWxkIEkgbGVhcm4gZm9yIG1vYmlsZSBkZXZlbG9wbWVudDogRmx1dHRlciwgPGI-UmVhY3QgTmF0aXZlPC9iPiwgb3IgbmF0aXZlIGRldmVsb3BtZW50IChLb3RsaW4vU3dpZnQpPy4gSSYjMzk7dmUgYmVlbiB0cnlpbmcgdG8gbGVhcm4gUmVhY3QgTmF0aXZlJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmZodHRwczovL3d3dy5yZWRkaXQuY29tL3IvbGVhcm5wcm9ncmFtbWluZy9jb21tZW50cy8xa3UxeGJlL3doYXRfc2hvdWxkX2lfbGVhcm5fZm9yX21vYmlsZV9kZXZlbG9wbWVudC8SBBoCCAAawQQSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAnQQIABAAGAAgACocCgdmbHV0dGVyFaIxmEAaDGl2O3A7Zmx1dHRlciolCgVyZWFjdBUMNKJAGgtyZWFjdG5hdGl2ZRoKaXY7cDtyZWFjdConCgZuYXRpdmUVLli7QBoCanMaB25hdGl2ZXMaC3JlYWN0bmF0aXZlKh0KBXN3aWZ0FY38DkAaA2lvcxoKaXY7cDtzd2lmdCopCgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyZmh0dHBzOi8vd3d3LnJlZGRpdC5jb20vci9sZWFybnByb2dyYW1taW5nL2NvbW1lbnRzLzFrdTF4YmUvd2hhdF9zaG91bGRfaV9sZWFybl9mb3JfbW9iaWxlX2RldmVsb3BtZW50LzpMV2hhdCBzaG91bGQgSSBsZWFybiBmb3IgbW9iaWxlIGRldmVsb3BtZW50OiA8Yj5GbHV0dGVyPC9iPiwgPGI-UmVhY3Q8L2I-IC4uLkKkAVdoYXQgc2hvdWxkIEkgbGVhcm4gZm9yIG1vYmlsZSBkZXZlbG9wbWVudDogRmx1dHRlciwgPGI-UmVhY3QgTmF0aXZlPC9iPiwgb3IgbmF0aXZlIGRldmVsb3BtZW50IChLb3RsaW4vU3dpZnQpPy4gSSYjMzk7dmUgYmVlbiB0cnlpbmcgdG8gbGVhcm4gUmVhY3QgTmF0aXZlJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Reddit · r/learnprogramming",
+      "read_more_link": "https://www.reddit.com/r/learnprogramming/comments/1ku1xbe/what_should_i_learn_for_mobile_development/#:~:text=What%20should%20I%20learn%20for,it's%20the%20best%20path%20forward."
+    },
+    {
+      "position": 2,
+      "title": "React Native vs Swift: Which is Best for Your Mobile App ...",
+      "link": "https://dev.to/me_janki/react-native-vs-swift-which-is-best-for-your-mobile-app-development-3hdb",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://dev.to/me_janki/react-native-vs-swift-which-is-best-for-your-mobile-app-development-3hdb&sa=U&ved=2ahUKEwimyZfDz82YAxWojIkEHfnqD6AQFnoECB4QAQ&usg=AOvVaw36AfJI5eyC79A0TGrhZw2z",
+      "displayed_link": "https://dev.to › me_janki",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAbCAMAAABY1h8eAAAAS1BMVEUAAAAAAAAAAAAAAAAGBgYAAAC6urr39_f19fXT09NKSkrj4-P___-wsLCdnZ1cXFzHx8cXFxdlZWV4eHgfHx-RkZGHh4empqYmJiaIq-h1AAAABnRSTlMl6f_T_v6d86gKAAAAp0lEQVR4AcXSRQKEMBAF0VCD9w9u97_ouKFbavsg7lzAToFzl3APw8CF7Oc4wugcjJM0zXJCS9NUeBWAqXxhpUd1o0e0MugkPpgTq28UA4QSDMq-WDKoeCGYGir1SzRfAKM8ifIlSgaUskkpS6zKHEAqFLM552v17Q_7xtTe_2yaNoT-juEP7xnla7vPTWZ8cPDeD0Dv74VA6evzrowjDI_w8N0evfgbpM4OMGs0DpUAAAAASUVORK5CYII.png",
+      "date": "Nov 29, 2023",
+      "snippet": "React Native and Swift have very large, vibrant developer communities that provide help, tutorials, and open-source libraries.",
+      "snippet_highlighted_words": [
+        "React Native and Swift"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "React Native and Swift have very large, vibrant developer communities that provide help, tutorials, and open-source libraries.",
+          "source_info_link": "https://dev.to/me_janki/react-native-vs-swift-which-is-best-for-your-mobile-app-development-3hdb",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAbCAMAAABY1h8eAAAAS1BMVEUAAAAAAAAAAAAAAAAGBgYAAAC6urr39_f19fXT09NKSkrj4-P___-wsLCdnZ1cXFzHx8cXFxdlZWV4eHgfHx-RkZGHh4empqYmJiaIq-h1AAAABnRSTlMl6f_T_v6d86gKAAAAp0lEQVR4AcXSRQKEMBAF0VCD9w9u97_ouKFbavsg7lzAToFzl3APw8CF7Oc4wugcjJM0zXJCS9NUeBWAqXxhpUd1o0e0MugkPpgTq28UA4QSDMq-WDKoeCGYGir1SzRfAKM8ifIlSgaUskkpS6zKHEAqFLM552v17Q_7xtTe_2yaNoT-juEP7xnla7vPTWZ8cPDeD0Dv74VA6evzrowjDI_w8N0evfgbpM4OMGs0DpUAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmBodHRwczovL2Rldi50by9tZV9qYW5raS9yZWFjdC1uYXRpdmUtdnMtc3dpZnQtd2hpY2gtaXMtYmVzdC1mb3IteW91ci1tb2JpbGUtYXBwLWRldmVsb3BtZW50LTNoZGISBBoCCAAamgQSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA9gMIABAAGAAgACocCgdmbHV0dGVyFf58yT4aDGl2O3A7Zmx1dHRlciolCgVyZWFjdBWMsclAGgtyZWFjdG5hdGl2ZRoKaXY7cDtyZWFjdConCgZuYXRpdmUVeNTMQBoCanMaB25hdGl2ZXMaC3JlYWN0bmF0aXZlKh0KBXN3aWZ0FZRXwUAaA2lvcxoKaXY7cDtzd2lmdCopCgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyYGh0dHBzOi8vZGV2LnRvL21lX2phbmtpL3JlYWN0LW5hdGl2ZS12cy1zd2lmdC13aGljaC1pcy1iZXN0LWZvci15b3VyLW1vYmlsZS1hcHAtZGV2ZWxvcG1lbnQtM2hkYjpKPGI-UmVhY3QgTmF0aXZlPC9iPiB2cyA8Yj5Td2lmdDwvYj46IFdoaWNoIGlzIEJlc3QgZm9yIFlvdXIgTW9iaWxlIEFwcCAuLi5ChQE8Yj5SZWFjdCBOYXRpdmUgYW5kIFN3aWZ0PC9iPiBoYXZlIHZlcnkgbGFyZ2UsIHZpYnJhbnQgZGV2ZWxvcGVyIGNvbW11bml0aWVzIHRoYXQgcHJvdmlkZSBoZWxwLCB0dXRvcmlhbHMsIGFuZCBvcGVuLXNvdXJjZSBsaWJyYXJpZXMuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmBodHRwczovL2Rldi50by9tZV9qYW5raS9yZWFjdC1uYXRpdmUtdnMtc3dpZnQtd2hpY2gtaXMtYmVzdC1mb3IteW91ci1tb2JpbGUtYXBwLWRldmVsb3BtZW50LTNoZGISBBoCCAAamgQSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA9gMIABAAGAAgACocCgdmbHV0dGVyFf58yT4aDGl2O3A7Zmx1dHRlciolCgVyZWFjdBWMsclAGgtyZWFjdG5hdGl2ZRoKaXY7cDtyZWFjdConCgZuYXRpdmUVeNTMQBoCanMaB25hdGl2ZXMaC3JlYWN0bmF0aXZlKh0KBXN3aWZ0FZRXwUAaA2lvcxoKaXY7cDtzd2lmdCopCgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyYGh0dHBzOi8vZGV2LnRvL21lX2phbmtpL3JlYWN0LW5hdGl2ZS12cy1zd2lmdC13aGljaC1pcy1iZXN0LWZvci15b3VyLW1vYmlsZS1hcHAtZGV2ZWxvcG1lbnQtM2hkYjpKPGI-UmVhY3QgTmF0aXZlPC9iPiB2cyA8Yj5Td2lmdDwvYj46IFdoaWNoIGlzIEJlc3QgZm9yIFlvdXIgTW9iaWxlIEFwcCAuLi5ChQE8Yj5SZWFjdCBOYXRpdmUgYW5kIFN3aWZ0PC9iPiBoYXZlIHZlcnkgbGFyZ2UsIHZpYnJhbnQgZGV2ZWxvcGVyIGNvbW11bml0aWVzIHRoYXQgcHJvdmlkZSBoZWxwLCB0dXRvcmlhbHMsIGFuZCBvcGVuLXNvdXJjZSBsaWJyYXJpZXMuIgIQAUgAWABoAA",
+      "source": "DEV Community"
+    },
+    {
+      "position": 3,
+      "title": "Cross-Platform App Development: React Native vs. Flutter ...",
+      "link": "https://blog.chaosology.com/en-us/cross-platform-app-development-react-native-vs.-flutter-vs.-swift-which-is-best",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://blog.chaosology.com/en-us/cross-platform-app-development-react-native-vs.-flutter-vs.-swift-which-is-best&sa=U&ved=2ahUKEwimyZfDz82YAxWojIkEHfnqD6AQFnoECCwQAQ&usg=AOvVaw2IgSKbZTDljThL_bMGE6KN",
+      "displayed_link": "https://blog.chaosology.com › en-us › cross-platform-a...",
+      "favicon": "https://serpapi.com/searches/6b1d1cbb1b6c6eb3a529eb3e/images/0b2k-O6SaB62haaazialkQjrk9gfKf-hgRbujO_TAK8.png",
+      "date": "Feb 20, 2025",
+      "snippet": "This comprehensive guide compares these three technologies informed decision for your next project.",
+      "snippet_highlighted_words": [
+        "guide"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This comprehensive guide compares these three technologies informed decision for your next project.",
+          "source_info_link": "https://blog.chaosology.com/en-us/cross-platform-app-development-react-native-vs.-flutter-vs.-swift-which-is-best",
+          "icon": "https://serpapi.com/searches/6b1d1cbb1b6c6eb3a529eb3e/images/0b2k-O6SaB62haaazialkUc2ZouFD_MFVmeahhc-bD9Cfs5AVG7dO6Td2TMLWS97.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CnFodHRwczovL2Jsb2cuY2hhb3NvbG9neS5jb20vZW4tdXMvY3Jvc3MtcGxhdGZvcm0tYXBwLWRldmVsb3BtZW50LXJlYWN0LW5hdGl2ZS12cy4tZmx1dHRlci12cy4tc3dpZnQtd2hpY2gtaXMtYmVzdBIEGgIIABqcBBIAGgAiACoAMgYIAhICdXM6AEIECAEQAEoAWgByAHoAgkD4AwgAEAAYACAAKhwKB2ZsdXR0ZXIVaFrPQBoMaXY7cDtmbHV0dGVyKiUKBXJlYWN0FZji2kAaC3JlYWN0bmF0aXZlGgppdjtwO3JlYWN0KicKBm5hdGl2ZRXR1u9AGgJqcxoHbmF0aXZlcxoLcmVhY3RuYXRpdmUqHQoFc3dpZnQV7w3XQBoDaW9zGgppdjtwO3N3aWZ0KikKCHR1dG9yaWFsFQAAAAAaBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFsczJxaHR0cHM6Ly9ibG9nLmNoYW9zb2xvZ3kuY29tL2VuLXVzL2Nyb3NzLXBsYXRmb3JtLWFwcC1kZXZlbG9wbWVudC1yZWFjdC1uYXRpdmUtdnMuLWZsdXR0ZXItdnMuLXN3aWZ0LXdoaWNoLWlzLWJlc3Q6VzxiPlJlYWN0IE5hdGl2ZTwvYj4gdnMuIDxiPkZsdXR0ZXI8L2I-IHZzLiA8Yj5Td2lmdDwvYj4g4oCTIFdoaWNoIGlzIEJlc3Q_IC0gQ2hhb3NvbG9neUJqVGhpcyBjb21wcmVoZW5zaXZlIDxiPmd1aWRlPC9iPiBjb21wYXJlcyB0aGVzZSB0aHJlZSB0ZWNobm9sb2dpZXMgaW5mb3JtZWQgZGVjaXNpb24gZm9yIHlvdXIgbmV4dCBwcm9qZWN0LiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CnFodHRwczovL2Jsb2cuY2hhb3NvbG9neS5jb20vZW4tdXMvY3Jvc3MtcGxhdGZvcm0tYXBwLWRldmVsb3BtZW50LXJlYWN0LW5hdGl2ZS12cy4tZmx1dHRlci12cy4tc3dpZnQtd2hpY2gtaXMtYmVzdBIEGgIIABqcBBIAGgAiACoAMgYIAhICdXM6AEIECAEQAEoAWgByAHoAgkD4AwgAEAAYACAAKhwKB2ZsdXR0ZXIVaFrPQBoMaXY7cDtmbHV0dGVyKiUKBXJlYWN0FZji2kAaC3JlYWN0bmF0aXZlGgppdjtwO3JlYWN0KicKBm5hdGl2ZRXR1u9AGgJqcxoHbmF0aXZlcxoLcmVhY3RuYXRpdmUqHQoFc3dpZnQV7w3XQBoDaW9zGgppdjtwO3N3aWZ0KikKCHR1dG9yaWFsFQAAAAAaBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFsczJxaHR0cHM6Ly9ibG9nLmNoYW9zb2xvZ3kuY29tL2VuLXVzL2Nyb3NzLXBsYXRmb3JtLWFwcC1kZXZlbG9wbWVudC1yZWFjdC1uYXRpdmUtdnMuLWZsdXR0ZXItdnMuLXN3aWZ0LXdoaWNoLWlzLWJlc3Q6VzxiPlJlYWN0IE5hdGl2ZTwvYj4gdnMuIDxiPkZsdXR0ZXI8L2I-IHZzLiA8Yj5Td2lmdDwvYj4g4oCTIFdoaWNoIGlzIEJlc3Q_IC0gQ2hhb3NvbG9neUJqVGhpcyBjb21wcmVoZW5zaXZlIDxiPmd1aWRlPC9iPiBjb21wYXJlcyB0aGVzZSB0aHJlZSB0ZWNobm9sb2dpZXMgaW5mb3JtZWQgZGVjaXNpb24gZm9yIHlvdXIgbmV4dCBwcm9qZWN0LiICEAFIAFgAaAA",
+      "source": "Chaosology"
+    },
+    {
+      "position": 4,
+      "title": "Flutter vs react native vs native 2026 | Level Up Coding",
+      "link": "https://levelup.gitconnected.com/flutter-just-beat-native-ios-performance-and-the-2026-benchmarks-prove-it-254e70fe7459",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://levelup.gitconnected.com/flutter-just-beat-native-ios-performance-and-the-2026-benchmarks-prove-it-254e70fe7459&sa=U&ved=2ahUKEwimyZfDz82YAxWojIkEHfnqD6AQFnoECC4QAQ&usg=AOvVaw35KIwzW_bA7r0OEvZ2iIXp",
+      "displayed_link": "https://levelup.gitconnected.com › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAABwcHCoqKifn58bGxt8fHzKysr___8rKyv5-fnW1tbp6emQkJCsrKxaWlq0tLTBwcE-Pj777dpoAAAABnRSTlMAS8D5_5mXKh4CAAAA3ElEQVR4AXzRUQ6EIAwEUNRZClgFQb3_UbfQEDUbd76qL5WMGGOGccJPpnEwkg9e8pE9vGYw4zuOZnrHyeBPFC055zw0wTkKN8TMzEHHZWWOuCMJJh03QXpgrlr0IzLmB-6L4KzHZ0Ub947-EF3q4rI3zByuzSLogDOiYeCICxGZVxmsYuR8x9DaJFQkL3UoX-iTvNg2xbPVvrB37ZgfeGr7_tl0Q_2HXjEjSe0HWnlWJGz1DEXEAsla2lyXcIj2K6O6Wvr1kQXCnL7DG9l4kwneBIY3aeJN1HizAwDOfRO3mlC3PQAAAABJRU5ErkJggg.png",
+      "date": "Mar 12, 2026",
+      "snippet": "A data-driven breakdown of Flutter (Impeller), React Native (New Architecture), and Native Swift/Kotlin performance in 2026 — with real numbers ...",
+      "snippet_highlighted_words": [
+        "React Native"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A data-driven breakdown of Flutter (Impeller), React Native (New Architecture), and Native Swift/Kotlin performance in 2026 — with real numbers ...",
+          "source_info_link": "https://levelup.gitconnected.com/flutter-just-beat-native-ios-performance-and-the-2026-benchmarks-prove-it-254e70fe7459",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAABwcHCoqKifn58bGxt8fHzKysr___8rKyv5-fnW1tbp6emQkJCsrKxaWlq0tLTBwcE-Pj777dpoAAAABnRSTlMAS8D5_5mXKh4CAAAA3ElEQVR4AXzRUQ6EIAwEUNRZClgFQb3_UbfQEDUbd76qL5WMGGOGccJPpnEwkg9e8pE9vGYw4zuOZnrHyeBPFC055zw0wTkKN8TMzEHHZWWOuCMJJh03QXpgrlr0IzLmB-6L4KzHZ0Ub947-EF3q4rI3zByuzSLogDOiYeCICxGZVxmsYuR8x9DaJFQkL3UoX-iTvNg2xbPVvrB37ZgfeGr7_tl0Q_2HXjEjSe0HWnlWJGz1DEXEAsla2lyXcIj2K6O6Wvr1kQXCnL7DG9l4kwneBIY3aeJN1HizAwDOfRO3mlC3PQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CndodHRwczovL2xldmVsdXAuZ2l0Y29ubmVjdGVkLmNvbS9mbHV0dGVyLWp1c3QtYmVhdC1uYXRpdmUtaW9zLXBlcmZvcm1hbmNlLWFuZC10aGUtMjAyNi1iZW5jaG1hcmtzLXByb3ZlLWl0LTI1NGU3MGZlNzQ1ORIEGgIIABrLBBICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKUECAAQABgAIAAqHAoHZmx1dHRlchVIvbxAGgxpdjtwO2ZsdXR0ZXIqJQoFcmVhY3QVriCMQBoLcmVhY3RuYXRpdmUaCml2O3A7cmVhY3QqJwoGbmF0aXZlFXSNx0AaAmpzGgduYXRpdmVzGgtyZWFjdG5hdGl2ZSodCgVzd2lmdBUkiRBAGgNpb3MaCml2O3A7c3dpZnQqKQoIdHV0b3JpYWwVAAAAABoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMndodHRwczovL2xldmVsdXAuZ2l0Y29ubmVjdGVkLmNvbS9mbHV0dGVyLWp1c3QtYmVhdC1uYXRpdmUtaW9zLXBlcmZvcm1hbmNlLWFuZC10aGUtMjAyNi1iZW5jaG1hcmtzLXByb3ZlLWl0LTI1NGU3MGZlNzQ1OTpGPGI-Rmx1dHRlcjwvYj4gdnMgPGI-cmVhY3QgbmF0aXZlPC9iPiB2cyBuYXRpdmUgMjAyNiB8IExldmVsIFVwIENvZGluZ0KhAUEgZGF0YS1kcml2ZW4gYnJlYWtkb3duIG9mIEZsdXR0ZXIgKEltcGVsbGVyKSwgPGI-UmVhY3QgTmF0aXZlPC9iPiAoTmV3IEFyY2hpdGVjdHVyZSksIGFuZCBOYXRpdmUgU3dpZnQvS290bGluIHBlcmZvcm1hbmNlIGluIDIwMjYg4oCUIHdpdGggcmVhbCBudW1iZXJzJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CndodHRwczovL2xldmVsdXAuZ2l0Y29ubmVjdGVkLmNvbS9mbHV0dGVyLWp1c3QtYmVhdC1uYXRpdmUtaW9zLXBlcmZvcm1hbmNlLWFuZC10aGUtMjAyNi1iZW5jaG1hcmtzLXByb3ZlLWl0LTI1NGU3MGZlNzQ1ORIEGgIIABrLBBICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKUECAAQABgAIAAqHAoHZmx1dHRlchVIvbxAGgxpdjtwO2ZsdXR0ZXIqJQoFcmVhY3QVriCMQBoLcmVhY3RuYXRpdmUaCml2O3A7cmVhY3QqJwoGbmF0aXZlFXSNx0AaAmpzGgduYXRpdmVzGgtyZWFjdG5hdGl2ZSodCgVzd2lmdBUkiRBAGgNpb3MaCml2O3A7c3dpZnQqKQoIdHV0b3JpYWwVAAAAABoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMndodHRwczovL2xldmVsdXAuZ2l0Y29ubmVjdGVkLmNvbS9mbHV0dGVyLWp1c3QtYmVhdC1uYXRpdmUtaW9zLXBlcmZvcm1hbmNlLWFuZC10aGUtMjAyNi1iZW5jaG1hcmtzLXByb3ZlLWl0LTI1NGU3MGZlNzQ1OTpGPGI-Rmx1dHRlcjwvYj4gdnMgPGI-cmVhY3QgbmF0aXZlPC9iPiB2cyBuYXRpdmUgMjAyNiB8IExldmVsIFVwIENvZGluZ0KhAUEgZGF0YS1kcml2ZW4gYnJlYWtkb3duIG9mIEZsdXR0ZXIgKEltcGVsbGVyKSwgPGI-UmVhY3QgTmF0aXZlPC9iPiAoTmV3IEFyY2hpdGVjdHVyZSksIGFuZCBOYXRpdmUgU3dpZnQvS290bGluIHBlcmZvcm1hbmNlIGluIDIwMjYg4oCUIHdpdGggcmVhbCBudW1iZXJzJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Level Up Coding"
+    },
+    {
+      "position": 5,
+      "title": "Is it important for an iOS developer to learn Flutter or React ...",
+      "link": "https://www.quora.com/Is-it-important-for-an-iOS-developer-to-learn-Flutter-or-React-Native",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.quora.com/Is-it-important-for-an-iOS-developer-to-learn-Flutter-or-React-Native&sa=U&ved=2ahUKEwimyZfDz82YAxWojIkEHfnqD6AQFnoECDQQAQ&usg=AOvVaw1fhWZc98ve6Npg-qmjc22J",
+      "displayed_link": "30+ answers",
+      "date": "8 years ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEVHcEy4Kia5Kie5Kie5Kia5Kie5Kye5Kya5Kia5Kya5Kye5Kye5Kia5Kie5Kye4KybpLYg9AAAAEHRSTlMADBsoY5-1xoDS-f_mdeg3NaD4rAAAALBJREFUeAFjIAIwKhsJIHjMrullIQZwuc7Vu3fvmgGTFwfygPxCqOTs3WCwUwAiuXv3ntirp3fvhkh37d7XyMAg8Xr3CrCxs3cfAdF-u3eCDGdZvbsBxOXYvcsBSInu3iMANvH07kAgpbZ7K8SG6N1JQNJ8914I9_buYjQummI0o9AsgjjjCcwZEEfugToS1QuJKB7cPR_mfaiHP8ADBwyS4EFXDgKN8IA1BgEBAuEPAM0eYq2VgXsvAAAAAElFTkSuQmCC.png",
+      "snippet": "Is it important for an iOS developer to learn Flutter or React Native?",
+      "about_this_result": {
+        "source": {
+          "description": "The best way to start with is, First start learning the native platform - Android, iOS (ObjectiveC or Swift). For iOS, swift is easier compared ...",
+          "source_info_link": "https://www.quora.com/Is-it-important-for-an-iOS-developer-to-learn-Flutter-or-React-Native",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEVHcEy4Kia5Kie5Kie5Kia5Kie5Kye5Kya5Kia5Kya5Kye5Kye5Kia5Kie5Kye4KybpLYg9AAAAEHRSTlMADBsoY5-1xoDS-f_mdeg3NaD4rAAAALBJREFUeAFjIAIwKhsJIHjMrullIQZwuc7Vu3fvmgGTFwfygPxCqOTs3WCwUwAiuXv3ntirp3fvhkh37d7XyMAg8Xr3CrCxs3cfAdF-u3eCDGdZvbsBxOXYvcsBSInu3iMANvH07kAgpbZ7K8SG6N1JQNJ8914I9_buYjQummI0o9AsgjjjCcwZEEfugToS1QuJKB7cPR_mfaiHP8ADBwyS4EFXDgKN8IA1BgEBAuEPAM0eYq2VgXsvAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CltodHRwczovL3d3dy5xdW9yYS5jb20vSXMtaXQtaW1wb3J0YW50LWZvci1hbi1pT1MtZGV2ZWxvcGVyLXRvLWxlYXJuLUZsdXR0ZXItb3ItUmVhY3QtTmF0aXZlEgQaAggAGtgEEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLQECAAQABgAIAAqHAoHZmx1dHRlchVNmcVAGgxpdjtwO2ZsdXR0ZXIqJQoFcmVhY3QVOu25QBoLcmVhY3RuYXRpdmUaCml2O3A7cmVhY3QqJwoGbmF0aXZlFUoXhkAaAmpzGgduYXRpdmVzGgtyZWFjdG5hdGl2ZSodCgVzd2lmdBWLNC4_GgNpb3MaCml2O3A7c3dpZnQqKQoIdHV0b3JpYWwV-YFZOxoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMltodHRwczovL3d3dy5xdW9yYS5jb20vSXMtaXQtaW1wb3J0YW50LWZvci1hbi1pT1MtZGV2ZWxvcGVyLXRvLWxlYXJuLUZsdXR0ZXItb3ItUmVhY3QtTmF0aXZlOldJcyBpdCBpbXBvcnRhbnQgZm9yIGFuIDxiPmlPUzwvYj4gZGV2ZWxvcGVyIHRvIGxlYXJuIDxiPkZsdXR0ZXI8L2I-IG9yIDxiPlJlYWN0PC9iPiAuLi5CuwFUaGUgYmVzdCB3YXkgdG8gc3RhcnQgd2l0aCBpcywgRmlyc3Qgc3RhcnQgbGVhcm5pbmcgdGhlIDxiPm5hdGl2ZTwvYj4gcGxhdGZvcm0gLSBBbmRyb2lkLCA8Yj5pT1M8L2I-IChPYmplY3RpdmVDIG9yIDxiPlN3aWZ0PC9iPikuIEZvciA8Yj5pT1M8L2I-LCA8Yj5zd2lmdDwvYj4gaXMgZWFzaWVyIGNvbXBhcmVkJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CltodHRwczovL3d3dy5xdW9yYS5jb20vSXMtaXQtaW1wb3J0YW50LWZvci1hbi1pT1MtZGV2ZWxvcGVyLXRvLWxlYXJuLUZsdXR0ZXItb3ItUmVhY3QtTmF0aXZlEgQaAggAGtgEEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLQECAAQABgAIAAqHAoHZmx1dHRlchVNmcVAGgxpdjtwO2ZsdXR0ZXIqJQoFcmVhY3QVOu25QBoLcmVhY3RuYXRpdmUaCml2O3A7cmVhY3QqJwoGbmF0aXZlFUoXhkAaAmpzGgduYXRpdmVzGgtyZWFjdG5hdGl2ZSodCgVzd2lmdBWLNC4_GgNpb3MaCml2O3A7c3dpZnQqKQoIdHV0b3JpYWwV-YFZOxoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMltodHRwczovL3d3dy5xdW9yYS5jb20vSXMtaXQtaW1wb3J0YW50LWZvci1hbi1pT1MtZGV2ZWxvcGVyLXRvLWxlYXJuLUZsdXR0ZXItb3ItUmVhY3QtTmF0aXZlOldJcyBpdCBpbXBvcnRhbnQgZm9yIGFuIDxiPmlPUzwvYj4gZGV2ZWxvcGVyIHRvIGxlYXJuIDxiPkZsdXR0ZXI8L2I-IG9yIDxiPlJlYWN0PC9iPiAuLi5CuwFUaGUgYmVzdCB3YXkgdG8gc3RhcnQgd2l0aCBpcywgRmlyc3Qgc3RhcnQgbGVhcm5pbmcgdGhlIDxiPm5hdGl2ZTwvYj4gcGxhdGZvcm0gLSBBbmRyb2lkLCA8Yj5pT1M8L2I-IChPYmplY3RpdmVDIG9yIDxiPlN3aWZ0PC9iPikuIEZvciA8Yj5pT1M8L2I-LCA8Yj5zd2lmdDwvYj4gaXMgZWFzaWVyIGNvbXBhcmVkJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Quora"
+    },
+    {
+      "position": 6,
+      "title": "Deep dive into Cross-platform | Flutter destroys ReactNative?",
+      "link": "https://www.youtube.com/watch?v=GmyMZMchR-0",
+      "displayed_link": "8.5K+ views",
+      "date": "1 year ago",
+      "thumbnail": "https://serpapi.com/searches/6b1d1cbb1b6c6eb3a529eb3e/images/0b2k-O6SaB62haaazialkdAus06Lrj5flJXW8qRNYZ0.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "Finally, after a month of research and prep, here I present a deep dive into why Flutter consistently outperforms React Native in benchmarks ...",
+      "duration": "27:27",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Intro",
+          "link": "https://www.youtube.com/watch?v=GmyMZMchR-0&t=0"
+        },
+        {
+          "time": "01:32",
+          "title": "How native code works on platforms",
+          "link": "https://www.youtube.com/watch?v=GmyMZMchR-0&t=92"
+        },
+        {
+          "time": "09:46",
+          "title": "Flutter Internals and why its fast",
+          "link": "https://www.youtube.com/watch?v=GmyMZMchR-0&t=586"
+        },
+        {
+          "time": "15:47",
+          "title": "ReactNative Internals and why its slow",
+          "link": "https://www.youtube.com/watch?v=GmyMZMchR-0&t=947"
+        },
+        {
+          "time": "22:00",
+          "title": "Kotlin Multi Platform world",
+          "link": "https://www.youtube.com/watch?v=GmyMZMchR-0&t=1320"
+        }
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Finally, after a month of research and prep, here I present a deep dive into why Flutter consistently outperforms React Native in benchmarks ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUdteU1aTWNoUi0wEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUdteU1aTWNoUi0wEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQ-67qeMdow6eDCHKVrcL3txm_voEPGD75xiQ",
+      "source": "YouTube · 100 GB"
+    },
+    {
+      "position": 7,
+      "title": "What should I learn for cross-platform development, React ...",
+      "link": "https://www.quora.com/What-should-I-learn-for-cross-platform-development-React-Native-or-Flutter",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.quora.com/What-should-I-learn-for-cross-platform-development-React-Native-or-Flutter&sa=U&ved=2ahUKEwimyZfDz82YAxWojIkEHfnqD6AQFnoECDIQAQ&usg=AOvVaw2JDCkCOVvx4jw5fabMKxh4",
+      "displayed_link": "30+ answers",
+      "date": "8 years ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEVHcEy4Kia5Kie5Kie5Kia5Kie5Kye5Kya5Kia5Kya5Kye5Kye5Kia5Kie5Kye4KybpLYg9AAAAEHRSTlMADBsoY5-1xoDS-f_mdeg3NaD4rAAAALBJREFUeAFjIAIwKhsJIHjMrullIQZwuc7Vu3fvmgGTFwfygPxCqOTs3WCwUwAiuXv3ntirp3fvhkh37d7XyMAg8Xr3CrCxs3cfAdF-u3eCDGdZvbsBxOXYvcsBSInu3iMANvH07kAgpbZ7K8SG6N1JQNJ8914I9_buYjQummI0o9AsgjjjCcwZEEfugToS1QuJKB7cPR_mfaiHP8ADBwyS4EFXDgKN8IA1BgEBAuEPAM0eYq2VgXsvAAAAAElFTkSuQmCC.png",
+      "snippet": "What should I learn for cross-platform development, React Native or Flutter?",
+      "about_this_result": {
+        "source": {
+          "description": "Flutter uses dart and dart is an easy language to learn. Flutter is used to build cross platform iOS and Android apps.",
+          "source_info_link": "https://www.quora.com/What-should-I-learn-for-cross-platform-development-React-Native-or-Flutter",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEVHcEy4Kia5Kie5Kie5Kia5Kie5Kye5Kya5Kia5Kya5Kye5Kye5Kia5Kie5Kye4KybpLYg9AAAAEHRSTlMADBsoY5-1xoDS-f_mdeg3NaD4rAAAALBJREFUeAFjIAIwKhsJIHjMrullIQZwuc7Vu3fvmgGTFwfygPxCqOTs3WCwUwAiuXv3ntirp3fvhkh37d7XyMAg8Xr3CrCxs3cfAdF-u3eCDGdZvbsBxOXYvcsBSInu3iMANvH07kAgpbZ7K8SG6N1JQNJ8914I9_buYjQummI0o9AsgjjjCcwZEEfugToS1QuJKB7cPR_mfaiHP8ADBwyS4EFXDgKN8IA1BgEBAuEPAM0eYq2VgXsvAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmBodHRwczovL3d3dy5xdW9yYS5jb20vV2hhdC1zaG91bGQtSS1sZWFybi1mb3ItY3Jvc3MtcGxhdGZvcm0tZGV2ZWxvcG1lbnQtUmVhY3QtTmF0aXZlLW9yLUZsdXR0ZXISBBoCCAAaiwQSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA5wMIABAAGAAgACocCgdmbHV0dGVyFX8IwkAaDGl2O3A7Zmx1dHRlciolCgVyZWFjdBUWMa1AGgtyZWFjdG5hdGl2ZRoKaXY7cDtyZWFjdConCgZuYXRpdmUVMCWxQBoCanMaB25hdGl2ZXMaC3JlYWN0bmF0aXZlKh0KBXN3aWZ0FXOBEz8aA2lvcxoKaXY7cDtzd2lmdCopCgh0dXRvcmlhbBUaWHY8GgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyYGh0dHBzOi8vd3d3LnF1b3JhLmNvbS9XaGF0LXNob3VsZC1JLWxlYXJuLWZvci1jcm9zcy1wbGF0Zm9ybS1kZXZlbG9wbWVudC1SZWFjdC1OYXRpdmUtb3ItRmx1dHRlcjpEV2hhdCBzaG91bGQgSSBsZWFybiBmb3IgY3Jvc3MtcGxhdGZvcm0gZGV2ZWxvcG1lbnQsIDxiPlJlYWN0PC9iPiAuLi5CfTxiPkZsdXR0ZXI8L2I-IHVzZXMgZGFydCBhbmQgZGFydCBpcyBhbiBlYXN5IGxhbmd1YWdlIHRvIGxlYXJuLiBGbHV0dGVyIGlzIHVzZWQgdG8gYnVpbGQgY3Jvc3MgcGxhdGZvcm0gaU9TIGFuZCBBbmRyb2lkIGFwcHMuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmBodHRwczovL3d3dy5xdW9yYS5jb20vV2hhdC1zaG91bGQtSS1sZWFybi1mb3ItY3Jvc3MtcGxhdGZvcm0tZGV2ZWxvcG1lbnQtUmVhY3QtTmF0aXZlLW9yLUZsdXR0ZXISBBoCCAAaiwQSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA5wMIABAAGAAgACocCgdmbHV0dGVyFX8IwkAaDGl2O3A7Zmx1dHRlciolCgVyZWFjdBUWMa1AGgtyZWFjdG5hdGl2ZRoKaXY7cDtyZWFjdConCgZuYXRpdmUVMCWxQBoCanMaB25hdGl2ZXMaC3JlYWN0bmF0aXZlKh0KBXN3aWZ0FXOBEz8aA2lvcxoKaXY7cDtzd2lmdCopCgh0dXRvcmlhbBUaWHY8GgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyYGh0dHBzOi8vd3d3LnF1b3JhLmNvbS9XaGF0LXNob3VsZC1JLWxlYXJuLWZvci1jcm9zcy1wbGF0Zm9ybS1kZXZlbG9wbWVudC1SZWFjdC1OYXRpdmUtb3ItRmx1dHRlcjpEV2hhdCBzaG91bGQgSSBsZWFybiBmb3IgY3Jvc3MtcGxhdGZvcm0gZGV2ZWxvcG1lbnQsIDxiPlJlYWN0PC9iPiAuLi5CfTxiPkZsdXR0ZXI8L2I-IHVzZXMgZGFydCBhbmQgZGFydCBpcyBhbiBlYXN5IGxhbmd1YWdlIHRvIGxlYXJuLiBGbHV0dGVyIGlzIHVzZWQgdG8gYnVpbGQgY3Jvc3MgcGxhdGZvcm0gaU9TIGFuZCBBbmRyb2lkIGFwcHMuIgIQAUgAWABoAA",
+      "source": "Quora"
+    },
+    {
+      "position": 8,
+      "title": "Why React Native and Flutter Outperform Kotlin and Swift",
+      "link": "https://www.f22labs.com/blogs/why-do-react-native-flutter-outperform-kotlin-swift/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.f22labs.com/blogs/why-do-react-native-flutter-outperform-kotlin-swift/&sa=U&ved=2ahUKEwimyZfDz82YAxWojIkEHfnqD6AQFnoECDAQAQ&usg=AOvVaw1pJlB_j2YxMkTgJoi1wb3P",
+      "displayed_link": "https://www.f22labs.com › blogs › why-do-react-native...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA-UlEQVR4Ab3SIYyDQBCF4dX1SS0OU3MWQUKyBrdiRtag1q7CYutTf6oab0iqzyPRuBrsvnuhJA2hnLv-ZpL32THxjz6CwD7ifsMeYiqLEXtYOzkDbxGdiJaXt4ixCqJF8oMtAnUIlcuyrwlb_PYhhJzoN4je0rzNsvzQYo2IokRV4smMWGPjiF60JCZ2hbhbJSojpocrXoiHFaIXYpmd0tT0eGFwStS5nJikEQviViqrZEaXsmO9IIZCuZ2dm63Mj1TT4Ymeq23idClEbD2iMdTDgn0hRQs2-HMP1pnEtDNSrzIgMrD5jrkiLjhNiKuAxxMZZlvrP_7tL8xRgmdNySh0AAAAAElFTkSuQmCC.png",
+      "date": "Aug 20, 2026",
+      "snippet": "React Native and Flutter do not automatically produce faster apps than Kotlin or Swift. Their advantage appears elsewhere: one product team ...",
+      "snippet_highlighted_words": [
+        "React Native",
+        "Flutter",
+        "Swift"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "React Native Vs Flutter Vs...",
+            "link": "https://www.f22labs.com/blogs/why-do-react-native-flutter-outperform-kotlin-swift/#:~:text=React%20Native%20vs%20Flutter%20vs%20Native%20Development"
+          },
+          {
+            "title": "Security Depends On The...",
+            "link": "https://www.f22labs.com/blogs/why-do-react-native-flutter-outperform-kotlin-swift/#:~:text=Security%20Depends%20on%20the%20Implementation"
+          },
+          {
+            "title": "Frequently Asked Questions",
+            "link": "https://www.f22labs.com/blogs/why-do-react-native-flutter-outperform-kotlin-swift/#:~:text=Frequently%20Asked%20Questions"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "React Native and Flutter do not automatically produce faster apps than Kotlin or Swift. Their advantage appears elsewhere: one product team ...",
+          "source_info_link": "https://www.f22labs.com/blogs/why-do-react-native-flutter-outperform-kotlin-swift/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA-UlEQVR4Ab3SIYyDQBCF4dX1SS0OU3MWQUKyBrdiRtag1q7CYutTf6oab0iqzyPRuBrsvnuhJA2hnLv-ZpL32THxjz6CwD7ifsMeYiqLEXtYOzkDbxGdiJaXt4ixCqJF8oMtAnUIlcuyrwlb_PYhhJzoN4je0rzNsvzQYo2IokRV4smMWGPjiF60JCZ2hbhbJSojpocrXoiHFaIXYpmd0tT0eGFwStS5nJikEQviViqrZEaXsmO9IIZCuZ2dm63Mj1TT4Ymeq23idClEbD2iMdTDgn0hRQs2-HMP1pnEtDNSrzIgMrD5jrkiLjhNiKuAxxMZZlvrP_7tL8xRgmdNySh0AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ClJodHRwczovL3d3dy5mMjJsYWJzLmNvbS9ibG9ncy93aHktZG8tcmVhY3QtbmF0aXZlLWZsdXR0ZXItb3V0cGVyZm9ybS1rb3RsaW4tc3dpZnQvEgQaAggAGrUEEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHICCAF6AIJAjwQIABAAGAAgACocCgdmbHV0dGVyFXD9x0AaDGl2O3A7Zmx1dHRlciolCgVyZWFjdBUWstFAGgtyZWFjdG5hdGl2ZRoKaXY7cDtyZWFjdConCgZuYXRpdmUVJCHkQBoCanMaB25hdGl2ZXMaC3JlYWN0bmF0aXZlKh0KBXN3aWZ0FRJluEAaA2lvcxoKaXY7cDtzd2lmdCopCgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyUmh0dHBzOi8vd3d3LmYyMmxhYnMuY29tL2Jsb2dzL3doeS1kby1yZWFjdC1uYXRpdmUtZmx1dHRlci1vdXRwZXJmb3JtLWtvdGxpbi1zd2lmdC86TVdoeSA8Yj5SZWFjdCBOYXRpdmU8L2I-IGFuZCA8Yj5GbHV0dGVyPC9iPiBPdXRwZXJmb3JtIEtvdGxpbiBhbmQgPGI-U3dpZnQ8L2I-QqkBPGI-UmVhY3QgTmF0aXZlPC9iPiBhbmQgPGI-Rmx1dHRlcjwvYj4gZG8gbm90IGF1dG9tYXRpY2FsbHkgcHJvZHVjZSBmYXN0ZXIgYXBwcyB0aGFuIEtvdGxpbiBvciA8Yj5Td2lmdDwvYj4uIFRoZWlyIGFkdmFudGFnZSBhcHBlYXJzIGVsc2V3aGVyZTogb25lIHByb2R1Y3QgdGVhbSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ClJodHRwczovL3d3dy5mMjJsYWJzLmNvbS9ibG9ncy93aHktZG8tcmVhY3QtbmF0aXZlLWZsdXR0ZXItb3V0cGVyZm9ybS1rb3RsaW4tc3dpZnQvEgQaAggAGrUEEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHICCAF6AIJAjwQIABAAGAAgACocCgdmbHV0dGVyFXD9x0AaDGl2O3A7Zmx1dHRlciolCgVyZWFjdBUWstFAGgtyZWFjdG5hdGl2ZRoKaXY7cDtyZWFjdConCgZuYXRpdmUVJCHkQBoCanMaB25hdGl2ZXMaC3JlYWN0bmF0aXZlKh0KBXN3aWZ0FRJluEAaA2lvcxoKaXY7cDtzd2lmdCopCgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyUmh0dHBzOi8vd3d3LmYyMmxhYnMuY29tL2Jsb2dzL3doeS1kby1yZWFjdC1uYXRpdmUtZmx1dHRlci1vdXRwZXJmb3JtLWtvdGxpbi1zd2lmdC86TVdoeSA8Yj5SZWFjdCBOYXRpdmU8L2I-IGFuZCA8Yj5GbHV0dGVyPC9iPiBPdXRwZXJmb3JtIEtvdGxpbiBhbmQgPGI-U3dpZnQ8L2I-QqkBPGI-UmVhY3QgTmF0aXZlPC9iPiBhbmQgPGI-Rmx1dHRlcjwvYj4gZG8gbm90IGF1dG9tYXRpY2FsbHkgcHJvZHVjZSBmYXN0ZXIgYXBwcyB0aGFuIEtvdGxpbiBvciA8Yj5Td2lmdDwvYj4uIFRoZWlyIGFkdmFudGFnZSBhcHBlYXJzIGVsc2V3aGVyZTogb25lIHByb2R1Y3QgdGVhbSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "F22 Labs",
+      "read_more_link": "https://www.f22labs.com/blogs/why-do-react-native-flutter-outperform-kotlin-swift/#:~:text=React%20Native%20and%20Flutter%20do,implementing%20the%20same%20product%20twice."
+    }
+  ],
+  "perspectives": [
+    {
+      "author": "r/iOSProgramming",
+      "source": "Reddit",
+      "extensions": [
+        "20+ comments"
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-M0yGWhBdk_bSrAi-1YV_87cI545IyBDlUHvs4rKvSMjklG9xJtz8cXxO5JMW7m5XTxcoU7BSH-raU-V-LesnQZE5VZKBqAikE0Su10qrvt9UJT0&s"
+      ],
+      "title": "We went Flutter → React → React Native → Swift for an audio app. Lessons from switching stacks 3 times",
+      "link": "https://www.reddit.com/r/iOSProgramming/comments/1y9963r/we_went_flutter_react_react_native_swift_for_an/",
+      "date": "2 weeks ago"
+    },
+    {
+      "author": "Simon Grimm",
+      "author_description": "React Native developer",
+      "source": "YouTube",
+      "duration": "0:54",
+      "extensions": [
+        "1.6K+ views"
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrttz2rNTgHJkW27JPS-bvTj7DH3vuNLuDzOjWzSLVedC8DxhpWWvzC_2-v_fY7WGdLkgbDW0WKpCXGPKkq2iqB37vI1AJOig&s"
+      ],
+      "title": "React Native, Swift, Flutter or KMP? What I'd pick in 2027",
+      "link": "https://www.youtube.com/shorts/DTQiC0xp0yY",
+      "date": "1 week ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTL5BJL4LefyZmfkVePk1sAeVI_s225oRmDpA"
+    },
+    {
+      "author": "Lifey Guy",
+      "source": "YouTube",
+      "duration": "6:28",
+      "extensions": [
+        "830+ views"
+      ],
+      "thumbnails": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd2zlw4_xIAdoPQktiUyeuu3GFcwXnCY0p6hH7Dk-4VmoS7H_UJNp1DACwPGFKZFWAvLES8cGScGz2B6_g2gjFgNnlmvw0cQ&s"
+      ],
+      "title": "Flutter vs React Native vs Swift: 10-Round SHOWDOWN (2026)",
+      "link": "https://www.youtube.com/watch?v=d0jxy3Bczf8",
+      "date": "1 month ago",
+      "video": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcR75z_gquzWN5i5i8uM86pIfyqmt1q2KzCmcQ"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Flutter react native swift tutorial reddit",
+      "link": "https://www.google.com/search?sca_esv=49cf58b1982433b5&gl=us&hl=en&sxsrf=AKL5yDi4AFs_neqxLfBycmKWJ6voeTErJw:1797070023687&q=Flutter+react+native+swift+tutorial+reddit&sa=X&ved=2ahUKEwimyZfDz82YAxWojIkEHfnqD6AQ1QJ6BAgnEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Flutter+react+native+swift+tutorial+reddit"
+    },
+    {
+      "block_position": 1,
+      "query": "Flutter react native swift tutorial github",
+      "link": "https://www.google.com/search?sca_esv=49cf58b1982433b5&gl=us&hl=en&sxsrf=AKL5yDi4AFs_neqxLfBycmKWJ6voeTErJw:1797070023687&q=Flutter+react+native+swift+tutorial+github&sa=X&ved=2ahUKEwimyZfDz82YAxWojIkEHfnqD6AQ1QJ6BAgpEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Flutter+react+native+swift+tutorial+github"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=Flutter+React+Native+Swift+tutorial&sca_esv=49cf58b1982433b5&gl=us&hl=en&sxsrf=AKL5yDi4AFs_neqxLfBycmKWJ6voeTErJw:1797070023687&ei=xxwda-bJKaiZptQP-dW_gAo&start=10&sa=N&sstk=AYl2yk_BJwOE1a8gt5keqBbSmQg8lUIMAv4MGcgW40ANNFN9fhcDb1hSbMLGDBADjTaSIq6HxwzPOQlJUGLnd3x3g4Aua2fLecIBlQ&ved=2ahUKEwimyZfDz82YAxWojIkEHfnqD6AQ8NMDegQIJRAO",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=Flutter+React+Native+Swift+tutorial&sca_esv=49cf58b1982433b5&gl=us&hl=en&sxsrf=AKL5yDi4AFs_neqxLfBycmKWJ6voeTErJw:1797070023687&ei=xxwda-bJKaiZptQP-dW_gAo&start=10&sa=N&sstk=AYl2yk_BJwOE1a8gt5keqBbSmQg8lUIMAv4MGcgW40ANNFN9fhcDb1hSbMLGDBADjTaSIq6HxwzPOQlJUGLnd3x3g4Aua2fLecIBlQ&ved=2ahUKEwimyZfDz82YAxWojIkEHfnqD6AQ8tMDegQIJRAE",
+      "3": "https://www.google.com/search?q=Flutter+React+Native+Swift+tutorial&sca_esv=49cf58b1982433b5&gl=us&hl=en&sxsrf=AKL5yDi4AFs_neqxLfBycmKWJ6voeTErJw:1797070023687&ei=xxwda-bJKaiZptQP-dW_gAo&start=20&sa=N&sstk=AYl2yk_BJwOE1a8gt5keqBbSmQg8lUIMAv4MGcgW40ANNFN9fhcDb1hSbMLGDBADjTaSIq6HxwzPOQlJUGLnd3x3g4Aua2fLecIBlQ&ved=2ahUKEwimyZfDz82YAxWojIkEHfnqD6AQ8tMDegQIJRAG",
+      "4": "https://www.google.com/search?q=Flutter+React+Native+Swift+tutorial&sca_esv=49cf58b1982433b5&gl=us&hl=en&sxsrf=AKL5yDi4AFs_neqxLfBycmKWJ6voeTErJw:1797070023687&ei=xxwda-bJKaiZptQP-dW_gAo&start=30&sa=N&sstk=AYl2yk_BJwOE1a8gt5keqBbSmQg8lUIMAv4MGcgW40ANNFN9fhcDb1hSbMLGDBADjTaSIq6HxwzPOQlJUGLnd3x3g4Aua2fLecIBlQ&ved=2ahUKEwimyZfDz82YAxWojIkEHfnqD6AQ8tMDegQIJRAI",
+      "5": "https://www.google.com/search?q=Flutter+React+Native+Swift+tutorial&sca_esv=49cf58b1982433b5&gl=us&hl=en&sxsrf=AKL5yDi4AFs_neqxLfBycmKWJ6voeTErJw:1797070023687&ei=xxwda-bJKaiZptQP-dW_gAo&start=40&sa=N&sstk=AYl2yk_BJwOE1a8gt5keqBbSmQg8lUIMAv4MGcgW40ANNFN9fhcDb1hSbMLGDBADjTaSIq6HxwzPOQlJUGLnd3x3g4Aua2fLecIBlQ&ved=2ahUKEwimyZfDz82YAxWojIkEHfnqD6AQ8tMDegQIJRAK",
+      "6": "https://www.google.com/search?q=Flutter+React+Native+Swift+tutorial&sca_esv=49cf58b1982433b5&gl=us&hl=en&sxsrf=AKL5yDi4AFs_neqxLfBycmKWJ6voeTErJw:1797070023687&ei=xxwda-bJKaiZptQP-dW_gAo&start=50&sa=N&sstk=AYl2yk_BJwOE1a8gt5keqBbSmQg8lUIMAv4MGcgW40ANNFN9fhcDb1hSbMLGDBADjTaSIq6HxwzPOQlJUGLnd3x3g4Aua2fLecIBlQ&ved=2ahUKEwimyZfDz82YAxWojIkEHfnqD6AQ8tMDegQIJRAM"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Flutter+React+Native+Swift+tutorial&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Flutter+React+Native+Swift+tutorial&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Flutter+React+Native+Swift+tutorial&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Flutter+React+Native+Swift+tutorial&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Flutter+React+Native+Swift+tutorial&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Flutter+React+Native+Swift+tutorial&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Flutter+React+Native+Swift+tutorial&start=50"
+    }
+  }
+}

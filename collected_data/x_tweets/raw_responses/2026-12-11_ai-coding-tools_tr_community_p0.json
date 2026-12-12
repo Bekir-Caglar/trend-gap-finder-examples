@@ -1,0 +1,33 @@
+{
+  "search_metadata": {
+    "id": "6b1c151293d35dda796f03fe",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/CTunaVwOWcD-UCwuNtKievlPrs_KSDMaw2DRGkPKA8Y/6b1c151293d35dda796f03fe.json",
+    "markdown_endpoint": "https://serpapi.com/searches/CTunaVwOWcD-UCwuNtKievlPrs_KSDMaw2DRGkPKA8Y/6b1c151293d35dda796f03fe.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/CTunaVwOWcD-UCwuNtKievlPrs_KSDMaw2DRGkPKA8Y/6b1c151293d35dda796f03fe.json_with_pixel_position",
+    "created_at": "2026-12-11 15:21:54 UTC",
+    "processed_at": "2026-12-11 15:21:54 UTC",
+    "google_url": "https://www.google.com/search?q=site%3Ax.com%2F%2A%2Fstatus+%22Claude+Code%22+%28yapay+zeka+OR+geli%C5%9Ftirici+OR+kurulum+OR+rehber+OR+ajan+OR+mimari+OR+kod%29&oq=site%3Ax.com%2F%2A%2Fstatus+%22Claude+Code%22+%28yapay+zeka+OR+geli%C5%9Ftirici+OR+kurulum+OR+rehber+OR+ajan+OR+mimari+OR+kod%29&hl=tr&gl=tr&tbs=qdr:y&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/CTunaVwOWcD-UCwuNtKievlPrs_KSDMaw2DRGkPKA8Y/6b1c151293d35dda796f03fe.html",
+    "total_time_taken": 17.8
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "site:x.com/*/status \"Claude Code\" (yapay zeka OR geliştirici OR kurulum OR rehber OR ajan OR mimari OR kod)",
+    "google_domain": "google.com",
+    "hl": "tr",
+    "gl": "tr",
+    "device": "desktop",
+    "tbs": "qdr:y",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "site:x.com/*/status \"Claude Code\" (yapay zeka OR geliştirici OR kurulum OR rehber OR ajan OR mimari OR kod)",
+    "total_results": 0,
+    "time_taken_displayed": 0.23,
+    "organic_results_state": "Fully empty",
+    "showing_results_for": "site:x.com/*/status Claude Code (yapay zeka OR geliştirici OR kurulum OR rehber OR ajan OR mimari OR kod)",
+    "spelling_fix": "site:x.com/*/status Claude Code (yapay zeka OR geliştirici OR kurulum OR rehber OR ajan OR mimari OR kod)"
+  },
+  "error": "Google hasn't returned any results for this query."
+}

@@ -1,0 +1,1678 @@
+{
+  "search_metadata": {
+    "id": "6b1d1ca8d20e16599e996a1c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/pTEtiZOZ5dqUUTSPQUQzhjziXsyzvOxW5m3l_R6iJUE/6b1d1ca8d20e16599e996a1c.json",
+    "markdown_endpoint": "https://serpapi.com/searches/pTEtiZOZ5dqUUTSPQUQzhjziXsyzvOxW5m3l_R6iJUE/6b1d1ca8d20e16599e996a1c.md",
+    "created_at": "2026-12-12 10:06:32 UTC",
+    "processed_at": "2026-12-12 10:06:32 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=React+Next.js+TypeScript+e%C4%9Fitimi&gl=tr&hl=tr",
+    "raw_html_file": "https://serpapi.com/searches/pTEtiZOZ5dqUUTSPQUQzhjziXsyzvOxW5m3l_R6iJUE/6b1d1ca8d20e16599e996a1c.html",
+    "total_time_taken": 2.15
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "React Next.js TypeScript eğitimi",
+    "gl": "tr",
+    "hl": "tr"
+  },
+  "search_information": {
+    "total_results": 4574,
+    "video_results_state": "Results for exact spelling"
+  },
+  "ads_results": [
+    {
+      "position_on_page": 1,
+      "title": "Total Protection Has Never Been Easier. See Why Customers Choose CrowdStrike For EPP.",
+      "link": "https://www.youtube.com/watch?v=QKmDXz0_ei8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=QKmDXz0_ei8",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CUwfZqRwda-LWBNPY9vgP8qSC6Q21pcWJiwHL9I6evBawkB8QASAAYMmWjIfMo8AXggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYS7q_wCqAMEyAMKqgSyAk_QtwHryS1Vf2uSLS3RnnKwRh-0MrYLlbdacMThV4hzEPNLowmIDKG1bm8XBGjOxElCrdVlpsSumdJZfTJnUbderuPo0yBoWWEVCtmL_e7-JbYJRoL6Audz_3jfD4Z-L_I_SXjCOSgPsyREm2oREThLntieck1DSBgf40M8S_CUshJ-jm4Djn3gYTLZ5HEk59vvmyxPF1itEFag7TV5j-KDtd-QPLmAeUMJWLydllHa6DM_8jKHVGeYrxOWf3lbsIC548_5BwqCiihilydo4PfQxtquQaOP2x8Oa7TMn5JXgc95xtHrwoa4Erl6u2lsDIDt_8PYKASIFgLNlXMG2NyXXnHjcHF78JRKAtQkkBG4S9E-zp3SvJMvSS54_jbV02dzgul0yNzZ_AUCJGYPJQsFhogF29KUn1uSBQcIE3jEpdo6oAahAYAHnI7tOZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECkggLUUttRFh6MF9laTioCAHSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRYuMLLtM_NmANgAZoJPWh0dHBzOi8vd3d3LmNyb3dkc3RyaWtlLmNvbS9lbi11cy9wcm9kdWN0cy90cmlhbHMvdHJ5LWZhbGNvbi-xCd3qs6PRofDsyAkXyAmPAcgJwgHICZcCmAsBugs6CAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6AwV2aWNiZtALEqIMRGIdChtjb20uY3Jvd2RzdHJpa2UuZmFsY29uZXZlbnRqHgocY29tLmNyb3dkc3RyaWtlLmZhbGNvbm1vYmlsZXgAiAEA0gwCEAHaDCUKChCQsLLZtO_m0AESAgEDGg0Y29KUn1sgv62ApoAGQAFKAhAfmg0BEqoNAlVTyA0B0g2bAmh0dHBzOi8vd3d3LmNyb3dkc3RyaWtlLmNvbS9lbi11cy9wcm9kdWN0cy90cmlhbHMvdHJ5LWZhbGNvbi8_dXRtX3NvdXJjZT15b3V0JnV0bV9tZWRpdW09ZGlzJnV0bV9jYW1wYWlnbj1lbmRwJnV0bV90ZXJtPWRnZW5fbGFsX3RyaWFsJnV0bV9sYW5ndWFnZT1lbi11cyZ1dG1fY29udGVudD1jcndkLXNhaWEtYW1lci11cy1lbi1sa2wtaXRkbS10cmwtdHJlcS1kZ2VuX3YxX2MxX3gteC12aWQmY3FfcGxhYz15b3V0dWJlLmNvbSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjQ0OTI5NzY0NzW4E____________wGIFAKwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXZvNsVG_-h1m6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIos_LtM_NmAMVU6wdCR1ykiDdEAEYASAAEgKG3fD_BwE&num=1&cid=CAASqwHkaADHITdSqAh5ETqrGWjjjQJs8Tv5AwUX6d602RPrLhOKB1ljd3g7ypyVwiMn1zNVU8XT05Xt9CCi1QDMHaLUdRjC8Xx3GfhUKQ3IpmsJ3vmxjVEsNMM2WwwMwZCYXEmHzXtufhdK2XF8nWMJeRaIUq_GCg1alPaHV7aL86Yj7-tAZTLSgFbjP6vFBUlKvl7pmM0pHU4-BdqFwVHyFwSlu3KzormYkBkh3DY&ad_cpn=%5BCPN%5D&sig=AOD64_12LerwCMfs1f43gMYAV3gj6q2nhA&ctype=110&video_id=QKmDXz0_ei8&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "CrowdStrike",
+        "thumbnail": "https://yt3.ggpht.com/proxy/OlFkuBaPVLl-OSKcmGpSAjJJOfkrjdTZmtJZlpVWb4rfWt--7ZS1cmvLDS4UAItSyZV8yFTWDBSXKhqiM01q8CjN2wkLxIhvH81d9LP_0dhtAiLjChvH1TSekxZvHsaMGuUK_6j5A9uzc3Bw6BCaeDku-8dWb0oHiHU7nnATPX8HtI0hbl9X0wQZiCbz2174grI47f_1hrNilbIIG56lUc3FgsfD_IXIm4LjkD0HJMumUZSixAR3ysem3UlsPC9SD3rZfEA=w68-h68-nd"
+      },
+      "description": "Continuously Strengthened By A World-Class Team Dedicated To Stopping Adversaries.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/QKmDXz0_ei8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj_yMPPBhjg6gQg4KgB&rs=AOn4CLA4M9E2I7P4xZrAca9x4ktTX1OpKA"
+      }
+    },
+    {
+      "position_on_page": 4,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C5e3UqRwda-LWBNPY9vgP8qSC6Q3Qyae6iwGQmufQ2xawkB8QAiAAYMmWjIfMo8AXggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYKFjtYDqAMEyAMKqgStAk_QtwHryS1Vf2uSLS3RnnKwRh-0MrYLlbdacMThV4hzEPNLowmIDKG1bm8XBGjOxElCrdVlpsSumdJZfTJnUbderuPo0yBoWWEVCtmL_e7-JbYJRoL6Audz_3jfD4Z-L_I_SXjCOSgPsyREm2oREThLntieck1DSBgf40M8S_CUshJ-jm4Djn3gYTLZ5HEk59vvmyxPF1itEFag7TV5j-KDtd-QPLmAeUMJWLydllHa6DM_8jKHVGeYrxOWf3lbsIC548_5BwqCiihilydo4PfQxtquQaOP2x8Oa7TMn5JXgc95xtHrwoa4Erl6uyENDIDt_8PaSGbYFgLNx1k3y9yXPThZcHF78I5JjEPBwO4GUVgzmsVRiFSQmMFL2nMKaZznriTCOz3yNMf_vmSIBajs_7RbkgUHCBN4lo_rKaAGboAH5vrxKZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB77ZsQKoB7_ZsQKoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQLSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRYuMLLtM_NmANgAZoJYGh0dHBzOi8vd3d3LmVsYXN0aWMuY28vcmVzb3VyY2VzL3NlYXJjaC9lYm9vay9haS13b3JrZmxvd3MtYWktYWdlbnRzLWZyb20tYXV0b21hdGlvbi10by1hdXRvbm9tebEJzmXpcLYBvUvICQDICYoCmAsBugs6CAMQBRgEIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6AwV2aWNiZtALEtIMAhAB2gwlCgoQ4LXh4KC_8NgzEgIBAxoNGKjs_7RbIIXRzKfxBUABSgIQH5oNARKqDQJVU8gNAdINuwJodHRwczovL3d3dy5lbGFzdGljLmNvL3Jlc291cmNlcy9zZWFyY2gvZWJvb2svYWktd29ya2Zsb3dzLWFpLWFnZW50cy1mcm9tLWF1dG9tYXRpb24tdG8tYXV0b25vbXk_dXRtX2NhbXBhaWduPUctRGVtYW5kX0dlbi1BTUVSLU5BLVNlYXJjaC1FTi1SZXRhcmdldGluZy1TTEdfTVFMLVgmdXRtX2NvbnRlbnQ9UXVpY2stUXVlc3Rpb24tVmlld2VycyZ1dG1fc291cmNlPWdvb2dsZSZ1dG1fbWVkaXVtPWNwYyZkZXZpY2U9YyZ1dG1fdGVybT0mdXRtX2lkPTcwMVZ2MDAwMDBoOVpZc0lBTSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjQ1Mzg3NzMwMzK4E____________wGIFAKwFAPAFYGAgEDQFQHYFQHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakX25SZ5QXA-Qy6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIos_LtM_NmAMVU6wdCR1ykiDdEAEYAiAAEgJMPfD_BwE&num=2&cid=CAASqwHkaADHITdSqAh5ETqrGWjjjQJs8Tv5AwUX6d602RPrLhOKB1ljd3g7ypyVwiMn1zNVU8XT05Xt9CCi1QDMHaLUdRjC8Xx3GfhUKQ3IpmsJ3vmxjVEsNMM2WwwMwZCYXEmHzXtufhdK2XF8nWMJeRaIUq_GCg1alPaHV7aL86Yj7-tAZTLSgFbjP6vFBUlKvl7pmM0pHU4-BdqFwVHyFwSlu3KzormYkBkh3DY&sig=AOD64_0NukeCSjAHZsx2eTJF4oSklkGPFg&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "If you can type it, you can see it – with new AI tools from Squarespace.",
+      "link": "https://www.youtube.com/watch?v=gf3CR9dEhK8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=gf3CR9dEhK8",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CbZl7qRwda-LWBNPY9vgP8qSC6Q2K6fSxiwHamfetshawkB8QAyAAYMmWjIfMo8AXggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAfClvdICqAMEyAMKqgTRAk_QtwHryS1Vf2uSLS3RnnKwRh-0MrYLlbdacMThV4hzEPNLowmIDKG1bm8XBGjOxElCrdVlpsSumdJZfTJnUbderuPo0yBoWWEVCtmL_e7-JbYJRoL6Audz_3jfD4Z-L_I_SXjCOSgPsyREm2oREThLntieck1DSBgf40M8S_CUshJ-jm4Djn3gYTLZ5HEk59vvmyxPF1itEFag7TV5j-KDtd-QPLmAeUMJWLydllHa6DM_8jKHVGeYrxOWf3lbsIC548_5BwqCiihilydo4PfQxtquQaOP2x8Oa7TMn5JXgc95xtHrwoa4Erl6u3ogDIDg_8OKVn3iFRDOWpTV6hGPG1_PUOlyEhLnV6qOC9aSOm7YFu7JtvSYHubZ1FD3MsfsChrCupcgUTECiuw4UdGOGcx6rpmtXXx3fvjqXuU4MqkhPziHYIP3GamvhuIIoQuIBbqSqqJRkgUICBN4pPnhrQGgBqEBgAf42cKtAZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECkggLZ2YzQ1I5ZEVoSzioCAHSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRYuMLLtM_NmANgAZoJN2h0dHBzOi8vd3d3LnNxdWFyZXNwYWNlLmNvbS93ZWJzaXRlcy9haS13ZWJzaXRlLWJ1aWxkZXKxCXRofAcTqmyfyAkXyAmPAcgJwgHICZcCugs6CAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgLYAQOAAgGIAgW6AwV2aWNiZtALEuALAaIMUWIgCh5jb20uc3F1YXJlc3BhY2Uuc3F1YXJlc3BhY2VhcHBqKAomY29tLnNxdWFyZXNwYWNlLmFuZHJvaWQuc3F1YXJlc3BhY2VhcHB4AIgBANIMAhAB2gwmCgsQ8M-4-Mfrp9ScARICAQMaDRi6kqqiUSDFtNLL9QRAAUoCEB-aDQESqg0CVVPIDQHSDbYIaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL043MTg2NzkuMzE1OUdPT0dMRS9CMzQ0NDU0ODkuNDU4MjM5NjAzO2RjX3Rya19haWQ9NjUyNjgzNzUyO2RjX3Rya19jaWQ9MjY1NjAxODI4O2RjX2RibV90b2tlbj1BT2plTE5FQUFBQTZDak1LREFnQUZRQUFBQUFkQUFBQUFCSU1DQUFWQUFBQUFCMEFBQUFBSWhNSXVwS3FvbEdvQW9QZ3RRS3dBdF9DOE9VRFFEc1F1NEMwQW94Sm82UHc0MjlOcVpvc1BDUVBvcmM9O2RjX2xhdD07ZGNfcmRpZD07dGFnX2Zvcl9jaGlsZF9kaXJlY3RlZF90cmVhdG1lbnQ9O3RmdWE9O2x0ZD07ZGNfdGR2PTE7ZGNfdHJhbnNwYXJlbnQ9MTtkY19ydWk9MTtkY19lcHM9QUhhczhjQU5TNWtoazRzTzZlamtjSzVreVhubzJXUU5ubm14Y05EaXg2SEgxT3VpdUtlU1NRR3JOb0c2SlNQSUd2MUVTcTZub0NVNVhUSzdqUGltSEE7ZXBzPUFIYXM4Y0R1SFBUZGtTMlhNQ1JxWGRPRS1QQTVuMmRUaHhWRElCdjlnVnVXcnZMa2x5WHFQamJkOGdBc3NDX21mQkxPQmg1ZU1BYzhNSHJObVFnMGZJazJjT2JBUjZ2Mk5ZdExBdk92eXR4YUZTemhRVE07Y2lkPUNBRVNtZ0hnOXFvQmtuaFdCVGptNWRGNWFYRktqTm5XZGNoeXRtOFd0Q2VJU21YWUc0Wm1mMTUxckE1cGQ2R1l5TFdKSVJaYm5hOHNFRkRLRzBCT2xJbzZBc3QtNFRnZjhHUEpjUi1yS0w4cWpVc3RyZTUzSkFyYnY3eTRTR0pnUjd1SXVxcjRIWDZxR3l1UG85VTFkSU5EMy1UcDlwWGVPVjY3TF9TV0dyVkgzMzhVRTdtWXBHcGF1cnZndTBkbTJqdlJGNW84bHdXUzlwN1Axak5nO2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cuc3F1YXJlc3BhY2UuY29tL3dlYnNpdGVzL2FpLXdlYnNpdGUtYnVpbGRlcj9jaGFubmVsPXZpZGVvX3Byb2dyYW1tYXRpYyZzdWJjaGFubmVsPU43MTg2NzkuMzE1OUdPT0dMRSZjYW1wYWlnbj0zNDQ0NTQ4OSZzdWJjYW1wYWlnbj00NTgyMzk2MDNfNjUyNjgzNzUyJnNvdXJjZT0yNjU2MDE4MjgmdXRtX21lZGl1bT12aWRlb19wcm9ncmFtbWF0aWMmdXRtX3NvdXJjZT1ONzE4Njc5LjMxNTlHT09HTEUmdXRtX2NvbnRlbnQ9JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMTgxNTI2NTU5NLAT7en0JrgT____________AYgUAbAUA8AVgYCAQNAVAdgVAZgWAagWAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRfNgFOOGzmNWLoXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIos_LtM_NmAMVU6wdCR1ykiDdEAEYAyAAEgJASvD_BwE&num=3&cid=CAASqwHkaADHITdSqAh5ETqrGWjjjQJs8Tv5AwUX6d602RPrLhOKB1ljd3g7ypyVwiMn1zNVU8XT05Xt9CCi1QDMHaLUdRjC8Xx3GfhUKQ3IpmsJ3vmxjVEsNMM2WwwMwZCYXEmHzXtufhdK2XF8nWMJeRaIUq_GCg1alPaHV7aL86Yj7-tAZTLSgFbjP6vFBUlKvl7pmM0pHU4-BdqFwVHyFwSlu3KzormYkBkh3DY&ad_cpn=%5BCPN%5D&sig=AOD64_0hAi0-ZTOUZoLcHKskv_mUkUwFsA&ctype=110&video_id=gf3CR9dEhK8&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Squarespace",
+        "thumbnail": "https://yt3.ggpht.com/proxy/OV0yjYL3Kk9I_i7Omx09d9RPjt0_v4WbF7A4zOK17mKSTTLGS6IO5mPBrpBATxaPMOmf0MGg_Ub91n5qb0n0PLL_J9gidUb63dm9kE-Nwkg_7ZqLObNCs5G-E0YLi1MvkceqjxZndTLsAbHnJpP7OC_QAhOQZtbUFk8jZD838Uhn1Ibf0TfqBSYqRLc2WV7uen0op44FyOJoJOb0pAE2hP68C2i7Kf-ZIeH6Z7WWqDm3UWjzKA17dHtTZKxulgfXUtKJF44=w68-h68-nd"
+      },
+      "description": "See how your brand shows up online—right from your Squarespace dashboard",
+      "thumbnail": {
+        "static": "https://tpc.googlesyndication.com/simgad/6138695572333741857"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "Copilot can help take on complex work in less time.",
+      "link": "https://www.youtube.com/watch?v=TACqDmz2zpI",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=TACqDmz2zpI",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C6t9SqRwda-LWBNPY9vgP8qSC6Q2v96jNiwGCh97vwRZkEAQgAGDJloyHzKPAF4IBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAHp6qL9Q6gDBMgDCqoE0QJP0LcB68ktVX9rki0t0Z5ysEYftDK2C5W3WnDE4VeIcxDzS6MJiAyhtW5vFwRozsRJQq3VZabErpnSWX0yZ1G3Xq7j6NMgaFlhFQrZi_3u_iW2CUaC-gLnc_943w-Gfi_yP0l4wjkoD7MkRJtqERE4S57YnnJNQ0gYH-NDPEvwlLISfo5uA4594GEy2eRxJOfb75ssTxdYrRBWoO01eY_ig7XfkDy5gHlDCVi8nZZR2ugzP_Iyh1RnmK8Tln95W7CAuePP-QcKgoooYpcnaOD30MbarkGjj9sfDmu0zJ-SV4HPecbR68KGuBK5ertbIQyA5P_D6B8T2AgQzlqU1eoRjxtf81fpchISjCmsoRXWkhuhwBbuybb0mG-82dRQ92ew8ig2wpfbb0gxAo_YeH7RjhnMeq6ZrV1ROzHh6l7lODKpJAt4qGCD9xmpr9OVFoMniAWT-dTnWpIFCAgTeM-H54IfoAahAYAH6aLz3B6QBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAfVzhuoB77ZsQKoB7_ZsQKoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxApIIC1RBQ3FEbXoyenBJqAgB0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWLjCy7TPzZgDYAGaCThodHRwczovL3d3dy5taWNyb3NvZnQuY29tL2VuLXVzL2NvcGlsb3Qvd29yay9pbmRpdmlkdWFsc7EJVJq6uxNNZVDICRfICY8ByAnCAcgJlwK6CzoIAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBA4ACAYgCBboDBXZpY2Jm0AsS4AsBogxFYiIKIGNvbS5taWNyb3NvZnQuYXp1cmVhdXRoZW50aWNhdG9yahoKGGNvbS5taWNyb3NvZnQuYXBwbWFuYWdlcngAiAEA0gwCEAHaDCUKChCAuOSU1JOc80ASAgEDGg0Yk_nU51og1unnouUFQAFKAhAfmg0BEqoNAlVTyA0B0g3KB2h0dHBzOi8vYWQuZG91YmxlY2xpY2submV0L2RkbS90cmFja2Nsay9ONTcyNjA4LjQxMDEwMzZZT1VUVUJFVklBRFYzNjBBVS9CMzY5OTQ5MTguNDYwNzA1NjMzO2RjX3Rya19haWQ9NjU1NjQ0NTczO2RjX3Rya19jaWQ9MjY4ODU0ODc2O2RjX2RibV90b2tlbj1BT2plTE5FQUFBQThDalFLREFnQUZRQUFBQUFkQUFBQUFCSU1DQUFWQUFBQUFCMEFBQUFBSWhRSWtfblU1MXFvQXMtSDU0SWZzQUtwc1A3ckEwQTdFS0hBXzdJZGdXQ0FVWGlTQ0Y0M1JHNVBJc00yQ1E9PTtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xOztkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNCb2RiNG1NT1k1RXRMeHJVV2syWE1ZeHBBc3NGSWdXZUhfalo0QWtqTkE3VWs4Tzh6NEJOWXJXQng2aXR3VWw4dlI2Q1ppQ2JCbmlXZzB2QTtlcHM9QUhhczhjQVJiS1huVzF4QXMxRVo5bGp5QndGbU1abW1FWk54NUVnVFBSUnN0TXd5dFhwcjFCYWRaNUVmTnpIOFRLR2U5bXRoZV9fQkFrTkJac01MbEZsSVh6VlRldHJUajRCSWhEQjdlVEFnZEVrSnhORTtjaWQ9Q0FFU21nSGc5cW9Ca25oV0JUam01ZEY1YVhGS2pObldkY2h5dG04V3RDZUlTbVhZRzRabWYxNTFyQTVwZDZHWXlMV0pJUlpibmE4c0VGREtHMEJPbElvNkFzdC00VGdmOEdQSmNSLXJLTDhxalVzdHJlNTNKQXJidjd5NFNHSmdSN3VJdXFyNEhYNnFHeXVQbzlVMWRJTkQzLVRwOXBYZU9WNjdMX1NXR3JWSDMzOFVFN21ZcEdwYXVydmd1MGRtMmp2UkY1bzhsd1dTOXA3UDFqTmc7ZGNfcHViaWQ9Nj9odHRwczovL3d3dy5taWNyb3NvZnQuY29tL2VuLXVzL2NvcGlsb3Qvd29yay9pbmRpdmlkdWFscz9PQ0lEPUFJRGNtbWw1YXJqb3puX09MQV8zNjk5NDkxOF80NjA3MDU2MzNfMjY4ODU0ODc2JnNpdGVJRD0xMDY1Nzk1NSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjQzNzY1ODk0NTmwE7KL_Sa4E____________wGIFAGwFAPAFYGAgEDQFQHYFQGYFgGoFgHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXhAYh0dMcTF66FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIos_LtM_NmAMVU6wdCR1ykiDdEAEYBCAAEgI01fD_BwE&num=4&cid=CAASqwHkaADHITdSqAh5ETqrGWjjjQJs8Tv5AwUX6d602RPrLhOKB1ljd3g7ypyVwiMn1zNVU8XT05Xt9CCi1QDMHaLUdRjC8Xx3GfhUKQ3IpmsJ3vmxjVEsNMM2WwwMwZCYXEmHzXtufhdK2XF8nWMJeRaIUq_GCg1alPaHV7aL86Yj7-tAZTLSgFbjP6vFBUlKvl7pmM0pHU4-BdqFwVHyFwSlu3KzormYkBkh3DY&ad_cpn=%5BCPN%5D&sig=AOD64_2IWYNPU6d3KzaiXd3oTlriod37KQ&ctype=110&video_id=TACqDmz2zpI&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Microsoft Copilot",
+        "thumbnail": "https://yt3.ggpht.com/proxy/QZsKF8uymkSSgcIQLIQR24pXjFAAm9dvPTDfUaFKTKVhufA2nyuKNgKVJ73VlYIcXjZEP9v4jeIWvI_odsUd2vLGbwu2LBXFzREk6wueOsaeosEuFlEckTDTqpmm9hHvSVQiZIKMrYJzz_HqIvZPEstVdqmRJvG1lrA307PP6MnUFR6Utes5ybs3BElWa4CfsoUiaChSBwkQDXJf0MefcdVXul4Z5ziGzUlo9MDI4y5V8ofhmMJC2VZqMKUUHkKMYci6=w68-h68-nd"
+      },
+      "description": "Intelligence Built for Work",
+      "thumbnail": {
+        "static": "https://tpc.googlesyndication.com/simgad/16640424065469916674"
+      }
+    },
+    {
+      "position_on_page": 19,
+      "title": "Generate and edit images with Nano Banana models and the Gemini API in Google AI Studio",
+      "link": "https://www.youtube.com/watch?v=K5wH297944g",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=K5wH297944g",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cu0CCqRwda-LWBNPY9vgP8qSC6Q312dXBiwGOwNXUhRVkEAUgAGDJloyHzKPAF4IBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGu7_bPAqgDBKoEtQJP0LcB68ktVX9rki0t0Z5ysEYftDK2C5W3WnDE4VeIcxDzS6MJiAyhtW5vFwRozsRJQq3VZabErpnSWX0yZ1G3Xq7j6NMgaFlhFQrZi_3u_iW2CUaC-gLnc_943w-Gfi_yP0l4wjkoD7MkRJtqERE4S57YnnJNQ0gYH-NDPEvwlLISfo5uA4594GEy2eRxJOfb75ssTxdYrRBWoO01eY_ig7XfkDy5gHlDCVi8nZZR2ugzP_Iyh1RnmK8Tln95W7CAuePP-QcKgoooYpcnaOD30MbarkGjj9sfDmu0zJ-SV4HPecbR68KGuBK5ertcNXSA5PfDCXW6l8o_AnE22nugNqh2vkapUVIrm6ZJowPH49la5CDkdxTjrbow0x3Kw_tuXZoGziPpVHaaNgh-htv9VwUO-ZqIBef_8ptXkgUMCBIwiMf39737gc4rkgUICBN4mbGpsAGgBlWAB7qQibABkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgH1c4bqAe-2bECqAe_2bECqAeVCKgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECkggLSzV3SDI5Nzk0NGeoCAHSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRYuMLLtM_NmANgAZoJLmh0dHBzOi8vYWlzdHVkaW8uZ29vZ2xlLmNvbS9tb2RlbHMvbmFuby1iYW5hbmGxCenYbTgkXwAmyAkXyAmPAcgJkAHICcIBmAsBugs6CAMQBRgWIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgm6AwV2aWNiZtALEqIMJWoeChxjb20uZ29vZ2xlLmFuZHJvaWQuYXBwcy5iYXJkeACIAQDSDAIQAdoMJgoLEKDcqO_YwfHw9QESAgEDGg0Y5__ym1cg8vvltcsFQAFKAhAfmg0BEqoNAlVTyA0B0g3AAWh0dHBzOi8vYWlzdHVkaW8uZ29vZ2xlLmNvbS9tb2RlbHMvbmFuby1iYW5hbmE_dXRtX3NvdXJjZT1QTUFYJnV0bV9tZWRpdW09ZGlzcGxheSZ1dG1fY2FtcGFpZ249Q2xvdWQtU1MtRFItQUlTLUZZMjYtZ2xvYmFsLXBtYXgtMTcxMzU3OCZ1dG1fY29udGVudD1wbWF4JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzQxMjM5MTkxMbAO_Ofg5Bi4E____________wGIFAOwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAboXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIos_LtM_NmAMVU6wdCR1ykiDdEAEYBSAAEgIfa_D_BwE&num=5&cid=CAASqwHkaADHITdSqAh5ETqrGWjjjQJs8Tv5AwUX6d602RPrLhOKB1ljd3g7ypyVwiMn1zNVU8XT05Xt9CCi1QDMHaLUdRjC8Xx3GfhUKQ3IpmsJ3vmxjVEsNMM2WwwMwZCYXEmHzXtufhdK2XF8nWMJeRaIUq_GCg1alPaHV7aL86Yj7-tAZTLSgFbjP6vFBUlKvl7pmM0pHU4-BdqFwVHyFwSlu3KzormYkBkh3DY&ad_cpn=%5BCPN%5D&sig=AOD64_3Ue5hr8FsuOFKG7_dwpvko0xpvbA&ctype=110&video_id=K5wH297944g&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D",
+      "channel": {
+        "name": "Google AI Studio",
+        "thumbnail": "https://yt3.ggpht.com/proxy/4BEsticMScpvghItFrfg-I96_BFSr6ehju4ZPKDvF1orJBDZ0pObi9sVKJ7J1L7a6sC9IYoBX6dQ_X3viNRVaRcBifPxWgZMkYffpKjEKgr9HKvEx5RoXZkh3JeFNql_2qIj7mCBXXFjrdGn330HYUiLVTgn1HvA95dPtab7hPamusMvh1Cjuel-sgkM0RyagVZXXDb85OJffdz5yb_vkA7UMR4i6uD9W1zt4lkmGqQHfavDn5YCCtblXZZyKWo7loxRfj4=w68-h68-nd"
+      },
+      "description": "Create and edit images with Nano Banana in Google AI Studio.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/K5wH297944g/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiDtPzQBhjg6gQg4KgB&rs=AOn4CLAGxmwnW7FfQjNLAcRR9KFUpQYBgg"
+      }
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 2,
+      "title": "The Best TypeScript Tutorial with Next JS",
+      "link": "https://www.youtube.com/watch?v=YGt0z4F6fLM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=YGt0z4F6fLM",
+      "video_id": "YGt0z4F6fLM",
+      "channel": {
+        "name": "codrkai",
+        "channel_id": "UCu41wRQETrb8IpumSzL4TkQ",
+        "link": "https://www.youtube.com/@codrkai",
+        "thumbnail": "https://yt3.ggpht.com/Bh51Z5c3IT6NPKrsKcjGRpua_ZHFhgNb9goVv9to1_de0JdL9DYNjb5fn2QmgurnFnabUIqX=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 5617,
+      "length": "32:46",
+      "description": "Learn TypeScript easily. This tutorial uses Next JS to break down all the basics of TypeScript including, functions, components, ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/YGt0z4F6fLM/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiy4OLBBhjg6gQg4KgB&rs=AOn4CLBLzxgUwzyYh91WId2sQI0FT_PoPQ",
+        "rich": "https://i.ytimg.com/an_webp/YGt0z4F6fLM/mqdefault_6s.webp?du=3000&sqp=CKCv9NgG&rs=AOn4CLBG6kBKKYZ8798vRfzl05f2s0mlIw"
+      },
+      "chapters": [
+        {
+          "title": "File Names",
+          "thumbnail": "https://i.ytimg.com/vi/YGt0z4F6fLM/hqdefault_6000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLALnGWYj-9VajBu_6xTIyoWTQDWNw",
+          "time_start": 0
+        },
+        {
+          "title": "Functions",
+          "thumbnail": "https://i.ytimg.com/vi/YGt0z4F6fLM/hqdefault_129900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCqhNQpvzy2iFy6fxgDBnmyU85nlg",
+          "time_start": 115
+        },
+        {
+          "title": "Passing Parameters",
+          "thumbnail": "https://i.ytimg.com/vi/YGt0z4F6fLM/hqdefault_380333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCHwpenMnf3uPsCZr8a8xhHRgbkiw",
+          "time_start": 380
+        },
+        {
+          "title": "Type vs Interface",
+          "thumbnail": "https://i.ytimg.com/vi/YGt0z4F6fLM/hqdefault_493766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAxUIB5fxC-f3casY_MpjDVGJ1KCA",
+          "time_start": 470
+        },
+        {
+          "title": "Type Props",
+          "thumbnail": "https://i.ytimg.com/vi/YGt0z4F6fLM/hqdefault_742800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBLRgfBaooSxghJhxaiaAvAa6Q70g",
+          "time_start": 720
+        },
+        {
+          "title": "Custom Type Props",
+          "thumbnail": "https://i.ytimg.com/vi/YGt0z4F6fLM/hqdefault_870233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDfNjkIkbezPtHcL1iFsY7lV_16vg",
+          "time_start": 853
+        },
+        {
+          "title": "API Routes",
+          "thumbnail": "https://i.ytimg.com/vi/YGt0z4F6fLM/hqdefault_1101166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC_uyGsy-D5ffwobpHdAWZWbmpzUQ",
+          "time_start": 1088
+        },
+        {
+          "title": "Components",
+          "thumbnail": "https://i.ytimg.com/vi/YGt0z4F6fLM/hqdefault_1253166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAn8D0ZY3Z-FtfoYMO9MBhIj6oIug",
+          "time_start": 1247
+        },
+        {
+          "title": "useState",
+          "thumbnail": "https://i.ytimg.com/vi/YGt0z4F6fLM/hqdefault_1384166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD5ACPj5ibRxH8aCckm369ZSpVkGg",
+          "time_start": 1378
+        }
+      ]
+    },
+    {
+      "position_on_page": 3,
+      "title": "Next.js 16 Eğitimi | Sıfırdan Uzmanlığa |  00 - Next.js Nedir? - Giriş",
+      "link": "https://www.youtube.com/watch?v=P_Ri3kmn1WU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=P_Ri3kmn1WU",
+      "video_id": "P_Ri3kmn1WU",
+      "channel": {
+        "name": "Yusuf İzzet",
+        "channel_id": "UCEjGf93BPeWMDPcxzQxD1AA",
+        "link": "https://www.youtube.com/@yusufizzetgenc",
+        "thumbnail": "https://yt3.ggpht.com/BNOYRHMt5J20m1GpVJ0cl-Ut9OLaRGNRKcBm-_LMFqVhlk48w4RHjHHBA2SByShw7OU6JXBs2A=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "10 ay önce",
+      "views": 1099,
+      "length": "5:48",
+      "description": "Next.js'in en son sürümü olan Next.js 16 ile modern web geliştirme dünyasına adım atın! Bu kapsamlı eğitim serisinin ilk ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/P_Ri3kmn1WU/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjww7XLBhjg6gQg4KgB&rs=AOn4CLCswHmNnXT8Q9q4zpG2gdB-F19bZw",
+        "rich": "https://i.ytimg.com/an_webp/P_Ri3kmn1WU/mqdefault_6s.webp?du=3000&sqp=CNWe9NgG&rs=AOn4CLD0MCIrUxGnUwkVna7e1eI6ENJRlw"
+      }
+    },
+    {
+      "position_on_page": 5,
+      "title": "Next js Tutorial for Beginners | Nextjs 13 (App Router) with TypeScript",
+      "link": "https://www.youtube.com/watch?v=ZVnjOPwW4ZA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=ZVnjOPwW4ZA",
+      "video_id": "ZVnjOPwW4ZA",
+      "channel": {
+        "name": "Programming with Mosh",
+        "channel_id": "UCWv7vMbMWH4-V0ZXdmDpPBA",
+        "link": "https://www.youtube.com/@programmingwithmosh",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/HCv0fXFEEcD0HRyF0_qR1K7b7qO3KCzmIoyH1DEJYB94CIUFhIE5i2t2IDIPX97W1-DK4hegww=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 yıl önce",
+      "views": 1410414,
+      "length": "1:02:55",
+      "description": "Master Next.js 13 and build amazing full-stack apps! This beginner-friendly tutorial covers the new App Router, TypeScript, and ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/ZVnjOPwW4ZA/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi1uMCwBhjg6gQg4KgB&rs=AOn4CLComq_guhe2AYRjL_-PpBlZc07IMA",
+        "rich": "https://i.ytimg.com/an_webp/ZVnjOPwW4ZA/mqdefault_6s.webp?du=3000&sqp=CKCq9NgG&rs=AOn4CLD2raVfgh6qF4uVjZQvldQa4vV37w"
+      },
+      "chapters": [
+        {
+          "title": "Course Intro",
+          "thumbnail": "https://i.ytimg.com/vi/ZVnjOPwW4ZA/hqdefault_24966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBDRh0KQ8Ulkvnr-H4c_aXuMDyGAw",
+          "time_start": 0
+        },
+        {
+          "title": "Prerequisites",
+          "thumbnail": "https://i.ytimg.com/vi/ZVnjOPwW4ZA/hqdefault_132066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDUuRi-dWHdElxFSJpBvedzwAwSiQ",
+          "time_start": 132
+        },
+        {
+          "title": "Next.js Fundamentals",
+          "thumbnail": "https://i.ytimg.com/vi/ZVnjOPwW4ZA/hqdefault_222933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLByJ0JfzIwgAGyiT6pn7ooqxNE02A",
+          "time_start": 196
+        },
+        {
+          "title": "What is Next.js?",
+          "thumbnail": "https://i.ytimg.com/vi/ZVnjOPwW4ZA/hqdefault_238866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCj2TSOm_qTooYqq296uBpxTI6SbQ",
+          "time_start": 234
+        },
+        {
+          "title": "Setting Up the Development Environment",
+          "thumbnail": "https://i.ytimg.com/vi/ZVnjOPwW4ZA/hqdefault_395866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCTKxzNrSrRNNf4Iz2N2UidaB2HPQ",
+          "time_start": 394
+        },
+        {
+          "title": "Creating Your First Next.js Project",
+          "thumbnail": "https://i.ytimg.com/vi/ZVnjOPwW4ZA/hqdefault_479833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD5rSraPWexwOCQWKPIz0GiGndfDg",
+          "time_start": 479
+        },
+        {
+          "title": "Project Structure",
+          "thumbnail": "https://i.ytimg.com/vi/ZVnjOPwW4ZA/hqdefault_623266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBT_pzMIpmmMdfM5u4CDfsTfrS3vw",
+          "time_start": 621
+        },
+        {
+          "title": "Routing and Navigation",
+          "thumbnail": "https://i.ytimg.com/vi/ZVnjOPwW4ZA/hqdefault_790766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCRQI4icmSoZ4GZ345hGMmRmVfGGA",
+          "time_start": 790
+        },
+        {
+          "title": "Client and Server Components",
+          "thumbnail": "https://i.ytimg.com/vi/ZVnjOPwW4ZA/hqdefault_1106233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB9H9ZjgEF8X34om4xm255azz26uQ",
+          "time_start": 1105
+        },
+        {
+          "title": "Data Fetching",
+          "thumbnail": "https://i.ytimg.com/vi/ZVnjOPwW4ZA/hqdefault_1644200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAyZIsRdBWIBD9lnm9sX-qPWux20Q",
+          "time_start": 1639
+        },
+        {
+          "title": "Caching",
+          "thumbnail": "https://i.ytimg.com/vi/ZVnjOPwW4ZA/hqdefault_2008133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDDLRFt2BiH9WdFqmsOvr03rm8zRA",
+          "time_start": 2003
+        },
+        {
+          "title": "Static and Dynamic Rendering",
+          "thumbnail": "https://i.ytimg.com/vi/ZVnjOPwW4ZA/hqdefault_2149100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBFf9VrbWWmHW82L5GjhpRhawq0Ug",
+          "time_start": 2148
+        },
+        {
+          "title": "Styling Next.js Applications",
+          "thumbnail": "https://i.ytimg.com/vi/ZVnjOPwW4ZA/hqdefault_2415100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBMnBdfVo7H7g7baWCRXw8GJx_eKw",
+          "time_start": 2396
+        },
+        {
+          "title": "Global Styles",
+          "thumbnail": "https://i.ytimg.com/vi/ZVnjOPwW4ZA/hqdefault_2418966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAov7b2yFOmTGxB_NAwjVtNXVBcfA",
+          "time_start": 2416
+        },
+        {
+          "title": "CSS Modules",
+          "thumbnail": "https://i.ytimg.com/vi/ZVnjOPwW4ZA/hqdefault_2575000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAYtrO8t83TSqd-uhMLmEVoA8_urA",
+          "time_start": 2570
+        },
+        {
+          "title": "Tailwind CSS",
+          "thumbnail": "https://i.ytimg.com/vi/ZVnjOPwW4ZA/hqdefault_2840033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBaSxBFRznR2IruY2UZ_pM6zLMpiw",
+          "time_start": 2837
+        },
+        {
+          "title": "DaisyUI",
+          "thumbnail": "https://i.ytimg.com/vi/ZVnjOPwW4ZA/hqdefault_3299866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLABO5-5ueVjk8DCDJVsrq7tv_bU4Q",
+          "time_start": 3296
+        }
+      ]
+    },
+    {
+      "position_on_page": 9,
+      "title": "Learn NextJS in 7 Minutes",
+      "link": "https://www.youtube.com/watch?v=xnOwOBYaA3w",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=xnOwOBYaA3w",
+      "video_id": "xnOwOBYaA3w",
+      "channel": {
+        "name": "PedroTech",
+        "channel_id": "UC8S4rDRZn6Z_StJ-hh7ph8g",
+        "link": "https://www.youtube.com/@PedroTechnologies",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/Qizn_VAgeCADuMk0RhVQ11j_9TWKrtQ1ifDGo5Yomj4Kjx29OgnHuZc6dQds5jztNlk3LAt6NA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 331048,
+      "length": "7:35",
+      "description": "If you know react, but don't know what NextJS is, this is the video for you. NextJS offers a variety of benefits to using plain and pure ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/xnOwOBYaA3w/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiw9ZbJBhjg6gQg4KgB&rs=AOn4CLDuP5EnXTr-Rp4kyCfr2i28d1LqyA",
+        "rich": "https://i.ytimg.com/an_webp/xnOwOBYaA3w/mqdefault_6s.webp?du=3000&sqp=CMCy9NgG&rs=AOn4CLD96QnHQOQ6T_jPXI68gGvfghfxCw"
+      },
+      "chapters": [
+        {
+          "title": "Intro & Why Next.js",
+          "thumbnail": "https://i.ytimg.com/vi/xnOwOBYaA3w/hqdefault_4000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB83O6ZXWv6ToG2GN09t3zAcD3kIg",
+          "time_start": 0
+        },
+        {
+          "title": "Setting Up a Next.js Project",
+          "thumbnail": "https://i.ytimg.com/vi/xnOwOBYaA3w/hqdefault_73866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCpXbqgNXrGF0Ze3FJaBiiCdTDesw",
+          "time_start": 54
+        },
+        {
+          "title": "Pages Router vs App Router",
+          "thumbnail": "https://i.ytimg.com/vi/xnOwOBYaA3w/hqdefault_107800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBP5WVASdM3zjxvfweyZ28CWjHlQA",
+          "time_start": 104
+        },
+        {
+          "title": "Server vs Client Components",
+          "thumbnail": "https://i.ytimg.com/vi/xnOwOBYaA3w/hqdefault_204333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBfY7dWGOe3TdlMFRV6oDblSpRveA",
+          "time_start": 204
+        },
+        {
+          "title": "Data Fetching in Next.js",
+          "thumbnail": "https://i.ytimg.com/vi/xnOwOBYaA3w/hqdefault_255800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAtBpFchM9PRc8KOmwQG0UkgUx_qw",
+          "time_start": 254
+        },
+        {
+          "title": "API Routes & Image Optimization",
+          "thumbnail": "https://i.ytimg.com/vi/xnOwOBYaA3w/hqdefault_304700.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAmxylQuMpXYKj4FLEajkVAsM686w",
+          "time_start": 302
+        },
+        {
+          "title": "SEO in Next.js & Final Thoughts",
+          "thumbnail": "https://i.ytimg.com/vi/xnOwOBYaA3w/hqdefault_372166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBTtllJzqwZKBQZx08HPTXvI3v35A",
+          "time_start": 368
+        }
+      ]
+    },
+    {
+      "position_on_page": 11,
+      "title": "Curso de Typescript para React y Nextjs",
+      "link": "https://www.youtube.com/watch?v=35k7Ag_TWng",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=35k7Ag_TWng",
+      "video_id": "35k7Ag_TWng",
+      "channel": {
+        "name": "Fazt Code",
+        "channel_id": "UCMn28O1sQGochG94HdlthbA",
+        "link": "https://www.youtube.com/@FaztCode",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/cnVVITWYQMsgwqpm_RGXjcsETnqDuQ6ZVPjikPOrVWxYFdlLSCxusKIz27G33nhNjQ3lqjaBz9M=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 68042,
+      "length": "1:30:53",
+      "description": "Aprende inglés de forma intensiva con Immigo. 🗣️   ¡Aprovecha un 62% de descuento hoy mismo con mi cupón faztcodes ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/35k7Ag_TWng/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjdntm9Bhjg6gQg4KgB&rs=AOn4CLAuk7JRE_GpQ0_a2bhH8na2JtSHTQ",
+        "rich": "https://i.ytimg.com/an_webp/35k7Ag_TWng/mqdefault_6s.webp?du=3000&sqp=CKDz89gG&rs=AOn4CLDtEGjj3YpUTGdL6KtVz8AJHx65qQ"
+      },
+      "chapters": [
+        {
+          "title": "Introducción al curso",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_29333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAjhoqd0QzWG3onItYG0VMjzlCnRw",
+          "time_start": 0
+        },
+        {
+          "title": "Configuración del proyecto (TypeScript + ReactJS)",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_96833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAFCF7OKhfBxIhxnnU3MXi8P-x3qg",
+          "time_start": 96
+        },
+        {
+          "title": "Archivos .TSX y .TS",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_209800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAcOlITTb2Kzp8ASs9K_4nxzGZoyg",
+          "time_start": 209
+        },
+        {
+          "title": "Fundamentos de TypeScript",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_339366.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCn64td84BNyhs8qF7yETbYRc8UIg",
+          "time_start": 339
+        },
+        {
+          "title": "Tipado de props",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_892233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD17pogkTwHfySEclB7z1K_Nm39tg",
+          "time_start": 892
+        },
+        {
+          "title": "Unión de tipos (Union Types)",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_1356700.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBIzeOZ4jaX3Y1BVz7QBPj9FmvT8A",
+          "time_start": 1355
+        },
+        {
+          "title": "Arrays en TypeScript",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_1546166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBHaeayibED1eVhuFN_mdOiVwYruQ",
+          "time_start": 1544
+        },
+        {
+          "title": "CSS Properties en TypeScript",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_1696133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAkpsniHX4u9WfuogrsrA4QP_PrZA",
+          "time_start": 1695
+        },
+        {
+          "title": "Record Type",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_1885100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-qZFcLJoauNImZJp-YkuhUZ5xWw",
+          "time_start": 1884
+        },
+        {
+          "title": "Tipado de funciones",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_2005066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAfH9OvceiiIidL6-OV_Q7k_df7rg",
+          "time_start": 2004
+        },
+        {
+          "title": "ReactNode vs JSX.Element",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_2161033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDeMfs7ER737lT_6OuWFy7KmjC8wg",
+          "time_start": 2160
+        },
+        {
+          "title": "Uso de setters",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_2384133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDLFTLlDH7ASFjzWwrdJUbfLJVbUg",
+          "time_start": 2383
+        },
+        {
+          "title": "Default props",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_2637000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC2ADMlah9kzRtZmUjTuPncOvj2Og",
+          "time_start": 2635
+        },
+        {
+          "title": "Alias vs Interface",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_2765933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBJ5fJl2bh7ABNDkm19EIUNqulghg",
+          "time_start": 2764
+        },
+        {
+          "title": "Tipado de props en componentes",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_2967900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBBC2MsSoiGHzJdFFDUXZRlVtKTrA",
+          "time_start": 2967
+        },
+        {
+          "title": "Spread Operator",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_3258000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLARP6mMwpaszjvTpFlFN1IswlEvdA",
+          "time_start": 3257
+        },
+        {
+          "title": "Intersections y Extends",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_3434833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCYmp32MWpbK1WMn44ry1fTgLJWhA",
+          "time_start": 3434
+        },
+        {
+          "title": "Event Handlers",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_3665800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC897X5aAbc1awdw7nJK3s-sb_TLw",
+          "time_start": 3665
+        },
+        {
+          "title": "Tipado de Hooks",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_3784766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3T5c3DzK1AV5K_NCqQ0ZBU2wp0A",
+          "time_start": 3784
+        },
+        {
+          "title": "Utility Types",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_4014233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCv7Ild-UIi3cJMyaCyYiVg3bqrKg",
+          "time_start": 4013
+        },
+        {
+          "title": "Uso de \"as\"",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_4405200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA4PS-ya3gj1cAzREVOsBtLW836Dw",
+          "time_start": 4405
+        },
+        {
+          "title": "Introducción a Generics",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_4858766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBZLSoKhhro9fqzFNH3DMer53bNOw",
+          "time_start": 4858
+        },
+        {
+          "title": "DefinitelyTyped",
+          "thumbnail": "https://i.ytimg.com/vi/35k7Ag_TWng/hqdefault_5181133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDt-ihtxAb8f5H0Rh3CNbwZiCDvyA",
+          "time_start": 5180
+        }
+      ]
+    },
+    {
+      "position_on_page": 12,
+      "title": "TypeScript for React/Next.js Developers | TypeScript Tutorial for Beginners",
+      "link": "https://www.youtube.com/watch?v=WlxcujsvcIY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=WlxcujsvcIY",
+      "video_id": "WlxcujsvcIY",
+      "channel": {
+        "name": "Lama Dev",
+        "channel_id": "UCOxWrX5MIdXIeRNaXC3sqIg",
+        "link": "https://www.youtube.com/@LamaDev",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_luF-nK_BZqKzocE3qJoPsgRpL88k9zVsyUsZc3evTj8w=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 yıl önce",
+      "views": 207830,
+      "length": "1:06:41",
+      "description": "Learn TypeScript with complete TypeScript couse for beginners. React TypeScript tutorial 2023. TypeScript React props, useState, ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/WlxcujsvcIY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgifhqekBhjg6gQg4KgB&rs=AOn4CLCVI1rZHGpTJ6LkKrKcZAm_ZGnZyg",
+        "rich": "https://i.ytimg.com/an_webp/WlxcujsvcIY/mqdefault_6s.webp?du=3000&sqp=COj089gG&rs=AOn4CLD1SpQ7CrNJZH9A415t1k6FejyJdA"
+      },
+      "chapters": [
+        {
+          "title": "Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/WlxcujsvcIY/hqdefault_4000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBVJhpUq92Kifnh5HL5iclG5ZFTKQ",
+          "time_start": 0
+        },
+        {
+          "title": "TypeScript Types",
+          "thumbnail": "https://i.ytimg.com/vi/WlxcujsvcIY/hqdefault_82833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDFTiOacKdTtGTs1o89DWBtMWhRog",
+          "time_start": 64
+        },
+        {
+          "title": "TypeScript Functions",
+          "thumbnail": "https://i.ytimg.com/vi/WlxcujsvcIY/hqdefault_657800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDX_ByrmDWfOTJ_oNzeBETrLKxRew",
+          "time_start": 641
+        },
+        {
+          "title": "TypeScript Type Aliases",
+          "thumbnail": "https://i.ytimg.com/vi/WlxcujsvcIY/hqdefault_843833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCqkp8Fnc9PKJ5mXdZ37WnrMEXL8Q",
+          "time_start": 824
+        },
+        {
+          "title": "TypeScript Interfaces",
+          "thumbnail": "https://i.ytimg.com/vi/WlxcujsvcIY/hqdefault_1066866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBcPQ6wlZK3BLrEojGJ18vuqF5bgA",
+          "time_start": 1054
+        },
+        {
+          "title": "TypeScript Generics",
+          "thumbnail": "https://i.ytimg.com/vi/WlxcujsvcIY/hqdefault_1217833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBj8b2NnZ5fd7DJOr8-SmwWoLpv3w",
+          "time_start": 1206
+        },
+        {
+          "title": "TypeScript React Props",
+          "thumbnail": "https://i.ytimg.com/vi/WlxcujsvcIY/hqdefault_1551233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDOfZFkjnaET4uaguzs-bDGMMCrPA",
+          "time_start": 1524
+        },
+        {
+          "title": "TypeScript React Events",
+          "thumbnail": "https://i.ytimg.com/vi/WlxcujsvcIY/hqdefault_1861166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBJY8CSN1Gu2GjRX-VlPj1G0W9fsQ",
+          "time_start": 1850
+        },
+        {
+          "title": "TypeScript React useState",
+          "thumbnail": "https://i.ytimg.com/vi/WlxcujsvcIY/hqdefault_2392233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCKmdAMUbIvJNKuvPbRC_adV5lFOg",
+          "time_start": 2363
+        },
+        {
+          "title": "TypeScript React Context API Tutorial",
+          "thumbnail": "https://i.ytimg.com/vi/WlxcujsvcIY/hqdefault_2648066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBUjJ8UaM4TS6g2eYjiEs9RcB_6Ng",
+          "time_start": 2625
+        },
+        {
+          "title": "TypeScript React Reducer",
+          "thumbnail": "https://i.ytimg.com/vi/WlxcujsvcIY/hqdefault_2710166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2R9ALFyCaJoMlRy_UUdqXQSoTHQ",
+          "time_start": 2682
+        },
+        {
+          "title": "TypeScript React Context & useReducer",
+          "thumbnail": "https://i.ytimg.com/vi/WlxcujsvcIY/hqdefault_2912033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAesE_Cb-jZZ-dd-XJ0I-Q8v-KY1Q",
+          "time_start": 2892
+        },
+        {
+          "title": "TypeScript React UseRef",
+          "thumbnail": "https://i.ytimg.com/vi/WlxcujsvcIY/hqdefault_3461966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLChmwquHFGQpGZRyMLdu6Oy4s2oxA",
+          "time_start": 3445
+        },
+        {
+          "title": "TypeScript React Generics",
+          "thumbnail": "https://i.ytimg.com/vi/WlxcujsvcIY/hqdefault_3682933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCDyH1DNtTBc-jLAxbtbQLgitYMrA",
+          "time_start": 3666
+        },
+        {
+          "title": "TypeScript Combined Types and Exclude",
+          "thumbnail": "https://i.ytimg.com/vi/WlxcujsvcIY/hqdefault_3773933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBwUWzJUCQ4vHZayZysrZrsMGliRg",
+          "time_start": 3770
+        },
+        {
+          "title": "Outro",
+          "thumbnail": "https://i.ytimg.com/vi/WlxcujsvcIY/hqdefault_3981866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCM-DkkPnB5n33MCNdwcHt7R606XA",
+          "time_start": 3960
+        }
+      ]
+    },
+    {
+      "position_on_page": 16,
+      "title": "Sıfırdan İleri Seviyeye Typescript Eğitimi",
+      "link": "https://www.youtube.com/watch?v=WdcZE4DkOuE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=WdcZE4DkOuE",
+      "video_id": "WdcZE4DkOuE",
+      "channel": {
+        "name": "Berkant KAYA",
+        "channel_id": "UCojnuQLZTnOu8CSNCL5JW-w",
+        "link": "https://www.youtube.com/@bk.berkantkaya",
+        "thumbnail": "https://yt3.ggpht.com/pna_tWEw5pHXIj8lA7UPKfAZ2lVOS-wTPszCaJjg8KTrC_omZcUudTF1IP4VN2Am-uNyZSTZTg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 yıl önce",
+      "views": 13428,
+      "length": "1:50:07",
+      "description": "Typescript e dair her şeyi sıfırdan ileri seviyeye kadar ögrenebileceginiz eğitim içeriğim yayında. Keyifli seyirler dilerim ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/WdcZE4DkOuE/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi5xdSxBhjg6gQg4KgB&rs=AOn4CLCCkOoNoCbwStfgE-ob-EnCc3u4zg",
+        "rich": "https://i.ytimg.com/an_webp/WdcZE4DkOuE/mqdefault_6s.webp?du=3000&sqp=CLGo9NgG&rs=AOn4CLA0xl2CZs-5JGkUsnECx1kf_RIDuQ"
+      }
+    },
+    {
+      "position_on_page": 20,
+      "title": "TypeScript in React - Full Tutorial",
+      "link": "https://www.youtube.com/watch?v=aJP1AbZSqz8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=aJP1AbZSqz8",
+      "video_id": "aJP1AbZSqz8",
+      "channel": {
+        "name": "freeCodeCamp.org",
+        "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+        "link": "https://www.youtube.com/@freecodecamp",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lGRc-05M2OoE1ejQdxeFhyP7OkJg9h4Y-7CK_5je3QqFI=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5 ay önce",
+      "views": 67493,
+      "length": "51:40",
+      "description": "Struggling to type React components correctly? This TypeScript React tutorial walks you through using TypeScript in real React ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/aJP1AbZSqz8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiSkbnSBhjg6gQg4KgB&rs=AOn4CLBm2KgxVLnWH1mc26T0Qdmf0Pg3gw",
+        "rich": "https://i.ytimg.com/an_webp/aJP1AbZSqz8/mqdefault_6s.webp?du=3000&sqp=CM2M9NgG&rs=AOn4CLC-fwhiF-J-cls2Gn1UNCS_x0-4aA"
+      },
+      "chapters": [
+        {
+          "title": "Welcome to TypeScript and React!",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_14166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC2Ttu43pmtkYVrMHxb0qrLpQWquw",
+          "time_start": 0
+        },
+        {
+          "title": "Setting up the React Project",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_124833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLASCFzfVCFBDGRiT7NEVoqkNiGg2w",
+          "time_start": 111
+        },
+        {
+          "title": "TS Refresher - Basic & Custom Types",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_314800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLABNrKa0zGAj9vOmAaA2r0iSAS7Ng",
+          "time_start": 302
+        },
+        {
+          "title": "TS Refresher - Functions",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_511266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCLnwSvpEZnO1Rqirl259IqVWW9tQ",
+          "time_start": 511
+        },
+        {
+          "title": "TS Refresher - A new getRandomIndex() function",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_739866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDEFu5riVcuofezxzqt2dY_L45Xug",
+          "time_start": 710
+        },
+        {
+          "title": "Typing useState()",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_866200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCnsMHleeYYcn3wGadPohPcGh66Dw",
+          "time_start": 847
+        },
+        {
+          "title": "Typing Derived Values and Arrow Functions",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_1056300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAMXq4_cj243h0Y9wSgoKoCh2O_KQ",
+          "time_start": 1056
+        },
+        {
+          "title": "Typing App.tsx functions",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_1191233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD5VYFZH458VihLvZ0q08WcHoTPkw",
+          "time_start": 1188
+        },
+        {
+          "title": "The New Setup",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_1419166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDZEptP173IA-FlovtOlvN5yqyNkQ",
+          "time_start": 1390
+        },
+        {
+          "title": "Typing React Components",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_1533133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCPkue0woHMrb5nmY1z6PZVlU9pZg",
+          "time_start": 1512
+        },
+        {
+          "title": "JSX Element or null",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_1694033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAMeGhLx9YdORxhoewj1-1N96xL_Q",
+          "time_start": 1668
+        },
+        {
+          "title": "Typing Component Props",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_1771000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC2dNjIdDDab3FewG903tTvZPkyiw",
+          "time_start": 1764
+        },
+        {
+          "title": "Custom Component Prop Types",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_1966966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB18miBLu2f8pcrHHJ4zPOFOMqclg",
+          "time_start": 1966
+        },
+        {
+          "title": "The AriaLiveStatus Component Challenge",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_2091966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAxgYtL2bqcTLzUT0QdjXGWu8Zk_g",
+          "time_start": 2074
+        },
+        {
+          "title": "Component Props and Imported Types",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_2239900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB0LQmr4T1Ylzm5q9oLEaQm0ddheQ",
+          "time_start": 2213
+        },
+        {
+          "title": "Element within an Element",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_2358866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCMRoxN7tOqEU8m2x51u2NAwHdE3A",
+          "time_start": 2355
+        },
+        {
+          "title": "The WordLetters Component Challenge",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_2563900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDjzieQ9T7j1OZPopwLS9_fhXLo3g",
+          "time_start": 2534
+        },
+        {
+          "title": "Typing Function Props",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_2715800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA9-mia5J8bX0sF9Phb8aJANujU2w",
+          "time_start": 2689
+        },
+        {
+          "title": "The Final Challenge",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_2854766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDBAlCl7cxDkalA1ENAjo0Gavr5NA",
+          "time_start": 2853
+        },
+        {
+          "title": "Congrats!",
+          "thumbnail": "https://i.ytimg.com/vi/aJP1AbZSqz8/hqdefault_3023733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBYK0BYwrEOqaHcpXnSylPe1VXpUA",
+          "time_start": 3023
+        }
+      ]
+    },
+    {
+      "position_on_page": 21,
+      "title": "How to use TypeScript with React... But should you?",
+      "link": "https://www.youtube.com/watch?v=ydkQlJhodio",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=ydkQlJhodio",
+      "video_id": "ydkQlJhodio",
+      "channel": {
+        "name": "Fireship",
+        "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+        "link": "https://www.youtube.com/@Fireship",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/3fPNbkf_xPyCleq77ZhcxyeorY97NtMHVNUbaAON_RBDH9ydL4hJkjxC8x_4mpuopkB8oI7Ct6Y=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5 yıl önce",
+      "views": 1058569,
+      "length": "6:36",
+      "description": "Learn how to setup React with TypeScript. Compare the pros and cons of using TypeScript in an React project. Learn more in the ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/ydkQlJhodio/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgivsPaDBhjg6gQg4KgB&rs=AOn4CLCUmAg-5id8qtWlhZBeE0HEys98Tw",
+        "rich": "https://i.ytimg.com/an_webp/ydkQlJhodio/mqdefault_6s.webp?du=3000&sqp=CPal9NgG&rs=AOn4CLAisvMfF7Mk53Dqr-8bcjpBvskUgw"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to typescript",
+          "thumbnail": "https://i.ytimg.com/vi/ydkQlJhodio/hqdefault_20866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBGTLIyuuagB9ocI4uOAuFSe3xlMg",
+          "time_start": 0
+        },
+        {
+          "title": "Setting up a project",
+          "thumbnail": "https://i.ytimg.com/vi/ydkQlJhodio/hqdefault_73866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDK2fGN273EVCdNbw3ihKmeFDxhzQ",
+          "time_start": 45
+        },
+        {
+          "title": "What is typescript",
+          "thumbnail": "https://i.ytimg.com/vi/ydkQlJhodio/hqdefault_87900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBk3u5gTp_PL-QMnJXVnnibI00bOw",
+          "time_start": 81
+        },
+        {
+          "title": "Configuring the compiler",
+          "thumbnail": "https://i.ytimg.com/vi/ydkQlJhodio/hqdefault_128966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBzHM5uOw0OKT96FESV7MYDfc7QCg",
+          "time_start": 115
+        },
+        {
+          "title": "Catching bugs early",
+          "thumbnail": "https://i.ytimg.com/vi/ydkQlJhodio/hqdefault_191866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBeQE6zEgiPsndAGEvixqF6kfxdCw",
+          "time_start": 186
+        },
+        {
+          "title": "Working with type systems",
+          "thumbnail": "https://i.ytimg.com/vi/ydkQlJhodio/hqdefault_261866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA27pHzZLUc-7gu1g27Oz4hgqOU_w",
+          "time_start": 232
+        },
+        {
+          "title": "Typescript trade-offs",
+          "thumbnail": "https://i.ytimg.com/vi/ydkQlJhodio/hqdefault_380866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBHs8y6RP2E7cmF4qEVlBME8WkU4g",
+          "time_start": 367
+        }
+      ]
+    },
+    {
+      "position_on_page": 22,
+      "title": "TypeScript in React - COMPLETE Tutorial (Crash Course)",
+      "link": "https://www.youtube.com/watch?v=TPACABQTHvM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=TPACABQTHvM",
+      "video_id": "TPACABQTHvM",
+      "channel": {
+        "name": "ByteGrad",
+        "channel_id": "UCf6AGqO98eGk11nfazociVQ",
+        "link": "https://www.youtube.com/@ByteGrad",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/sCzTrM7ozIznC0TQjQFg6f4VQpuOFJC7pcZWAQsK4CI4EdaPvqFCJ7tXnQUfnGmcJc-I9UGFGAU=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 yıl önce",
+      "views": 459651,
+      "length": "53:21",
+      "description": "NEW React & Next.js Course: https://bytegrad.com/courses/professional-react-nextjs Hi, I'm Wesley. I'm a brand ambassador for ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/TPACABQTHvM/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj309anBhjg6gQg4KgB&rs=AOn4CLBPgUVrpHkHqwuvADQUIvFn1BmZJA",
+        "rich": "https://i.ytimg.com/an_webp/TPACABQTHvM/mqdefault_6s.webp?du=3000&sqp=CNKp9NgG&rs=AOn4CLASWQLao_u8xi5km8A_6peNUdjojg"
+      },
+      "chapters": [
+        {
+          "title": "JSX to TSX",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_5300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBrsW-5wdf_wNI3dsVMZEa7iw7QRw",
+          "time_start": 0
+        },
+        {
+          "title": "Typing variables",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_38000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBZWmbaE9QXkso6hTe2pTexJor6AQ",
+          "time_start": 28
+        },
+        {
+          "title": "Typing functions",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_111300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCPLnAOhR1plPy2qCrB1Bi7EltWCA",
+          "time_start": 88
+        },
+        {
+          "title": "Typing React components",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_175466.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDyKrHXHgvu8bpgqZukc6w4gJK1pw",
+          "time_start": 175
+        },
+        {
+          "title": "React.FC",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_202966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCrLE3hiA9ldLRgaukJ7Qqr7dsCaA",
+          "time_start": 197
+        },
+        {
+          "title": "Typing props",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_257233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBcmbOlRkr6aXnX25YXTedx2t9uUQ",
+          "time_start": 232
+        },
+        {
+          "title": "Extracting type",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_413066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCi7UWXqoRJcl8tHJATg6yU3j6N5A",
+          "time_start": 397
+        },
+        {
+          "title": "Benefits of TypeScript",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_462000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBAFHOcKgng8EoG1AWE4Z4BH-UWxg",
+          "time_start": 440
+        },
+        {
+          "title": "Optional",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_475766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCrICBz5_BsuXAFjPl4lqjjHVLh2g",
+          "time_start": 464
+        },
+        {
+          "title": "Benefits of TypeScript (cont.)",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_514833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCE1ZEwV1NFdIAHvod4qWO1qdbtLA",
+          "time_start": 494
+        },
+        {
+          "title": "'any' type",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_532233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBBW45kMtDLO8qlo1fck545Gp4jUQ",
+          "time_start": 515
+        },
+        {
+          "title": "Type return value of component?",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_555733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAFP6GOV_yT9u7JCxSWAVEv0q2bkQ",
+          "time_start": 554
+        },
+        {
+          "title": "Union type",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_581866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA8GbYM_IccUfHWkJbvEQBm-s7HRA",
+          "time_start": 578
+        },
+        {
+          "title": "Extracting type",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_605733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBYRW-62VZNpPWcrzZKnHNVrPqjYw",
+          "time_start": 603
+        },
+        {
+          "title": "Typing arrays",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_664300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA3NjGSH7GuAcWCfivJIGY44j5VMQ",
+          "time_start": 645
+        },
+        {
+          "title": "Tuple type",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_720866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDaGqeUiyoiUzvwCeL-Db7IsNVh8Q",
+          "time_start": 692
+        },
+        {
+          "title": "React.CSSProperties",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_743066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDA4EEnz-DlwPQJIWXMVRqpTb-qBw",
+          "time_start": 741
+        },
+        {
+          "title": "Record type",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_889166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBUhQgDqHeD647IoMdh-DGmQeuXZg",
+          "time_start": 878
+        },
+        {
+          "title": "Typing functions",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_963200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAKdQJU1uk66SEjJWVsjUe22e-jjw",
+          "time_start": 961
+        },
+        {
+          "title": "Typing children (React.ReactNode)",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_1038200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAWk6k3M2tawYKGiveZcN3Dy5fuPg",
+          "time_start": 1038
+        },
+        {
+          "title": "React.JSX.Element vs React.ReactNode",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_1120233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCAQ-ut6v09ZmyrEpqcmLHNyCuPoQ",
+          "time_start": 1114
+        },
+        {
+          "title": "Typing useState setter function",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_1205000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC77FccMNdrC_RF6VcSOU9FhGfnqQ",
+          "time_start": 1182
+        },
+        {
+          "title": "Default prop values",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_1262100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBSZmJVU_XrV6Qo4nk9AVOD3yOyHw",
+          "time_start": 1261
+        },
+        {
+          "title": "Type Alias vs Interface",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_1308133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDbf1tchYkcVSsacR9kwd2mQHD7ww",
+          "time_start": 1295
+        },
+        {
+          "title": "ComponentPropsWithoutRef",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_1452933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDSxGvbPS71cU_CskfjydfKMpqUaQ",
+          "time_start": 1440
+        },
+        {
+          "title": "rest and ...spread",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_1620800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDg34Tg3yPJ3Y88pGsQPezvyoF5iA",
+          "time_start": 1612
+        },
+        {
+          "title": "Intersection (&)",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_1691800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLATrJ1A_bXRD9ySRCgvoKqg7mveNA",
+          "time_start": 1669
+        },
+        {
+          "title": "Interface extends",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_1769900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAtPSx76hia8O_00uY0xWTj1j1ToQ",
+          "time_start": 1743
+        },
+        {
+          "title": "Typing event handler functions",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_1788800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA3uumgRWu8LxXEl_if5WcRHfnLyQ",
+          "time_start": 1774
+        },
+        {
+          "title": "Typing useState hook",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_1892000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBDtSgiM_WbySfABPYH7gj2IiX7hA",
+          "time_start": 1873
+        },
+        {
+          "title": "Typing useRef hook",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_2097866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-DFkkdd6l3zXL3RY8NSRPnTe72w",
+          "time_start": 2073
+        },
+        {
+          "title": "as const",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_2139333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDrPtd8jkOIk_sy1wqg76vnZaKAbw",
+          "time_start": 2129
+        },
+        {
+          "title": "Omit utility",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_2220766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBEA_P13o2EN1u5cCNFloakd6E7Lg",
+          "time_start": 2215
+        },
+        {
+          "title": "'as' Type Assertion",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_2263033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAP824fFBk1aBZ6AnYAq1FMZb6tqA",
+          "time_start": 2258
+        },
+        {
+          "title": "Generics (EASY!)",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_2327733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCg_dsaO1dEuCstn4CX2w95fXKW5Q",
+          "time_start": 2311
+        },
+        {
+          "title": "Generics in React",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_2527366.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBLcQVLjvyzbze6KnjEDuum-GNALw",
+          "time_start": 2520
+        },
+        {
+          "title": "index.d.ts vs types.ts",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_2733933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBJ9CAf7yglg8vhSlw84rwAOb5-RA",
+          "time_start": 2710
+        },
+        {
+          "title": "import type",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_2746100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2lnlg3btBDoR3o173RpW6h1E-rw",
+          "time_start": 2734
+        },
+        {
+          "title": "'unknown' type",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_2847966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC6hUSxbsG4_71kkUoK2pf-x3lv0A",
+          "time_start": 2825
+        },
+        {
+          "title": "Zod",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_2916933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBwOxuqP-5I94rZLG_dLRMgbhyApw",
+          "time_start": 2900
+        },
+        {
+          "title": "ts-reset library",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_2942833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAMN75JNo9G0KN2jjx6inBD-UkI4g",
+          "time_start": 2938
+        },
+        {
+          "title": "Third-party types ('@types' / DefinitelyTyped)",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_2995233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDqYzRLkA6jb0cRBJpS9JS7EzIkTA",
+          "time_start": 2968
+        },
+        {
+          "title": "tsconfig.json",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_3035166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDjBU-GCk7Jittgx7CBaW08m-Hlcg",
+          "time_start": 3033
+        },
+        {
+          "title": "next-env.d.ts",
+          "thumbnail": "https://i.ytimg.com/vi/TPACABQTHvM/hqdefault_3153933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDnSwyPMQEal4mxtInNGKp38icn8A",
+          "time_start": 3129
+        }
+      ]
+    },
+    {
+      "position_on_page": 24,
+      "title": "React Tutorial for Beginners",
+      "link": "https://www.youtube.com/watch?v=SqcY0GlETPk",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=SqcY0GlETPk",
+      "video_id": "SqcY0GlETPk",
+      "channel": {
+        "name": "Programming with Mosh",
+        "channel_id": "UCWv7vMbMWH4-V0ZXdmDpPBA",
+        "link": "https://www.youtube.com/@programmingwithmosh",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/HCv0fXFEEcD0HRyF0_qR1K7b7qO3KCzmIoyH1DEJYB94CIUFhIE5i2t2IDIPX97W1-DK4hegww=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 yıl önce",
+      "views": 6391227,
+      "length": "1:20:04",
+      "description": "Master React 18 with TypeScript! ⚛️ Build amazing front-end apps with this beginner-friendly tutorial. Want the ultimate React ...",
+      "extensions": [
+        "Başlangıç seviyesi"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/SqcY0GlETPk/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj_x4awBhjg6gQg4KgB&rs=AOn4CLBACXj-jzXNJySfHLiw10Rdqhp9hg",
+        "rich": "https://i.ytimg.com/an_webp/SqcY0GlETPk/mqdefault_6s.webp?du=3000&sqp=CIes9NgG&rs=AOn4CLDW7oXPWLue7qn_KgPa6CmYTa2QYg"
+      },
+      "chapters": [
+        {
+          "title": "Course Intro",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_23000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQkUuosF8rweZy3HSeetVn8Cv4ZA",
+          "time_start": 0
+        },
+        {
+          "title": "Prerequisites",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_117933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCmBQnQq6qJvfw2tBKZf2blT06fwQ",
+          "time_start": 115
+        },
+        {
+          "title": "What is React?",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_187833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBDFGY-pb59s4gK6Bz38kyNyLP1XA",
+          "time_start": 163
+        },
+        {
+          "title": "Setting Up the Development Environment",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_298833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAWhLZeYzsFvQapTMS_2e0Hb3pWnQ",
+          "time_start": 297
+        },
+        {
+          "title": "Creating a React App",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_386866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBF-Rsp3OvwAd_D0rTugnxhu-8nFg",
+          "time_start": 384
+        },
+        {
+          "title": "Project Structure",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_558833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDxjzGTeuiRoam9jc-1fmWfd8jABQ",
+          "time_start": 557
+        },
+        {
+          "title": "Creating a React Component",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_685200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCVTUGFoZ-_Q6cUNY8U4nQo55aQUA",
+          "time_start": 680
+        },
+        {
+          "title": "How React Works",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_1002233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB6pISwUE1dm7c3dxe9SnUY8VKQIg",
+          "time_start": 1001
+        },
+        {
+          "title": "React Ecosystem",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_1143233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAHmiYPWSX00-AI4WtmbG6yQWiPgA",
+          "time_start": 1140
+        },
+        {
+          "title": "Building Components",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_1264066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBlBGK5L4NAB_W8-iXuZCTnBRTpSw",
+          "time_start": 1264
+        },
+        {
+          "title": "Creating a ListGroup Component",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_1302166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCR1-dMqCRcS1vmHs2xqB7umXRdnQ",
+          "time_start": 1300
+        },
+        {
+          "title": "Fragments",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_1636100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBoIQA3zsCIZtN02PSR2WZ8MzWK_Q",
+          "time_start": 1635
+        },
+        {
+          "title": "Rendering Lists",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_1786966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCoF66OnUFGIBD0UOLwwz1b_NskSg",
+          "time_start": 1782
+        },
+        {
+          "title": "Conditional Rendering",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_1993033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLClXy2eKrDUd4vq4thONlgfAjrKvg",
+          "time_start": 1991
+        },
+        {
+          "title": "Handling Events",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_2317033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLASUrwXkdATA6EZejeQQlNIE4FtDw",
+          "time_start": 2316
+        },
+        {
+          "title": "Managing State",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_2684000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC9Kc2rn4AHs10s9AVV2DzEV-DfXw",
+          "time_start": 2683
+        },
+        {
+          "title": "Passing Data Via Props",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_3044966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLArF5X_Skym_7QEIUJKswlUqyS77Q",
+          "time_start": 3044
+        },
+        {
+          "title": "Passing Functions Via Props",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_3286800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB04A3QJiOhhovJWejK-OYkvcQqng",
+          "time_start": 3282
+        },
+        {
+          "title": "State Vs Props",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_3507900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAo_g2AB9AqGNh5Qw08bZCEvYqdjw",
+          "time_start": 3507
+        },
+        {
+          "title": "Passing Children",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_3600866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAf0SJOBhl03SY06Fzai8M-Xu9nRQ",
+          "time_start": 3600
+        },
+        {
+          "title": "Inspecting Components with React Dev Tools",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_3908833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC2mVi1gycbpfhg_N3ETkrrzBH0FA",
+          "time_start": 3904
+        },
+        {
+          "title": "Exercise: Building a Button Component",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_4036800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLClnRQJOH2OfJwCbyWKQftu2aLDvg",
+          "time_start": 4034
+        },
+        {
+          "title": "Exercise: Showing an Alert",
+          "thumbnail": "https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault_4456266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC6ywOrSNzmc6Vnc_OJKpRnQtW6BA",
+          "time_start": 4455
+        }
+      ]
+    },
+    {
+      "position_on_page": 25,
+      "title": "Next.js Crash Course - (Full Stack TypeScript, React 19, Postgres & Prisma)",
+      "link": "https://www.youtube.com/watch?v=A7EiK5D4A-Q",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=A7EiK5D4A-Q",
+      "video_id": "A7EiK5D4A-Q",
+      "channel": {
+        "name": "Code with Ahsan",
+        "channel_id": "UCAys-Lg76QcRNGc0dOr_bXA",
+        "link": "https://www.youtube.com/@CodeWithAhsan",
+        "thumbnail": "https://yt3.ggpht.com/liMxQwNXqLaWJ47UFnFsT6-Rbd0R3O65rBzKYPa6998uwfggqD49ry-03Ilz2JMZP8pon1bCGg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "8 ay önce",
+      "views": 42334,
+      "length": "3:29:54",
+      "description": "Ready to master full-stack web development? In this complete Next.js crash course, you will learn how to build and deploy a ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/A7EiK5D4A-Q/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiVxsrNBhjg6gQg4KgB&rs=AOn4CLC6m7VQxNruJkNwGHgAcUmLJkCwgA",
+        "rich": "https://i.ytimg.com/an_webp/A7EiK5D4A-Q/mqdefault_6s.webp?du=3000&sqp=COyv9NgG&rs=AOn4CLBFk5RhX9BylbYNJ8NH6_Saw6Nf7w"
+      },
+      "chapters": [
+        {
+          "title": "Introduction & Next.js AI Integration",
+          "thumbnail": "https://i.ytimg.com/vi/A7EiK5D4A-Q/hqdefault_27033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDmP2sN59-4xm8_MTJXKAweBMER9A",
+          "time_start": 0
+        },
+        {
+          "title": "Demo: The Agent Skills Manager App",
+          "thumbnail": "https://i.ytimg.com/vi/A7EiK5D4A-Q/hqdefault_45933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCbO23eGSp5khYhkME0yZdeHGpJTg",
+          "time_start": 38
+        },
+        {
+          "title": "Next.js Rendering Strategies Explained",
+          "thumbnail": "https://i.ytimg.com/vi/A7EiK5D4A-Q/hqdefault_202433.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBNJjII0fGM3i06eIHqROlMFGNFRQ",
+          "time_start": 202
+        },
+        {
+          "title": "Who Am I? (Google Developer Expert)",
+          "thumbnail": "https://i.ytimg.com/vi/A7EiK5D4A-Q/hqdefault_281166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCzEtiXAkugTOy3PE-pdnbOqv9qyQ",
+          "time_start": 281
+        },
+        {
+          "title": "Prerequisites & What You Should Know",
+          "thumbnail": "https://i.ytimg.com/vi/A7EiK5D4A-Q/hqdefault_330900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC_f7kl55XY6z2JhKuYESoe2RVxKw",
+          "time_start": 330
+        },
+        {
+          "title": "Essential Developer Tools (Antigravity & Docker)",
+          "thumbnail": "https://i.ytimg.com/vi/A7EiK5D4A-Q/hqdefault_406733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD-M6lY7x6I62v1w1eoAmzR3aWxwg",
+          "time_start": 391
+        },
+        {
+          "title": "Crash Course Agenda",
+          "thumbnail": "https://i.ytimg.com/vi/A7EiK5D4A-Q/hqdefault_500200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDL4kGXQmfoXspG5HZKJPMUJStAIA",
+          "time_start": 478
+        },
+        {
+          "title": "Deep Dive: Building the Application",
+          "thumbnail": "https://i.ytimg.com/vi/A7EiK5D4A-Q/hqdefault_564233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDGDVd-UeCbAXxFsNqavFmkqqTmRg",
+          "time_start": 546
+        }
+      ]
+    },
+    {
+      "position_on_page": 26,
+      "title": "Sadece 50 dakikada NEXT.JS Öğren!!!",
+      "link": "https://www.youtube.com/watch?v=GF8iGMHYZJE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=GF8iGMHYZJE",
+      "video_id": "GF8iGMHYZJE",
+      "channel": {
+        "name": "Berkant KAYA",
+        "channel_id": "UCojnuQLZTnOu8CSNCL5JW-w",
+        "link": "https://www.youtube.com/@bk.berkantkaya",
+        "thumbnail": "https://yt3.ggpht.com/pna_tWEw5pHXIj8lA7UPKfAZ2lVOS-wTPszCaJjg8KTrC_omZcUudTF1IP4VN2Am-uNyZSTZTg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 yıl önce",
+      "views": 13915,
+      "length": "47:47",
+      "description": "React frameworku olan NEXTJS i sadece 50 dakikada inceliyoruz :) #nextjs #react #reactjs #redux #nodejs #javascript ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/GF8iGMHYZJE/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjM3JGdBhjg6gQg4KgB&rs=AOn4CLDAqbSqivxHASV0UaMtIxgTxyP2aQ",
+        "rich": "https://i.ytimg.com/an_webp/GF8iGMHYZJE/mqdefault_6s.webp?du=3000&sqp=CJq39NgG&rs=AOn4CLBADuwhXFze_uhLIZXAErcXOPn_dg"
+      }
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 6,
+      "title": "Next.JS 15 Komple Eğitim Serisi nextjs #react #nextjskurs",
+      "link": "https://www.youtube.com/playlist?list=PLaZoPjR0BnOG9z5aJ4zudiL3TmfaBZ2Qm",
+      "channel": {
+        "name": "Efe Görkem Ümit",
+        "channel_id": "UCewEBy1tkmMyXd7NSFLLlEg",
+        "link": "https://www.youtube.com/@EfeGorkemUmit"
+      },
+      "videos": [
+        {
+          "title": "Next.JS 15  Eğitim Serisi | Kurulumlar ShadCN, NextUI, Headless Kurulum Kullanımı Karşılaştırmaları",
+          "length": "40:06",
+          "link": "https://www.youtube.com/watch?v=m14P_UQvrug&list=PLaZoPjR0BnOG9z5aJ4zudiL3TmfaBZ2Qm"
+        },
+        {
+          "title": "Next.js 15   Tailwind V3 ve V4 arasındaki farklar kurulum | tailwind.config dosyası nerede ? |",
+          "length": "20:35",
+          "link": "https://www.youtube.com/watch?v=piKxGgxD55I&list=PLaZoPjR0BnOG9z5aJ4zudiL3TmfaBZ2Qm"
+        }
+      ],
+      "video_count": 43,
+      "thumbnail": "https://i.ytimg.com/vi/m14P_UQvrug/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAWhTUdHGrb7YoXRnE5oietEk4yxA"
+    },
+    {
+      "position_on_page": 8,
+      "title": "Next JS 16 Typescript Full Course 2026",
+      "link": "https://www.youtube.com/playlist?list=PLA-LNl4iXkpYC0WrKPhFgwfTXprfahgWD",
+      "channel": {
+        "name": "Coded Design",
+        "channel_id": "UC_lFfjeVfACPCKu3evMsE4w",
+        "link": "https://www.youtube.com/@codeddesign"
+      },
+      "videos": [
+        {
+          "title": "Next JS 16 - React 19 full Course 2026 #1",
+          "length": "6:17",
+          "link": "https://www.youtube.com/watch?v=mGAc5KYy4iM&list=PLA-LNl4iXkpYC0WrKPhFgwfTXprfahgWD&pp=0gcJCSQF0aJEHMZM"
+        },
+        {
+          "title": "Next JS 16 - React 19 full Course 2026 #2",
+          "length": "5:10",
+          "link": "https://www.youtube.com/watch?v=YxA_qSJCzAI&list=PLA-LNl4iXkpYC0WrKPhFgwfTXprfahgWD"
+        }
+      ],
+      "video_count": 36,
+      "thumbnail": "https://i.ytimg.com/vi/mGAc5KYy4iM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB7MWjrVCtWSv-pn9dSxsgUsGEVxg"
+    },
+    {
+      "position_on_page": 10,
+      "title": "Next.js, React.js, MongoDb, Typescript, Prisma, Tailwind kullanarak Fullstack App yapalım :)",
+      "link": "https://www.youtube.com/playlist?list=PLkPkRN4kE0vwXSa7ey3W8zvePuQE1yw8e",
+      "channel": {
+        "name": "Berkant KAYA",
+        "channel_id": "UCojnuQLZTnOu8CSNCL5JW-w",
+        "link": "https://www.youtube.com/@bk.berkantkaya"
+      },
+      "videos": [
+        {
+          "title": "Next.js, Typescript, Prisma, MongoDb ve Tailwind kullanarak E-ticaret web sitesi yapalım (PART-1)",
+          "length": "57:11",
+          "link": "https://www.youtube.com/watch?v=M0QzGuzB16g&list=PLkPkRN4kE0vwXSa7ey3W8zvePuQE1yw8e"
+        },
+        {
+          "title": "Next.js, Typescript, Prisma, MongoDb ve Tailwind kullanarak E-ticaret web sitesi yapalım (PART-2)",
+          "length": "47:22",
+          "link": "https://www.youtube.com/watch?v=MELD38l1fUg&list=PLkPkRN4kE0vwXSa7ey3W8zvePuQE1yw8e"
+        }
+      ],
+      "video_count": 12,
+      "thumbnail": "https://i.ytimg.com/vi/M0QzGuzB16g/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCtN-ya-tnAmzp-kuHiz9TOKqRCqg"
+    },
+    {
+      "position_on_page": 14,
+      "title": "Next.js 15 Tutorial - Beginner to Advanced",
+      "link": "https://www.youtube.com/playlist?list=PLC3y8-rFHvwhIEc4I4YsRz5C7GOBnxSJY",
+      "channel": {
+        "name": "Codevolution",
+        "channel_id": "UC80PWRj_ZU8Zu0HSMNVwKWw",
+        "link": "https://www.youtube.com/@Codevolution"
+      },
+      "videos": [
+        {
+          "title": "Next.js 15 Tutorial - 1 - Introduction",
+          "length": "4:16",
+          "link": "https://www.youtube.com/watch?v=b4ba60j_4o8&list=PLC3y8-rFHvwhIEc4I4YsRz5C7GOBnxSJY&pp=0gcJCSQF0aJEHMZM"
+        },
+        {
+          "title": "Next.js 15 Tutorial - 2 - Hello World",
+          "length": "3:12",
+          "link": "https://www.youtube.com/watch?v=xiSuX0f1mEI&list=PLC3y8-rFHvwhIEc4I4YsRz5C7GOBnxSJY"
+        }
+      ],
+      "video_count": 92,
+      "thumbnail": "https://i.ytimg.com/vi/b4ba60j_4o8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC6PRSrs92k4XnghRTgyaPVh6nYlw"
+    },
+    {
+      "position_on_page": 15,
+      "title": "next.js react typescript postgresql prisma 2025",
+      "link": "https://www.youtube.com/playlist?list=PLSpA-OUQX3s_IuM3z44n4aoqQ83zf38Vu",
+      "channel": {
+        "name": "Mr. C.",
+        "channel_id": "UCtVbwE0C4UF5f-cKZygX_FQ",
+        "link": "https://www.youtube.com/@miseuteo_c"
+      },
+      "videos": [
+        {
+          "title": "Build & Deploy Full Stack Next.js & React CRUD App with Auth | ShadCN UI, PostgreSQL, Prisma",
+          "length": "2:19:47",
+          "link": "https://www.youtube.com/watch?v=DupS46tLPn0&list=PLSpA-OUQX3s_IuM3z44n4aoqQ83zf38Vu"
+        },
+        {
+          "title": "Next.js 16 Full Course | Build and Deploy a Production-Ready Full Stack App",
+          "length": "4:10:18",
+          "link": "https://www.youtube.com/watch?v=I1V9YWqRIeI&list=PLSpA-OUQX3s_IuM3z44n4aoqQ83zf38Vu"
+        }
+      ],
+      "video_count": 49,
+      "thumbnail": "https://i.ytimg.com/vi/DupS46tLPn0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBoD6WHLsfCoIUAsZVguODhnULgBQ"
+    },
+    {
+      "position_on_page": 17,
+      "title": "React Data Dashboard App with NextJS, TypeScript & MUI",
+      "link": "https://www.youtube.com/playlist?list=PLo-5F4Vt4vYTKr_BHrLr59Uh4MQegoWdH",
+      "channel": {
+        "name": "Harry Ashton",
+        "channel_id": "UChgP4qLeMhkcJUFMO5S05mQ",
+        "link": "https://www.youtube.com/@iamhashton"
+      },
+      "videos": [
+        {
+          "title": "Build a React Data Dashboard App | NextJS, Typescript, MUI, ChartsJS - 1.Project Setup",
+          "length": "25:24",
+          "link": "https://www.youtube.com/watch?v=E9BYc5_etOk&list=PLo-5F4Vt4vYTKr_BHrLr59Uh4MQegoWdH"
+        },
+        {
+          "title": "Build a React Data Dashboard App | NextJS, Typescript, MUI - 2.Authentication with NextAuth JS",
+          "length": "27:42",
+          "link": "https://www.youtube.com/watch?v=g95MmAczBUg&list=PLo-5F4Vt4vYTKr_BHrLr59Uh4MQegoWdH"
+        }
+      ],
+      "video_count": 7,
+      "thumbnail": "https://i.ytimg.com/vi/E9BYc5_etOk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCkr-k19eMi2uKTDtIxfsP5-rI3tA"
+    },
+    {
+      "position_on_page": 18,
+      "title": "Master Next.js by Building Real Apps",
+      "link": "https://www.youtube.com/playlist?list=PL6QREj8te1P7gixBDSU8JLvQndTEEX3c3",
+      "channel": {
+        "name": "JavaScript Mastery",
+        "channel_id": "UCmXmlB4-HJytD7wek0Uo97A",
+        "link": "https://www.youtube.com/@javascriptmastery"
+      },
+      "videos": [
+        {
+          "title": "Next.js Full Course 2024 | Build and Deploy a Full Stack App Using the Official React Framework",
+          "length": "3:26:29",
+          "link": "https://www.youtube.com/watch?v=wm5gMKuwSYk&list=PL6QREj8te1P7gixBDSU8JLvQndTEEX3c3"
+        },
+        {
+          "title": "Next.js isn't React",
+          "length": "17:11",
+          "link": "https://www.youtube.com/watch?v=r8nXMA_pf0w&list=PL6QREj8te1P7gixBDSU8JLvQndTEEX3c3"
+        }
+      ],
+      "video_count": 18,
+      "thumbnail": "https://i.ytimg.com/vi/wm5gMKuwSYk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBJDP16sFJYjrI0L_eNqturNoq4XQ"
+    }
+  ],
+  "shorts_results": [
+    {
+      "position_on_page": 23,
+      "shorts": [
+        {
+          "title": "Build a Shared React UI Package With tsup",
+          "link": "https://www.youtube.com/shorts/XX4YBtUOino",
+          "thumbnail": "https://i.ytimg.com/vi/XX4YBtUOino/frame0.jpg",
+          "views_original": "49 görüntüleme",
+          "views": 49,
+          "video_id": "XX4YBtUOino"
+        },
+        {
+          "title": "TypeScript Day 1: Why Every JavaScript Developer Needs It | TypeScript Zero to Pro",
+          "link": "https://www.youtube.com/shorts/t76sQVv-kew",
+          "thumbnail": "https://i.ytimg.com/vi/t76sQVv-kew/frame0.jpg",
+          "views_original": "39 görüntüleme",
+          "views": 39,
+          "video_id": "t76sQVv-kew"
+        },
+        {
+          "title": "React Native 0.85 & Railway Drops Next.js",
+          "link": "https://www.youtube.com/shorts/M2u-jNX6SWA",
+          "thumbnail": "https://i.ytimg.com/vi/M2u-jNX6SWA/frame0.jpg",
+          "views_original": "47 görüntüleme",
+          "views": 47,
+          "video_id": "M2u-jNX6SWA"
+        },
+        {
+          "title": "React vs Next.js: Which one should you learn first? #reactjs #nextjs #coding",
+          "link": "https://www.youtube.com/shorts/fAImRBfO4Vs",
+          "thumbnail": "https://i.ytimg.com/vi/fAImRBfO4Vs/frame0.jpg",
+          "views_original": "94 görüntüleme",
+          "views": 94,
+          "video_id": "fAImRBfO4Vs"
+        },
+        {
+          "title": "Next Js 16.5 Release is Insane 🤯. You can now use GoLang in Next Js #backend #golang #nextjs",
+          "link": "https://www.youtube.com/shorts/Fm8L-yzSTpI",
+          "thumbnail": "https://i.ytimg.com/vi/Fm8L-yzSTpI/frame0.jpg",
+          "views_original": "125 görüntüleme",
+          "views": 125,
+          "video_id": "Fm8L-yzSTpI"
+        }
+      ]
+    },
+    {
+      "position_on_page": 27,
+      "shorts": [
+        {
+          "title": "Why You Should Upgrade to Next.js 16.5 Today #NextJS #WebDev #Shorts",
+          "link": "https://www.youtube.com/shorts/53x983FHzv4",
+          "thumbnail": "https://i.ytimg.com/vi/53x983FHzv4/frame0.jpg",
+          "views_original": "38 görüntüleme",
+          "views": 38,
+          "video_id": "53x983FHzv4"
+        },
+        {
+          "title": "TypeScript with React in 60 Seconds #typescript #react #shorts",
+          "link": "https://www.youtube.com/shorts/zMS9L2HUCdM",
+          "thumbnail": "https://i.ytimg.com/vi/zMS9L2HUCdM/frame0.jpg",
+          "views_original": "752 görüntüleme",
+          "views": 752,
+          "video_id": "zMS9L2HUCdM"
+        },
+        {
+          "title": "Next.js Client vs Server Components | Next.js Series | Part 1 #nextjs #ecommerce #react #frontend",
+          "link": "https://www.youtube.com/shorts/ajyOnqE9a8M",
+          "thumbnail": "https://i.ytimg.com/vi/ajyOnqE9a8M/frame0.jpg",
+          "views_original": "101 görüntüleme",
+          "views": 101,
+          "video_id": "ajyOnqE9a8M"
+        },
+        {
+          "title": "Create a React app in 30 seconds (for Flutter devs) #shorts",
+          "link": "https://www.youtube.com/shorts/8I4jWEP71V0",
+          "thumbnail": "https://i.ytimg.com/vi/8I4jWEP71V0/frame0.jpg",
+          "views_original": "63 görüntüleme",
+          "views": 63,
+          "video_id": "8I4jWEP71V0"
+        },
+        {
+          "title": "Environment Variables in Next.js #nextjs",
+          "link": "https://www.youtube.com/shorts/8DBYinhS5to",
+          "thumbnail": "https://i.ytimg.com/vi/8DBYinhS5to/frame0.jpg",
+          "views_original": "3 görüntüleme",
+          "views": 3,
+          "video_id": "8DBYinhS5to"
+        },
+        {
+          "title": "TypeScript 7.1 RC: 2.2x faster type checks and half the memory",
+          "link": "https://www.youtube.com/shorts/kNbsG5czddc",
+          "thumbnail": "https://i.ytimg.com/vi/kNbsG5czddc/frame0.jpg",
+          "views_original": "7 görüntüleme",
+          "views": 7,
+          "video_id": "kNbsG5czddc"
+        },
+        {
+          "title": "TypeScript, WARP & Agents: What Changed",
+          "link": "https://www.youtube.com/shorts/ejv4SdhvU2o",
+          "thumbnail": "https://i.ytimg.com/vi/ejv4SdhvU2o/frame0.jpg",
+          "views_original": "524 görüntüleme",
+          "views": 524,
+          "video_id": "ejv4SdhvU2o"
+        },
+        {
+          "title": "Free Next.js Blog Template: Live in Minutes",
+          "link": "https://www.youtube.com/shorts/EliX7LuJnqA",
+          "thumbnail": "https://i.ytimg.com/vi/EliX7LuJnqA/frame0.jpg",
+          "views_original": "39 görüntüleme",
+          "views": 39,
+          "video_id": "EliX7LuJnqA"
+        },
+        {
+          "title": "Level 3: React and Next.js | AI Full Stack Roadmap #Shorts",
+          "link": "https://www.youtube.com/shorts/c9dPxG2XTp0",
+          "thumbnail": "https://i.ytimg.com/vi/c9dPxG2XTp0/frame0.jpg",
+          "views_original": "9 görüntüleme",
+          "views": 9,
+          "video_id": "c9dPxG2XTp0"
+        },
+        {
+          "title": "How to build an accordion using React, TypeScript, Next.js and MUI",
+          "link": "https://www.youtube.com/shorts/t0YssrGgEHU",
+          "thumbnail": "https://i.ytimg.com/vi/t0YssrGgEHU/frame0.jpg",
+          "views_original": "1,6 B görüntüleme",
+          "views": 1600,
+          "video_id": "t0YssrGgEHU"
+        },
+        {
+          "title": "TS18048: 'user' is possibly 'undefined' - and one ! deletes it #Shorts",
+          "link": "https://www.youtube.com/shorts/dVfR3AL2doo",
+          "thumbnail": "https://i.ytimg.com/vi/dVfR3AL2doo/frame0.jpg",
+          "views_original": "1 görüntüleme",
+          "views": 1,
+          "video_id": "dVfR3AL2doo"
+        },
+        {
+          "title": "What is Next.js And React",
+          "link": "https://www.youtube.com/shorts/Z0mv7N7hErs",
+          "thumbnail": "https://i.ytimg.com/vi/Z0mv7N7hErs/frame0.jpg",
+          "views_original": "81 görüntüleme",
+          "views": 81,
+          "video_id": "Z0mv7N7hErs"
+        },
+        {
+          "title": "This React App Renders Real Native Views",
+          "link": "https://www.youtube.com/shorts/JZ-IlQbzJC4",
+          "thumbnail": "https://i.ytimg.com/vi/JZ-IlQbzJC4/frame0.jpg",
+          "views_original": "576 görüntüleme",
+          "views": 576,
+          "video_id": "JZ-IlQbzJC4"
+        },
+        {
+          "title": "React + TypeScript Basics 💙",
+          "link": "https://www.youtube.com/shorts/47U3dpbcQxo",
+          "thumbnail": "https://i.ytimg.com/vi/47U3dpbcQxo/frame0.jpg",
+          "views_original": "50 B görüntüleme",
+          "views": 50000,
+          "video_id": "47U3dpbcQxo"
+        },
+        {
+          "title": "🔥 Smart Project Management Dashboard with Drag & Drop | Next.js & React JS #Shorts",
+          "link": "https://www.youtube.com/shorts/cOk008bfNJc",
+          "thumbnail": "https://i.ytimg.com/vi/cOk008bfNJc/frame0.jpg",
+          "views_original": "63 görüntüleme",
+          "views": 63,
+          "video_id": "cOk008bfNJc"
+        },
+        {
+          "title": "Build a One-Command Website Cloner in Next.js #Shorts",
+          "link": "https://www.youtube.com/shorts/y8bVVPpUTZE",
+          "thumbnail": "https://i.ytimg.com/vi/y8bVVPpUTZE/frame0.jpg",
+          "views_original": "5 görüntüleme",
+          "views": 5,
+          "video_id": "y8bVVPpUTZE"
+        },
+        {
+          "title": "WANT TO BUILD WEBSITE with AI?",
+          "link": "https://www.youtube.com/shorts/3fDrxU8SyOQ",
+          "thumbnail": "https://i.ytimg.com/vi/3fDrxU8SyOQ/frame0.jpg",
+          "views_original": "140 görüntüleme",
+          "views": 140,
+          "video_id": "3fDrxU8SyOQ"
+        },
+        {
+          "title": "8 High fixes on Dec 15! Why upgrade Next.js to 16.5 now [Official]",
+          "link": "https://www.youtube.com/shorts/bEF6EMDEOYM",
+          "thumbnail": "https://i.ytimg.com/vi/bEF6EMDEOYM/frame0.jpg",
+          "views_original": "5 görüntüleme",
+          "views": 5,
+          "video_id": "bEF6EMDEOYM"
+        },
+        {
+          "title": "The Late Delivery | A Simple TypeScript Promise Explained Through a Story #TypeScript #JavaScript",
+          "link": "https://www.youtube.com/shorts/TeUE8VhIpQo",
+          "thumbnail": "https://i.ytimg.com/vi/TeUE8VhIpQo/frame0.jpg",
+          "views_original": "66 görüntüleme",
+          "views": 66,
+          "video_id": "TeUE8VhIpQo"
+        },
+        {
+          "title": "Setting configuration for video player time and connecting video modal",
+          "link": "https://www.youtube.com/shorts/czmbRMOyx5A",
+          "thumbnail": "https://i.ytimg.com/vi/czmbRMOyx5A/frame0.jpg",
+          "views_original": "8 görüntüleme",
+          "views": 8,
+          "video_id": "czmbRMOyx5A"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=React+Next.js+TypeScript+e%C4%9Fitimi&gl=tr&hl=tr",
+    "next": "https://www.youtube.com/results?gl=tr&hl=tr&search_query=React%20Next.js%20TypeScript%20e%C4%9Fitimi&sp=SBSCAQtZR3QwejRGNmZMTYIBC1BfUmkza21uMVdVggELWlZuak9Qd1c0WkGCASJQTGFab1BqUjBCbk9HOXo1YUo0enVkaUwzVG1mYUJaMlFtggEiUExBLUxObDRpWGtwWUMwV3JLUGhGZ3dmVFhwcmZhaGdXRIIBC3huT3dPQllhQTN3ggEiUExrUGtSTjRrRTB2d1hTYTdleTNXOHp2ZVB1UUUxeXc4ZYIBCzM1azdBZ19UV25nggELV2x4Y3Vqc3ZjSVmCASJQTEMzeTgtckZIdndoSUVjNEk0WXNSejVDN0dPQm54U0pZggEiUExTcEEtT1VRWDNzX0l1TTN6NDRuNGFvcVE4M3pmMzhWdYIBC1dkY1pFNERrT3VFggEiUExvLTVGNFZ0NHZZVEtyX0JIckxyNTlVaDRNUWVnb1dkSIIBIlBMNlFSRWo4dGUxUDdnaXhCRFNVOEpMdlFuZFRFRVgzYzOCAQthSlAxQWJaU3F6OIIBC3lka1FsSmhvZGlvggELVFBBQ0FCUVRIdk2CAQtTcWNZMEdsRVRQa4IBC0E3RWlLNUQ0QS1RggELR0Y4aUdNSFlaSkWyAQYKBAgbEALqAQQIAhAZ",
+    "next_page_token": "SBSCAQtZR3QwejRGNmZMTYIBC1BfUmkza21uMVdVggELWlZuak9Qd1c0WkGCASJQTGFab1BqUjBCbk9HOXo1YUo0enVkaUwzVG1mYUJaMlFtggEiUExBLUxObDRpWGtwWUMwV3JLUGhGZ3dmVFhwcmZhaGdXRIIBC3huT3dPQllhQTN3ggEiUExrUGtSTjRrRTB2d1hTYTdleTNXOHp2ZVB1UUUxeXc4ZYIBCzM1azdBZ19UV25nggELV2x4Y3Vqc3ZjSVmCASJQTEMzeTgtckZIdndoSUVjNEk0WXNSejVDN0dPQm54U0pZggEiUExTcEEtT1VRWDNzX0l1TTN6NDRuNGFvcVE4M3pmMzhWdYIBC1dkY1pFNERrT3VFggEiUExvLTVGNFZ0NHZZVEtyX0JIckxyNTlVaDRNUWVnb1dkSIIBIlBMNlFSRWo4dGUxUDdnaXhCRFNVOEpMdlFuZFRFRVgzYzOCAQthSlAxQWJaU3F6OIIBC3lka1FsSmhvZGlvggELVFBBQ0FCUVRIdk2CAQtTcWNZMEdsRVRQa4IBC0E3RWlLNUQ0QS1RggELR0Y4aUdNSFlaSkWyAQYKBAgbEALqAQQIAhAZ"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=React+Next.js+TypeScript+e%C4%9Fitimi",
+    "next": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=React+Next.js+TypeScript+e%C4%9Fitimi&sp=SBSCAQtZR3QwejRGNmZMTYIBC1BfUmkza21uMVdVggELWlZuak9Qd1c0WkGCASJQTGFab1BqUjBCbk9HOXo1YUo0enVkaUwzVG1mYUJaMlFtggEiUExBLUxObDRpWGtwWUMwV3JLUGhGZ3dmVFhwcmZhaGdXRIIBC3huT3dPQllhQTN3ggEiUExrUGtSTjRrRTB2d1hTYTdleTNXOHp2ZVB1UUUxeXc4ZYIBCzM1azdBZ19UV25nggELV2x4Y3Vqc3ZjSVmCASJQTEMzeTgtckZIdndoSUVjNEk0WXNSejVDN0dPQm54U0pZggEiUExTcEEtT1VRWDNzX0l1TTN6NDRuNGFvcVE4M3pmMzhWdYIBC1dkY1pFNERrT3VFggEiUExvLTVGNFZ0NHZZVEtyX0JIckxyNTlVaDRNUWVnb1dkSIIBIlBMNlFSRWo4dGUxUDdnaXhCRFNVOEpMdlFuZFRFRVgzYzOCAQthSlAxQWJaU3F6OIIBC3lka1FsSmhvZGlvggELVFBBQ0FCUVRIdk2CAQtTcWNZMEdsRVRQa4IBC0E3RWlLNUQ0QS1RggELR0Y4aUdNSFlaSkWyAQYKBAgbEALqAQQIAhAZ",
+    "next_page_token": "SBSCAQtZR3QwejRGNmZMTYIBC1BfUmkza21uMVdVggELWlZuak9Qd1c0WkGCASJQTGFab1BqUjBCbk9HOXo1YUo0enVkaUwzVG1mYUJaMlFtggEiUExBLUxObDRpWGtwWUMwV3JLUGhGZ3dmVFhwcmZhaGdXRIIBC3huT3dPQllhQTN3ggEiUExrUGtSTjRrRTB2d1hTYTdleTNXOHp2ZVB1UUUxeXc4ZYIBCzM1azdBZ19UV25nggELV2x4Y3Vqc3ZjSVmCASJQTEMzeTgtckZIdndoSUVjNEk0WXNSejVDN0dPQm54U0pZggEiUExTcEEtT1VRWDNzX0l1TTN6NDRuNGFvcVE4M3pmMzhWdYIBC1dkY1pFNERrT3VFggEiUExvLTVGNFZ0NHZZVEtyX0JIckxyNTlVaDRNUWVnb1dkSIIBIlBMNlFSRWo4dGUxUDdnaXhCRFNVOEpMdlFuZFRFRVgzYzOCAQthSlAxQWJaU3F6OIIBC3lka1FsSmhvZGlvggELVFBBQ0FCUVRIdk2CAQtTcWNZMEdsRVRQa4IBC0E3RWlLNUQ0QS1RggELR0Y4aUdNSFlaSkWyAQYKBAgbEALqAQQIAhAZ"
+  }
+}

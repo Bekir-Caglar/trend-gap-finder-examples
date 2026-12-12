@@ -1,0 +1,348 @@
+{
+  "search_metadata": {
+    "id": "6b1d0e7c3107b8c707f7d76b",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/-OTPtWgIs2PKojWqzILbPOrikKA741nUj3wXlnSmhgw/6b1d0e7c3107b8c707f7d76b.json",
+    "markdown_endpoint": "https://serpapi.com/searches/-OTPtWgIs2PKojWqzILbPOrikKA741nUj3wXlnSmhgw/6b1d0e7c3107b8c707f7d76b.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/-OTPtWgIs2PKojWqzILbPOrikKA741nUj3wXlnSmhgw/6b1d0e7c3107b8c707f7d76b.json_with_pixel_position",
+    "created_at": "2026-12-12 09:06:05 UTC",
+    "processed_at": "2026-12-12 09:06:05 UTC",
+    "google_url": "https://www.google.com/search?q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Large+Language+Models%22+%28github+OR+SDK+OR+release+OR+benchmark%29&oq=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Large+Language+Models%22+%28github+OR+SDK+OR+release+OR+benchmark%29&hl=en&gl=us&start=10&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/-OTPtWgIs2PKojWqzILbPOrikKA741nUj3wXlnSmhgw/6b1d0e7c3107b8c707f7d76b.html",
+    "total_time_taken": 30.06
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "(site:x.com OR site:twitter.com) inurl:status \"Large Language Models\" (github OR SDK OR release OR benchmark)",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 10,
+    "device": "desktop",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "(site:x.com OR site:twitter.com) inurl:status \"Large Language Models\" (github OR SDK OR release OR benchmark)",
+    "total_results": 2990000000,
+    "page_number": 2,
+    "time_taken_displayed": 0.28,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Benchmark Education Company - Building Literacy and ...",
+      "link": "https://www.benchmarkeducation.com/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.benchmarkeducation.com/&sa=U&ved=2ahUKEwiS1d2Aws2YAxVPEmIAHbigPYc4ChAWegQIFxAB&usg=AOvVaw3FRfFNHRu9eoMY2-H3V4pu",
+      "displayed_link": "https://www.benchmarkeducation.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAqFBMVEX___8UicwVh8gXh8cmjL5UVFQAf8gAfMMAesYXhLX_4BoAf8oIe78SiLgtcKkmcLKdT2njQzLASE8_a6GlTWX7NiuUaVBWZZF-W3zIRUzfQzeeZEwjnnoAso5JaJpxXoHtPDOpXUlCj3EXpH-sVFjKR0XdODr2NS_tMzTmMzfvRTLyXi33eCj5kyX6pyL7tiD8vh_PPkD4VSz3hSf90B25TUr_RCv9gSWXlwnnAAAAfUlEQVR4AZWLNRYCQRQEu-fN38HdIkgJuf9BuAPuuu4SbmUtRZDIIX1KqWCp0A5ChL-sMN6f0NDMihZf2umQUQFIWEAxQSxH1IB4t28D_mEoq1eHF2B0HkL52FOWPwuPiZ8aoCz8afhxBAmUDfnTWyAv1gZhLBUCoGaBCnYAxhccMMcWZhIAAAAASUVORK5CYII.png",
+      "snippet": "Benchmark Education is a leading provider of literacy and language programs, intervention resources, and professional teaching resources for K-12 ELA ...",
+      "snippet_highlighted_words": [
+        "Benchmark"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Benchmark Education is a leading provider of literacy and language programs, intervention resources, and professional teaching resources for K-12 ELA ...",
+          "source_info_link": "https://www.benchmarkeducation.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAqFBMVEX___8UicwVh8gXh8cmjL5UVFQAf8gAfMMAesYXhLX_4BoAf8oIe78SiLgtcKkmcLKdT2njQzLASE8_a6GlTWX7NiuUaVBWZZF-W3zIRUzfQzeeZEwjnnoAso5JaJpxXoHtPDOpXUlCj3EXpH-sVFjKR0XdODr2NS_tMzTmMzfvRTLyXi33eCj5kyX6pyL7tiD8vh_PPkD4VSz3hSf90B25TUr_RCv9gSWXlwnnAAAAfUlEQVR4AZWLNRYCQRQEu-fN38HdIkgJuf9BuAPuuu4SbmUtRZDIIX1KqWCp0A5ChL-sMN6f0NDMihZf2umQUQFIWEAxQSxH1IB4t28D_mEoq1eHF2B0HkL52FOWPwuPiZ8aoCz8afhxBAmUDfnTWyAv1gZhLBUCoGaBCnYAxhccMMcWZhIAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiNodHRwczovL3d3dy5iZW5jaG1hcmtlZHVjYXRpb24uY29tLxIEGgIIABr1AhICCAEaACIAKgAyBggBEgJ1czoAQgQIARAASgBaAHIAegCCQM8CCAAQABgAIAAqOAoFaW51cmwVWDusQBoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsMiNodHRwczovL3d3dy5iZW5jaG1hcmtlZHVjYXRpb24uY29tLzo-PGI-QmVuY2htYXJrPC9iPiBFZHVjYXRpb24gQ29tcGFueSAtIEJ1aWxkaW5nIExpdGVyYWN5IGFuZCAuLi5CpQE8Yj5CZW5jaG1hcms8L2I-IEVkdWNhdGlvbiBpcyBhIGxlYWRpbmcgcHJvdmlkZXIgb2YgbGl0ZXJhY3kgYW5kIGxhbmd1YWdlIHByb2dyYW1zLCBpbnRlcnZlbnRpb24gcmVzb3VyY2VzLCBhbmQgcHJvZmVzc2lvbmFsIHRlYWNoaW5nIHJlc291cmNlcyBmb3IgSy0xMiBFTEEmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiNodHRwczovL3d3dy5iZW5jaG1hcmtlZHVjYXRpb24uY29tLxIEGgIIABr1AhICCAEaACIAKgAyBggBEgJ1czoAQgQIARAASgBaAHIAegCCQM8CCAAQABgAIAAqOAoFaW51cmwVWDusQBoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsMiNodHRwczovL3d3dy5iZW5jaG1hcmtlZHVjYXRpb24uY29tLzo-PGI-QmVuY2htYXJrPC9iPiBFZHVjYXRpb24gQ29tcGFueSAtIEJ1aWxkaW5nIExpdGVyYWN5IGFuZCAuLi5CpQE8Yj5CZW5jaG1hcms8L2I-IEVkdWNhdGlvbiBpcyBhIGxlYWRpbmcgcHJvdmlkZXIgb2YgbGl0ZXJhY3kgYW5kIGxhbmd1YWdlIHByb2dyYW1zLCBpbnRlcnZlbnRpb24gcmVzb3VyY2VzLCBhbmQgcHJvZmVzc2lvbmFsIHRlYWNoaW5nIHJlc291cmNlcyBmb3IgSy0xMiBFTEEmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "Benchmark Education"
+    },
+    {
+      "position": 2,
+      "title": "CMSgov/price-transparency-guide: The technical ...",
+      "link": "https://github.com/CMSgov/price-transparency-guide",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://github.com/CMSgov/price-transparency-guide&sa=U&ved=2ahUKEwiS1d2Aws2YAxVPEmIAHbigPYc4ChAWegQIHBAB&usg=AOvVaw0vkEV7Ig--FK6lemfR8BcS",
+      "displayed_link": "https://github.com › CMSgov › price-transparency-guide",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png",
+      "snippet": "This is the technical implementation guide for the machine readable files as required by the Transparency in Coverage final rules (85 FR 72158).",
+      "about_this_result": {
+        "source": {
+          "description": "This is the technical implementation guide for the machine readable files as required by the Transparency in Coverage final rules (85 FR 72158).",
+          "source_info_link": "https://github.com/CMSgov/price-transparency-guide",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjJodHRwczovL2dpdGh1Yi5jb20vQ01TZ292L3ByaWNlLXRyYW5zcGFyZW5jeS1ndWlkZRIEGgIIABqBAxICCAEaACIAKgAyBggBEgJ1czoAQgQIARAASgBaDggBEgpnaXRodWIuY29tcgB6AIJAzQIIABAAGAAgACo4CgVpbnVybBXs2wdBGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwyMmh0dHBzOi8vZ2l0aHViLmNvbS9DTVNnb3YvcHJpY2UtdHJhbnNwYXJlbmN5LWd1aWRlOkI8Yj5HaXRIdWI8L2I-IC0gQ01TZ292L3ByaWNlLXRyYW5zcGFyZW5jeS1ndWlkZTogVGhlIHRlY2huaWNhbCAuLi5CkAFUaGlzIGlzIHRoZSB0ZWNobmljYWwgaW1wbGVtZW50YXRpb24gZ3VpZGUgZm9yIHRoZSBtYWNoaW5lIHJlYWRhYmxlIGZpbGVzIGFzIHJlcXVpcmVkIGJ5IHRoZSBUcmFuc3BhcmVuY3kgaW4gQ292ZXJhZ2UgZmluYWwgcnVsZXMgKDg1IEZSIDcyMTU4KS4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjJodHRwczovL2dpdGh1Yi5jb20vQ01TZ292L3ByaWNlLXRyYW5zcGFyZW5jeS1ndWlkZRIEGgIIABqBAxICCAEaACIAKgAyBggBEgJ1czoAQgQIARAASgBaDggBEgpnaXRodWIuY29tcgB6AIJAzQIIABAAGAAgACo4CgVpbnVybBXs2wdBGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwyMmh0dHBzOi8vZ2l0aHViLmNvbS9DTVNnb3YvcHJpY2UtdHJhbnNwYXJlbmN5LWd1aWRlOkI8Yj5HaXRIdWI8L2I-IC0gQ01TZ292L3ByaWNlLXRyYW5zcGFyZW5jeS1ndWlkZTogVGhlIHRlY2huaWNhbCAuLi5CkAFUaGlzIGlzIHRoZSB0ZWNobmljYWwgaW1wbGVtZW50YXRpb24gZ3VpZGUgZm9yIHRoZSBtYWNoaW5lIHJlYWRhYmxlIGZpbGVzIGFzIHJlcXVpcmVkIGJ5IHRoZSBUcmFuc3BhcmVuY3kgaW4gQ292ZXJhZ2UgZmluYWwgcnVsZXMgKDg1IEZSIDcyMTU4KS4iAhABSABYAGgA",
+      "source": "GitHub",
+      "read_more_link": "https://github.com/CMSgov/price-transparency-guide#:~:text=This%20is%20the%20technical%20implementation,final%20rules%20(85%20FR%2072158)."
+    },
+    {
+      "position": 3,
+      "title": "Release: Home",
+      "link": "https://www.release.org.uk/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.release.org.uk/&sa=U&ved=2ahUKEwiS1d2Aws2YAxVPEmIAHbigPYc4ChAWegQIGRAB&usg=AOvVaw3D9bTb_k05gZY1erHyzJMd",
+      "displayed_link": "https://www.release.org.uk",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEXrURzrSgzrSg3rSwzsSwzsSgzrSw3sSw3rSgvsSADsRwDtSwvsSgvsWCTtWynrQADsOAD56-T-___xmoLtTA3549z9___9_v31xrrtck_zq5j0tKPtbEbrPQDzppHwgWPsKQDveVj42tP2x7zwjHJukZF-AAABfklEQVR4AWWShWLDMAxEdRZ5iUpp2jHv_79xUjLemf18ZiI0hogCkCYZzb0xA6JE3QVNVS-G4SI1SkMBsWZBkNbcfNxsS5vdfmcNDd6agcQBd9kfplWH4z6ZuIrP5LOrzro_nS8XnaerPWat4AlnqI_705RkWrLrYXab53mBVVuc591N0ul252wVycwAs3QWvCt4de-OBgMVYuUFTp_Q2FIgwLOoDf1wmnlRUhUNyA-Yayo7qzGJioTGuuZ-gXdDcAQjKElpdT6cztP5eK9ARLoo0vbhTNN5Oj0-jaMmCg0KlUDIB5wynu4jUA6lzIHP3T6_ZD4dd4GuWs6I2tHHhq7Xo4AdQNCMAHoUnL7O2Q3ce6ckGX9dwus9ACsn99as999OZoNZp8wM5un8ATs6OCEbo3f-_SoAGAbiGvUPdsAaFwQzfm-IDQwwIXoweP1gw6byl3vuKZ4pJCJkHB7fUhdD5Y_DAiGUrKAMpRiHXYaI6FHXN44xfkjWItaUjncgNyZvivR6UgAAAABJRU5ErkJggg.png",
+      "snippet": "Release is the UK centre of expertise on drugs and drug law, providing free confidential legal advice, helpline support, and campaigning for evidence-based ...",
+      "snippet_highlighted_words": [
+        "Release"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Release is the UK centre of expertise on drugs and drug law, providing free confidential legal advice, helpline support, and campaigning for evidence-based ...",
+          "source_info_link": "https://www.release.org.uk/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEXrURzrSgzrSg3rSwzsSwzsSgzrSw3sSw3rSgvsSADsRwDtSwvsSgvsWCTtWynrQADsOAD56-T-___xmoLtTA3549z9___9_v31xrrtck_zq5j0tKPtbEbrPQDzppHwgWPsKQDveVj42tP2x7zwjHJukZF-AAABfklEQVR4AWWShWLDMAxEdRZ5iUpp2jHv_79xUjLemf18ZiI0hogCkCYZzb0xA6JE3QVNVS-G4SI1SkMBsWZBkNbcfNxsS5vdfmcNDd6agcQBd9kfplWH4z6ZuIrP5LOrzro_nS8XnaerPWat4AlnqI_705RkWrLrYXab53mBVVuc591N0ul252wVycwAs3QWvCt4de-OBgMVYuUFTp_Q2FIgwLOoDf1wmnlRUhUNyA-Yayo7qzGJioTGuuZ-gXdDcAQjKElpdT6cztP5eK9ARLoo0vbhTNN5Oj0-jaMmCg0KlUDIB5wynu4jUA6lzIHP3T6_ZD4dd4GuWs6I2tHHhq7Xo4AdQNCMAHoUnL7O2Q3ce6ckGX9dwus9ACsn99as999OZoNZp8wM5un8ATs6OCEbo3f-_SoAGAbiGvUPdsAaFwQzfm-IDQwwIXoweP1gw6byl3vuKZ4pJCJkHB7fUhdD5Y_DAiGUrKAMpRiHXYaI6FHXN44xfkjWItaUjncgNyZvivR6UgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChtodHRwczovL3d3dy5yZWxlYXNlLm9yZy51ay8SBBoCCAAayQISAggBGgAiACoAMgYIAhICdXM6AEIECAEQAEoAWgByAHoAgkCjAggAEAAYACAAKjgKBWludXJsFWcEukAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybDIbaHR0cHM6Ly93d3cucmVsZWFzZS5vcmcudWsvOhQ8Yj5SZWxlYXNlPC9iPjogSG9tZUKrATxiPlJlbGVhc2U8L2I-IGlzIHRoZSBVSyBjZW50cmUgb2YgZXhwZXJ0aXNlIG9uIGRydWdzIGFuZCBkcnVnIGxhdywgcHJvdmlkaW5nIGZyZWUgY29uZmlkZW50aWFsIGxlZ2FsIGFkdmljZSwgaGVscGxpbmUgc3VwcG9ydCwgYW5kIGNhbXBhaWduaW5nIGZvciBldmlkZW5jZS1iYXNlZCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChtodHRwczovL3d3dy5yZWxlYXNlLm9yZy51ay8SBBoCCAAayQISAggBGgAiACoAMgYIAhICdXM6AEIECAEQAEoAWgByAHoAgkCjAggAEAAYACAAKjgKBWludXJsFWcEukAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybDIbaHR0cHM6Ly93d3cucmVsZWFzZS5vcmcudWsvOhQ8Yj5SZWxlYXNlPC9iPjogSG9tZUKrATxiPlJlbGVhc2U8L2I-IGlzIHRoZSBVSyBjZW50cmUgb2YgZXhwZXJ0aXNlIG9uIGRydWdzIGFuZCBkcnVnIGxhdywgcHJvdmlkaW5nIGZyZWUgY29uZmlkZW50aWFsIGxlZ2FsIGFkdmljZSwgaGVscGxpbmUgc3VwcG9ydCwgYW5kIGNhbXBhaWduaW5nIGZvciBldmlkZW5jZS1iYXNlZCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "release.org.uk"
+    },
+    {
+      "position": 4,
+      "title": "Microsoft acquires GitHub - Stories",
+      "link": "https://news.microsoft.com/announcement/microsoft-acquires-github/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://news.microsoft.com/announcement/microsoft-acquires-github/&sa=U&ved=2ahUKEwiS1d2Aws2YAxVPEmIAHbigPYc4ChAWegQIGBAB&usg=AOvVaw1xeSjHfPaBxHemXIZRxZG8",
+      "displayed_link": "https://news.microsoft.com › announcement › microsoft-...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAeCAIAAADCaIt-AAABJElEQVR4Ae2UBU5EMRiEi8MBOALX2Dga5xq4QxQOAFGI4q4x3N3d3d0pLS7zcP-7-O6-5IvP5HvSDuMnp7K5nKfE8cz4j0HmcHZqcWusfCRWhd6FsmNxqgl4Qgx3c-JezgQGJrpbR1YbgkpYVDlNXm_go0Dre7sQuDndClCOrrL_GGSK-iN0gS7QBWYmMDD0CYzZImQet0iM9GBQVRCrS-t7i5hJFabXujXBqeRjm6J9VaqwuifE3vrxWq8Kcmvy4FYQULfPkvZYCgEyNXPydLn2qoypcNbteycIadhH3y6TAJlHQYUjQRk77Yv8G8HujwjQf8WuSX0i9H_zJ--a7inS7wEhIDB6i3pD7wQZQ_vYO2g-BhkMKmYSK4YyQbfv8VQGBNeq5q-In7dbvwAAAABJRU5ErkJggg.png",
+      "snippet": "Microsoft acquired GitHub, a popular code-repository service used by many developers and large companies, for $7.5 billion in stock.",
+      "snippet_highlighted_words": [
+        "GitHub"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Microsoft acquired GitHub, a popular code-repository service used by many developers and large companies, for $7.5 billion in stock.",
+          "source_info_link": "https://news.microsoft.com/announcement/microsoft-acquires-github/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAeCAIAAADCaIt-AAABJElEQVR4Ae2UBU5EMRiEi8MBOALX2Dga5xq4QxQOAFGI4q4x3N3d3d0pLS7zcP-7-O6-5IvP5HvSDuMnp7K5nKfE8cz4j0HmcHZqcWusfCRWhd6FsmNxqgl4Qgx3c-JezgQGJrpbR1YbgkpYVDlNXm_go0Dre7sQuDndClCOrrL_GGSK-iN0gS7QBWYmMDD0CYzZImQet0iM9GBQVRCrS-t7i5hJFabXujXBqeRjm6J9VaqwuifE3vrxWq8Kcmvy4FYQULfPkvZYCgEyNXPydLn2qoypcNbteycIadhH3y6TAJlHQYUjQRk77Yv8G8HujwjQf8WuSX0i9H_zJ--a7inS7wEhIDB6i3pD7wQZQ_vYO2g-BhkMKmYSK4YyQbfv8VQGBNeq5q-In7dbvwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkJodHRwczovL25ld3MubWljcm9zb2Z0LmNvbS9hbm5vdW5jZW1lbnQvbWljcm9zb2Z0LWFjcXVpcmVzLWdpdGh1Yi8SBBoCCAAa5gISAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDAAggAEAAYACAAKjgKBWludXJsFSIPtkAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybDJCaHR0cHM6Ly9uZXdzLm1pY3Jvc29mdC5jb20vYW5ub3VuY2VtZW50L21pY3Jvc29mdC1hY3F1aXJlcy1naXRodWIvOipNaWNyb3NvZnQgYWNxdWlyZXMgPGI-R2l0SHViPC9iPiAtIFN0b3JpZXNCiwFNaWNyb3NvZnQgYWNxdWlyZWQgPGI-R2l0SHViPC9iPiwgYSBwb3B1bGFyIGNvZGUtcmVwb3NpdG9yeSBzZXJ2aWNlIHVzZWQgYnkgbWFueSBkZXZlbG9wZXJzIGFuZCBsYXJnZSBjb21wYW5pZXMsIGZvciAkNy41IGJpbGxpb24gaW4gc3RvY2suIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkJodHRwczovL25ld3MubWljcm9zb2Z0LmNvbS9hbm5vdW5jZW1lbnQvbWljcm9zb2Z0LWFjcXVpcmVzLWdpdGh1Yi8SBBoCCAAa5gISAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDAAggAEAAYACAAKjgKBWludXJsFSIPtkAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybDJCaHR0cHM6Ly9uZXdzLm1pY3Jvc29mdC5jb20vYW5ub3VuY2VtZW50L21pY3Jvc29mdC1hY3F1aXJlcy1naXRodWIvOipNaWNyb3NvZnQgYWNxdWlyZXMgPGI-R2l0SHViPC9iPiAtIFN0b3JpZXNCiwFNaWNyb3NvZnQgYWNxdWlyZWQgPGI-R2l0SHViPC9iPiwgYSBwb3B1bGFyIGNvZGUtcmVwb3NpdG9yeSBzZXJ2aWNlIHVzZWQgYnkgbWFueSBkZXZlbG9wZXJzIGFuZCBsYXJnZSBjb21wYW5pZXMsIGZvciAkNy41IGJpbGxpb24gaW4gc3RvY2suIgIQAUgAWABoAA",
+      "source": "Microsoft Source",
+      "read_more_link": "https://news.microsoft.com/announcement/microsoft-acquires-github/#:~:text=Microsoft%20acquired%20GitHub%2C%20a%20popular,for%20%247.5%20billion%20in%20stock."
+    },
+    {
+      "position": 5,
+      "title": "Kent C. Dodds @kentcdodds",
+      "link": "https://github.com/kentcdodds",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://github.com/kentcdodds&sa=U&ved=2ahUKEwiS1d2Aws2YAxVPEmIAHbigPYc4ChAWegQIJRAB&usg=AOvVaw3OXcvAJG6q5YQmYJHli0Ox",
+      "displayed_link": "https://github.com › kentcdodds",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png",
+      "snippet": "The cloud for your team's agents. Save your agent memory, credentials, code, and automations, portable across every agent with Kody. TypeScript 1.1 ...",
+      "about_this_result": {
+        "source": {
+          "description": "The cloud for your team's agents. Save your agent memory, credentials, code, and automations, portable across every agent with Kody. TypeScript 1.1 ...",
+          "source_info_link": "https://github.com/kentcdodds",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ch1odHRwczovL2dpdGh1Yi5jb20va2VudGNkb2RkcxIEGgIIABrcAhICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaDggBEgpnaXRodWIuY29tcgB6AIJAqAIIABAAGAAgACo4CgVpbnVybBVzzgpBGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwyHWh0dHBzOi8vZ2l0aHViLmNvbS9rZW50Y2RvZGRzOiJLZW50IEMuIERvZGRzIEBrZW50Y2RvZGRzIC0gR2l0SHViQqABVGhlIGNsb3VkIGZvciB5b3VyIHRlYW0mIzM5O3MgYWdlbnRzLiBTYXZlIHlvdXIgYWdlbnQgbWVtb3J5LCBjcmVkZW50aWFscywgY29kZSwgYW5kIGF1dG9tYXRpb25zLCBwb3J0YWJsZSBhY3Jvc3MgZXZlcnkgYWdlbnQgd2l0aCBLb2R5LiBUeXBlU2NyaXB0IDEuMSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ch1odHRwczovL2dpdGh1Yi5jb20va2VudGNkb2RkcxIEGgIIABrcAhICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaDggBEgpnaXRodWIuY29tcgB6AIJAqAIIABAAGAAgACo4CgVpbnVybBVzzgpBGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwyHWh0dHBzOi8vZ2l0aHViLmNvbS9rZW50Y2RvZGRzOiJLZW50IEMuIERvZGRzIEBrZW50Y2RvZGRzIC0gR2l0SHViQqABVGhlIGNsb3VkIGZvciB5b3VyIHRlYW0mIzM5O3MgYWdlbnRzLiBTYXZlIHlvdXIgYWdlbnQgbWVtb3J5LCBjcmVkZW50aWFscywgY29kZSwgYW5kIGF1dG9tYXRpb25zLCBwb3J0YWJsZSBhY3Jvc3MgZXZlcnkgYWdlbnQgd2l0aCBLb2R5LiBUeXBlU2NyaXB0IDEuMSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "GitHub",
+      "read_more_link": "https://github.com/kentcdodds#:~:text=%F0%9F%90%A8%20The%20cloud%20for%20your,1.1k"
+    },
+    {
+      "position": 6,
+      "title": "How to use GitHub Actions | GitHub for Beginners",
+      "link": "https://www.youtube.com/watch?v=BQrohJ3PT7I&vl=en",
+      "displayed_link": "76.4K+ views",
+      "date": "9 months ago",
+      "thumbnail": "https://serpapi.com/searches/6b1d0e7c3107b8c707f7d76b/images/R0UC_HqtZ61K9MaUpiOebJjJGH-w4ixVwwf3fejwNuM.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "Welcome back to GitHub for Beginners! In this episode, Kedasha and Glenda teach you everything you need to know to get started with GitHub ...",
+      "duration": "8:04",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "GitHub for Beginners, GitHub Actions",
+          "link": "https://www.youtube.com/watch?v=BQrohJ3PT7I&vl=en&t=0"
+        },
+        {
+          "time": "00:30",
+          "title": "What are GitHub Actions?",
+          "link": "https://www.youtube.com/watch?v=BQrohJ3PT7I&vl=en&t=30"
+        },
+        {
+          "time": "02:31",
+          "title": "Building your first workflow",
+          "link": "https://www.youtube.com/watch?v=BQrohJ3PT7I&vl=en&t=151"
+        },
+        {
+          "time": "02:49",
+          "title": "Creating an Action",
+          "link": "https://www.youtube.com/watch?v=BQrohJ3PT7I&vl=en&t=169"
+        },
+        {
+          "time": "06:16",
+          "title": "How to test your workflow",
+          "link": "https://www.youtube.com/watch?v=BQrohJ3PT7I&vl=en&t=376"
+        },
+        {
+          "time": "07:26",
+          "title": "Outro and next steps",
+          "link": "https://www.youtube.com/watch?v=BQrohJ3PT7I&vl=en&t=446"
+        }
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Welcome back to GitHub for Beginners! In this episode, Kedasha and Glenda teach you everything you need to know to get started with GitHub ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjFodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUJRcm9oSjNQVDdJJnZsPWVuEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjFodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUJRcm9oSjNQVDdJJnZsPWVuEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcR2Ufhm1lrDjIWmAStIrrPPnuXbrE4O0pU38A",
+      "source": "YouTube · GitHub"
+    },
+    {
+      "position": 7,
+      "title": "Download .NET (Linux, macOS, and Windows) | .NET",
+      "link": "https://dotnet.microsoft.com/en-us/download",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://dotnet.microsoft.com/en-us/download&sa=U&ved=2ahUKEwiS1d2Aws2YAxVPEmIAHbigPYc4ChAWegQIKhAB&usg=AOvVaw3zkMAAOverRdS5boHbDTMM",
+      "displayed_link": "https://dotnet.microsoft.com › en-us › download",
+      "favicon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBhUIBwgKFQkLDR0VGQwXDRsUFRAWIBUfFycdHx8kKCgsJCYlJh4fJT0tJTUtOi46Ix8_OD84QzQ5OjcBCgoKDgwNGg8PFzclHyU3Nzc3NzczNys3Kzc3Nzc3NzcyNS03NzE3Mi4yNy83ODI3ODc3Nzc3NzE1NzgtNzc3N__AABEIABwAHAMBEQACEQEDEQH_xAAZAAADAQEBAAAAAAAAAAAAAAAAAQIGBQT_xAAlEAABAwMCBgMAAAAAAAAAAAABAAIRAwQhEkEFEzFRYYEGFDL_xAAaAQEAAgMBAAAAAAAAAAAAAAAAAgQBAwUH_8QAIxEAAgIBAgYDAAAAAAAAAAAAAAECERIDkSExUXGxwQQTQf_aAAwDAQACEQMRAD8Ax2F6QdcSAZ8IBIA8pZDM0nDfjttd27X17x7a3LLnW8AOaddRrQMEnUKewJB2yFztX5k4SajG1-Pa9r6-GapazT4I5PEre2txT-vztVSmXOD3A6SKrqcCAI_E57hW9KcpZZVw5V2T9k46jfM8RyVtJZlbRChZTzJLBGWiCs5D7Cjk9FixmKEsZlKJVtgTPpBbAY6ILYHKC2f_2Q.jpg",
+      "snippet": "Free downloads for building and running .NET apps on Linux, macOS, and Windows. Runtimes, SDKs, and developer packs for .NET Framework, .NET, and ASP.NET.",
+      "about_this_result": {
+        "source": {
+          "description": "Free downloads for building and running .NET apps on Linux, macOS, and Windows. Runtimes, SDKs, and developer packs for .NET Framework, .NET, and ASP.NET.",
+          "source_info_link": "https://dotnet.microsoft.com/en-us/download",
+          "icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBhUIBwgKFQkLDR0VGQwXDRsUFRAWIBUfFycdHx8kKCgsJCYlJh4fJT0tJTUtOi46Ix8_OD84QzQ5OjcBCgoKDgwNGg8PFzclHyU3Nzc3NzczNys3Kzc3Nzc3NzcyNS03NzE3Mi4yNy83ODI3ODc3Nzc3NzE1NzgtNzc3N__AABEIABwAHAMBEQACEQEDEQH_xAAZAAADAQEBAAAAAAAAAAAAAAAAAQIGBQT_xAAlEAABAwMCBgMAAAAAAAAAAAABAAIRAwQhEkEFEzFRYYEGFDL_xAAaAQEAAgMBAAAAAAAAAAAAAAAAAgQBAwUH_8QAIxEAAgIBAgYDAAAAAAAAAAAAAAECERIDkSExUXGxwQQTQf_aAAwDAQACEQMRAD8Ax2F6QdcSAZ8IBIA8pZDM0nDfjttd27X17x7a3LLnW8AOaddRrQMEnUKewJB2yFztX5k4SajG1-Pa9r6-GapazT4I5PEre2txT-vztVSmXOD3A6SKrqcCAI_E57hW9KcpZZVw5V2T9k46jfM8RyVtJZlbRChZTzJLBGWiCs5D7Cjk9FixmKEsZlKJVtgTPpBbAY6ILYHKC2f_2Q.jpg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CitodHRwczovL2RvdG5ldC5taWNyb3NvZnQuY29tL2VuLXVzL2Rvd25sb2FkEgQaAggAGu4CEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAyAIIABAAGAAgACo4CgVpbnVybBWq-VFAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwyK2h0dHBzOi8vZG90bmV0Lm1pY3Jvc29mdC5jb20vZW4tdXMvZG93bmxvYWQ6OkRvd25sb2FkIC5ORVQgKExpbnV4LCBtYWNPUywgYW5kIFdpbmRvd3MpIC0gTWljcm9zb2Z0IC5ORVRCmgFGcmVlIGRvd25sb2FkcyBmb3IgYnVpbGRpbmcgYW5kIHJ1bm5pbmcgLk5FVCBhcHBzIG9uIExpbnV4LCBtYWNPUywgYW5kIFdpbmRvd3MuIFJ1bnRpbWVzLCBTREtzLCBhbmQgZGV2ZWxvcGVyIHBhY2tzIGZvciAuTkVUIEZyYW1ld29yaywgLk5FVCwgYW5kIEFTUC5ORVQuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CitodHRwczovL2RvdG5ldC5taWNyb3NvZnQuY29tL2VuLXVzL2Rvd25sb2FkEgQaAggAGu4CEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAyAIIABAAGAAgACo4CgVpbnVybBWq-VFAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwyK2h0dHBzOi8vZG90bmV0Lm1pY3Jvc29mdC5jb20vZW4tdXMvZG93bmxvYWQ6OkRvd25sb2FkIC5ORVQgKExpbnV4LCBtYWNPUywgYW5kIFdpbmRvd3MpIC0gTWljcm9zb2Z0IC5ORVRCmgFGcmVlIGRvd25sb2FkcyBmb3IgYnVpbGRpbmcgYW5kIHJ1bm5pbmcgLk5FVCBhcHBzIG9uIExpbnV4LCBtYWNPUywgYW5kIFdpbmRvd3MuIFJ1bnRpbWVzLCBTREtzLCBhbmQgZGV2ZWxvcGVyIHBhY2tzIGZvciAuTkVUIEZyYW1ld29yaywgLk5FVCwgYW5kIEFTUC5ORVQuIgIQAUgAWABoAA",
+      "source": "Microsoft"
+    },
+    {
+      "position": 8,
+      "title": "Corporate Human Rights Benchmark",
+      "link": "https://www.worldbenchmarkingalliance.org/benchmark/corporate-human-rights-benchmark",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.worldbenchmarkingalliance.org/benchmark/corporate-human-rights-benchmark&sa=U&ved=2ahUKEwiS1d2Aws2YAxVPEmIAHbigPYc4ChAWegQILBAB&usg=AOvVaw1l1SWvCar1Svw0ZDgOeZzb",
+      "displayed_link": "https://www.worldbenchmarkingalliance.org › corporat...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAACsklEQVR4Ab3WU5jkQBQF4Kxt25v02LZtrG3btm3btm3btm3MndyHpFU1U8ng4W8mOXW_IhfYKSxTMV94Kbdb5Q-lA9p95p0mfijvfxC9zR1bOt0D34Z7BuPD31k5_37n7gMyVx_A_55tF6rqSrcKn2-o0er5DgF0PdlkSvRmq8ZNUWD0jtCmwauDj0gCVgfvb7XG_2H_dd5AggFPtpuG6mIODF4aGh60OvgFTcPZgWAI-xL7WNfMQu4afGeq0LLP0Oy0gXMupzMYOlHBhWpBAVsbVX2Io_OTvfnV19ZWoAQONkWBkdtPO9ps-G55p37M7tv1GoISN5q0BHSuXbf2zIFBp14Dcjz_2YjfuTdM8H69QJw_n_eXvyo6pVXuJLp2sC6QHD3ce2XZK2Abce61OwtpXMhz7OFiHgw9Ej1ZVJnozpQqS3Ak4qAgIQ5CKXASFzJrAhcCSs0uGUiFjaHOQxwQz-JsQU-8Taqka0mVYlXUwO8NLcaJrnxvaH4OfY7z_P45xgeYRPv8e5prqPCiaC87Xc-K9XDRhddQR-kjbuDhJ1w_UOtpsR4kG-TAnxM18b8nau79nsyfR98HOoNaX_t4XCFVjMufHHhrZIWKryYIkBZSY39NqTmDaXvaONT8vQhotgw1g-1DTWnuKt6Ascrtw3hzEvyv1VCn8THDvIDGbajvXRrcgZiXNtdZDwNwLXUbP22Ox-jeoJTn6K4_FC3eftMfgd-0ByC-i56lyH_WAwP3ARub6gZc-1j4C0ni_taQkoR9bWW4s_jNuMNLnLruq8p8xIha3xFQ9IZ2RPhf3PbGT2ofCzkoaXCeK6D6EIWtc-yw-aNjx61A49Rh37B0PyZisESI7hVbPbTDH5JqQa2v4P_qAimq-DevXC2w5YJqga22IPwsBnXC39OtwvSWDGVFOHxMKvQYAAAAAElFTkSuQmCC.png",
+      "snippet": "Advancing corporate human rights by assessing companies' human rights commitments, due-diligence processes, and implementation efforts.",
+      "about_this_result": {
+        "source": {
+          "description": "Advancing corporate human rights by assessing companies' human rights commitments, due-diligence processes, and implementation efforts.",
+          "source_info_link": "https://www.worldbenchmarkingalliance.org/benchmark/corporate-human-rights-benchmark",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAACsklEQVR4Ab3WU5jkQBQF4Kxt25v02LZtrG3btm3btm3btm3MndyHpFU1U8ng4W8mOXW_IhfYKSxTMV94Kbdb5Q-lA9p95p0mfijvfxC9zR1bOt0D34Z7BuPD31k5_37n7gMyVx_A_55tF6rqSrcKn2-o0er5DgF0PdlkSvRmq8ZNUWD0jtCmwauDj0gCVgfvb7XG_2H_dd5AggFPtpuG6mIODF4aGh60OvgFTcPZgWAI-xL7WNfMQu4afGeq0LLP0Oy0gXMupzMYOlHBhWpBAVsbVX2Io_OTvfnV19ZWoAQONkWBkdtPO9ps-G55p37M7tv1GoISN5q0BHSuXbf2zIFBp14Dcjz_2YjfuTdM8H69QJw_n_eXvyo6pVXuJLp2sC6QHD3ce2XZK2Abce61OwtpXMhz7OFiHgw9Ej1ZVJnozpQqS3Ak4qAgIQ5CKXASFzJrAhcCSs0uGUiFjaHOQxwQz-JsQU-8Taqka0mVYlXUwO8NLcaJrnxvaH4OfY7z_P45xgeYRPv8e5prqPCiaC87Xc-K9XDRhddQR-kjbuDhJ1w_UOtpsR4kG-TAnxM18b8nau79nsyfR98HOoNaX_t4XCFVjMufHHhrZIWKryYIkBZSY39NqTmDaXvaONT8vQhotgw1g-1DTWnuKt6Ascrtw3hzEvyv1VCn8THDvIDGbajvXRrcgZiXNtdZDwNwLXUbP22Ox-jeoJTn6K4_FC3eftMfgd-0ByC-i56lyH_WAwP3ARub6gZc-1j4C0ni_taQkoR9bWW4s_jNuMNLnLruq8p8xIha3xFQ9IZ2RPhf3PbGT2ofCzkoaXCeK6D6EIWtc-yw-aNjx61A49Rh37B0PyZisESI7hVbPbTDH5JqQa2v4P_qAimq-DevXC2w5YJqga22IPwsBnXC39OtwvSWDGVFOHxMKvQYAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ClRodHRwczovL3d3dy53b3JsZGJlbmNobWFya2luZ2FsbGlhbmNlLm9yZy9iZW5jaG1hcmsvY29ycG9yYXRlLWh1bWFuLXJpZ2h0cy1iZW5jaG1hcmsSBBoCCAAa9QISAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDPAggAEAAYACAAKjgKBWludXJsFUSeh0AaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybDJUaHR0cHM6Ly93d3cud29ybGRiZW5jaG1hcmtpbmdhbGxpYW5jZS5vcmcvYmVuY2htYXJrL2NvcnBvcmF0ZS1odW1hbi1yaWdodHMtYmVuY2htYXJrOidDb3Jwb3JhdGUgSHVtYW4gUmlnaHRzIDxiPkJlbmNobWFyazwvYj5CiwFBZHZhbmNpbmcgY29ycG9yYXRlIGh1bWFuIHJpZ2h0cyBieSBhc3Nlc3NpbmcgY29tcGFuaWVzJiMzOTsgaHVtYW4gcmlnaHRzIGNvbW1pdG1lbnRzLCBkdWUtZGlsaWdlbmNlIHByb2Nlc3NlcywgYW5kIGltcGxlbWVudGF0aW9uIGVmZm9ydHMuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ClRodHRwczovL3d3dy53b3JsZGJlbmNobWFya2luZ2FsbGlhbmNlLm9yZy9iZW5jaG1hcmsvY29ycG9yYXRlLWh1bWFuLXJpZ2h0cy1iZW5jaG1hcmsSBBoCCAAa9QISAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDPAggAEAAYACAAKjgKBWludXJsFUSeh0AaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybDJUaHR0cHM6Ly93d3cud29ybGRiZW5jaG1hcmtpbmdhbGxpYW5jZS5vcmcvYmVuY2htYXJrL2NvcnBvcmF0ZS1odW1hbi1yaWdodHMtYmVuY2htYXJrOidDb3Jwb3JhdGUgSHVtYW4gUmlnaHRzIDxiPkJlbmNobWFyazwvYj5CiwFBZHZhbmNpbmcgY29ycG9yYXRlIGh1bWFuIHJpZ2h0cyBieSBhc3Nlc3NpbmcgY29tcGFuaWVzJiMzOTsgaHVtYW4gcmlnaHRzIGNvbW1pdG1lbnRzLCBkdWUtZGlsaWdlbmNlIHByb2Nlc3NlcywgYW5kIGltcGxlbWVudGF0aW9uIGVmZm9ydHMuIgIQAUgAWABoAA",
+      "source": "World Benchmarking Alliance"
+    },
+    {
+      "position": 9,
+      "title": "Guido's Personal Home Page",
+      "link": "https://gvanrossum.github.io/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://gvanrossum.github.io/&sa=U&ved=2ahUKEwiS1d2Aws2YAxVPEmIAHbigPYc4ChAWegQIKRAB&usg=AOvVaw3H5WeuhMu36-bwRcmIzMqA",
+      "displayed_link": "https://gvanrossum.github.io",
+      "snippet": "I am the creator and emeritus BDFL of the Python programming language. See also my resume and my publications list, a brief bio, assorted writings, ...",
+      "about_this_result": {
+        "source": {
+          "description": "I am the creator and emeritus BDFL of the Python programming language. See also my resume and my publications list, a brief bio, assorted writings, ...",
+          "source_info_link": "https://gvanrossum.github.io/"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ch1odHRwczovL2d2YW5yb3NzdW0uZ2l0aHViLmlvLxIEGgIIABrGAhICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKACCAAQABgAIAAqOAoFaW51cmwV4M2ePxoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsMh1odHRwczovL2d2YW5yb3NzdW0uZ2l0aHViLmlvLzoeR3VpZG8mIzM5O3MgUGVyc29uYWwgSG9tZSBQYWdlQpwBSSBhbSB0aGUgY3JlYXRvciBhbmQgZW1lcml0dXMgQkRGTCBvZiB0aGUgUHl0aG9uIHByb2dyYW1taW5nIGxhbmd1YWdlLiBTZWUgYWxzbyBteSByZXN1bWUgYW5kIG15IHB1YmxpY2F0aW9ucyBsaXN0LCBhIGJyaWVmIGJpbywgYXNzb3J0ZWQgd3JpdGluZ3MsJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ch1odHRwczovL2d2YW5yb3NzdW0uZ2l0aHViLmlvLxIEGgIIABrGAhICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKACCAAQABgAIAAqOAoFaW51cmwV4M2ePxoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsMh1odHRwczovL2d2YW5yb3NzdW0uZ2l0aHViLmlvLzoeR3VpZG8mIzM5O3MgUGVyc29uYWwgSG9tZSBQYWdlQpwBSSBhbSB0aGUgY3JlYXRvciBhbmQgZW1lcml0dXMgQkRGTCBvZiB0aGUgUHl0aG9uIHByb2dyYW1taW5nIGxhbmd1YWdlLiBTZWUgYWxzbyBteSByZXN1bWUgYW5kIG15IHB1YmxpY2F0aW9ucyBsaXN0LCBhIGJyaWVmIGJpbywgYXNzb3J0ZWQgd3JpdGluZ3MsJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Guido van Rossum - Personal Home Page",
+      "read_more_link": "https://gvanrossum.github.io/#:~:text=I%20am%20the%20creator%20and,and%20some%20pictures%20of%20me."
+    },
+    {
+      "position": 10,
+      "title": "Chip Huyen@chiphuyen",
+      "link": "https://github.com/chiphuyen",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://github.com/chiphuyen&sa=U&ved=2ahUKEwiS1d2Aws2YAxVPEmIAHbigPYc4ChAWegQIJhAB&usg=AOvVaw0ciEgre2SNleiHzfNVMxhD",
+      "displayed_link": "https://github.com › chiphuyen",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png",
+      "snippet": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech ...",
+      "snippet_highlighted_words": [
+        "Large Language Models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech ...",
+          "source_info_link": "https://github.com/chiphuyen",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChxodHRwczovL2dpdGh1Yi5jb20vY2hpcGh1eWVuEgQaAggAGtsCEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoOCAESCmdpdGh1Yi5jb21yAHoAgkCnAggAEAAYACAAKjgKBWludXJsFbHICEEaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybDIcaHR0cHM6Ly9naXRodWIuY29tL2NoaXBodXllbjodQ2hpcCBIdXllbkBjaGlwaHV5ZW4gLSBHaXRIdWJCpQFBIHNjYWxhYmxlIGdlbmVyYXRpdmUgQUkgZnJhbWV3b3JrIGJ1aWx0IGZvciByZXNlYXJjaGVycyBhbmQgZGV2ZWxvcGVycyB3b3JraW5nIG9uIDxiPkxhcmdlIExhbmd1YWdlIE1vZGVsczwvYj4sIE11bHRpbW9kYWwsIGFuZCBTcGVlY2ggQUkgKEF1dG9tYXRpYyBTcGVlY2gmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChxodHRwczovL2dpdGh1Yi5jb20vY2hpcGh1eWVuEgQaAggAGtsCEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoOCAESCmdpdGh1Yi5jb21yAHoAgkCnAggAEAAYACAAKjgKBWludXJsFbHICEEaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybDIcaHR0cHM6Ly9naXRodWIuY29tL2NoaXBodXllbjodQ2hpcCBIdXllbkBjaGlwaHV5ZW4gLSBHaXRIdWJCpQFBIHNjYWxhYmxlIGdlbmVyYXRpdmUgQUkgZnJhbWV3b3JrIGJ1aWx0IGZvciByZXNlYXJjaGVycyBhbmQgZGV2ZWxvcGVycyB3b3JraW5nIG9uIDxiPkxhcmdlIExhbmd1YWdlIE1vZGVsczwvYj4sIE11bHRpbW9kYWwsIGFuZCBTcGVlY2ggQUkgKEF1dG9tYXRpYyBTcGVlY2gmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "GitHub",
+      "read_more_link": "https://github.com/chiphuyen#:~:text=A%20scalable%20generative%20AI%20framework,(Automatic%20Speech%20Recognition%20and%20Text%2Dto%2DSpeech)"
+    }
+  ],
+  "pagination": {
+    "current": 2,
+    "previous": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22Large+Language+Models%22+(github+OR+SDK+OR+release+OR+benchmark)&sca_esv=5d075511ddb09502&gl=us&hl=en&sxsrf=AKL5yDgVYQFgsIp7jF5PNTyiMrkUCGaOWQ:1797066394668&ei=mg4da5KgKM-kiLMPuMH2uQg&start=0&sa=N&filter=0&ved=2ahUKEwiS1d2Aws2YAxVPEmIAHbigPYc4ChDx0wN6BAgjEAI",
+    "next": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22Large+Language+Models%22+(github+OR+SDK+OR+release+OR+benchmark)&sca_esv=5d075511ddb09502&gl=us&hl=en&sxsrf=AKL5yDgVYQFgsIp7jF5PNTyiMrkUCGaOWQ:1797066394668&ei=mg4da5KgKM-kiLMPuMH2uQg&start=20&sa=N&filter=0&ved=2ahUKEwiS1d2Aws2YAxVPEmIAHbigPYc4ChDw0wN6BAgjEAs",
+    "other_pages": {
+      "1": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22Large+Language+Models%22+(github+OR+SDK+OR+release+OR+benchmark)&sca_esv=5d075511ddb09502&gl=us&hl=en&sxsrf=AKL5yDgVYQFgsIp7jF5PNTyiMrkUCGaOWQ:1797066394668&ei=mg4da5KgKM-kiLMPuMH2uQg&start=0&sa=N&filter=0&ved=2ahUKEwiS1d2Aws2YAxVPEmIAHbigPYc4ChDy0wN6BAgjEAQ",
+      "3": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22Large+Language+Models%22+(github+OR+SDK+OR+release+OR+benchmark)&sca_esv=5d075511ddb09502&gl=us&hl=en&sxsrf=AKL5yDgVYQFgsIp7jF5PNTyiMrkUCGaOWQ:1797066394668&ei=mg4da5KgKM-kiLMPuMH2uQg&start=20&sa=N&filter=0&ved=2ahUKEwiS1d2Aws2YAxVPEmIAHbigPYc4ChDy0wN6BAgjEAc",
+      "4": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22Large+Language+Models%22+(github+OR+SDK+OR+release+OR+benchmark)&sca_esv=5d075511ddb09502&gl=us&hl=en&sxsrf=AKL5yDgVYQFgsIp7jF5PNTyiMrkUCGaOWQ:1797066394668&ei=mg4da5KgKM-kiLMPuMH2uQg&start=30&sa=N&filter=0&ved=2ahUKEwiS1d2Aws2YAxVPEmIAHbigPYc4ChDy0wN6BAgjEAk"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 2,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Large+Language+Models%22+%28github+OR+SDK+OR+release+OR+benchmark%29&start=0",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Large+Language+Models%22+%28github+OR+SDK+OR+release+OR+benchmark%29&start=0",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Large+Language+Models%22+%28github+OR+SDK+OR+release+OR+benchmark%29&start=20",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Large+Language+Models%22+%28github+OR+SDK+OR+release+OR+benchmark%29&start=20",
+    "other_pages": {
+      "1": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Large+Language+Models%22+%28github+OR+SDK+OR+release+OR+benchmark%29&start=0",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Large+Language+Models%22+%28github+OR+SDK+OR+release+OR+benchmark%29&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Large+Language+Models%22+%28github+OR+SDK+OR+release+OR+benchmark%29&start=30"
+    }
+  }
+}

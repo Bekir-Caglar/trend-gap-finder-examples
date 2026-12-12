@@ -1,0 +1,303 @@
+{
+  "search_metadata": {
+    "id": "6b1d0e5b256086ff28b75253",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/srhi5uA1_4rf-6T7BWg-yy-c7YeFPhOfOG3DDp1vG34/6b1d0e5b256086ff28b75253.json",
+    "markdown_endpoint": "https://serpapi.com/searches/srhi5uA1_4rf-6T7BWg-yy-c7YeFPhOfOG3DDp1vG34/6b1d0e5b256086ff28b75253.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/srhi5uA1_4rf-6T7BWg-yy-c7YeFPhOfOG3DDp1vG34/6b1d0e5b256086ff28b75253.json_with_pixel_position",
+    "created_at": "2026-12-12 09:05:31 UTC",
+    "processed_at": "2026-12-12 09:05:31 UTC",
+    "google_url": "https://www.google.com/search?q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Model+Context+Protocol%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&oq=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Model+Context+Protocol%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&hl=tr&gl=tr&start=10&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/srhi5uA1_4rf-6T7BWg-yy-c7YeFPhOfOG3DDp1vG34/6b1d0e5b256086ff28b75253.html",
+    "total_time_taken": 12.61
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "(site:x.com OR site:twitter.com) inurl:status \"Model Context Protocol\" (yapay zeka OR yazılım OR geliştirici OR rehber)",
+    "google_domain": "google.com",
+    "hl": "tr",
+    "gl": "tr",
+    "start": 10,
+    "device": "desktop",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "(site:x.com OR site:twitter.com) inurl:status \"Model Context Protocol\" (yapay zeka OR yazılım OR geliştirici OR rehber)",
+    "total_results": 218000000,
+    "page_number": 2,
+    "time_taken_displayed": 0.27,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Police nationale (@PoliceNationale ...",
+      "link": "https://x.com/PoliceNationale",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/PoliceNationale&sa=U&ved=2ahUKEwjk77rowc2YAxXamIQIHYdqNPY4ChAWegQIGhAB&usg=AOvVaw23ksD0usjz_RrlRKabBr4z",
+      "displayed_link": "https://x.com › PoliceNatio...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Des rencontres sont organisées partout en France pour accompagner les futurs policiers, répondre à leurs questions et les aider à construire leur projet ...",
+      "about_this_result": {
+        "source": {
+          "description": "Des rencontres sont organisées partout en France pour accompagner les futurs policiers, répondre à leurs questions et les aider à construire leur projet ...",
+          "source_info_link": "https://x.com/PoliceNationale",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ch1odHRwczovL3guY29tL1BvbGljZU5hdGlvbmFsZRIEGgIIABopEgAaACIAKgAyBggDEgJ0cjoAQgQIARAhSgBaCQgBEgV4LmNvbXIAegAiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ch1odHRwczovL3guY29tL1BvbGljZU5hdGlvbmFsZRIEGgIIABopEgAaACIAKgAyBggDEgJ0cjoAQgQIARAhSgBaCQgBEgV4LmNvbXIAegAiAhABSABYAGgA",
+      "source": "X"
+    },
+    {
+      "position": 2,
+      "title": "Corinthians",
+      "link": "https://x.com/Corinthians",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/Corinthians&sa=U&ved=2ahUKEwjk77rowc2YAxXamIQIHYdqNPY4ChAWegQIGBAB&usg=AOvVaw1KrzNc366FMS1XUoJ4pOBz",
+      "displayed_link": "https://x.com › Corinthians",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "O Corinthians venceu o Grêmio na Neo Química Arena e agora as camisas usadas e autografadas estão disponíveis em leilão na @Playforacausefc ! Cinco peças ...",
+      "about_this_result": {
+        "source": {
+          "description": "O Corinthians venceu o Grêmio na Neo Química Arena e agora as camisas usadas e autografadas estão disponíveis em leilão na @Playforacausefc ! Cinco peças ...",
+          "source_info_link": "https://x.com/Corinthians",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChlodHRwczovL3guY29tL0NvcmludGhpYW5zEgQaAggAGikSABoAIgAqADIGCAMSAnRyOgBCBAgBECFKAFoJCAESBXguY29tcgB6ACICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChlodHRwczovL3guY29tL0NvcmludGhpYW5zEgQaAggAGikSABoAIgAqADIGCAMSAnRyOgBCBAgBECFKAFoJCAESBXguY29tcgB6ACICEAFIAFgAaAA",
+      "source": "X"
+    },
+    {
+      "position": 3,
+      "title": "X Transparency Center",
+      "link": "https://transparency.x.com/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://transparency.x.com/&sa=U&ved=2ahUKEwjk77rowc2YAxXamIQIHYdqNPY4ChAWegQIFhAB&usg=AOvVaw0FfI_KFHU8BVevQWqY5TtQ",
+      "displayed_link": "https://transparency.x.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA_0lEQVR4AbXPIazCMACE4d-L2qoZFEGSIGcRc_gJJB5XMzGJmK9EN0HMi-qaibkKVF1txdQe4g0YzPK5yyWXHL9TaPNQ89LojH87N1rbJcXkMF4Fk31UMrf34hm14KUeoQxGArALHTMuQD2cAWQfJXOpgTbksGr9ng8qluShJTPhyCdx63POg7rEim95ZyR68I1ggQpnCEGwyPicw6hZtPEGmnhkycqOio1zm6XuFtyw5XDXfGvuau0dXHzJp8pfBPuhIXO9ZK5ILUCdSvLYMpc6ASBtl3EaC97I4KaFaOCaBE9Zn5jUsVqR2vcTJZO1DdbGoZryVp94Ka_mQfE7f2T3df0WBhLDAAAAAElFTkSuQmCC.png",
+      "snippet": "Reports on how X enforces its rules and responds to information requests, removal requests, and state-backed information operations.",
+      "about_this_result": {
+        "source": {
+          "description": "Reports on how X enforces its rules and responds to information requests, removal requests, and state-backed information operations.",
+          "source_info_link": "https://transparency.x.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA_0lEQVR4AbXPIazCMACE4d-L2qoZFEGSIGcRc_gJJB5XMzGJmK9EN0HMi-qaibkKVF1txdQe4g0YzPK5yyWXHL9TaPNQ89LojH87N1rbJcXkMF4Fk31UMrf34hm14KUeoQxGArALHTMuQD2cAWQfJXOpgTbksGr9ng8qluShJTPhyCdx63POg7rEim95ZyR68I1ggQpnCEGwyPicw6hZtPEGmnhkycqOio1zm6XuFtyw5XDXfGvuau0dXHzJp8pfBPuhIXO9ZK5ILUCdSvLYMpc6ASBtl3EaC97I4KaFaOCaBE9Zn5jUsVqR2vcTJZO1DdbGoZryVp94Ka_mQfE7f2T3df0WBhLDAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChtodHRwczovL3RyYW5zcGFyZW5jeS54LmNvbS8SBBoCCAAaIBIAGgAiACoAMgYIAxICdHI6AEIECAEQIUoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChtodHRwczovL3RyYW5zcGFyZW5jeS54LmNvbS8SBBoCCAAaIBIAGgAiACoAMgYIAxICdHI6AEIECAEQIUoAWgByAHoAIgIQAUgAWABoAA",
+      "source": "X Transparency Center"
+    },
+    {
+      "position": 4,
+      "title": "Duke University Press (@DukePress) ...",
+      "link": "https://x.com/DukePress",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/DukePress&sa=U&ved=2ahUKEwjk77rowc2YAxXamIQIHYdqNPY4ChAWegQIGRAB&usg=AOvVaw18Tvhe84Axu_UK8P3IFDu0",
+      "displayed_link": "https://x.com › DukePress",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Disseminating knowledge—through the publication of printed books, periodicals, and electronic files—beyond the confines of the University's campus. Durham, NC.",
+      "about_this_result": {
+        "source": {
+          "description": "Disseminating knowledge—through the publication of printed books, periodicals, and electronic files—beyond the confines of the University's campus. Durham, NC.",
+          "source_info_link": "https://x.com/DukePress",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChdodHRwczovL3guY29tL0R1a2VQcmVzcxIEGgIIABopEgAaACIAKgAyBggDEgJ0cjoAQgQIARAhSgBaCQgBEgV4LmNvbXIAegAiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChdodHRwczovL3guY29tL0R1a2VQcmVzcxIEGgIIABopEgAaACIAKgAyBggDEgJ0cjoAQgQIARAhSgBaCQgBEgV4LmNvbXIAegAiAhABSABYAGgA",
+      "source": "X"
+    },
+    {
+      "position": 5,
+      "title": "X Business",
+      "link": "https://business.x.com/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://business.x.com/&sa=U&ved=2ahUKEwjk77rowc2YAxXamIQIHYdqNPY4ChAWegQIKxAB&usg=AOvVaw2vL8LGn-0OYpk3FBxz_cxp",
+      "displayed_link": "https://business.x.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA_0lEQVR4AbXPIazCMACE4d-L2qoZFEGSIGcRc_gJJB5XMzGJmK9EN0HMi-qaibkKVF1txdQe4g0YzPK5yyWXHL9TaPNQ89LojH87N1rbJcXkMF4Fk31UMrf34hm14KUeoQxGArALHTMuQD2cAWQfJXOpgTbksGr9ng8qluShJTPhyCdx63POg7rEim95ZyR68I1ggQpnCEGwyPicw6hZtPEGmnhkycqOio1zm6XuFtyw5XDXfGvuau0dXHzJp8pfBPuhIXO9ZK5ILUCdSvLYMpc6ASBtl3EaC97I4KaFaOCaBE9Zn5jUsVqR2vcTJZO1DdbGoZryVp94Ka_mQfE7f2T3df0WBhLDAAAAAElFTkSuQmCC.png",
+      "snippet": "Grow your business on X with powerful advertising tools, analytics, and monetization options. Connect with a global audience and achieve your goals.",
+      "about_this_result": {
+        "source": {
+          "description": "Grow your business on X with powerful advertising tools, analytics, and monetization options. Connect with a global audience and achieve your goals.",
+          "source_info_link": "https://business.x.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA_0lEQVR4AbXPIazCMACE4d-L2qoZFEGSIGcRc_gJJB5XMzGJmK9EN0HMi-qaibkKVF1txdQe4g0YzPK5yyWXHL9TaPNQ89LojH87N1rbJcXkMF4Fk31UMrf34hm14KUeoQxGArALHTMuQD2cAWQfJXOpgTbksGr9ng8qluShJTPhyCdx63POg7rEim95ZyR68I1ggQpnCEGwyPicw6hZtPEGmnhkycqOio1zm6XuFtyw5XDXfGvuau0dXHzJp8pfBPuhIXO9ZK5ILUCdSvLYMpc6ASBtl3EaC97I4KaFaOCaBE9Zn5jUsVqR2vcTJZO1DdbGoZryVp94Ka_mQfE7f2T3df0WBhLDAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChdodHRwczovL2J1c2luZXNzLnguY29tLxIEGgIIABogEgAaACIAKgAyBggDEgJ0cjoAQgQIARAhSgBaAHIAegAiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChdodHRwczovL2J1c2luZXNzLnguY29tLxIEGgIIABogEgAaACIAKgAyBggDEgJ0cjoAQgQIARAhSgBaAHIAegAiAhABSABYAGgA",
+      "source": "X Business"
+    },
+    {
+      "position": 6,
+      "title": "Newsy.Sportu (@Newsy_Sportu) / ...",
+      "link": "https://x.com/Newsy_Sportu",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/Newsy_Sportu&sa=U&ved=2ahUKEwjk77rowc2YAxXamIQIHYdqNPY4ChAWegQIKRAB&usg=AOvVaw03ms9Nq_19z30NMoZK5QlH",
+      "displayed_link": "https://x.com › Newsy_Spo...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Marek Papszun podsumował postęp Legii Warszawa w 2026 roku! 🗣️ „Wtedy to była drużyna, która totalnie nie miała kontroli nad meczem.",
+      "about_this_result": {
+        "source": {
+          "description": "Marek Papszun podsumował postęp Legii Warszawa w 2026 roku! 🗣️ „Wtedy to była drużyna, która totalnie nie miała kontroli nad meczem.",
+          "source_info_link": "https://x.com/Newsy_Sportu",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChpodHRwczovL3guY29tL05ld3N5X1Nwb3J0dRIEGgIIABopEgAaACIAKgAyBggDEgJ0cjoAQgQIARAhSgBaCQgBEgV4LmNvbXIAegAiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChpodHRwczovL3guY29tL05ld3N5X1Nwb3J0dRIEGgIIABopEgAaACIAKgAyBggDEgJ0cjoAQgQIARAhSgBaCQgBEgV4LmNvbXIAegAiAhABSABYAGgA",
+      "source": "X"
+    },
+    {
+      "position": 7,
+      "title": "みけねこ。🍩小説販売中📚たまつな (@95rn16) ...",
+      "link": "https://x.com/95rn16",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/95rn16&sa=U&ved=2ahUKEwjk77rowc2YAxXamIQIHYdqNPY4ChAWegQIJxAB&usg=AOvVaw17K2WfH5K6kuYth7tBO0IB",
+      "displayed_link": "https://x.com › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "みけねこ。 小説販売中 たまつな. @95rn16. 個人勢Vtuber 小説販売中 ...",
+      "about_this_result": {
+        "source": {
+          "description": "みけねこ。 小説販売中 たまつな. @95rn16. 個人勢Vtuber 小説販売中  ...",
+          "source_info_link": "https://x.com/95rn16",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChRodHRwczovL3guY29tLzk1cm4xNhIEGgIIABopEgAaACIAKgAyBggDEgJ0cjoAQgQIARAhSgBaCQgBEgV4LmNvbXIAegAiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChRodHRwczovL3guY29tLzk1cm4xNhIEGgIIABopEgAaACIAKgAyBggDEgJ0cjoAQgQIARAhSgBaCQgBEgV4LmNvbXIAegAiAhABSABYAGgA",
+      "source": "X"
+    },
+    {
+      "position": 8,
+      "title": "Naciones Unidas (@ONU_es) / X",
+      "link": "https://x.com/ONU_es",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/ONU_es&sa=U&ved=2ahUKEwjk77rowc2YAxXamIQIHYdqNPY4ChAWegQILBAB&usg=AOvVaw16yHsrUTjnLlA6VAoU8B2e",
+      "displayed_link": "https://x.com › ONU_es",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Cuenta oficial de las Naciones Unidas. Por la paz, la dignidad y la igualdad en un planeta sano. Síguenos en Instagram y Facebook: nacionesunidas.",
+      "about_this_result": {
+        "source": {
+          "description": "Cuenta oficial de las Naciones Unidas. Por la paz, la dignidad y la igualdad en un planeta sano. Síguenos en Instagram y Facebook: nacionesunidas.",
+          "source_info_link": "https://x.com/ONU_es",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChRodHRwczovL3guY29tL09OVV9lcxIEGgIIABopEgAaACIAKgAyBggDEgJ0cjoAQgQIARAhSgBaCQgBEgV4LmNvbXIAegAiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChRodHRwczovL3guY29tL09OVV9lcxIEGgIIABopEgAaACIAKgAyBggDEgJ0cjoAQgQIARAhSgBaCQgBEgV4LmNvbXIAegAiAhABSABYAGgA",
+      "source": "X"
+    },
+    {
+      "position": 9,
+      "title": "MacArthur Foundation (@macfound) ...",
+      "link": "https://x.com/macfound",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/macfound&sa=U&ved=2ahUKEwjk77rowc2YAxXamIQIHYdqNPY4ChAWegQIJRAB&usg=AOvVaw3p-SA7R-Jpl36dXSR9kVfG",
+      "displayed_link": "https://x.com › macfound",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "We support creative people, effective institutions, and influential networks building a more just, verdant, and peaceful world.",
+      "about_this_result": {
+        "source": {
+          "description": "We support creative people, effective institutions, and influential networks building a more just, verdant, and peaceful world.",
+          "source_info_link": "https://x.com/macfound",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChZodHRwczovL3guY29tL21hY2ZvdW5kEgQaAggAGikSABoAIgAqADIGCAMSAnRyOgBCBAgBECFKAFoJCAESBXguY29tcgB6ACICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChZodHRwczovL3guY29tL21hY2ZvdW5kEgQaAggAGikSABoAIgAqADIGCAMSAnRyOgBCBAgBECFKAFoJCAESBXguY29tcgB6ACICEAFIAFgAaAA",
+      "source": "X"
+    },
+    {
+      "position": 10,
+      "title": "X Developers",
+      "link": "https://devcommunity.x.com/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://devcommunity.x.com/&sa=U&ved=2ahUKEwjk77rowc2YAxXamIQIHYdqNPY4ChAWegQIJBAB&usg=AOvVaw3L2XJtzBcmanizGa0Qyn19",
+      "displayed_link": "https://devcommunity.x.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAOVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADLcPMfAAAAEnRSTlMAqZjDcFwT7oXVOEi74fkiCSqbr2YIAAAA8UlEQVQokW1T2wKFIAgzM_Natv__2IOEpqf2QMqMxjBlcCOrCfaAoYfH6rTboSdyh6uPgoPiCYSB80j3YsNK0fAZwQLflknKLy3hsD8HAVvLI7ZSdd8QWSvleBeAa9S2sLbEH7fANrd18GFOSxMDAkuggmXQ1aE5p8kq_-Jqtchx_-CqRXe0X6xjre5_AoLMLfiX2FbYcpvnB-khRn1oIn9WMUr_c5peKBCjwszRbSmtZBhHq55JJDFqtPDss4QYFTtX7qtWEdmoS0ZbkYcyixglF0ytvG84xKhNmpjsDO1Gld7E1LE3xqQ62Pj2MssfYn5LvA0KxbmqEAAAAABJRU5ErkJggg.png",
+      "snippet": "Discussion forums for developers using the X platform and APIs.",
+      "about_this_result": {
+        "source": {
+          "description": "Discussion forums for developers using the X platform and APIs.",
+          "source_info_link": "https://devcommunity.x.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAOVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADLcPMfAAAAEnRSTlMAqZjDcFwT7oXVOEi74fkiCSqbr2YIAAAA8UlEQVQokW1T2wKFIAgzM_Natv__2IOEpqf2QMqMxjBlcCOrCfaAoYfH6rTboSdyh6uPgoPiCYSB80j3YsNK0fAZwQLflknKLy3hsD8HAVvLI7ZSdd8QWSvleBeAa9S2sLbEH7fANrd18GFOSxMDAkuggmXQ1aE5p8kq_-Jqtchx_-CqRXe0X6xjre5_AoLMLfiX2FbYcpvnB-khRn1oIn9WMUr_c5peKBCjwszRbSmtZBhHq55JJDFqtPDss4QYFTtX7qtWEdmoS0ZbkYcyixglF0ytvG84xKhNmpjsDO1Gld7E1LE3xqQ62Pj2MssfYn5LvA0KxbmqEAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChtodHRwczovL2RldmNvbW11bml0eS54LmNvbS8SBBoCCAAaIBIAGgAiACoAMgYIAxICdHI6AEIECAEQIUoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChtodHRwczovL2RldmNvbW11bml0eS54LmNvbS8SBBoCCAAaIBIAGgAiACoAMgYIAxICdHI6AEIECAEQIUoAWgByAHoAIgIQAUgAWABoAA",
+      "source": "X"
+    }
+  ],
+  "pagination": {
+    "current": 2,
+    "previous": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22Model+Context+Protocol%22+(yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber)&sca_esv=5d075511ddb09502&hl=tr&gl=tr&sxsrf=AKL5yDhPoeeDwr9ooqLs_pcs1NXxq7vgcg:1797066343764&ei=Zw4da6SgLtqxkvQPh9XRsQ8&start=0&sa=N&filter=0&ved=2ahUKEwjk77rowc2YAxXamIQIHYdqNPY4ChDx0wN6BAgiEAI",
+    "next": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22Model+Context+Protocol%22+(yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber)&sca_esv=5d075511ddb09502&hl=tr&gl=tr&sxsrf=AKL5yDhPoeeDwr9ooqLs_pcs1NXxq7vgcg:1797066343764&ei=Zw4da6SgLtqxkvQPh9XRsQ8&start=20&sa=N&filter=0&ved=2ahUKEwjk77rowc2YAxXamIQIHYdqNPY4ChDw0wN6BAgiEAk",
+    "other_pages": {
+      "1": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22Model+Context+Protocol%22+(yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber)&sca_esv=5d075511ddb09502&hl=tr&gl=tr&sxsrf=AKL5yDhPoeeDwr9ooqLs_pcs1NXxq7vgcg:1797066343764&ei=Zw4da6SgLtqxkvQPh9XRsQ8&start=0&sa=N&filter=0&ved=2ahUKEwjk77rowc2YAxXamIQIHYdqNPY4ChDy0wN6BAgiEAQ",
+      "3": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22Model+Context+Protocol%22+(yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber)&sca_esv=5d075511ddb09502&hl=tr&gl=tr&sxsrf=AKL5yDhPoeeDwr9ooqLs_pcs1NXxq7vgcg:1797066343764&ei=Zw4da6SgLtqxkvQPh9XRsQ8&start=20&sa=N&filter=0&ved=2ahUKEwjk77rowc2YAxXamIQIHYdqNPY4ChDy0wN6BAgiEAc"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 2,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=tr&google_domain=google.com&hl=tr&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Model+Context+Protocol%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&start=0",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=tr&google_domain=google.com&hl=tr&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Model+Context+Protocol%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&start=0",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=tr&google_domain=google.com&hl=tr&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Model+Context+Protocol%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&start=20",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=tr&google_domain=google.com&hl=tr&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Model+Context+Protocol%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&start=20",
+    "other_pages": {
+      "1": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=tr&google_domain=google.com&hl=tr&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Model+Context+Protocol%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&start=0",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=tr&google_domain=google.com&hl=tr&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Model+Context+Protocol%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&start=20"
+    }
+  }
+}

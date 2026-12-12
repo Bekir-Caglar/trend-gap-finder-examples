@@ -1,0 +1,33 @@
+{
+  "id": "f8126f8f17f1",
+  "title": "OOMKilled: Why Your Containers Die Suddenly and How to Prevent It",
+  "subtitle": "It’s 3 AM and an alert wakes you up: the service is down. You open the logs and find nothing. No error, no exception, no last words. All…",
+  "author": "59e05755169f",
+  "publication_id": "*Self-Published*",
+  "published_at": "2026-12-12 07:28:14",
+  "last_modified_at": "2026-12-12 07:28:14",
+  "boosted_at": "",
+  "tags": [
+    "devops",
+    "linux",
+    "docker",
+    "kubernetes",
+    "oomkilled"
+  ],
+  "topics": [
+    "programming"
+  ],
+  "claps": 0,
+  "voters": 0,
+  "word_count": 1212,
+  "responses_count": 0,
+  "reading_time": 4.773584905660377,
+  "url": "https://medium.com/@kesen.somar.99/oomkilled-why-your-containers-die-suddenly-and-how-to-prevent-it-f8126f8f17f1",
+  "unique_slug": "oomkilled-why-your-containers-die-suddenly-and-how-to-prevent-it-f8126f8f17f1",
+  "image_url": "https://miro.medium.com/0*BCtUYwpuvx9Og4xh",
+  "lang": "en",
+  "is_series": false,
+  "is_locked": true,
+  "is_shortform": false,
+  "top_highlight": ""
+}

@@ -1,0 +1,773 @@
+{
+  "search_metadata": {
+    "id": "6b1d1c948d50e6dd11d6d2b0",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/9DKAYzDGBDscTWoJdMurDxlx0pZOKXmg66z9h0Tp4_w/6b1d1c948d50e6dd11d6d2b0.json",
+    "markdown_endpoint": "https://serpapi.com/searches/9DKAYzDGBDscTWoJdMurDxlx0pZOKXmg66z9h0Tp4_w/6b1d1c948d50e6dd11d6d2b0.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/9DKAYzDGBDscTWoJdMurDxlx0pZOKXmg66z9h0Tp4_w/6b1d1c948d50e6dd11d6d2b0.json_with_pixel_position",
+    "created_at": "2026-12-12 10:06:12 UTC",
+    "processed_at": "2026-12-12 10:06:12 UTC",
+    "google_url": "https://www.google.com/search?q=%22Kubernetes+DevOps%22+tutorial&oq=%22Kubernetes+DevOps%22+tutorial&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/9DKAYzDGBDscTWoJdMurDxlx0pZOKXmg66z9h0Tp4_w/6b1d1c948d50e6dd11d6d2b0.html",
+    "total_time_taken": 0.72
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "\"Kubernetes DevOps\" tutorial",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "\"Kubernetes DevOps\" tutorial",
+    "total_results": 29700,
+    "time_taken_displayed": 0.21,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_images": [
+    {
+      "source": "https://www.facebook.com/61584955109799/posts/5-youtube-videos-to-kickstart-your-devops-journeydevops-for-beginners-devops-roa/122140103241165170/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCeAVmWMzv8y3mxvtHIFlnshempJZuMgYFMBKMgG4utehutRxLJayEAzU&s",
+      "original": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2362353417902595&get_thumbnail=1",
+      "title": "5 YouTube videos to kickstart your DevOps journey🚀, (DevOps for beginners,  DevOps roadmap, learn DevOps, Linux tutorial, Git tutorial, Docker  tutorial, AWS tutorial, Kubernetes tutorial, DevOps ...",
+      "source_name": "Facebook"
+    },
+    {
+      "source": "https://www.golinuxcloud.com/kubernetes-tutorial/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvSpbxplnvZHBRAB6ZQA7kYiqM05pIFvO2hjJXDYK-m1s12woRB21HuA0&s",
+      "original": "https://www.golinuxcloud.com/kubernetes-tutorial/kubernetes-tutorial.webp",
+      "title": "Free Kubernetes Tutorial for Beginners: Hands-On Course",
+      "source_name": "GoLinuxCloud"
+    },
+    {
+      "source": "https://www.youtube.com/watch?v=2w5-6b89ftE",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJUybYTekvjHKTNhT9AAFcnw8G-NL0bZeICkA6rCICID4FblAYrxUDUhE&s",
+      "original": "https://i.ytimg.com/vi/2w5-6b89ftE/maxresdefault.jpg",
+      "title": "Kubernetes Tutorial | Learn Kubernetes from Scratch in 30 Minutes | Edureka  | DevOps Rewind - 1",
+      "source_name": "YouTube"
+    },
+    {
+      "source": "https://www.simplilearn.com/tutorials/kubernetes-tutorial",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCxAeHDGdFPpWFXuZL4v6U5UdfZYwPWGNXEViqh32VfWvCSDgen8_Hb-E&s",
+      "original": "https://www.simplilearn.com/ice9/webinar_thum_image/Kubernetes_Tutorial.jpg",
+      "title": "Kubernetes Tutorial",
+      "source_name": "Simplilearn.com"
+    },
+    {
+      "source": "https://www.youtube.com/watch?v=hdhFZ3M2PL4",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ4JRXvwXz3EGRrtUw3EGPNb-Q3dj0dSEJmHD-Aax4UYiyfFW_mhw0h2I&s",
+      "original": "https://i.ytimg.com/vi/hdhFZ3M2PL4/maxresdefault.jpg",
+      "title": "Kubernetes Tutorial for Beginners | Kubernetes Configuration | Kubernetes  DevOps Tutorials",
+      "source_name": "YouTube"
+    },
+    {
+      "source": "https://www.golinuxcloud.com/kubernetes-operator-tutorial/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAk6B5uRt8AbiKdEseZ98X4hJixidh-IP3PIl-G5nxU0ptTKdW0FOCJJg&s",
+      "original": "https://www.golinuxcloud.com/kubernetes-operator-tutorial/kubernetes-operator-tutorial.webp",
+      "title": "Free Kubernetes Operator Tutorial: Go, Helm & Operator SDK",
+      "source_name": "GoLinuxCloud"
+    },
+    {
+      "source": "https://www.instagram.com/p/Dbns_TRHC1e/",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzxxdvSwpzt2sh_8JMHEx0BzxIE4LZe49pO-aoAyxNqlY0ucaowi69R-wEyA&s",
+      "original": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3956328623335310071",
+      "title": "This kubernetes tutorial for beginners shows you exactly how ...",
+      "source_name": "Instagram"
+    },
+    {
+      "source": "https://www.udemy.com/course/docker-devops/?srsltid=AY6E9611oUEjg8VzyB3894Mch5NRAhYAUxMGCRviU8k5mP52hV_mHHoG",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8w3cKkZm6Nq8UKmi1ZVDZKSVGgKqUIjm1-f_LBOCyUxguuwoyX3Tq7KEMwg&s",
+      "original": "https://img-c.udemycdn.com/course/480x270/3531444_7200_5.jpg?w=3840&q=75",
+      "title": "Docker & Kubernetes DevOps: 2026 Guide for Beginners",
+      "source_name": "Udemy"
+    },
+    {
+      "source": "https://dev.to/omerberatsezer/kubernetes-tutorial-part-1-learn-and-master-kubectl-pods-deployments-network-service-1jfk",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQziGHtaO9U5ejQvpulOm12IlgKcrugNGRHPkPYth1sdIPBTthmX217iI&s",
+      "original": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fdwqk1pp7ewjdh9cqcz7p.png",
+      "title": "K8s Tutorial - Part 1: Learn and Master Kubernetes, Kubectl ...",
+      "source_name": "DEV Community"
+    }
+  ],
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Kubernetes Crash Course for Beginners | Hands-On Tutorial + ...",
+      "link": "https://www.youtube.com/watch?v=9AKSLbfen6w&vl=en-US",
+      "thumbnail": "https://serpapi.com/searches/6b1d1c948d50e6dd11d6d2b0/images/qju6y4g0-XIHt-w_r2jgxw6_v6zsxt7qyjFBk5Xq2FM.jpg",
+      "channel": "Mischa van den Burg",
+      "duration": "19:44",
+      "platform": "YouTube",
+      "date": "Jun 2, 2025",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQHG8BmODNZRvWlslYwppHYpYdVvmDL5Tm07g",
+      "key_moments": [
+        {
+          "time": "00:35",
+          "title": "Why Kubernetes",
+          "link": "https://www.youtube.com/watch?v=9AKSLbfen6w&vl=en-US&t=35"
+        },
+        {
+          "time": "01:07",
+          "title": "Containerization",
+          "link": "https://www.youtube.com/watch?v=9AKSLbfen6w&vl=en-US&t=67"
+        },
+        {
+          "time": "01:10",
+          "title": "Docker Containers",
+          "link": "https://www.youtube.com/watch?v=9AKSLbfen6w&vl=en-US&t=70"
+        },
+        {
+          "time": "05:15",
+          "title": "Cubectl Get Nodes",
+          "link": "https://www.youtube.com/watch?v=9AKSLbfen6w&vl=en-US&t=315"
+        },
+        {
+          "time": "05:41",
+          "title": "Kubernetes Cluster Nodes",
+          "link": "https://www.youtube.com/watch?v=9AKSLbfen6w&vl=en-US&t=341"
+        },
+        {
+          "time": "07:15",
+          "title": "Deployment",
+          "link": "https://www.youtube.com/watch?v=9AKSLbfen6w&vl=en-US&t=435"
+        },
+        {
+          "time": "08:38",
+          "title": "First Deployment",
+          "link": "https://www.youtube.com/watch?v=9AKSLbfen6w&vl=en-US&t=518"
+        },
+        {
+          "time": "12:38",
+          "title": "Kubernetes Networking",
+          "link": "https://www.youtube.com/watch?v=9AKSLbfen6w&vl=en-US&t=758"
+        },
+        {
+          "time": "14:01",
+          "title": "Services",
+          "link": "https://www.youtube.com/watch?v=9AKSLbfen6w&vl=en-US&t=841"
+        },
+        {
+          "time": "18:21",
+          "title": "Salary for Kubernetes Jobs",
+          "link": "https://www.youtube.com/watch?v=9AKSLbfen6w&vl=en-US&t=1101"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Kubernetes Tutorial for Beginners (2026) | Learn K8s in 16 ...",
+      "link": "https://www.youtube.com/watch?v=08V9i-ENZSk",
+      "thumbnail": "https://serpapi.com/searches/6b1d1c948d50e6dd11d6d2b0/images/sN0LSrlEQDRb8xbpCmlp8FEp6vlY63zgassNxMFThw0.jpg",
+      "channel": "Cloud Guru",
+      "duration": "16:46",
+      "platform": "YouTube",
+      "date": "Jul 20, 2026",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Introduction to Kubernetes and Documentation",
+          "link": "https://www.youtube.com/watch?v=08V9i-ENZSk&t=0"
+        },
+        {
+          "time": "00:27",
+          "title": "What is Kubernetes? (Container Orchestration)",
+          "link": "https://www.youtube.com/watch?v=08V9i-ENZSk&t=27"
+        },
+        {
+          "time": "01:53",
+          "title": "Kubernetes Architecture: Clusters and Control Plane",
+          "link": "https://www.youtube.com/watch?v=08V9i-ENZSk&t=113"
+        },
+        {
+          "time": "02:24",
+          "title": "Understanding the kube-apiserver",
+          "link": "https://www.youtube.com/watch?v=08V9i-ENZSk&t=144"
+        },
+        {
+          "time": "03:39",
+          "title": "etcd: The Key-Value Store",
+          "link": "https://www.youtube.com/watch?v=08V9i-ENZSk&t=219"
+        },
+        {
+          "time": "04:24",
+          "title": "The Scheduler and Controller Manager",
+          "link": "https://www.youtube.com/watch?v=08V9i-ENZSk&t=264"
+        },
+        {
+          "time": "04:54",
+          "title": "Worker Nodes and Kubelet",
+          "link": "https://www.youtube.com/watch?v=08V9i-ENZSk&t=294"
+        },
+        {
+          "time": "05:30",
+          "title": "What are Pods? (Smallest Deployable Unit)",
+          "link": "https://www.youtube.com/watch?v=08V9i-ENZSk&t=330"
+        },
+        {
+          "time": "06:05",
+          "title": "Demo: Using Killercoda Playground",
+          "link": "https://www.youtube.com/watch?v=08V9i-ENZSk&t=365"
+        },
+        {
+          "time": "06:25",
+          "title": "Creating Your First Pod (YAML configuration)",
+          "link": "https://www.youtube.com/watch?v=08V9i-ENZSk&t=385"
+        },
+        {
+          "time": "08:21",
+          "title": "Deploying and Checking Pod Status with kubectl",
+          "link": "https://www.youtube.com/watch?v=08V9i-ENZSk&t=501"
+        },
+        {
+          "time": "09:22",
+          "title": "Understanding Deployments and Replica Sets",
+          "link": "https://www.youtube.com/watch?v=08V9i-ENZSk&t=562"
+        },
+        {
+          "time": "10:44",
+          "title": "Creating and Applying a Deployment",
+          "link": "https://www.youtube.com/watch?v=08V9i-ENZSk&t=644"
+        },
+        {
+          "time": "12:30",
+          "title": "Introduction to Kubernetes Services",
+          "link": "https://www.youtube.com/watch?v=08V9i-ENZSk&t=750"
+        },
+        {
+          "time": "13:04",
+          "title": "Creating a Service via kubectl",
+          "link": "https://www.youtube.com/watch?v=08V9i-ENZSk&t=784"
+        },
+        {
+          "time": "14:13",
+          "title": "Scaling Pods Up and Down",
+          "link": "https://www.youtube.com/watch?v=08V9i-ENZSk&t=853"
+        },
+        {
+          "time": "15:52",
+          "title": "Conclusion and Final Tips",
+          "link": "https://www.youtube.com/watch?v=08V9i-ENZSk&t=952"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "The Ultimate Kubernetes Setup Guide for Real DevOps ...",
+      "link": "https://www.youtube.com/watch?v=nwB1oGjcVV0",
+      "thumbnail": "https://serpapi.com/searches/6b1d1c948d50e6dd11d6d2b0/images/KNdy9OMDBYROuX0YdDkL_0w8ujaJL8rGoHFS8R9aYqY.jpg",
+      "channel": "Cloud Guru",
+      "duration": "16:32",
+      "platform": "YouTube",
+      "date": "May 25, 2026",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQRThuFIZSzTYy1HNrLqb5TA__RefRxh2akHg",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Intro & Project Overview (Kubernetes 1.28 on Ubuntu 22.04)",
+          "link": "https://www.youtube.com/watch?v=nwB1oGjcVV0&t=0"
+        },
+        {
+          "time": "01:10",
+          "title": "Step 1: Installing Prerequisites & Containerd",
+          "link": "https://www.youtube.com/watch?v=nwB1oGjcVV0&t=70"
+        },
+        {
+          "time": "01:40",
+          "title": "Enabling Kernel Modules (overlay & br_netfilter)",
+          "link": "https://www.youtube.com/watch?v=nwB1oGjcVV0&t=100"
+        },
+        {
+          "time": "02:44",
+          "title": "Configuring System Settings for K8s Networking",
+          "link": "https://www.youtube.com/watch?v=nwB1oGjcVV0&t=164"
+        },
+        {
+          "time": "03:24",
+          "title": "Installing Containerd & Dependencies",
+          "link": "https://www.youtube.com/watch?v=nwB1oGjcVV0&t=204"
+        },
+        {
+          "time": "04:57",
+          "title": "Generating Default Containerd Configuration",
+          "link": "https://www.youtube.com/watch?v=nwB1oGjcVV0&t=297"
+        },
+        {
+          "time": "06:27",
+          "title": "Disabling Swap (Required for Kubernetes)",
+          "link": "https://www.youtube.com/watch?v=nwB1oGjcVV0&t=387"
+        },
+        {
+          "time": "07:20",
+          "title": "Setting Up Kubernetes Package Repository (GPG Keys)",
+          "link": "https://www.youtube.com/watch?v=nwB1oGjcVV0&t=440"
+        },
+        {
+          "time": "08:40",
+          "title": "Installing Kubelet, Kubeadm, and Kubectl",
+          "link": "https://www.youtube.com/watch?v=nwB1oGjcVV0&t=520"
+        },
+        {
+          "time": "09:53",
+          "title": "Repeating Installation on Worker Nodes",
+          "link": "https://www.youtube.com/watch?v=nwB1oGjcVV0&t=593"
+        },
+        {
+          "time": "10:46",
+          "title": "Step 2: Initializing the Cluster on Control Plane",
+          "link": "https://www.youtube.com/watch?v=nwB1oGjcVV0&t=646"
+        },
+        {
+          "time": "11:53",
+          "title": "Configuring Kubectl Access (Kubeconfig)",
+          "link": "https://www.youtube.com/watch?v=nwB1oGjcVV0&t=713"
+        },
+        {
+          "time": "12:57",
+          "title": "Step 3: Installing Calico Networking Add-on",
+          "link": "https://www.youtube.com/watch?v=nwB1oGjcVV0&t=777"
+        },
+        {
+          "time": "14:21",
+          "title": "Step 4: Joining Worker Nodes to the Cluster",
+          "link": "https://www.youtube.com/watch?v=nwB1oGjcVV0&t=861"
+        },
+        {
+          "time": "15:30",
+          "title": "Verifying the Cluster Status (All Nodes Ready)",
+          "link": "https://www.youtube.com/watch?v=nwB1oGjcVV0&t=930"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Kubernetes Tutorial for Beginners [1 Hour Course]",
+      "link": "https://www.youtube.com/watch?v=1Lu1F94exhU",
+      "thumbnail": "https://serpapi.com/searches/6b1d1c948d50e6dd11d6d2b0/images/g_y8CTLNI30zYQKt64NUlL9HhmN3qUMfWoUV-2Eo_SU.jpg",
+      "channel": "DevOps Journey",
+      "duration": "1:01:19",
+      "platform": "YouTube",
+      "date": "Sep 9, 2022",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRUa41sFKzHdlNdvi32L5hPfVxFmYqZptZzzA",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Intro to Kubernetes Course",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=0"
+        },
+        {
+          "time": "01:01",
+          "title": "Why Kubernetes / What is Kubernetes",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=61"
+        },
+        {
+          "time": "02:33",
+          "title": "Kubernetes Architecture",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=153"
+        },
+        {
+          "time": "04:53",
+          "title": "Pods and Manifests",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=293"
+        },
+        {
+          "time": "06:40",
+          "title": "Deployments and ReplicaSets",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=400"
+        },
+        {
+          "time": "07:43",
+          "title": "Services",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=463"
+        },
+        {
+          "time": "10:00",
+          "title": "Volumes ConfigMaps and Secrets",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=600"
+        },
+        {
+          "time": "12:13",
+          "title": "Practical Portion starts here - Installing a Minikube cluster",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=733"
+        },
+        {
+          "time": "13:39",
+          "title": "Starting Minikube",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=819"
+        },
+        {
+          "time": "15:39",
+          "title": "Installing Kubectl and setting up the K alias",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=939"
+        },
+        {
+          "time": "17:21",
+          "title": "Using Kubectl",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=1041"
+        },
+        {
+          "time": "19:30",
+          "title": "Kubectl Cluster and Node commands",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=1170"
+        },
+        {
+          "time": "22:26",
+          "title": "Namespaces",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=1346"
+        },
+        {
+          "time": "26:40",
+          "title": "Deploying a Hello World Kubernetes app using Kubectl",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=1600"
+        },
+        {
+          "time": "33:56",
+          "title": "Deploying a Custom Kubernetes Application",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=2036"
+        },
+        {
+          "time": "40:10",
+          "title": "Deployments",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=2410"
+        },
+        {
+          "time": "43:20",
+          "title": "Service LoadBalancers",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=2600"
+        },
+        {
+          "time": "47:58",
+          "title": "Config Maps and Scaling",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=2878"
+        },
+        {
+          "time": "53:18",
+          "title": "Resource Limits",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=3198"
+        },
+        {
+          "time": "56:00",
+          "title": "Troubleshooting, Logs, Rollouts, Draining Nodes",
+          "link": "https://www.youtube.com/watch?v=1Lu1F94exhU&t=3360"
+        }
+      ]
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Why are people moving away from Kubernetes?",
+      "type": "ai_overview",
+      "page_token": "o6ZI8HicHdBRbtowAABQ9R7tbz9LHJOuRUJT05qQqITZs53EP5WxA2Z2EkoMAT53hh1hXzvMDrDTtNoNnt7P327b2n9XR-P9rp-MRsMw3G26buPqO9U1I9mfWzVS0rmVVHZy_-UefF2rKTqk8fN7GmNGUOW0q0pzoM1uzktNKfOGhfyA23RYOHEhjRA5031VRJVOsqMMwDcCs3le7AxDHlbs9F4GfFjOMy7CCIhZGpHWvNYOhTQxmUqyHDc-WiYpqG0PiTNH9fIEvyfeUJQVhX0IBHIYO8L4bHEWgQ95AFpZxlKxhzOjzn4q8hXMobwISx1ZMiS2q9aMFTdABGAvwyHCId8zIHqWzAgyusetthXlXiB9yVsEaPOIJYxf68aRgnRbzMxygRgk4RhQm-ekNNu6MFgGOl78eBrjAJ8KV4X1S2z0cLtWxym8_f85fVs3frLbd5s_al9LX-s36f_am-tfH8PfiV0",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=o6ZI8HicHdBRbtowAABQ9R7tbz9LHJOuRUJT05qQqITZs53EP5WxA2Z2EkoMAT53hh1hXzvMDrDTtNoNnt7P327b2n9XR-P9rp-MRsMw3G26buPqO9U1I9mfWzVS0rmVVHZy_-UefF2rKTqk8fN7GmNGUOW0q0pzoM1uzktNKfOGhfyA23RYOHEhjRA5031VRJVOsqMMwDcCs3le7AxDHlbs9F4GfFjOMy7CCIhZGpHWvNYOhTQxmUqyHDc-WiYpqG0PiTNH9fIEvyfeUJQVhX0IBHIYO8L4bHEWgQ95AFpZxlKxhzOjzn4q8hXMobwISx1ZMiS2q9aMFTdABGAvwyHCId8zIHqWzAgyusetthXlXiB9yVsEaPOIJYxf68aRgnRbzMxygRgk4RhQm-ekNNu6MFgGOl78eBrjAJ8KV4X1S2z0cLtWxym8_f85fVs3frLbd5s_al9LX-s36f_am-tfH8PfiV0",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYWJqSTNVMmszVGsxZlV6Qllkak5yVVMxS2FHUXhibnBGTjJ0eE5uSXhUa2d6TVhGQ01qQTJkamxuYkd0TGNqTmxSRWMyYUhsUlJEaDNWelkyYWxSQk1DMXBWbWMzVkhGbExWSkhUakJaTFdsR2NtYzNlVXhXVEVKaFp4SVhiRUozWkdFMWJXUkhjelp4TlU1dlVHdHdTM3BwVVZrYUlrRklUakJGTjBjdE5FSXRMWFptYlZCMU5rNTNZMEl6TkUxMmVqVnlTMWhpYm1jIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNocHJkV0psY201bGRHVnpJR1JsZG05d2N5QjBkWFJ2Y21saGJCQUFmU3ZwRXo4IiwicXVlc3Rpb24iOiJXaHkgYXJlIHBlb3BsZSBtb3ZpbmcgYXdheSBmcm9tIEt1YmVybmV0ZXM/IiwibGsiOiJHaXAzYUhrZ2NHVnZjR3hsSUdGeVpTQnRiM1pwYm1jZ1lYZGhlU0JtY205dElHdDFZbVZ5Ym1WMFpYTSIsImJzIjoiYzIzT01RLUNNQkNHNGJoMmNqU2REcU1PNm1BNnVIWndNTVRCMGNHcHdpRU5wU1Z0Z2ZEdlJTV2tSdVo3dmpkSDdtUjN5enNRRnFGQ1V5bUUwalJTUDBHMG9vUE1taEl1OVFPdFJvLU9zejNkdGowZjZIdjF4NHVSa3pPSlRrSkREQXFGMVVFSXBBWUdxZWo2NUpKQzBpTTVvR0lDa1N0Wnh5N2NPeS1WQW9zS0c2SDlSeDdZa2JNTlhVa1hOcVloNFNUNkRhWXl5MlJTS3dfZWZEX2hqTkpGVU1xRlRjZmpmUFlDIiwiaWQiOiJmY19sQndkYTVtZEdzNnE1Tm9Qa3BLemlRWV81In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYWJqSTNVMmszVGsxZlV6Qllkak5yVVMxS2FHUXhibnBGTjJ0eE5uSXhUa2d6TVhGQ01qQTJkamxuYkd0TGNqTmxSRWMyYUhsUlJEaDNWelkyYWxSQk1DMXBWbWMzVkhGbExWSkhUakJaTFdsR2NtYzNlVXhXVEVKaFp4SVhiRUozWkdFMWJXUkhjelp4TlU1dlVHdHdTM3BwVVZrYUlrRklUakJGTjBjdE5FSXRMWFptYlZCMU5rNTNZMEl6TkUxMmVqVnlTMWhpYm1jIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNocHJkV0psY201bGRHVnpJR1JsZG05d2N5QjBkWFJ2Y21saGJCQUFmU3ZwRXo4IiwicXVlc3Rpb24iOiJXaHkgYXJlIHBlb3BsZSBtb3ZpbmcgYXdheSBmcm9tIEt1YmVybmV0ZXM%2FIiwibGsiOiJHaXAzYUhrZ2NHVnZjR3hsSUdGeVpTQnRiM1pwYm1jZ1lYZGhlU0JtY205dElHdDFZbVZ5Ym1WMFpYTSIsImJzIjoiYzIzT01RLUNNQkNHNGJoMmNqU2REcU1PNm1BNnVIWndNTVRCMGNHcHdpRU5wU1Z0Z2ZEdlJTV2tSdVo3dmpkSDdtUjN5enNRRnFGQ1V5bUUwalJTUDBHMG9vUE1taEl1OVFPdFJvLU9zejNkdGowZjZIdjF4NHVSa3pPSlRrSkREQXFGMVVFSXBBWUdxZWo2NUpKQzBpTTVvR0lDa1N0Wnh5N2NPeS1WQW9zS0c2SDlSeDdZa2JNTlhVa1hOcVloNFNUNkRhWXl5MlJTS3dfZWZEX2hqTkpGVU1xRlRjZmpmUFlDIiwiaWQiOiJmY19sQndkYTVtZEdzNnE1Tm9Qa3BLemlRWV81In0%3D"
+    },
+    {
+      "question": "Can I learn Kubernetes in 2 days?",
+      "type": "ai_overview",
+      "page_token": "LZUl63icHdBBcpswFADQ6T3abZYxgtode8aTGWoJO66USkUiaJMRfDAGSbg2sYmXPUOP0FUPkwP0NM1k-5bv1x-7992_D-dmGA6nxWRyuVxud32_s9Vt2buJOb34clIaawtTdovZlxm6q8slft7EX39uYi4Fzi3YPI2DHNFRWI4yPF8bRadlMH5mHUNFoLai1XsV3ROZ0EvmYAYdSEDdFNbNmQUk0FZt8wgCmiCuEvZdZLbnqHlmqR7pFRrdKiZxj5gUj5WbH_KwGbVkW3AkUQHyQPgLtJAyAiveshqSAZer-2PhwWv3puGYwkozkdChyogBedjqVqyLUGU0xCH38UmHOnvAwVUmOsYNnLiHLk_VoDFcmccodXNuovhb5azIRL_nsnmgWEY_kvmGOqgL20-LR02E34zGk7ZwZEUz64yPE85v6vK8jG7eP5dPtRsWh2O_-1seKzNU8GSG1-7Tx9__AahciXw",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=LZUl63icHdBBcpswFADQ6T3abZYxgtode8aTGWoJO66USkUiaJMRfDAGSbg2sYmXPUOP0FUPkwP0NM1k-5bv1x-7992_D-dmGA6nxWRyuVxud32_s9Vt2buJOb34clIaawtTdovZlxm6q8slft7EX39uYi4Fzi3YPI2DHNFRWI4yPF8bRadlMH5mHUNFoLai1XsV3ROZ0EvmYAYdSEDdFNbNmQUk0FZt8wgCmiCuEvZdZLbnqHlmqR7pFRrdKiZxj5gUj5WbH_KwGbVkW3AkUQHyQPgLtJAyAiveshqSAZer-2PhwWv3puGYwkozkdChyogBedjqVqyLUGU0xCH38UmHOnvAwVUmOsYNnLiHLk_VoDFcmccodXNuovhb5azIRL_nsnmgWEY_kvmGOqgL20-LR02E34zGk7ZwZEUz64yPE85v6vK8jG7eP5dPtRsWh2O_-1seKzNU8GSG1-7Tx9__AahciXw",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYWJqSTNVMmszVGsxZlV6Qllkak5yVVMxS2FHUXhibnBGTjJ0eE5uSXhUa2d6TVhGQ01qQTJkamxuYkd0TGNqTmxSRWMyYUhsUlJEaDNWelkyYWxSQk1DMXBWbWMzVkhGbExWSkhUakJaTFdsR2NtYzNlVXhXVEVKaFp4SVhiRUozWkdFMWJXUkhjelp4TlU1dlVHdHdTM3BwVVZrYUlrRklUakJGTjBjdE5FSXRMWFptYlZCMU5rNTNZMEl6TkUxMmVqVnlTMWhpYm1jIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNocHJkV0psY201bGRHVnpJR1JsZG05d2N5QjBkWFJ2Y21saGJCQUFmU3ZwRXo4IiwicXVlc3Rpb24iOiJDYW4gSSBsZWFybiBLdWJlcm5ldGVzIGluIDIgZGF5cz8iLCJsayI6IkdpQmpZVzRnYVNCc1pXRnliaUJyZFdKbGNtNWxkR1Z6SUdsdUlESWdaR0Y1Y3ciLCJicyI6ImMyM09NUS1DTUJDRzRiaDJjalNkRHFNTzZtQTZ1SFp3TU1UQjBjR3B3aUVOcFNWdGdmRHZSU1drUnVaN3ZqZEg3bVIzeXpzUUZxRkNVeW1FMGpSU1AwRzBvb1BNbWhJdTlRT3RSby1Pc3ozZHRqMGY2SHYxeDR1Umt6T0pUa0pEREFxRjFVRUlwQVlHcWVqNjVKSkMwaU01b0dJQ2tTdFp4eTdjT3ktVkFvc0tHNkg5Ung3WWtiTU5YVWtYTnFZaDRTVDZEYVl5eTJSU0t3X2VmRF9oak5KRlVNcUZUY2ZqZlBZQyIsImlkIjoiZmNfbEJ3ZGE1bWRHczZxNU5vUGtwS3ppUVlfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYWJqSTNVMmszVGsxZlV6Qllkak5yVVMxS2FHUXhibnBGTjJ0eE5uSXhUa2d6TVhGQ01qQTJkamxuYkd0TGNqTmxSRWMyYUhsUlJEaDNWelkyYWxSQk1DMXBWbWMzVkhGbExWSkhUakJaTFdsR2NtYzNlVXhXVEVKaFp4SVhiRUozWkdFMWJXUkhjelp4TlU1dlVHdHdTM3BwVVZrYUlrRklUakJGTjBjdE5FSXRMWFptYlZCMU5rNTNZMEl6TkUxMmVqVnlTMWhpYm1jIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNocHJkV0psY201bGRHVnpJR1JsZG05d2N5QjBkWFJ2Y21saGJCQUFmU3ZwRXo4IiwicXVlc3Rpb24iOiJDYW4gSSBsZWFybiBLdWJlcm5ldGVzIGluIDIgZGF5cz8iLCJsayI6IkdpQmpZVzRnYVNCc1pXRnliaUJyZFdKbGNtNWxkR1Z6SUdsdUlESWdaR0Y1Y3ciLCJicyI6ImMyM09NUS1DTUJDRzRiaDJjalNkRHFNTzZtQTZ1SFp3TU1UQjBjR3B3aUVOcFNWdGdmRHZSU1drUnVaN3ZqZEg3bVIzeXpzUUZxRkNVeW1FMGpSU1AwRzBvb1BNbWhJdTlRT3RSby1Pc3ozZHRqMGY2SHYxeDR1Umt6T0pUa0pEREFxRjFVRUlwQVlHcWVqNjVKSkMwaU01b0dJQ2tTdFp4eTdjT3ktVkFvc0tHNkg5Ung3WWtiTU5YVWtYTnFZaDRTVDZEYVl5eTJSU0t3X2VmRF9oak5KRlVNcUZUY2ZqZlBZQyIsImlkIjoiZmNfbEJ3ZGE1bWRHczZxNU5vUGtwS3ppUVlfNSJ9"
+    },
+    {
+      "question": "Is Kubernetes still relevant in 2026?",
+      "type": "ai_overview",
+      "page_token": "2w2ZdHicHdBLcpswGADg6T3abZYxQo0Te8bTCY2CrbGVIKQfpE0GS-AH4pFAjM0yZ-gRuupheoCepp1-R_g-frpDXf75dNr3fdvNJ5NhGK53TbNz-bVpqknWXWozMZlz28yU8-ntFH0rzIK8r4Lvr6sgkpwoZ10CttIhi2Nv9rwN0Ws62mnmoYgvCdomPVY-P-TpaoxDumap4xKzAWo4saXBuiLjFnQklnpManJOPX0TL2nHHoO1PNIHJYJCQhsnCcqgagMhaWycujyFsxHKDebY3lh050NIpRLMTx73hRH0gTlGN9ACI3Sd4WaAI0UWXAue8VL_TMTxHimgmmPAsX9WccqQPgLjoeZkb7uotqUS0GtiR1YTJKpZlOFgnVeOJ7w5RHL_tCESc3R_saH7Cj53anReJHgPNesYgSr_d6IQLWR0VZjTAl_9_1y8FFU_b9-a3S_zlmd9bl-y_nf55fOPvws6h9U",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=2w2ZdHicHdBLcpswGADg6T3abZYxQo0Te8bTCY2CrbGVIKQfpE0GS-AH4pFAjM0yZ-gRuupheoCepp1-R_g-frpDXf75dNr3fdvNJ5NhGK53TbNz-bVpqknWXWozMZlz28yU8-ntFH0rzIK8r4Lvr6sgkpwoZ10CttIhi2Nv9rwN0Ws62mnmoYgvCdomPVY-P-TpaoxDumap4xKzAWo4saXBuiLjFnQklnpManJOPX0TL2nHHoO1PNIHJYJCQhsnCcqgagMhaWycujyFsxHKDebY3lh050NIpRLMTx73hRH0gTlGN9ACI3Sd4WaAI0UWXAue8VL_TMTxHimgmmPAsX9WccqQPgLjoeZkb7uotqUS0GtiR1YTJKpZlOFgnVeOJ7w5RHL_tCESc3R_saH7Cj53anReJHgPNesYgSr_d6IQLWR0VZjTAl_9_1y8FFU_b9-a3S_zlmd9bl-y_nf55fOPvws6h9U",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYWJqSTNVMmszVGsxZlV6Qllkak5yVVMxS2FHUXhibnBGTjJ0eE5uSXhUa2d6TVhGQ01qQTJkamxuYkd0TGNqTmxSRWMyYUhsUlJEaDNWelkyYWxSQk1DMXBWbWMzVkhGbExWSkhUakJaTFdsR2NtYzNlVXhXVEVKaFp4SVhiRUozWkdFMWJXUkhjelp4TlU1dlVHdHdTM3BwVVZrYUlrRklUakJGTjBjdE5FSXRMWFptYlZCMU5rNTNZMEl6TkUxMmVqVnlTMWhpYm1jIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNocHJkV0psY201bGRHVnpJR1JsZG05d2N5QjBkWFJ2Y21saGJCQUFmU3ZwRXo4IiwicXVlc3Rpb24iOiJJcyBLdWJlcm5ldGVzIHN0aWxsIHJlbGV2YW50IGluIDIwMjY/IiwibGsiOiJHaVJwY3lCcmRXSmxjbTVsZEdWeklITjBhV3hzSUhKbGJHVjJZVzUwSUdsdUlESXdNalkiLCJicyI6ImMyM09NUS1DTUJDRzRiaDJjalNkRHFNTzZtQTZ1SFp3TU1UQjBjR3B3aUVOcFNWdGdmRHZSU1drUnVaN3ZqZEg3bVIzeXpzUUZxRkNVeW1FMGpSU1AwRzBvb1BNbWhJdTlRT3RSby1Pc3ozZHRqMGY2SHYxeDR1Umt6T0pUa0pEREFxRjFVRUlwQVlHcWVqNjVKSkMwaU01b0dJQ2tTdFp4eTdjT3ktVkFvc0tHNkg5Ung3WWtiTU5YVWtYTnFZaDRTVDZEYVl5eTJSU0t3X2VmRF9oak5KRlVNcUZUY2ZqZlBZQyIsImlkIjoiZmNfbEJ3ZGE1bWRHczZxNU5vUGtwS3ppUVlfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYWJqSTNVMmszVGsxZlV6Qllkak5yVVMxS2FHUXhibnBGTjJ0eE5uSXhUa2d6TVhGQ01qQTJkamxuYkd0TGNqTmxSRWMyYUhsUlJEaDNWelkyYWxSQk1DMXBWbWMzVkhGbExWSkhUakJaTFdsR2NtYzNlVXhXVEVKaFp4SVhiRUozWkdFMWJXUkhjelp4TlU1dlVHdHdTM3BwVVZrYUlrRklUakJGTjBjdE5FSXRMWFptYlZCMU5rNTNZMEl6TkUxMmVqVnlTMWhpYm1jIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNocHJkV0psY201bGRHVnpJR1JsZG05d2N5QjBkWFJ2Y21saGJCQUFmU3ZwRXo4IiwicXVlc3Rpb24iOiJJcyBLdWJlcm5ldGVzIHN0aWxsIHJlbGV2YW50IGluIDIwMjY%2FIiwibGsiOiJHaVJwY3lCcmRXSmxjbTVsZEdWeklITjBhV3hzSUhKbGJHVjJZVzUwSUdsdUlESXdNalkiLCJicyI6ImMyM09NUS1DTUJDRzRiaDJjalNkRHFNTzZtQTZ1SFp3TU1UQjBjR3B3aUVOcFNWdGdmRHZSU1drUnVaN3ZqZEg3bVIzeXpzUUZxRkNVeW1FMGpSU1AwRzBvb1BNbWhJdTlRT3RSby1Pc3ozZHRqMGY2SHYxeDR1Umt6T0pUa0pEREFxRjFVRUlwQVlHcWVqNjVKSkMwaU01b0dJQ2tTdFp4eTdjT3ktVkFvc0tHNkg5Ung3WWtiTU5YVWtYTnFZaDRTVDZEYVl5eTJSU0t3X2VmRF9oak5KRlVNcUZUY2ZqZlBZQyIsImlkIjoiZmNfbEJ3ZGE1bWRHczZxNU5vUGtwS3ppUVlfNSJ9"
+    },
+    {
+      "question": "Is Kubernetes difficult to learn?",
+      "type": "ai_overview",
+      "page_token": "Thm0OnicHdBLUsIwAADQ8R66ZUl_iCMzjDOFJlhtqmma0G6YNCmfNqUFIgGWnsEjuPIwHsDT6Lh82_f-qTbb-udqvta6O4wsyxjTX7XtSpV90TYWP5y3whJcqYKLejS8GzoPSzEODsaftMZ_TXGQKamYQilyKaM2fZIX5MdAVWUlwwJElwK2LoUdiQI0SafSRH_CHoYRO70QmBNGHt1yjn0UAEVovsvse5ZCnCUQzaKtf0sZuqCUtrgC88zGu5iAI4e1nadoz-rwDQGpiN09k2ZdyUblMVvvEianYovtYhomcyevcpZpBKlJYHYWjcbF2U6Ae5pIF68Rc2rsRa4gNC4cfy8CPeQU5HAT-kkwMJhIWNbaozA7YdB5fIYeCQA2pbXmbmtoOhigS4h7S3Ece73_sfFi2ehRt29XX2Jfcl3KBdff9c31xy_hI37t",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Thm0OnicHdBLUsIwAADQ8R66ZUl_iCMzjDOFJlhtqmma0G6YNCmfNqUFIgGWnsEjuPIwHsDT6Lh82_f-qTbb-udqvta6O4wsyxjTX7XtSpV90TYWP5y3whJcqYKLejS8GzoPSzEODsaftMZ_TXGQKamYQilyKaM2fZIX5MdAVWUlwwJElwK2LoUdiQI0SafSRH_CHoYRO70QmBNGHt1yjn0UAEVovsvse5ZCnCUQzaKtf0sZuqCUtrgC88zGu5iAI4e1nadoz-rwDQGpiN09k2ZdyUblMVvvEianYovtYhomcyevcpZpBKlJYHYWjcbF2U6Ae5pIF68Rc2rsRa4gNC4cfy8CPeQU5HAT-kkwMJhIWNbaozA7YdB5fIYeCQA2pbXmbmtoOhigS4h7S3Ece73_sfFi2ehRt29XX2Jfcl3KBdff9c31xy_hI37t",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYWJqSTNVMmszVGsxZlV6Qllkak5yVVMxS2FHUXhibnBGTjJ0eE5uSXhUa2d6TVhGQ01qQTJkamxuYkd0TGNqTmxSRWMyYUhsUlJEaDNWelkyYWxSQk1DMXBWbWMzVkhGbExWSkhUakJaTFdsR2NtYzNlVXhXVEVKaFp4SVhiRUozWkdFMWJXUkhjelp4TlU1dlVHdHdTM3BwVVZrYUlrRklUakJGTjBjdE5FSXRMWFptYlZCMU5rNTNZMEl6TkUxMmVqVnlTMWhpYm1jIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNocHJkV0psY201bGRHVnpJR1JsZG05d2N5QjBkWFJ2Y21saGJCQUFmU3ZwRXo4IiwicXVlc3Rpb24iOiJJcyBLdWJlcm5ldGVzIGRpZmZpY3VsdCB0byBsZWFybj8iLCJsayI6IkdoaHJkV0psY201bGRHVnpJR2hoY21RZ2RHOGdiR1ZoY200IiwiYnMiOiJjMjNPTVEtQ01CQ0c0YmgyY2pTZERxTU82bUE2dUhad01NVEIwY0dwd2lFTnBTVnRnZkR2UlNXa1J1Wjd2amRIN21SM3l6c1FGcUZDVXltRTBqUlNQMEcwb29QTW1oSXU5UU90Um8tT3N6M2R0ajBmNkh2MXg0dVJrek9KVGtKRERBcUYxVUVJcEFZR3FlajY1SkpDMGlNNW9HSUNrU3RaeHk3Y095LVZBb3NLRzZIOVJ4N1lrYk1OWFVrWE5xWWg0U1Q2RGFZeXkyUlNLd19lZkRfaGpOSkZVTXFGVGNmamZQWUMiLCJpZCI6ImZjX2xCd2RhNW1kR3M2cTVOb1BrcEt6aVFZXzUifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYWJqSTNVMmszVGsxZlV6Qllkak5yVVMxS2FHUXhibnBGTjJ0eE5uSXhUa2d6TVhGQ01qQTJkamxuYkd0TGNqTmxSRWMyYUhsUlJEaDNWelkyYWxSQk1DMXBWbWMzVkhGbExWSkhUakJaTFdsR2NtYzNlVXhXVEVKaFp4SVhiRUozWkdFMWJXUkhjelp4TlU1dlVHdHdTM3BwVVZrYUlrRklUakJGTjBjdE5FSXRMWFptYlZCMU5rNTNZMEl6TkUxMmVqVnlTMWhpYm1jIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNocHJkV0psY201bGRHVnpJR1JsZG05d2N5QjBkWFJ2Y21saGJCQUFmU3ZwRXo4IiwicXVlc3Rpb24iOiJJcyBLdWJlcm5ldGVzIGRpZmZpY3VsdCB0byBsZWFybj8iLCJsayI6IkdoaHJkV0psY201bGRHVnpJR2hoY21RZ2RHOGdiR1ZoY200IiwiYnMiOiJjMjNPTVEtQ01CQ0c0YmgyY2pTZERxTU82bUE2dUhad01NVEIwY0dwd2lFTnBTVnRnZkR2UlNXa1J1Wjd2amRIN21SM3l6c1FGcUZDVXltRTBqUlNQMEcwb29QTW1oSXU5UU90Um8tT3N6M2R0ajBmNkh2MXg0dVJrek9KVGtKRERBcUYxVUVJcEFZR3FlajY1SkpDMGlNNW9HSUNrU3RaeHk3Y095LVZBb3NLRzZIOVJ4N1lrYk1OWFVrWE5xWWg0U1Q2RGFZeXkyUlNLd19lZkRfaGpOSkZVTXFGVGNmamZQWUMiLCJpZCI6ImZjX2xCd2RhNW1kR3M2cTVOb1BrcEt6aVFZXzUifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "error": "An AI Overview is not available for this search"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Kubernetes Tutorial",
+      "link": "https://www.simplilearn.com/tutorials/kubernetes-tutorial",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.simplilearn.com/tutorials/kubernetes-tutorial&sa=U&ved=2ahUKEwiZt9-qz82YAxVOFVkFHRLJLGEQFnoECCEQAQ&usg=AOvVaw3aiNK0NXTJ4sJ4hfT_6UE2",
+      "displayed_link": "https://www.simplilearn.com › Resources › DevOps",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEVHcEz____________h6PgAQcMAPsImUcb__Pj_lCb_jAr_jxH_9OXP2fIALL7v9PwASsYWScVU-ub3AAAAA3RSTlMAM8Z8GsZrAAAAbklEQVR4AdXLhRGAMBAAwTccIv03i7s7HER3AoDE4jiux3V-EIZRzISZMU8jMwLNIwHPI1-DfpLlz2CismQGxc1WOfJSJ1l6BlmyeO6lcV2r59D-BN0FNMZ0MYqCFqsqrLoRaR4JcB4RAGkaCSEFhbUSK0_PBwUAAAAASUVORK5CYII.png",
+      "date": "Sep 30, 2026",
+      "snippet": "As more businesses start using Kubernetes, they will need certified Kubernetes DevOps professionals, making it an emerging career prospect.",
+      "snippet_highlighted_words": [
+        "Kubernetes DevOps"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "As more businesses start using Kubernetes, they will need certified Kubernetes DevOps professionals, making it an emerging career prospect.",
+          "source_info_link": "https://www.simplilearn.com/tutorials/kubernetes-tutorial",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEVHcEz____________h6PgAQcMAPsImUcb__Pj_lCb_jAr_jxH_9OXP2fIALL7v9PwASsYWScVU-ub3AAAAA3RSTlMAM8Z8GsZrAAAAbklEQVR4AdXLhRGAMBAAwTccIv03i7s7HER3AoDE4jiux3V-EIZRzISZMU8jMwLNIwHPI1-DfpLlz2CismQGxc1WOfJSJ1l6BlmyeO6lcV2r59D-BN0FNMZ0MYqCFqsqrLoRaR4JcB4RAGkaCSEFhbUSK0_PBwUAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjlodHRwczovL3d3dy5zaW1wbGlsZWFybi5jb20vdHV0b3JpYWxzL2t1YmVybmV0ZXMtdHV0b3JpYWwSBBoCCAAa_wISAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDZAggAEAAYACAAKhEKCmt1YmVybmV0ZXMVVFXXQCoNCgZkZXZvcHMVsPgTQCovCgh0dXRvcmlhbBUUDrpAGgZsZXNzb24aCXR1dG9yaWFscxoLd2Fsa3Rocm91Z2gyOWh0dHBzOi8vd3d3LnNpbXBsaWxlYXJuLmNvbS90dXRvcmlhbHMva3ViZXJuZXRlcy10dXRvcmlhbDosS3ViZXJuZXRlcyA8Yj5UdXRvcmlhbDwvYj4gLSBTaW1wbGlsZWFybi5jb21CkgFBcyBtb3JlIGJ1c2luZXNzZXMgc3RhcnQgdXNpbmcgS3ViZXJuZXRlcywgdGhleSB3aWxsIG5lZWQgY2VydGlmaWVkIDxiPkt1YmVybmV0ZXMgRGV2T3BzPC9iPiBwcm9mZXNzaW9uYWxzLCBtYWtpbmcgaXQgYW4gZW1lcmdpbmcgY2FyZWVyIHByb3NwZWN0LiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjlodHRwczovL3d3dy5zaW1wbGlsZWFybi5jb20vdHV0b3JpYWxzL2t1YmVybmV0ZXMtdHV0b3JpYWwSBBoCCAAa_wISAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDZAggAEAAYACAAKhEKCmt1YmVybmV0ZXMVVFXXQCoNCgZkZXZvcHMVsPgTQCovCgh0dXRvcmlhbBUUDrpAGgZsZXNzb24aCXR1dG9yaWFscxoLd2Fsa3Rocm91Z2gyOWh0dHBzOi8vd3d3LnNpbXBsaWxlYXJuLmNvbS90dXRvcmlhbHMva3ViZXJuZXRlcy10dXRvcmlhbDosS3ViZXJuZXRlcyA8Yj5UdXRvcmlhbDwvYj4gLSBTaW1wbGlsZWFybi5jb21CkgFBcyBtb3JlIGJ1c2luZXNzZXMgc3RhcnQgdXNpbmcgS3ViZXJuZXRlcywgdGhleSB3aWxsIG5lZWQgY2VydGlmaWVkIDxiPkt1YmVybmV0ZXMgRGV2T3BzPC9iPiBwcm9mZXNzaW9uYWxzLCBtYWtpbmcgaXQgYW4gZW1lcmdpbmcgY2FyZWVyIHByb3NwZWN0LiICEAFIAFgAaAA",
+      "source": "Simplilearn.com",
+      "read_more_link": "https://www.simplilearn.com/tutorials/kubernetes-tutorial#:~:text=As%20more%20businesses%20start%20using,it%20an%20emerging%20career%20prospect."
+    },
+    {
+      "position": 2,
+      "title": "That DevOps Guy",
+      "link": "https://www.youtube.com/channel/UCFe9-V_rN9nLqVNiI8Yof3w",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.youtube.com/channel/UCFe9-V_rN9nLqVNiI8Yof3w&sa=U&ved=2ahUKEwiZt9-qz82YAxVOFVkFHRLJLGEQFnoECCsQAQ&usg=AOvVaw3ArQj_lyfEqloxS3_GFXEA",
+      "displayed_link": "100K+ followers",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "Introduction to Flux CD on Kubernetes | GitOps | CICD · Introduction to Drone CI: Kubernetes DevOps CI/CD · Introduction to Argo CD : Kubernetes DevOps CI/CD.",
+      "snippet_highlighted_words": [
+        "Kubernetes DevOps",
+        "Kubernetes DevOps"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Introduction to Flux CD on Kubernetes | GitOps | CICD · Introduction to Drone CI: Kubernetes DevOps CI/CD · Introduction to Argo CD : Kubernetes DevOps CI/CD.",
+          "source_info_link": "https://www.youtube.com/channel/UCFe9-V_rN9nLqVNiI8Yof3w",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3d3dy55b3V0dWJlLmNvbS9jaGFubmVsL1VDRmU5LVZfck45bkxxVk5pSThZb2YzdxIEGgIIABqTAxICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQO0CCAAQABgAIAAqEQoKa3ViZXJuZXRlcxUUjT9AKg0KBmRldm9wcxUL7opAKi8KCHR1dG9yaWFsFY0XYz4aBmxlc3NvbhoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaDI4aHR0cHM6Ly93d3cueW91dHViZS5jb20vY2hhbm5lbC9VQ0ZlOS1WX3JOOW5McVZOaUk4WW9mM3c6GVRoYXQgRGV2T3BzIEd1eSAtIFlvdVR1YmVCugFJbnRyb2R1Y3Rpb24gdG8gRmx1eCBDRCBvbiBLdWJlcm5ldGVzIHwgR2l0T3BzIHwgQ0lDRCAmbWlkZG90OyBJbnRyb2R1Y3Rpb24gdG8gRHJvbmUgQ0k6IDxiPkt1YmVybmV0ZXMgRGV2T3BzPC9iPiBDSS9DRCAmbWlkZG90OyBJbnRyb2R1Y3Rpb24gdG8gQXJnbyBDRCA6IDxiPkt1YmVybmV0ZXMgRGV2T3BzPC9iPiBDSS9DRC4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjhodHRwczovL3d3dy55b3V0dWJlLmNvbS9jaGFubmVsL1VDRmU5LVZfck45bkxxVk5pSThZb2YzdxIEGgIIABqTAxICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQO0CCAAQABgAIAAqEQoKa3ViZXJuZXRlcxUUjT9AKg0KBmRldm9wcxUL7opAKi8KCHR1dG9yaWFsFY0XYz4aBmxlc3NvbhoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaDI4aHR0cHM6Ly93d3cueW91dHViZS5jb20vY2hhbm5lbC9VQ0ZlOS1WX3JOOW5McVZOaUk4WW9mM3c6GVRoYXQgRGV2T3BzIEd1eSAtIFlvdVR1YmVCugFJbnRyb2R1Y3Rpb24gdG8gRmx1eCBDRCBvbiBLdWJlcm5ldGVzIHwgR2l0T3BzIHwgQ0lDRCAmbWlkZG90OyBJbnRyb2R1Y3Rpb24gdG8gRHJvbmUgQ0k6IDxiPkt1YmVybmV0ZXMgRGV2T3BzPC9iPiBDSS9DRCAmbWlkZG90OyBJbnRyb2R1Y3Rpb24gdG8gQXJnbyBDRCA6IDxiPkt1YmVybmV0ZXMgRGV2T3BzPC9iPiBDSS9DRC4iAhABSABYAGgA",
+      "source": "YouTube · That DevOps Guy",
+      "read_more_link": "https://www.youtube.com/channel/UCFe9-V_rN9nLqVNiI8Yof3w#:~:text=Introduction%20to%20Flux%20CD%20on,Kubernetes%20%7C%20GitOps%20%7C%20CICD&text=Introduction%20to%20Drone%20CI%3A%20Kubernetes,DevOps%20CI%2FCD&text=Introduction%20to%20Argo%20CD%20%3A,Kubernetes%20DevOps%20CI%2FCD"
+    },
+    {
+      "position": 3,
+      "title": "Kubernetes, Linux, and DevOps tutorials",
+      "link": "https://www.facebook.com/groups/1916230385068522/posts/26497616113169941/",
+      "displayed_link": "5 comments",
+      "date": "9 months ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNycjxTF4lHTi-kJ7O3p0uPb0FWJqDpxRciT3F33nHJJCu-GK2Fw8oMg&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png",
+      "snippet": "If you want to learn Linux, Kubernetes, DevOps tools, VirtualBox, and more — through simple, easy-to- understand videos, you're in the right ...",
+      "duration": "2:34:31",
+      "about_this_result": {
+        "source": {
+          "description": "If you want to learn Linux, Kubernetes, DevOps tools, VirtualBox, and more — through simple, easy-to- understand videos, you're in the right ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CklodHRwczovL3d3dy5mYWNlYm9vay5jb20vZ3JvdXBzLzE5MTYyMzAzODUwNjg1MjIvcG9zdHMvMjY0OTc2MTYxMTMxNjk5NDEvEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CklodHRwczovL3d3dy5mYWNlYm9vay5jb20vZ3JvdXBzLzE5MTYyMzAzODUwNjg1MjIvcG9zdHMvMjY0OTc2MTYxMTMxNjk5NDEvEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "source": "Facebook · Sysadmin | Cloud | DevOps"
+    },
+    {
+      "position": 4,
+      "title": "Learn Kubernetes | Kubernetes Courses Online",
+      "link": "https://labex.io/learn/kubernetes",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://labex.io/learn/kubernetes&sa=U&ved=2ahUKEwiZt9-qz82YAxVOFVkFHRLJLGEQFnoECC4QAQ&usg=AOvVaw11xJkINutz8TQZMWeS1TP-",
+      "displayed_link": "https://labex.io › Learn",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAMAAAAM7l6QAAAAYFBMVEX___-Ru_Yufu6UvfYxgO41gu53q_Tt9P5mofJJjvCgxffH3PvW5vyJtvX2-f9SlPH7_f97rvTg7P220vmszPjl7_04hO5wp_NZmPFjn_JvpvNEjO_N4Pubwvfd6v1Aie8Dp0wHAAAA5UlEQVR4AZyRBZKEQBAE2cTd3f7_yhNgjAndQisy2qadRx8MuY4pD0P-C_OSjZX5BuNqXdqt4Ylfu7UAwEqkSWKRxlCoYUILRxDffzFEb5oA6f2bAolJMw9yYXLwM50WMZSVcFUJcaHhGvxG2caHWtkW6DoiGd8BrTD9AKMzwSwzLjD0T6kJ1vBKMQkerjBVcgXb33cHAhG-AR8x5nXEhw-LwFdQ-pfmfNIcJwyHoFfJM3RG0cQEfrYB0F0NX8nkCDX-du-VUo6r9lhsf0lSGf0ngW1J_DsKpfECBlZ8sqwMjPikmQHIqwk_jo10hQAAAABJRU5ErkJggg.png",
+      "snippet": "Kubernetes for Beginners. KubernetesDevOps. Build a practical Kubernetes foundation in a ready-to-use v1.35.5 cluster. Guided labs and focused challenges take ...",
+      "snippet_highlighted_words": [
+        "KubernetesDevOps"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Kubernetes for Beginners. KubernetesDevOps. Build a practical Kubernetes foundation in a ready-to-use v1.35.5 cluster. Guided labs and focused challenges take ...",
+          "source_info_link": "https://labex.io/learn/kubernetes",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAMAAAAM7l6QAAAAYFBMVEX___-Ru_Yufu6UvfYxgO41gu53q_Tt9P5mofJJjvCgxffH3PvW5vyJtvX2-f9SlPH7_f97rvTg7P220vmszPjl7_04hO5wp_NZmPFjn_JvpvNEjO_N4Pubwvfd6v1Aie8Dp0wHAAAA5UlEQVR4AZyRBZKEQBAE2cTd3f7_yhNgjAndQisy2qadRx8MuY4pD0P-C_OSjZX5BuNqXdqt4Ylfu7UAwEqkSWKRxlCoYUILRxDffzFEb5oA6f2bAolJMw9yYXLwM50WMZSVcFUJcaHhGvxG2caHWtkW6DoiGd8BrTD9AKMzwSwzLjD0T6kJ1vBKMQkerjBVcgXb33cHAhG-AR8x5nXEhw-LwFdQ-pfmfNIcJwyHoFfJM3RG0cQEfrYB0F0NX8nkCDX-du-VUo6r9lhsf0lSGf0ngW1J_DsKpfECBlZ8sqwMjPikmQHIqwk_jo10hQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiFodHRwczovL2xhYmV4LmlvL2xlYXJuL2t1YmVybmV0ZXMSBBoCCAAa7wISAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDJAggAEAAYACAAKhEKCmt1YmVybmV0ZXMVNs6lQCoNCgZkZXZvcHMVzJGePyovCgh0dXRvcmlhbBXhkgY_GgZsZXNzb24aCXR1dG9yaWFscxoLd2Fsa3Rocm91Z2gyIWh0dHBzOi8vbGFiZXguaW8vbGVhcm4va3ViZXJuZXRlczoYTGVhcm4gS3ViZXJuZXRlcyAtIExhYkV4Qq4BS3ViZXJuZXRlcyBmb3IgQmVnaW5uZXJzLiA8Yj5LdWJlcm5ldGVzRGV2T3BzPC9iPi4gQnVpbGQgYSBwcmFjdGljYWwgS3ViZXJuZXRlcyBmb3VuZGF0aW9uIGluIGEgcmVhZHktdG8tdXNlIHYxLjM1LjUgY2x1c3Rlci4gR3VpZGVkIGxhYnMgYW5kIGZvY3VzZWQgY2hhbGxlbmdlcyB0YWtlJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiFodHRwczovL2xhYmV4LmlvL2xlYXJuL2t1YmVybmV0ZXMSBBoCCAAa7wISAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDJAggAEAAYACAAKhEKCmt1YmVybmV0ZXMVNs6lQCoNCgZkZXZvcHMVzJGePyovCgh0dXRvcmlhbBXhkgY_GgZsZXNzb24aCXR1dG9yaWFscxoLd2Fsa3Rocm91Z2gyIWh0dHBzOi8vbGFiZXguaW8vbGVhcm4va3ViZXJuZXRlczoYTGVhcm4gS3ViZXJuZXRlcyAtIExhYkV4Qq4BS3ViZXJuZXRlcyBmb3IgQmVnaW5uZXJzLiA8Yj5LdWJlcm5ldGVzRGV2T3BzPC9iPi4gQnVpbGQgYSBwcmFjdGljYWwgS3ViZXJuZXRlcyBmb3VuZGF0aW9uIGluIGEgcmVhZHktdG8tdXNlIHYxLjM1LjUgY2x1c3Rlci4gR3VpZGVkIGxhYnMgYW5kIGZvY3VzZWQgY2hhbGxlbmdlcyB0YWtlJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "LabEx",
+      "read_more_link": "https://labex.io/learn/kubernetes#:~:text=Kubernetes%20for%20Beginners,updating%2C%20and%20rolling%20back%20applications."
+    },
+    {
+      "position": 5,
+      "title": "kubernetes video Series' Articles",
+      "link": "https://dev.to/techworld_with_nana/series/4349",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://dev.to/techworld_with_nana/series/4349&sa=U&ved=2ahUKEwiZt9-qz82YAxVOFVkFHRLJLGEQFnoECC0QAQ&usg=AOvVaw3JdMv5W8s7oU2iAAS9J5NP",
+      "displayed_link": "https://dev.to › techworld_with_nana › series",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAbCAMAAABY1h8eAAAAS1BMVEUAAAAAAAAAAAAAAAAGBgYAAAC6urr39_f19fXT09NKSkrj4-P___-wsLCdnZ1cXFzHx8cXFxdlZWV4eHgfHx-RkZGHh4empqYmJiaIq-h1AAAABnRSTlMl6f_T_v6d86gKAAAAp0lEQVR4AcXSRQKEMBAF0VCD9w9u97_ouKFbavsg7lzAToFzl3APw8CF7Oc4wugcjJM0zXJCS9NUeBWAqXxhpUd1o0e0MugkPpgTq28UA4QSDMq-WDKoeCGYGir1SzRfAKM8ifIlSgaUskkpS6zKHEAqFLM552v17Q_7xtTe_2yaNoT-juEP7xnla7vPTWZ8cPDeD0Dv74VA6evzrowjDI_w8N0evfgbpM4OMGs0DpUAAAAASUVORK5CYII.png",
+      "snippet": "Kubernetes Services simply explained · #kubernetes #devops #docker #tutorial.",
+      "snippet_highlighted_words": [
+        "kubernetes #devops",
+        "tutorial"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Kubernetes Services simply explained · #kubernetes #devops #docker #tutorial\n.",
+          "source_info_link": "https://dev.to/techworld_with_nana/series/4349",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAbCAMAAABY1h8eAAAAS1BMVEUAAAAAAAAAAAAAAAAGBgYAAAC6urr39_f19fXT09NKSkrj4-P___-wsLCdnZ1cXFzHx8cXFxdlZWV4eHgfHx-RkZGHh4empqYmJiaIq-h1AAAABnRSTlMl6f_T_v6d86gKAAAAp0lEQVR4AcXSRQKEMBAF0VCD9w9u97_ouKFbavsg7lzAToFzl3APw8CF7Oc4wugcjJM0zXJCS9NUeBWAqXxhpUd1o0e0MugkPpgTq28UA4QSDMq-WDKoeCGYGir1SzRfAKM8ifIlSgaUskkpS6zKHEAqFLM552v17Q_7xtTe_2yaNoT-juEP7xnla7vPTWZ8cPDeD0Dv74VA6evzrowjDI_w8N0evfgbpM4OMGs0DpUAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci5odHRwczovL2Rldi50by90ZWNod29ybGRfd2l0aF9uYW5hL3Nlcmllcy80MzQ5EgQaAggAGsoCEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKYCCAAQABgAIAAqEQoKa3ViZXJuZXRlcxVjKKtAKg0KBmRldm9wcxWr-q8_Ki8KCHR1dG9yaWFsFf-hiz8aBmxlc3NvbhoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaDIuaHR0cHM6Ly9kZXYudG8vdGVjaHdvcmxkX3dpdGhfbmFuYS9zZXJpZXMvNDM0OTo1a3ViZXJuZXRlcyB2aWRlbyBTZXJpZXMmIzM5OyBBcnRpY2xlcyAtIERFViBDb21tdW5pdHlCYkt1YmVybmV0ZXMgU2VydmljZXMgc2ltcGx5IGV4cGxhaW5lZCAmbWlkZG90OyAjPGI-a3ViZXJuZXRlcyAjZGV2b3BzPC9iPiAjZG9ja2VyICM8Yj50dXRvcmlhbDwvYj4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci5odHRwczovL2Rldi50by90ZWNod29ybGRfd2l0aF9uYW5hL3Nlcmllcy80MzQ5EgQaAggAGsoCEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKYCCAAQABgAIAAqEQoKa3ViZXJuZXRlcxVjKKtAKg0KBmRldm9wcxWr-q8_Ki8KCHR1dG9yaWFsFf-hiz8aBmxlc3NvbhoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaDIuaHR0cHM6Ly9kZXYudG8vdGVjaHdvcmxkX3dpdGhfbmFuYS9zZXJpZXMvNDM0OTo1a3ViZXJuZXRlcyB2aWRlbyBTZXJpZXMmIzM5OyBBcnRpY2xlcyAtIERFViBDb21tdW5pdHlCYkt1YmVybmV0ZXMgU2VydmljZXMgc2ltcGx5IGV4cGxhaW5lZCAmbWlkZG90OyAjPGI-a3ViZXJuZXRlcyAjZGV2b3BzPC9iPiAjZG9ja2VyICM8Yj50dXRvcmlhbDwvYj4uIgIQAUgAWABoAA",
+      "source": "DEV Community",
+      "read_more_link": "https://dev.to/techworld_with_nana/series/4349#:~:text=Kubernetes%20Services%20simply%20explained,%23kubernetes%20%23devops%20%23docker%20%23tutorial"
+    },
+    {
+      "position": 6,
+      "title": "Kubernetes for Beginners: Architecture and DevOps Guide",
+      "link": "https://blog.frontlinesedutech.com/what-is-kubernetes-a-beginners-guide/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://blog.frontlinesedutech.com/what-is-kubernetes-a-beginners-guide/&sa=U&ved=2ahUKEwiZt9-qz82YAxVOFVkFHRLJLGEQFnoECDAQAQ&usg=AOvVaw25KqFShqaN_iOHBSlQ7RGn",
+      "displayed_link": "https://blog.frontlinesedutech.com › what-is-kubernetes...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAulBMVEX____4-PjDw8Oenp6bm5ve3t6Hh4eYmJiMjIyUlJQAAACoqKh3d3eysrIODg55eXmsrKyMbhTtuRhgTBF7YRNSQQ_ClxT_yRH_zBLPoRcsJAzs7OwhISHbqxf_1BJpUw6qhRYAAAgXFxcyKAz_zhKZeBX5whcvLy-hfhGzjBXU1NRGORE6Lw69kwB1XA9JNAAAABywm2tAMQDOy8XWrDw4ODfHuJiqq65QT0_PwqeHbBxiYmK-vr5HR0dChJuCAAABO0lEQVR4Aa2ShWLDIBRF4_LqCm2ULrbMt7r8_2_txWUuF-egF7j_EC-IkiQK_DtIVlRR1TTMFLnNNFGHXFpHa7Jurw-Vet06Gwwh1Wg8SctOjaq9tGs6mxO6WKZz9YIZkontmWU7c4JyGcBKNMrDAFwtqDdezqm_ICSYAojFofQQmEfJiLE5HflkTDwfTD1jMk5k9pxNxg7CyHOuaYRT4xT2EMLNreXZkzsP4b3vJXCYwqGKELe0Hh6fAh9hlEC9U0LmEQewKT8XUO2UyzJKAKsCdF_W06i2bHogj4AhbzboeQzZnnF1lWC7A-ihIftVzB2OYOo1E9SkBElMBnA7BpJWty-MsXKCM25slvZVxu-xLV_2p5rxqbodSKRw_KB8si8fuzyUViCsvvvBlDST3_uaZ0lVpTPP_YNeAfu_HuUT3uXrAAAAAElFTkSuQmCC.png",
+      "date": "Nov 18, 2026",
+      "snippet": "How to Build a Docker and Kubernetes DevOps Project Table of Contents Recommended Learning Path Docker Kubernetes Project Beginner DevOps Guide ...",
+      "snippet_highlighted_words": [
+        "Kubernetes DevOps"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "How to Build a Docker and Kubernetes DevOps Project Table of Contents Recommended Learning Path Docker Kubernetes Project Beginner DevOps Guide ...",
+          "source_info_link": "https://blog.frontlinesedutech.com/what-is-kubernetes-a-beginners-guide/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAulBMVEX____4-PjDw8Oenp6bm5ve3t6Hh4eYmJiMjIyUlJQAAACoqKh3d3eysrIODg55eXmsrKyMbhTtuRhgTBF7YRNSQQ_ClxT_yRH_zBLPoRcsJAzs7OwhISHbqxf_1BJpUw6qhRYAAAgXFxcyKAz_zhKZeBX5whcvLy-hfhGzjBXU1NRGORE6Lw69kwB1XA9JNAAAABywm2tAMQDOy8XWrDw4ODfHuJiqq65QT0_PwqeHbBxiYmK-vr5HR0dChJuCAAABO0lEQVR4Aa2ShWLDIBRF4_LqCm2ULrbMt7r8_2_txWUuF-egF7j_EC-IkiQK_DtIVlRR1TTMFLnNNFGHXFpHa7Jurw-Vet06Gwwh1Wg8SctOjaq9tGs6mxO6WKZz9YIZkontmWU7c4JyGcBKNMrDAFwtqDdezqm_ICSYAojFofQQmEfJiLE5HflkTDwfTD1jMk5k9pxNxg7CyHOuaYRT4xT2EMLNreXZkzsP4b3vJXCYwqGKELe0Hh6fAh9hlEC9U0LmEQewKT8XUO2UyzJKAKsCdF_W06i2bHogj4AhbzboeQzZnnF1lWC7A-ihIftVzB2OYOo1E9SkBElMBnA7BpJWty-MsXKCM25slvZVxu-xLV_2p5rxqbodSKRw_KB8si8fuzyUViCsvvvBlDST3_uaZ0lVpTPP_YNeAfu_HuUT3uXrAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkhodHRwczovL2Jsb2cuZnJvbnRsaW5lc2VkdXRlY2guY29tL3doYXQtaXMta3ViZXJuZXRlcy1hLWJlZ2lubmVycy1ndWlkZS8SBBoCCAAapAMSABoAIgAqADIGCAISAnVzOgBCBAgBEABKAFoAcgB6AIJAgAMIABAAGAAgACoRCgprdWJlcm5ldGVzFfi6vEAqDQoGZGV2b3BzFf4tkkAqLwoIdHV0b3JpYWwVe0iIPhoGbGVzc29uGgl0dXRvcmlhbHMaC3dhbGt0aHJvdWdoMkhodHRwczovL2Jsb2cuZnJvbnRsaW5lc2VkdXRlY2guY29tL3doYXQtaXMta3ViZXJuZXRlcy1hLWJlZ2lubmVycy1ndWlkZS86N0t1YmVybmV0ZXMgZm9yIEJlZ2lubmVyczogQXJjaGl0ZWN0dXJlIGFuZCBEZXZPcHMgR3VpZGVCnwFIb3cgdG8gQnVpbGQgYSBEb2NrZXIgYW5kIDxiPkt1YmVybmV0ZXMgRGV2T3BzPC9iPiBQcm9qZWN0IFRhYmxlIG9mIENvbnRlbnRzIFJlY29tbWVuZGVkIExlYXJuaW5nIFBhdGggRG9ja2VyIEt1YmVybmV0ZXMgUHJvamVjdCBCZWdpbm5lciBEZXZPcHMgR3VpZGUmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkhodHRwczovL2Jsb2cuZnJvbnRsaW5lc2VkdXRlY2guY29tL3doYXQtaXMta3ViZXJuZXRlcy1hLWJlZ2lubmVycy1ndWlkZS8SBBoCCAAapAMSABoAIgAqADIGCAISAnVzOgBCBAgBEABKAFoAcgB6AIJAgAMIABAAGAAgACoRCgprdWJlcm5ldGVzFfi6vEAqDQoGZGV2b3BzFf4tkkAqLwoIdHV0b3JpYWwVe0iIPhoGbGVzc29uGgl0dXRvcmlhbHMaC3dhbGt0aHJvdWdoMkhodHRwczovL2Jsb2cuZnJvbnRsaW5lc2VkdXRlY2guY29tL3doYXQtaXMta3ViZXJuZXRlcy1hLWJlZ2lubmVycy1ndWlkZS86N0t1YmVybmV0ZXMgZm9yIEJlZ2lubmVyczogQXJjaGl0ZWN0dXJlIGFuZCBEZXZPcHMgR3VpZGVCnwFIb3cgdG8gQnVpbGQgYSBEb2NrZXIgYW5kIDxiPkt1YmVybmV0ZXMgRGV2T3BzPC9iPiBQcm9qZWN0IFRhYmxlIG9mIENvbnRlbnRzIFJlY29tbWVuZGVkIExlYXJuaW5nIFBhdGggRG9ja2VyIEt1YmVybmV0ZXMgUHJvamVjdCBCZWdpbm5lciBEZXZPcHMgR3VpZGUmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "blog.frontlinesedutech.com",
+      "read_more_link": "https://blog.frontlinesedutech.com/what-is-kubernetes-a-beginners-guide/#:~:text=How%20to%20Build%20a%20Docker,Guide%20Live%20Classes%20Real%20Projects"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Kubernetes devops tutorial for beginners",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&gl=us&hl=en&sxsrf=AKL5yDg9DtjXCNE6RFJ5eHSwcN2MP5BrNQ:1797069972436&q=Kubernetes+devops+tutorial+for+beginners&sa=X&ved=2ahUKEwiZt9-qz82YAxVOFVkFHRLJLGEQ1QJ6BAgoEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Kubernetes+devops+tutorial+for+beginners"
+    },
+    {
+      "block_position": 1,
+      "query": "Kubernetes devops tutorial github",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&gl=us&hl=en&sxsrf=AKL5yDg9DtjXCNE6RFJ5eHSwcN2MP5BrNQ:1797069972436&q=Kubernetes+devops+tutorial+github&sa=X&ved=2ahUKEwiZt9-qz82YAxVOFVkFHRLJLGEQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Kubernetes+devops+tutorial+github"
+    },
+    {
+      "block_position": 1,
+      "query": "Docker & Kubernetes tutorial",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&gl=us&hl=en&sxsrf=AKL5yDg9DtjXCNE6RFJ5eHSwcN2MP5BrNQ:1797069972436&q=Docker+%26+Kubernetes+tutorial&sa=X&ved=2ahUKEwiZt9-qz82YAxVOFVkFHRLJLGEQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Docker+%26+Kubernetes+tutorial"
+    },
+    {
+      "block_position": 1,
+      "query": "Kubernetes from beginner to master",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&gl=us&hl=en&sxsrf=AKL5yDg9DtjXCNE6RFJ5eHSwcN2MP5BrNQ:1797069972436&q=Kubernetes+from+beginner+to+master&sa=X&ved=2ahUKEwiZt9-qz82YAxVOFVkFHRLJLGEQ1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Kubernetes+from+beginner+to+master"
+    },
+    {
+      "block_position": 1,
+      "query": "DevOps Directive Kubernetes",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&gl=us&hl=en&sxsrf=AKL5yDg9DtjXCNE6RFJ5eHSwcN2MP5BrNQ:1797069972436&q=DevOps+Directive+Kubernetes&sa=X&ved=2ahUKEwiZt9-qz82YAxVOFVkFHRLJLGEQ1QJ6BAgyEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=DevOps+Directive+Kubernetes"
+    },
+    {
+      "block_position": 1,
+      "query": "Kubernetes practice",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&gl=us&hl=en&sxsrf=AKL5yDg9DtjXCNE6RFJ5eHSwcN2MP5BrNQ:1797069972436&q=Kubernetes+practice&sa=X&ved=2ahUKEwiZt9-qz82YAxVOFVkFHRLJLGEQ1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Kubernetes+practice"
+    },
+    {
+      "block_position": 1,
+      "query": "Best courses on kubernetes",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&gl=us&hl=en&sxsrf=AKL5yDg9DtjXCNE6RFJ5eHSwcN2MP5BrNQ:1797069972436&q=Best+courses+on+kubernetes&sa=X&ved=2ahUKEwiZt9-qz82YAxVOFVkFHRLJLGEQ1QJ6BAgsEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Best+courses+on+kubernetes"
+    },
+    {
+      "block_position": 1,
+      "query": "Kubernetes youtube",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&gl=us&hl=en&sxsrf=AKL5yDg9DtjXCNE6RFJ5eHSwcN2MP5BrNQ:1797069972436&q=Kubernetes+youtube&sa=X&ved=2ahUKEwiZt9-qz82YAxVOFVkFHRLJLGEQ1QJ6BAgqEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Kubernetes+youtube"
+    }
+  ],
+  "discussions_and_forums": [
+    {
+      "title": "Deploying to kubernetes, DevOps, developers and cicd pipelines",
+      "link": "https://www.reddit.com/r/kubernetes/comments/rjqrfe/deploying_to_kubernetes_devops_developers_and/",
+      "date": "4 years ago",
+      "extensions": [
+        "r/kubernetes",
+        "20+ comments"
+      ],
+      "source": "Reddit",
+      "answers": [
+        {
+          "snippet": "Deploying to kubernetes, DevOps, developers and cicd pipelines. I'm ... I followed a tutorial that was shared in this group. The person ...",
+          "link": "https://www.reddit.com/r/kubernetes/comments/rjqrfe/deploying_to_kubernetes_devops_developers_and/"
+        }
+      ]
+    },
+    {
+      "title": "Learn DevOps topics on YouTube: Docker, Kubernetes, Terraform, and more",
+      "link": "https://www.facebook.com/groups/1362072231010288/posts/2172694543281382/",
+      "date": "1 month ago",
+      "extensions": [
+        "DevOps community (Terraform, D…",
+        "1 comment"
+      ],
+      "source": "Facebook",
+      "answers": [
+        {
+          "snippet": "... Kubernetes, DevOps for beginners,DevOps roadmap, DevOps tutorials, Linux tutorial, Git tutorial, Docker tutorial, AWS tutorial, Kub...",
+          "link": "https://www.facebook.com/groups/1362072231010288/posts/2172694543281382/"
+        }
+      ]
+    },
+    {
+      "title": "Free DevOps tools tutorials on YouTube",
+      "link": "https://www.facebook.com/groups/1362072231010288/posts/2168807057003464/",
+      "date": "1 month ago",
+      "extensions": [
+        "DevOps community (Terraform, D…",
+        "1 comment"
+      ],
+      "source": "Facebook",
+      "answers": [
+        {
+          "snippet": "... tutorial Kustomization.yaml ... Here are 5 FREE YouTube tutorials to build your DevOps foundation, from Linux to Kubernetes. (DevOps ...",
+          "link": "https://www.facebook.com/groups/1362072231010288/posts/2168807057003464/"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=%22Kubernetes+DevOps%22+tutorial&sca_esv=41cc359b93103e37&gl=us&hl=en&sxsrf=AKL5yDg9DtjXCNE6RFJ5eHSwcN2MP5BrNQ:1797069972436&ei=lBwda5mdGs6q5NoPkpKziQY&start=10&sa=N&sstk=AYl2yk_K_Oetlv3yU5hn57XwjDaTg4bLCvbuIOm4-en-Roc3psBMEfc4WCs8WuSkBhLkM9pSIOSbWsW7AfOG-yP6u6ULtHNyGRzsgg&ved=2ahUKEwiZt9-qz82YAxVOFVkFHRLJLGEQ8NMDegQIRhAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%22Kubernetes+DevOps%22+tutorial&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%22Kubernetes+DevOps%22+tutorial&start=10"
+  }
+}

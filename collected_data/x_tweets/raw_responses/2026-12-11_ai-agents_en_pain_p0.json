@@ -1,0 +1,33 @@
+{
+  "search_metadata": {
+    "id": "6b1c144e2c7c695d90e326dc",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/AoKp2JSktvcvCwNP7WBO2kNFvAg80_hCAZ1-qFY0MzM/6b1c144e2c7c695d90e326dc.json",
+    "markdown_endpoint": "https://serpapi.com/searches/AoKp2JSktvcvCwNP7WBO2kNFvAg80_hCAZ1-qFY0MzM/6b1c144e2c7c695d90e326dc.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/AoKp2JSktvcvCwNP7WBO2kNFvAg80_hCAZ1-qFY0MzM/6b1c144e2c7c695d90e326dc.json_with_pixel_position",
+    "created_at": "2026-12-11 15:18:38 UTC",
+    "processed_at": "2026-12-11 15:18:38 UTC",
+    "google_url": "https://www.google.com/search?q=site%3Ax.com%2F%2A%2Fstatus+%22AI+Agents%22+%28issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug%29&oq=site%3Ax.com%2F%2A%2Fstatus+%22AI+Agents%22+%28issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug%29&hl=en&gl=us&tbs=qdr:y&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/AoKp2JSktvcvCwNP7WBO2kNFvAg80_hCAZ1-qFY0MzM/6b1c144e2c7c695d90e326dc.html",
+    "total_time_taken": 16.96
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "site:x.com/*/status \"AI Agents\" (issue OR broken OR tutorial OR latency OR \"how to\" OR limitation OR bug)",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop",
+    "tbs": "qdr:y",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "site:x.com/*/status \"AI Agents\" (issue OR broken OR tutorial OR latency OR \"how to\" OR limitation OR bug)",
+    "total_results": 0,
+    "time_taken_displayed": 0.19,
+    "organic_results_state": "Fully empty",
+    "showing_results_for": "site:x.com/*/status AI Agents (issue OR broken OR tutorial OR latency OR how to OR limitation OR bug)",
+    "spelling_fix": "site:x.com/*/status AI Agents (issue OR broken OR tutorial OR latency OR how to OR limitation OR bug)"
+  },
+  "error": "Google hasn't returned any results for this query."
+}

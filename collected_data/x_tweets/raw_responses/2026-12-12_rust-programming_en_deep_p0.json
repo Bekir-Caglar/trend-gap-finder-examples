@@ -1,0 +1,32 @@
+{
+  "search_metadata": {
+    "id": "6b1d1cd83c4006733800e9ca",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/e1Nf2CQ8aIFJsvzWA1A0KkYel9OdXa2LFKngtXkdVXA/6b1d1cd83c4006733800e9ca.json",
+    "markdown_endpoint": "https://serpapi.com/searches/e1Nf2CQ8aIFJsvzWA1A0KkYel9OdXa2LFKngtXkdVXA/6b1d1cd83c4006733800e9ca.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/e1Nf2CQ8aIFJsvzWA1A0KkYel9OdXa2LFKngtXkdVXA/6b1d1cd83c4006733800e9ca.json_with_pixel_position",
+    "created_at": "2026-12-12 10:07:20 UTC",
+    "processed_at": "2026-12-12 10:07:20 UTC",
+    "google_url": "https://www.google.com/search?q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Rust+programming%22+%28github+OR+SDK+OR+release+OR+benchmark%29&oq=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Rust+programming%22+%28github+OR+SDK+OR+release+OR+benchmark%29&hl=en&gl=us&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/e1Nf2CQ8aIFJsvzWA1A0KkYel9OdXa2LFKngtXkdVXA/6b1d1cd83c4006733800e9ca.html",
+    "total_time_taken": 30.74
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "(site:x.com OR site:twitter.com) inurl:status \"Rust programming\" (github OR SDK OR release OR benchmark)",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "(site:x.com OR site:twitter.com) inurl:status \"Rust programming\" (github OR SDK OR release OR benchmark)",
+    "total_results": 0,
+    "time_taken_displayed": 0.2,
+    "organic_results_state": "Fully empty",
+    "showing_results_for": "(site:x.com OR site:twitter.com) inurl:status Rust programming (github OR SDK OR release OR benchmark)",
+    "spelling_fix": "(site:x.com OR site:twitter.com) inurl:status Rust programming (github OR SDK OR release OR benchmark)"
+  },
+  "error": "Google hasn't returned any results for this query."
+}

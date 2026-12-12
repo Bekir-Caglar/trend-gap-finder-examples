@@ -1,0 +1,33 @@
+{
+  "id": "60a8be013809",
+  "title": "Inference Optimization: How to Make AI Agents Faster, Cheaper, and Production-Ready",
+  "subtitle": "Understanding quantization, vLLM, KV caching, speculative decoding, batching, and the engineering behind efficient AI systems.",
+  "author": "23434c2aa8d1",
+  "publication_id": "*Self-Published*",
+  "published_at": "2026-12-10 18:59:49",
+  "last_modified_at": "2026-12-10 18:59:49",
+  "boosted_at": "",
+  "tags": [
+    "large-language-models",
+    "machine-learning",
+    "ai",
+    "llm"
+  ],
+  "topics": [
+    "machine-learning",
+    "data-science"
+  ],
+  "claps": 0,
+  "voters": 0,
+  "word_count": 2773,
+  "responses_count": 0,
+  "reading_time": 11.014150943396228,
+  "url": "https://medium.com/@sujangyawali177/inference-optimization-how-to-make-ai-agents-faster-cheaper-and-production-ready-60a8be013809",
+  "unique_slug": "inference-optimization-how-to-make-ai-agents-faster-cheaper-and-production-ready-60a8be013809",
+  "image_url": "https://miro.medium.com/1*F2hUFZzb8JAik2Tm-PbTNw.png",
+  "lang": "en",
+  "is_series": false,
+  "is_locked": false,
+  "is_shortform": false,
+  "top_highlight": ""
+}

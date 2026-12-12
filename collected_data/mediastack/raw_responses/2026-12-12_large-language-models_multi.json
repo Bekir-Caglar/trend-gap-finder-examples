@@ -1,0 +1,22 @@
+{
+  "pagination": {
+    "limit": 50,
+    "offset": 0,
+    "count": 1,
+    "total": 1
+  },
+  "data": [
+    {
+      "author": "By Audrey Zhang, Special to The Hoya",
+      "title": "AI Researcher Presents Findings on Chatbot Empathy, Sycophancy",
+      "description": "A University of Texas at Austin professor presented research on sycophancy and empathy displayed by large language models (LLMs) at a Georgetown University lecture Oct. 2. Desmond Ong, the first speaker in the Georgetown psychology department colloquium lecture series, presented his research on how artificial intelligence (AI) chatbots often generate language that people perceive as...",
+      "url": "https://thehoya.com/science/ai-researcher-presents-findings-on-chatbot-empathy-sycophancy/",
+      "source": "thehoya",
+      "image": null,
+      "category": "general",
+      "language": "en",
+      "country": "us",
+      "published_at": "2026-10-09T00:47:20+00:00"
+    }
+  ]
+}

@@ -1,0 +1,1815 @@
+{
+  "search_metadata": {
+    "id": "6b1d1c7f8b8416c6fd129fb6",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/8ZodImHD_Pv27t112LwzdHaa3d4CyyuVIoEpVE7ITxQ/6b1d1c7f8b8416c6fd129fb6.json",
+    "markdown_endpoint": "https://serpapi.com/searches/8ZodImHD_Pv27t112LwzdHaa3d4CyyuVIoEpVE7ITxQ/6b1d1c7f8b8416c6fd129fb6.md",
+    "created_at": "2026-12-12 10:05:51 UTC",
+    "processed_at": "2026-12-12 10:05:51 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=Rust+programming+tutorial&gl=us&hl=en",
+    "raw_html_file": "https://serpapi.com/searches/8ZodImHD_Pv27t112LwzdHaa3d4CyyuVIoEpVE7ITxQ/6b1d1c7f8b8416c6fd129fb6.html",
+    "total_time_taken": 2.55
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Rust programming tutorial",
+    "gl": "us",
+    "hl": "en"
+  },
+  "search_information": {
+    "total_results": 5750650,
+    "video_results_state": "Results for exact spelling"
+  },
+  "ads_results": [
+    {
+      "position_on_page": 1,
+      "title": "Copilot in Excel helps you get more out of your spreadsheets.",
+      "link": "https://www.youtube.com/watch?v=EO3Jy3H6bog",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=EO3Jy3H6bog",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CHoXtgBwda5joCfTjkNAP_Zf_yAmv96jNiwHb447xvRZkEAEgAGDJ3oiHzKPcGIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAHp6qL9Q6gDBMgDCqoEygJP0KIaUrap_lJc1fdVrFQXKe415zjua3KH5qP_3mslz-AUqeuLTFb7G2On_hT27hMZIUJq3-hbsmHAvyHEbu4dAdx9Eqz3k-I-UltNyZVZ_Fm5gPYmAp6rAnY_Ba9gMozhDkfOj8ICpTgL_Rudi1TnVjAcTeNZDB-kMiAmIDj-jZDOTQCH6gesrUzmH0UQhcohFJpqogewe4_iedEJFJo4BgXtUUuhXA66Fa4OXau0bqt3Ef6kUVUc5jmQsxwgdV_9_jgbxBvudg_rTck58QS3wq9S5Rc3B2tER_Fz_VY6mMbZp9NjMuRJz4FwnRVglhJU_BRxr8JM361w_sm7Mrg0ocz5drLA4307gxTjcpGsKVYAxYkkkrMchyDG2hwG7kicUsEqRJr7ovgv9Me90rWFbY4_a_Bpn1ZjeK5t3DJIy6Wn0lvi_ijRmf6IBZP51OdakgUICBN4z4fngh-gBqEBgAfpovPcHpAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECkggLRU8zSnkzSDZib2eoCAHSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRYsJKKoc_NmANgAZoJOGh0dHBzOi8vd3d3Lm1pY3Jvc29mdC5jb20vZW4tdXMvY29waWxvdC93b3JrL2luZGl2aWR1YWxzsQka5U7QpraPzcgJF8gJjwHICcIByAmXAroLOggDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEDgAIBiAIFugMFdmljYmbQCxLgCwGiDEViIgogY29tLm1pY3Jvc29mdC5henVyZWF1dGhlbnRpY2F0b3JqGgoYY29tLm1pY3Jvc29mdC5hcHBtYW5hZ2VyeACIAQDSDAIQAdoMJQoKEJCchNSG9Z3rOBICAQMaDRiT-dTnWiDW6eei5QVAAUoCEB-aDQESqg0CVVPIDQHSDeoHaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL041NzI2MDguNDEwMTAzNllPVVRVQkVWSUFEVjM2MEFVL0IzNjk5NDkxOC40NjAyNDE5MDg7ZGNfdHJrX2FpZD02NTUyMjA4NTU7ZGNfdHJrX2NpZD0yNjc1MTgwNzc7ZGNfZGJtX3Rva2VuPUFPamVMTkVBQUFBOENqUUtEQWdBRlFBQUFBQWRBQUFBQUJJTUNBQVZBQUFBQUIwQUFBQUFJaFFJa19uVTUxcW9Bcy1INTRJZnNBS3BzUDdyQTBBN0VLSEFfN0lkazROZGN4SG1YY0pmUEVzYlBLQ3U5QT09O2RjX2xhdD07ZGNfcmRpZD07dGFnX2Zvcl9jaGlsZF9kaXJlY3RlZF90cmVhdG1lbnQ9O3RmdWE9O2x0ZD07ZGNfdGR2PTE7O2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0JUU25tVDhIQzlNR0V3X1dnVnJxTTZCS1NHTUI5a3V3R0NQUmpPOVl6QTlER085MlRqYjJVSmVQZ3NCQjNpMWJMZ0VpR0xuMnpCMzNmQTBRO2Vwcz1BSGFzOGNCZFFfNnlrZlJjNkk3WG9xb2NJS0pvcVFrdWxJUHVYTFowQ2VjTlZ6UFJqSEIxY3hyakI2cXpqbVFtNDliQjZGRng5N0pjVVpjZ21NM3owUGhLMHdzcjRzTnhVUUEyeGFsRFYtNnlGTUlGbzVvO2NpZD1DQUVTc2dIZzlxb0JrbmhpQlRqbTVkRjVhWEZLak5uV2RjaHl0bThXdENlSVNtWFlHNFptZjE1MXJBNXBkNkdZeUxXSklSWXZMVXYzc0tDcG03OFBpRnVNb0NXY180eVhEa01ZMjdhU2tKeGtELXFoWl9acU41UW81X1VRMkRhZGstby1mRndaRlhhVlJCTmdQaGhWMXp6Yy13S2VPc0JFNGNOZHQ3bVNCV3hUMHVCYThsZk5odHpad1BWM28xenhTQTE5WnY1UHA2ZENidk5uWGhOVVVsMG1lRjZGZThOOThsbjdkbk0zLTRMaE15QWdYUGFLO2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS9lbi11cy9jb3BpbG90L3dvcmsvaW5kaXZpZHVhbHM_T0NJRD1BSURjbW1sNWFyam96bl9PTEFfMzY5OTQ5MThfNDYwMjQxOTA4XzI2NzUxODA3NyZzaXRlSUQ9MTA2NTc5NTUmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0Mzc2NTg5NDU5sBOyi_0muBP___________8BiBQBsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF4QGIdHTHExeuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMImKiKoc_NmAMV9DEEBB39yx-ZEAEYASAAEgJvNvD_BwE&num=1&cid=CAASwwHkaJcZ7xzgIHjyhRm7aarYcTTEzoxJiXTqwMZjPMypr8naxsN19DqKSeVUudLoL4cLjIoZntZYvTcO6MGFbA0WhOiVfKBMURVrbmPG26R-DJUfYgnOuZkb2JaVMW56SqEJ2XB9a11mLIBEnlrbU_ni3k18Y6lcvFzwpdp24Rh7ljPh6TDZFJY7KArutIZvtEusaaS4QtxXsiPtkmjMVWTbUrAKGybKHr2GlH01z0pd-RQKSBtD9cEGQ0tkppXjGlPZYxM&ad_cpn=%5BCPN%5D&sig=AOD64_2JxMTvg8lGojA6OkTx6oLlsTHXwA&ctype=110&video_id=EO3Jy3H6bog&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Microsoft Copilot",
+        "thumbnail": "https://yt3.ggpht.com/proxy/QZsKF8uymkSSgcIQLIQR24pXjFAAm9dvPTDfUaFKTKVhufA2nyuKNgKVJ73VlYIcXjZEP9v4jeIWvI_odsUd2vLGbwu2LBXFzREk6wueOsaeosEuFlEckTDTqpmm9hHvSVQiZIKMrYJzz_HqIvZPEstVdqmRJvG1lrA307PP6MnUFR6Utes5ybs3BElWa4CfsoUiaChSBwkQDXJf0MefcdVXul4Z5ziGzUlo9MDI4y5V8ofhmMJC2VZqMKUUHkKMYci6=w68-h68-nd"
+      },
+      "description": "Intelligence Built for Work",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/EO3Jy3H6bog/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjkm_3WBhjg6gQg4KgB&rs=AOn4CLBDhDSyGrViJQcno4TlFR13pEQ7IA"
+      }
+    },
+    {
+      "position_on_page": 4,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CAkMGgBwda5joCfTjkNAP_Zf_yAnQyae6iwGQmufQ2xawkB8QAiAAYMneiIfMo9wYggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYKFjtYDqAMEyAMKqgSlAk_QohpStqn-UlzV91WsVBcp7jXnOO5rcofmo__eayXP4BSp64tMVvsbY6f-FPbuExkhQmrf6FuyYcC_IcRu7h0B3H0SrPeT4j5SW03JlVn8WbmA9iYCnqsCdj8Fr2AyjOEOR86PwgKlOAv9G52LVOdWMBxN41kMH6QyICYgOP6NkM5NAIfqB6ytTOYfRRCFyiEUmmqiB7B7j-J50QkUmjgGBe1RS6FcDroVrg5dq7Ruq3cR_qRRVRzmOZCzHCB1X_3-OBvEG-52D-tNyTnxBLfCr1LlFzcHa0RH8XP9VjqYxtmn02Nna4gNhrRXyHjqDeED4OIra2wapWxNxwXz8DfbwBT5t4gJLCGY8Fa_2ZgL1yMQ9LqIdabIb39KLAZMuPMGCL77iAWo7P-0W5IFBwgTeJaP6ymgBm6AB-b68SmQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAe-2bECqAe_2bECqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWLCSiqHPzZgDYAGaCWBodHRwczovL3d3dy5lbGFzdGljLmNvL3Jlc291cmNlcy9zZWFyY2gvZWJvb2svYWktd29ya2Zsb3dzLWFpLWFnZW50cy1mcm9tLWF1dG9tYXRpb24tdG8tYXV0b25vbXmxCc5l6XC2Ab1LyAkAyAmKApgLAboLOggDEAUYBCAIKAEwHEABSABYTmAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIFugMFdmljYmbQCxLSDAIQAdoMJgoLEIDylsCnpduq2gESAgEDGg0YqOz_tFsghdHMp_EFQAFKAhAfmg0BEqoNAlVTyA0B0g27Amh0dHBzOi8vd3d3LmVsYXN0aWMuY28vcmVzb3VyY2VzL3NlYXJjaC9lYm9vay9haS13b3JrZmxvd3MtYWktYWdlbnRzLWZyb20tYXV0b21hdGlvbi10by1hdXRvbm9teT91dG1fY2FtcGFpZ249Ry1EZW1hbmRfR2VuLUFNRVItTkEtU2VhcmNoLUVOLVJldGFyZ2V0aW5nLVNMR19NUUwtWCZ1dG1fY29udGVudD1RdWljay1RdWVzdGlvbi1WaWV3ZXJzJnV0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09Y3BjJmRldmljZT1jJnV0bV90ZXJtPSZ1dG1faWQ9NzAxVnYwMDAwMGg5WllzSUFNJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yNDUzODc3MzAzMrgT____________AYgUArAUA8AVgYCAQNAVAdgVAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRfblJnlBcD5DLoXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMImKiKoc_NmAMV9DEEBB39yx-ZEAEYAiAAEgKvlPD_BwE&num=2&cid=CAASwwHkaJcZ7xzgIHjyhRm7aarYcTTEzoxJiXTqwMZjPMypr8naxsN19DqKSeVUudLoL4cLjIoZntZYvTcO6MGFbA0WhOiVfKBMURVrbmPG26R-DJUfYgnOuZkb2JaVMW56SqEJ2XB9a11mLIBEnlrbU_ni3k18Y6lcvFzwpdp24Rh7ljPh6TDZFJY7KArutIZvtEusaaS4QtxXsiPtkmjMVWTbUrAKGybKHr2GlH01z0pd-RQKSBtD9cEGQ0tkppXjGlPZYxM&sig=AOD64_3BKV3bHfdtD-vvQ00dDgSgqkOWnA&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "The Next Layer of AI Analytics",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C-f_ggBwda5joCfTjkNAP_Zf_yAnQ6oq8iwGBztqmgBWwkB8QAyAAYMneiIfMo9wYggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAeegv88DqAMEyAMKqgSlAk_QohpStqn-UlzV91WsVBcp7jXnOO5rcofmo__eayXP4BSp64tMVvsbY6f-FPbuExkhQmrf6FuyYcC_IcRu7h0B3H0SrPeT4j5SW03JlVn8WbmA9iYCnqsCdj8Fr2AyjOEOR86PwgKlOAv9G52LVOdWMBxN41kMH6QyICYgOP6NkM5NAIfqB6ytTOYfRRCFyiEUmmqiB7B7j-J50QkUmjgGBe1RS6FcDroVrg5dq7Ruq3cR_qRRVRzmOZCzHCB1X_3-OBvEG-52D-tNyTnxBLfCr1LlFzcHa0RH8XP9VjqYxtmn02MAEYgNhrRXqkGMA_wD4N0XLWoapcjhhXvz8DfbwBT5x8cYIRyYmiC92pgL1yMQ9LqIH9DKbH9KLAZMuINJGbPGiAW82-3yVZIFBwgTeKmzrS-gBm6AB4HfwDCQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAe-2bECqAe_2bECqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWLCSiqHPzZgDYAGaCTpodHRwczovL2dvLnRob3VnaHRzcG90LmNvbS9lYm9vay1sZWFkZXJzLWd1aWRlLXRvLW1jcC5odG1ssQlP2fNUySg5vcgJAMgJigKYCwG6CzoIAxAFGAQgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBroDBXZpY2Jm0AsS0gwCEAHaDCYKCxCw-p3piJCZn5wBEgIBAxoNGLzb7fJVIILUsMC6BUABSgIQH5oNARKqDQJVU8gNAdINmANodHRwczovL2dvLnRob3VnaHRzcG90LmNvbS9lYm9vay1sZWFkZXJzLWd1aWRlLXRvLW1jcC5odG1sP3V0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09Y3BjJnV0bV9jYW1wYWlnbj1PQl8tX05BXy1fTUNQX0d1aWRlXycyNV8tX0F3YXJlbmVzc18tX0RlbWFuZF9HZW4mdXRtX2NvbnRlbnQ9MTg3NTAyOTYzMjAyJnV0bV90ZXJtPSZ1dG1faWQ9MjMwNTc4ODY2NTImaHNhX2FjYz0zMjkxNTc4NzEwJmhzYV9jYW09MjMwNTc4ODY2NTImaHNhX2dycD0xODc1MDI5NjMyMDImaHNhX2FkPTc3NTgyMTc2NDI4OCZoc2Ffc3JjPXl0aWYmaHNhX3RndD1hdWQtMjQ5MTEzNjU3MTUwOCZoc2Ffa3c9JmhzYV9tdD0maHNhX25ldD1hZHdvcmRzJmhzYV92ZXI9MyZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjMwNTc4ODY2NTK4E____________wGIFASwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXlq2uj0qHyha6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMImKiKoc_NmAMV9DEEBB39yx-ZEAEYAyAAEgKal_D_BwE&num=3&cid=CAASwwHkaJcZ7xzgIHjyhRm7aarYcTTEzoxJiXTqwMZjPMypr8naxsN19DqKSeVUudLoL4cLjIoZntZYvTcO6MGFbA0WhOiVfKBMURVrbmPG26R-DJUfYgnOuZkb2JaVMW56SqEJ2XB9a11mLIBEnlrbU_ni3k18Y6lcvFzwpdp24Rh7ljPh6TDZFJY7KArutIZvtEusaaS4QtxXsiPtkmjMVWTbUrAKGybKHr2GlH01z0pd-RQKSBtD9cEGQ0tkppXjGlPZYxM&sig=AOD64_08ToOe4IpFPmaLC64Ml68cnO8ReQ&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "ThoughtSpot",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/ifdAZ4xWQghVeV8_0tmOtjvlLtrSEBsp3STVsz3gf9Aqu3RsOV5fEX_k2TpG2U4Y3kBOhz36b_VXSlWOaC5IOu9lH8LWe3I-k0xO2LkYotVKz5pZMe4XvtgLVSsdschDN3Q"
+      },
+      "description": "Learn how MCP accelerates secure, governed AI adoption.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/ifdAZ4xWQghVeV8_0tmOtjvlLtrSEBsp3STVsz3gf9Aqu3RsOV5fEX_k2TpG2U4Y3kBOhz36b_VXSlWOaC5IOu9lH8LWe3I-k0xO2LkYotVKz5pZMe4XvtgLVSsdschDN3Q"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "Live Instructor-Led Lab",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cw9TtgBwda5joCfTjkNAP_Zf_yAngvrK4iwGk9qq99xVkEAQgAGDJ3oiHzKPcGIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGVic2FA6gDBMgDCqoEpgJP0HrNTJapbFJ01SUtin4EG_k3_RrgSVeUyPjCjE0P3NIDq_GpQnTTHVqW7C3j7wIBJR1fjc5xoVPXvTvkVOtkF45bPLvUkf4TVVRG0Npysliql_IcAqSoEmI5FPdtbar7PnbAoIgL-iUa7xeIh2izInhDUPJLAAqoJyAiGniPjY7OSwOD6gWzrFL5H1uStHdXbJozrEa8YI_0aZ0PVZSNauGbGEv4Uk-2Dq4YTeeyL6U3DrSlQUod-XKQ6Q43d0XB5xIPwwehXUfKTJE9qBui36lN6RM0CS5XGfFp-1ApnSe3JklgHAFEz4FwnRU5lkIX-wZySHSF4WBojrGdFCA9Q1A8012GKUCojQ0i9-g0F_YIMvS2nJDSgF7TXA4GQq4BCCjScimIBaHzradakgUHCBN47PTANqAGpAGAB4Sj3zWQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAe-2bECqAe_2bECqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWLCSiqHPzZgDYAGaCS1odHRwczovL3d3dy5zbm93Zmxha2UuY29tL25leHQtdmhvbC1hbWVyaWNhcy-xCRxPfyv82v8kyAkAmAsBugs6CAMQBRgWIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6AwV2aWNiZtALEtIMAhAB2gwmCgsQ4PWL3o7soYurARICAQMaDRih862nWiDx4J3C8wVAAUoCEB-aDQESqg0CVVPIDQHSDewBaHR0cHM6Ly93d3cuc25vd2ZsYWtlLmNvbS9uZXh0LXZob2wtYW1lcmljYXMvP3V0bV9zb3VyY2U9Z2RhJnV0bV9tZWRpdW09ZGlzcGxheSZ1dG1fY2FtcGFpZ249bmEtdXMtZW4tcHJvcy1wbWF4LWV2Zy1wbGF0Zm9ybSZ1dG1fY29udGVudD1nZGEtcG1heC1ldmctdmgtbmV4dC12aG9sLWFtZXJpY2FzJnV0bV90ZXJtPWMtLXlvdXR1YmUuY29tLSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjQyNDE3MzIwMDGwDv_agZEZuBP___________8BsBQDwBWBgIBA0BUB2BUB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF33_zh59L9jouhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMImKiKoc_NmAMV9DEEBB39yx-ZEAEYBCAAEgLZ9fD_BwE&num=4&cid=CAASwwHkaJcZ7xzgIHjyhRm7aarYcTTEzoxJiXTqwMZjPMypr8naxsN19DqKSeVUudLoL4cLjIoZntZYvTcO6MGFbA0WhOiVfKBMURVrbmPG26R-DJUfYgnOuZkb2JaVMW56SqEJ2XB9a11mLIBEnlrbU_ni3k18Y6lcvFzwpdp24Rh7ljPh6TDZFJY7KArutIZvtEusaaS4QtxXsiPtkmjMVWTbUrAKGybKHr2GlH01z0pd-RQKSBtD9cEGQ0tkppXjGlPZYxM&sig=AOD64_2ALEWmkykcQTSVissaCaZKMsIoHA&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Snowflake",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/EDjV7ZO57tUQ394iOwZI8gZQnhYSgU_PmCXBgscNBsgt8sCWdmjH27ClbgLigvZWMVrVlTYF9Ezx6eAYIsKjjzIMqU_pVrA6AEPO5N0GoBEwqjU46-mqks3fGXFgbQCFbvI"
+      },
+      "description": "Get Started with Snowflake Via a Step-By-Step Walkthrough with Sample Code and Data.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/EDjV7ZO57tUQ394iOwZI8gZQnhYSgU_PmCXBgscNBsgt8sCWdmjH27ClbgLigvZWMVrVlTYF9Ezx6eAYIsKjjzIMqU_pVrA6AEPO5N0GoBEwqjU46-mqks3fGXFgbQCFbvI"
+      }
+    },
+    {
+      "position_on_page": 19,
+      "title": "Systems Engineering | MIT xPRO",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CZVNggBwda5joCfTjkNAP_Zf_yAnV2Y22iwHyp9SZsBZkEAUgAGDJ3oiHzKPcGIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGfnpeYA6gDBMgDCqoEtwJP0DvZT5apbFJ01SUtin4EG_k3_RrgSVeUyPjCjE0P3NIDq_GpQnTTHVqW7C3j7wIBJR1fjc5xoVPXvTvkVOtkF45bPLvUkf4TVVRG0Npysliql_IcAqSoEmI5FPdtbar7PnbAoIgL-iUa7xeIh2izInhDUPJLAAqoJyAiGniPjY7OSwOD6gWzrFL5H1uStHdXbJozrEa8YI_0aZ0PVZSNauGbGEv4Uk-2Dq4YTeeyL6U3DrSlQUod-XKQ6Q43d0XB5xIPwwehXUfKTJE9qBui36lN6RM0CS5XGfFp-1ApnSe3JklgHAFEz4FwnRUH90444gZyajPDv2BojY_ZFCA9Q1A8wl3_G02Jgg0G_O4pF97HujgYpKCYOtVLaCAeqBi2QcEI4TwLEXnohXyF8LWOdDoRRKrziYgF8qDCyFqSBQcIE3jOs4ZooAakAYAHyeHoZ5AHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB77ZsQKoB7_ZsQKoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQLSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRYsJKKoc_NmANgAZoJLmh0dHBzOi8vbGVhcm4teHByby5taXQuZWR1L3N5c3RlbXMtZW5naW5lZXJpbmexCXJuNLKr_HLUyAkAmAsBugs6CAMQBRgWIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAhG6AwV2aWNiZtALEtIMAhAB2gwlCgoQgOSGirHE6Z8dEgIBAxoNGPKgwshaIIqEoIX3BUABSgIQH5oNARKqDQJVU8gNAdIN0AJodHRwczovL2xlYXJuLXhwcm8ubWl0LmVkdS9zeXN0ZW1zLWVuZ2luZWVyaW5nP3V0bV90ZXJtPSZ1dG1fY2FtcGFpZ249UHJvZ3JhbSstK1N5c0VuZystK1J1bisyOSstK1BNYXgrLStMZWFkK0dlbistK1VTQSslMkIrQ0EmdXRtX3NvdXJjZT1nb29nbGUmdXRtX21lZGl1bT1wYWlkJnV0bV9pZD0yNDI5OTk5MzQ5MyZoc2FfYWNjPTI2MjU3MTE1ODgmaHNhX2NhbT0yNDI5OTk5MzQ5MyZoc2FfZ3JwPSZoc2FfYWQ9JmhzYV9zcmM9eCZoc2FfdGd0PSZoc2Ffa3c9JmhzYV9tdD0maHNhX25ldD1hZHdvcmRzJmhzYV92ZXI9MyZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjQzMTEyNzE1MziwDs6ouZQZuBP___________8BsBQDwBWBgIBA0BUB2BUB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF7t9YDZhyz78uhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMImKiKoc_NmAMV9DEEBB39yx-ZEAEYBSAAEgLE3_D_BwE&num=5&cid=CAASwwHkaJcZ7xzgIHjyhRm7aarYcTTEzoxJiXTqwMZjPMypr8naxsN19DqKSeVUudLoL4cLjIoZntZYvTcO6MGFbA0WhOiVfKBMURVrbmPG26R-DJUfYgnOuZkb2JaVMW56SqEJ2XB9a11mLIBEnlrbU_ni3k18Y6lcvFzwpdp24Rh7ljPh6TDZFJY7KArutIZvtEusaaS4QtxXsiPtkmjMVWTbUrAKGybKHr2GlH01z0pd-RQKSBtD9cEGQ0tkppXjGlPZYxM&sig=AOD64_2Vivugzn5no-hyqav9pekZ-UF6TQ&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "MIT xPRO",
+        "thumbnail": "https://lh5.googleusercontent.com/proxy/kK9GmBHP39KD9QEGPXmnNY78srtO-DBYe2oy4iFoc7JiGr-tXoetBwhqlhTXgntcmW8a7FGq78uXWMn_HUGdw_PYMs8djBRnEZf_K0B9gUdjEAHU3eTwWHlgPV5XXe-4RVM"
+      },
+      "description": "MIT's Systems Engineering online program for professionals starts soon! Register today",
+      "thumbnail": {
+        "static": "https://lh5.googleusercontent.com/proxy/kK9GmBHP39KD9QEGPXmnNY78srtO-DBYe2oy4iFoc7JiGr-tXoetBwhqlhTXgntcmW8a7FGq78uXWMn_HUGdw_PYMs8djBRnEZf_K0B9gUdjEAHU3eTwWHlgPV5XXe-4RVM"
+      }
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 2,
+      "title": "Rust in 100 Seconds",
+      "link": "https://www.youtube.com/watch?v=5C_HPTJg5ek",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=5C_HPTJg5ek",
+      "video_id": "5C_HPTJg5ek",
+      "channel": {
+        "name": "Fireship",
+        "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+        "link": "https://www.youtube.com/@Fireship",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/3fPNbkf_xPyCleq77ZhcxyeorY97NtMHVNUbaAON_RBDH9ydL4hJkjxC8x_4mpuopkB8oI7Ct6Y=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5y ago",
+      "views": 2745905,
+      "length": "2:29",
+      "description": "Rust is a memory-safe compiled programming language for building high-performance systems. It has the simplicity of high-level ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/5C_HPTJg5ek/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgipzZaLBhjg6gQg4KgB&rs=AOn4CLCOK6kTOSpZKtS5OLG423qjIHKbvQ",
+        "rich": "https://i.ytimg.com/an_webp/5C_HPTJg5ek/mqdefault_6s.webp?du=3000&sqp=CIzy89gG&rs=AOn4CLDrykypxM189-p-OIbn_lLSVO5GMg"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to Rust",
+          "thumbnail": "https://i.ytimg.com/vi/5C_HPTJg5ek/hqdefault_5933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCMZ8HzXHkbhqVKPtfG4BydZPgRjg",
+          "time_start": 0
+        },
+        {
+          "title": "Memory management concepts",
+          "thumbnail": "https://i.ytimg.com/vi/5C_HPTJg5ek/hqdefault_41933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAjf1_hGaYrvLEY9C3JhFPfABjVXQ",
+          "time_start": 30
+        },
+        {
+          "title": "Getting started with Cargo",
+          "thumbnail": "https://i.ytimg.com/vi/5C_HPTJg5ek/hqdefault_93933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDHmQ27JPKe2rkHIxfltjySsnV_yA",
+          "time_start": 88
+        },
+        {
+          "title": "Standard library and build",
+          "thumbnail": "https://i.ytimg.com/vi/5C_HPTJg5ek/hqdefault_147000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDenIHXKoSwKQgDbevJVTz-JT4IBw",
+          "time_start": 121
+        }
+      ]
+    },
+    {
+      "position_on_page": 3,
+      "title": "Rust for Dummies in 12 Minutes",
+      "link": "https://www.youtube.com/watch?v=0y6RKiIk6cs",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=0y6RKiIk6cs",
+      "video_id": "0y6RKiIk6cs",
+      "channel": {
+        "name": "Let's Get Rusty",
+        "channel_id": "UCSp-OaMpsO8K0KkOqyBl7_w",
+        "link": "https://www.youtube.com/@letsgetrusty",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nhsb1R9TQk_lpPs8bV8s2Pk5xoTCQEUn6i4C-Wtrt9Dw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 615420,
+      "length": "12:30",
+      "description": "Join the Rust Live Accelerator waitlist: https://letsgetrusty.com/join Chapters: 0:00 Intro 0:57 Part I: Why Rust Code Doesn't Break ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/0y6RKiIk6cs/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjXoZbBBhjg6gQg4KgB&rs=AOn4CLA3TlNN_bU44El4ey63DJo_iyVT4A",
+        "rich": "https://i.ytimg.com/an_webp/0y6RKiIk6cs/mqdefault_6s.webp?du=3000&sqp=CM6f9NgG&rs=AOn4CLDvNUfWGQzypjSl_5khsC2h2bGGNg"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/0y6RKiIk6cs/hqdefault_9166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAv_NyyDdckasS2YRmdeCS0WtaxYw",
+          "time_start": 0
+        },
+        {
+          "title": "Part I: Why Rust Code Doesn't Break",
+          "thumbnail": "https://i.ytimg.com/vi/0y6RKiIk6cs/hqdefault_62833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD3VnVlAdeNMp-1qTfaeZGfkesOiQ",
+          "time_start": 57
+        },
+        {
+          "title": "Part II: The Genius of Rust's Type System",
+          "thumbnail": "https://i.ytimg.com/vi/0y6RKiIk6cs/hqdefault_463800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDWmacVhuHCMZ1wQaLc2i_hjEBqpA",
+          "time_start": 441
+        }
+      ]
+    },
+    {
+      "position_on_page": 6,
+      "title": "Rust Programming Full Course  | Learn ⚙️ in 2024 | #rustprogramming #rust",
+      "link": "https://www.youtube.com/watch?v=rQ_J9WH6CGk",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=rQ_J9WH6CGk",
+      "video_id": "rQ_J9WH6CGk",
+      "channel": {
+        "name": "BekBrace",
+        "channel_id": "UC7EVSn5inapL20oPSwAwEUg",
+        "link": "https://www.youtube.com/@BekBrace",
+        "thumbnail": "https://yt3.ggpht.com/g_n0sfO7XoHflZSeqdszjV22zu7XFfpsEF_1XbB_sV1I6_Jd0Y03g5KHveBxDegOZOq81TzNgMY=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 736663,
+      "length": "3:05:04",
+      "description": "Duration: 3 hours and 5 minutes Instructor: Amir Bekhit Support My Channel Through Patreon: ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi017-xBhjg6gQg4KgB&rs=AOn4CLAvu7wqzOruCTtZdDe38h6Wqux-kw",
+        "rich": "https://i.ytimg.com/an_webp/rQ_J9WH6CGk/mqdefault_6s.webp?du=3000&sqp=CKyP9NgG&rs=AOn4CLBzLLtysJ-b-bpb18MLjh57VVFzEA"
+      },
+      "chapters": [
+        {
+          "title": "Chapter 0 Introduction to Rust",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_22866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBZ4dXnSQOYtb6KffzdSxIyDPKDGA",
+          "time_start": 0
+        },
+        {
+          "title": "Chapter 0 Install Rust",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_488833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC1tZgOJpY5qshOEXsJL1kpodkKkg",
+          "time_start": 485
+        },
+        {
+          "title": "Chapter 0 Write first Rust program",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_567800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA-fHQrb-Oh2_odOrx4xfPvpbRKHQ",
+          "time_start": 566
+        },
+        {
+          "title": "Chapter 0 Cargo package manager",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_768766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCUyuBXdJtWzy6vdS9rzdmuWT_qZw",
+          "time_start": 756
+        },
+        {
+          "title": "Chapter 1 Primitive Data Types",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_982733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCrkjHhDEyRnY57PrJL4ci0tvxa4w",
+          "time_start": 953
+        },
+        {
+          "title": "Chapter 2 Compound Data Types",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_1533833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDstNf9OBhpST2rKpPfK0x2lo46NA",
+          "time_start": 1512
+        },
+        {
+          "title": "Chapter 3 Functions",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_2818266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAcwqpBhyAgtwFB95KJ1KFiKnQfyw",
+          "time_start": 2800
+        },
+        {
+          "title": "Chapter 4 Ownership",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_4014133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBB2HyR7MWkFYqnkqlbRi949leFxg",
+          "time_start": 3987
+        },
+        {
+          "title": "Chapter 5 Borrowing, and References",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_4540100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDKh8LMN5kz5zk2-xyI9-BV1qFwyw",
+          "time_start": 4522
+        },
+        {
+          "title": "Chapter 6 Variables and Mutability",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_5260066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLARSvqaY2bEvIvCiXysaYX8_8hNuA",
+          "time_start": 5236
+        },
+        {
+          "title": "Chapter 7 Constants",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_5471100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB6t55JUsJnlURXJmu4iGbbjSXT0w",
+          "time_start": 5465
+        },
+        {
+          "title": "Chapter 8 Shadowing",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_5904066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCkK8fqe-FNQZ7Q9jITfYqujeaCDg",
+          "time_start": 5880
+        },
+        {
+          "title": "Chapter 9 Comments",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_6435033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB-RIu3CD_IjBSEwSEFVdFYtY9iag",
+          "time_start": 6409
+        },
+        {
+          "title": "Chapter 10 Introduction to Control Flow",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_6596933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCEtADKosj6lNeWTzr5p6Nf8xjq0Q",
+          "time_start": 6573
+        },
+        {
+          "title": "Chapter 11 Looping Mechanisms",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_7135933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCTCMgCbaZw5f2ddZwRMCctfPzoug",
+          "time_start": 7109
+        },
+        {
+          "title": "Chapter 12 Defining Structs",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_7778966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAzphwJ7oL6LvQLMnbrdat2tXyH4g",
+          "time_start": 7765
+        },
+        {
+          "title": "Chapter 13 Introduction to Enums",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_8495833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB_zeIml66SWW2OsXOVRjLuiDoCxw",
+          "time_start": 8473
+        },
+        {
+          "title": "Chapter 14 Error Handling Techniques",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_9188866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC3T3yTq98iZrPMmLPdgc69iG2saw",
+          "time_start": 9187
+        },
+        {
+          "title": "Chapter 15 Collection Types",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_9691766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB1bR0bxISlKFMCevFhu4OTEddW8Q",
+          "time_start": 9685
+        },
+        {
+          "title": "a) vectors",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_9734800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCrRDhZZl5DcalUbXN7w_r1MSHG0Q",
+          "time_start": 9730
+        },
+        {
+          "title": "b) UTF-8 strings",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_10429766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBBWY3NdXeM0tw_OGChpKBBW-TvLw",
+          "time_start": 10400
+        },
+        {
+          "title": "c) and hash maps",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_10897300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBzAjF1QPGYmYVponrYas4JAiPMyQ",
+          "time_start": 10892
+        }
+      ]
+    },
+    {
+      "position_on_page": 9,
+      "title": "Rust for the impatient",
+      "link": "https://www.youtube.com/watch?v=br3GIIQeefY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=br3GIIQeefY",
+      "video_id": "br3GIIQeefY",
+      "channel": {
+        "name": "No Boilerplate",
+        "channel_id": "UCUMwY9iS8oMyWDYIe6_RmoA",
+        "link": "https://www.youtube.com/@NoBoilerplate",
+        "thumbnail": "https://yt3.ggpht.com/PmKxwlKDcB9iLB_y5rVNJZ80pJjZR9HKjmQIer-H22XhO3uINjhmv9ouPedH1OBeDtrGtY9bNgw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4y ago",
+      "views": 1065354,
+      "length": "10:43",
+      "description": "A 10-minute lightning talk taking you from zero to Rust! Get Rust training from Let's Get Rusty: ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/br3GIIQeefY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiExvWVBhjg6gQg4KgB&rs=AOn4CLAMUMP25YwX6caYPB1jg0sIyTHCZg"
+      }
+    },
+    {
+      "position_on_page": 10,
+      "title": "Learn Rust Programming - Complete Course 🦀",
+      "link": "https://www.youtube.com/watch?v=BpPEoZW5IiY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=BpPEoZW5IiY",
+      "video_id": "BpPEoZW5IiY",
+      "channel": {
+        "name": "freeCodeCamp.org",
+        "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+        "link": "https://www.youtube.com/@freecodecamp",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lGRc-05M2OoE1ejQdxeFhyP7OkJg9h4Y-7CK_5je3QqFI=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3y ago",
+      "views": 1369197,
+      "length": "13:59:10",
+      "description": "In this comprehensive Rust course for beginners, you will learn about the core concepts of the language and underlying ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/BpPEoZW5IiY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi7yIOkBhjg6gQg4KgB&rs=AOn4CLB4HPCzGXANPldYmvc6gY8U4YC6tw",
+        "rich": "https://i.ytimg.com/an_webp/BpPEoZW5IiY/mqdefault_6s.webp?du=3000&sqp=CKaq9NgG&rs=AOn4CLAJ5zIPzz4C4Afwg3b2Bed70hlJMQ"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to Rust",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 0
+        },
+        {
+          "title": "First steps and variables",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 80
+        },
+        {
+          "title": "Variable binding and scope",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 377
+        },
+        {
+          "title": "Basic data types",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 1628
+        },
+        {
+          "title": "Boolean and bitwise ops",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 3662
+        },
+        {
+          "title": "Characters and unit type",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 4189
+        },
+        {
+          "title": "Statements vs expressions",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 4674
+        },
+        {
+          "title": "Functions",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 5090
+        },
+        {
+          "title": "Ownership concept",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 5573
+        },
+        {
+          "title": "Borrowing and references",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 7233
+        },
+        {
+          "title": "Compound types",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 8644
+        },
+        {
+          "title": "String methods",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 10143
+        },
+        {
+          "title": "String slices and indexing",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 10652
+        },
+        {
+          "title": "Arrays and slices",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 11376
+        },
+        {
+          "title": "Vector data structure",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 11951
+        },
+        {
+          "title": "Tuple structures",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 12692
+        },
+        {
+          "title": "Structs",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 13202
+        },
+        {
+          "title": "Methods and impl blocks",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 13836
+        },
+        {
+          "title": "Enums",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 14066
+        },
+        {
+          "title": "Pattern matching",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 14570
+        },
+        {
+          "title": "Option enum",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 15067
+        },
+        {
+          "title": "Flow control",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 15554
+        },
+        {
+          "title": "Looping structures",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 15694
+        },
+        {
+          "title": "Advanced loop control",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 16206
+        },
+        {
+          "title": "Pattern matching advanced",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 16671
+        },
+        {
+          "title": "Result enum and errors",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 17292
+        },
+        {
+          "title": "Error handling",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 17904
+        },
+        {
+          "title": "Type aliases",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 18284
+        },
+        {
+          "title": "Panic and debugging",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 18604
+        },
+        {
+          "title": "Traits",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 19033
+        },
+        {
+          "title": "Advanced traits",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 19409
+        },
+        {
+          "title": "Generics",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 19910
+        },
+        {
+          "title": "Trait objects and dispatch",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 20455
+        },
+        {
+          "title": "Box pointer",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 20835
+        },
+        {
+          "title": "Advanced trait objects",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 21081
+        },
+        {
+          "title": "Operator overloading",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 21305
+        },
+        {
+          "title": "Advanced trait bounds",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 21464
+        },
+        {
+          "title": "Associated types",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 21670
+        },
+        {
+          "title": "Derivable traits",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 22000
+        },
+        {
+          "title": "Manually implementing debug",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 22442
+        },
+        {
+          "title": "Display trait",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 22695
+        },
+        {
+          "title": "Type conversion",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 23075
+        },
+        {
+          "title": "Advanced conversions",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 23351
+        },
+        {
+          "title": "Implementing From trait",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 23689
+        },
+        {
+          "title": "Error handling with From",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 23907
+        },
+        {
+          "title": "Iterator methods",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 24225
+        },
+        {
+          "title": "Vector methods",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 24651
+        },
+        {
+          "title": "Closures",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 25105
+        },
+        {
+          "title": "Closure types",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 25776
+        },
+        {
+          "title": "Closures as parameters",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 26034
+        },
+        {
+          "title": "Returning closures",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 26365
+        },
+        {
+          "title": "More on dispatch",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 26732
+        },
+        {
+          "title": "Type aliases",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 27150
+        },
+        {
+          "title": "Lifetimes",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 27488
+        },
+        {
+          "title": "Lifetime elision",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 27814
+        },
+        {
+          "title": "Static lifetime",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 28243
+        },
+        {
+          "title": "Rust package manager",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 28549
+        },
+        {
+          "title": "Modules",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 28760
+        },
+        {
+          "title": "Modules and files",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 29080
+        },
+        {
+          "title": "Vector collection",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 29285
+        },
+        {
+          "title": "Hash maps",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 29552
+        },
+        {
+          "title": "Hashmap keys",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 29929
+        },
+        {
+          "title": "Hashmap capacity",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 30258
+        },
+        {
+          "title": "Distinct types in vectors",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 30549
+        },
+        {
+          "title": "Iterators",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 30873
+        },
+        {
+          "title": "Advanced iterators",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 31252
+        },
+        {
+          "title": "Custom iterators",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 31758
+        },
+        {
+          "title": "Iterator consumption",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 32064
+        },
+        {
+          "title": "Iterator adapters",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 32549
+        },
+        {
+          "title": "Type conversion (From)",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 32808
+        },
+        {
+          "title": "Type conversion (Into)",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 33140
+        },
+        {
+          "title": "TryFrom conversions",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 33502
+        },
+        {
+          "title": "From trait for errors",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 33902
+        },
+        {
+          "title": "Formatting trades",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 34185
+        },
+        {
+          "title": "Printing macros",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 34658
+        },
+        {
+          "title": "String parsing",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 34912
+        },
+        {
+          "title": "Result handling",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 35305
+        },
+        {
+          "title": "Question mark operator",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 35749
+        },
+        {
+          "title": "Error propagation",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 36000
+        },
+        {
+          "title": "Result in main",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 36340
+        },
+        {
+          "title": "Map combinator",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 36622
+        },
+        {
+          "title": "Pattern matching errors",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 37171
+        },
+        {
+          "title": "Type aliases",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 37600
+        },
+        {
+          "title": "Panic detailed",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 37703
+        },
+        {
+          "title": "Unwinding vs abort",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 37937
+        },
+        {
+          "title": "Crates and packages",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 38248
+        },
+        {
+          "title": "Module structure",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 38600
+        },
+        {
+          "title": "Accessing modules",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 39322
+        },
+        {
+          "title": "File separation",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 39714
+        },
+        {
+          "title": "Printing types",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 40108
+        },
+        {
+          "title": "Manual debug trait",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 40535
+        },
+        {
+          "title": "Display trait implementation",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 40995
+        },
+        {
+          "title": "Iterating over data",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 41434
+        },
+        {
+          "title": "Iterator trait",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 41920
+        },
+        {
+          "title": "IntoIter and Iter",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 42363
+        },
+        {
+          "title": "Custom iterators",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 42777
+        },
+        {
+          "title": "Consuming adapters",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 43336
+        },
+        {
+          "title": "Collect method",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 43534
+        },
+        {
+          "title": "Iterator adapters",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 43813
+        },
+        {
+          "title": "Course summary",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 44109
+        }
+      ]
+    },
+    {
+      "position_on_page": 11,
+      "title": "Rust for Dummies in 7 Minutes",
+      "link": "https://www.youtube.com/watch?v=ROYk9_7Dyrk",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=ROYk9_7Dyrk",
+      "video_id": "ROYk9_7Dyrk",
+      "channel": {
+        "name": "The Coding Gopher",
+        "channel_id": "UC-mTIBh__DzAqW495JHXy5A",
+        "link": "https://www.youtube.com/@TheCodingGopher",
+        "thumbnail": "https://yt3.ggpht.com/PlGxVqy006YUJ0HBS9ym-w97aXTKSPK4B5lRsKkamtCU6-8wVvWI5grjSq_vTQ-QAeq-j9L_tg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4w ago",
+      "views": 17442,
+      "length": "7:09",
+      "description": "FREE weekly newsletter (system design + AI engineering, explained visually): ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/ROYk9_7Dyrk/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjluu7XBhjg6gQg4KgB&rs=AOn4CLAvUalS547nQrHFk-NrOxj6_3HoOg",
+        "rich": "https://i.ytimg.com/an_webp/ROYk9_7Dyrk/mqdefault_6s.webp?du=3000&sqp=CLu39NgG&rs=AOn4CLBVor_ApzU6zhCxYirv0quPmRlxRQ"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to Rust",
+          "thumbnail": "https://i.ytimg.com/vi/ROYk9_7Dyrk/hqdefault_2333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA3Am6tYiNJqMhIs-lACcN4sYX9pQ",
+          "time_start": 0
+        },
+        {
+          "title": "Memory management basics",
+          "thumbnail": "https://i.ytimg.com/vi/ROYk9_7Dyrk/hqdefault_39866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD5MT3spSvKXYrUGEvwbnZH82b9-Q",
+          "time_start": 24
+        },
+        {
+          "title": "Tools and basic variables",
+          "thumbnail": "https://i.ytimg.com/vi/ROYk9_7Dyrk/hqdefault_118066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA_kLxX5-5CLg2G53e9Qdbi2aH_JQ",
+          "time_start": 97
+        },
+        {
+          "title": "The concept of ownership",
+          "thumbnail": "https://i.ytimg.com/vi/ROYk9_7Dyrk/hqdefault_166233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCWyqGdamByNJjxehq-UtTxujeWfw",
+          "time_start": 150
+        },
+        {
+          "title": "Borrowing and references",
+          "thumbnail": "https://i.ytimg.com/vi/ROYk9_7Dyrk/hqdefault_243200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDFzRcROqPkGOVTYdDFLQi61zWNsA",
+          "time_start": 227
+        },
+        {
+          "title": "Handling errors and missing data",
+          "thumbnail": "https://i.ytimg.com/vi/ROYk9_7Dyrk/hqdefault_295166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC1bRxTpzPBhKfDGz6_cgAxQX1A5Q",
+          "time_start": 279
+        },
+        {
+          "title": "Traits and iterators",
+          "thumbnail": "https://i.ytimg.com/vi/ROYk9_7Dyrk/hqdefault_348133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDPgVQYOnpBn7UpBnt3lmgz1GNokA",
+          "time_start": 321
+        },
+        {
+          "title": "Building a command line tool",
+          "thumbnail": "https://i.ytimg.com/vi/ROYk9_7Dyrk/hqdefault_351133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBivEFuqk6K-tT-zyIRl0WbuhYztA",
+          "time_start": 350
+        },
+        {
+          "title": "Conclusion and recap",
+          "thumbnail": "https://i.ytimg.com/vi/ROYk9_7Dyrk/hqdefault_410166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBlgRAkQ6_-7l0RlDQRCnAkjAXQSw",
+          "time_start": 386
+        }
+      ]
+    },
+    {
+      "position_on_page": 15,
+      "title": "How to Learn Rust in 2027 (Step by Step Roadmap)",
+      "link": "https://www.youtube.com/watch?v=flS3cmjcows",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=flS3cmjcows",
+      "video_id": "flS3cmjcows",
+      "channel": {
+        "name": "Let's Get Rusty",
+        "channel_id": "UCSp-OaMpsO8K0KkOqyBl7_w",
+        "link": "https://www.youtube.com/@letsgetrusty",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nhsb1R9TQk_lpPs8bV8s2Pk5xoTCQEUn6i4C-Wtrt9Dw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3w ago",
+      "views": 61306,
+      "length": "5:51",
+      "description": "Join the Rust Live Accelerator waitlist: https://letsgetrusty.com/join/wv-flS3cmjcows Want to learn Rust in 2027? Here's a ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/flS3cmjcows/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiC4JzYBhjg6gQg4KgB&rs=AOn4CLBpHCuqdLQKnaIYi18dY1bSfjN06A",
+        "rich": "https://i.ytimg.com/an_webp/flS3cmjcows/mqdefault_6s.webp?du=3000&sqp=CJ6E9NgG&rs=AOn4CLC5HqHFcYNQva4kDtV-bm9809gk2Q"
+      },
+      "chapters": [
+        {
+          "title": "Is learning Rust worth it?",
+          "thumbnail": "https://i.ytimg.com/vi/flS3cmjcows/hqdefault_2900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC33K-jIybBwGOrLLeSHsAxNxWT9Q",
+          "time_start": 0
+        },
+        {
+          "title": "Rust industry adoption",
+          "thumbnail": "https://i.ytimg.com/vi/flS3cmjcows/hqdefault_23066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCS98jx7bhHGxDzrptptA3HgKytmA",
+          "time_start": 18
+        },
+        {
+          "title": "Setting up the environment",
+          "thumbnail": "https://i.ytimg.com/vi/flS3cmjcows/hqdefault_103033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCLZg84iy-qKUim4aQIhrxEnRkx6Q",
+          "time_start": 85
+        },
+        {
+          "title": "Mastering the fundamentals",
+          "thumbnail": "https://i.ytimg.com/vi/flS3cmjcows/hqdefault_116900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAcZuifDxy4nc8Wolzw3K_Gn1TfgA",
+          "time_start": 108
+        },
+        {
+          "title": "Rebuilding projects",
+          "thumbnail": "https://i.ytimg.com/vi/flS3cmjcows/hqdefault_159033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDDzP8NVA7CNdcw7N4CdHB-2npJbQ",
+          "time_start": 157
+        },
+        {
+          "title": "Choosing a focus domain",
+          "thumbnail": "https://i.ytimg.com/vi/flS3cmjcows/hqdefault_192066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDhGME6s2fFHDy3Th9MngpR4Wc5Kw",
+          "time_start": 185
+        },
+        {
+          "title": "Building for real stakes",
+          "thumbnail": "https://i.ytimg.com/vi/flS3cmjcows/hqdefault_257400.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLATu8lX3pGqdFVWg10507KD6LIjAw",
+          "time_start": 257
+        },
+        {
+          "title": "Community and mentorship",
+          "thumbnail": "https://i.ytimg.com/vi/flS3cmjcows/hqdefault_322833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLADYRqoHXlnq_9RXsce2Zk5weJ4ow",
+          "time_start": 293
+        }
+      ]
+    },
+    {
+      "position_on_page": 16,
+      "title": "Rust Course 2027 – Complete Rust Programming for Beginners",
+      "link": "https://www.youtube.com/watch?v=tS1PFlTmpuU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=tS1PFlTmpuU",
+      "video_id": "tS1PFlTmpuU",
+      "channel": {
+        "name": "Codynn",
+        "channel_id": "UCLAWA-K38H0Lx1rjSegMcLg",
+        "link": "https://www.youtube.com/@codynn",
+        "thumbnail": "https://yt3.ggpht.com/5ggZ-_ljIhQ6PUct1jGrhVq380OcLuYPvCZ9HErlxeIeNP0q9GsKFEEZKBitZY4TES6SB3RV2g=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4mo ago",
+      "views": 108285,
+      "length": "1:17:30",
+      "description": "Rust course for beginners: learn ownership, borrowing, structs, enums, error handling and traits. Join our channel: ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/tS1PFlTmpuU/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjLnuPSBhjg6gQg4KgB&rs=AOn4CLAEA5SlKXWj9JVn6KIfJaH-AawZJg",
+        "rich": "https://i.ytimg.com/an_webp/tS1PFlTmpuU/mqdefault_6s.webp?du=3000&sqp=CIad9NgG&rs=AOn4CLDxlJ3z5hO94ViXFtP4BFSupI1u6Q"
+      },
+      "chapters": [
+        {
+          "title": "What You'll Learn in Rust",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_19000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCqLrInkBuJ1ByXldLsc2H_o4QzBQ",
+          "time_start": 0
+        },
+        {
+          "title": "Setting Up Rust",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_27000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC9VKEwzhgiphJnNzuPPOOH18dHzw",
+          "time_start": 19
+        },
+        {
+          "title": "Cargo and Hello World",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_204866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD8FePEPLZon34yr3iATx8fxMJ8Gg",
+          "time_start": 194
+        },
+        {
+          "title": "Variables and Mutability",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_443333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2-QFzaNrBn4hPWbRycJe02g5_BA",
+          "time_start": 443
+        },
+        {
+          "title": "Data Types",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_834766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLButz20TRVEzPwMvfCwXQ86SkmQPw",
+          "time_start": 825
+        },
+        {
+          "title": "Functions",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_1265800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAjd9ur4pp42aOt3qSHl7LQiWGDKg",
+          "time_start": 1249
+        },
+        {
+          "title": "Control Flow",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_1507200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD6XJB2MaP2j_fkIy96W6gODsFWEA",
+          "time_start": 1487
+        },
+        {
+          "title": "Ownership",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_1908166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBCxPzKp1ouNxNsCMHUVlX4q8lkXg",
+          "time_start": 1889
+        },
+        {
+          "title": "Borrowing and References",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_2053766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDiDZZpoIcuWJJm74HmEZrVsO7W0w",
+          "time_start": 2039
+        },
+        {
+          "title": "Structs",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_2564166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCW-FTQ2p5Inv9rglxXXL1PATzAKg",
+          "time_start": 2550
+        },
+        {
+          "title": "Enums and Pattern Matching",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_2886566.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDOPFWDSHN5nvnLKIQ8m6tlpBrltg",
+          "time_start": 2857
+        },
+        {
+          "title": "Option, Result and Error Handling",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_3408166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD9c_M89nsCgfGIPDEjVXOdvkWp1w",
+          "time_start": 3399
+        },
+        {
+          "title": "Collections: Vec, String and HashMap",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_3792000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBpQzQts-FLia8wjmlAGznaTtwQzg",
+          "time_start": 3762
+        },
+        {
+          "title": "Traits and Generics",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_4119966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBDvm-XJ1JkCvJMBOgmwmGH-E-5yQ",
+          "time_start": 4112
+        }
+      ]
+    },
+    {
+      "position_on_page": 17,
+      "title": "How to Learn Rust (For Hackers)",
+      "link": "https://www.youtube.com/watch?v=TSn2vCNvFkU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=TSn2vCNvFkU",
+      "video_id": "TSn2vCNvFkU",
+      "channel": {
+        "name": "CyberFlow",
+        "channel_id": "UCUvkPEm38w6pq8w5QYgtPPw",
+        "link": "https://www.youtube.com/@cyberflow10",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/EZ2fKBli9nSGMH-PBHwDqC5oaA_UDsU-Q3gXFv-dkIw7wYolRSXaFs4IiHhKUt74F5rFOCy2pA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4mo ago",
+      "views": 76332,
+      "length": "6:29",
+      "description": "Learn hacking with me, one step at a time: https://cyberflow-academy.github.io/?v=how-to-learn-rust-for-hackers See every ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/TSn2vCNvFkU/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiT9uXTBhjg6gQg4KgB&rs=AOn4CLAUt7I0OojfDYFtw1MtT0DU6V_xiQ",
+        "rich": "https://i.ytimg.com/an_webp/TSn2vCNvFkU/mqdefault_6s.webp?du=3000&sqp=CJK39NgG&rs=AOn4CLC1Y5rW40kwU_yFXErSl5tgfPUdLw"
+      },
+      "chapters": [
+        {
+          "title": "Why Every Hacker Should Learn Rust",
+          "thumbnail": "https://i.ytimg.com/vi/TSn2vCNvFkU/hqdefault_7033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAaXiXYbXMNwZc_TItRQjuHfBaVlg",
+          "time_start": 0
+        },
+        {
+          "title": "Why Rust Exists",
+          "thumbnail": "https://i.ytimg.com/vi/TSn2vCNvFkU/hqdefault_25866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDxtiYXTPjhkXK9iOwivSRNjoBtUg",
+          "time_start": 21
+        },
+        {
+          "title": "Why Rust Matters for Cybersecurity",
+          "thumbnail": "https://i.ytimg.com/vi/TSn2vCNvFkU/hqdefault_73866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCb7fxzj2Fad6q39vvipSZg7z-xDw",
+          "time_start": 71
+        },
+        {
+          "title": "Understanding the Borrow Checker",
+          "thumbnail": "https://i.ytimg.com/vi/TSn2vCNvFkU/hqdefault_105166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBiby6u_xhqBdXI8W5kMNZ7MLfRAQ",
+          "time_start": 96
+        },
+        {
+          "title": "The Best Way to Learn Rust",
+          "thumbnail": "https://i.ytimg.com/vi/TSn2vCNvFkU/hqdefault_154833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD7dn-FviYwR9QQMydcB_01BfnRAg",
+          "time_start": 126
+        },
+        {
+          "title": "Build Real Security Tools",
+          "thumbnail": "https://i.ytimg.com/vi/TSn2vCNvFkU/hqdefault_177933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA-LO1iJ7yepIygRPI7iUDR5qVMkw",
+          "time_start": 170
+        },
+        {
+          "title": "The Best Rust Resources",
+          "thumbnail": "https://i.ytimg.com/vi/TSn2vCNvFkU/hqdefault_250766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDG8PkUWFAD-yWyAEwsdwRAimRnLw",
+          "time_start": 235
+        },
+        {
+          "title": "When Rust Finally Clicks",
+          "thumbnail": "https://i.ytimg.com/vi/TSn2vCNvFkU/hqdefault_281866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAlnbEDxyc72bCeKUUCyaPCXgDsdg",
+          "time_start": 268
+        },
+        {
+          "title": "Avoiding the Biggest Learning Mistake",
+          "thumbnail": "https://i.ytimg.com/vi/TSn2vCNvFkU/hqdefault_312233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCCJ5FrYNhU6UBGR_rDiWKUOrZYlg",
+          "time_start": 293
+        }
+      ]
+    },
+    {
+      "position_on_page": 20,
+      "title": "An Introduction to Coding In Rust for Pythonistas",
+      "link": "https://www.youtube.com/watch?v=MoqtsYLGCC4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=MoqtsYLGCC4",
+      "video_id": "MoqtsYLGCC4",
+      "channel": {
+        "name": "ArjanCodes",
+        "channel_id": "UCVhQ2NnY5Rskt6UjCUkJ_DA",
+        "link": "https://www.youtube.com/@ArjanCodes",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/lBih4S17Gdxet3tKuJMbEDEgF0rblcNGbxMOWmGKHWNvfwY6tJj_KNEfu_jxeDc7ofXGGSbCy5E=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 156744,
+      "length": "20:42",
+      "description": "Review code better and faster with my 3-Factor Framework: https://arjan.codes/diagnosis. In this video, I'll explore coding with ...",
+      "extensions": [
+        "4K",
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/MoqtsYLGCC4/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjxmoysBhjg6gQg4KgB&rs=AOn4CLBBwVo8kJePgw4PTXWK1_8pQUCNCA",
+        "rich": "https://i.ytimg.com/an_webp/MoqtsYLGCC4/mqdefault_6s.webp?du=3000&sqp=CJap9NgG&rs=AOn4CLD379T2LcAgn0e1Dp6KMNoVG9cZpw"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi_webp/MoqtsYLGCC4/hqdefault.webp",
+          "time_start": 0
+        },
+        {
+          "title": "Hello world",
+          "thumbnail": "https://i.ytimg.com/vi_webp/MoqtsYLGCC4/hqdefault.webp",
+          "time_start": 72
+        },
+        {
+          "title": "Macros",
+          "thumbnail": "https://i.ytimg.com/vi_webp/MoqtsYLGCC4/hqdefault.webp",
+          "time_start": 212
+        },
+        {
+          "title": "Overview of key differences",
+          "thumbnail": "https://i.ytimg.com/vi_webp/MoqtsYLGCC4/hqdefault.webp",
+          "time_start": 267
+        },
+        {
+          "title": "Python classes vs Rust struct",
+          "thumbnail": "https://i.ytimg.com/vi_webp/MoqtsYLGCC4/hqdefault.webp",
+          "time_start": 505
+        },
+        {
+          "title": "Differences between an ABC and a trait",
+          "thumbnail": "https://i.ytimg.com/vi_webp/MoqtsYLGCC4/hqdefault.webp",
+          "time_start": 959
+        },
+        {
+          "title": "Macros in Rust",
+          "thumbnail": "https://i.ytimg.com/vi_webp/MoqtsYLGCC4/hqdefault.webp",
+          "time_start": 1109
+        },
+        {
+          "title": "Final thoughts",
+          "thumbnail": "https://i.ytimg.com/vi_webp/MoqtsYLGCC4/hqdefault.webp",
+          "time_start": 1166
+        }
+      ]
+    },
+    {
+      "position_on_page": 21,
+      "title": "Learn Rust with one Easy Trick",
+      "link": "https://www.youtube.com/watch?v=-if38ssDN7c",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=-if38ssDN7c",
+      "video_id": "-if38ssDN7c",
+      "channel": {
+        "name": "The PrimeTime",
+        "channel_id": "UCUyeluBRhGPCW4rPe_UvBZQ",
+        "link": "https://www.youtube.com/@ThePrimeTimeagen",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/Eu_xR4JfLlrruwj1lrmfDiOpe8GARBs8M0hgQ6NsGhQ0qC8S-po9HEHw1W21sPN2BHO6EHXrSwM=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 413170,
+      "length": "0:31",
+      "description": "https://twitch.tv/ThePrimeagen - I Stream 5 days a Week https://twitter.com/terminaldotshop - Want to order coffee over SSH? ssh ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/-if38ssDN7c/hq720_2.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhyIEcoPjAP&rs=AOn4CLBELj_gbtC7coIiw6AGju_Q_BCtPQ",
+        "rich": "https://i.ytimg.com/an_webp/-if38ssDN7c/mqdefault_6s.webp?du=3000&sqp=CPmN9NgG&rs=AOn4CLCv1qH8G_jhrhAJUOCz-qemycVzmw"
+      }
+    },
+    {
+      "position_on_page": 22,
+      "title": "All Rust Syntax in 15 minutes – Tutorial",
+      "link": "https://www.youtube.com/watch?v=SIKj7i24SMg",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=SIKj7i24SMg",
+      "video_id": "SIKj7i24SMg",
+      "channel": {
+        "name": "Beau Carnes",
+        "channel_id": "UCIuFRHmDktSjlHex7Hahcug",
+        "link": "https://www.youtube.com/@beau",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/CGEs1SQiL1ROwrU2L2hzk9tEnEzHZ5P6ap0WlgrOc5naGGoeqd1Tfq9TFKs1395rN0Pt4Sx9=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3mo ago",
+      "views": 24279,
+      "length": "15:31",
+      "description": "Learn all of Rust as quickly as possible. Try MindsHub AI: ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/SIKj7i24SMg/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjfg6nTBhjg6gQg4KgB&rs=AOn4CLCkcUtj9-aC8DR8XQB_vbcx-A-a4Q",
+        "rich": "https://i.ytimg.com/an_webp/SIKj7i24SMg/mqdefault_6s.webp?du=3000&sqp=CLjo89gG&rs=AOn4CLDkAYIfPBgzahIj6UwJ5e20gcvKSQ"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to Rust",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_1200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLANYU-M-Gn5F9IpBvuNE3bEG2VQNQ",
+          "time_start": 0
+        },
+        {
+          "title": "Variables, Mutability, Constants, and Type Casting",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_57900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAI9c10cTln2TktIRQtsyHohq6G5Q",
+          "time_start": 30
+        },
+        {
+          "title": "Scalar and Compound Data Types",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_118833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBdTM_gSVQihi7wwsfw8hlaeNEf3g",
+          "time_start": 90
+        },
+        {
+          "title": "Functions, Statements, and Expressions",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_143800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBuom6FaRSbq8ARBauHydmxQqNFAQ",
+          "time_start": 133
+        },
+        {
+          "title": "Control Flow",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_190800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCljYb81moKIw3M9c_5v36ls2qn6Q",
+          "time_start": 174
+        },
+        {
+          "title": "Ownership Foundations",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_232233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLArt2jsUuJHLcjzaQIK2_k3CJgs8Q",
+          "time_start": 224
+        },
+        {
+          "title": "Sponsor Break (MindHub)",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_256200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDP3-AZyp888MJGxz5GIfvSxkQcSg",
+          "time_start": 253
+        },
+        {
+          "title": "Copy Trait, Borrowing, References, and Slices",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_314733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCpyjvKU-RG6L7QxxGiR0h2HrPgXg",
+          "time_start": 314
+        },
+        {
+          "title": "Structs and Implementation Blocks",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_379166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAukVHZWCH8WRE3M0UlnhtOx6Ym3g",
+          "time_start": 376
+        },
+        {
+          "title": "Enums and Advanced Pattern Matching",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_443133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCzzE14IDIGNXBbKL6ir0mANxvzzQ",
+          "time_start": 415
+        },
+        {
+          "title": "Error Handling (Option and Result)",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_479133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC1a7pkgG9ALE4DuwmaJhIqPa7q8Q",
+          "time_start": 461
+        },
+        {
+          "title": "Common Collections (Vectors, Strings, and HashMaps)",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_538066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAnAzl9teip5IE0WzTSg32eaJHU6Q",
+          "time_start": 524
+        },
+        {
+          "title": "Generics and Traits",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_607033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC2rOr-c0iPpKXYYgs2aDfQgA0kOA",
+          "time_start": 580
+        },
+        {
+          "title": "Lifetimes",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_667000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDA3R8tRgdQIhgORHFfhApHq6V8Qw",
+          "time_start": 664
+        },
+        {
+          "title": "Closures and Iterators",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_711966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCuBFhILUwio8DhQG78ibo3Nt1aFg",
+          "time_start": 698
+        },
+        {
+          "title": "Smart Pointers, Deref Coercion, and Destructors",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_759933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA3Kb3rFD8SYs5_qUEskxqp6UocaA",
+          "time_start": 735
+        },
+        {
+          "title": "Concurrency and Async",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_823033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCb0p4K5ukmy3TJVWi8XruIr6rqGw",
+          "time_start": 794
+        },
+        {
+          "title": "Modules, Attributes, Macros, and Unsafe Rust",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_859866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC4R_BtrRL_VfbOOEzQQo3q69tMOQ",
+          "time_start": 830
+        },
+        {
+          "title": "Essential Cargo Workflow Commands",
+          "thumbnail": "https://i.ytimg.com/vi/SIKj7i24SMg/hqdefault_906833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDHN1TVn19h4DPUtiKHxkoz-NCWfg",
+          "time_start": 888
+        }
+      ]
+    },
+    {
+      "position_on_page": 23,
+      "title": "Rust Tutorial #1 - Introduction To Rust Programming",
+      "link": "https://www.youtube.com/watch?v=T_KrYLW4jw8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=T_KrYLW4jw8",
+      "video_id": "T_KrYLW4jw8",
+      "channel": {
+        "name": "Tech With Tim",
+        "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
+        "link": "https://www.youtube.com/@TechWithTim",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_k15oXl74WcnpdL-uVBv6IHBgAfXEEnpUiS-IoEyV1auyY=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4y ago",
+      "views": 674358,
+      "length": "15:09",
+      "description": "Welcome to a brand new series on my channel! I'm super excited about this series because I am going to be covering the Rust ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/T_KrYLW4jw8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjoyMWTBhjg6gQg4KgB&rs=AOn4CLBEe6nVmkSrBBlLi5MTqzotz5RO_A",
+        "rich": "https://i.ytimg.com/an_webp/T_KrYLW4jw8/mqdefault_6s.webp?du=3000&sqp=CKKa9NgG&rs=AOn4CLCkZzKS4oXn52xXqHPhocOUwRekOg"
+      },
+      "chapters": [
+        {
+          "title": "Series Overview",
+          "thumbnail": "https://i.ytimg.com/vi/T_KrYLW4jw8/hqdefault_22966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCqSRl_v874iefQ5s224l3oDvgUHQ",
+          "time_start": 0
+        },
+        {
+          "title": "Rust Overview",
+          "thumbnail": "https://i.ytimg.com/vi/T_KrYLW4jw8/hqdefault_137066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB4020HDeZN534HSHf7XNDPEyZRjQ",
+          "time_start": 117
+        },
+        {
+          "title": "Rust - Windows Installation",
+          "thumbnail": "https://i.ytimg.com/vi/T_KrYLW4jw8/hqdefault_306900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBb-1MkCLuCcmMWLedpwoUDr4xW-A",
+          "time_start": 278
+        },
+        {
+          "title": "Rust - Mac & Linux Installation",
+          "thumbnail": "https://i.ytimg.com/vi/T_KrYLW4jw8/hqdefault_410100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB6UgStgt60aHWpwkNbdnpb-W5kng",
+          "time_start": 410
+        },
+        {
+          "title": "Writing Rust Code",
+          "thumbnail": "https://i.ytimg.com/vi/T_KrYLW4jw8/hqdefault_528733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD3292_PS_m9s6R-9GZHqzPXWfbsw",
+          "time_start": 507
+        },
+        {
+          "title": "Compiling and Running Rust Code",
+          "thumbnail": "https://i.ytimg.com/vi/T_KrYLW4jw8/hqdefault_681033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA5uJnHO7w_HOQYiqVH9uNGeO2lLw",
+          "time_start": 676
+        }
+      ]
+    },
+    {
+      "position_on_page": 24,
+      "title": "Rust Programming Course for Beginners - Tutorial",
+      "link": "https://www.youtube.com/watch?v=MsocPEZBd-M",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=MsocPEZBd-M",
+      "video_id": "MsocPEZBd-M",
+      "channel": {
+        "name": "freeCodeCamp.org",
+        "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+        "link": "https://www.youtube.com/@freecodecamp",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lGRc-05M2OoE1ejQdxeFhyP7OkJg9h4Y-7CK_5je3QqFI=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5y ago",
+      "views": 372188,
+      "length": "1:25:37",
+      "description": "Learn the Rust programming language in this course for beginners. ✏️ Shaun Hamilton created this course. Rust Template ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/MsocPEZBd-M/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgif7JiNBhjg6gQg4KgB&rs=AOn4CLDrtwSeFyP1gUV6QcVgs8SaehCvNg",
+        "rich": "https://i.ytimg.com/an_webp/MsocPEZBd-M/mqdefault_6s.webp?du=3000&sqp=CIGB9NgG&rs=AOn4CLDAu4RhLq4vQZhdlkw4yTI9g2a74Q"
+      },
+      "chapters": [
+        {
+          "title": "Course Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_29066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCxwhg0hDHUXiahHQ1-tuh4D54cIA",
+          "time_start": 0
+        },
+        {
+          "title": "Rust Overview",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_87300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAEOA_32jzdBe7SLIB7OoResTNDOQ",
+          "time_start": 76
+        },
+        {
+          "title": "Initialising the CLI Calculator",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_120233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAy6KoyYoPllX1WzS_BBdHIavk-lw",
+          "time_start": 120
+        },
+        {
+          "title": "Handling Environment Arguments",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_265266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCKpIcwAC0km3RC5mm2ZLenuEXMsQ",
+          "time_start": 265
+        },
+        {
+          "title": "Understanding the nth Method",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_554833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDueyHYLbrPsaEsRypQ93rSLc9ixQ",
+          "time_start": 540
+        },
+        {
+          "title": "Parsing Strings into Floats",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_972200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBH2fsHAnjksl7lfGTJTNt4o60Sbw",
+          "time_start": 960
+        },
+        {
+          "title": "Declaring a Function",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1106166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBALGFBQ6bhYlh96TJ0ePi-J949OA",
+          "time_start": 1085
+        },
+        {
+          "title": "If Statements",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1138266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA_Qyz11F0f1eTlhFEO3fl73UqfXA",
+          "time_start": 1110
+        },
+        {
+          "title": "Implicit Returns",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1284166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC6IVi0aoo13d7u-Aol38deuUv6MQ",
+          "time_start": 1280
+        },
+        {
+          "title": "Parsing String into Char",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1360100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBGfzQQNX7rRV5zPMUDoOfceY4KKQ",
+          "time_start": 1345
+        },
+        {
+          "title": "Formatting Output",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1402166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAIXw3cJk-7VMZFZMQYuRR-YCVO3w",
+          "time_start": 1400
+        },
+        {
+          "title": "Match Control Flow",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1543033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBXKpPeyhTIS6vBfwVHoe6rRM8LOw",
+          "time_start": 1520
+        },
+        {
+          "title": "Panicking!",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1649000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAq9slJ53IQO-Q6-n2nPlX5p9PWKw",
+          "time_start": 1625
+        },
+        {
+          "title": "Building a Release",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1714000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBjLJu8bcYKk5cKvj0OMIfKDuU7zQ",
+          "time_start": 1710
+        },
+        {
+          "title": "Initialising the Image Combiner",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1798933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBmx57r2pwcwuN4OCwEyBY34XxdFA",
+          "time_start": 1770
+        },
+        {
+          "title": "Creating Args Module",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1800033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQtk8rNQQ6WE_cWwFr2suFkkWkjQ",
+          "time_start": 1800
+        },
+        {
+          "title": "Structs",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1894033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLChuHFVi5zCryimuauAcl_vrBhxdg",
+          "time_start": 1868
+        },
+        {
+          "title": "Declaring the New Module",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1950000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBrsvMDZutTrB-n66NaFhoUUQB8EA",
+          "time_start": 1950
+        },
+        {
+          "title": "Private vs Public",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2000966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCCpaDvthCM6emHNSGQPz87ntK6wQ",
+          "time_start": 2000
+        },
+        {
+          "title": "Implementing the New Function",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2097800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC5tyUvtCoVu48M9jwfrsKZBXyTJA",
+          "time_start": 2070
+        },
+        {
+          "title": "Deriving the Debug Trait",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2226766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBqlSBi-pSvAKXZiItZLsEdfi32QA",
+          "time_start": 2200
+        },
+        {
+          "title": "Using get_nth_arg in Struct",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2289833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDjvn0iFqj1YpZ9qeNUBeWZJ_6XQQ",
+          "time_start": 2260
+        },
+        {
+          "title": "External Crates",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2347200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAxeYA3nTwVLcHY8bfZW9NV4O4lkA",
+          "time_start": 2337
+        },
+        {
+          "title": "Decoding Images",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2419266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBZ0HI0afQ6RtL0pgEnXYP7tDK3GA",
+          "time_start": 2392
+        },
+        {
+          "title": "Destructuring Tuples",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2600133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAHChAPGcaKTmJxrL8XrgG5NScxGQ",
+          "time_start": 2595
+        },
+        {
+          "title": "Importing Missing Types",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2644100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCjZ-FBjHEke1ufd4gaQZtM3eRD2A",
+          "time_start": 2636
+        },
+        {
+          "title": "Handling Format Errors with Result",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2696200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC9P7MikdWIjWmnVh0ZRkkHBsGDJA",
+          "time_start": 2675
+        },
+        {
+          "title": "Enums",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2776066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAuqh2e_qwIjBrAYg0dfmhxm_6G8w",
+          "time_start": 2760
+        },
+        {
+          "title": "Resizing Images",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2840033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAv9RlRY-qf0W7mO00h4pa27d7A_g",
+          "time_start": 2840
+        },
+        {
+          "title": "FloatingImage Struct",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_3303966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB6ZF8ZlTtZtnvMfeikw--3epDXlQ",
+          "time_start": 3300
+        },
+        {
+          "title": "Buffers with Vecs",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_3395966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBC0_E5rpw5fE3HxifZpcH0xxaFJg",
+          "time_start": 3395
+        },
+        {
+          "title": "TryInto Conversions",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_3521900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD71h2xeCSGwmumAo3nOigMblAOSw",
+          "time_start": 3495
+        },
+        {
+          "title": "Deriving Debug for Enums",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_3635000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDvEgUjD-RW62C3vGraOkT_NugBqQ",
+          "time_start": 3605
+        },
+        {
+          "title": "Running the Code with Images",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_3665866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCd2uB7dNxLUKTYPUa5uRV3Ass1sw",
+          "time_start": 3640
+        },
+        {
+          "title": "Combining the Image Pixels",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_3756933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD8Pam8pNhVvu3WLu8KFbMgzTEU-w",
+          "time_start": 3745
+        },
+        {
+          "title": "Understanding Borrows and References",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_4287833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBPFGIvPDQ8qAMn2j0DFpBNLVBXPQ",
+          "time_start": 4280
+        },
+        {
+          "title": "Creating Methods",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_4337733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA0_zOjlCbn4MJjmiwtJ2ocrvQ7rA",
+          "time_start": 4335
+        },
+        {
+          "title": "Error Propagation",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_4525800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC9imhujgL-bgI5EEdRUhSgRkuy3A",
+          "time_start": 4520
+        },
+        {
+          "title": "Saving the New Image",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_4569266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCed-pM8pcaT43KjYIuthE-fK9A7w",
+          "time_start": 4553
+        },
+        {
+          "title": "Using the Image Combiner",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_4651233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDyRvyICLJU6uJIQ7DRjVWn1a-TSw",
+          "time_start": 4650
+        },
+        {
+          "title": "Better Error Handling",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_4714100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAODfsyQbqUdHUNThLmatXp3r_vGQ",
+          "time_start": 4700
+        }
+      ]
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 5,
+      "title": "Rust Programming Tutorial",
+      "link": "https://www.youtube.com/playlist?list=PLzMcBGfZo4-nyLTlSRBvo0zjSnCnqjHYQ",
+      "channel": {
+        "name": "Tech With Tim",
+        "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
+        "link": "https://www.youtube.com/@TechWithTim"
+      },
+      "videos": [
+        {
+          "title": "Rust Tutorial #1 - Introduction To Rust Programming",
+          "length": "15:09",
+          "link": "https://www.youtube.com/watch?v=T_KrYLW4jw8&list=PLzMcBGfZo4-nyLTlSRBvo0zjSnCnqjHYQ"
+        },
+        {
+          "title": "Rust Tutorial #2 - Using Rust Tools (cargo, rustfmt)",
+          "length": "9:14",
+          "link": "https://www.youtube.com/watch?v=gvgBUY8iNO4&list=PLzMcBGfZo4-nyLTlSRBvo0zjSnCnqjHYQ"
+        }
+      ],
+      "video_count": 9,
+      "thumbnail": "https://i.ytimg.com/vi/T_KrYLW4jw8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDjK20N7xe19HjpnMJbg0Ry07lcjA"
+    },
+    {
+      "position_on_page": 8,
+      "title": "Rust for beginners (2025)",
+      "link": "https://www.youtube.com/playlist?list=PLAscMa3kKhHjBYOTrT20kpYMNQX95KU6i",
+      "channel": {
+        "name": "Rustfully",
+        "channel_id": "UCD8pB6QrFEAF1xAZ1dwl7qw",
+        "link": "https://www.youtube.com/@Rustfully"
+      },
+      "videos": [
+        {
+          "title": "0: Your first program in Rust (How to install Rust)",
+          "length": "6:48",
+          "link": "https://www.youtube.com/watch?v=jpjo1HW5Fnk&list=PLAscMa3kKhHjBYOTrT20kpYMNQX95KU6i"
+        },
+        {
+          "title": "1: Getting started with Rust",
+          "length": "2:47",
+          "link": "https://www.youtube.com/watch?v=vo-XbN7fq7Y&list=PLAscMa3kKhHjBYOTrT20kpYMNQX95KU6i"
+        }
+      ],
+      "video_count": 85,
+      "thumbnail": "https://i.ytimg.com/vi/jpjo1HW5Fnk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBHYgq_u-JXhB6o23hhDDXHy90vjA"
+    },
+    {
+      "position_on_page": 12,
+      "title": "Rust Programming Tutorial 🦀",
+      "link": "https://www.youtube.com/playlist?list=PLDbRgZ0OOEpUkWDGqp91ODn0dk7LPBAUL",
+      "channel": {
+        "name": "Trevor Sullivan",
+        "channel_id": "UCGpJOTbsdZH_sBxihz6p_wg",
+        "link": "https://www.youtube.com/@TrevorSullivan"
+      },
+      "videos": [
+        {
+          "title": "Install the Rust Toolchain on an Ubuntu Linux Server 🦀",
+          "length": "30:11",
+          "link": "https://www.youtube.com/watch?v=lTjGt17bQ3k&list=PLDbRgZ0OOEpUkWDGqp91ODn0dk7LPBAUL"
+        },
+        {
+          "title": "Beginner's Guide to Rust Data Types and Variables 🦀",
+          "length": "26:12",
+          "link": "https://www.youtube.com/watch?v=MJrBLTHJPCo&list=PLDbRgZ0OOEpUkWDGqp91ODn0dk7LPBAUL"
+        }
+      ],
+      "video_count": 40,
+      "thumbnail": "https://i.ytimg.com/vi/lTjGt17bQ3k/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDO0ZG8hdWNufS-_U80eUeBdk_I1g"
+    },
+    {
+      "position_on_page": 14,
+      "title": "Rust Crash Course Tutorial for Beginners",
+      "link": "https://www.youtube.com/playlist?list=PLPoSdR46FgI412aItyJhj2bF66cudB6Qs",
+      "channel": {
+        "name": "Francesco Ciulla",
+        "channel_id": "UCBRxDSTfr2aJVODDh4WG_7g",
+        "link": "https://www.youtube.com/@francescociulla"
+      },
+      "videos": [
+        {
+          "title": "Rust Installation, Hello World, Hello Cargo -  Full Crash Rust Tutorial for Beginners",
+          "length": "17:14",
+          "link": "https://www.youtube.com/watch?v=R33h77nrMqc&list=PLPoSdR46FgI412aItyJhj2bF66cudB6Qs"
+        },
+        {
+          "title": "Variables, Shadowing, Constants in Rust -  Full Crash Rust Tutorial for Beginners",
+          "length": "8:53",
+          "link": "https://www.youtube.com/watch?v=6Ag0MZUlvBE&list=PLPoSdR46FgI412aItyJhj2bF66cudB6Qs"
+        }
+      ],
+      "video_count": 54,
+      "thumbnail": "https://i.ytimg.com/vi/R33h77nrMqc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBFoxcCQbjlLSJY9ZPrRLYC_zmpfg"
+    },
+    {
+      "position_on_page": 18,
+      "title": "The Rust Lang Book",
+      "link": "https://www.youtube.com/playlist?list=PLai5B987bZ9CoVR-QEIN9foz4QCJ0H2Y8",
+      "channel": {
+        "name": "Let's Get Rusty",
+        "channel_id": "UCSp-OaMpsO8K0KkOqyBl7_w",
+        "link": "https://www.youtube.com/@letsgetrusty"
+      },
+      "videos": [
+        {
+          "title": "ULTIMATE Rust Lang Tutorial! - Getting Started",
+          "length": "7:10",
+          "link": "https://www.youtube.com/watch?v=OX9HJsJUDxA&list=PLai5B987bZ9CoVR-QEIN9foz4QCJ0H2Y8"
+        },
+        {
+          "title": "Programming a Guessing Game in Rust!",
+          "length": "13:22",
+          "link": "https://www.youtube.com/watch?v=H0xBSbnQYds&list=PLai5B987bZ9CoVR-QEIN9foz4QCJ0H2Y8"
+        }
+      ],
+      "video_count": 44,
+      "thumbnail": "https://i.ytimg.com/vi/OX9HJsJUDxA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAWZwWdy65d2agorLt2YN3gZI0Dfw"
+    },
+    {
+      "position_on_page": 25,
+      "title": "Learn Rust",
+      "link": "https://www.youtube.com/playlist?list=PLO5VPQH6OWdXR8NlZt0jRbC39W_IyzS-v",
+      "channel": {
+        "name": "Smart Contract Programmer",
+        "channel_id": "UCJWh7F3AFyQ_x01VKzr9eyA",
+        "link": "https://www.youtube.com/@smartcontractprogrammer"
+      },
+      "videos": [
+        {
+          "title": "Hello Rust | Learn Rust part 1",
+          "length": "2:27",
+          "link": "https://www.youtube.com/watch?v=wq56EAYZqGg&list=PLO5VPQH6OWdXR8NlZt0jRbC39W_IyzS-v"
+        },
+        {
+          "title": "Print | Learn Rust part 2",
+          "length": "5:30",
+          "link": "https://www.youtube.com/watch?v=zlK4f7gjXhk&list=PLO5VPQH6OWdXR8NlZt0jRbC39W_IyzS-v&pp=0gcJCSQF0aJEHMZM"
+        }
+      ],
+      "video_count": 64,
+      "thumbnail": "https://i.ytimg.com/vi/wq56EAYZqGg/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCly69zaqPGYCBM9n3saX5BKLX5wA"
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=Rust+programming+tutorial&gl=us&hl=en",
+    "next": "https://www.youtube.com/results?gl=us&hl=en&search_query=Rust%20programming%20tutorial&sp=SBSCAQs1Q19IUFRKZzVla4IBCzB5NlJLaUlrNmNzggEiUEx6TWNCR2ZabzQtbnlMVGxTUkJ2bzB6alNuQ25xakhZUYIBC3JRX0o5V0g2Q0drggEiUExBc2NNYTNrS2hIakJZT1RyVDIwa3BZTU5RWDk1S1U2aYIBC2JyM0dJSVFlZWZZggELQnBQRW9aVzVJaVmCAQtST1lrOV83RHlya4IBIlBMRGJSZ1owT09FcFVrV0RHcXA5MU9EbjBkazdMUEJBVUyCASJQTFBvU2RSNDZGZ0k0MTJhSXR5SmhqMmJGNjZjdWRCNlFzggELZmxTM2NtamNvd3OCAQt0UzFQRmxUbXB1VYIBC1RTbjJ2Q052RmtVggEiUExhaTVCOTg3Ylo5Q29WUi1RRUlOOWZvejRRQ0owSDJZOIIBC01vcXRzWUxHQ0M0ggELLWlmMzhzc0RON2OCAQtTSUtqN2kyNFNNZ4IBC1RfS3JZTFc0anc4ggELTXNvY1BFWkJkLU2CASJQTE81VlBRSDZPV2RYUjhObFp0MGpSYkMzOVdfSXl6Uy12sgEGCgQIGRAC",
+    "next_page_token": "SBSCAQs1Q19IUFRKZzVla4IBCzB5NlJLaUlrNmNzggEiUEx6TWNCR2ZabzQtbnlMVGxTUkJ2bzB6alNuQ25xakhZUYIBC3JRX0o5V0g2Q0drggEiUExBc2NNYTNrS2hIakJZT1RyVDIwa3BZTU5RWDk1S1U2aYIBC2JyM0dJSVFlZWZZggELQnBQRW9aVzVJaVmCAQtST1lrOV83RHlya4IBIlBMRGJSZ1owT09FcFVrV0RHcXA5MU9EbjBkazdMUEJBVUyCASJQTFBvU2RSNDZGZ0k0MTJhSXR5SmhqMmJGNjZjdWRCNlFzggELZmxTM2NtamNvd3OCAQt0UzFQRmxUbXB1VYIBC1RTbjJ2Q052RmtVggEiUExhaTVCOTg3Ylo5Q29WUi1RRUlOOWZvejRRQ0owSDJZOIIBC01vcXRzWUxHQ0M0ggELLWlmMzhzc0RON2OCAQtTSUtqN2kyNFNNZ4IBC1RfS3JZTFc0anc4ggELTXNvY1BFWkJkLU2CASJQTE81VlBRSDZPV2RYUjhObFp0MGpSYkMzOVdfSXl6Uy12sgEGCgQIGRAC"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&gl=us&hl=en&search_query=Rust+programming+tutorial",
+    "next": "https://serpapi.com/search.json?engine=youtube&gl=us&hl=en&search_query=Rust+programming+tutorial&sp=SBSCAQs1Q19IUFRKZzVla4IBCzB5NlJLaUlrNmNzggEiUEx6TWNCR2ZabzQtbnlMVGxTUkJ2bzB6alNuQ25xakhZUYIBC3JRX0o5V0g2Q0drggEiUExBc2NNYTNrS2hIakJZT1RyVDIwa3BZTU5RWDk1S1U2aYIBC2JyM0dJSVFlZWZZggELQnBQRW9aVzVJaVmCAQtST1lrOV83RHlya4IBIlBMRGJSZ1owT09FcFVrV0RHcXA5MU9EbjBkazdMUEJBVUyCASJQTFBvU2RSNDZGZ0k0MTJhSXR5SmhqMmJGNjZjdWRCNlFzggELZmxTM2NtamNvd3OCAQt0UzFQRmxUbXB1VYIBC1RTbjJ2Q052RmtVggEiUExhaTVCOTg3Ylo5Q29WUi1RRUlOOWZvejRRQ0owSDJZOIIBC01vcXRzWUxHQ0M0ggELLWlmMzhzc0RON2OCAQtTSUtqN2kyNFNNZ4IBC1RfS3JZTFc0anc4ggELTXNvY1BFWkJkLU2CASJQTE81VlBRSDZPV2RYUjhObFp0MGpSYkMzOVdfSXl6Uy12sgEGCgQIGRAC",
+    "next_page_token": "SBSCAQs1Q19IUFRKZzVla4IBCzB5NlJLaUlrNmNzggEiUEx6TWNCR2ZabzQtbnlMVGxTUkJ2bzB6alNuQ25xakhZUYIBC3JRX0o5V0g2Q0drggEiUExBc2NNYTNrS2hIakJZT1RyVDIwa3BZTU5RWDk1S1U2aYIBC2JyM0dJSVFlZWZZggELQnBQRW9aVzVJaVmCAQtST1lrOV83RHlya4IBIlBMRGJSZ1owT09FcFVrV0RHcXA5MU9EbjBkazdMUEJBVUyCASJQTFBvU2RSNDZGZ0k0MTJhSXR5SmhqMmJGNjZjdWRCNlFzggELZmxTM2NtamNvd3OCAQt0UzFQRmxUbXB1VYIBC1RTbjJ2Q052RmtVggEiUExhaTVCOTg3Ylo5Q29WUi1RRUlOOWZvejRRQ0owSDJZOIIBC01vcXRzWUxHQ0M0ggELLWlmMzhzc0RON2OCAQtTSUtqN2kyNFNNZ4IBC1RfS3JZTFc0anc4ggELTXNvY1BFWkJkLU2CASJQTE81VlBRSDZPV2RYUjhObFp0MGpSYkMzOVdfSXl6Uy12sgEGCgQIGRAC"
+  }
+}

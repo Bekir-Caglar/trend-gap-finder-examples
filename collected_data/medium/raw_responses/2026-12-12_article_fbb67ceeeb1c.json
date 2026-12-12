@@ -1,0 +1,33 @@
+{
+  "id": "fbb67ceeeb1c",
+  "title": "One set of Helm charts for EKS and k3s: how we run Kubernetes across 70+ environments",
+  "subtitle": "At Enactor our Deployment Portal looks after 7 production environments and more than 70 UAT and development ones. Most of them run on…",
+  "author": "64cfc75cd392",
+  "publication_id": "*Self-Published*",
+  "published_at": "2026-12-12 08:28:54",
+  "last_modified_at": "2026-12-12 08:53:39",
+  "boosted_at": "",
+  "tags": [
+    "devops",
+    "kubernetes",
+    "helm",
+    "aws",
+    "platform-engineering"
+  ],
+  "topics": [
+    "programming"
+  ],
+  "claps": 0,
+  "voters": 0,
+  "word_count": 521,
+  "responses_count": 0,
+  "reading_time": 2.34937106918239,
+  "url": "https://medium.com/@bimsara.gunarathna/one-set-of-helm-charts-for-eks-and-k3s-how-we-run-kubernetes-across-70-environments-fbb67ceeeb1c",
+  "unique_slug": "one-set-of-helm-charts-for-eks-and-k3s-how-we-run-kubernetes-across-70-environments-fbb67ceeeb1c",
+  "image_url": "https://miro.medium.com/1*jf1W5WDobLUhho2JYTN4_A.png",
+  "lang": "en",
+  "is_series": false,
+  "is_locked": false,
+  "is_shortform": false,
+  "top_highlight": ""
+}

@@ -1,0 +1,786 @@
+{
+  "status": "ok",
+  "totalResults": 822,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Akshar Prabhu Desai",
+      "title": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
+      "description": "FINOS CALM treats software architecture as versioned JSON validated by JSON Schema and Spectral rules, instead of hand-drawn diagrams that go stale. This lets AI coding agents check changes against organizational patterns and controls. Current limitations inc…",
+      "url": "https://www.infoq.com/articles/architecture-as-code-finos-calm/",
+      "urlToImage": "https://res.infoq.com/articles/architecture-as-code-finos-calm/en/smallimage/architecture-as-code-finos-calm-thumbnail-1796308409925.jpg",
+      "publishedAt": "2026-12-11T09:00:00Z",
+      "content": "<ul><li>Hand-drawn architecture diagrams fall out of sync with production systems almost immediately, leaving both human engineers and AI coding agents without a reliable map of system boundaries.</l… [+23913 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Anamarija Pogorelec",
+      "title": "Should organizations be required to maintain a human-controlled kill switch for AI agents?",
+      "description": "AI agents with access to production systems write code, move data and take actions. A single misstep can expose customer data or disrupt financial systems before anyone notices, according to Harness’ The State of AI Agent Security 2026 report. Agents are over…",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/06/10124436/ai-write.webp",
+      "publishedAt": "2026-12-11T06:00:11Z",
+      "content": "AI agents with access to production systems write code, move data and take actions. A single misstep can expose customer data or disrupt financial systems before anyone notices, according to Harness … [+4415 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AdExchanger"
+      },
+      "author": null,
+      "title": "Creator Marketing’s $50 Billion Blind Spot; Food And Beverage Brands Are Cookin’ Up Agentic Offerings",
+      "description": "Why creator marketing is undervalued; CPG brands lean into agentic commerce; and Google is bringing UCP-powered checkout to YouTube ads.\nThe post Creator Marketing’s $50 Billion Blind Spot; Food And Beverage Brands Are Cookin’ Up Agentic Offerings appeared fi…",
+      "url": "http://www.adexchanger.com/daily-news-roundup/friday-11122026/",
+      "urlToImage": "https://www.adexchanger.com/wp-content/uploads/2025/05/LinkedIn-video-B2B-TikTok-dance-comic-featured.jpg",
+      "publishedAt": "2026-12-11T05:03:39Z",
+      "content": "The Creator Conundrum\r\nAdvertisers aren’t taking full advantage of creator marketing yet, but it’s hard to fix what you can’t see.\r\nA Comscore analysis released last week estimates that creator conte… [+4745 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digiday"
+      },
+      "author": "Seb Joseph",
+      "title": "Future of Marketing Briefing: Throwing the IRL party is the easy part for brands now",
+      "description": "IRL gets budget when it connects to something that can be counted. Brands that think hardest about their audience wants make that connection.",
+      "url": "https://digiday.com/marketing/future-of-marketing-briefing-throwing-the-irl-party-is-the-easy-part-for-brands-now/",
+      "urlToImage": "https://digiday.com/wp-content/uploads/sites/3/2025/11/google-ai-deal-digiday.jpg",
+      "publishedAt": "2026-12-11T05:01:00Z",
+      "content": "This Future of Marketing Briefing covers the latest in marketing for Digiday+ members and is distributed over email every Friday at 10 a.m. ET. More from the series →Somewhere in Grand Rapids, Michig… [+16958 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Mike Wheatley",
+      "title": "Agentic security startup Runlayer gets $90M in funding from Iconiq, Khosla and Microsoft bigwigs",
+      "description": "Artificial intelligence security startup Runlayer said today it has raised $90 million in funding in a round that saw the participation of some of the biggest names in the technology industry. The round was led by Iconiq and it was joined by Khosla Ventures, …",
+      "url": "https://siliconangle.com/2026/12/10/agentic-security-startup-runlayer-gets-90m-in-funding-from-iconiq-khosla-and-microsoft-bigwigs/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-11-08-09-00.png",
+      "publishedAt": "2026-12-11T01:25:36Z",
+      "content": "Artificial intelligence security startup Runlayer said today it has raised $90 million in funding in a round that saw the participation of some of the biggest names in the technology industry.\r\nThe r… [+4172 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blogspot.com"
+      },
+      "author": null,
+      "title": "Joe Marshall: DJOS: A Common Lisp Operating System on Bare Metal",
+      "description": "Ever since LMI went bankrupt I've wanted to have a Lisp Machine. I\n didn't just want to run Lisp, I wanted to run it down to the metal,\n with no C layer at the bottom. I didn't want some lame-ass unix\n kernel with a Lisp interpreter on top, I wanted 100% Lisp…",
+      "url": "http://funcall.blogspot.com/2026/12/djos-common-lisp-operating-system-on.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T00:02:27Z",
+      "content": "Ever since LMI went bankrupt I've wanted to have a Lisp Machine. I\r\n didn't just want to run Lisp, I wanted to run it down to the metal,\r\n with no C layer at the bottom. I didn't want some lame-ass u… [+21571 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Red Hat Corporate Communications",
+      "title": "Friday Five — December 11, 2026 | Red Hat",
+      "description": "What remediating 1,000+ novel vulnerabilities taught us about the era of AI-driven threatsLightwell has identified, remediated, and packaged more than 1,000 novel vulnerabilities in production Java environments, with more than 100,000 validated Java and Pytho…",
+      "url": "https://www.redhat.com/en/blog/friday-five-december-11-2026-red-hat",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-infra-pattern-2.png",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "content": "What remediating 1,000+ novel vulnerabilities taught us about the era of AI-driven threats\r\nLightwell has identified, remediated, and packaged more than 1,000 novel vulnerabilities in production Java… [+1924 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Jochen Schroder",
+      "title": "Expanding your migration paths: What’s new in Red Hat’s migration toolkit for virtualization 5",
+      "description": "As organizations navigate shifting hypervisor licensing models, aging infrastructure, and the pressure to consolidate virtualized and cloud-native estates onto a single platform, migrating virtual machines (VMs) smoothly at scale has become a top operational …",
+      "url": "https://www.redhat.com/en/blog/expanding-your-migration-paths-whats-new-red-hats-migration-toolkit-virtualization-5",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-virtualization-pattern-1.png",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "content": "As organizations navigate shifting hypervisor licensing models, aging infrastructure, and the pressure to consolidate virtualized and cloud-native estates onto a single platform, migrating virtual ma… [+6023 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Ty Borrell",
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "description": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock Ag…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/24/ML-21997-featured-image.png",
+      "publishedAt": "2026-12-10T22:29:27Z",
+      "content": "IT administrators who manage large Apple device fleets face a common challenge: the fleet data they depend on for compliance, configuration, and security is spread across APIs and management consoles… [+20846 chars]"
+    },
+    {
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "author": "Julie Bort",
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman | TechCrunch",
+      "description": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675",
+      "publishedAt": "2026-12-10T22:29:24Z",
+      "content": "Enterprise AI agent security startup Runlayer has raised a $90 million Series B at an $850 million valuation, with some of the tech industry’s heaviest hitters joining as investors, the company told … [+2265 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": "AG Press Team",
+      "title": "Google Brings Gemini Agent and Specialized Minis to Workspace Apps",
+      "description": "Google is expanding its Gemini agent into Workspace apps and introducing specialized assistants called minis. Announced December 9, the changes aim to let users delegate work spanning Gmail, Drive, Docs, Sheets, Slides and Chat instead of asking for help with…",
+      "url": "https://androidguys.com/news/google-brings-gemini-agent-and-specialized-minis-to-workspace-apps/",
+      "urlToImage": "https://i0.wp.com/androidguys.com/wp-content/uploads/2026/12/google-workspace-gemini-minis-featured.webp.jpg?fit=1600%2C800&ssl=1",
+      "publishedAt": "2026-12-10T22:00:00Z",
+      "content": "Google is expanding its Gemini agent into Workspace apps and introducing specialized assistants called minis. Announced December 9, the changes aim to let users delegate work spanning Gmail, Drive, D… [+1823 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CMSWire"
+      },
+      "author": "Jake Athey",
+      "title": "I Wrote DAM’s Obituary Last Year. I Got the Name Wrong.",
+      "description": "DAM didn’t die as a name but as a destination. Now that the library appears in chat tools and AI assistants, its rules must travel everywhere it goes.\nContinue reading...",
+      "url": "https://www.cmswire.com/digital-asset-management/i-wrote-dams-obituary-last-year-i-got-the-name-wrong/",
+      "urlToImage": "https://www.cmswire.com/-/media/d26c26ae12094a0ca6b7f46ec87aefeb.ashx?mw=1200",
+      "publishedAt": "2026-12-10T21:59:38Z",
+      "content": "<ul><li>Destination died.DAM survived as a name but not as a place people visit, and it moved outward into the chat tools and assistants where people already work.</li><li>Connection decides control.… [+11534 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitaldrops.com.br"
+      },
+      "author": "Nick F. Ellis",
+      "title": "Google lança agentes pessoais Minis e inclui modelos da Anthropic e OpenAI no Gemini Agent",
+      "description": "Google lança Gemini Minis, subagentes “fofinhos” para fazerem suas tarefas, além de incluir modelos da Anthropic e da OpenAI no Gemini Agent\nThe post Google lança agentes pessoais Minis e inclui modelos da Anthropic e OpenAI no Gemini Agent appeared first on …",
+      "url": "https://digitaldrops.com.br/2026/12/google-lanca-agentes-pessoais-minis-e-inclui-modelos-da-anthropic-e-openai-no-gemini-agent.html",
+      "urlToImage": "http://digitaldrops.com.br/wp-content/uploads/2026/12/20261210gemini_agent_google_workspace.jpg",
+      "publishedAt": "2026-12-10T20:13:52Z",
+      "content": "Posted por Nick Ellis em 10 12, 2026 em Agentes, Gemini, Google, IA\r\nGoogle lança subagentes Gemini Minis em versão pessoal e para equipes / Divulgação: Google\r\nDepois de lançar o Nano Banana 3, o Go… [+2714 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Ram Vittal",
+      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "description": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already us…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/01/ML-22117-featured-image.png",
+      "publishedAt": "2026-12-10T18:52:09Z",
+      "content": "Teams building and deploying AI models need to find, reuse, and govern the assets behind those models. Those assets are scattered across services. Tables live in the data lake, features in a feature … [+18492 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Avik Mukherjee",
+      "title": "Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment",
+      "description": "Amazon Web Services (AWS) is architected to be a secure global cloud infrastructure on which to build, migrate, and manage applications and workloads. Built to the exacting standards of the most security conscious customers around the world, we continually in…",
+      "url": "https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/09/Request-flow-draft-social.jpg",
+      "publishedAt": "2026-12-10T18:30:33Z",
+      "content": "Amazon Web Services (AWS) is architected to be a secure global cloud infrastructure on which to build, migrate, and manage applications and workloads. Built to the exacting standards of the most secu… [+19567 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anypush.app"
+      },
+      "author": "ENOMEM",
+      "title": "Show HN: Anypush – Approve AI agent actions via push notifications",
+      "description": "Claude Code, Codex, Gemini CLI or a script asks before it acts and waits up to 15 minutes for your tap. Over a remote MCP server, or one curl header.",
+      "url": "https://anypush.app/ai-agent-approvals",
+      "urlToImage": "https://anypush.app/assets/7947f086c91fee994be8ae293d318f33bca47e3aeac4d26c06cb52a62971f0b1/0",
+      "publishedAt": "2026-12-10T18:28:07Z",
+      "content": "anypush is also a remote server for the Model Context Protocol (MCP), at https://anypush.app/mcp (Streamable HTTP). Add it to your MCP client (Claude Code, Codex, Gemini CLI, Cursor, or any client th… [+1567 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
+      "description": "Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every session from nothing. They repeat mistakes, lose the reasons be…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T17:07:00Z",
+      "content": "Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every ses… [+1709 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Gilbert V Lepadatu",
+      "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "description": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause …",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22446-featured-image-1121x630.png",
+      "publishedAt": "2026-12-10T17:02:23Z",
+      "content": "Building an AI agent is getting more streamlined. Governing one is not. Who approved this agent? What is it allowed to reach? Who can pause it, and who can stop it for good? And when the agent change… [+24986 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "Tanishq Maheshwari",
+      "title": "Genie Code CLI is Generally Available: A local coding agent for data and AI",
+      "description": "* Work across local projects and Databricks: Genie Code CLI edits local files, builds resources, and runs queries and commands in your Databricks workspace.\r\n* Specialized for data and AI work: Genie Code CLI is built to work effectively with Databricks and c…",
+      "url": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
+      "urlToImage": "https://www.databricks.com/sites/default/files/2026-12/2026-12-Blog-Genie-Code-CLI-is-Generally-Available-a-local-coding-agent-for-data-and-AI-OG-1200x628-2x.png",
+      "publishedAt": "2026-12-10T16:50:00Z",
+      "content": "We are excited to announce that Genie Code CLI is now generally available. All Databricks users now have access to a local coding agent specialized for data and AI work out of the box. With zero setu… [+9494 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Buffer.com"
+      },
+      "author": "Kirsti Lang",
+      "title": "How to Post to Social Media from ChatGPT — Simple Setup Guide + Prompts",
+      "description": "ChatGPT can draft, schedule, and publish your social posts, with a little help from Buffer. Here's how to set it up in under 1 minute, plus a few handy prompts.",
+      "url": "https://buffer.com/resources/how-to-post-to-social-media-from-chatgpt/",
+      "urlToImage": "https://storage.ghost.io/c/6d/21/6d217297-aa70-41fe-b68d-e29e411dd3ed/content/images/2026/12/post-on-social-media-chatgpt.png",
+      "publishedAt": "2026-12-10T15:12:35Z",
+      "content": "Ive been posting consistently for over 100 weeks now (shout-out to Buffers Streak feature\r\n for keeping me motivated!). As a working mom and part-time creator, I've found that AI tools like ChatGPT h… [+14529 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Storagereview.com"
+      },
+      "author": "Harold Fritts",
+      "title": "Catalogic DPX 4.17 Adds Nutanix AHV Backup, Proxmox Instant Restore, and a Read-Only MCP Server",
+      "description": "Catalogic Software has released DPX 4.17, adding Nutanix AHV backup and recovery, cluster support and instant restore for Proxmox, multifactor authentication for the web interface, and a read-only Model Context Protocol (MCP) server. DPX is the company’s ente…",
+      "url": "https://www.storagereview.com/news/catalogic-dpx-4-17-nutanix-ahv-proxmox-instant-restore-mcp-server",
+      "urlToImage": "https://www.storagereview.com/wp-content/uploads/2026/12/Storagereview-catalogic-central-backup-hub.webp",
+      "publishedAt": "2026-12-10T15:08:08Z",
+      "content": "Catalogic Software has released DPX 4.17, adding Nutanix AHV backup and recovery, cluster support and instant restore for Proxmox, multifactor authentication for the web interface, and a read-only Mo… [+3546 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Studyyourdata.com"
+      },
+      "author": "epivaral",
+      "title": "How I Built RAG for My Accounting App: Lessons Learned",
+      "description": "A month ago I wrote about how I built RAG for my accounting app on Bedrock and pgvector: three knowledge sources, SQL for values or exact matches, vectors for...\nThe post How I Built RAG for My Accounting App: Lessons Learned appeared first on SQLServerCentra…",
+      "url": "https://www.studyyourdata.com/2026/12/how-i-built-rag-for-my-accounting-app.html",
+      "urlToImage": "https://www.sqlservercentral.com/wp-content/uploads/2026/12/chat-typo.png",
+      "publishedAt": "2026-12-10T14:30:00Z",
+      "content": "A month ago I wrote about how I built RAG for my accounting app on Bedrock and pgvector: three knowledge sources, SQL for values or exact matches, vectors for meaning, and a deterministic check on ev… [+14128 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Oreilly.com"
+      },
+      "author": "Michelle Smith",
+      "title": "Beyond the Book: An Illustrated Guide to AI Agents",
+      "description": "Maarten Grootendorst and Jay Alammar’s collaboration began with a conversation about an open source tool and led to two books, including An Illustrated Guide to AI Agents. In this episode of Beyond the Book, they talk with host Vicki Reyzelman about how conte…",
+      "url": "https://www.oreilly.com/radar/beyond-the-book-an-illustrated-guide-to-ai-agents/",
+      "urlToImage": "https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/USE_THIS_beyond-the-book-radar-1600x840-copy.png",
+      "publishedAt": "2026-12-10T14:00:54Z",
+      "content": "Maarten Grootendorst and Jay Alammars collaboration began with a conversation about an open source tool and led to two books, including An Illustrated Guide to AI Agents. In this episode of Beyond th… [+28122 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Duncan Riley",
+      "title": "Exclusive: Arcjet extends runtime security to shadow AI, agent identity and content moderation",
+      "description": "Runtime security company Arcjet Labs Inc. today announced a series of new products intended to give companies one set of rules for every artificial intelligence agent they use, build or encounter. Among the new offerings are shadow AI discovery and governance…",
+      "url": "https://siliconangle.com/2026/12/10/exclusive-arcjet-extends-runtime-security-to-shadow-ai-agent-identity-and-content-moderation/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/09/arcjet.png",
+      "publishedAt": "2026-12-10T14:00:44Z",
+      "content": "Runtime security company Arcjet Labs Inc. today announced a series of new products intended to give companies one set of rules for every artificial intelligence agent they use, build or encounter.\r\nA… [+5581 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Paul Gillin",
+      "title": "Exclusive: Speakeasy introduces ‘Okta for agents’ to manage identities",
+      "description": "Artificial intelligence governance startup Speakeasy Development Inc. today introduced an identity management module designed specifically for AI agents, addressing a growing security issue as enterprises deploy autonomous software that doesn’t fit traditiona…",
+      "url": "https://siliconangle.com/2026/12/10/exclusive-speakeasy-introduces-okta-for-agents/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2025/05/zerveaiagents.png",
+      "publishedAt": "2026-12-10T14:00:03Z",
+      "content": "Artificial intelligence governance startup Speakeasy Development Inc. today introduced an identity management module designed specifically for AI agents, addressing a growing security issue as enterp… [+5811 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Marta Majchrzak Alina Minias Lidia Fiedorowicz Ewa Augustynowicz-Kopeć Anna Kubiak-Szeligowska Jarosław Dziadek Zana Kacaniku Florin Ahmeti Rrezarta Bajrami Paweł Parniewski",
+      "title": "Exploring inter-TRS sequence diversity in Mycobacterium tuberculosis using TRS-omix: Discovery of a lineage-associated marker",
+      "description": "Background Molecular typing of Mycobacterium tuberculosis is essential for transmission tracking and epidemiological surveillance. For this purpose, we used DNA sequences located between trinucleotide motifs (TRS), which have not attracted much interest so fa…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364448",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364448.g005&size=inline",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "content": "Citation: Majchrzak M, Minias A, Fiedorowicz L, Augustynowicz-Kope E, Kubiak-Szeligowska A, Dziadek J, et al. (2026) Exploring inter-TRS sequence diversity in Mycobacterium tuberculosis using TRS-omi… [+49805 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Isabel du Randt, Wenlong C. Chen, Irene Namara, Luicer A. Ingasia Olubayo, Alexander J. Mentzer, Mazvita Muchengeti, Chantal B. de Villiers, Rob Newton, Freddy Sitas, Debbie Bradshaw, Tim Waterboer, June Fabian, Segun Fatumo, Michèle Ramsay, Christopher G. Mathew, Jean-Tristan Brandenburg",
+      "title": "CCR5 regulatory variants associated with HIV-1 infection status in sub-Saharan African populations: A genome-wide association study",
+      "description": "Author summary  Why was this study done?   Genetic differences between people may contribute to variation in HIV-1 infection, but much of the existing research has focused on populations of European ancestry.   African populations are genetically diverse and …",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005313",
+      "urlToImage": "https://journals.plos.org/plosmedicine/article/figure/image?id=10.1371/journal.pmed.1005313.g004&size=inline",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "content": "Citation: du Randt I, Chen WC, Namara I, Olubayo LAI, Mentzer AJ, Muchengeti M, et al. (2026) CCR5 regulatory variants associated with HIV-1 infection status in sub-Saharan African populations: A gen… [+64380 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Jie Zhang, Shuo Wang",
+      "title": "Neural manifolds dynamically encode and transform visual category and attentional information to support human goal-directed visual search",
+      "description": "How attention, memory, and visual representations are integrated across neural populations to support goal-directed behavior remains poorly understood. This study shows that neural manifolds in the human medial temporal and medial frontal cortices jointly enc…",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004097",
+      "urlToImage": "https://journals.plos.org/plosbiology/article/figure/image?id=10.1371/journal.pbio.3004097.g007&size=inline",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "content": "Citation: Zhang J, Wang S (2026) Neural manifolds dynamically encode and transform visual category and attentional information to support human goal-directed visual search. PLoS Biol 24(12):\r\n e30040… [+66638 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Guillermo Bustos-Pérez, Shannon P. McPherron",
+      "title": "What secondary flakes tells us about flake fracture and the prediction of flake mass",
+      "description": "Flakes are the primary component of lithic assemblages. Understanding the relationship between variables controlled by past knappers and flake mass is fundamental for reduction studies, understanding aspects of skill, learning, and technological design of sto…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364281",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364281.g008&size=inline",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "content": "1. Introduction\r\nLithic flakes are present since the earliest stone tool industries [14], up until modern stone tool users [511], and they are the main component of Paleolithic stone tools assemblage… [+62383 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "João Octávio Sales Passos, Marcelo Victor dos Santos Alves, Antônio Felipe Cavalcante, Shayanne Moura, Kássio M. G. Lima, Rodrigo Pegado",
+      "title": "Exploratory analysis between fibromyalgia symptoms and ATR-FTIR blood spectroscopy using chemometrics: A proof-of-concept study",
+      "description": "Fibromyalgia typically involves pain, fatigue, and mood disruptions, often necessitating over two years and around four medical consultations for diagnosis. The combination of spectroscopy and chemometric techniques holds promise as a cost-effective and accur…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364428",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364428.g002&size=inline",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "content": "Abstract\r\nFibromyalgia typically involves pain, fatigue, and mood disruptions, often necessitating over two years and around four medical consultations for diagnosis. The combination of spectroscopy … [+47481 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Frank Barreiro Sanchez, Leidy Yovana Urbano, Juan Sebastián Cuellar, Roberto Losada, Juan Sebastián Henao, Henry Ostos Alfonso, Jairo Antonio Rodriguez",
+      "title": "Seroprevalence of Toxoplasma gondii among pregnant women attending hospital Universitario Hernando Moncaleano Perdomo in Neiva, Huila, Colombia",
+      "description": "Author summary Toxoplasmosis is a widespread parasitic infection that usually causes no symptoms in healthy adults, but primary infection during pregnancy can be transmitted to the fetus and lead to severe congenital ocular or neurological disease. In Colombi…",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0013841",
+      "urlToImage": "https://journals.plos.org/plosntds/article/figure/image?id=10.1371/journal.pntd.0013841.t001&size=inline",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "content": "Abstract\r\nBackground\r\nToxoplasma gondii is a globally distributed protozoan parasite. Although infection is typically asymptomatic in immunocompetent individuals, primary maternal infection during pr… [+21116 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ollyconn.com"
+      },
+      "author": "romania1",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "description": "I had six bricked Google WiFi pucks. Claude was sure five of them needed a $30 SPI programmer and an older coreboot that nobody publishes. I was poking around the open case looking for any other angle when I noticed a silver screw with a conductive washer nex…",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "urlToImage": "https://ollyconn.com/assets/img/og/unbricking-six-google-wifi-pucks.png",
+      "publishedAt": "2026-12-10T08:34:00Z",
+      "content": "I had six bricked Google WiFi pucks. Claude was sure five of them needed a $30 SPI programmer and an older coreboot that nobody publishes. I was poking around the open case looking for any other angl… [+23452 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Andro.io"
+      },
+      "author": "tkachenko",
+      "title": "Show HN: Free MCP server for getting Google Play appdata",
+      "description": "I've run andro.io an Android apps catalog for years. I exposed it as a\npublic MCP server so you can analyse Google Play from your own agent like\nClaude, ChatGPT, Cursor or any MCP client.\n\nComments URL: https://news.ycombinator.com/item?id=50835013\nPoints: 2\n…",
+      "url": "https://mcp.andro.io/",
+      "urlToImage": "https://cdn.andro.io/static/imgs/logo-io_512.png",
+      "publishedAt": "2026-12-10T07:53:31Z",
+      "content": "Model Context Protocol · Streamable HTTP\r\n Give your AI assistant live access to the Andro.io Android app catalog.\r\n It can search apps, read app details, check category top charts and look up develo… [+3942 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Tenzir, Sponsored",
+      "title": "Product showcase: Tenzir gives analysts and AI agents clean, complete security data",
+      "description": "Security data is scattered. Logs arrive in dozens of formats across SIEMs, data lakes, EDR consoles, and cold archives, split between tools charging by the gigabyte and tools keeping only days of history. As AI agents join the SOC to triage alerts and investi…",
+      "url": "https://www.helpnetsecurity.com/2026/12/10/product-showcase-tenzir-security-data-pipeline-platform/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/08102448/tenzir-security_data_pipeline_platform.webp",
+      "publishedAt": "2026-12-10T07:00:38Z",
+      "content": "Security data is scattered. Logs arrive in dozens of formats across SIEMs, data lakes, EDR consoles, and cold archives, split between tools charging by the gigabyte and tools keeping only days of his… [+6045 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Skepticalscience.com"
+      },
+      "author": null,
+      "title": "Skeptical Science New Research for Week #50 2026",
+      "description": "Open access notables\n\nGlobal Drought Synchronization Intensifies With Severity and Expands Over Time, Duhaylungsod et al., Earth s Future\n\nDroughts are increasingly recognized not only as localized hazards but also as synchronized, transboundary phenomena wit…",
+      "url": "https://skepticalscience.com/new_research_2026_50.html",
+      "urlToImage": "https://skepticalscience.com/public/assets/images/og/button_sks_200.jpg",
+      "publishedAt": "2026-12-10T06:52:15Z",
+      "content": "Posted on 10 December 2026 by \r\nOpen access notables\r\nGlobal Drought Synchronization Intensifies With Severity and Expands Over Time, Duhaylungsod et al., Earth s Future\r\nDroughts are increasingly re… [+60809 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Business Standard"
+      },
+      "author": "Harsh Shivam",
+      "title": "Nothing Ear (note) bring AI note-taking to wireless earbuds at $199",
+      "description": "Nothing Ear Note Price, Nothing AI Ear Note Launch: Nothing's Ear (note) combines wireless audio with AI-powered recording, transcription and meeting summaries. Its charging case features built-in microphones to capture conversations",
+      "url": "https://www.business-standard.com/technology/gadgets/nothing-ear-note-bring-ai-note-taking-to-wireless-earbuds-at-199-126121000379_1.html",
+      "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/10/full/1796884991-7724.jpg",
+      "publishedAt": "2026-12-10T06:45:11Z",
+      "content": "Nothing's Ear (note) combines wireless audio with AI-powered recording, transcription and meeting summaries. Its charging case features built-in microphones to capture conversations\r\nNothing Ear (not… [+3802 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mdpi.com"
+      },
+      "author": "Hajnal Finta",
+      "title": "Stated Interest in Diabetes Risk-Assessment Applications: A Cross-Sectional Digital Health Informatics Pilot Study",
+      "description": "Background/Objectives: This exploratory cross-sectional pilot study examined the use of health applications, stated interest in a hypothetical diabetes risk-assessment application, and perceived barriers among online respondents in Romania. Methods: A total o…",
+      "url": "https://www.mdpi.com/2076-3417/16/24/12238",
+      "urlToImage": "https://mdpi-res.com/img/journals/applsci-logo-social.png?c706cab522490ca4",
+      "publishedAt": "2026-12-10T06:16:16Z",
+      "content": "1Department of Public Health and Health Management, George Emil Palade University of Medicine, Pharmacy, Science and Technology of Targu Mures, 38 Gheorghe Marinescu Street, 540136 Targu Mures, Roman… [+63740 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digiday"
+      },
+      "author": "Jessica Davies",
+      "title": "Reuters is building a market for its journalism in enterprise AI",
+      "description": "Reuters wants businesses’ AI agents to become a new kind of customer for its journalism, and is exploring how to verify their activity and secure fair compensation.",
+      "url": "https://digiday.com/media/reuters-is-building-a-market-for-its-journalism-in-enterprise-ai/",
+      "urlToImage": "https://digiday.com/wp-content/uploads/sites/3/2026/09/congress-bots-digiday.jpg",
+      "publishedAt": "2026-12-10T05:01:00Z",
+      "content": "Reuters wants businesses AI agents to become a new kind of customer for its journalism, and is exploring how to verify their activity and secure fair compensation.The strategy, which Reuters calls it… [+6373 chars]"
+    },
+    {
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "author": "Ivan Mehta",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei | TechCrunch",
+      "description": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/12/11_16x9.jpg?resize=1200,675",
+      "publishedAt": "2026-12-10T02:02:41Z",
+      "content": "London-based hardware startup Nothing has been around for more than five years. In that time, it has released multiple smartphones, spun off a budget brand, and raised more than $450 million, reachin… [+7241 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Clojuriststogether.org"
+      },
+      "author": "Clojurists Together",
+      "title": "Vote on 2027 Annual Funding",
+      "description": "It Is Up To You to Decide Who Will Receive Funding",
+      "url": "https://www.clojuriststogether.org/news/vote-on-2027-annual-funding/",
+      "urlToImage": "https://www.clojuriststogether.org/logos/ct-logo-cropped.png",
+      "publishedAt": "2026-12-10T02:00:00Z",
+      "content": "Greetings Clojurists Together Members!\nWe put out the call - and were inundated with applications for 2027 Annual Funding! We received 29 applications. The board reviewed and has decided to present 1… [+68970 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Sagar Kewalramani, Mokhtar Alarhabi",
+      "title": "Dell, Red Hat, and OpenAI collaborate to bring Codex to Dell AI Factory",
+      "description": "Dell Technologies, Red Hat, and OpenAI are delivering a reference architecture that brings Codex to Dell AI Factory running inside a governed Red Hat OpenShift Dev Spaces workspace. Developers keep working through familiar Codex clients, while Dev Spaces prov…",
+      "url": "https://www.redhat.com/en/blog/dell-red-hat-and-openai-collaborate-bring-codex-dell-ai-factory",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-AI-ML-illoB-teal.png",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "content": "Dell Technologies, Red Hat, and OpenAI are delivering a reference architecture that brings Codex to Dell AI Factory running inside a governed Red Hat OpenShift Dev Spaces workspace. Developers keep w… [+14738 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Michele Kelley, Marty Turner",
+      "title": "Introducing AI skills for Red Hat Ansible Automation Platform",
+      "description": "AI assistants are beginning to work alongside IT teams, not just answer their questions. With the MCP server for Red Hat Ansible Automation Platform, an AI assistant can connect to the platform, inherit the user’s role-based access controls (RBACs), and acces…",
+      "url": "https://www.redhat.com/en/blog/introducing-ai-skills-red-hat-ansible-automation-platform",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-automation-illoA-teal.png",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "content": "AI assistants are beginning to work alongside IT teams, not just answer their questions. With the MCP server for Red Hat Ansible Automation Platform, an AI assistant can connect to the platform, inhe… [+5498 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Lukas Vrabec, Amy Ralph",
+      "title": "Troubleshooting SELinux with AI",
+      "description": "You know the situation: you deploy an application, change a few configuration options, and start troubleshooting. Why isn’t it working?An application can’t read a file, or a service fails to start. You check the audit log and discover that Security-Enhanced L…",
+      "url": "https://www.redhat.com/en/blog/troubleshooting-selinux-ai",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-AI-ML-illoB-teal.png",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "content": "You know the situation: you deploy an application, change a few configuration options, and start troubleshooting. Why isnt it working?\r\nAn application cant read a file, or a service fails to start. Y… [+5252 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wordpress.org"
+      },
+      "author": "Jeffrey Paul",
+      "title": "X-post: Introducing the WordPress Abilities Composer Package",
+      "description": "The new WordPress Abilities package provides plugins with Abilities API integrations for Core WordPress entities.",
+      "url": "https://make.wordpress.org/ai/2026/12/09/introducing-the-wordpress-abilities-composer-package/",
+      "urlToImage": "https://s.w.org/images/home/wordpress-default-ogimage.png",
+      "publishedAt": "2026-12-09T23:15:51Z",
+      "content": "As part of the AI Building Blocks for WordPress initiative, WordPress 6.9 introduced the Abilities APIAbilities APIA core WordPress API (introduced in 6.9) that creates a central registry of capabili… [+14045 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sspnet.org"
+      },
+      "author": "Jacklyn Lord",
+      "title": "Access Innovations Launches Powerful New Platform Connecting AI Agents with Authoritative Knowledge To Work With Information in Context",
+      "description": "The post Access Innovations Launches Powerful New Platform Connecting AI Agents with Authoritative Knowledge To Work With Information in Context appeared first on Society for Scholarly Publishing.",
+      "url": "https://www.sspnet.org/access-innovations-launches-powerful-new-platform-connecting-ai-agents-with-authoritative-knowledge-to-work-with-information-in-context/",
+      "urlToImage": "https://www.sspnet.org/wp-content/uploads/og-1200x630-news_release_member.png",
+      "publishedAt": "2026-12-09T23:12:17Z",
+      "content": "Access Innovations, Inc., the leader in knowledge organization, taxonomy management and semantic technology, has launched Taxonomy Gateway, a powerful new platform that provides the semantic infrastr… [+3649 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sspnet.org"
+      },
+      "author": "Jacklyn Lord",
+      "title": "The Company of Biologists, the American Association of Critical-Care Nurses, IWA Publishing, and Duke University Press Join Silverchair’s Research Bridge Pilot",
+      "description": "The post The Company of Biologists, the American Association of Critical-Care Nurses, IWA Publishing, and Duke University Press Join Silverchair’s Research Bridge Pilot appeared first on Society for Scholarly Publishing.",
+      "url": "https://www.sspnet.org/the-company-of-biologists-the-american-association-of-critical-care-nurses-iwa-publishing-and-duke-university-press-join-silverchairs-research-bridge-pilot/",
+      "urlToImage": "https://www.sspnet.org/wp-content/uploads/og-1200x630-news_release_member.png",
+      "publishedAt": "2026-12-09T23:04:51Z",
+      "content": "Silverchair today announced that the Company of Biologists, American Association of Critical-Care Nurses (AACN), IWA Publishing, and Duke University Press have joined Research Bridge, the six-month p… [+3142 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "ZDNet"
+      },
+      "author": "David Gewirtz",
+      "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
+      "description": "The new plugin can categorize transactions, reconcile bank accounts, and manage bills – but as a long-time Claude and QuickBooks user, I have concerns.",
+      "url": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
+      "urlToImage": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2264430514.jpg?resize=1200,675",
+      "publishedAt": "2026-12-09T19:58:53Z",
+      "content": "<ul><li>Claude can now reconcile accounts and update QuickBooks records.</li><li>Intuits Accountant Suite brings client books into Claude.</li><li>My year-end cleanup shows why Id review every AI cha… [+8655 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "American Express Adds AI-Powered Travel and Dining Discovery Tools",
+      "description": "American Express is expanding its use of artificial intelligence across its travel and dining platforms, introducing new tools designed to help cardholders discover hotels, plan trips and find restaurants based on their individual preferences. The company on …",
+      "url": "https://www.pymnts.com/credit-cards/2026/american-express-adds-ai-powered-travel-and-dining-discovery-tools/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/12/American-Express-AI-travel.jpeg",
+      "publishedAt": "2026-12-09T19:49:19Z",
+      "content": "American Express is expanding its use of artificial intelligence across its travel and dining platforms, introducing new tools designed to help cardholders discover hotels, plan trips and find restau… [+2465 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Droid Life"
+      },
+      "author": "Tim",
+      "title": "Gemini and Google Home Pick Up Big December Update",
+      "description": "Google is beginning to push one of its large Gemini for Home x Google Home updates this week. Inside, there are updates for nearly every aspect of the platform, including the Voice Assistant, general fixes and improvements, updates for the Google Home, as wel…",
+      "url": "https://www.droid-life.com/2026/12/09/gemini-and-google-home-pick-up-big-december-update/",
+      "urlToImage": "https://www.droid-life.com/wp-content/uploads/2026/06/Google-Home-Speaker-1.jpg",
+      "publishedAt": "2026-12-09T19:24:24Z",
+      "content": "Google is beginning to push one of its large Gemini for Home x Google Home updates this week. Inside, there are updates for nearly every aspect of the platform, including the Voice Assistant, general… [+7492 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Microsoft.com"
+      },
+      "author": "Maneesh Sah, Aung Oo",
+      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+      "description": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and …",
+      "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+      "urlToImage": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/AI-value-infrastructure-2.jpg",
+      "publishedAt": "2026-12-09T18:00:00Z",
+      "content": "A durable foundation for the workloads enterprises run today and the AI applications and agents they are building next.\r\nFor years, Azure Storage has been the file system of Azure, the worlds compute… [+12152 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Preethi C N",
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+      "description": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22512-featured-image-1121x630.png",
+      "publishedAt": "2026-12-09T17:59:36Z",
+      "content": "Last week at AWS re:Invent, we expanded AgentCore payments, a capability of Amazon Bedrock AgentCore, to support agentic commerce. AgentCore payments has been generally available since August for age… [+13511 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Oreilly.com"
+      },
+      "author": "Tim O’Reilly",
+      "title": "Reclaiming Our Freedom in the AI Era",
+      "description": "I delivered this speech as a recorded video due to the time difference from Australia where I was at the time. It was recorded with no audience, and on reviewing it, I find it a bit stilted. I wish I’d had the chance to deliver it live, with the fire it deser…",
+      "url": "https://www.oreilly.com/radar/reclaiming-our-freedom-in-the-ai-era/",
+      "urlToImage": "https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/Reclaiming-our-freedom-in-the-AI-era-1600x817.png",
+      "publishedAt": "2026-12-09T16:55:05Z",
+      "content": "I delivered this speech as a recorded video due to the time difference from Australia where I was at the time. It was recorded with no audience, and on reviewing it, I find it a bit stilted. I wish I… [+14583 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Mike Wheatley",
+      "title": "Startup AgentPhone raises $4.5M to fix up AI agents with their own phone numbers",
+      "description": "Autonomous artificial intelligence agents can resolve customer complaints, negotiate deals and book flights on behalf of their users with few problems these days. But ask them to pick up the phone and make a call, and suddenly things fall apart, because they …",
+      "url": "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-07-10-45-28.png",
+      "publishedAt": "2026-12-09T16:00:55Z",
+      "content": "Autonomous artificial intelligence agents can resolve customer complaints, negotiate deals and book flights on behalf of their users with few problems these days. But ask them to pick up the phone an… [+5714 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fortinet.com"
+      },
+      "author": "Kyle Cheung Vijay Dontharaju, Chris Borales",
+      "title": "Beyond Traditional Attack Tools: Investigating the Network Behavior of AI-Driven Attacks",
+      "description": "Fortinet lab tests show how AI agents generate attack tools and adapt their tactics—and how FortiNDR detects the network behaviors behind these attacks.…",
+      "url": "https://www.fortinet.com/blog/industry-trends/beyond-traditional-attack-tools-investigating-network-behavior-of-ai-driven-attacks",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T16:00:00Z",
+      "content": "AI is reshaping how attackers build tools and conduct operations. Beyond generating phishing lures and malicious code, AI agents can automate reconnaissance, troubleshoot failures, and adapt tactics … [+7026 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Infosecurity Magazine"
+      },
+      "author": "Alessandro Mascellino",
+      "title": "Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools",
+      "description": "Planted log entries could trick AI coding assistants into sending Kong credentials to attackers",
+      "url": "https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/",
+      "urlToImage": "https://assets.infosecurity-magazine.com/webpage/og/11b17f14-27fb-42c3-81f3-1f3cab3a7186.jpg",
+      "publishedAt": "2026-12-09T16:00:00Z",
+      "content": "Researchers have shown how a flaw in Kong's Model Context Protocol (MCP) server let attackers turn developers' AI coding assistants against them, potentially exposing credentials from API gateway con… [+2564 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Storagereview.com"
+      },
+      "author": "Tom Fenton",
+      "title": "AWS re:Invent 2026 Recap Part 2: Agent-Ready Aurora, EBS Adaptive Volumes, and CPU Inference on Xeon M9i",
+      "description": "AWS re:Invent 2026 drew more than 60,000 attendees to Las Vegas, and we covered the show in partnership with Intel. Its second half moved from the CEO keynote to the data, networking, and storage layers under AI agents. Part 1 of our recap covered VMware Clou…",
+      "url": "https://www.storagereview.com/news/aws-reinvent-2026-recap-part-2",
+      "urlToImage": "https://www.storagereview.com/wp-content/uploads/2026/12/Photo11-scaled.jpg",
+      "publishedAt": "2026-12-09T15:30:40Z",
+      "content": "AWS re:Invent 2026 drew more than 60,000 attendees to Las Vegas, and we covered the show in partnership with Intel. Its second half moved from the CEO keynote to the data, networking, and storage lay… [+17443 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thurrott.com"
+      },
+      "author": "Laurent Giret",
+      "title": "Google’s New Gemini Agent is Rolling Out to Workspace Customers",
+      "description": "Google is rolling out a new Gemini agent for Google Workspace enterprise customers that can connect to other data sources and use AI models from Anthropic and OpenAI.\nThe post Google’s New Gemini Agent is Rolling Out to Workspace Customers appeared first on T…",
+      "url": "https://www.thurrott.com/a-i/344691/googles-new-gemini-agent-is-rolling-out-to-workspace-customers",
+      "urlToImage": "https://thurrott-assets.nyc3.digitaloceanspaces.com/web/wp-content/uploads/sites/2/2026/12/Google-Workspace-Gemini-agent.jpg",
+      "publishedAt": "2026-12-09T15:24:24Z",
+      "content": "Google is starting to roll out a new Gemini agent to Google Workspace enterprise customers that can perform multi-step actions in the background. This new Gemini agent can also work in tandem with mi… [+1861 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Forkast.news"
+      },
+      "author": "Blair Hayes",
+      "title": "Red Hat AI 3.6 maps agent control across three layers",
+      "description": "Red Hat says MCP Gateway and lifecycle management are expected to reach GA with AI 3.6, while OpenShell and new AI Gateway capabilities are Technology Preview. The release is expected later in December.",
+      "url": "https://forkast.news/red-hat-ai-3-6-maps-agent-control-across-three-layers/",
+      "urlToImage": "https://forkast.news/wp-content/uploads/2026/12/red-hat-ai-3-6-agent-controls-20261209-ea0cce6b-1024x687.jpg",
+      "publishedAt": "2026-12-09T15:14:36Z",
+      "content": "Red Hat has announced Red Hat AI 3.6, a release expected to be generally available later in December. The announcement describes three components at different points in an agent workflow: OpenShell f… [+4259 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "hackernoon.com"
+      },
+      "author": "Varonis",
+      "title": "Cookie Monster: Kwiba no kongera kugaragaza icyizere muri Okta",
+      "description": "Menya uburyo Varonis yakoresheje uburyo bwa MCP bushukana kugira ngo yerekane ko Okta yibwe, ikoreshwa nabi rya token za OAuth, n'akamaro ko kurinda imyitozo.",
+      "url": "https://hackernoon.com/lang/rw/cookie-monster-stealing-and-replaying-trust-in-okta",
+      "urlToImage": "https://hackernoon.imgix.net/images/InxBRjRIs6M1kdhuWcyNHiiUrxm1-c983bku.jpeg",
+      "publishedAt": "2026-12-09T14:46:54Z",
+      "content": "Ibimenyetso byigitekerezo cya Varonis Threat Labs bigaragaza uburyo kwishyira hamwe kwa MCP mu buryo butari bwo bishobora gutuma habaho kwibwa kwabantu mu gihe cyimibonano mpuzabitsina.\r\n Ibintu by'i… [+18878 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Mike Wheatley",
+      "title": "Google unleashes Gemini agent to transform the way people get work done",
+      "description": "Google LLC is making good on its promise to transform the way businesses get work done with the global rollout of its highly anticipated Gemini agent tool announced two months earlier. Gemini agent is now being made available to Google customers globally. In …",
+      "url": "https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Minis-800x518.gif",
+      "publishedAt": "2026-12-09T14:30:01Z",
+      "content": "Google LLC is making good on its promise to transform the way businesses get work done with the global rollout of its highly anticipated Gemini agent tool announced two months earlier.\r\nGemini agent … [+7972 chars]"
+    }
+  ]
+}

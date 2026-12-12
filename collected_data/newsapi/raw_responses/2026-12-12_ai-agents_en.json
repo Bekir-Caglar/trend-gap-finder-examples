@@ -1,0 +1,786 @@
+{
+  "status": "ok",
+  "totalResults": 7081,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Olga Bedrina",
+      "title": "TeamCity vs. GitHub Actions: Which CI/CD Tool Fits Your Team?",
+      "description": "GitHub Actions is the default CI/CD tool for many teams on GitHub, and for good reason: it’s already there, it takes minutes to set up, and there’s an action for almost everything. TeamCity is a dedicated CI/CD solution from JetBrains that runs in the cloud o…",
+      "url": "https://blog.jetbrains.com/teamcity/2026/12/teamcity-vs-github-actions/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/11/TC-social-BlogSocialShare-1280x720-19.png",
+      "publishedAt": "2026-12-11T09:00:30Z",
+      "content": "GitHub Actions is the default CI/CD tool for many teams on GitHub, and for good reason: it’s already there, it takes minutes to set up, and there’s an action for almost everything.\r\nTeamCity is a ded… [+27205 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Akshar Prabhu Desai",
+      "title": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
+      "description": "FINOS CALM treats software architecture as versioned JSON validated by JSON Schema and Spectral rules, instead of hand-drawn diagrams that go stale. This lets AI coding agents check changes against organizational patterns and controls. Current limitations inc…",
+      "url": "https://www.infoq.com/articles/architecture-as-code-finos-calm/",
+      "urlToImage": "https://res.infoq.com/articles/architecture-as-code-finos-calm/en/smallimage/architecture-as-code-finos-calm-thumbnail-1796308409925.jpg",
+      "publishedAt": "2026-12-11T09:00:00Z",
+      "content": "<ul><li>Hand-drawn architecture diagrams fall out of sync with production systems almost immediately, leaving both human engineers and AI coding agents without a reliable map of system boundaries.</l… [+23913 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Adweek"
+      },
+      "author": "Mitchell Parton",
+      "title": "American Express Brings Cardholder Shopping Deals to ChatGPT",
+      "description": "Amex Offers had 464 million U.S. enrollments in 2025.",
+      "url": "https://www.adweek.com/commerce/american-express-brings-cardholder-shopping-deals-to-chatgpt/",
+      "urlToImage": "https://static-www.adweek.com/wp-content/uploads/2026/12/ChatGPT-Amex.jpg?w=1600&h=680&crop=1",
+      "publishedAt": "2026-12-11T09:00:00Z",
+      "content": "One of the best-known credit card brands is bringing a popular cardholder benefit into ChatGPT.\n\n\n\nEligible American Express U.S. cardholders can now use a plug-in in ChatGPT to connect their account… [+2885 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Unity.com"
+      },
+      "author": null,
+      "title": "SimpleVAT Crowd – GPU Crowds with Instancing & LOD for URP by Eduardo Fernandes",
+      "description": "Render tens of thousands of animated characters in URP with no GameObjects: GPU culling, LOD and indirect instancing for SimpleVAT, with a spawner and a steering sample. Requires SimpleVAT.VAT Crowd• Up to 1,048,576 instances per component, no GameObjects; th…",
+      "url": "https://assetstore.unity.com/packages/tools/animation/simplevat-crowd-gpu-crowds-with-instancing-lod-for-urp-430590",
+      "urlToImage": "https://assetstorev1-prd-cdn.unity3d.com/key-image/1d775380-9ad7-4327-aad6-4369c6715e68.jpg",
+      "publishedAt": "2026-12-11T08:51:09Z",
+      "content": "Over 11,000 five-star assets\r\nRated by 85,000+ customers\r\nSupported by 100,000+ forum members\r\nEvery asset moderated by Unity"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BusinessLine"
+      },
+      "author": "AP- PTI",
+      "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
+      "description": "Cyber attacks in at least 17 US states over the last week have affected state payroll systems and prevented people from collecting unemployment on time",
+      "url": "https://www.thehindubusinessline.com/news/world/cyberattacks-are-hitting-state-agencies-many-have-lost-grant-funding-for-web-security/article71802841.ece",
+      "urlToImage": "https://bl-i.thgim.com/public/incoming/o7eb7e/article71701417.ece/alternates/LANDSCAPE_1200/IMG_Cyber_security_IT_en_2_1_5RDQ8R98.jpg",
+      "publishedAt": "2026-12-11T08:48:01Z",
+      "content": "Cyberattacks disrupting government agencies around the US are highlighting the vulnerability of the state and local websites, portals and systems that run daily life in the US, from paying unemployed… [+5728 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Cisco product chief says he’s already sending his AI agent to meetings—and it’s only a matter of time before clones are running them for you",
+      "description": "Hate wasting time in pointless meetings? Their days may be numbered. Or at least your attendance might be. Cisco’s president and chief product officer, Jeetu Patel, says AI agents can already be invited into meetings—and it won’t be long before they’re the on…",
+      "url": "https://biztoc.com/x/761eb77923c1f1b4",
+      "urlToImage": "https://cdn.biztoc.com/761eb77923c1f1b4_s.webp",
+      "publishedAt": "2026-12-11T08:39:04Z",
+      "content": "Hate wasting time in pointless meetings? Their days may be numbered. Or at least your attendance might be. Ciscos president and chief product officer, Jeetu Patel, says AI agents can already be invit… [+136 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "41% of companies let AI agents approve major decisions. Only 6% can reliably catch and undo mistakes",
+      "description": "Companies are handing AI agents real authority, and almost all of them have already watched one misfire. A new EY survey, “The agentic AI paradox: control isn’t a brake, it’s an accelerator,” finds that 99% of organizations using AI agents reported at least o…",
+      "url": "https://biztoc.com/x/7ad99493066ec7ba",
+      "urlToImage": "https://cdn.biztoc.com/7ad99493066ec7ba_s.webp",
+      "publishedAt": "2026-12-11T08:38:43Z",
+      "content": "Companies are handing AI agents real authority, and almost all of them have already watched one misfire. A new EY survey, The agentic AI paradox: control isnt a brake, its an accelerator, finds that … [+141 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Glenngillen.com"
+      },
+      "author": null,
+      "title": "Show HN: Tf – DX improvements for Terraform output",
+      "description": "I used to use Terraform Cloud a lot (I led Product for Terraform for a while), and there were a number of DX/UX and workflow niceties around seeing progress and what changes were being proposed that I missed when I couldn't justify the price changes and migra…",
+      "url": "https://glenngillen.com/thoughts/terraform-wrapper-tf/",
+      "urlToImage": "https://glenngillen.com/thoughts/terraform-wrapper-tf/cover.jpg",
+      "publishedAt": "2026-12-11T08:30:57Z",
+      "content": "Most of the risk in running Terraform sits in one moment: you read a plan, then you type yes. The plan is the only warning you get, and Terraforms own output makes it a long read. Every resource its … [+20117 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+      "description": "Woody Holtmere has a job almost nobody has heard of. He's a forward-deployed engineer, or FDE, and spends his days orchestrating artificial intelligence agents.\nHoltmere is one of about 2,800 FDEs in the U.K., according to the U.S. talent intelligence firm Dr…",
+      "url": "https://biztoc.com/x/9f7feab86a81ca78",
+      "urlToImage": "https://cdn.biztoc.com/9f7feab86a81ca78_s.webp",
+      "publishedAt": "2026-12-11T08:24:07Z",
+      "content": "Woody Holtmere has a job almost nobody has heard of. He's a forward-deployed engineer, or FDE, and spends his days orchestrating artificial intelligence agents.Holtmere is one of about 2,800 FDEs in … [+139 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "AI Partnerships Mean For Shareholders",
+      "description": "In early December 2026, Google Cloud and Salesforce announced Geminiforce, and Salesforce also unveiled ChatGPTforce with OpenAI, tying Salesforce, Slack, Tableau and leading AI agents directly into enterprise workflows under existing governance and security …",
+      "url": "https://biztoc.com/x/a936f7e95bdc0723",
+      "urlToImage": "https://cdn.biztoc.com/a936f7e95bdc0723_s.webp",
+      "publishedAt": "2026-12-11T08:23:58Z",
+      "content": "In early December 2026, Google Cloud and Salesforce announced Geminiforce, and Salesforce also unveiled ChatGPTforce with OpenAI, tying Salesforce, Slack, Tableau and leading AI agents directly into … [+142 chars]"
+    },
+    {
+      "source": {
+        "id": "al-jazeera-english",
+        "name": "Al Jazeera English"
+      },
+      "author": "Al Jazeera Staff",
+      "title": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
+      "description": "A 'seven-minute war' could bring countries to a standstill, leaving governments powerless to intervene.",
+      "url": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks",
+      "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1aa799379d-1796908953.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-11T08:21:20Z",
+      "content": "The United Kingdom could be brought to a standstill in as little as seven minutes by a large-scale, artificial intelligence (AI)-driven cyberattack, according to a warning by the Ministry of Defences… [+5256 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Eaton-works.com"
+      },
+      "author": "matteason",
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "description": "Article URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/\nComments URL: https://news.ycombinator.com/item?id=50850084\nPoints: 12\n# Comments: 1",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "urlToImage": "https://eaton-works.com/promo_gfx/god-mode-at-the-border.png",
+      "publishedAt": "2026-12-11T08:17:03Z",
+      "content": "Copy Link\r\nShare\r\nAI Disclosure\r\nPress/Media Note: Send all questions and requests for comment to the email on this page.\r\nAll vulnerabilities are fixed. There is no active threat. All sensitive pers… [+36132 chars]"
+    },
+    {
+      "source": {
+        "id": "fortune",
+        "name": "Fortune"
+      },
+      "author": "Orianna Rosa Royle",
+      "title": "Cisco product chief says he’s already sending his AI agent to meetings—and it’s only a matter of time before clones are running them for you",
+      "description": "Hate wasting time in pointless meetings? Their days may be numbered—or at least, your attendance at them might be, says Cisco's president, Jeetu Patel",
+      "url": "https://fortune.com/2026/12/11/cisco-president-jeetu-patel-sending-his-ai-agent-to-meetings-only-a-matter-of-time-before-clones-are-running-productivity/",
+      "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305606948-e1796898262593.jpg",
+      "publishedAt": "2026-12-11T08:02:00Z",
+      "content": "Hate wasting time in pointless meetings? Their days may be numbered. Or at least your attendance might be. Ciscos president and chief product officer, Jeetu Patel, says AI agents can already be invit… [+3080 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Creative Bloq"
+      },
+      "author": "Ian Evenden",
+      "title": "Every RTX Spark PC I’ve tested so far has been a laptop – but this mini PC has the edge over all of them",
+      "description": "It’s RTX Spark, but this time in a desktop PC",
+      "url": "https://www.creativebloq.com/reviews/every-rtx-spark-pc-ive-tested-so-far-has-been-a-laptop-but-this-mini-pc-has-the-edge-over-all-of-them",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/8URAg7asKWD9oq64eKRVf6-2500-80.jpg",
+      "publishedAt": "2026-12-11T08:00:00Z",
+      "content": "Why you can trust Creative Bloq\r\nOur expert reviewers spend hours testing and comparing products and services so you can choose the best for you. Find out more about how we test.Every RTX Spark PC we… [+9495 chars]"
+    },
+    {
+      "source": {
+        "id": "fortune",
+        "name": "Fortune"
+      },
+      "author": "Steven John",
+      "title": "41% of companies let AI agents approve major decisions. Only 6% can reliably catch and undo mistakes",
+      "description": "EY surveyed 1,754 senior leaders and found agents' authority is outrunning oversight. The 6% with full controls are far likelier to report savings.",
+      "url": "https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/",
+      "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2271138393.jpg",
+      "publishedAt": "2026-12-11T07:55:00Z",
+      "content": "Companies are handing AI agents real authority, and almost all of them have already watched one misfire. A new EY survey, The agentic AI paradox: control isnt a brake, its an accelerator, finds that … [+7113 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "description": "WhatsApp, the messaging app owned by Facebook parent company Meta, has placed restrictions on general-purpose AI chatbots in the past, and now it’s cracking down again, this time on agents. Noah Shinn, CEO of the AI startup Instinct, said the company’s person…",
+      "url": "https://biztoc.com/x/c80297e8ef22a2cd",
+      "urlToImage": "https://cdn.biztoc.com/c80297e8ef22a2cd_s.webp",
+      "publishedAt": "2026-12-11T07:53:46Z",
+      "content": "WhatsApp, the messaging app owned by Facebook parent company Meta, has placed restrictions on general-purpose AI chatbots in the past, and now its cracking down again, this time on agents. Noah Shinn… [+147 chars]"
+    },
+    {
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "author": "Ivan Mehta",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal | TechCrunch",
+      "description": "AI agent Instinct rolls out its own app ahead of WhatsApp removal | TechCrunchtechcrunch.com",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800",
+      "publishedAt": "2026-12-11T07:41:20Z",
+      "content": "WhatsApp, the messaging app owned by Facebook parent company Meta, has placed restrictions on general-purpose AI chatbots in the past, and now it’s cracking down again, this time on agents. Noah Shin… [+3468 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitalocean.com"
+      },
+      "author": "Adrien Payong",
+      "title": "Stop AI Agents from Wasting Credits",
+      "description": "Learn how to stop AI agents from running endlessly and using up prepaid credits with a simple circuit breaker.",
+      "url": "https://www.digitalocean.com/community/conceptual-articles/stop-ai-agents-wasting-credits",
+      "urlToImage": "https://doimages.nyc3.cdn.digitaloceanspaces.com/007BlogBanners2024/become-a-shark(mustard).png",
+      "publishedAt": "2026-12-11T07:13:00Z",
+      "content": "Introduction\nIf an agent enters a loop, it will continue to operate happily and at great cost, invoking the same function over and over again, each time passing more and more information to the LLM. … [+22352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cbinsights.com"
+      },
+      "author": "Medhabi Ghosh",
+      "title": "Executive Interview: Mindgard",
+      "description": "Peter Garraghan, Founder and Chief Scientist of Mindgard, tells CB Insights how they view the market, customer needs, and their company.   An insurance broker had nine AI models in production. What prompted that team to look for outside help, …\nThe post Execu…",
+      "url": "https://www.cbinsights.com/research/executive-interview-mindgard/",
+      "urlToImage": "https://www.cbinsights.com/images/cbi_logo_marketing@2x.png",
+      "publishedAt": "2026-12-11T06:58:08Z",
+      "content": "Peter Garraghan, Founder and Chief Scientist of Mindgard, tells CB Insights how they view the market, customer needs, and their company.\r\nAn insurance broker had nine AI models in production. What pr… [+19040 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNA"
+      },
+      "author": null,
+      "title": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
+      "description": "SEOUL, Dec 11 : SK Group Chairman Chey Tae-won said on Friday that demand for memory chips was bound to remain robust as the emergence of AI agents and humanoid robots would fundamentally change memory consumption patterns.Chey, whose conglomerate includes th…",
+      "url": "https://www.channelnewsasia.com/business/sk-group-chairman-sees-robust-memory-chip-demand-backed-ai-agents-humanoid-robots-6709901",
+      "urlToImage": "https://dam.mediacorp.sg/image/upload/s--bPJIi6Ww--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-11T064017Z_1_LYNXMPEMBA0G8_RTROPTP_3_SK-DIVORCE.JPG?itok=DCKO4pth",
+      "publishedAt": "2026-12-11T06:40:17Z",
+      "content": "SEOUL, Dec 11 : SK Group Chairman Chey Tae-won said on Friday that demand for memory chips was bound to remain robust as the emergence of AI agents and humanoid robots would fundamentally change memo… [+193 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Shivanghi Payal",
+      "title": "DeepSeek's big IPO bet: Chinese AI startup targets $250 billion valuation by next year",
+      "description": "DeepSeek is gearing up for an initial public offering in Shanghai, potentially reaching a staggering valuation of $250 billion. The tech startup intends to file its IPO application by February 6 this year, reflecting skyrocketing investor enthusiasm, even ami…",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/deepseeks-big-ipo-bet-chinese-ai-startup-targets-250-billion-valuation-by-next-year/articleshow/136644411.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136645403/136645403.jpg",
+      "publishedAt": "2026-12-11T06:34:43Z",
+      "content": "Chinese AI startup DeepSeek is preparing to take its AI ambitions to the stock market, with a planned Shanghai IPO that could value the company at a whopping $250 billion.The Hangzhou-based company a… [+4113 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Search Engine Journal"
+      },
+      "author": "Matt G. Southern",
+      "title": "SEO Still Grew At Chewy As AI Referrals Rose 790% From A Small Base via @sejournal, @MattGSouthern",
+      "description": "An online retailer's CEO says organic search traffic still grew last quarter as AI-referred traffic rose quickly from a small base.\nThe post SEO Still Grew At Chewy As AI Referrals Rose 790% From A Small Base appeared first on Search Engine Journal.",
+      "url": "https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/",
+      "urlToImage": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg",
+      "publishedAt": "2026-12-11T06:30:40Z",
+      "content": "Chewy’s SEO traffic grew mid-single digits last quarter while AI-referred traffic rose 790% from a very small base, CEO Sumit Singh said on the pet retailer’s Dec. 9 earnings call.\r\nSingh also told a… [+3285 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Mirko Zorz",
+      "title": "AI cyberattacks are getting cheaper, and security spending has to change",
+      "description": "In this interview with Help Net Security, Eyal Sela, Director of Threat Intelligence at Gambit Security, explains what changes for security teams as AI makes attacks cheaper and faster. He says defenders should focus on malicious behavior instead of specific …",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/10100001/eyal_sela-2-gambit_security.webp",
+      "publishedAt": "2026-12-11T06:30:39Z",
+      "content": "In this interview with Help Net Security, Eyal Sela, Director of Threat Intelligence at Gambit Security, explains what changes for security teams as AI makes attacks cheaper and faster. He says defen… [+8526 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Abcnews.com"
+      },
+      "author": "BARBARA ORTUTAY",
+      "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
+      "description": "Cyberattacks disrupting government agencies around the country are highlighting the vulnerability of the state and local websites, portals and systems that run daily life in the U.S., from paying unemployed people to running utilities, emergency call c...",
+      "url": "https://abcnews.com/Business/wireStory/cyberattacks-hitting-state-agencies-lost-grant-funding-web-138839196",
+      "urlToImage": "https://i.abcnewsfe.com/a/13f5bbb5-6b96-4a05-8cf9-741e4567d991/wirestory_e8eeb570a6fc22d015c21898e498d609_16x9.jpg?w=1600",
+      "publishedAt": "2026-12-11T06:20:19Z",
+      "content": "Cyberattacks disrupting government agencies around the country are highlighting the vulnerability of the state and local websites, portals and systems that run daily life in the U.S., from paying une… [+5614 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Abcnews.com"
+      },
+      "author": "BARBARA ORTUTAY",
+      "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
+      "description": "Cyberattacks disrupting government agencies around the country are highlighting the vulnerability of the state and local websites, portals and systems that run daily life in the U.S., from paying unemployed people to running utilities, emergency call c...",
+      "url": "https://abcnews.com/Technology/wireStory/cyberattacks-hitting-state-agencies-lost-grant-funding-web-138839200",
+      "urlToImage": "https://i.abcnewsfe.com/a/13f5bbb5-6b96-4a05-8cf9-741e4567d991/wirestory_e8eeb570a6fc22d015c21898e498d609_16x9.jpg?w=1600",
+      "publishedAt": "2026-12-11T06:20:14Z",
+      "content": "Cyberattacks disrupting government agencies around the country are highlighting the vulnerability of the state and local websites, portals and systems that run daily life in the U.S., from paying une… [+5614 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mopan.ai"
+      },
+      "author": "Mopan Team",
+      "title": "How to Make Real Pixel Art Games with AI",
+      "description": "Lots of people love pixel art games, but when they make one with AI tools, it never looks quite right. It looks a little sloppy, and that usually comes down to a few core ideas of pixel art itself. This guide is a complete introduction to them: the grid, colo…",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "urlToImage": "https://d2xgca3wj83hg6.cloudfront.net/storage/v1/object/public/user-assets/blog/f90c139076352246d70d5d21d7da9b717fe3718dcfd600fe43c00d088325b703.webp",
+      "publishedAt": "2026-12-11T06:19:26Z",
+      "content": "AI has made making games easy, and pixel art is one of the styles people love most when they make games with AI. It has a natural retro charm, and many people assume pixel art, especially low-bit pix… [+26961 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Smallwarsjournal.com"
+      },
+      "author": "James Giordano",
+      "title": "Modifiable Prions: Considerations for Dual-Use",
+      "description": "Abstract: The regnant orientation of biological threat assessment and biodefense toward pathogenic microorganisms and toxins may be increasingly insufficient given the expanding capabilities afforded by contemporary bioscience and technology. Prions, infectio…",
+      "url": "https://smallwarsjournal.com/2026/12/11/modifiable-prions-considerations-for-dual-use/",
+      "urlToImage": "https://smallwarsjournal.com/wp-content/uploads/2026/12/500h_q95-1.webp",
+      "publishedAt": "2026-12-11T06:00:27Z",
+      "content": "Abstract:\r\nThe regnant orientation of biological threat assessment and biodefense toward pathogenic microorganisms and toxins may be increasingly insufficient given the expanding capabilities afforde… [+34233 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Anamarija Pogorelec",
+      "title": "Should organizations be required to maintain a human-controlled kill switch for AI agents?",
+      "description": "AI agents with access to production systems write code, move data and take actions. A single misstep can expose customer data or disrupt financial systems before anyone notices, according to Harness’ The State of AI Agent Security 2026 report. Agents are over…",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/06/10124436/ai-write.webp",
+      "publishedAt": "2026-12-11T06:00:11Z",
+      "content": "AI agents with access to production systems write code, move data and take actions. A single misstep can expose customer data or disrupt financial systems before anyone notices, according to Harness … [+4415 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Lindsay Dodgson",
+      "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+      "description": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
+      "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/108293465-1776456426273-gettyimages-2217250788-boy07912.jpeg?v=1796828790&w=1200&h=675",
+      "publishedAt": "2026-12-11T06:00:01Z",
+      "content": "Woody Holtmere has a job almost nobody has heard of. He's a forward-deployed engineer, or FDE, and spends his days orchestrating artificial intelligence agents.\r\nHoltmere is one of about 2,800 FDEs i… [+5443 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thehealthcareblog.com"
+      },
+      "author": "matthew holt",
+      "title": "It’s time to stop trying to own the front door to care, and start opening them all",
+      "description": "By OLIVER KHARRAZ In my nearly twenty years building Zocdoc, I’ve noticed three persisting healthcare company tropes: “Healthcare is broken.” (Absolutely.) “We’re going to disrupt it.” (Probably not.) And perhaps my favorite:Continue reading...",
+      "url": "https://thehealthcareblog.com/blog/2026/12/11/its-time-to-stop-trying-to-own-the-front-door-to-care-and-start-opening-them-all/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T06:00:00Z",
+      "content": "By OLIVER KHARRAZ\r\nIn my nearly twenty years building Zocdoc, Ive noticed three persisting healthcare company tropes: Healthcare is broken. (Absolutely.) Were going to disrupt it. (Probably not.) And… [+5201 chars]"
+    },
+    {
+      "source": {
+        "id": "the-irish-times",
+        "name": "The Irish Times"
+      },
+      "author": "Emmet Ryan",
+      "title": "Ryanair’s Eddie Wilson: ‘We’re going to have wifi. It’s coming. [But] we don’t think the consumer will pay for it’",
+      "description": "Ryanair executive was in Las Vegas recently on the lookout for new tech that could help boost the Irish airline’s growth ambitions",
+      "url": "https://www.irishtimes.com/business/2026/12/11/ryanairs-eddie-wilson-were-going-to-have-wifi-its-coming-but-we-dont-think-the-consumer-will-pay-for-it/",
+      "urlToImage": "https://www.irishtimes.com/resizer/v2/ZLRWT5QIJBD5BX2JCAJQKVBWOQ.jpg?auth=5d9b70a631c471900f6e9bdb2bdd5564bad7a2dbbd71fc23d1ddfb6b90707be4&smart=true&width=1600&height=900",
+      "publishedAt": "2026-12-11T06:00:00Z",
+      "content": "Ryanair chief executive Eddie Wilson isnt shy about taking on controversial topics, but even he can get frustrated by a topic if the context is not right.\r\nCan I not come to Las Vegas and forget abou… [+9817 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Naturalnews.com"
+      },
+      "author": "Mike Adams",
+      "title": "Assault on Freedom: The Push to KYC Your AI Is a War on Open Intelligence",
+      "description": "They Are Going to KYC Your AI The next assault on open-source AI will not arrive as a ban on model downloads. It will arrive as paperwork. An identity requirement. A bipartisan group of U.S. lawmakers is pushing legislation that would require platforms like H…",
+      "url": "https://www.naturalnews.com/2026-12-11-assault-on-freedom-push-to-kyc-ai.html",
+      "urlToImage": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/open-weight-ai-models-kyc-identity-verification-first-amendment-ai-7925-3eea6886-original.jpg",
+      "publishedAt": "2026-12-11T06:00:00Z",
+      "content": "They Are Going to KYC Your AI\r\nThe next assault on open-source AI will not arrive as a ban on model downloads. It will arrive as paperwork. An identity requirement. A bipartisan group of U.S. lawmake… [+11579 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Naturalnews.com"
+      },
+      "author": "Mike Adams",
+      "title": "Why Conventional Economists Don’t Understand AI â And Why This Really Matters",
+      "description": "Why Conventional Economists Don’t Understand AI Conventional economic models are blind to what artificial intelligence is actually doing to productivity, output, and the economy. This is not a partisan claim or an ideological statement — it is a measurement f…",
+      "url": "https://www.naturalnews.com/2026-12-11-why-conventional-economists-dont-understand-ai.html",
+      "urlToImage": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/ai-economic-impact-gdp-measurement-failure-ai-productivity-gains-7924-03d5fe21-original.jpg",
+      "publishedAt": "2026-12-11T06:00:00Z",
+      "content": "Why Conventional Economists Don't Understand AI\r\nConventional economic models are blind to what artificial intelligence is actually doing to productivity, output, and the economy. This is not a parti… [+10559 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Anamarija Pogorelec",
+      "title": "$10 million+ losses more common at firms hit by both AI agent and identity incidents",
+      "description": "Nearly 80% of IT, cybersecurity, AI, identity and compliance leaders said their organizations needed at least an hour to fully revoke access for a compromised AI agent or machine identity, or had no way to revoke it, according to the 2027 RSA ID IQ Report: AI…",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/07145043/agentic_ai-1-1500.webp",
+      "publishedAt": "2026-12-11T05:30:59Z",
+      "content": "Nearly 80% of IT, cybersecurity, AI, identity and compliance leaders said their organizations needed at least an hour to fully revoke access for a compromised AI agent or machine identity, or had no … [+4621 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Are agencies retaking control of programmatic just to hand it to AI agents?",
+      "description": "At the moment, the programmatic marketing power shift seems to be on the edge of a slippery slope. At the same time as brands and agencies are working to retake the reins of the programmatic marketplace from ad tech intermediaries, they are handing over work …",
+      "url": "https://biztoc.com/x/b83002968d704e9c",
+      "urlToImage": "https://cdn.biztoc.com/b83002968d704e9c_s.webp",
+      "publishedAt": "2026-12-11T05:07:31Z",
+      "content": "At the moment, the programmatic marketing power shift seems to be on the edge of a slippery slope. At the same time as brands and agencies are working to retake the reins of the programmatic marketpl… [+139 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AdExchanger"
+      },
+      "author": null,
+      "title": "Creator Marketing’s $50 Billion Blind Spot; Food And Beverage Brands Are Cookin’ Up Agentic Offerings",
+      "description": "Why creator marketing is undervalued; CPG brands lean into agentic commerce; and Google is bringing UCP-powered checkout to YouTube ads.\nThe post Creator Marketing’s $50 Billion Blind Spot; Food And Beverage Brands Are Cookin’ Up Agentic Offerings appeared fi…",
+      "url": "http://www.adexchanger.com/daily-news-roundup/friday-11122026/",
+      "urlToImage": "https://www.adexchanger.com/wp-content/uploads/2025/05/LinkedIn-video-B2B-TikTok-dance-comic-featured.jpg",
+      "publishedAt": "2026-12-11T05:03:39Z",
+      "content": "The Creator Conundrum\r\nAdvertisers aren’t taking full advantage of creator marketing yet, but it’s hard to fix what you can’t see.\r\nA Comscore analysis released last week estimates that creator conte… [+4745 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Columbia.edu"
+      },
+      "author": "martinyerovi",
+      "title": "Sullivan & Cromwell Discusses Corporate Espionage Incidents",
+      "description": "Recent incidents involving suspected corporate espionage at artificial intelligence (“AI”) companies—including the resignation and subsequent reinstatement of NVIDIA CEO Jensen Huang for his extramarital affair with a Chinese national, and the arrest of a Sau…",
+      "url": "https://clsbluesky.law.columbia.edu/2026/12/11/sullivan-cromwell-discusses-corporate-espionage-incidents/",
+      "urlToImage": "https://s0.wp.com/i/blank.jpg",
+      "publishedAt": "2026-12-11T05:01:04Z",
+      "content": "Recent incidents involving suspected corporate espionage at artificial intelligence (AI) companiesincluding the resignation and subsequent reinstatement of NVIDIA CEO Jensen Huang for his extramarita… [+33550 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digiday"
+      },
+      "author": "Tim Peterson",
+      "title": "Are agencies retaking control of programmatic just to hand it to AI agents?",
+      "description": "At the same time as brands and agencies are working to retake the reins of the programmatic marketplace from ad tech intermediaries, they are handing over work to AI agents.",
+      "url": "https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/",
+      "urlToImage": "https://digiday.com/wp-content/uploads/sites/3/2023/07/programmatic-advertising-digiday.jpg",
+      "publishedAt": "2026-12-11T05:01:00Z",
+      "content": "This article is part of a series covering our Programmatic Marketing Summit. More from the series →\r\nAt the moment, the programmatic marketing power shift seems to be on the edge of a slippery slope.… [+667 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digiday"
+      },
+      "author": "Alicia Tang",
+      "title": "The rise of AI scam marketing",
+      "description": "Visa blocked 75% more payment-related scams by dollar value this Black Friday, compared to last year, according to the company’s report.",
+      "url": "https://digiday.com/marketing/the-rise-of-ai-scam-marketing/",
+      "urlToImage": "https://digiday.com/wp-content/uploads/sites/3/2026/12/AI-SCAM.webp",
+      "publishedAt": "2026-12-11T05:01:00Z",
+      "content": "AI is helping scammers think like marketers, and its increasing their click-through rates. Visa blocked 75% more payment-related scams by dollar value this Black Friday, compared to last year, accord… [+4057 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digiday"
+      },
+      "author": "Seb Joseph",
+      "title": "Future of Marketing Briefing: Throwing the IRL party is the easy part for brands now",
+      "description": "IRL gets budget when it connects to something that can be counted. Brands that think hardest about their audience wants make that connection.",
+      "url": "https://digiday.com/marketing/future-of-marketing-briefing-throwing-the-irl-party-is-the-easy-part-for-brands-now/",
+      "urlToImage": "https://digiday.com/wp-content/uploads/sites/3/2025/11/google-ai-deal-digiday.jpg",
+      "publishedAt": "2026-12-11T05:01:00Z",
+      "content": "This Future of Marketing Briefing covers the latest in marketing for Digiday+ members and is distributed over email every Friday at 10 a.m. ET. More from the series →Somewhere in Grand Rapids, Michig… [+16958 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Americanthinker.com"
+      },
+      "author": null,
+      "title": "From Jails To Airports",
+      "description": "Photo Credit:\n \n AI for American ThinkerBy Robin M. ItzlerAnother week in Orange County, California, once the home of stalwart Reagan Republicanism.",
+      "url": "https://www.americanthinker.com/articles/2026/12/from-jails-to-airports/",
+      "urlToImage": "https://images.americanthinker.com/uc/uc3iyzzploz0sz2n09c5_1200.jpg",
+      "publishedAt": "2026-12-11T05:00:00Z",
+      "content": "Cities and counties like Chicago, New York, and Los Angeles are frequently in the news, so it’s quite interesting that my own California county has made national headlines twice in the last few weeks… [+8108 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Americanthinker.com"
+      },
+      "author": null,
+      "title": "When ‘The Boss’ Ruled Baseball",
+      "description": "Photo Credit:\n \n AI for American ThinkerBy Will O'TooleFor George Steinbrenner, owning the Yankees meant more than watching his investment appreciate.",
+      "url": "https://www.americanthinker.com/articles/2026/12/when-the-boss-ruled-baseball/",
+      "urlToImage": "https://images.americanthinker.com/u2/u2w4blklvffngorkpzpi_1200.jpg",
+      "publishedAt": "2026-12-11T05:00:00Z",
+      "content": "With Major League Baseball now embroiled in a lockout over a salary cap, one wonders what George Steinbrenner would have made of the proceedings, especially the role his son Hal is playing.\r\nA lightn… [+5823 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mediaite"
+      },
+      "author": "Chirag Shah",
+      "title": "Business Insider Is Betting on Depth After AI Answers Slash Its Traffic",
+      "description": "You’re reading a special free preview of The Mediaite AI Newsletter! Publishing each week on Thursday, The Mediaite AI Newsletter provides consumers and industry professionals with a clear, practical look at how AI is being utilized across news, media, and th…",
+      "url": "https://www.mediaite.com/media/news/business-insider-is-betting-on-depth-after-ai-answers-slash-its-traffic/",
+      "urlToImage": "https://www.mediaite.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-1-37-17-AM-1200x900.jpg",
+      "publishedAt": "2026-12-11T04:38:35Z",
+      "content": "You're reading a special free preview of The Mediaite AI Newsletter! Publishing each week on Thursday, The Mediaite AI Newsletter provides consumers and industry professionals with a clear, practical… [+9766 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cointelegraph"
+      },
+      "author": "Cointelegraph by Felix Ng",
+      "title": "Anthropic warns it may be unable to stop AI from deploying itself",
+      "description": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions.",
+      "url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself",
+      "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2G1M9RG81KG7CSFP69XNX5A/hi-what-is-chaosgpt-an-ai-tool-that-wants-to-destroy-humanity-1280x853.webp",
+      "publishedAt": "2026-12-11T03:51:23Z",
+      "content": "Anthropic has warned that its existing safeguards may not be enough to prevent its most powerful AI model from secretly deploying an unsupervised version of itself within the companys infrastructure.… [+3118 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Free Malaysia Today"
+      },
+      "author": "FMT Reporters",
+      "title": "Banks warn against sharing banking credentials with AI agents",
+      "description": "Associations warn that allowing AI agents to act on one's behalf can expose accounts to unauthorised access and even transactions.",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/11/banks-warn-against-sharing-banking-credentials-with-ai-agents",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T03:33:12Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wordpress.org"
+      },
+      "author": "5013R",
+      "title": "PTE Request for Kujira – AI Agents",
+      "description": "Hello Polyglots, I’m the author of Kujira – AI Agents. I have imported the Spanish (Spain) translation of the plugin and its readme, and I would like to be able to approve it and keep it up to date. https://wordpress.org/plugins/kujira/ Please add my WordPres…",
+      "url": "https://make.wordpress.org/polyglots/2026/12/11/pte-request-for-kujira-ai-agents/",
+      "urlToImage": "https://s.w.org/images/home/wordpress-default-ogimage.png",
+      "publishedAt": "2026-12-11T02:55:54Z",
+      "content": "We have meetings every week on Slack in polyglots (the schedule is on the sidebarSidebarA sidebar in WordPress is referred to a widget-ready area used by WordPress themes to display information that … [+473 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TechNode"
+      },
+      "author": "TechNode Feed",
+      "title": "DeepSeek reportedly targets $250 billion valuation in IPO planned for mid-2027",
+      "description": "DeepSeek is seeking a valuation of around $250 billion for a planned Shanghai IPO and aims to submit its application by February 6, Reuters reported Thursday, citing people familiar with the matter. The Hangzhou-based AI developer could debut on Shanghai’s te…",
+      "url": "https://technode.com/2026/12/11/deepseek-reportedly-targets-250-billion-valuation-in-ipo-planned-for-mid-2027/",
+      "urlToImage": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+      "publishedAt": "2026-12-11T02:55:26Z",
+      "content": "DeepSeek is seeking a valuation of around $250 billion for a planned Shanghai IPO and aims to submit its application by February 6, Reuters reported Thursday, citing people familiar with the matter. … [+853 chars]"
+    },
+    {
+      "source": {
+        "id": "abc-news-au",
+        "name": "ABC News (AU)"
+      },
+      "author": "Ian Verrender",
+      "title": "Motives behind cyber attacks are more than just data",
+      "description": "Make no mistake, these attacks are about more than just accessing people's data, and what's worse is companies have long been on notice.",
+      "url": "https://www.abc.net.au/news/2026-12-11/no-longer-just-data-why-hackers-are-targeting-infrastructure/107488138",
+      "urlToImage": "https://live-production.wcms.abc-cdn.net.au/6ae00b71d665283dca2cc14fbdfda585?impolicy=wcms_crop_resize&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485",
+      "publishedAt": "2026-12-11T02:51:55Z",
+      "content": "Why us? Why now?\r\nOnce relatively rare, cyber attacks on Australian corporations and institutions have, in just the past three months, dramatically escalated as swarms of cyber criminals simultaneous… [+7948 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thurrott.com"
+      },
+      "author": "Paul Thurrott",
+      "title": "Microsoft Partners With Google to Make It Easier to Install Web Apps",
+      "description": "Microsoft and Google partnered to create the Web Install API for Chrome, Edge, and other Chromium-based web browsers.\nThe post Microsoft Partners With Google to Make It Easier to Install Web Apps appeared first on Thurrott.com.",
+      "url": "https://www.thurrott.com/dev/344763/microsoft-partners-with-google-to-make-it-easier-to-install-web-apps",
+      "urlToImage": "https://thurrott-assets.nyc3.digitaloceanspaces.com/web/wp-content/uploads/sites/2/2026/12/web-install-api.jpg",
+      "publishedAt": "2026-12-11T02:41:13Z",
+      "content": "Microsoft and Google partnered to create the Web Install API for Chrome, Edge, and other Chromium-based web browsers.\r\n“We’ve been working with the Chromium open-source community to make web app inst… [+1211 chars]"
+    },
+    {
+      "source": {
+        "id": "fortune",
+        "name": "Fortune"
+      },
+      "author": "Jeremy Kahn",
+      "title": "Highlights from Fortune Brainstorm AI San Francisco",
+      "description": "Cyber concerns were a major theme of the conference, but so too was AI's impact on knowledge work.",
+      "url": "https://fortune.com/2026/12/10/highlights-from-fortune-brainstorm-ai-san-francisco-2/",
+      "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/55695832033_da10195653_o-e1796956400329.jpg",
+      "publishedAt": "2026-12-11T02:39:00Z",
+      "content": "Welcome to Eye on AI. Its Jeremy Kahn here, filling in for Beatrice today. In todays issue:<ul><li>Highlights from Fortune Brainstorm AI San Francisco.</li><li>Nscale axes Anyscale deal and delays An… [+13092 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Prisha Patnaik",
+      "title": "Trump signs tougher crime order after Chinese immigrant chef beaten to death in New York subway",
+      "description": "US president Donald Trump has announced a fresh push for tougher criminal penalties, including life sentences for juveniles convicted of the most serious",
+      "url": "https://timesofindia.indiatimes.com/world/us/trump-signs-tougher-crime-order-after-chinese-immigrant-chef-beaten-to-death-in-new-york-subway/articleshow/136640622.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136640735/136640735.jpg",
+      "publishedAt": "2026-12-11T02:23:28Z",
+      "content": "US president Donald Trump has announced a fresh push for tougher criminal penalties, including life sentences for juveniles convicted of the most serious offences. The move follows the fatal beating … [+3697 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Mike Wheatley",
+      "title": "Google’s newest speech transcription models are faster and make less mistakes",
+      "description": "Google LLC has pushed out yet more new artificial intelligence models, this time focused on the important task of speech transcription. The new models are called Gemini Transcribe Live 1 and Gemini Transcribe 1, but despite what the name suggests, they’re rea…",
+      "url": "https://siliconangle.com/2026/12/10/googles-newest-speech-transcription-models-are-faster-and-make-less-mistakes/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-11-09-13-17.png",
+      "publishedAt": "2026-12-11T02:16:11Z",
+      "content": "Google LLC has pushed out yet more new artificial intelligence models, this time focused on the important task of speech transcription.\r\nThe new models are called Gemini Transcribe Live 1 and Gemini … [+4518 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNA"
+      },
+      "author": null,
+      "title": "DeepSeek weighs US$250 billion IPO valuation, filing by early February: Sources",
+      "description": "Chinese AI startup DeepSeek is seeking a valuation of around US$250 billion in an initial public offering and aims to file documents for the planned Shanghai listing by early February, two people with knowledge of the matter said.If achieved, the valuation wo…",
+      "url": "https://www.channelnewsasia.com/business/deepseek-ipo-filing-250-billion-valuation-february-2027-6688846",
+      "urlToImage": "https://dam.mediacorp.sg/image/upload/s--IdP7DNMo--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-10T091236Z_2_LYNXMPEMB90TY_RTROPTP_3_CHINA-DEEPSEEK-IPO.JPG?itok=HS60FOVj",
+      "publishedAt": "2026-12-11T02:03:57Z",
+      "content": "DeepSeek develops large language models that are used to power chatbots, coding agents and third-party apps. It has made some of its models openly available, widening their use among developers.\r\nIts… [+1481 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": "Lewis Wallace",
+      "title": "Grok Bot lands on Apple Watch",
+      "description": "Developer SpaceXSI releases a Grok Bot Apple Watch app, the latest in a string of always-ready AI agents that now work from your wrist.\n(via Cult of Mac - Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.)",
+      "url": "https://www.cultofmac.com/news/grok-bot-apple-watch-app",
+      "urlToImage": "https://www.cultofmac.com/wp-content/uploads/2026/12/Grok-Bot-Apple-Watch-app.jpg.webp",
+      "publishedAt": "2026-12-11T01:51:38Z",
+      "content": "Your wrist is the perfect place for AI. Photo: SpaceXSI\r\nGrok Bot now works on Apple Watch after developer SpaceXSI launched an Apple Watch app Thursday. It’s the latest chatty AI assistant to give S… [+3185 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anthropic.com"
+      },
+      "author": null,
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "description": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "urlToImage": "https://alignment.anthropic.com/2026/pretraining-misalignment/og.png",
+      "publishedAt": "2026-12-11T01:42:06Z",
+      "content": "TL;DRWe find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.\r\n1) Intro\r\nIn this post we show that models … [+73312 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Mike Wheatley",
+      "title": "Agentic security startup Runlayer gets $90M in funding from Iconiq, Khosla and Microsoft bigwigs",
+      "description": "Artificial intelligence security startup Runlayer said today it has raised $90 million in funding in a round that saw the participation of some of the biggest names in the technology industry. The round was led by Iconiq and it was joined by Khosla Ventures, …",
+      "url": "https://siliconangle.com/2026/12/10/agentic-security-startup-runlayer-gets-90m-in-funding-from-iconiq-khosla-and-microsoft-bigwigs/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-11-08-09-00.png",
+      "publishedAt": "2026-12-11T01:25:36Z",
+      "content": "Artificial intelligence security startup Runlayer said today it has raised $90 million in funding in a round that saw the participation of some of the biggest names in the technology industry.\r\nThe r… [+4172 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNET"
+      },
+      "author": "Antuan Goodwin",
+      "title": "Rivian’s 2027 AI Update Will Bring GPT-Live Voice, Claude, Starbucks Ordering",
+      "description": "Rivian is going full-throttle on AI next year, prepping new hardware, revamping its in-car software and integrating new AI models and services into Rivian Assistant.",
+      "url": "https://www.cnet.com/home/electric-vehicles/rivian-ai-assistant-openai-gpt-live-claude-starbucks/",
+      "urlToImage": "https://www.cnet.com/wp-content/uploads/sites/2/Rivian-Assistant-AI.png?resize=1200,675",
+      "publishedAt": "2026-12-11T01:14:12Z",
+      "content": "After unveiling a robotaxi and announcing early access to hands-free driving, electric automaker Rivian turned its attention to the AI portion of its Autonomy &amp; AI Day program, previewing broad u… [+6163 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "Microsoft Rushes Emergency Patch as Attackers Target Windows Web Servers",
+      "description": "Microsoft has announced a security update for Internet Information Systems (IIS) on supported versions of Windows and Windows Server, saying in a blog post that it has rated this vulnerability Critical because it is being actively exploited. The security issu…",
+      "url": "https://www.pymnts.com/cybersecurity/2026/microsoft-rushes-emergency-patch-as-attackers-target-windows-web-servers/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/01/Microsoft-earnings.jpeg",
+      "publishedAt": "2026-12-11T01:13:38Z",
+      "content": "Microsoft has announced a security update for Internet Information Systems (IIS) on supported versions of Windows and Windows Server, saying in a blog post that it has rated this vulnerability Critic… [+2427 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techreport.com"
+      },
+      "author": "Krishi Chowdhary",
+      "title": "CrowdStrike: China-Linked Vapor Panda Hit About 290 Organizations With Artex AI",
+      "description": "CrowdStrike says a China-linked hacking group steered the Artex agentic AI framework with about 200 prompts to attack roughly 290 organizations in nearly 60 countries.\nThe post CrowdStrike: China-Linked Vapor Panda Hit About 290 Organizations With Artex AI ap…",
+      "url": "https://techreport.com/news/software/vapor-panda-artex-ai-espionage-crowdstrike/",
+      "urlToImage": "https://techreport.com/wp-content/uploads/2026/12/vapor-panda-artex-crowdstrike.jpg",
+      "publishedAt": "2026-12-11T01:05:21Z",
+      "content": "CrowdStrike said on Thursday, December 10, that a hacking group it ties to the Chinese government used a free AI hacking framework to attack about 290 organizations in nearly 60 countries and territo… [+3037 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "David Pierce",
+      "title": "The minimalist phones are starting to figure it out",
+      "description": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its p…",
+      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/Light-Phone-III-hero.jpg?quality=90&strip=all&crop=0,10.579334928726,100,78.841330142548",
+      "publishedAt": "2026-12-11T01:02:05Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nThe minimalist phones are starting to figure it out\r\nEverybody needs something their non-smartphone cant do. Now they can get it.\r\nby\r\nDavid PierceClose\r\nPosts f… [+9314 chars]"
+    }
+  ]
+}

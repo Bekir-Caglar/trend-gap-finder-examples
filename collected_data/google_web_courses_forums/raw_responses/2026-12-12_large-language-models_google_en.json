@@ -1,0 +1,66 @@
+{
+  "search_metadata": {
+    "id": "6b1d0db057be58f3be0c2688",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/WMQ-wEG4vVzeO2fQXJTagHmha2F7xkrfuY9Kori2kkY/6b1d0db057be58f3be0c2688.json",
+    "markdown_endpoint": "https://serpapi.com/searches/WMQ-wEG4vVzeO2fQXJTagHmha2F7xkrfuY9Kori2kkY/6b1d0db057be58f3be0c2688.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/WMQ-wEG4vVzeO2fQXJTagHmha2F7xkrfuY9Kori2kkY/6b1d0db057be58f3be0c2688.json_with_pixel_position",
+    "created_at": "2026-12-12 09:02:40 UTC",
+    "processed_at": "2026-12-12 09:02:40 UTC",
+    "google_url": "https://www.google.com/search?q=%22Large+Language+Models%22+tutorial&oq=%22Large+Language+Models%22+tutorial&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/WMQ-wEG4vVzeO2fQXJTagHmha2F7xkrfuY9Kori2kkY/6b1d0db057be58f3be0c2688.html",
+    "total_time_taken": 7.77
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "\"Large Language Models\" tutorial",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "\"Large Language Models\" tutorial",
+    "total_results": 0,
+    "time_taken_displayed": 0.24,
+    "organic_results_state": "Fully empty"
+  },
+  "ai_overview": {
+    "page_token": "KDNzlHicjVFBjtowFJW67xG6rDczQEIIECSrsocpmUAogUIGNpFxjBNwYogdElj2LF111ZP0AD1No9EcoIuv99_T0_9f__34KdL89PeDm2h9VqNOp6qqNpeSC9amMusQdctp5yCFKmjyJRGQ5UDJsqAsjSFNCpmxd_7O2nIPuIClArcrtABV0AAshSUyYtInNp5n_nnYW1y8Pu0GPnibD6NDpkcZicVjlMYj3PX0LX6MGkGOWAwu8HO3OyMFZw8zkvOSNI0vYyZUoz_oUssiJQJkopDQIPYqq53E3x2uEz_dLKZDS2cHt8TW9CbXr65Vn5clvt8Hftj1T3q8UMRT8-M5nMe1Y82JcSfCxsdTvi6m3wbuoJY4d5B5FTuBp1d69HhLttxZ6IVPx5Kywaxltlqrodi8bCZjJg8kicPz9nWC72a4i0K_b758Dxh7HiPhq6Eb9au3QxXUfGkHosZfwxPICgqfEOpxNA9QiBBBuEIex2iK8PLS4AxhtJcYBe4WBWPelEQBAoqSiKkr7JmUWrazdyzTsJg1ABnXtzPs9YDKC2gCSjTjsrhBxUiTY8s0THBlcfOtZD19rtLMidm6ot0tqje7Wp3G7oovvLsK7B4PGqeG5n9Z2-30Fy1Ysy2OiP5z-vTx9z85K8_L",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=KDNzlHicjVFBjtowFJW67xG6rDczQEIIECSrsocpmUAogUIGNpFxjBNwYogdElj2LF111ZP0AD1No9EcoIuv99_T0_9f__34KdL89PeDm2h9VqNOp6qqNpeSC9amMusQdctp5yCFKmjyJRGQ5UDJsqAsjSFNCpmxd_7O2nIPuIClArcrtABV0AAshSUyYtInNp5n_nnYW1y8Pu0GPnibD6NDpkcZicVjlMYj3PX0LX6MGkGOWAwu8HO3OyMFZw8zkvOSNI0vYyZUoz_oUssiJQJkopDQIPYqq53E3x2uEz_dLKZDS2cHt8TW9CbXr65Vn5clvt8Hftj1T3q8UMRT8-M5nMe1Y82JcSfCxsdTvi6m3wbuoJY4d5B5FTuBp1d69HhLttxZ6IVPx5Kywaxltlqrodi8bCZjJg8kicPz9nWC72a4i0K_b758Dxh7HiPhq6Eb9au3QxXUfGkHosZfwxPICgqfEOpxNA9QiBBBuEIex2iK8PLS4AxhtJcYBe4WBWPelEQBAoqSiKkr7JmUWrazdyzTsJg1ABnXtzPs9YDKC2gCSjTjsrhBxUiTY8s0THBlcfOtZD19rtLMidm6ot0tqje7Wp3G7oovvLsK7B4PGqeG5n9Z2-30Fy1Ysy2OiP5z-vTx9z85K8_L"
+  },
+  "scholarly_articles": {
+    "title": "Scholarly articles for \"Large Language Models\" tutorial",
+    "link": "https://scholar.google.com/scholar?q=%22Large+Language+Models%22+tutorial&hl=en&as_sdt=0&as_vis=1&oi=scholart",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar&hl=en&q=https%3A%2F%2Fscholar.google.com%2Fscholar%3Fq%3D%2522Large%2BLanguage%2BModels%2522%2Btutorial%26hl%3Den%26as_sdt%3D0%26as_vis%3D1%26oi%3Dscholart",
+    "articles": [
+      {
+        "title": "A tutorial on open-source large language models for …",
+        "link": "https://link.springer.com/article/10.3758/s13428-024-02455-8",
+        "highlighted_words": [
+          "tutorial",
+          "large language models"
+        ],
+        "author": "‎Hussain"
+      },
+      {
+        "title": "Tutorial on large language models for recommendation",
+        "link": "https://dl.acm.org/doi/pdf/10.1145/3604915.3609494",
+        "highlighted_words": [
+          "Tutorial",
+          "large language models"
+        ],
+        "author": "‎Hua"
+      },
+      {
+        "title": "… language models in radiology: a review and tutorial for …",
+        "link": "https://pubs.rsna.org/doi/pdf/10.1148/radiol.241073",
+        "highlighted_words": [
+          "language models",
+          "tutorial"
+        ],
+        "author": "‎Savage"
+      }
+    ]
+  }
+}

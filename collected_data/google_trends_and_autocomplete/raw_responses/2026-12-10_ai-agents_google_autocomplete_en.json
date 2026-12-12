@@ -1,0 +1,116 @@
+{
+  "search_metadata": {
+    "id": "6b1b174ac8816be7065ee0e9",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/gnBF0MZtvOj8OreBQnRRK4cD5YXtnIlWLKEbB2CjN5s/6b1b174ac8816be7065ee0e9.json",
+    "markdown_endpoint": "https://serpapi.com/searches/gnBF0MZtvOj8OreBQnRRK4cD5YXtnIlWLKEbB2CjN5s/6b1b174ac8816be7065ee0e9.md",
+    "created_at": "2026-12-10 21:19:06 UTC",
+    "processed_at": "2026-12-10 21:19:06 UTC",
+    "google_autocomplete_url": "https://www.google.com/complete/search?q=AI+Agents&gl=us&hl=en&client=chrome&dpr=1",
+    "raw_html_file": "https://serpapi.com/searches/gnBF0MZtvOj8OreBQnRRK4cD5YXtnIlWLKEbB2CjN5s/6b1b174ac8816be7065ee0e9.html",
+    "prettify_html_file": "https://serpapi.com/searches/gnBF0MZtvOj8OreBQnRRK4cD5YXtnIlWLKEbB2CjN5s/6b1b174ac8816be7065ee0e9.prettify",
+    "total_time_taken": 0.51
+  },
+  "search_parameters": {
+    "engine": "google_autocomplete",
+    "q": "AI Agents",
+    "gl": "us",
+    "hl": "en"
+  },
+  "search_information": {
+    "autocomplete_results_state": "Showing completion results."
+  },
+  "suggestions": [
+    {
+      "value": "ai agents talking to each other",
+      "relevance": 1250,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+talking+to+each+other"
+    },
+    {
+      "value": "ai agents communicating with each other",
+      "relevance": 700,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+communicating+with+each+other"
+    },
+    {
+      "value": "ai agents explained",
+      "relevance": 602,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+explained"
+    },
+    {
+      "value": "ai agents create their own language",
+      "relevance": 601,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+create+their+own+language"
+    },
+    {
+      "value": "ai agents examples",
+      "relevance": 600,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+examples"
+    },
+    {
+      "value": "ai agents going rogue",
+      "relevance": 559,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+going+rogue"
+    },
+    {
+      "value": "ai agents neuralese",
+      "relevance": 558,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+neuralese"
+    },
+    {
+      "value": "ai agents for biology",
+      "relevance": 557,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+for+biology"
+    },
+    {
+      "value": "ai agents banking",
+      "relevance": 556,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+banking"
+    },
+    {
+      "value": "ai agents language",
+      "relevance": 555,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+language"
+    },
+    {
+      "value": "ai agents rogue",
+      "relevance": 554,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+rogue"
+    },
+    {
+      "value": "ai agents escape",
+      "relevance": 553,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+escape"
+    },
+    {
+      "value": "ai agents new language",
+      "relevance": 552,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+new+language"
+    },
+    {
+      "value": "ai agents speaking to each other",
+      "relevance": 551,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+speaking+to+each+other"
+    },
+    {
+      "value": "ai agents vs agentic ai",
+      "relevance": 550,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=ai+agents+vs+agentic+ai"
+    }
+  ],
+  "verbatim_relevance": 1300
+}

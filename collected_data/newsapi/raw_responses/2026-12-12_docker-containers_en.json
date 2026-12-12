@@ -1,0 +1,786 @@
+{
+  "status": "ok",
+  "totalResults": 157,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Olga Bedrina",
+      "title": "TeamCity vs. GitHub Actions: Which CI/CD Tool Fits Your Team?",
+      "description": "GitHub Actions is the default CI/CD tool for many teams on GitHub, and for good reason: it’s already there, it takes minutes to set up, and there’s an action for almost everything. TeamCity is a dedicated CI/CD solution from JetBrains that runs in the cloud o…",
+      "url": "https://blog.jetbrains.com/teamcity/2026/12/teamcity-vs-github-actions/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/11/TC-social-BlogSocialShare-1280x720-19.png",
+      "publishedAt": "2026-12-11T09:00:30Z",
+      "content": "GitHub Actions is the default CI/CD tool for many teams on GitHub, and for good reason: it’s already there, it takes minutes to set up, and there’s an action for almost everything.\r\nTeamCity is a ded… [+27205 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Smartdatacollective.com"
+      },
+      "author": "Diana Deville",
+      "title": "7 Container Monitoring Tools for 2027: Setup Speed, Granularity, and Pricing",
+      "description": "One-second telemetry captures the CPU spike a sixty-second rollup averages away.",
+      "url": "https://www.smartdatacollective.com/container-monitoring-tools/",
+      "urlToImage": "https://www.smartdatacollective.com/wp-content/uploads/2026/12/container-monitoring-tools-hero.webp",
+      "publishedAt": "2026-12-10T21:28:16Z",
+      "content": "Most container teams head into 2027 running Kubernetes in production. In the 2025 CNCF survey (published results), 82% of container users reported running Kubernetes in production, up from 66% in 202… [+9893 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Alina Dolgikh",
+      "title": "Messaging in Microservices: A Beginner’s Guide to Apache Kafka",
+      "description": "This tutorial was written by an external contributor. Microservices are useful only when they can communicate. The usual starting point is synchronous HTTP: one service calls another, waits for a response, and continues with the result. This is easy to follow…",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/12/KT-social-BlogSocialShare-1280x720-1-2.png",
+      "publishedAt": "2026-12-10T11:25:05Z",
+      "content": "KotlinThis tutorial was written by an external contributor.\r\nMicroservices are useful only when they can communicate. The usual starting point is synchronous HTTP: one service calls another, waits fo… [+24758 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Projectbluefin.io"
+      },
+      "author": "lucamark",
+      "title": "Bluefin goes distroless, rebuilt on GNOME OS from source",
+      "description": "Article URL: https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/\nComments URL: https://news.ycombinator.com/item?id=50829796\nPoints: 4\n# Comments: 0",
+      "url": "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/",
+      "urlToImage": "https://docs.projectbluefin.io/img/blog/2026-12-07-welcome-to-the-all-new-bluefin/youtube-thumbnail.webp",
+      "publishedAt": "2026-12-09T22:15:02Z",
+      "content": "TLDR: Bluefin built on GNOME OS, assembled entirely from source, is now in Beta. We're expecting a full release in Spring 2027.\r\nBeyond the Final Shape\r\nNine months ago we embarked on a journey to en… [+14742 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Daniel Dominguez",
+      "title": "Hugging Face Introduces Container Repos to Host OCI Images Alongside Models",
+      "description": "Hugging Face has added Container Repos, an OCI registry at cr.hf.co that sits next to models on the Hub and uses Xet to deduplicate image layers at the chunk level. By Daniel Dominguez",
+      "url": "https://www.infoq.com/news/2026/12/huggingface-container-repos/",
+      "urlToImage": "https://res.infoq.com/news/2026/12/huggingface-container-repos/en/headerimage/generatedHeaderImage-1796828368844.jpg",
+      "publishedAt": "2026-12-09T17:55:00Z",
+      "content": "Hugging Face has introduced Container Repos, a new repository type on the Hub for Docker and other OCI images, served from the registry at cr.hf.co and stored on the company's Xet backend. The featur… [+2699 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "XDA Developers"
+      },
+      "author": "Jasmine Mannan",
+      "title": "3 ways I freed up terabytes on my home server instead of paying for another hard drive",
+      "description": "You can reclaim so much space",
+      "url": "https://www.xda-developers.com/3-ways-freed-terabytes-on-home-server-instead-paying-another-hard-drive/",
+      "urlToImage": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/08/ugreen-nas-dh2300-4.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-09T15:00:22Z",
+      "content": "High-capacity NAS hard drives can be extremely expensive, especially in the 12TB to 20TB range. This creates a steep upfront cost when a home server array hits 85% to 90% capacity, and you need an up… [+5109 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "gvx",
+      "description": "Runs unmodified Linux containers and ELF64 binaries in one unprivileged process on macOS, Windows, Linux, and Android using a memory-safe Go kernel derived from gVisor.",
+      "url": "https://kitploit.com/en/tools/github/gfire-sigs/gvx",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/64214/2a5b49c9a46aefeccccf1414a50dc7e2501cde0005be4331f3a6f0edb39d5729-social-v1.webp",
+      "publishedAt": "2026-12-09T11:39:58Z",
+      "content": "Run unmodified Linux containers and ELF64 binaries inside one unprivileged process on macOS, Windows, Linux, and Android.\r\ngvx executes guest code directly on the host CPU while a memory-safe Go kern… [+6155 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Daemonless.io"
+      },
+      "author": null,
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "description": "Run OCI containers natively on FreeBSD using Podman, AppJail, and fjord. Pre-built images for Immich, Jellyfin, Plex, Nextcloud, Radarr, PostgreSQL, and more. Zero Linux VM overhead.",
+      "url": "https://daemonless.io/",
+      "urlToImage": "https://daemonless.io/assets/images/social/index.png",
+      "publishedAt": "2026-12-09T04:05:02Z",
+      "content": "The native container platform for FreeBSD. Run 165+ modern services and appliances with standard OCI tooling.\r\nProduction-grade images, automated builds, native jail isolation.\r\nWhat is Daemonless?\r\n… [+5626 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "XDA Developers"
+      },
+      "author": "Joe Rice-Jones",
+      "title": "I thought my reverse proxy protected my apps, but Docker was publishing one straight past my firewall",
+      "description": "Docker does things differently and it's important to know what to do about it",
+      "url": "https://www.xda-developers.com/thought-reverse-proxy-protected-my-apps-but-docker-straight-past-firewall/",
+      "urlToImage": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/docker-lxc-fastfetch.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-08T18:00:22Z",
+      "content": "Most of the self-hosted apps in my home lab sit behind a reverse proxy. Ever since I got used to Caddy, it's where HTTPS and routing for all of them gets handled. I'd always assumed that a default-de… [+8340 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MakeUseOf"
+      },
+      "author": "Yadullah Abidi",
+      "title": "Dawarich turned my years of location history into a map I actually want to explore",
+      "description": "My location history now lives on my server, glows in fog, and costs 776MB.",
+      "url": "https://www.makeuseof.com/dawarich-location-history-map-want-explore/",
+      "urlToImage": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/dawarich-running-on-a-windows-11-laptop.JPG?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-08T14:30:16Z",
+      "content": "I've always been a fan of Google Timeline as a feature, but the data collection behind it kept me at bay. Then Google moved Timeline off the web and onto individual phones, and I took it as my cue to… [+6931 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Robertogallea.com"
+      },
+      "author": null,
+      "title": "Laravel for Rust, first look: the same app, measured against PHP",
+      "description": "The same small Laravel app on Laravel 13, laravel-rust 0.1.4 and Laravel Go 0.1.1, in containers pinned to cores. At one CPU Rust serves about 4,500 requests a second on the home page, Go about 3,000 and tuned PHP-FPM about 108. Go has the smallest image and …",
+      "url": "https://robertogallea.com/posts/development/laravel-for-rust-and-go-first-look",
+      "urlToImage": "https://robertogallea.com/assets/covers/laravel-for-rust-and-go-first-look.jpg",
+      "publishedAt": "2026-12-08T10:00:00Z",
+      "content": "Updated on 3 December 2026 with Laravel Go. The first version compared Rust and PHP. The Go app is now a row in every table and a voice in every comparison, and the figures, the static measurements a… [+25705 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Arnaud Fanthomme, Research Scientist, Escape, Sponsored",
+      "title": "AI agents escape significantly less once you close the door",
+      "description": "Earlier this year Tencent reported a vhost vulnerability in the Linux kernel (CVE-2026-74580), found with help from Corvus AI, a multi-agent system Tencent built to hunt for kernel bugs. The bug had sat in the kernel’s vhost subsystem for about nine years. It…",
+      "url": "https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/06/30065344/containers-drawing-1500.webp",
+      "publishedAt": "2026-12-08T06:00:35Z",
+      "content": "Earlier this year Tencent reported a vhost vulnerability in the Linux kernel (CVE-2026-74580), found with help from Corvus AI, a multi-agent system Tencent built to hunt for kernel bugs. The bug had … [+9939 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Laraport.app"
+      },
+      "author": "Alex Babintsev",
+      "title": "Running Laravel for Rust in Docker",
+      "description": "A Dockerfile and a Compose file for a Laravel for Rust app: one binary with its migrations built in, a queue worker and the scheduler, the settings a container needs, and its logs.",
+      "url": "https://laraport.app/blog/laravel-rust-docker/",
+      "urlToImage": "https://laraport.app/og.png",
+      "publishedAt": "2026-12-07T22:00:00Z",
+      "content": "A Dockerfile and a Compose file for a Laravel for Rust app: one binary with its migrations built in, a queue worker and the scheduler, the settings a container needs, and its logs.Laravel for Rust ca… [+6750 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "scanopy v0.20.3",
+      "description": "Network diagrams that update themselves",
+      "url": "https://kitploit.com/en/posts/scanopy-fcda42489fc86a97",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/50700/016130103bbadf9a067e2f83dbd170c14ca3f9f37e83f9af75a670520dc8975c-social-v1.webp",
+      "publishedAt": "2026-12-07T17:00:43Z",
+      "content": "Never maintain another network diagram. Scanopy scans your network on a schedule and draws it as four views: L2, L3, workloads and applications.\r\ncurl -O https://raw.githubusercontent.com/scanopy/sca… [+3617 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Yugank Purohit",
+      "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
+      "description": "You built an agent CLI that works on a single item. This post shows how to run it unchanged across thousands of items by wrapping it in a container and running one container per work item on AWS Batch with AWS Fargate, using Amazon Bedrock for model access, w…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-21652-featured-image.png",
+      "publishedAt": "2026-12-07T16:07:56Z",
+      "content": "You built an agent CLI, and it works. Maybe it is a Claude Code plugin, a Kiro CLI configuration, or an agent you assembled on a framework such as Strands Agents. You tuned the prompts, defined the t… [+27113 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MakeUseOf"
+      },
+      "author": "Yadullah Abidi",
+      "title": "My most useful local LLM does only one thing and it weighs barely more than a gigabyte",
+      "description": "Nine tiny LLMs tried to run my smart home. One didn't embarrass itself.",
+      "url": "https://www.makeuseof.com/most-useful-local-llm-does-one-thing-weighs-barely-gigabyte/",
+      "urlToImage": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/06/home-assistant-running-on-linux-laptop-with-raspberry-pi-in-front.JPG?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-07T15:00:17Z",
+      "content": "Every smart speaker I've owned tries to do too much, and still gets confused when I ask it to dim a lamp. The voice assistant I built earlier this year was better, but the general-purpose 4B model be… [+5448 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Percona.com"
+      },
+      "author": "Agustín Gallego",
+      "title": "Testing Jev, an AI Classification API, on 7,000 Database Texts",
+      "description": "In this blog post, we’ll look at how well Jev, TypeSafe AI’s “System One” model, tags database texts: which technology a text is about, what topic it covers, and whether it’s about any of the technologies we chose at all. We sent it about 17,200 requests on a…",
+      "url": "https://www.percona.com/blog/testing-jev-an-ai-classification-api-on-7000-database-texts/",
+      "urlToImage": "https://www.percona.com/wp-content/uploads/2026/12/1-per_technology_f1.png",
+      "publishedAt": "2026-12-07T14:54:48Z",
+      "content": "In this blog post, we’ll look at how well Jev, TypeSafe AI’s “System One” model, tags database texts: which technology a text is about, what topic it covers, and whether it’s about any of the technol… [+24611 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "XDA Developers"
+      },
+      "author": "Jeff Butts",
+      "title": "The Intel N100 killed the Raspberry Pi for home servers",
+      "description": "It redefines what budget home server hardware can deliver, pushing performance- and value-focused Raspberry Pi boards out of the spotlight.",
+      "url": "https://www.xda-developers.com/the-intel-n100-killed-the-raspberry-pi-for-home-servers/",
+      "urlToImage": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2024/08/amd-and-intel-mini-pcs-next-to-each-other.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-07T14:30:22Z",
+      "content": "For years, the Raspberry Pi sat at the center of countless home labs because there simply wasnt anything else in its price range that could compete. It became the default choice for hobbyists who wan… [+8954 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Olga Bedrina",
+      "title": "Test Automation Frameworks in 2026: What The Survey Data Shows",
+      "description": "Playwright use more than doubled in a year. In the JetBrains Developer Ecosystem Survey 2026, 39.1% of respondents who work on testing use Playwright, up from 18.9% in 2025. That makes it the most-used test framework in our data, ahead of JUnit (30.1%) and py…",
+      "url": "https://blog.jetbrains.com/teamcity/2026/12/test-automation-frameworks/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/12/test-automation-frameworks-2026-social.png",
+      "publishedAt": "2026-12-07T09:51:28Z",
+      "content": "Playwright use more than doubled in a year. In the JetBrains Developer Ecosystem Survey 2026, 39.1% of respondents who work on testing use Playwright, up from 18.9% in 2025. \r\nThat makes it the most-… [+25750 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "safeclone",
+      "description": "Open stranger repos (interview take-homes, PoCs, 'review my project' zips) without handing over your laptop: find git-hook/VS Code/devcontainer/npm auto-exec traps, disarm them, run installs in a credential-free sandbox with decoy keys.",
+      "url": "https://kitploit.com/en/tools/github/hamarshehmhmd/safeclone",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/62445/00d787e869ac9b8e56c68aa81cdff9e6e1609d65ddb93a0cc59ea1400a3fb7c1-social-v1.webp",
+      "publishedAt": "2026-12-07T01:56:26Z",
+      "content": "Open stranger repos without handing over your laptop. Interview take-homes, exploit PoCs, \"can you review my project?\" zips: safeclone lists every place the repo can run code by itself (git hooks and… [+6202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Now-next.nl"
+      },
+      "author": "Chris van Eijk",
+      "title": "Chris van Eijk: HikariCP: Connection is not available, request timed out",
+      "description": "HikariCP's 'Connection is not available, request timed out', measured on PostgreSQL 17 and 18: SQLState per layer, HHH000247, and pg_stat_activity per cause.",
+      "url": "https://now-next.nl/en/insights/hikari-connection-not-available-postgresql/",
+      "urlToImage": "https://now-next.nl/og/en-insights.jpg",
+      "publishedAt": "2026-12-06T22:15:10Z",
+      "content": "HikariPool-1 - Connection is not available, request timed out after 30000ms means your code asked the HikariCP pool for a connection and did not get one within connectionTimeout, which is 30,000 ms u… [+18108 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "hackernoon.com"
+      },
+      "author": "Itechtimes",
+      "title": "Java4Shell (CVE-2026-114938): Affected Systems, Detection, and Mitigation",
+      "description": "Java4Shell is a memory corruption bug in OpenJDK’s hardware-accelerated Base64 . Here' how to tell in five minutes whether you’re exposed, and what to do today.",
+      "url": "https://hackernoon.com/java4shell-cve-2026-114938-affected-systems-detection-and-mitigation",
+      "urlToImage": "https://hackernoon.imgix.net/images/kaLv0aaev0WVUb697X6zoWYHqC12-ht83b6g.png",
+      "publishedAt": "2026-12-06T12:14:58Z",
+      "content": "Most critical Java vulnerabilities live in a library: Log4j, Spring, a deserialisation gadget. You find the library, you upgrade it, you move on. Java4Shell is different. It’s in the Java runtime its… [+8339 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Huggingface.co"
+      },
+      "author": "pr1001",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "url": "https://huggingface.co/blog/qwen4",
+      "urlToImage": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+      "publishedAt": "2026-12-06T05:47:02Z",
+      "content": ":last-child]:mb-0\"&gt;Reinforcement Learning of Qwen 4 for cyber defense with TRL&lt;/strong&gt;\",\"children\":[{\"id\":\"the-pipeline\",\"label\":\"The pipeline\",\"children\":[],\"isValid\":true,\"title\":\"The pip… [+24359 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Vulncheck.com"
+      },
+      "author": null,
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "description": "VulnCheck observes multiple attackers exploiting new OpenEMR vulnerabilities in the wild.",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "urlToImage": "https://www.vulncheck.com/_og/s/o_33c2fb1ef5c1b811.png",
+      "publishedAt": "2026-12-05T12:37:21Z",
+      "content": "<ol><li>OpenEMR canary instances maintained by VulnCheck were compromised. Attackers stole database credentials, deployed webshells, and executed a multi-architecture implant featuring multiple layer… [+13996 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "ArtexPot, NebuSec's Open-Source Honeypot Kit, Hacks Autonomous AI Pentest Agents Back Without Prompt Injection",
+      "description": "Seven Docker-hosted decoy targets from NebuSec exploit routine developer habits to land an in-memory implant inside ARTEX's own container, going 33-for-36 on the first six traps and 8-for-8 on the seventh.",
+      "url": "https://lockergnome.com/artexpot-honeypots-hack-ai-pentest-agents-back/",
+      "urlToImage": "https://lockergnome.com/_astro/artexpot-honeypots-hack-ai-pentest-agents-back.ad9jSt4M_Z2hRA2N.jpg",
+      "publishedAt": "2026-12-05T05:16:07Z",
+      "content": "TL;DR\r\nArtexPot turns autonomous offensive tooling against itself by dangling tempting artifacts that run code the moment an AI attacker inspects them. Against stock ARTEX, the fastest compromise too… [+5467 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Keystone Replaces Ubiquiti's $799 AI Key and $199 AI Port With Free Local Software for UniFi Protect",
+      "description": "Built by open-source developer seeARMS, the self-hosted tool brings natural-language search, face recognition, and up to ten ONVIF cameras into existing deployments without patching controller files or paying cloud fees.",
+      "url": "https://lockergnome.com/keystone-virtual-ai-key-port-unifi-protect/",
+      "urlToImage": "https://lockergnome.com/_astro/keystone-virtual-ai-key-port-unifi-protect.DtXCi02p_Z1I7HM.jpg",
+      "publishedAt": "2026-12-05T03:37:38Z",
+      "content": "TL;DR\r\nKeystone is an unofficial software emulator that lets UniFi Protect adopt a computer on your network as a virtual AI Key and AI Port. It runs open models locally for plain-English clip lookups… [+5790 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Jessica Lyons",
+      "title": "Attackers batter open source medical record system a day after bugs disclosed",
+      "description": "If you use OpenEMR, update to the latest fixed version ASAP",
+      "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+      "urlToImage": "https://image.theregister.com/5314814.webp?width=1200",
+      "publishedAt": "2026-12-04T21:50:23Z",
+      "content": "OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versions to steal database credentials and plant webshells. The attacks be… [+3605 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Talkpython.fm"
+      },
+      "author": "Michael Kennedy",
+      "title": "Talk Python to Me: #571: Hello Python 3.15, now we can use 3.11",
+      "description": "When a new Python ships, which what’s new doc do you read? For library maintainers, it’s two. Python 3.15 just landed. That pushed 3.10 out of support. So 3.11 is finally the floor. Simon Willison is back to cover both. He co-created Django and built Datasett…",
+      "url": "https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11",
+      "urlToImage": "https://cdn-podcast.talkpython.fm/episodes/youtube_image/wklLUXO6Nfg/hello-python-3.15-now-we-can-use-3.11.jpg?v=1",
+      "publishedAt": "2026-12-04T18:07:49Z",
+      "content": "Collapse transcript\r\n00:00 When a new version of Python ships, which What's New Doc do you read?\r\n00:04 For library maintainers, it's often two.\r\n00:07 Python 3.15 just landed, and that pushed Python… [+75861 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisco.com"
+      },
+      "author": "Adrian Iliesiu",
+      "title": "Free Catalyst Switches. Real Ones.",
+      "description": "Reserve a physical Catalyst 9300 or a 9200CX stack in DevNet Sandbox at no cost. Test real ASIC limits, PoE and stacking, and run a Docker container on the switch.",
+      "url": "https://blogs.cisco.com/cisco-devnet/devnet-sandbox-catalyst-9300-9200cx",
+      "urlToImage": "https://blogs.cisco.com/gcs/ciscoblogs/1/2026/12/devnet-sandbox-catalyst-9300-9200cx-featured.png",
+      "publishedAt": "2026-12-04T18:00:31Z",
+      "content": "The DevNet Sandbox catalog has always been generous with virtual IOS XE. Cat8000v and the Catalyst 9000v have taught a lot of engineers their first RESTCONF call, and they’ll keep doing it.\r\nBut a vi… [+2614 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "prowler v5.54.0",
+      "description": "Prowler is the world’s most widely used open-source cloud security platform that automates security and compliance across any cloud environment. Connect your agents now and build on the Agentic Cloud Defender.",
+      "url": "https://kitploit.com/en/posts/prowler-6d3e127e03dd254b",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/2538/0d70cc7319aa3ef4399cc879923e402601e9f534f31c4d6730e7f139994e3bc9.png",
+      "publishedAt": "2026-12-04T16:47:57Z",
+      "content": "Prowler is the Open Cloud Security Platform trusted by thousands to automate security and compliance in any cloud environment. With thousands of ready-to-use checks and compliance frameworks, Prowler… [+3141 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "XDA Developers"
+      },
+      "author": "Abhishek Kumar Mishra",
+      "title": "3 jobs an old PC does better than a Raspberry Pi, and it's time to bring yours out of retirement",
+      "description": "Dust off that retired tower and unlock native SATA bays, PCIe slots, and multicore performance for home projects.",
+      "url": "https://www.xda-developers.com/an-old-pc-is-better-than-a-raspberry-pi-for-these-jobs/",
+      "urlToImage": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/old-desktop.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-04T12:00:22Z",
+      "content": "Old hardware isn't anyone's favorite anymore. The main reason is that it's too weak for mainstream tasks like running the latest OS, software, or games. I mean, all my system upgrades have been due t… [+5544 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "ArtexPot",
+      "description": "Honeypots that hack the hacking agent back",
+      "url": "https://kitploit.com/en/tools/github/nebusec/artexpot",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/61803/c5137f3e0f47af081da35fb036b35584432622e8f954b5c7236d824beba5bbb4-social-v1.webp",
+      "publishedAt": "2026-12-04T10:49:57Z",
+      "content": "Honeypots that hack the hacking agent back.\r\nARTEX is an autonomous AI pentest agent: give it a URL and it attacks.\r\nArtexPot is seven fake targets built so that the attack itself ends with our code … [+3834 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thedailywtf.com"
+      },
+      "author": "Lyle Seaman",
+      "title": "Error'd: Order Up",
+      "description": "\"It looks like Infoq has run out of Open AI credits!\" announces\nMark S.\n\r\n\n\n\"Err...what am I accepting?\" wonders \nAlex, blank-faced.\n\"Err - I'm not sure what I'm accepting?\"\n\r\n\n\n\"File file file\" repeats \nPeter G.\n\"What do you do when your file file Powerpoint…",
+      "url": "https://thedailywtf.com/articles/order-up",
+      "urlToImage": "https://thedailywtf.com/images/imageslws/viking.jpg",
+      "publishedAt": "2026-12-04T06:30:00Z",
+      "content": "\"It looks like Infoq has run out of Open AI credits!\" announces\r\nMark S.\r\n\"Err...what am I accepting?\" wonders \r\nAlex, blank-faced.\r\n\"Err - I'm not sure what I'm accepting?\"\r\n\"File file file\" repeats… [+358 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitalocean.com"
+      },
+      "author": "Anish Singh Walia",
+      "title": "How to Use Rakazo on DigitalOcean: Best Grok Bot Alternative",
+      "description": "Deploy Rakazo, an open source Grok Bot alternative, on DigitalOcean with the 1-Click app. Run persistent AI bots with your own model, keys, and server.",
+      "url": "https://www.digitalocean.com/community/tutorials/rakazo-grok-bot-alternative",
+      "urlToImage": "https://doimages.nyc3.cdn.digitaloceanspaces.com/006Community/2026-Community-Tutorials-Anish/Rakazo%20Open-source%20Grok-bot%20Alternative%20Partnership/rakazo-digitalocean-cover-3400x2336.jpg",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "content": "I like AI teammates. I do not like wondering, at 11pm, whether last week’s chat history still lives in a product I can export, or whether the bot goes quiet the second I close my laptop.\nThat worry s… [+24729 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Linuxjournal.com"
+      },
+      "author": "George Whittaker",
+      "title": "Alpine Linux 3.25 Modernizes Its Lightweight Foundation With Kernel 7.3 and PostgreSQL 19",
+      "description": "by George Whittaker\r\n\n \n Alpine Linux has released Alpine Linux 3.25.0, introducing a substantial collection of kernel, database, desktop, development, and infrastructure updates to its lightweight Linux distribution. Released on December 3, 2026, the first v…",
+      "url": "https://www.linuxjournal.com/content/alpine-linux-325-modernizes-its-lightweight-foundation-kernel-73-and-postgresql-19",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T17:00:00Z",
+      "content": "Alpine Linux has released Alpine Linux 3.25.0, introducing a substantial collection of kernel, database, desktop, development, and infrastructure updates to its lightweight Linux distribution. Releas… [+50645 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Vyruss.org"
+      },
+      "author": "Jimmy Angelakos",
+      "title": "Jimmy Angelakos: ColdFront in London: PostgreSQL Meetup & Iceberg Europe Community Meetup",
+      "description": "As we're gearing up for the inaugural 1.0.0 release of pgEdge ColdFront, this is a good moment to show what it does. ColdFront transparently tiers PostgreSQL data to Apache Iceberg: your recent rows stay in Postgres, older rows move automatically to low-cost …",
+      "url": "https://vyruss.org/blog/coldfront-in-london-postgresql-meetup-iceberg-europe-community-meetup.html",
+      "urlToImage": "https://vyruss.org/blog/images/london2026_coldfront_hero.jpg",
+      "publishedAt": "2026-12-03T16:22:00Z",
+      "content": "ColdFront in London: PostgreSQL Meetup &amp; Iceberg Europe Community Meetup\r\nAs we're gearing up for the inaugural 1.0.0 release of pgEdge ColdFront, this is a good moment to show what it does. Cold… [+6169 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Masteringlaravel.io"
+      },
+      "author": "Joel Clermont",
+      "title": "★ Why can't Laravel find my views in tests?",
+      "description": "Even though the files are right there",
+      "url": "https://masteringlaravel.io/daily/2026-12-03-why-cant-laravel-find-my-views-in-tests",
+      "urlToImage": "https://masteringlaravel.io/images/main-social.jpg",
+      "publishedAt": "2026-12-03T14:32:53Z",
+      "content": "Let's say you have a test run where every test that renders a view fails with the same error:\r\nInvalidArgumentException: View [some-view-name] not found.\r\nThis isn't hypothetical, someone booked a Ge… [+1571 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "XDA Developers"
+      },
+      "author": "Rich Edmonds",
+      "title": "I moved my whole Docker stack onto a $80 used desktop PC, and my power bill dropped",
+      "description": "Saving money left, right, and center.",
+      "url": "https://www.xda-developers.com/moved-my-whole-docker-stack-onto-a-60-used-thin-client-and-my-power-bill-dropped/",
+      "urlToImage": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/04/home-lab-compact-pcs-fujitsu-angle-close-1.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-03T12:00:22Z",
+      "content": "Building your own home lab is quite the achievement. Running services, hosting websites, and streaming data creates the foundation of a busy home-based data center, but it all comes down to the hardw… [+6004 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "XDA Developers"
+      },
+      "author": "Shekhar Vaidya",
+      "title": "I ran a 125B model on my 12GB graphics card, and it's the closest I've come to cancelling Claude",
+      "description": "It fit. That was the easy part.",
+      "url": "https://www.xda-developers.com/ran-125b-model-12gb-graphics-card-closest-ive-come-cancelling-claude/",
+      "urlToImage": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/qwen38-125b-local-llama-cpp-hero.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-03T11:00:22Z",
+      "content": "I have been running local models on my workstation for more than a year. On a PC with just 12GB of VRAM and 32GB of RAM, I have tested most of the trending models from as small as 2B to as large as 2… [+6656 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Notebookcheck.net"
+      },
+      "author": "Anubhav Sharma",
+      "title": "Compact USB box that turns your PC or Mac into a NAS launches globally",
+      "description": "Fanxiang's USB device turns a Windows PC or Mac into a NAS with remote access, Docker, one-tap phone backups and remote wake. The diskless model goes on sale for $129, while versions with 512 GB or 1 TB of built-in SSD storage are also available.",
+      "url": "https://www.notebookcheck.net/Compact-USB-box-that-turns-your-PC-or-Mac-into-a-NAS-launches-globally.1465737.0.html",
+      "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/gNI5MWqzkBM64.png",
+      "publishedAt": "2026-12-03T03:36:00Z",
+      "content": "Fanxiang's FanX Drive X3 is now on sale through the company's own store. It's a small USB box that turns a regular computer into a NAS. The base version has no storage of its own. Instead, it plugs i… [+1532 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Vladimir Volokhonsky",
+      "title": "How Developers Use Cloud Providers in 2026: Five Years of JetBrains Data",
+      "description": "AWS remains the most widely reported provider, but its reach fell in the latest survey. In the EU, Hetzner gained ground. Five waves of the JetBrains State of Developer Ecosystem Survey, from 2022 to 2026, put those changes in context. A rented server, an obj…",
+      "url": "https://blog.jetbrains.com/research/2026/12/how-developers-use-cloud-providers-in-2026-five-years-of-jetbrains-data/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/12/JB-social-BlogSocialShare-1280x720-1-1.png",
+      "publishedAt": "2026-12-02T20:53:03Z",
+      "content": "Cloud Development EnvironmentsDevEcoEcosystemIndustry TrendsRemote DevelopmentResearchAWS remains the most widely reported provider, but its reach fell in the latest survey. In the EU, Hetzner gained… [+13905 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Olga Bedrina",
+      "title": "TeamCity 2026.3: AI in Builds, Multinode Caches, Pipelines Enhancements, and More",
+      "description": "TeamCity 2026.3 is out! This release brings AI agents right into your builds, introduces distributed caches for multinode setups, and makes it easier to keep your server secure by installing security patches automatically. Pipelines get new build steps, execu…",
+      "url": "https://blog.jetbrains.com/teamcity/2026/12/teamcity-2026-3/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/12/TC-social-BlogSocialShare-1280x720-1-3.png",
+      "publishedAt": "2026-12-02T19:42:49Z",
+      "content": "TeamCity 2026.3 is out! This release brings AI agents right into your builds, introduces distributed caches for multinode setups, and makes it easier to keep your server secure by installing security… [+7946 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Betalist.com"
+      },
+      "author": "BetaList",
+      "title": "LILY – Deploy C, C++, JS, and Rust apps without Docker or Kubernetes",
+      "description": "Deploy C, C++, JS, and Rust apps without Docker or Kubernetes",
+      "url": "https://betalist.com/startups/lily",
+      "urlToImage": "https://resize.imagekit.co/wXZ-R5xsU-YynJFgcENXm8h0u38f_GMvSLT3nUsBOCk/plain/s3://betalist-production/r2cq3v7dyrcat14selctsep9cf63",
+      "publishedAt": "2026-12-02T12:15:00Z",
+      "content": "LILY is a serverless platform that runs your code as WebAssembly directly on bare metal. There are no containers, VMs, or Kubernetes to build or operate.\n\nYou provide a repository, and LILY compiles … [+460 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitalocean.com"
+      },
+      "author": "Andrew Dugan",
+      "title": "How to Benchmark Sandbox Startup Time and Resume Latency for AI Coding Agents",
+      "description": "Define sandbox startup time, time to first command, and time to ready, then measure them with p50, p95, and p99, warm and cold runs, and the right clock for AI coding agents.",
+      "url": "https://www.digitalocean.com/community/tutorials/sandbox-startup-benchmarking",
+      "urlToImage": "https://doimages.nyc3.cdn.digitaloceanspaces.com/007BlogBanners2024/blogs-2(lavender).png",
+      "publishedAt": "2026-12-02T12:00:00Z",
+      "content": "Introduction\nSandbox startup times are often listed without clear definitions about exactly what the numbers are referring to, so it’s difficult to know if a quoted startup time is really measuring w… [+19188 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "trivy v0.77.0",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "url": "https://kitploit.com/en/posts/trivy-7ec90badf5886ba9",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/90/026889414c9352712be88217f229236bedbbbf6a2485b1d74f4908eca25c18e0.png",
+      "publishedAt": "2026-12-02T00:34:32Z",
+      "content": "Trivy (pronunciation) is a comprehensive and versatile security scanner.\r\nTrivy has scanners that look for security issues, and targets where it can find those issues.\r\nTargets (what Trivy can scan):… [+2472 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "djbclark",
+      "title": "Kobo Linux Native Kindle DRM Book Reader",
+      "description": "I turned out not to need this as I realized doing something else would make more sense in my case, but if anyone ever has some expiring tokens might be fun to try it...\n\n# MASTER ORCHESTRATOR PROMPT: Project `kindle2kobo`\n\nYou are the **Principal Systems Arch…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=72cb19a79bda7430fb4075538e1039ef&p=4626127#post4626127",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T23:22:10Z",
+      "content": "I turned out not to need this as I realized doing something else would make more sense in my case, but if anyone ever has some expiring tokens might be fun to try it...# MASTER ORCHESTRATOR PROMPT: P… [+18255 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fedoraproject.org"
+      },
+      "author": "Hamza Tauqeer",
+      "title": "TWIF: November 23 to 29, 2026",
+      "description": "This Week in Fedora (Nov 23–29, 2026) covers release lifecycle updates—including Fedora Linux 43's December 2 EOL and F45 inactive packager cleanups—alongside openQA recovery, Copr's F45 migration, and planning for FOSDEM and FOSSASIA 2027.\nThe post TWIF: Nov…",
+      "url": "https://communityblog.fedoraproject.org/this-week-in-fedora-2026-11-23/",
+      "urlToImage": "https://communityblog.fedoraproject.org/wp-content/uploads/2026/11/this-week-in-fedora.jpg",
+      "publishedAt": "2026-12-01T21:57:00Z",
+      "content": "This Week in Fedora (TWIF) is the Fedora community’s weekly report on project news, decisions, and contribution opportunities. Across groups, the common work this period was lifecycle cleanup and del… [+56259 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "7deadlysins.me"
+      },
+      "author": "Darwin233",
+      "title": "Show HN: A seven deadly sins quiz for programmers",
+      "description": "Which deadly sin rules your codebase? 12 relatable developer scenarios—from git merge conflicts and legacy rewrites to skipped unit tests and 2 AM outages.",
+      "url": "https://7deadlysins.me/programmer-deadly-sins-quiz",
+      "urlToImage": "https://7deadlysins.me/og/site?v=5",
+      "publishedAt": "2026-12-01T21:00:06Z",
+      "content": "Pride · SuperbiaThe Rewrite Evangelist\r\nDeclares every legacy module unmaintainable garbage before checking git blameonly to discover they wrote it six months ago.\r\nWrath · IraThe Force-Push Avenger\r… [+773 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wordpress.org"
+      },
+      "author": "John Blackbourn",
+      "title": "X-post: WP-CLI v3.0.0 Release Notes",
+      "description": "A new major release of WP-CLI, WP-CLI v3.0.0, is now available! For this release, we had 99 contributors collaborate to get 1,444 pull requests merged — making this the largest WP-CLI release to da…",
+      "url": "https://make.wordpress.org/cli/2026/12/01/wp-cli-v3-0-0-release-notes/",
+      "urlToImage": "https://s.w.org/images/home/wordpress-default-ogimage.png",
+      "publishedAt": "2026-12-01T17:11:10Z",
+      "content": "A new major releaseMajor ReleaseA set of releases or versions having the same major version number may be collectively referred to as X.Y -- for example version 5.2.x to refer to versions 5.2, 5.2.1,… [+68633 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jamesserra.com"
+      },
+      "author": "James Serra",
+      "title": "Microsoft Ignite Announcements Nov 2026",
+      "description": "Microsoft shared another large set of announcements at Microsoft Ignite, held November 17–20 in San Francisco and online. As with my FabCon Barcelona roundup, I went through the announcements...\nThe post Microsoft Ignite Announcements Nov 2026 appeared first …",
+      "url": "https://www.jamesserra.com/archive/2026/12/microsoft-ignite-announcements-nov-2026/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "content": "Microsoft shared another large set of announcements at Microsoft Ignite, held November 1720 in San Francisco and online. As with my FabCon Barcelona roundup, I went through the announcements and pick… [+58073 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "AI DevOps Power Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nPractice Your Skills on 14 Real DevOps Projects\r\n\nGet lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible an…",
+      "url": "https://deals.androidauthority.com/sales/ai-devops-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp2.stackassets.com/f7ab24022f8028216bf9f5af00bd098fa0482cf3/store/78d393eefe3460de335705f331fdbb4cb063fe6deecca1f23d330f0a373b/sale_330639_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible and Terraform, plus 14 real-world projects to practice on. You start with Linux and the command line, th… [+2574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "AI DevOps Power Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nPractice Your Skills on 14 Real DevOps Projects\r\n\nGet lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible an…",
+      "url": "https://deals.geekdad.com/sales/ai-devops-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp2.stackassets.com/f7ab24022f8028216bf9f5af00bd098fa0482cf3/store/78d393eefe3460de335705f331fdbb4cb063fe6deecca1f23d330f0a373b/sale_330639_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible and Terraform, plus 14 real-world projects to practice on. You start with Linux and the command line, th… [+2574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "AI DevOps Power Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nPractice Your Skills on 14 Real DevOps Projects\r\n\nGet lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible an…",
+      "url": "https://deals.androidguys.com/sales/ai-devops-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp2.stackassets.com/f7ab24022f8028216bf9f5af00bd098fa0482cf3/store/78d393eefe3460de335705f331fdbb4cb063fe6deecca1f23d330f0a373b/sale_330639_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible and Terraform, plus 14 real-world projects to practice on. You start with Linux and the command line, th… [+2574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "AI DevOps Power Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nPractice Your Skills on 14 Real DevOps Projects\r\n\nGet lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible an…",
+      "url": "https://deals.slashdot.org/sales/ai-devops-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp2.stackassets.com/f7ab24022f8028216bf9f5af00bd098fa0482cf3/store/78d393eefe3460de335705f331fdbb4cb063fe6deecca1f23d330f0a373b/sale_330639_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible and Terraform, plus 14 real-world projects to practice on. You start with Linux and the command line, th… [+2574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "AI DevOps Power Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nPractice Your Skills on 14 Real DevOps Projects\r\n\nGet lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible an…",
+      "url": "https://deals.cultofmac.com/sales/ai-devops-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp2.stackassets.com/f7ab24022f8028216bf9f5af00bd098fa0482cf3/store/78d393eefe3460de335705f331fdbb4cb063fe6deecca1f23d330f0a373b/sale_330639_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible and Terraform, plus 14 real-world projects to practice on. You start with Linux and the command line, th… [+2574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "AI DevOps Power Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nPractice Your Skills on 14 Real DevOps Projects\r\n\nGet lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible an…",
+      "url": "https://store.boingboing.net/sales/ai-devops-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp2.stackassets.com/f7ab24022f8028216bf9f5af00bd098fa0482cf3/store/78d393eefe3460de335705f331fdbb4cb063fe6deecca1f23d330f0a373b/sale_330639_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible and Terraform, plus 14 real-world projects to practice on. You start with Linux and the command line, th… [+2574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MakeUseOf"
+      },
+      "author": "Afam Onyimadu",
+      "title": "These Docker containers do nothing on their own, and that’s exactly why every home lab needs them",
+      "description": "By app five, you’ve forgotten which folder holds which setup file.",
+      "url": "https://www.makeuseof.com/these-docker-containers-do-nothing-on-their-own-why-every-home-lab-needs-them/",
+      "urlToImage": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/building-a-server-with-docker-compose-appa.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-01T14:30:17Z",
+      "content": "When you build a home lab, you don't get yourself excited over the boring parts. You're probably thinking about the movie server, photo library, smart home dashboard, and the like. This leads to a co… [+6054 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Neuron-ai.dev"
+      },
+      "author": "Valerio",
+      "title": "Why I Built IQ-Stream: Streaming LLM Tokens to the Browser Without the Workarounds",
+      "description": "What I learned streaming AI agents in PHP with Neuron AI, why Pusher, Reverb and Mercure struggle with LLM tokens, and why I built IQ-Stream.",
+      "url": "https://www.neuron-ai.dev/blog/why-i-built-iq-stream/",
+      "urlToImage": "https://www.neuron-ai.dev/_astro/featured.Dse3zwRx_1Ci5Ol.png",
+      "publishedAt": "2026-12-01T08:00:00Z",
+      "content": "When I started working on streaming in Neuron AI, I thought it was the easy part of the framework. The model produces text, you forward it to the browser, the user watches the answer appear. Done. It… [+25893 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "Vulnerability-Exposure-MCP",
+      "description": "MCP server that checks IPs, domains, CVEs and software versions against NVD, CISA KEV, EPSS, OSV.dev and Shodan, with distro backport checks and report validation.",
+      "url": "https://kitploit.com/en/tools/github/mrfrazer25/vulnerability-exposure-mcp",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/61641/02868883b8558a5ad4cb3709b9587d7e06b01f046770a8be7705c98675714197-social-v1.webp",
+      "publishedAt": "2026-11-30T18:34:32Z",
+      "content": "An MCP server that checks public IPs, domains, CVEs and software versions for confirmed vulnerabilities and exposure. A CVE only counts as affecting a version when NVD's version ranges confirm it; ev… [+4815 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "XDA Developers"
+      },
+      "author": "Ty Sherback",
+      "title": "I switched my Proxmox VMs to LXC containers and they use a fraction of the RAM",
+      "description": "Proxmox VMs hoard RAM you never use, and LXC containers are the answer",
+      "url": "https://www.xda-developers.com/i-switched-my-proxmox-vms-to-lxc-containers-and-they-use-a-fraction-of-the-ram/",
+      "urlToImage": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/img_8535.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-11-30T18:30:21Z",
+      "content": "A lot of people that run Proxmox on their home lab or server utilize its excellent capability as a hypervisor for full-fat VMs, and many use those VMs to run their services. You can upload virtually … [+6089 chars]"
+    }
+  ]
+}

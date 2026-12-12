@@ -1,0 +1,1131 @@
+{
+  "search_metadata": {
+    "id": "6b1d1cc88bed6dc30d4dfbb1",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/0Lz7QrGFKpK_5194Mgyr0bn4ywCic1FPoPlMFHpnR6U/6b1d1cc88bed6dc30d4dfbb1.json",
+    "markdown_endpoint": "https://serpapi.com/searches/0Lz7QrGFKpK_5194Mgyr0bn4ywCic1FPoPlMFHpnR6U/6b1d1cc88bed6dc30d4dfbb1.md",
+    "created_at": "2026-12-12 10:07:04 UTC",
+    "processed_at": "2026-12-12 10:07:04 UTC",
+    "google_trends_url": "https://trends.google.com/trends/embed/explore/TIMESERIES?hl=en&tz=420&req=%7B%22comparisonItem%22%3A%5B%7B%22keyword%22%3A%22Flutter+React+Native+Swift%22%2C%22geo%22%3A%22%22%2C%22time%22%3A%22today+3-m%22%7D%5D%2C%22category%22%3A0%2C%22property%22%3A%22%22%7D",
+    "raw_html_file": "https://serpapi.com/searches/0Lz7QrGFKpK_5194Mgyr0bn4ywCic1FPoPlMFHpnR6U/6b1d1cc88bed6dc30d4dfbb1.html",
+    "prettify_html_file": "https://serpapi.com/searches/0Lz7QrGFKpK_5194Mgyr0bn4ywCic1FPoPlMFHpnR6U/6b1d1cc88bed6dc30d4dfbb1.prettify",
+    "total_time_taken": 0.99
+  },
+  "search_parameters": {
+    "engine": "google_trends",
+    "q": "Flutter React Native Swift",
+    "hl": "en",
+    "date": "today 3-m",
+    "tz": "420",
+    "data_type": "TIMESERIES"
+  },
+  "interest_over_time": {
+    "timeline_data": [
+      {
+        "date": "Sep 12, 2026",
+        "timestamp": "1789171200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Sep 13, 2026",
+        "timestamp": "1789257600",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Sep 14, 2026",
+        "timestamp": "1789344000",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Sep 15, 2026",
+        "timestamp": "1789430400",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Sep 16, 2026",
+        "timestamp": "1789516800",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Sep 17, 2026",
+        "timestamp": "1789603200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Sep 18, 2026",
+        "timestamp": "1789689600",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Sep 19, 2026",
+        "timestamp": "1789776000",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Sep 20, 2026",
+        "timestamp": "1789862400",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Sep 21, 2026",
+        "timestamp": "1789948800",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Sep 22, 2026",
+        "timestamp": "1790035200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Sep 23, 2026",
+        "timestamp": "1790121600",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Sep 24, 2026",
+        "timestamp": "1790208000",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Sep 25, 2026",
+        "timestamp": "1790294400",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Sep 26, 2026",
+        "timestamp": "1790380800",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "100",
+            "extracted_value": 100
+          }
+        ]
+      },
+      {
+        "date": "Sep 27, 2026",
+        "timestamp": "1790467200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Sep 28, 2026",
+        "timestamp": "1790553600",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Sep 29, 2026",
+        "timestamp": "1790640000",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Sep 30, 2026",
+        "timestamp": "1790726400",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 1, 2026",
+        "timestamp": "1790812800",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 2, 2026",
+        "timestamp": "1790899200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 3, 2026",
+        "timestamp": "1790985600",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 4, 2026",
+        "timestamp": "1791072000",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 5, 2026",
+        "timestamp": "1791158400",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 6, 2026",
+        "timestamp": "1791244800",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 7, 2026",
+        "timestamp": "1791331200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 8, 2026",
+        "timestamp": "1791417600",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 9, 2026",
+        "timestamp": "1791504000",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 10, 2026",
+        "timestamp": "1791590400",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 11, 2026",
+        "timestamp": "1791676800",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 12, 2026",
+        "timestamp": "1791763200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 13, 2026",
+        "timestamp": "1791849600",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 14, 2026",
+        "timestamp": "1791936000",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 15, 2026",
+        "timestamp": "1792022400",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 16, 2026",
+        "timestamp": "1792108800",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 17, 2026",
+        "timestamp": "1792195200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 18, 2026",
+        "timestamp": "1792281600",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 19, 2026",
+        "timestamp": "1792368000",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 20, 2026",
+        "timestamp": "1792454400",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 21, 2026",
+        "timestamp": "1792540800",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 22, 2026",
+        "timestamp": "1792627200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 23, 2026",
+        "timestamp": "1792713600",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 24, 2026",
+        "timestamp": "1792800000",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 25, 2026",
+        "timestamp": "1792886400",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 26, 2026",
+        "timestamp": "1792972800",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 27, 2026",
+        "timestamp": "1793059200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 28, 2026",
+        "timestamp": "1793145600",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 29, 2026",
+        "timestamp": "1793232000",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 30, 2026",
+        "timestamp": "1793318400",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Oct 31, 2026",
+        "timestamp": "1793404800",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 1, 2026",
+        "timestamp": "1793491200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 2, 2026",
+        "timestamp": "1793577600",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 3, 2026",
+        "timestamp": "1793664000",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 4, 2026",
+        "timestamp": "1793750400",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 5, 2026",
+        "timestamp": "1793836800",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 6, 2026",
+        "timestamp": "1793923200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 7, 2026",
+        "timestamp": "1794009600",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 8, 2026",
+        "timestamp": "1794096000",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 9, 2026",
+        "timestamp": "1794182400",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 10, 2026",
+        "timestamp": "1794268800",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 11, 2026",
+        "timestamp": "1794355200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 12, 2026",
+        "timestamp": "1794441600",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 13, 2026",
+        "timestamp": "1794528000",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 14, 2026",
+        "timestamp": "1794614400",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 15, 2026",
+        "timestamp": "1794700800",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 16, 2026",
+        "timestamp": "1794787200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 17, 2026",
+        "timestamp": "1794873600",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 18, 2026",
+        "timestamp": "1794960000",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 19, 2026",
+        "timestamp": "1795046400",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 20, 2026",
+        "timestamp": "1795132800",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 21, 2026",
+        "timestamp": "1795219200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 22, 2026",
+        "timestamp": "1795305600",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 23, 2026",
+        "timestamp": "1795392000",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 24, 2026",
+        "timestamp": "1795478400",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 25, 2026",
+        "timestamp": "1795564800",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 26, 2026",
+        "timestamp": "1795651200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 27, 2026",
+        "timestamp": "1795737600",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 28, 2026",
+        "timestamp": "1795824000",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 29, 2026",
+        "timestamp": "1795910400",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Nov 30, 2026",
+        "timestamp": "1795996800",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Dec 1, 2026",
+        "timestamp": "1796083200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Dec 2, 2026",
+        "timestamp": "1796169600",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Dec 3, 2026",
+        "timestamp": "1796256000",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Dec 4, 2026",
+        "timestamp": "1796342400",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Dec 5, 2026",
+        "timestamp": "1796428800",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Dec 6, 2026",
+        "timestamp": "1796515200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Dec 7, 2026",
+        "timestamp": "1796601600",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Dec 8, 2026",
+        "timestamp": "1796688000",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Dec 9, 2026",
+        "timestamp": "1796774400",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Dec 10, 2026",
+        "timestamp": "1796860800",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Dec 11, 2026",
+        "timestamp": "1796947200",
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      },
+      {
+        "date": "Dec 12, 2026",
+        "timestamp": "1797033600",
+        "partial_data": true,
+        "values": [
+          {
+            "query": "Flutter React Native Swift",
+            "query_index": 0,
+            "value": "0",
+            "extracted_value": 0
+          }
+        ]
+      }
+    ]
+  }
+}

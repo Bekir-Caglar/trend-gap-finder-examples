@@ -1,0 +1,33 @@
+{
+  "id": "c4473ff12fe0",
+  "title": "Fine-tuning a 27B video-language model on one GPU",
+  "subtitle": "This post documents the training and serving set-up behind our AI City Challenge 2026 entry. Everything here comes from Section 5.1 of our…",
+  "author": "b4c51004cedf",
+  "publication_id": "815d8abbdaa1",
+  "published_at": "2026-12-12 05:10:10",
+  "last_modified_at": "2026-12-12 06:00:20",
+  "boosted_at": "",
+  "tags": [
+    "machine-learning",
+    "artificial-intelligence",
+    "deep-learning",
+    "large-language-models",
+    "computer-vision"
+  ],
+  "topics": [
+    "machine-learning"
+  ],
+  "claps": 0,
+  "voters": 0,
+  "word_count": 1080,
+  "responses_count": 0,
+  "reading_time": 4.275471698113208,
+  "url": "https://medium.com/stellarview-blog/fine-tuning-a-27b-video-language-model-on-one-gpu-c4473ff12fe0",
+  "unique_slug": "fine-tuning-a-27b-video-language-model-on-one-gpu-c4473ff12fe0",
+  "image_url": "https://miro.medium.com/0*uCrLY7TrHlKCRWNA.png",
+  "lang": "en",
+  "is_series": false,
+  "is_locked": false,
+  "is_shortform": false,
+  "top_highlight": ""
+}

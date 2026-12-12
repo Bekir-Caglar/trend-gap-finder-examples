@@ -1,0 +1,1271 @@
+{
+  "search_metadata": {
+    "id": "6b0dbf3e5fa7b77731324c78",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/opDgV4H99qNoxc3IAw713vYfdz0xJpaLo3weQpXaN3g/6b0dbf3e5fa7b77731324c78.json",
+    "markdown_endpoint": "https://serpapi.com/searches/opDgV4H99qNoxc3IAw713vYfdz0xJpaLo3weQpXaN3g/6b0dbf3e5fa7b77731324c78.md",
+    "created_at": "2026-11-30 18:23:58 UTC",
+    "processed_at": "2026-11-30 18:23:58 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=Model+Context+Protocol+MCP+e%C4%9Fitimi&gl=tr&hl=tr",
+    "raw_html_file": "https://serpapi.com/searches/opDgV4H99qNoxc3IAw713vYfdz0xJpaLo3weQpXaN3g/6b0dbf3e5fa7b77731324c78.html",
+    "total_time_taken": 1.32
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Model Context Protocol MCP eğitimi",
+    "gl": "tr",
+    "hl": "tr"
+  },
+  "search_information": {
+    "total_results": 3160,
+    "video_results_state": "Results for exact spelling"
+  },
+  "ads_results": [
+    {
+      "position_on_page": 1,
+      "title": "One Price, Four AI Tools.",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CESf4Pr8Na_jwNPD0u_kP972oiQPA-Kj0igHO1-KZrhawkB8QASAAYMnu4ovEpNQSggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAfKxmdoDqAMEyAMKqgSxAk_Q-_OiJjugaX3OzDgN1xwx73aQGOLREd_JsxUg-jhBGqCSMZ85cCYYHIL69CFLmpXQo-zXOeVdiZ2khk7huBml2FWyi42Rkm-qdxCN9LxQFiOcF4usfBXc7lbo35edA2N2QN4ROQ9GGDAhiIGPI0vHj34aqXXVXNDCmyYZ995G63QZnC-S8jKmWZm8P7QNF6qj6Ec6rGGQS5x2-5fPHuXkZ6Ml251-aHw7Xpvkj0zVzOCOrzONR09-pYSNXfsvkOpgaX7QNEVp7yEwnDXDIUYR1HxChsdMK_idbTJVGbYtUA5D06Tkn7bm-rxnuVm70WjFxbijUSqY-oa4P-WWytNMdn2fLXWzecR1CRc0ZenjfYt6VnRGiXx9JiplqdQoCimOCjP5sNnz7E7RsgvT-L2uiAWzosqjWpIFBwgTeMbRxCagBqQBgAf2zeYlkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAf507ECqAfJ2rECqAep4LECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAtIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWID1s5uosJgDYAGaCS9odHRwczovL3d3dy5ibHVlaG9zdC5jb20vc3BlY2lhbC9zZW0vYWxsLWFjY2Vzc7EJsCEririM05TICQC6CzoIAxAFGBYgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBBoACAYgCBroDBXZpY2Jm0AsS4AsB0gwCEAGaDQESqg0CVVPIDQHSDbQEaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvc2VhcmNoYWRzL2xpbmsvY2xpY2s_bGlkPTU4NzAwMDA5MTI2ODA1ODMzJmRzX2FfY2lkPTgwODE2MzI2JmRzX2FfY2FpZD0yNDIzOTE4NTQxNCZkc19hX2FnaWQ9JmRzX2FfZmlpZD0mZHNfYV9saWQ9JmRzX2FfZXh0aWQ9JiZkc19lX2FkaWQ9JmRzX2VfbWF0Y2h0eXBlPSZkc19lX2RldmljZT1jJmRzX2VfbmV0d29yaz14JiZkc191cmxfdj0yJmRzX2Rlc3RfdXJsPWh0dHBzOi8vd3d3LmJsdWVob3N0LmNvbS9zcGVjaWFsL3NlbS9hbGwtYWNjZXNzP3V0bV9jYW1wYWlnbj1wbWF4X1BQQyZ1dG1fc291cmNlPWdvb2dsZWFkcyZ1dG1fbWVkaXVtPWdlbmVyaWNzZWFyY2gmY2hhbm5lbGlkPVAzQzEwMVM1NzBOMEI1NTc4QTJENDQ5OUUwMDAwVjEwMSZzaXRlaWQ9NDYwOTcyMzYmY3Ffc3JjPWdvb2dsZV9hZHMmY3FfY21wPTI0MjM5MTg1NDE0JmNxX2Nvbj0mY3FfdGVybT0mY3FfbWVkPSZjcV9wbGFjPXlvdXR1YmUuY29tJmNxX25ldD14JmNxX3BsdD1ncCZnY2xzcmM9YXcuZHMmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0MjMzODA4MTc5sA6zieSQGbgT____________AYgUBLAUA8AVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcYCAMYASABKAEwATgBQAFIAVABWAFgAmgBoBcBqRcrRsQa7DpmPLoXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMI-Ie0m6iwmAMVcPouCR33HioxEAEYASAAEgJe0_D_BwE&num=1&cid=CAASwgHkaNWLowN5Yox5P5gyKEZ3EFNivg_xkcIdM-iJN40vULQZf7oqqgbKj6FQ4iCF1ZQDdXjR2xMdf87Tk3yIRFbTq0kZM_Ge3cpBd12dLcbWM3lF8NKuoW3obl0KDGQJJsPG4fY2EAFIPLMDkSaAwHS_Jv4-PdAxVidb-2HvboALDBt4dkifg8Iut430NJLD6D3t63zwWPPAlpRGbUGvh9jGSDCQJrJUo4ULzfCnNtV9T38HfHiF1TuHgXRkD_vglzJGSQ&sig=AOD64_2a9gq-7BlvvLH55_Lm9P0KN9NSyQ&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Bluehost",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/uhu1D_5vq0XYxG5HCUC_EcCiIZ5Lf8IZLNk9Gtl7z1OiId-a7tWRInZ667aG0f5NJduQn32clNrcbbV5rVq0H0OlZDE7tfD3wIGM2WEoz8lnSU7RqwtjoK7o7slGjFVm"
+      },
+      "description": "All four AI models. $20 total, not $20 per tool.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/uhu1D_5vq0XYxG5HCUC_EcCiIZ5Lf8IZLNk9Gtl7z1OiId-a7tWRInZ667aG0f5NJduQn32clNrcbbV5rVq0H0OlZDE7tfD3wIGM2WEoz8lnSU7RqwtjoK7o7slGjFVm"
+      }
+    },
+    {
+      "position_on_page": 6,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CgWDQPr8Na_jwNPD0u_kP972oiQP3zp2biwGQmufQ2xawkB8QAyAAYMnu4ovEpNQSggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYKFjtYDqAMEyAMKqgSvAk_QWiifBjsyaVXOHkAr_Q8D-HSKOuzzNMzn6Chy3BJSKLeQK703Ug4eJbPozTRKi43U_NmFH89Ou4qmnG7bvWCzinOcnK6TjkKteBuUu5ceFzCLE7GsRhbM-lD5h5rCJXlGcdA-cwYZBSEzhJSDHx-zxyEHuGfZSdzXmyIjt69G9XQfnyiR9i6jR4e8ITY8qtzb6B407W2LS4pmt5GOEFCI9dUa28RwKXAgXo30w0qUwqCR5TKdWE5h7oTXT-wtitZ5Q2rXKApdvQg6lHvsZWsK33BT1eMVFP6dejJaXZdFTWZ2PF5JdLb_-lEMOMO4p30JB79um_fv1s0uxwMGg-mhnbjDBKcJnxR_kYccTgOPZaSiRuc27DmTPQvDoPYkErZFPzJ9T-rR4lY1aFiiWYgFqOz_tFuSBQcIE3iWj-spoAZugAfm-vEpkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAf507ECqAfJ2rECqAep4LECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAtIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWID1s5uosJgDYAGaCWBodHRwczovL3d3dy5lbGFzdGljLmNvL3Jlc291cmNlcy9zZWFyY2gvZWJvb2svYWktd29ya2Zsb3dzLWFpLWFnZW50cy1mcm9tLWF1dG9tYXRpb24tdG8tYXV0b25vbXmxCc5l6XC2Ab1LyAkAyAmKApgLAboLOggDEAUYBCAIKAEwHEABSABYTmAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIFugMFdmljYmbQCxLSDAIQAZoNARKqDQJVU8gNAdINuwJodHRwczovL3d3dy5lbGFzdGljLmNvL3Jlc291cmNlcy9zZWFyY2gvZWJvb2svYWktd29ya2Zsb3dzLWFpLWFnZW50cy1mcm9tLWF1dG9tYXRpb24tdG8tYXV0b25vbXk_dXRtX2NhbXBhaWduPUctRGVtYW5kX0dlbi1BTUVSLU5BLVNlYXJjaC1FTi1SZXRhcmdldGluZy1TTEdfTVFMLVgmdXRtX2NvbnRlbnQ9UXVpY2stUXVlc3Rpb24tVmlld2VycyZ1dG1fc291cmNlPWdvb2dsZSZ1dG1fbWVkaXVtPWNwYyZkZXZpY2U9YyZ1dG1fdGVybT0mdXRtX2lkPTcwMVZ2MDAwMDBoOVpZc0lBTSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjQ1Mzg3NzMwMzK4E____________wGIFAKwFAPAFYGAgEDQFQHYFQHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAakX25SZ5QXA-Qy6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMI-Ie0m6iwmAMVcPouCR33HioxEAEYAyAAEgJCAPD_BwE&num=3&cid=CAASwgHkaNWLowN5Yox5P5gyKEZ3EFNivg_xkcIdM-iJN40vULQZf7oqqgbKj6FQ4iCF1ZQDdXjR2xMdf87Tk3yIRFbTq0kZM_Ge3cpBd12dLcbWM3lF8NKuoW3obl0KDGQJJsPG4fY2EAFIPLMDkSaAwHS_Jv4-PdAxVidb-2HvboALDBt4dkifg8Iut430NJLD6D3t63zwWPPAlpRGbUGvh9jGSDCQJrJUo4ULzfCnNtV9T38HfHiF1TuHgXRkD_vglzJGSQ&sig=AOD64_257NQhDLo0FisVMng-sSdLTK_2Lw&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/aBvvD_lMuR0r9dJQrsRYrCrFTr5fJ8Nkf2Ha5eg7VS9rwebxDlGXfXYiSwgh3FJoaEtZI76gZVthxNt8PSQ4i01R-bbmZrbNCFUxpwrIY2s5zhGL7U-7APekHzPIyHE6_Q"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/aBvvD_lMuR0r9dJQrsRYrCrFTr5fJ8Nkf2Ha5eg7VS9rwebxDlGXfXYiSwgh3FJoaEtZI76gZVthxNt8PSQ4i01R-bbmZrbNCFUxpwrIY2s5zhGL7U-7APekHzPIyHE6_Q"
+      }
+    },
+    {
+      "position_on_page": 12,
+      "title": "Modify and Upgrade 360. Additional blocks and features unlocked.",
+      "link": "https://www.youtube.com/watch?v=rqNqtSvlIps",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=rqNqtSvlIps",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CpEWfPr8Na_jwNPD0u_kP972oiQO5lZiLf_Dr-aS0FLCQHxAEIABgye7ii8Sk1BKCARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABkKXr0QKoAwTIAwqqBMYCT9BaKJ8GOzJpVc4eQCv9DwP4dIo67PM0zOfoKHLcElIot5ArvTdSDh4ls-jNNEqLjdT82YUfz067iqacbtu9YLOKc5ycrpOOQq14G5S7lx4XMIsTsaxGFsz6UPmHmsIleUZx0D5zBhkFITOElIMfH7PHIQe4Z9lJ3NebIiO3r0b1dB-fKJH2LqNHh7whNjyq3NvoHjTtbYtLima3kY4QUIj11RrbxHApcCBejfTDSpTCoJHlMp1YTmHuhNdP7C2K1nlDatcoCl29CDqUe-xlawrfcFPV4xUU_p16Mlpdl0VNZnY8Xkl0tv_6UQw4w7iXfgkHv26b1L-q7TXHAx6TtiZRfZ9z0BQGxHUJDTedB1IKMoNGjyKKFowVk24pQg8KtwtkSXZFbtjOTt-jvafM9gqCpvJWA1frhx9yq0ygU0htdypUkd2IBc71qPdTkgUICBN4jp-0rgGgBqEBgAfY2pSuAZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgH-dOxAqgHydqxAqgHqeCxAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLcnFOcXRTdmxJcHOoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFiA9bObqLCYA2ABmgkdaHR0cHM6Ly9kZXNpZ253aXRobWlnaHR5LmNvbS-xCYrvgYbiSZjIyAkXyAmPAcgJwgGYCwG6CzoIAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBroDBXZpY2Jm0AsS0gwCEAGaDQESqg0CVVPIDQHSDdICaHR0cHM6Ly9kZXNpZ253aXRobWlnaHR5LmNvbS8_dXRtX3Rlcm09JnV0bV9jYW1wYWlnbj1EZW1hbmQrR2VuKy0rWW91VHViZSwrRGlzY292ZXIsK0dtYWlsKyhSKSstK1RQQSs4NSZ1dG1fc291cmNlPWFkd29yZHMmdXRtX21lZGl1bT1wcGMmaHNhX2FjYz00ODMxNTQxODcyJmhzYV9jYW09MjI1MzAzNzQzNTAmaHNhX2dycD0xNzYxMDczMjM1NDEmaHNhX2FkPTc1MTAwNzEyODcyNyZoc2Ffc3JjPXl0aWYmaHNhX3RndD1hdWQtMjMxMDkzMTMxMTA3MyZoc2Ffa3c9JmhzYV9tdD0maHNhX25ldD1hZHdvcmRzJmhzYV92ZXI9MyZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjI1MzAzNzQzNTC4E____________wGIFAKwFAPAFYGAgEDQFQHYFQHiFgIIAYAXAYoXGAgDGAEgASgBMAE4AUABSAFQAVgBYAJoAaAXAakXRoA42680GeW6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMI-Ie0m6iwmAMVcPouCR33HioxEAEYBCAAEgKPgPD_BwE&num=4&cid=CAASwgHkaNWLowN5Yox5P5gyKEZ3EFNivg_xkcIdM-iJN40vULQZf7oqqgbKj6FQ4iCF1ZQDdXjR2xMdf87Tk3yIRFbTq0kZM_Ge3cpBd12dLcbWM3lF8NKuoW3obl0KDGQJJsPG4fY2EAFIPLMDkSaAwHS_Jv4-PdAxVidb-2HvboALDBt4dkifg8Iut430NJLD6D3t63zwWPPAlpRGbUGvh9jGSDCQJrJUo4ULzfCnNtV9T38HfHiF1TuHgXRkD_vglzJGSQ&ad_cpn=%5BCPN%5D&sig=AOD64_34Aeuo10GXpfvtjGm5LmE40NgpVA&ctype=110&video_id=rqNqtSvlIps&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Maestro",
+        "thumbnail": "https://yt3.ggpht.com/proxy/hAs-aMdfAHpDDBcjrHM7dqvUiJ1Cl46wC0LFKaR3yBTTpcrSxz6TQhnayfeWkFkqgWbyCjtJ7VYIkEjQSTkALzgrV4E__v8wRNeNCg4zvoYTOAp5ufHHirhUe-wTlx62js0v02D2BtB5zSZqV4OYWMXNvGmih_sLlC3720Zxil6rlcG4XQLCRDc8jNiF4p6euIIsBD--ia2XRn9gZcc8QZQzG4Whe7Gd_d6orIwfiJ6ltGGJ2naAKivtO-e0wsv9dmfN=w68-h68-nd"
+      },
+      "description": "Plug and Play Solution to Add 360 Blocks and Increase Customization",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/rqNqtSvlIps/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAVd093pRMk1bMyw0jCcIZ4bSBQhA"
+      }
+    },
+    {
+      "position_on_page": 18,
+      "title": "Every service pro deserves the right tools to grow. Put Jobber to work for yours.",
+      "link": "https://www.youtube.com/watch?v=LVqmUrWb7I4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=LVqmUrWb7I4",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cm0VgPr8Na_jwNPD0u_kP972oiQP51-SmiwH9jriuoRawkB8QBSAAYMnu4ovEpNQSggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAb339rwDqQJR5XJ_eYWnPqgDBMgDCqoEtAJP0FoonwY7MmlVzh5AK_0PA_h0ijrs8zTM5-goctwSUii3kCu9N1IOHiWz6M00SouN1PzZhR_PTruKppxu271gs4pznJyuk45CrXgblLuXHhcwixOxrEYWzPpQ-YeawiV5RnHQPnMGGQUhM4SUgx8fs8chB7hn2Unc15siI7evRvV0H58okfYuo0eHvCE2PKrc2-geNO1ti0uKZreRjhBQiPXVGtvEcClwIF6N9MNKlMKgkeUynVhOYe6E10_sLYrWeUNq1ygKXb0IOpR77GVrCt9wU9XjFRT-nXoyWl2XRU1mdjxeSXS2__pRDDjDuK1zCQeybpvn0KLuNscDfPm0kZ249oL7Cp8Uf4uEha3g35oauNSSR4ndoPXePyrCAGIHlqnMVo02D2Z6_aqlOFvtWAd35IgFluqWuFSSBQcIE3js9bYZoAahAYAHlK_ZGJAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgH-dOxAqgHydqxAqgHqeCxAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLTFZxbVVyV2I3STSoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFiA9bObqLCYA2ABmgktaHR0cHM6Ly93d3cuZ2V0am9iYmVyLmNvbS9kbHAvZnNtLXNvZnR3YXJlLWIvsQlbpe2kIi9cxMgJF8gJjwHICcIBugs6CAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6AwV2aWNiZtALEuALAaIMNWIWChRjb20uZ2V0am9iYmVyLmpvYmJlcmoWChRjb20uZ2V0am9iYmVyLmpvYmJlcngAiAEA0gwCEAGaDQESqg0CVVPIDQHSDacDaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL04yNzQ0NTQ4LjU4Nzg0MzJKT0JCRVItWU9VVFVCRS1EL0IzNTE1MTU1Ny40NDAyNzQ4OTQ7ZGNfdHJrX2FpZD02MzM0MTcwMzc7ZGNfdHJrX2NpZD0yNTAyNDA4OTM7ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xOztkY19ydWk9MTtkY19lcHM9QUhhczhjQjBSS2dNdjNrcUh2M1FvQjd2cGNoWkJ1YjVIcDY3d19DS0RUR1NXcnJQQm1oaFpTemN1MmV2WWxqaGtNTlVsbkotaWFDZTc1aVk4eVpLT3c7ZGNfcHViaWQ9Nj9odHRwczovL3d3dy5nZXRqb2JiZXIuY29tL2RscC9mc20tc29mdHdhcmUtYi8_Z2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIyNjY2MzkyODU0uBP___________8BiBQBsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxgIAxgBIAEoATABOAFAAUgBUAFYAWACaAGgFwGpFwayKpT3CUOluhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMI-Ie0m6iwmAMVcPouCR33HioxEAEYBSAAEgI4J_D_BwE&num=5&cid=CAASwgHkaNWLowN5Yox5P5gyKEZ3EFNivg_xkcIdM-iJN40vULQZf7oqqgbKj6FQ4iCF1ZQDdXjR2xMdf87Tk3yIRFbTq0kZM_Ge3cpBd12dLcbWM3lF8NKuoW3obl0KDGQJJsPG4fY2EAFIPLMDkSaAwHS_Jv4-PdAxVidb-2HvboALDBt4dkifg8Iut430NJLD6D3t63zwWPPAlpRGbUGvh9jGSDCQJrJUo4ULzfCnNtV9T38HfHiF1TuHgXRkD_vglzJGSQ&ad_cpn=%5BCPN%5D&sig=AOD64_3BS-ZebSSN_hj0YPVkLVWKiucK8Q&ctype=110&video_id=LVqmUrWb7I4&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Jobber",
+        "thumbnail": "https://yt3.ggpht.com/proxy/vES2egJ3496AURVe-er3Q5L5Jrwwfty0LikF5CqZ4jE2FsXjrFSvigMzyyw7yJOfYexR3jfglk61QcCMV-ZI524ZX7TVNcWes8rZuMVNI5IywuDJttw5AlbDhYYxU7EwdHKSTxmKC7yi4Tt_nwqsnaiOvZYWjfRnTDkuW5-CdOb1g5qIR-XCrcVixt25ZgXT92OyjB6CpiZ3ylMz557cvSVDi9DBg-xWooZMMLCKFOcTRMD4OBnrbVbt1we7dX0S43Ja5ug=w68-h68-nd"
+      },
+      "description": "Keep building your business and make room for what’s next with Jobber.",
+      "thumbnail": {
+        "static": "https://tpc.googlesyndication.com/simgad/14858438647422681362"
+      }
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 2,
+      "title": "ne ulan bu? - model context protocol (mcp)",
+      "link": "https://www.youtube.com/watch?v=u1PYSKqfHEw",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=u1PYSKqfHEw",
+      "video_id": "u1PYSKqfHEw",
+      "channel": {
+        "name": "fatih loves to simplify",
+        "channel_id": "UCYcZ0G9v4ZSYK2wIsQwdVJg",
+        "link": "https://www.youtube.com/@fatihlovestosimplify",
+        "thumbnail": "https://yt3.ggpht.com/YC67DQ5YSwPdSRTYhrRQ20x2NPKGE7_Zr5CE0eO0j2yUfK7ZCUDgugpOcnlZVHJLhLnJSVHUt6w=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 62351,
+      "length": "13:26",
+      "description": "\"adı duyulanlar ama bilinmeyenler\" serisine devam. bu bölümde model context protocol (mcp)'ü konuşuyoruz. open standard, ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/u1PYSKqfHEw/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCdeWmCJp-8tyFW9oI5lJJZET9jaA",
+        "rich": "https://i.ytimg.com/an_webp/u1PYSKqfHEw/mqdefault_6s.webp?du=3000&sqp=CID6ttgG&rs=AOn4CLATXVfuOX6d0UUHO5bC7BICD2qkCg"
+      },
+      "chapters": [
+        {
+          "title": "intro",
+          "thumbnail": "https://i.ytimg.com/vi/u1PYSKqfHEw/hqdefault_15000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCAwcgrKThEMcZi-GR5cycwS44dSg",
+          "time_start": 0
+        },
+        {
+          "title": "nedir bu model context protocol (mcp)?",
+          "thumbnail": "https://i.ytimg.com/vi/u1PYSKqfHEw/hqdefault_19000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLByB0pCxUr6kMnjDLSrNFeJlJlAYQ",
+          "time_start": 18
+        },
+        {
+          "title": "model context protocol (mcp) nasıl ortaya çıktı? tam olarak neye çözüm oldu?",
+          "thumbnail": "https://i.ytimg.com/vi/u1PYSKqfHEw/hqdefault_100333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOya-bEZ2nyOEFRiIw76QUIsyBpg",
+          "time_start": 100
+        },
+        {
+          "title": "model context protocol (mcp) mimarisi",
+          "thumbnail": "https://i.ytimg.com/vi/u1PYSKqfHEw/hqdefault_240833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCEdMFoWOn4a5ICB86HXVuxRmbUIg",
+          "time_start": 217
+        },
+        {
+          "title": "model context protocol (mcp) nasıl çalışıyor? mcp sequence diagram",
+          "thumbnail": "https://i.ytimg.com/vi/u1PYSKqfHEw/hqdefault_391266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBtAJ07pMYK07YPNjazWNuYuwgQtw",
+          "time_start": 391
+        },
+        {
+          "title": "kendi model context protocol (mcp) server'ımızı yazıyoruz (demo)",
+          "thumbnail": "https://i.ytimg.com/vi/u1PYSKqfHEw/hqdefault_523233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBSMRpGs01h0j84sZE2FNYmaKv2BA",
+          "time_start": 523
+        },
+        {
+          "title": "claude desktop ile model context protocol (mcp) server'ımızı test ediyoruz",
+          "thumbnail": "https://i.ytimg.com/vi/u1PYSKqfHEw/hqdefault_732200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBGGOhSY2--pQ4yV38UP2uVb-5hDA",
+          "time_start": 726
+        },
+        {
+          "title": "kapanış",
+          "thumbnail": "https://i.ytimg.com/vi/u1PYSKqfHEw/hqdefault_783266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAhTvXDCDtY0Pf_YGk49NrfwfWQVQ",
+          "time_start": 783
+        }
+      ]
+    },
+    {
+      "position_on_page": 3,
+      "title": "MCP Explained in 2 Minutes (Model Context Protocol)",
+      "link": "https://www.youtube.com/watch?v=taeX8tgpPRQ",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=taeX8tgpPRQ",
+      "video_id": "taeX8tgpPRQ",
+      "channel": {
+        "name": "9x",
+        "channel_id": "UCKtumk72QC3XBb_VWSMQAHg",
+        "link": "https://www.youtube.com/@go9x",
+        "thumbnail": "https://yt3.ggpht.com/5p_-SfZ2a-QMPSfUrJlm6CA8Rci856TPmd65yH9wsd1wX5mFrUim1V4-5JJuN10SM8r0mtQqWw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 61173,
+      "length": "2:28",
+      "description": "FREE AI & AUTOMATION TUTORIALS: https://go9x.me/vawa8q FREE CRASH COURSE: https://go9x.me/7h75a4 We train ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/taeX8tgpPRQ/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC0q3WtRBnUz4RiWCqhiAeGf_dGjw",
+        "rich": "https://i.ytimg.com/an_webp/taeX8tgpPRQ/mqdefault_6s.webp?du=3000&sqp=CIjxttgG&rs=AOn4CLDokCfP0Yec7ldpnBhrQBKgyQ6lMg"
+      },
+      "chapters": [
+        {
+          "title": "What is MCP?",
+          "thumbnail": "https://i.ytimg.com/vi/taeX8tgpPRQ/hqdefault_8866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAK4r5597IZp7z80-9kFNZeNxWsnQ",
+          "time_start": 0
+        },
+        {
+          "title": "Current limitations of AI models",
+          "thumbnail": "https://i.ytimg.com/vi/taeX8tgpPRQ/hqdefault_14000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAtbHedbh7j1-g25FUFYUeYrCaLeA",
+          "time_start": 10
+        },
+        {
+          "title": "Benefits of connecting AI to tools",
+          "thumbnail": "https://i.ytimg.com/vi/taeX8tgpPRQ/hqdefault_38000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAEkg4Xp8Pd0AFoc7Usu97ofvKJEQ",
+          "time_start": 35
+        },
+        {
+          "title": "Model Context Protocol is an industry standard",
+          "thumbnail": "https://i.ytimg.com/vi/taeX8tgpPRQ/hqdefault_99966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAtPNh78YJWd12aohqggdVotv7fww",
+          "time_start": 80
+        },
+        {
+          "title": "Setting up your own MCP server",
+          "thumbnail": "https://i.ytimg.com/vi/taeX8tgpPRQ/hqdefault_129800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB6_6eYTS5b-ht-lUw9IWkvXGvKQw",
+          "time_start": 120
+        }
+      ]
+    },
+    {
+      "position_on_page": 4,
+      "title": "What is MCP? Integrate AI Agents with Databases & APIs",
+      "link": "https://www.youtube.com/watch?v=eur8dUO9mvE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=eur8dUO9mvE",
+      "video_id": "eur8dUO9mvE",
+      "channel": {
+        "name": "IBM Technology",
+        "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
+        "link": "https://www.youtube.com/@IBMTechnology",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/7qCmNHAsFvD6RSINuJ1WoGZYoKmm7TDnhORKFqLb8QoeOFh2qFXal8brkzoxNrwqmJTuvOLs=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 842063,
+      "length": "3:46",
+      "description": "Dive into the world of Model Context Protocol and learn how to seamlessly connect AI agents to databases, APIs, and more.",
+      "extensions": [
+        "Altyazılar"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/eur8dUO9mvE/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCUx18C47iGeH2v4iu0KiyT_weWLA",
+        "rich": "https://i.ytimg.com/an_webp/eur8dUO9mvE/mqdefault_6s.webp?du=3000&sqp=CPbmttgG&rs=AOn4CLD6PTjoRHltqgcGy3d0l0dI88sANQ"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "Understanding Model Context Protocol (MCP)",
+      "link": "https://www.youtube.com/watch?v=f2Si9ykUiZ4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=f2Si9ykUiZ4",
+      "video_id": "f2Si9ykUiZ4",
+      "channel": {
+        "name": "Microsoft Developer",
+        "channel_id": "UCsMica-v34Irf9KVTh6xx-g",
+        "link": "https://www.youtube.com/@MicrosoftDeveloper",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/-cjUUxLvDnivNSS58Htc_stsEHTv34Qpz99UxbeNv_YqDXQu5adWGvY_VEaAVEvPYWX3DjKfyg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "9 ay önce",
+      "views": 10065,
+      "length": "31:58",
+      "description": "Roelant Dieben - Microsoft MVP https://mvp.microsoft.com/en-US/MVP/profile/b6fae151-4a95-ec11-b400-000d3a4fa6d3 Over the ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/f2Si9ykUiZ4/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBhBII65zyNAASzffpkuH-73QxyHQ"
+      }
+    },
+    {
+      "position_on_page": 9,
+      "title": "How Model Context Protocol (MCP) actually works",
+      "link": "https://www.youtube.com/watch?v=cGuyrANVi4A",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=cGuyrANVi4A",
+      "video_id": "cGuyrANVi4A",
+      "channel": {
+        "name": "Google Cloud Tech ve Smitha Kolan - Machine Learning Engineer",
+        "thumbnail": "https://yt3.ggpht.com/_XJ_FbhTDiTg7Zhr328vkGrw99p8-uQ3Y1nW2KZozueF_nkixmIhAbF2hUMFB9lUqMwSBo4etlY=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5 ay önce",
+      "views": 467675,
+      "length": "7:58",
+      "description": "Google MCPs → https://goo.gle/3PYkjky Build an ADK agent with Google MCPs → https://goo.gle/4o6h8DP Connect an MCP ...",
+      "extensions": [
+        "Altyazılar"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/cGuyrANVi4A/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCsKNlVBUUteqmhtn0xUB5YsHvTFQ",
+        "rich": "https://i.ytimg.com/an_webp/cGuyrANVi4A/mqdefault_6s.webp?du=3000&sqp=CIDAttgG&rs=AOn4CLCFsE7O3IwGv_Kk4CNzIopWegBzjw"
+      },
+      "chapters": [
+        {
+          "title": "Intro: The problem with APIs and AI",
+          "thumbnail": "https://i.ytimg.com/vi/cGuyrANVi4A/hqdefault_13133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCCafnG41faeo4D2Q7L9apF36nbcw",
+          "time_start": 0
+        },
+        {
+          "title": "What is Model Context Protocol (MCP)?",
+          "thumbnail": "https://i.ytimg.com/vi/cGuyrANVi4A/hqdefault_50100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBxxI4_4ibPbJVS0fbv9F048MFbCQ",
+          "time_start": 48
+        },
+        {
+          "title": "What exactly do MCPs connect to?",
+          "thumbnail": "https://i.ytimg.com/vi/cGuyrANVi4A/hqdefault_110833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAuVb8U80EPsMPtk0tg4wvPkPgRiw",
+          "time_start": 86
+        },
+        {
+          "title": "How MCP works (clients vs. servers)",
+          "thumbnail": "https://i.ytimg.com/vi/cGuyrANVi4A/hqdefault_183933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLApz3i2mMy6ptSnJlDouMTgGasFFw",
+          "time_start": 163
+        },
+        {
+          "title": "MCP core components: Tools, prompts, resources & context",
+          "thumbnail": "https://i.ytimg.com/vi/cGuyrANVi4A/hqdefault_244133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDElUMiBv70JsTGIzcgsfJJ4lwojA",
+          "time_start": 243
+        },
+        {
+          "title": "MCP vs. API: What is the difference?",
+          "thumbnail": "https://i.ytimg.com/vi/cGuyrANVi4A/hqdefault_326833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBm_WLTxSmsS_OnbUsrpFLYoGqxDQ",
+          "time_start": 320
+        },
+        {
+          "title": "Practical example: Building an AI assistant using MCP",
+          "thumbnail": "https://i.ytimg.com/vi/cGuyrANVi4A/hqdefault_412666.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDn1KeQTCQPdv44auUVtJmbhI4IsQ",
+          "time_start": 403
+        },
+        {
+          "title": "Summary",
+          "thumbnail": "https://i.ytimg.com/vi/cGuyrANVi4A/hqdefault_471133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC1C-besywwim3VOzrYH_BMnI379A",
+          "time_start": 468
+        }
+      ]
+    },
+    {
+      "position_on_page": 11,
+      "title": "Model Context Protocol (MCP) Explained for Beginners: AI Flight Booking Demo!",
+      "link": "https://www.youtube.com/watch?v=E2DEHOEbzks",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=E2DEHOEbzks",
+      "video_id": "E2DEHOEbzks",
+      "channel": {
+        "name": "KodeKloud",
+        "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
+        "link": "https://www.youtube.com/@KodeKloud",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/_pHLjGmYVp9Qv6r57IhDnEsej2tgpxSyBzD8kUUvDetLLPLGSkDlh77JLxtchccZhBwG8iqq=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 1394068,
+      "length": "24:10",
+      "description": "Try MCP Lab for Free: https://kode.wiki/3IxxdBG Curious about how AI agents function and their impact on technology? ✨ In this ...",
+      "extensions": [
+        "Başlangıç seviyesi"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/E2DEHOEbzks/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBo-619E_0jc0JUDUxE6zmnsC4Kwg",
+        "rich": "https://i.ytimg.com/an_webp/E2DEHOEbzks/mqdefault_6s.webp?du=3000&sqp=CKjxttgG&rs=AOn4CLAwTtozLTAO9KJoav5mbXsXLIYb6A"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to AI Agents & MCPs",
+          "thumbnail": "https://i.ytimg.com/vi_webp/E2DEHOEbzks/hqdefault.webp",
+          "time_start": 0
+        },
+        {
+          "title": "ChatGPT Breakdown",
+          "thumbnail": "https://i.ytimg.com/vi_webp/E2DEHOEbzks/hqdefault.webp",
+          "time_start": 40
+        },
+        {
+          "title": "Why LLMs Can't Take Action",
+          "thumbnail": "https://i.ytimg.com/vi_webp/E2DEHOEbzks/hqdefault.webp",
+          "time_start": 83
+        },
+        {
+          "title": "What Are AI Agents? The Game-Changing Solution",
+          "thumbnail": "https://i.ytimg.com/vi_webp/E2DEHOEbzks/hqdefault.webp",
+          "time_start": 188
+        },
+        {
+          "title": "Real-world Agent Examples: IDEs, Cursor, GitHub Copilot",
+          "thumbnail": "https://i.ytimg.com/vi_webp/E2DEHOEbzks/hqdefault.webp",
+          "time_start": 228
+        },
+        {
+          "title": "How to get started with AI Agents?",
+          "thumbnail": "https://i.ytimg.com/vi_webp/E2DEHOEbzks/hqdefault.webp",
+          "time_start": 295
+        },
+        {
+          "title": "Understanding APIs & Tools",
+          "thumbnail": "https://i.ytimg.com/vi_webp/E2DEHOEbzks/hqdefault.webp",
+          "time_start": 347
+        },
+        {
+          "title": "Model Context Protocols (MCPs): The Universal Solution",
+          "thumbnail": "https://i.ytimg.com/vi_webp/E2DEHOEbzks/hqdefault.webp",
+          "time_start": 587
+        },
+        {
+          "title": "A2A Protocol: The Next Level",
+          "thumbnail": "https://i.ytimg.com/vi_webp/E2DEHOEbzks/hqdefault.webp",
+          "time_start": 762
+        },
+        {
+          "title": "Real-world Use Cases",
+          "thumbnail": "https://i.ytimg.com/vi_webp/E2DEHOEbzks/hqdefault.webp",
+          "time_start": 839
+        },
+        {
+          "title": "Setting Up Your First MCP - Hands on Demo",
+          "thumbnail": "https://i.ytimg.com/vi_webp/E2DEHOEbzks/hqdefault.webp",
+          "time_start": 925
+        },
+        {
+          "title": "Lab Demo: Configuring Client with Flight MCP",
+          "thumbnail": "https://i.ytimg.com/vi_webp/E2DEHOEbzks/hqdefault.webp",
+          "time_start": 1148
+        }
+      ]
+    },
+    {
+      "position_on_page": 13,
+      "title": "Model Context Protocol (MCP) Explained in 90 Seconds",
+      "link": "https://www.youtube.com/watch?v=mMWWU4PambM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=mMWWU4PambM",
+      "video_id": "mMWWU4PambM",
+      "channel": {
+        "name": "Salesforce",
+        "channel_id": "UCUpquzY878NEaZm5bc7m2sQ",
+        "link": "https://www.youtube.com/@salesforce",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/SKr3mPUNranWHFTCwwNl2CoT4M7KObm4MlVuFVz5pQisd26ZLMQ6yXGdRyZSOLRYtSGmc85OLHQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5 ay önce",
+      "views": 400612,
+      "length": "1:51",
+      "description": "What is Model Context Protocol (MCP), and why is it the missing link for deploying AI agents across your enterprise? This quick ...",
+      "extensions": [
+        "Altyazılar"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/mMWWU4PambM/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCgie1My28dd1zLvJRwMJV5AWkRzA",
+        "rich": "https://i.ytimg.com/an_webp/mMWWU4PambM/mqdefault_6s.webp?du=3000&sqp=CPvxttgG&rs=AOn4CLAkZA1CKIuUkSN8hjkovFjl8X-ZVw"
+      }
+    },
+    {
+      "position_on_page": 14,
+      "title": "Model Context Protocol (MCP) explained (with code examples)",
+      "link": "https://www.youtube.com/watch?v=D1dpqlaKll8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=D1dpqlaKll8",
+      "video_id": "D1dpqlaKll8",
+      "channel": {
+        "name": "AssemblyAI",
+        "channel_id": "UCtatfZMf-8EkIwASXM4ts0A",
+        "link": "https://www.youtube.com/@AssemblyAI",
+        "thumbnail": "https://yt3.ggpht.com/YHyQgH7xkI1_t_vyVwlhkrb62nNrni9I8tKa8B3iojipUXENXTS_j_3E3RXYAgdfNBqg8NiK5w=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 34442,
+      "length": "18:07",
+      "description": "Get an AssemblyAI API Key: ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/D1dpqlaKll8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDu9qoeAqh1ccKppM5dZ0N-bl01MA",
+        "rich": "https://i.ytimg.com/an_webp/D1dpqlaKll8/mqdefault_6s.webp?du=3000&sqp=CK69ttgG&rs=AOn4CLAaKXwTsduvu4uxXV-KhN-CFPBZ9Q"
+      },
+      "chapters": [
+        {
+          "title": "Coming up ...",
+          "thumbnail": "https://i.ytimg.com/vi/D1dpqlaKll8/hqdefault_12000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCT31NN_O27q8L8jGSPgpfGCDcyyg",
+          "time_start": 0
+        },
+        {
+          "title": "TL;DR",
+          "thumbnail": "https://i.ytimg.com/vi/D1dpqlaKll8/hqdefault_66933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAecbvYn7z8AJwcxSzUDGRSlbNFRA",
+          "time_start": 47
+        },
+        {
+          "title": "Level 0: Bare LLMs",
+          "thumbnail": "https://i.ytimg.com/vi/D1dpqlaKll8/hqdefault_142866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAqQncbdRYQ6xAV2wxqD6uP8R0gsA",
+          "time_start": 120
+        },
+        {
+          "title": "Level 1: LLMs + Tools",
+          "thumbnail": "https://i.ytimg.com/vi/D1dpqlaKll8/hqdefault_363166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBAMDpRjuRWniqAK025LxLrpwrR7g",
+          "time_start": 335
+        },
+        {
+          "title": "Level 2: LLMs + Tools + APIs",
+          "thumbnail": "https://i.ytimg.com/vi/D1dpqlaKll8/hqdefault_527000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBh84n1w-bpLsi7eV3gtSLSNJKsrw",
+          "time_start": 500
+        },
+        {
+          "title": "Level 3: LLMs + MCP",
+          "thumbnail": "https://i.ytimg.com/vi/D1dpqlaKll8/hqdefault_749866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCSCEf4Gzl5fMrKz007jOQc7sv-AQ",
+          "time_start": 722
+        },
+        {
+          "title": "Why does MCP matter?",
+          "thumbnail": "https://i.ytimg.com/vi/D1dpqlaKll8/hqdefault_901833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLARwdbUuWQqu56DVLZoGr5qu9BaIw",
+          "time_start": 894
+        },
+        {
+          "title": "Build an AI agent with LiveKit",
+          "thumbnail": "https://i.ytimg.com/vi/D1dpqlaKll8/hqdefault_1070966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3zn7CIDzaWc2bICvQlmmpN8Rrig",
+          "time_start": 1067
+        }
+      ]
+    },
+    {
+      "position_on_page": 15,
+      "title": "Model Context Protocol (MCP) Explained in 20 Minutes",
+      "link": "https://www.youtube.com/watch?v=N3vHJcHBS-w",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=N3vHJcHBS-w",
+      "video_id": "N3vHJcHBS-w",
+      "channel": {
+        "name": "Shaw Talebi",
+        "channel_id": "UCa9gErQ9AE5jT2DZLjXBIdA",
+        "link": "https://www.youtube.com/@ShawhinTalebi",
+        "thumbnail": "https://yt3.ggpht.com/Cphhdw-7U6BwRazQzEQn9wpZJMAEtmyQ9BpBhqhx6VxTeWtcaIUIF0PGe8fY7twIPcqPu3u6eQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 226128,
+      "length": "19:49",
+      "description": "Book a 1:1 call to learn how to roll out AI across your company (for companies with 50-200 people): ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/N3vHJcHBS-w/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD0CZeNwY0WjHHXdMOJmXk8QcYs0Q"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/N3vHJcHBS-w/hqdefault_5866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAu3lJ5nVL8fQxfzG8bgPh55_btpA",
+          "time_start": 0
+        },
+        {
+          "title": "What is MCP?",
+          "thumbnail": "https://i.ytimg.com/vi/N3vHJcHBS-w/hqdefault_40866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDpa6QslkL9Fhv7ueuqGLuBl-TdOQ",
+          "time_start": 19
+        },
+        {
+          "title": "How MCP works",
+          "thumbnail": "https://i.ytimg.com/vi/N3vHJcHBS-w/hqdefault_184833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCghAFon4bxR-MiegKx6X31tfW-CA",
+          "time_start": 155
+        },
+        {
+          "title": "MCP Client",
+          "thumbnail": "https://i.ytimg.com/vi/N3vHJcHBS-w/hqdefault_250933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDawbjTKjCZ34wGIgyX7pp6dSQd9A",
+          "time_start": 234
+        },
+        {
+          "title": "MCP Server",
+          "thumbnail": "https://i.ytimg.com/vi/N3vHJcHBS-w/hqdefault_372766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCE0zAq8EUlAZ4a2JxsLsa03VnhCA",
+          "time_start": 343
+        },
+        {
+          "title": "Example: MCP Server with Python",
+          "thumbnail": "https://i.ytimg.com/vi/N3vHJcHBS-w/hqdefault_504866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAyIF0UMisR3-PHBz9pITV0m8fTYw",
+          "time_start": 480
+        },
+        {
+          "title": "Connecting to Claude Desktop",
+          "thumbnail": "https://i.ytimg.com/vi/N3vHJcHBS-w/hqdefault_962766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBxwhm1ekG6l97JCZ9WMeDfhSJFEA",
+          "time_start": 940
+        }
+      ]
+    },
+    {
+      "position_on_page": 16,
+      "title": "Model Context Protocol Clearly Explained | MCP Beyond the Hype",
+      "link": "https://www.youtube.com/watch?v=tzrwxLNHtRY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=tzrwxLNHtRY",
+      "video_id": "tzrwxLNHtRY",
+      "channel": {
+        "name": "codebasics",
+        "channel_id": "UCh9nVJoWXmFb7sLApWGcLPQ",
+        "link": "https://www.youtube.com/@codebasics",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/KsiMgWx72rX242hG5UIPVMwlIc5i8LUXMDRLLfa8bJvtJmwiMNU4LDveGqQZBx1g8VI-8OGKmD4=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 668520,
+      "length": "15:04",
+      "description": "This video contains a very simple explanation of MCP, also known as Model Context Protocol. We will first understand what ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/tzrwxLNHtRY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDgTqTZ60akr_9VsaTV9ZquP9CJvw"
+      }
+    },
+    {
+      "position_on_page": 20,
+      "title": "The Model Context Protocol (MCP)",
+      "link": "https://www.youtube.com/watch?v=CQywdSdi5iA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=CQywdSdi5iA",
+      "video_id": "CQywdSdi5iA",
+      "channel": {
+        "name": "Anthropic",
+        "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+        "link": "https://www.youtube.com/@anthropic-ai",
+        "thumbnail": "https://yt3.ggpht.com/ux-GXUpB4PkI-qXVOpj9gGEiCkytT0Q78ka4srlxOm_Y3m1gEh5qy8Vu6vTjGSDztMT0NybtC7I=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 259807,
+      "length": "19:35",
+      "description": "Theo Chu, David Soria Parra and Alex Albert dive into the Model Context Protocol (MCP), the standard that's changing how AI ...",
+      "extensions": [
+        "Altyazılar"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/CQywdSdi5iA/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCiZK6Xrp0rMY5YJC-n0c9M-iHOjg",
+        "rich": "https://i.ytimg.com/an_webp/CQywdSdi5iA/mqdefault_6s.webp?du=3000&sqp=CJDXttgG&rs=AOn4CLCYptQrqbHk2k6i7DuL-vHONQ86Bg"
+      },
+      "chapters": [
+        {
+          "title": "Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/CQywdSdi5iA/hqdefault_12966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAhXPTg0B0qhomaEZKsaPL-vPWDiQ",
+          "time_start": 0
+        },
+        {
+          "title": "MCP and core components",
+          "thumbnail": "https://i.ytimg.com/vi/CQywdSdi5iA/hqdefault_42833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBtvxEIogED5QvJ2e9_XCWnG6ikSg",
+          "time_start": 35
+        },
+        {
+          "title": "How it started",
+          "thumbnail": "https://i.ytimg.com/vi/CQywdSdi5iA/hqdefault_193233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDe_c18vA_9IZ1-3OhIXkcNRH9Dnw",
+          "time_start": 193
+        },
+        {
+          "title": "Launching MCP and reception",
+          "thumbnail": "https://i.ytimg.com/vi/CQywdSdi5iA/hqdefault_399100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAyLuxgXijhLlFmBErYokgB6jn4xA",
+          "time_start": 382
+        },
+        {
+          "title": "Making it open source",
+          "thumbnail": "https://i.ytimg.com/vi/CQywdSdi5iA/hqdefault_521066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBKptcDPHJ5Ufi-28D0Vfv9DPUx2Q",
+          "time_start": 492
+        },
+        {
+          "title": "Current state",
+          "thumbnail": "https://i.ytimg.com/vi/CQywdSdi5iA/hqdefault_606766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCEUJavHEoQNpQU64oJwFCVOcf4ig",
+          "time_start": 595
+        },
+        {
+          "title": "Tips for getting started",
+          "thumbnail": "https://i.ytimg.com/vi/CQywdSdi5iA/hqdefault_825766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDmMb6YapczWokzWQjGOgYpm7kg0Q",
+          "time_start": 803
+        },
+        {
+          "title": "Favorite MCP servers",
+          "thumbnail": "https://i.ytimg.com/vi/CQywdSdi5iA/hqdefault_902000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBJxmR65bhjtKcBtu7VgI895SyO2A",
+          "time_start": 897
+        },
+        {
+          "title": "Claude 4 improvements",
+          "thumbnail": "https://i.ytimg.com/vi/CQywdSdi5iA/hqdefault_999100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBFcIv1wfqpQixv0kMjti_pkwFSaw",
+          "time_start": 983
+        },
+        {
+          "title": "What's next",
+          "thumbnail": "https://i.ytimg.com/vi/CQywdSdi5iA/hqdefault_1099900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDnxeGq5g_v0zEsNSGUkBWcvZFzaA",
+          "time_start": 1098
+        }
+      ]
+    },
+    {
+      "position_on_page": 21,
+      "title": "MCP In 26 Minutes (Model Context Protocol)",
+      "link": "https://www.youtube.com/watch?v=kOhLoixrJXo",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=kOhLoixrJXo",
+      "video_id": "kOhLoixrJXo",
+      "channel": {
+        "name": "Tina Huang",
+        "channel_id": "UC2UXDak6o7rBm23k3Vv5dww",
+        "link": "https://www.youtube.com/@TinaHuang1",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/5Eyvt8Lqdea_DD_YRQoZ1EPrROHQuhbqfZmBfiiXrqYBv1PGU2cHAWGR0QzXKp3O9NVxTtOd=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 275057,
+      "length": "26:23",
+      "description": "Start building with Bolt V2 ...",
+      "extensions": [
+        "1 ürün",
+        "Komisyon kazanır"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/kOhLoixrJXo/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCsZV2BsHF7i-Lajcg3yrUrDMBoXw",
+        "rich": "https://i.ytimg.com/an_webp/kOhLoixrJXo/mqdefault_6s.webp?du=3000&sqp=CJLnttgG&rs=AOn4CLD3KST6algnUeD46uLpgSwUTTTAIA"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/kOhLoixrJXo/hqdefault_1866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA9v89tfaV7q1yCkbBIxjugdkU9Yw",
+          "time_start": 0
+        },
+        {
+          "title": "Video Overview",
+          "thumbnail": "https://i.ytimg.com/vi/kOhLoixrJXo/hqdefault_58833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCCIMLSjA5K_LTxuw8pmZxf_xJp_A",
+          "time_start": 44
+        },
+        {
+          "title": "MCP Definition",
+          "thumbnail": "https://i.ytimg.com/vi/kOhLoixrJXo/hqdefault_78133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCmxB08Wni7DI9j6SQbRY1bqR1usw",
+          "time_start": 66
+        },
+        {
+          "title": "Fundamentals of MCP",
+          "thumbnail": "https://i.ytimg.com/vi/kOhLoixrJXo/hqdefault_295966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCETRwN-VPg_qHR7TaWf0t4Us66Mw",
+          "time_start": 278
+        },
+        {
+          "title": "Quiz 1",
+          "thumbnail": "https://i.ytimg.com/vi/kOhLoixrJXo/hqdefault_454933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCNpFF9FNUDnEuR9kAKgweSWVlGyw",
+          "time_start": 454
+        },
+        {
+          "title": "Tools, Resources, Prompt Templates",
+          "thumbnail": "https://i.ytimg.com/vi/kOhLoixrJXo/hqdefault_500900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC6m5d_wnDJYiiUzlPPsveiWA2gdQ",
+          "time_start": 474
+        },
+        {
+          "title": "Quiz 2",
+          "thumbnail": "https://i.ytimg.com/vi/kOhLoixrJXo/hqdefault_636933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCmaF_DtnYavW5DXYRwRFPIJPoOFw",
+          "time_start": 628
+        },
+        {
+          "title": "Communication Life Cycle",
+          "thumbnail": "https://i.ytimg.com/vi/kOhLoixrJXo/hqdefault_739033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAxOIinJNOjs_tm4kPaN9zGyK3cXQ",
+          "time_start": 738
+        },
+        {
+          "title": "Quiz 3",
+          "thumbnail": "https://i.ytimg.com/vi/kOhLoixrJXo/hqdefault_945000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC2QwoslJtrgW1HE7gz8gafTYL25Q",
+          "time_start": 941
+        },
+        {
+          "title": "Building MCP Server (No-code)",
+          "thumbnail": "https://i.ytimg.com/vi/kOhLoixrJXo/hqdefault_949000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-iuzk-1rZPcfk4e9mZ0buqrmtEg",
+          "time_start": 947
+        },
+        {
+          "title": "Building MCP Server (Code)",
+          "thumbnail": "https://i.ytimg.com/vi/kOhLoixrJXo/hqdefault_1265133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDkGdB7eEwNORga0TjRL9gr2QUpWw",
+          "time_start": 1242
+        },
+        {
+          "title": "Quiz 4",
+          "thumbnail": "https://i.ytimg.com/vi/kOhLoixrJXo/hqdefault_1567266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDAmBVMkGtn9lccGmzFTsj46Wda-Q",
+          "time_start": 1562
+        }
+      ]
+    },
+    {
+      "position_on_page": 22,
+      "title": "MCP for Beginners | Model Context Protocol Explained in Tamil | Karthik's Show",
+      "link": "https://www.youtube.com/watch?v=9iv76EqaWuY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=9iv76EqaWuY",
+      "video_id": "9iv76EqaWuY",
+      "channel": {
+        "name": "Karthik's Show",
+        "channel_id": "UCBF5i6PogoMwnoAP0LFiCmQ",
+        "link": "https://www.youtube.com/@KarthiksShow",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/WpqhHP0Qp-7CrPRU6YFRIT76lgePXWG1bj99hM90ugK-7_UGiBkDUF5uH5hDU7xi2c3JqJt-M-4=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 26661,
+      "length": "15:57",
+      "description": "This video explains in Tamil, what is Model Context Protocol for beginners. Please go through the links provided in this description ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/9iv76EqaWuY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBrQhfciCoZpfaawIFNniW8VAx_KA",
+        "rich": "https://i.ytimg.com/an_webp/9iv76EqaWuY/mqdefault_6s.webp?du=3000&sqp=CJq1ttgG&rs=AOn4CLARnj9l2TMAb72uSRR_szzHXKXb5w"
+      }
+    },
+    {
+      "position_on_page": 23,
+      "title": "Model Context Protocol (MCP) Explained + Hands-on Tutorial",
+      "link": "https://www.youtube.com/watch?v=KTvwPRewrmA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=KTvwPRewrmA",
+      "video_id": "KTvwPRewrmA",
+      "channel": {
+        "name": "Code In a Jiffy",
+        "channel_id": "UCQBefYaafoGknPPXog4UIdQ",
+        "link": "https://www.youtube.com/@codeinajiffy",
+        "thumbnail": "https://yt3.ggpht.com/vgYDEectOEr4Qnf6X4g9ejrzWSdXMlaEkDvLXtUKS34JbYkHjHoNbqnVQ4Ud4BzgNOCByLMlGA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 4362,
+      "length": "2:29:03",
+      "description": "Claim your free trial on Decodo: https://visit.decodo.com/aOL4yR Introduction: ================================ Master ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/KTvwPRewrmA/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD047mdyXB0VHqF1RD2oBWF8Ah5vw",
+        "rich": "https://i.ytimg.com/an_webp/KTvwPRewrmA/mqdefault_6s.webp?du=3000&sqp=CMDYttgG&rs=AOn4CLCDgSwTvDc_RyTun_cjbcO_F_fscA"
+      },
+      "chapters": [
+        {
+          "title": "Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/KTvwPRewrmA/hqdefault_19933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAIDfmsOBlLOe2-o77Gll6FQToiiw",
+          "time_start": 0
+        },
+        {
+          "title": "What is MCP? and why matters?",
+          "thumbnail": "https://i.ytimg.com/vi/KTvwPRewrmA/hqdefault_132966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCABP1JUToi__mytLrFhy6Giiakpg",
+          "time_start": 108
+        },
+        {
+          "title": "MCP explained in-depth",
+          "thumbnail": "https://i.ytimg.com/vi/KTvwPRewrmA/hqdefault_253800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB9DL8QuSOE787F5cw2hxkHu85oww",
+          "time_start": 240
+        },
+        {
+          "title": "Build MCP from scratch",
+          "thumbnail": "https://i.ytimg.com/vi/KTvwPRewrmA/hqdefault_532766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDjCqV8N8A35DRUDhrsBIrGvdK9Bg",
+          "time_start": 505
+        },
+        {
+          "title": "Integrate a ready made MCP server with Claude",
+          "thumbnail": "https://i.ytimg.com/vi/KTvwPRewrmA/hqdefault_6028233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC2lzluGcqadpvCtkGA-ufIr1uaiw",
+          "time_start": 6028
+        },
+        {
+          "title": "Build your own MCP server",
+          "thumbnail": "https://i.ytimg.com/vi/KTvwPRewrmA/hqdefault_7749700.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDgOitgVpIHg0ZNRgy9fuW5PS8P2Q",
+          "time_start": 7720
+        }
+      ]
+    },
+    {
+      "position_on_page": 24,
+      "title": "Model Context Protocol (MCP) Explained: How to Give AI Access to Your Files, Web Searches & More",
+      "link": "https://www.youtube.com/watch?v=nNLshWCoe0o",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=nNLshWCoe0o",
+      "video_id": "nNLshWCoe0o",
+      "channel": {
+        "name": "Dan Vega",
+        "channel_id": "UCc98QQw1D-y38wg6mO3w4MQ",
+        "link": "https://www.youtube.com/@DanVega",
+        "thumbnail": "https://yt3.ggpht.com/sB0J_OZPS8cgoHvWmrkOjiiDICuQOWDbOpkmHbGma1-i-KY2PzdD-5Nj9P50UCSh4PfLwnGv=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 42431,
+      "length": "15:42",
+      "description": "Tired of AI hitting knowledge cutoff limits? Discover Model Context Protocol (MCP), the secret weapon that lets your AI assistants ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/nNLshWCoe0o/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDVaGssO-N6bmMzn81lwdZHZEPlUQ",
+        "rich": "https://i.ytimg.com/an_webp/nNLshWCoe0o/mqdefault_6s.webp?du=3000&sqp=CPC-ttgG&rs=AOn4CLBwdId9kPg29GcJ4khmRlFhwANLBw"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to Model Context Protocol (MCP)",
+          "thumbnail": "https://i.ytimg.com/vi/nNLshWCoe0o/hqdefault_3000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAv3v-JVZn-BvzHjDa0ZpsAzYul1Q",
+          "time_start": 0
+        },
+        {
+          "title": "Why We Need MCP: Limitations of Current LLMs",
+          "thumbnail": "https://i.ytimg.com/vi/nNLshWCoe0o/hqdefault_92833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCH1VAcu985whRrQgmcUtsNNx6bXQ",
+          "time_start": 75
+        },
+        {
+          "title": "How MCP Works: Client-Server Architecture",
+          "thumbnail": "https://i.ytimg.com/vi/nNLshWCoe0o/hqdefault_231800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD4i-xTw7lXpaGlvRE14R4JsLI6OQ",
+          "time_start": 202
+        },
+        {
+          "title": "Available MCP Clients and Servers",
+          "thumbnail": "https://i.ytimg.com/vi/nNLshWCoe0o/hqdefault_317766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBzI0TDg-MUiXyBVCxJO9slGQDvRA",
+          "time_start": 310
+        },
+        {
+          "title": "Live Demo: Setting Up MCP on Claude Desktop",
+          "thumbnail": "https://i.ytimg.com/vi/nNLshWCoe0o/hqdefault_450366.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCreDqNAEmVanPIGqcX0KWX8NRlew",
+          "time_start": 450
+        },
+        {
+          "title": "Using File System MCP Server",
+          "thumbnail": "https://i.ytimg.com/vi/nNLshWCoe0o/hqdefault_601266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLArWy3BFHtase8rLiyhrrlOZMQ5Kg",
+          "time_start": 585
+        },
+        {
+          "title": "Adding Brave Search to Claude",
+          "thumbnail": "https://i.ytimg.com/vi/nNLshWCoe0o/hqdefault_700300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-WeHRKvzRmvMNNuAr0TH6x23xSA",
+          "time_start": 698
+        },
+        {
+          "title": "Future of MCP and Coming Videos",
+          "thumbnail": "https://i.ytimg.com/vi/nNLshWCoe0o/hqdefault_818766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDUFPCYk320RNx6pKMbvDhNI03g6A",
+          "time_start": 800
+        }
+      ]
+    },
+    {
+      "position_on_page": 25,
+      "title": "you need to learn MCP RIGHT NOW!! (Model Context Protocol)",
+      "link": "https://www.youtube.com/watch?v=GuTcle5edjk",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=GuTcle5edjk",
+      "video_id": "GuTcle5edjk",
+      "channel": {
+        "name": "NetworkChuck",
+        "channel_id": "UC9x0AN7BWHpCDHSm9NiJFJQ",
+        "link": "https://www.youtube.com/@NetworkChuck",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_k01-_GpvVZW8w4ULtaQaa55ls8aMf2a5dXhIe56pjMvG0=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 1880480,
+      "length": "38:40",
+      "description": "Try for FREE the Docker MCP Catalog: https://dockr.ly/3UFTCj4 🖥️ Download Docker Desktop: https://dockr.ly/3HgjIGj You need ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/GuTcle5edjk/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB8gZ4GN--D8qj_VIHKf4aVcjp_Yg",
+        "rich": "https://i.ytimg.com/an_webp/GuTcle5edjk/mqdefault_6s.webp?du=3000&sqp=CK7attgG&rs=AOn4CLAJx48gmZQv65LlXImus8hVmgHrRg"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/GuTcle5edjk/hqdefault_10000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC5H0XF7ZqetQu8XNzvPJNJJAj2DA",
+          "time_start": 0
+        },
+        {
+          "title": "Problem: LLMs Suck at Accessing Code",
+          "thumbnail": "https://i.ytimg.com/vi/GuTcle5edjk/hqdefault_48966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBHyUcmJlwmfQmIR_N8AuoJQoAcWg",
+          "time_start": 40
+        },
+        {
+          "title": "What is MCP?",
+          "thumbnail": "https://i.ytimg.com/vi/GuTcle5edjk/hqdefault_171200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBP76GOyz2hZfPAWvBO2G1TVnPGhw",
+          "time_start": 160
+        },
+        {
+          "title": "Running Your First MCP Server",
+          "thumbnail": "https://i.ytimg.com/vi/GuTcle5edjk/hqdefault_263866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDPULgXz9enW2ulUYsRt1z6DcrrQg",
+          "time_start": 246
+        },
+        {
+          "title": "Client 1: Claude Desktop",
+          "thumbnail": "https://i.ytimg.com/vi/GuTcle5edjk/hqdefault_452066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCxiU3LY3R6nmX-yf0xnBE4xvpEZg",
+          "time_start": 452
+        },
+        {
+          "title": "Client 2: LM Studio (Local Models)",
+          "thumbnail": "https://i.ytimg.com/vi/GuTcle5edjk/hqdefault_612133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDanbGu28LaZjoSh5wZdJ-0rPI9OA",
+          "time_start": 612
+        },
+        {
+          "title": "Client 3: Cursor (IDE)",
+          "thumbnail": "https://i.ytimg.com/vi/GuTcle5edjk/hqdefault_736800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBSW5VU3Baqn7sp0GNZAphsEUjxWg",
+          "time_start": 708
+        },
+        {
+          "title": "Build YOUR OWN MCP Server",
+          "thumbnail": "https://i.ytimg.com/vi/GuTcle5edjk/hqdefault_755933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAYKw2jg6hDTgJvc9v5F2P1ZM4T2w",
+          "time_start": 751
+        },
+        {
+          "title": "Building More Complex MCPs",
+          "thumbnail": "https://i.ytimg.com/vi/GuTcle5edjk/hqdefault_1170733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC6l_2d-3OhLKKrLENVFTlhJm8_hg",
+          "time_start": 1145
+        },
+        {
+          "title": "Kali Linux HACKING MCP",
+          "thumbnail": "https://i.ytimg.com/vi/GuTcle5edjk/hqdefault_1401200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAUI_H-mnmGT947thD0X7vUm4QCYw",
+          "time_start": 1399
+        },
+        {
+          "title": "How does this actually work?",
+          "thumbnail": "https://i.ytimg.com/vi/GuTcle5edjk/hqdefault_1706600.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCcqPDmD0P0HNBcf8KqpgAZL3SwfA",
+          "time_start": 1680
+        },
+        {
+          "title": "MCP Gateway, Explained",
+          "thumbnail": "https://i.ytimg.com/vi/GuTcle5edjk/hqdefault_1972033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC2mNCOKcUwIH4D5yNdIqi9BIvQ-A",
+          "time_start": 1971
+        },
+        {
+          "title": "Running an MCP Gateway with n8n",
+          "thumbnail": "https://i.ytimg.com/vi/GuTcle5edjk/hqdefault_2168166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAqSmRJNjrvkPkTx3mpzaVIy0sPPg",
+          "time_start": 2153
+        }
+      ]
+    },
+    {
+      "position_on_page": 26,
+      "title": "Model Context Protocol (MCP) for .NET Developers",
+      "link": "https://www.youtube.com/watch?v=3swFQjBZDUA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=3swFQjBZDUA",
+      "video_id": "3swFQjBZDUA",
+      "channel": {
+        "name": "dotnet",
+        "channel_id": "UCvtT19MZW8dq5Wwfu6B0oxw",
+        "link": "https://www.youtube.com/@dotnet",
+        "thumbnail": "https://yt3.ggpht.com/tKuZOTz-NjB9KAA80zJIx0SvGfL3_t9puB4AyObSNzI9LBx9m5knlsbFm7O2Io0ap_KzGJmU4w=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 12830,
+      "length": "25:04",
+      "description": "The Model Context Protocol (MCP) is an emerging standard for connecting AI models with data sources and tools. This session ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/3swFQjBZDUA/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAq5KUnFJ3p5p0LRT3dsclvzl47Tg",
+        "rich": "https://i.ytimg.com/an_webp/3swFQjBZDUA/mqdefault_6s.webp?du=3000&sqp=CIDtttgG&rs=AOn4CLA1ZnyEl_JXSLARB9rKiikbHlahKw"
+      }
+    }
+  ],
+  "shorts_results": [
+    {
+      "position_on_page": 5,
+      "shorts": [
+        {
+          "title": "How MCP (Model Context Protocol) Actually Works Under the Hood 🚀 #mcp #aidev #coding",
+          "link": "https://www.youtube.com/shorts/Ag5HK6oUL8k",
+          "thumbnail": "https://i.ytimg.com/vi/Ag5HK6oUL8k/frame0.jpg",
+          "views_original": "22 görüntüleme",
+          "views": 22,
+          "video_id": "Ag5HK6oUL8k"
+        },
+        {
+          "title": "What is Model Context Protocol (MCP)?",
+          "link": "https://www.youtube.com/shorts/rTW1eM0T_90",
+          "thumbnail": "https://i.ytimg.com/vi/rTW1eM0T_90/frame0.jpg",
+          "views_original": "4,6 B görüntüleme",
+          "views": 4600000000,
+          "video_id": "rTW1eM0T_90"
+        },
+        {
+          "title": "How the Model Context Protocol Works | MCP Explained | Uplatz",
+          "link": "https://www.youtube.com/shorts/LaVPvlgmMDM",
+          "thumbnail": "https://i.ytimg.com/vi/LaVPvlgmMDM/frame0.jpg",
+          "views_original": "42 görüntüleme",
+          "views": 42,
+          "video_id": "LaVPvlgmMDM"
+        },
+        {
+          "title": "Model Context Protocol (MCP) Explained 🔌| Day 56 of 88",
+          "link": "https://www.youtube.com/shorts/QZdz4ZCFFS0",
+          "thumbnail": "https://i.ytimg.com/vi/QZdz4ZCFFS0/frame0.jpg",
+          "views_original": "310 görüntüleme",
+          "views": 310,
+          "video_id": "QZdz4ZCFFS0"
+        },
+        {
+          "title": "What is MCP? (Model Context Protocol in 30 seconds) #shorts",
+          "link": "https://www.youtube.com/shorts/n98UmD8pYi8",
+          "thumbnail": "https://i.ytimg.com/vi/n98UmD8pYi8/frame0.jpg",
+          "views_original": "196 görüntüleme",
+          "views": 196,
+          "video_id": "n98UmD8pYi8"
+        }
+      ]
+    },
+    {
+      "position_on_page": 10,
+      "shorts": [
+        {
+          "title": "Introduction to Model Context Protocol (MCP)",
+          "link": "https://www.youtube.com/shorts/L8zkQ-tRu8s",
+          "thumbnail": "https://i.ytimg.com/vi/L8zkQ-tRu8s/frame0.jpg",
+          "views_original": "16 B görüntüleme",
+          "views": 16000000000,
+          "video_id": "L8zkQ-tRu8s"
+        },
+        {
+          "title": "Understanding the Model Context Protocol (MCP)",
+          "link": "https://www.youtube.com/shorts/O5-JZ59Zkco",
+          "thumbnail": "https://i.ytimg.com/vi/O5-JZ59Zkco/frame0.jpg",
+          "views_original": "192 görüntüleme",
+          "views": 192,
+          "video_id": "O5-JZ59Zkco"
+        },
+        {
+          "title": "What is MCP? Model Context Protocol Explained Simply (And Why It Matters in 2026)",
+          "link": "https://www.youtube.com/shorts/XD314RNc9oA",
+          "thumbnail": "https://i.ytimg.com/vi/XD314RNc9oA/frame0.jpg",
+          "views_original": "890 görüntüleme",
+          "views": 890,
+          "video_id": "XD314RNc9oA"
+        },
+        {
+          "title": "MCP Nedir? Model Context Protocol Ne Zaman Çıktı (25 Kasım 2024, Anthropic)",
+          "link": "https://www.youtube.com/shorts/EiY01Mw4Vdg",
+          "thumbnail": "https://i.ytimg.com/vi/EiY01Mw4Vdg/frame0.jpg",
+          "views_original": "79 görüntüleme",
+          "views": 79,
+          "video_id": "EiY01Mw4Vdg"
+        },
+        {
+          "title": "MCP Explained in 60 Seconds: Model Context Protocol for Developers",
+          "link": "https://www.youtube.com/shorts/_C41Qb6Yd1E",
+          "thumbnail": "https://i.ytimg.com/vi/_C41Qb6Yd1E/frame0.jpg",
+          "views_original": "73 görüntüleme",
+          "views": 73,
+          "video_id": "_C41Qb6Yd1E"
+        },
+        {
+          "title": "Unlocking the Power of Model Context Protocol (MCP)",
+          "link": "https://www.youtube.com/shorts/-ZXesX189Gc",
+          "thumbnail": "https://i.ytimg.com/vi/-ZXesX189Gc/frame0.jpg",
+          "views_original": "124 görüntüleme",
+          "views": 124,
+          "video_id": "-ZXesX189Gc"
+        },
+        {
+          "title": "Model Context Protocol MCP Explained  Local, Remote & Auth Servers Step‑by‑Step",
+          "link": "https://www.youtube.com/shorts/xGyVS_uVVXI",
+          "thumbnail": "https://i.ytimg.com/vi/xGyVS_uVVXI/frame0.jpg",
+          "views_original": "75 görüntüleme",
+          "views": 75,
+          "video_id": "xGyVS_uVVXI"
+        },
+        {
+          "title": "What is MCP? Model Context Protocol Explained | How Does MCP Work?",
+          "link": "https://www.youtube.com/shorts/29EQIURIyU0",
+          "thumbnail": "https://i.ytimg.com/vi/29EQIURIyU0/frame0.jpg",
+          "views_original": "13 B görüntüleme",
+          "views": 13000000000,
+          "video_id": "29EQIURIyU0"
+        },
+        {
+          "title": "What Is MCP? Model Context Protocol Explained in 1 Minute! 🤖 #shorts",
+          "link": "https://www.youtube.com/shorts/iiZCQDOOgzk",
+          "thumbnail": "https://i.ytimg.com/vi/iiZCQDOOgzk/frame0.jpg",
+          "views_original": "8,6 B görüntüleme",
+          "views": 8600000000,
+          "video_id": "iiZCQDOOgzk"
+        },
+        {
+          "title": "Model Context Protocol ile Function Calling Nasıl Yapılır?",
+          "link": "https://www.youtube.com/shorts/FdeCwCE4ja4",
+          "thumbnail": "https://i.ytimg.com/vi/FdeCwCE4ja4/frame0.jpg",
+          "views_original": "516 görüntüleme",
+          "views": 516,
+          "video_id": "FdeCwCE4ja4"
+        },
+        {
+          "title": "MCP Nedir? Model Context Protocol ile AI Ajanlarını Her Sisteme Bağla! #Shorts",
+          "link": "https://www.youtube.com/shorts/4YQRrlVKvTo",
+          "thumbnail": "https://i.ytimg.com/vi/4YQRrlVKvTo/frame0.jpg",
+          "views_original": "88 görüntüleme",
+          "views": 88,
+          "video_id": "4YQRrlVKvTo"
+        },
+        {
+          "title": "What is Model Context Protocol (MCP Explained)?",
+          "link": "https://www.youtube.com/shorts/GQ5rYERu7QM",
+          "thumbnail": "https://i.ytimg.com/vi/GQ5rYERu7QM/frame0.jpg",
+          "views_original": "29 B görüntüleme",
+          "views": 29000000000,
+          "video_id": "GQ5rYERu7QM"
+        },
+        {
+          "title": "What is MCP? Model Context Protocol #mcp #aiagents",
+          "link": "https://www.youtube.com/shorts/K1GjrWip3WI",
+          "thumbnail": "https://i.ytimg.com/vi/K1GjrWip3WI/frame0.jpg",
+          "views_original": "94 görüntüleme",
+          "views": 94,
+          "video_id": "K1GjrWip3WI"
+        },
+        {
+          "title": "What Is MCP Server? Model Context Protocol Explained for Developers",
+          "link": "https://www.youtube.com/shorts/d4x2xO4FdnY",
+          "thumbnail": "https://i.ytimg.com/vi/d4x2xO4FdnY/frame0.jpg",
+          "views_original": "701 görüntüleme",
+          "views": 701,
+          "video_id": "d4x2xO4FdnY"
+        },
+        {
+          "title": "Model Context Protocol (MCP) Explained in 60 Seconds",
+          "link": "https://www.youtube.com/shorts/r2P6-gqs1xg",
+          "thumbnail": "https://i.ytimg.com/vi/r2P6-gqs1xg/frame0.jpg",
+          "views_original": "61 B görüntüleme",
+          "views": 61000000000,
+          "video_id": "r2P6-gqs1xg"
+        },
+        {
+          "title": "What is MCP and why does AI need it? 🤔Let's understand Model Context Protocol! 🚀 #mcp",
+          "link": "https://www.youtube.com/shorts/N479rDyP73g",
+          "thumbnail": "https://i.ytimg.com/vi/N479rDyP73g/frame0.jpg",
+          "views_original": "19 görüntüleme",
+          "views": 19,
+          "video_id": "N479rDyP73g"
+        },
+        {
+          "title": "Model Context Protocol MCP | What Is It And How Does It Work?",
+          "link": "https://www.youtube.com/shorts/smKKBqK5Ri8",
+          "thumbnail": "https://i.ytimg.com/vi/smKKBqK5Ri8/frame0.jpg",
+          "views_original": "5 görüntüleme",
+          "views": 5,
+          "video_id": "smKKBqK5Ri8"
+        },
+        {
+          "title": "Model Context Protocol (MCP) Explained in 60 Seconds",
+          "link": "https://www.youtube.com/shorts/Y9iM9E29lfg",
+          "thumbnail": "https://i.ytimg.com/vi/Y9iM9E29lfg/frame0.jpg",
+          "views_original": "271 B görüntüleme",
+          "views": 271000000000,
+          "video_id": "Y9iM9E29lfg"
+        },
+        {
+          "title": "What Actually is MCP? (Model Context Protocol Explained in 60s!) 🔌⚡ #shorts #ai #softwarearchitect",
+          "link": "https://www.youtube.com/shorts/1mzRdAyW5ng",
+          "thumbnail": "https://i.ytimg.com/vi/1mzRdAyW5ng/frame0.jpg",
+          "views_original": "72 görüntüleme",
+          "views": 72,
+          "video_id": "1mzRdAyW5ng"
+        },
+        {
+          "title": "What is model context protocol? (MCP Explained)",
+          "link": "https://www.youtube.com/shorts/fkT6jpq4lFg",
+          "thumbnail": "https://i.ytimg.com/vi/fkT6jpq4lFg/frame0.jpg",
+          "views_original": "1,5 B görüntüleme",
+          "views": 1500000000,
+          "video_id": "fkT6jpq4lFg"
+        }
+      ]
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 8,
+      "title": "MCP - Model Context Protocol End-To-End Course 2026",
+      "link": "https://www.youtube.com/playlist?list=PL6tW9BrhiPTCDteflzehKS6Cn3a79-iCs",
+      "channel": {
+        "name": "theailanguage",
+        "channel_id": "UCF7fVZmwNUgL7BFH56PnigQ",
+        "link": "https://www.youtube.com/@theailanguage"
+      },
+      "videos": [
+        {
+          "title": "Master MCP and A2A | Build Multi-agent Orchestration | Learning Roadmap & Course Intro",
+          "length": "7:56",
+          "link": "https://www.youtube.com/watch?v=0z0vCFKggEQ&list=PL6tW9BrhiPTCDteflzehKS6Cn3a79-iCs"
+        },
+        {
+          "title": "MCP-V2 Course #2 - Overview & 5 Important Updates in MCP Version 2 that you must know!",
+          "length": "13:41",
+          "link": "https://www.youtube.com/watch?v=0U4qoyf1VoE&list=PL6tW9BrhiPTCDteflzehKS6Cn3a79-iCs"
+        }
+      ],
+      "video_count": 32,
+      "thumbnail": "https://i.ytimg.com/vi/0z0vCFKggEQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA5AZNJyhM3P78eD2R6rCrLaqh9_A"
+    },
+    {
+      "position_on_page": 17,
+      "title": "Model Context Protocol",
+      "link": "https://www.youtube.com/playlist?list=PLKnIA16_Rmva_oZ9F4ayUu9qcWgF7Fyc0",
+      "channel": {
+        "name": "CampusX",
+        "channel_id": "UCCWi3hpnq_Pe03nGxuS7isg",
+        "link": "https://www.youtube.com/@campusx-official"
+      },
+      "videos": [
+        {
+          "title": "Model Context Protocol | Mini Playlist | MCP Trilogy | CampusX",
+          "length": "37:07",
+          "link": "https://www.youtube.com/watch?v=3_TN1i3MTEU&list=PLKnIA16_Rmva_oZ9F4ayUu9qcWgF7Fyc0"
+        },
+        {
+          "title": "Model Context Protocol - The Why | MCP Trilogy | CampusX",
+          "length": "52:01",
+          "link": "https://www.youtube.com/watch?v=Zmy439spZB4&list=PLKnIA16_Rmva_oZ9F4ayUu9qcWgF7Fyc0"
+        }
+      ],
+      "video_count": 8,
+      "thumbnail": "https://i.ytimg.com/vi/3_TN1i3MTEU/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDH2gExor9jAcPNHKqdg4egug2Qig"
+    },
+    {
+      "position_on_page": 19,
+      "title": "Introduction to Model Context Protocol | Claude Course",
+      "link": "https://www.youtube.com/playlist?list=PLB69BOmBztItND4vPn1kw_NYSv14QrIMK",
+      "channel": {
+        "name": "Claude Courses",
+        "channel_id": "UC9ppHzA4aS9fi9SXo2YaJVQ",
+        "link": "https://www.youtube.com/@ClaudeCourse"
+      },
+      "videos": [
+        {
+          "title": "1. Welcome to the course - Introduction to Model Context Protocol - Claude course",
+          "length": "1:05",
+          "link": "https://www.youtube.com/watch?v=SSijTY7-lTo&list=PLB69BOmBztItND4vPn1kw_NYSv14QrIMK"
+        },
+        {
+          "title": "2. Introducing MCP - Introduction to Model Context Protocol - Claude course",
+          "length": "4:41",
+          "link": "https://www.youtube.com/watch?v=EeJVhJn9zH8&list=PLB69BOmBztItND4vPn1kw_NYSv14QrIMK"
+        }
+      ],
+      "video_count": 13,
+      "thumbnail": "https://i.ytimg.com/vi/SSijTY7-lTo/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDXIMPjubvVw_LKJBbnjYkeyQpTeQ"
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=Model+Context+Protocol+MCP+e%C4%9Fitimi&gl=tr&hl=tr",
+    "next": "https://www.youtube.com/results?gl=tr&hl=tr&search_query=Model%20Context%20Protocol%20MCP%20e%C4%9Fitimi&sp=SBSCAQt1MVBZU0txZkhFd4IBC3RhZVg4dGdwUFJRggELZXVyOGRVTzltdkWCAQtmMlNpOXlrVWlaNIIBIlBMNnRXOUJyaGlQVENEdGVmbHplaEtTNkNuM2E3OS1pQ3OCAQtjR3V5ckFOVmk0QYIBC0UyREVIT0ViemtzggELbU1XV1U0UGFtYk2CAQtEMWRwcWxhS2xsOIIBC04zdkhKY0hCUy13ggELdHpyd3hMTkh0UlmCASJQTEtuSUExNl9SbXZhX29aOUY0YXlVdTlxY1dnRjdGeWMwggEiUExCNjlCT21CenRJdE5ENHZQbjFrd19OWVN2MTRRcklNS4IBC0NReXdkU2RpNWlBggELa09oTG9peHJKWG-CAQs5aXY3NkVxYVd1WYIBC0tUdndQUmV3cm1BggELbk5Mc2hXQ29lMG-CAQtHdVRjbGU1ZWRqa4IBCzNzd0ZRakJaRFVBsgEGCgQIGxAC6gEECAIQGQ%253D%253D",
+    "next_page_token": "SBSCAQt1MVBZU0txZkhFd4IBC3RhZVg4dGdwUFJRggELZXVyOGRVTzltdkWCAQtmMlNpOXlrVWlaNIIBIlBMNnRXOUJyaGlQVENEdGVmbHplaEtTNkNuM2E3OS1pQ3OCAQtjR3V5ckFOVmk0QYIBC0UyREVIT0ViemtzggELbU1XV1U0UGFtYk2CAQtEMWRwcWxhS2xsOIIBC04zdkhKY0hCUy13ggELdHpyd3hMTkh0UlmCASJQTEtuSUExNl9SbXZhX29aOUY0YXlVdTlxY1dnRjdGeWMwggEiUExCNjlCT21CenRJdE5ENHZQbjFrd19OWVN2MTRRcklNS4IBC0NReXdkU2RpNWlBggELa09oTG9peHJKWG-CAQs5aXY3NkVxYVd1WYIBC0tUdndQUmV3cm1BggELbk5Mc2hXQ29lMG-CAQtHdVRjbGU1ZWRqa4IBCzNzd0ZRakJaRFVBsgEGCgQIGxAC6gEECAIQGQ%3D%3D"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=Model+Context+Protocol+MCP+e%C4%9Fitimi",
+    "next": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=Model+Context+Protocol+MCP+e%C4%9Fitimi&sp=SBSCAQt1MVBZU0txZkhFd4IBC3RhZVg4dGdwUFJRggELZXVyOGRVTzltdkWCAQtmMlNpOXlrVWlaNIIBIlBMNnRXOUJyaGlQVENEdGVmbHplaEtTNkNuM2E3OS1pQ3OCAQtjR3V5ckFOVmk0QYIBC0UyREVIT0ViemtzggELbU1XV1U0UGFtYk2CAQtEMWRwcWxhS2xsOIIBC04zdkhKY0hCUy13ggELdHpyd3hMTkh0UlmCASJQTEtuSUExNl9SbXZhX29aOUY0YXlVdTlxY1dnRjdGeWMwggEiUExCNjlCT21CenRJdE5ENHZQbjFrd19OWVN2MTRRcklNS4IBC0NReXdkU2RpNWlBggELa09oTG9peHJKWG-CAQs5aXY3NkVxYVd1WYIBC0tUdndQUmV3cm1BggELbk5Mc2hXQ29lMG-CAQtHdVRjbGU1ZWRqa4IBCzNzd0ZRakJaRFVBsgEGCgQIGxAC6gEECAIQGQ%253D%253D",
+    "next_page_token": "SBSCAQt1MVBZU0txZkhFd4IBC3RhZVg4dGdwUFJRggELZXVyOGRVTzltdkWCAQtmMlNpOXlrVWlaNIIBIlBMNnRXOUJyaGlQVENEdGVmbHplaEtTNkNuM2E3OS1pQ3OCAQtjR3V5ckFOVmk0QYIBC0UyREVIT0ViemtzggELbU1XV1U0UGFtYk2CAQtEMWRwcWxhS2xsOIIBC04zdkhKY0hCUy13ggELdHpyd3hMTkh0UlmCASJQTEtuSUExNl9SbXZhX29aOUY0YXlVdTlxY1dnRjdGeWMwggEiUExCNjlCT21CenRJdE5ENHZQbjFrd19OWVN2MTRRcklNS4IBC0NReXdkU2RpNWlBggELa09oTG9peHJKWG-CAQs5aXY3NkVxYVd1WYIBC0tUdndQUmV3cm1BggELbk5Mc2hXQ29lMG-CAQtHdVRjbGU1ZWRqa4IBCzNzd0ZRakJaRFVBsgEGCgQIGxAC6gEECAIQGQ%3D%3D"
+  }
+}

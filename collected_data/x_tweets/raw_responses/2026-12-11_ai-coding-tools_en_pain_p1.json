@@ -1,0 +1,322 @@
+{
+  "search_metadata": {
+    "id": "6b1c1504951d73f2143a506c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/dg1QTbFjyYNvE9iQiBXcXgHedPPuZEQyC8FBOhqlK_Q/6b1c1504951d73f2143a506c.json",
+    "markdown_endpoint": "https://serpapi.com/searches/dg1QTbFjyYNvE9iQiBXcXgHedPPuZEQyC8FBOhqlK_Q/6b1c1504951d73f2143a506c.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/dg1QTbFjyYNvE9iQiBXcXgHedPPuZEQyC8FBOhqlK_Q/6b1c1504951d73f2143a506c.json_with_pixel_position",
+    "created_at": "2026-12-11 15:21:40 UTC",
+    "processed_at": "2026-12-11 15:21:40 UTC",
+    "google_url": "https://www.google.com/search?q=site%3Ax.com%2F%2A%2Fstatus+%22Claude+Code%22+%28issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug%29&oq=site%3Ax.com%2F%2A%2Fstatus+%22Claude+Code%22+%28issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug%29&hl=en&gl=us&tbs=qdr:y&start=10&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/dg1QTbFjyYNvE9iQiBXcXgHedPPuZEQyC8FBOhqlK_Q/6b1c1504951d73f2143a506c.html",
+    "total_time_taken": 13.44
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "site:x.com/*/status \"Claude Code\" (issue OR broken OR tutorial OR latency OR \"how to\" OR limitation OR bug)",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 10,
+    "device": "desktop",
+    "tbs": "qdr:y",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "site:x.com/*/status \"Claude Code\" (issue OR broken OR tutorial OR latency OR \"how to\" OR limitation OR bug)",
+    "total_results": 110000000,
+    "page_number": 2,
+    "time_taken_displayed": 0.33,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Ilhan Omar (@IlhanMN) on X",
+      "link": "https://x.com/IlhanMN/status/2128287985162502478",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/IlhanMN/status/2128287985162502478&sa=U&ved=2ahUKEwi2stSD1MuYAxV0GVkFHW6_DZI4ChAWegQIIBAB&usg=AOvVaw0fn8Tim-NtOaTo9ZkRZzRI",
+      "displayed_link": "https://x.com › @IlhanMN",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "date": "Dec 3, 2026",
+      "snippet": "Ilhan Omar on X: \"awww honey, the real difference between us is that I have won all of my races. \" · Conversation · Log in or sign up for X · Relevant people.",
+      "about_this_result": {
+        "source": {
+          "description": "Ilhan Omar on X: \"awww honey, the real difference between us is that I have won all of my races. \" · Conversation · Log in or sign up for X · Relevant people.",
+          "source_info_link": "https://x.com/IlhanMN/status/2128287985162502478",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjBodHRwczovL3guY29tL0lsaGFuTU4vc3RhdHVzLzIxMjgyODc5ODUxNjI1MDI0NzgSBBoCCAAaIBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjBodHRwczovL3guY29tL0lsaGFuTU4vc3RhdHVzLzIxMjgyODc5ODUxNjI1MDI0NzgSBBoCCAAaIBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAIgIQAUgAWABoAA",
+      "source": "X",
+      "read_more_link": "https://x.com/IlhanMN/status/2128287985162502478#:~:text=Ilhan%20Omar&text=Ilhan%20Omar"
+    },
+    {
+      "position": 2,
+      "title": "映画『魔法使いの夜』公式 (@mahoyo_movie) ...",
+      "link": "https://x.com/mahoyo_movie/status/2035642643938484316",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/mahoyo_movie/status/2035642643938484316&sa=U&ved=2ahUKEwi2stSD1MuYAxV0GVkFHW6_DZI4ChAWegQIEhAB&usg=AOvVaw2mY-avV149RYksJTYNLNLa",
+      "displayed_link": "https://x.com › status",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "date": "Mar 22, 2026",
+      "snippet": "劇場アニメーション 『魔法使いの夜』 ───────── 第1弾キービジュアル『横ビジュアル』を公開しました。 2026年劇場公開。 #魔法使いの夜 #TYPEMOON ...",
+      "about_this_result": {
+        "source": {
+          "description": "劇場アニメーション 『魔法使いの夜』 ───────── 第1弾キービジュアル『横ビジュアル』を公開しました。 2026年劇場公開。 #魔法使いの夜 #TYPEMOON ...",
+          "source_info_link": "https://x.com/mahoyo_movie/status/2035642643938484316",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjVodHRwczovL3guY29tL21haG95b19tb3ZpZS9zdGF0dXMvMjAzNTY0MjY0MzkzODQ4NDMxNhIEGgIIABogEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegAiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjVodHRwczovL3guY29tL21haG95b19tb3ZpZS9zdGF0dXMvMjAzNTY0MjY0MzkzODQ4NDMxNhIEGgIIABogEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegAiAhABSABYAGgA",
+      "source": "X"
+    },
+    {
+      "position": 3,
+      "title": "ピュアラルグミ を手に取ってくれたみなさま、 本当にありがとう ...",
+      "link": "https://x.com/kabaya_official/status/2096161413668675755",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/kabaya_official/status/2096161413668675755&sa=U&ved=2ahUKEwi2stSD1MuYAxV0GVkFHW6_DZI4ChAWegQIExAB&usg=AOvVaw1PEiNYIIbzGn-rkAARVsmg",
+      "displayed_link": "https://x.com › status",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "date": "Sep 5, 2026",
+      "snippet": "この度ピュアラルグミは、 販売を終了することになりました。 発売から20年以上、 #ピュアラルグミ を手に取ってくれたみなさま、 本当にありがとうございました！",
+      "about_this_result": {
+        "source": {
+          "description": "この度ピュアラルグミは、 販売を終了することになりました。 発売から20年以上、 #ピュアラルグミ を手に取ってくれたみなさま、 本当にありがとうございました！",
+          "source_info_link": "https://x.com/kabaya_official/status/2096161413668675755",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3guY29tL2thYmF5YV9vZmZpY2lhbC9zdGF0dXMvMjA5NjE2MTQxMzY2ODY3NTc1NRIEGgIIABogEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegAiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjhodHRwczovL3guY29tL2thYmF5YV9vZmZpY2lhbC9zdGF0dXMvMjA5NjE2MTQxMzY2ODY3NTc1NRIEGgIIABogEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegAiAhABSABYAGgA",
+      "source": "X"
+    },
+    {
+      "position": 4,
+      "title": "浙江金融办副主任酒局性侵女干部，已遭立案，慈溪市长 ...",
+      "link": "https://x.com/wangjupaian/status/2064332967246471264",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/wangjupaian/status/2064332967246471264&sa=U&ved=2ahUKEwi2stSD1MuYAxV0GVkFHW6_DZI4ChAWegQIERAB&usg=AOvVaw0SMkfu7ViSMTOSm7UbfWyL",
+      "displayed_link": "https://x.com › @wangjupaian",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "date": "Jun 9, 2026",
+      "snippet": "【网友投稿：浙江金融办副主任酒局性侵女干部，已遭立案，慈溪市长等多名同席官员连夜丢官】 网传今年五月底左右，浙江慈溪市市长章程在杭州宴请浙江省金融办副主任邓 ...",
+      "about_this_result": {
+        "source": {
+          "description": "【网友投稿：浙江金融办副主任酒局性侵女干部，已遭立案，慈溪市长等多名同席官员连夜丢官】 网传今年五月底左右，浙江慈溪市市长章程在杭州宴请浙江省金融办副主任邓 ...",
+          "source_info_link": "https://x.com/wangjupaian/status/2064332967246471264",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjRodHRwczovL3guY29tL3dhbmdqdXBhaWFuL3N0YXR1cy8yMDY0MzMyOTY3MjQ2NDcxMjY0EgQaAggAGiASABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6ACICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjRodHRwczovL3guY29tL3dhbmdqdXBhaWFuL3N0YXR1cy8yMDY0MzMyOTY3MjQ2NDcxMjY0EgQaAggAGiASABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6ACICEAFIAFgAaAA",
+      "source": "X",
+      "read_more_link": "https://x.com/wangjupaian/status/2064332967246471264#:~:text=%E3%80%90%E7%BD%91%E5%8F%8B%E6%8A%95%E7%A8%BF%EF%BC%9A%E6%B5%99%E6%B1%9F%E9%87%91%E8%9E%8D%E5%8A%9E%E5%89%AF%E4%B8%BB%E4%BB%BB%E9%85%92%E5%B1%80%E6%80%A7%E4%BE%B5%E5%A5%B3%E5%B9%B2%E9%83%A8%EF%BC%8C%E5%B7%B2%E9%81%AD%E7%AB%8B%E6%A1%88%EF%BC%8C%E6%85%88%E6%BA%AA%E5%B8%82%E9%95%BF%E7%AD%89%E5%A4%9A%E5%90%8D%E5%90%8C%E5%B8%AD%E5%AE%98%E5%91%98%E8%BF%9E%E5%A4%9C%E4%B8%A2%E5%AE%98%E3%80%91%20%E7%BD%91%E4%BC%A0%E4%BB%8A%E5%B9%B4%E4%BA%94%E6%9C%88%E5%BA%95%E5%B7%A6%E5%8F%B3%EF%BC%8C%E6%B5%99%E6%B1%9F%E6%85%88%E6%BA%AA%E5%B8%82%E5%B8%82%E9%95%BF%E7%AB%A0%E7%A8%8B%E5%9C%A8%E6%9D%AD%E5%B7%9E%E5%AE%B4%E8%AF%B7%E6%B5%99%E6%B1%9F%E7%9C%81%E9%87%91%E8%9E%8D%E5%8A%9E%E5%89%AF%E4%B8%BB%E4%BB%BB%E9%82%93%E5%AF%8C%E5%9B%BD%E3%80%82%E5%B8%AD%E9%97%B4%EF%BC%8C%E9%82%93%E5%AF%8C%E5%9B%BD%E8%BF%98%E9%82%80%E8%AF%B7%E4%BA%86%E7%9C%81%E5%A7%94%E7%BB%84%E7%BB%87%E9%83%A8%E5%A4%9A%E5%90%8D%E5%A4%84%E9%95%BF%E5%8F%8A%E5%85%B6%E4%BB%96%E4%BA%BA%E5%91%98%E5%8F%82%E5%8A%A0%E3%80%82%20%E4%BC%A0%E9%82%93%E5%AF%8C%E5%9B%BD%E9%85%92%E5%90%8E%E5%9C%A8%E5%8D%AB%E7%94%9F%E9%97%B4%E5%AF%B9%E4%B8%80%E5%90%8D%E5%90%8C%E8%A1%8C%E5%A5%B3%E5%B9%B2%E9%83%A8%E5%AE%9E%E6%96%BD%E6%80%A7%E4%BE%B5%E3%80%82%E9%9A%8F%E5%90%8E%E4%BA%8B%E4%BB%B6%E8%BF%85%E9%80%9F%E5%8F%91%E9%85%B5%E3%80%82%20%E8%BF%91%E6%97%A5%E6%B5%99%E6%B1%9F%E7%9C%81%E5%A7%94%E5%B8%B8%E5%A7%94%E4%BC%9A%E5%8F%AC%E5%BC%80%E4%BC%9A%E8%AE%AE%EF%BC%8C%E4%B8%8E%E9%A5%AD%E5%B1%80%E7%9B%B8%E5%85%B3%E7%9A%84%E9%A2%86%E5%AF%BC%E5%B9%B2%E9%83%A8%E8%A2%AB%E9%9B%86%E4%BD%93%E5%85%8D%E8%81%8C%EF%BC%9B%E5%BD%93%E5%A4%A9%E4%B8%8B%E5%8D%88%EF%BC%8C%E5%AE%81%E6%B3%A2%E5%B8%82%E5%A7%94%E5%B8%B8%E5%A7%94%E4%BC%9A%E5%86%B3%E5%AE%9A%E5%85%8D%E5%8E%BB%E7%AB%A0%E7%A8%8B%E8%81%8C%E5%8A%A1%EF%BC%9B%E5%BD%93%E6%99%9A%EF%BC%8C%E6%85%88%E6%BA%AA%E5%B8%82%E5%A7%94%E5%B8%B8%E5%A7%94%E4%BC%9A%E5%8F%AC%E5%BC%80%E4%BC%9A%E8%AE%AE%EF%BC%8C%E6%98%8E%E7%A1%AE%E7%94%B1%E5%B8%B8%E5%8A%A1%E5%89%AF%E5%B8%82%E9%95%BF%E4%B8%BB%E6%8C%81%E5%B8%82%E6%94%BF%E5%BA%9C%E5%B7%A5%E4%BD%9C%E3%80%82%20%E5%85%AC%E5%BC%80%E8%B5%84%E6%96%99%E6%98%BE%E7%A4%BA%EF%BC%8C%E9%82%93%E5%AF%8C%E5%9B%BD%E6%9B%BE%E4%BB%BB%E6%B5%99%E6%B1%9F%E7%9C%81%E5%A7%94%E7%BB%84%E7%BB%87%E9%83%A8%E4%B8%89%E5%A4%84%E5%A4%84%E9%95%BF%EF%BC%8C%E5%90%8E%E8%B0%83%E4%BB%BB%E7%9C%81%E9%87%91%E8%9E%8D%E5%8A%9E%E5%89%AF%E4%B8%BB%E4%BB%BB%E3%80%82"
+    },
+    {
+      "position": 5,
+      "title": "モデルプレス on X: \"ヤンキー恋リア「ラヴ上等」シーズン2 参加 ...",
+      "link": "https://x.com/modelpress/status/2081937714560250022",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/modelpress/status/2081937714560250022&sa=U&ved=2ahUKEwi2stSD1MuYAxV0GVkFHW6_DZI4ChAWegQIJBAB&usg=AOvVaw0Ai9LIJy6Hgfz0gHIqBJhg",
+      "displayed_link": "https://x.com › @modelpress",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "date": "Jul 27, 2026",
+      "snippet": "ヤンキー恋リア「ラヴ上等」シーズン2 参加メンバー写真＆プロフィール解禁❤️‍ 📺️Netflixにて8月4日～毎週火曜独占配信https://t.co/6XDm51nKWF ＜漢＞ たい ...",
+      "about_this_result": {
+        "source": {
+          "description": "ヤンキー恋リア「ラヴ上等」シーズン2 参加メンバー写真＆プロフィール解禁❤️‍ 📺️Netflixにて8月4日～毎週火曜独占配信https://t.co/6XDm51nKWF ＜漢＞ たい ...",
+          "source_info_link": "https://x.com/modelpress/status/2081937714560250022",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjNodHRwczovL3guY29tL21vZGVscHJlc3Mvc3RhdHVzLzIwODE5Mzc3MTQ1NjAyNTAwMjISBBoCCAAaIBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjNodHRwczovL3guY29tL21vZGVscHJlc3Mvc3RhdHVzLzIwODE5Mzc3MTQ1NjAyNTAwMjISBBoCCAAaIBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAIgIQAUgAWABoAA",
+      "source": "X"
+    },
+    {
+      "position": 6,
+      "title": "Infra News India (INI) on X: \"𝐏𝐮𝐧𝐞'𝐬 𝐢𝐜𝐨𝐧𝐢𝐜 𝐌𝐇-𝟏𝟐 ...",
+      "link": "https://x.com/TheINIofficial/status/2093743872371503183",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/TheINIofficial/status/2093743872371503183&sa=U&ved=2ahUKEwi2stSD1MuYAxV0GVkFHW6_DZI4ChAWegQILRAB&usg=AOvVaw0phYavdUDYNTokZT70BAkA",
+      "displayed_link": "https://x.com › @TheINIofficial",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "date": "Aug 29, 2026",
+      "snippet": "Nagpur has 3 Numbers for RTO, Mumbai has 4. What's behind the orgasm of MH12? Move on with MH61. Kisi bhi gandu chiz me iconism dhundte hai kya Pune wale?",
+      "about_this_result": {
+        "source": {
+          "description": "Nagpur has 3 Numbers for RTO, Mumbai has 4. What's behind the orgasm of MH12? Move on with MH61. Kisi bhi gandu chiz me iconism dhundte hai kya Pune wale?",
+          "source_info_link": "https://x.com/TheINIofficial/status/2093743872371503183",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjdodHRwczovL3guY29tL1RoZUlOSW9mZmljaWFsL3N0YXR1cy8yMDkzNzQzODcyMzcxNTAzMTgzEgQaAggAGiASABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6ACICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjdodHRwczovL3guY29tL1RoZUlOSW9mZmljaWFsL3N0YXR1cy8yMDkzNzQzODcyMzcxNTAzMTgzEgQaAggAGiASABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6ACICEAFIAFgAaAA",
+      "source": "X",
+      "read_more_link": "https://x.com/TheINIofficial/status/2093743872371503183#:~:text=Nagpur%20has%203%20Numbers%20for,dhundte%20hai%20kya%20Pune%20wale%3F"
+    },
+    {
+      "position": 7,
+      "title": "\"Alan Lescano é muito BOM! Que contratação excepcional ...",
+      "link": "https://x.com/golsdobrasil1/status/2127197482220224702",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/golsdobrasil1/status/2127197482220224702&sa=U&ved=2ahUKEwi2stSD1MuYAxV0GVkFHW6_DZI4ChAWegQIMRAB&usg=AOvVaw1-YboRz2q3umfRCP-f7MUF",
+      "displayed_link": "https://x.com › @golsdobrasil1",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "date": "Nov 29, 2026",
+      "snippet": "Alan Lescano é muito BOM! Que contratação excepcional do Vasco! 12:26 AM · Nov 30, 2026·. 20.9K. Views.",
+      "about_this_result": {
+        "source": {
+          "description": "Alan Lescano é muito BOM! Que contratação excepcional do Vasco! 12:26 AM · Nov 30, 2026·. 20.9K. Views.",
+          "source_info_link": "https://x.com/golsdobrasil1/status/2127197482220224702",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3guY29tL2dvbHNkb2JyYXNpbDEvc3RhdHVzLzIxMjcxOTc0ODIyMjAyMjQ3MDISBBoCCAAaIBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjZodHRwczovL3guY29tL2dvbHNkb2JyYXNpbDEvc3RhdHVzLzIxMjcxOTc0ODIyMjAyMjQ3MDISBBoCCAAaIBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAIgIQAUgAWABoAA",
+      "source": "X",
+      "read_more_link": "https://x.com/golsdobrasil1/status/2127197482220224702#:~:text=Alan%20Lescano%20%C3%A9%20muito%20BOM!,Views"
+    },
+    {
+      "position": 8,
+      "title": "أمر الإركاب. • تحديث مواصفات التذاكر الحكومية كالتالي: 1. ...",
+      "link": "https://x.com/StandPoint223/status/2012545001368985936",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/StandPoint223/status/2012545001368985936&sa=U&ved=2ahUKEwi2stSD1MuYAxV0GVkFHW6_DZI4ChAWegQIKxAB&usg=AOvVaw0Z5Pa9sT_ezq0MBRHlssUV",
+      "displayed_link": "https://x.com › status",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "date": "Jan 17, 2026",
+      "snippet": "تحديث مواصفات التذاكر الحكومية كالتالي: 1. صلاحية التذكرة: 3 أشهر من أول إصدار. 2. حقائب السفر: - السماح بحقيبتين شحن مجانية. - وحقيبة واحدة داخل المقصورة مجاني ...",
+      "about_this_result": {
+        "source": {
+          "description": "تحديث مواصفات التذاكر الحكومية كالتالي: 1. صلاحية التذكرة: 3 أشهر من أول إصدار. 2. حقائب السفر: - السماح بحقيبتين شحن مجانية. - وحقيبة واحدة داخل المقصورة مجاني ...",
+          "source_info_link": "https://x.com/StandPoint223/status/2012545001368985936",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3guY29tL1N0YW5kUG9pbnQyMjMvc3RhdHVzLzIwMTI1NDUwMDEzNjg5ODU5MzYSBBoCCAAaIBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjZodHRwczovL3guY29tL1N0YW5kUG9pbnQyMjMvc3RhdHVzLzIwMTI1NDUwMDEzNjg5ODU5MzYSBBoCCAAaIBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAIgIQAUgAWABoAA",
+      "source": "X",
+      "read_more_link": "https://x.com/StandPoint223/status/2012545001368985936#:~:text=%E2%80%A2%20%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%20%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%B0%D8%A7%D9%83%D8%B1%20%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9,%D9%88%D8%AD%D9%82%D9%8A%D8%A8%D8%A9%20%D9%88%D8%A7%D8%AD%D8%AF%D8%A9%20%D8%AF%D8%A7%D8%AE%D9%84%20%D8%A7%D9%84%D9%85%D9%82%D8%B5%D9%88%D8%B1%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A."
+    },
+    {
+      "position": 9,
+      "title": "NEW GTA 6 gameplay footage JUST DROPPED. ...",
+      "link": "https://x.com/gtasix_/status/2120605658265669767",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/gtasix_/status/2120605658265669767&sa=U&ved=2ahUKEwi2stSD1MuYAxV0GVkFHW6_DZI4ChAWegQINBAB&usg=AOvVaw1opHdRpwIBElkJyVpc1O8y",
+      "displayed_link": "https://x.com › @gtasix_",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "date": "Nov 11, 2026",
+      "snippet": "BREAKING: NEW GTA 6 gameplay footage JUST DROPPED. Confirmed by Rockstar Games.",
+      "about_this_result": {
+        "source": {
+          "description": "BREAKING: NEW GTA 6 gameplay footage JUST DROPPED. Confirmed by Rockstar Games.",
+          "source_info_link": "https://x.com/gtasix_/status/2120605658265669767",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjBodHRwczovL3guY29tL2d0YXNpeF8vc3RhdHVzLzIxMjA2MDU2NTgyNjU2Njk3NjcSBBoCCAAaIBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjBodHRwczovL3guY29tL2d0YXNpeF8vc3RhdHVzLzIxMjA2MDU2NTgyNjU2Njk3NjcSBBoCCAAaIBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAIgIQAUgAWABoAA",
+      "source": "X"
+    },
+    {
+      "position": 10,
+      "title": "AGNEZ MO on X: \"🙏🏻\" / X",
+      "link": "https://x.com/agnezmo/status/2098525582137102383",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/agnezmo/status/2098525582137102383&sa=U&ved=2ahUKEwi2stSD1MuYAxV0GVkFHW6_DZI4ChAWegQIKBAB&usg=AOvVaw0AJVzp2edNTkFXfBw8ANTU",
+      "displayed_link": "https://x.com › @agnezmo",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "date": "Sep 11, 2026",
+      "snippet": "Its amazing when you see that the actor/actress actually put the work in for all the action scenes etc. 5 likes, 639 views.",
+      "about_this_result": {
+        "source": {
+          "description": "Its amazing when you see that the actor/actress actually put the work in for all the action scenes etc. 5 likes, 639 views.",
+          "source_info_link": "https://x.com/agnezmo/status/2098525582137102383",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjBodHRwczovL3guY29tL2FnbmV6bW8vc3RhdHVzLzIwOTg1MjU1ODIxMzcxMDIzODMSBBoCCAAaIBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjBodHRwczovL3guY29tL2FnbmV6bW8vc3RhdHVzLzIwOTg1MjU1ODIxMzcxMDIzODMSBBoCCAAaIBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAIgIQAUgAWABoAA",
+      "source": "X",
+      "read_more_link": "https://x.com/agnezmo/status/2098525582137102383#:~:text=Its%20amazing%20when%20you%20see,5%20likes%2C%20639%20views"
+    }
+  ],
+  "pagination": {
+    "current": 2,
+    "previous": "https://www.google.com/search?q=site:x.com/*/status+%22Claude+Code%22+(issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug)&sca_esv=cc7c6b3b64cf5186&hl=en&gl=us&tbs=qdr:y&sxsrf=AKL5yDiK31ypcuuELY11SWGpV2w5E9lI8A:1797002513188&ei=ERUca_blCfSy5NoP7v62kAk&start=0&sa=N&filter=0&ved=2ahUKEwi2stSD1MuYAxV0GVkFHW6_DZI4ChDx0wN6BAgjEAI",
+    "next": "https://www.google.com/search?q=site:x.com/*/status+%22Claude+Code%22+(issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug)&sca_esv=cc7c6b3b64cf5186&hl=en&gl=us&tbs=qdr:y&sxsrf=AKL5yDiK31ypcuuELY11SWGpV2w5E9lI8A:1797002513188&ei=ERUca_blCfSy5NoP7v62kAk&start=20&sa=N&filter=0&ved=2ahUKEwi2stSD1MuYAxV0GVkFHW6_DZI4ChDw0wN6BAgjEAs",
+    "other_pages": {
+      "1": "https://www.google.com/search?q=site:x.com/*/status+%22Claude+Code%22+(issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug)&sca_esv=cc7c6b3b64cf5186&hl=en&gl=us&tbs=qdr:y&sxsrf=AKL5yDiK31ypcuuELY11SWGpV2w5E9lI8A:1797002513188&ei=ERUca_blCfSy5NoP7v62kAk&start=0&sa=N&filter=0&ved=2ahUKEwi2stSD1MuYAxV0GVkFHW6_DZI4ChDy0wN6BAgjEAQ",
+      "3": "https://www.google.com/search?q=site:x.com/*/status+%22Claude+Code%22+(issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug)&sca_esv=cc7c6b3b64cf5186&hl=en&gl=us&tbs=qdr:y&sxsrf=AKL5yDiK31ypcuuELY11SWGpV2w5E9lI8A:1797002513188&ei=ERUca_blCfSy5NoP7v62kAk&start=20&sa=N&filter=0&ved=2ahUKEwi2stSD1MuYAxV0GVkFHW6_DZI4ChDy0wN6BAgjEAc",
+      "4": "https://www.google.com/search?q=site:x.com/*/status+%22Claude+Code%22+(issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug)&sca_esv=cc7c6b3b64cf5186&hl=en&gl=us&tbs=qdr:y&sxsrf=AKL5yDiK31ypcuuELY11SWGpV2w5E9lI8A:1797002513188&ei=ERUca_blCfSy5NoP7v62kAk&start=30&sa=N&filter=0&ved=2ahUKEwi2stSD1MuYAxV0GVkFHW6_DZI4ChDy0wN6BAgjEAk"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 2,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=site%3Ax.com%2F%2A%2Fstatus+%22Claude+Code%22+%28issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug%29&start=0&tbs=qdr%3Ay",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=site%3Ax.com%2F%2A%2Fstatus+%22Claude+Code%22+%28issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug%29&start=0&tbs=qdr%3Ay",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=site%3Ax.com%2F%2A%2Fstatus+%22Claude+Code%22+%28issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug%29&start=20&tbs=qdr%3Ay",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=site%3Ax.com%2F%2A%2Fstatus+%22Claude+Code%22+%28issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug%29&start=20&tbs=qdr%3Ay",
+    "other_pages": {
+      "1": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=site%3Ax.com%2F%2A%2Fstatus+%22Claude+Code%22+%28issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug%29&start=0&tbs=qdr%3Ay",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=site%3Ax.com%2F%2A%2Fstatus+%22Claude+Code%22+%28issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug%29&start=20&tbs=qdr%3Ay",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=site%3Ax.com%2F%2A%2Fstatus+%22Claude+Code%22+%28issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug%29&start=30&tbs=qdr%3Ay"
+    }
+  }
+}

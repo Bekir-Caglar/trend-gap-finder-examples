@@ -1,0 +1,314 @@
+{
+  "search_metadata": {
+    "id": "6b1d0eeaeb46efdac2435048",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/W3wKGXlYULTXJD1O5CtjoUvMPWWQcMUg7-5dzmQ7U3c/6b1d0eeaeb46efdac2435048.json",
+    "markdown_endpoint": "https://serpapi.com/searches/W3wKGXlYULTXJD1O5CtjoUvMPWWQcMUg7-5dzmQ7U3c/6b1d0eeaeb46efdac2435048.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/W3wKGXlYULTXJD1O5CtjoUvMPWWQcMUg7-5dzmQ7U3c/6b1d0eeaeb46efdac2435048.json_with_pixel_position",
+    "created_at": "2026-12-12 09:07:54 UTC",
+    "processed_at": "2026-12-12 09:07:54 UTC",
+    "google_url": "https://www.google.com/search?q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Claude+Code%22&oq=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Claude+Code%22&hl=en&gl=us&tbs=qdr:m&start=10&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/W3wKGXlYULTXJD1O5CtjoUvMPWWQcMUg7-5dzmQ7U3c/6b1d0eeaeb46efdac2435048.html",
+    "total_time_taken": 19.5
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "(site:x.com OR site:twitter.com) inurl:status \"Claude Code\"",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 10,
+    "device": "desktop",
+    "tbs": "qdr:m",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "(site:x.com OR site:twitter.com) inurl:status \"Claude Code\"",
+    "total_results": 265000000,
+    "page_number": 2,
+    "time_taken_displayed": 0.22,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "A guide to CAR T cell therapies: development, current ...",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42393377/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://pubmed.ncbi.nlm.nih.gov/42393377/&sa=U&ved=2ahUKEwjBke2vws2YAxX8k2oFHVOzEzI4ChAWegQIHxAB&usg=AOvVaw2fdtN5jxGixlSZhD9stjfa",
+      "displayed_link": "https://pubmed.ncbi.nlm.nih.gov › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAABA0lEQVR4AWJwL_ChKwYTEqE9BglJae0kYGe4AUFTPIB4ChRXAM1SxGshUHMCEP8nFQfG54tBHasItOg_Gk7EZ-EjkAFk4JVIvqxAt1QspJcb0GwdWAAIhGEYnqVtGqNtWqAlAjdKbRBNEXD5cZyPu4_zRvgF9Kh7-9UC8-jIq70ETV-Ah5xlrifaoMGYpUKToCcA2oAeDciAeEBPBORBNqDNg3xAkwfhgDzIb6CZBmPW6ik3AS8PwvGwoPk8uDOU84trYwGg4OoKJcHbLXEB0VDOxpbBQLtHUbCsrLhxKxQF2Y9cQiHBu7yuiKIXioI7sKg1lNT7Lx1BDw1Fq-yC9PwKfAFmoVRnLcb2rQAAAABJRU5ErkJggg.png",
+      "author": "by H Rafei",
+      "snippet": "A guide to CAR T cell therapies: development, current status and future prospects Nat Rev Immunol. 2026 Dec;26(12):871-894. T cell therapy has emerged as one ...",
+      "snippet_highlighted_words": [
+        "status"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A guide to CAR T cell therapies: development, current status and future prospects Nat Rev Immunol. 2026 Dec;26(12):871-894. T cell therapy has emerged as one ...",
+          "source_info_link": "https://pubmed.ncbi.nlm.nih.gov/42393377/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAABA0lEQVR4AWJwL_ChKwYTEqE9BglJae0kYGe4AUFTPIB4ChRXAM1SxGshUHMCEP8nFQfG54tBHasItOg_Gk7EZ-EjkAFk4JVIvqxAt1QspJcb0GwdWAAIhGEYnqVtGqNtWqAlAjdKbRBNEXD5cZyPu4_zRvgF9Kh7-9UC8-jIq70ETV-Ah5xlrifaoMGYpUKToCcA2oAeDciAeEBPBORBNqDNg3xAkwfhgDzIb6CZBmPW6ik3AS8PwvGwoPk8uDOU84trYwGg4OoKJcHbLXEB0VDOxpbBQLtHUbCsrLhxKxQF2Y9cQiHBu7yuiKIXioI7sKg1lNT7Lx1BDw1Fq-yC9PwKfAFmoVRnLcb2rQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CilodHRwczovL3B1Ym1lZC5uY2JpLm5sbS5uaWguZ292LzQyMzkzMzc3LxIEGgIIABqMAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQOYCCAAQABgAIAAqOAoFaW51cmwV_AZDQBoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsMilodHRwczovL3B1Ym1lZC5uY2JpLm5sbS5uaWguZ292LzQyMzkzMzc3LzpHQSBndWlkZSB0byBDQVIgVCBjZWxsIHRoZXJhcGllczogZGV2ZWxvcG1lbnQsIGN1cnJlbnQgPGI-c3RhdHVzPC9iPiAuLi5CrQFBIGd1aWRlIHRvIENBUiBUIGNlbGwgdGhlcmFwaWVzOiBkZXZlbG9wbWVudCwgY3VycmVudCA8Yj5zdGF0dXM8L2I-IGFuZCBmdXR1cmUgcHJvc3BlY3RzIE5hdCBSZXYgSW1tdW5vbC4gMjAyNiBEZWM7MjYoMTIpOjg3MS04OTQuIFQgY2VsbCB0aGVyYXB5IGhhcyBlbWVyZ2VkIGFzIG9uZSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CilodHRwczovL3B1Ym1lZC5uY2JpLm5sbS5uaWguZ292LzQyMzkzMzc3LxIEGgIIABqMAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQOYCCAAQABgAIAAqOAoFaW51cmwV_AZDQBoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsMilodHRwczovL3B1Ym1lZC5uY2JpLm5sbS5uaWguZ292LzQyMzkzMzc3LzpHQSBndWlkZSB0byBDQVIgVCBjZWxsIHRoZXJhcGllczogZGV2ZWxvcG1lbnQsIGN1cnJlbnQgPGI-c3RhdHVzPC9iPiAuLi5CrQFBIGd1aWRlIHRvIENBUiBUIGNlbGwgdGhlcmFwaWVzOiBkZXZlbG9wbWVudCwgY3VycmVudCA8Yj5zdGF0dXM8L2I-IGFuZCBmdXR1cmUgcHJvc3BlY3RzIE5hdCBSZXYgSW1tdW5vbC4gMjAyNiBEZWM7MjYoMTIpOjg3MS04OTQuIFQgY2VsbCB0aGVyYXB5IGhhcyBlbWVyZ2VkIGFzIG9uZSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "National Institutes of Health (NIH) | (.gov)"
+    },
+    {
+      "position": 2,
+      "title": "Alma - Exlibris Status Page. - Ex Libris Group",
+      "link": "https://status.exlibrisgroup.com/system_status",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://status.exlibrisgroup.com/system_status&sa=U&ved=2ahUKEwjBke2vws2YAxX8k2oFHVOzEzI4ChAWegQIFhAB&usg=AOvVaw0G0Om46blTXt958acd63tk",
+      "displayed_link": "https://status.exlibrisgroup.com › system_status",
+      "snippet": "No information is available for this page.",
+      "about_this_result": {
+        "source": {
+          "source_info_link": "https://status.exlibrisgroup.com/system_status"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci5odHRwczovL3N0YXR1cy5leGxpYnJpc2dyb3VwLmNvbS9zeXN0ZW1fc3RhdHVzEgQaAggAGsgBEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAogEIABAAGAAgACo4CgVpbnVybBUAAAA_GghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwyLmh0dHBzOi8vc3RhdHVzLmV4bGlicmlzZ3JvdXAuY29tL3N5c3RlbV9zdGF0dXM6LkFsbWEgLSBFeGxpYnJpcyBTdGF0dXMgUGFnZS4gLSBFeCBMaWJyaXMgR3JvdXAiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci5odHRwczovL3N0YXR1cy5leGxpYnJpc2dyb3VwLmNvbS9zeXN0ZW1fc3RhdHVzEgQaAggAGsgBEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAogEIABAAGAAgACo4CgVpbnVybBUAAAA_GghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwyLmh0dHBzOi8vc3RhdHVzLmV4bGlicmlzZ3JvdXAuY29tL3N5c3RlbV9zdGF0dXM6LkFsbWEgLSBFeGxpYnJpcyBTdGF0dXMgUGFnZS4gLSBFeCBMaWJyaXMgR3JvdXAiAhABSABYAGgA",
+      "source": "Ex Libris Library Software"
+    },
+    {
+      "position": 3,
+      "title": "Baseten Status",
+      "link": "https://status.baseten.co/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://status.baseten.co/&sa=U&ved=2ahUKEwjBke2vws2YAxX8k2oFHVOzEzI4ChAWegQIHBAB&usg=AOvVaw1zbEua17uUjHQLYKwJ2dV7",
+      "displayed_link": "https://status.baseten.co",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAASFBMVEUX12YX22gY4WsY32oKYS4AAAAEKhQLZjAGNhoFMxgX2mcOgD0HPR0HQyAHQR8JVykVx14VwVwWzGEKXSwSqVARn0sQmkkNdjgsP0-MAAAAhklEQVR4Ab2TRRbEIBQEcYl77n_ScevXY9HaUsBXsRtSvaL53NhXHBnagxBmCPhFVEmSgCDTLH9SlFVd1w0a-gXV2BMt_AMk1VnwM4RE3rh8YUhIuv7GMJ4YJOXqHpVU8oQgIWChZgj8xe8gf6e5vJIMNYtyhXYzigaGBCrUHMGhgNDibM8RROUJgthKk4cAAAAASUVORK5CYII.png",
+      "date": "13 hours ago",
+      "snippet": "Welcome to Baseten's home for real-time and historical data on system performance. All Systems Operational Uptime over the past 30 days. No incidents reported ...",
+      "about_this_result": {
+        "source": {
+          "description": "Welcome to Baseten's home for real-time and historical data on system performance. All Systems Operational Uptime over the past 30 days. No incidents reported ...",
+          "source_info_link": "https://status.baseten.co/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAASFBMVEUX12YX22gY4WsY32oKYS4AAAAEKhQLZjAGNhoFMxgX2mcOgD0HPR0HQyAHQR8JVykVx14VwVwWzGEKXSwSqVARn0sQmkkNdjgsP0-MAAAAhklEQVR4Ab2TRRbEIBQEcYl77n_ScevXY9HaUsBXsRtSvaL53NhXHBnagxBmCPhFVEmSgCDTLH9SlFVd1w0a-gXV2BMt_AMk1VnwM4RE3rh8YUhIuv7GMJ4YJOXqHpVU8oQgIWChZgj8xe8gf6e5vJIMNYtyhXYzigaGBCrUHMGhgNDibM8RROUJgthKk4cAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChpodHRwczovL3N0YXR1cy5iYXNldGVuLmNvLxIEGgIIABrJAhICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKMCCAAQABgAIAAqOAoFaW51cmwVvVlQQBoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsMhpodHRwczovL3N0YXR1cy5iYXNldGVuLmNvLzoVQmFzZXRlbiA8Yj5TdGF0dXM8L2I-QqsBV2VsY29tZSB0byBCYXNldGVuJiMzOTtzIGhvbWUgZm9yIHJlYWwtdGltZSBhbmQgaGlzdG9yaWNhbCBkYXRhIG9uIHN5c3RlbSBwZXJmb3JtYW5jZS4gQWxsIFN5c3RlbXMgT3BlcmF0aW9uYWwgVXB0aW1lIG92ZXIgdGhlIHBhc3QgMzAgZGF5cy4gTm8gaW5jaWRlbnRzIHJlcG9ydGVkJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChpodHRwczovL3N0YXR1cy5iYXNldGVuLmNvLxIEGgIIABrJAhICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKMCCAAQABgAIAAqOAoFaW51cmwVvVlQQBoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsMhpodHRwczovL3N0YXR1cy5iYXNldGVuLmNvLzoVQmFzZXRlbiA8Yj5TdGF0dXM8L2I-QqsBV2VsY29tZSB0byBCYXNldGVuJiMzOTtzIGhvbWUgZm9yIHJlYWwtdGltZSBhbmQgaGlzdG9yaWNhbCBkYXRhIG9uIHN5c3RlbSBwZXJmb3JtYW5jZS4gQWxsIFN5c3RlbXMgT3BlcmF0aW9uYWwgVXB0aW1lIG92ZXIgdGhlIHBhc3QgMzAgZGF5cy4gTm8gaW5jaWRlbnRzIHJlcG9ydGVkJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Baseten"
+    },
+    {
+      "position": 4,
+      "title": "RI Bill Status - State of Rhode Island General Assembly",
+      "link": "https://status.rilegislature.gov/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://status.rilegislature.gov/&sa=U&ved=2ahUKEwjBke2vws2YAxX8k2oFHVOzEzI4ChAWegQIFxAB&usg=AOvVaw3yHR46ZhkQLhR2qh2KgAnF",
+      "displayed_link": "https://status.rilegislature.gov",
+      "snippet": "No information is available for this page.",
+      "about_this_result": {
+        "source": {
+          "source_info_link": "https://status.rilegislature.gov/"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiFodHRwczovL3N0YXR1cy5yaWxlZ2lzbGF0dXJlLmdvdi8SBBoCCAAaywESAggBGgAiACoAMgYIARICdXM6AEIECAEQAEoAWgByAHoAgkClAQgAEAAYACAAKjgKBWludXJsFQAAAD8aCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybDIhaHR0cHM6Ly9zdGF0dXMucmlsZWdpc2xhdHVyZS5nb3YvOj5SSSBCaWxsIDxiPlN0YXR1czwvYj4gLSBTdGF0ZSBvZiBSaG9kZSBJc2xhbmQgR2VuZXJhbCBBc3NlbWJseSICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiFodHRwczovL3N0YXR1cy5yaWxlZ2lzbGF0dXJlLmdvdi8SBBoCCAAaywESAggBGgAiACoAMgYIARICdXM6AEIECAEQAEoAWgByAHoAgkClAQgAEAAYACAAKjgKBWludXJsFQAAAD8aCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybDIhaHR0cHM6Ly9zdGF0dXMucmlsZWdpc2xhdHVyZS5nb3YvOj5SSSBCaWxsIDxiPlN0YXR1czwvYj4gLSBTdGF0ZSBvZiBSaG9kZSBJc2xhbmQgR2VuZXJhbCBBc3NlbWJseSICEAFIAFgAaAA",
+      "source": "State of Rhode Island General Assembly (.gov)"
+    },
+    {
+      "position": 5,
+      "title": "Andrej Karpathy on X",
+      "link": "https://x.com/karpathy/status/2125779541952246039",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/karpathy/status/2125779541952246039&sa=U&ved=2ahUKEwjBke2vws2YAxX8k2oFHVOzEzI4ChAWegQIJhAB&usg=AOvVaw1Zrv0RFKa-ii1CLiVADUsB",
+      "displayed_link": "30K+ likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "... Claude Code desktop app, Opus 5.5 on medium and turning on ultracode. It's deployed here: karpathy.ai/usaciv/ and the \"?\" has the source link too. I don't ...",
+      "snippet_highlighted_words": [
+        "Claude Code"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "... Claude Code desktop app, Opus 5.5 on medium and turning on ultracode. It's deployed here: karpathy.ai/usaciv/ and the \"?\" has the source link too. I don't ...",
+          "source_info_link": "https://x.com/karpathy/status/2125779541952246039",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjFodHRwczovL3guY29tL2thcnBhdGh5L3N0YXR1cy8yMTI1Nzc5NTQxOTUyMjQ2MDM5EgQaAggAGv0CEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoJCAESBXguY29tcgB6AIJAzgIIABAAGAAgACo4CgVpbnVybBUAAAA_GghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwyMWh0dHBzOi8veC5jb20va2FycGF0aHkvc3RhdHVzLzIxMjU3Nzk1NDE5NTIyNDYwMzk6FEFuZHJlaiBLYXJwYXRoeSBvbiBYQsABLi4uIDxiPkNsYXVkZSBDb2RlPC9iPiBkZXNrdG9wIGFwcCwgT3B1cyA1LjUgb24gbWVkaXVtIGFuZCB0dXJuaW5nIG9uIHVsdHJhY29kZS4gSXQmIzM5O3MgZGVwbG95ZWQgaGVyZToga2FycGF0aHkuYWkvdXNhY2l2LyBhbmQgdGhlICZxdW90Oz8mcXVvdDsgaGFzIHRoZSBzb3VyY2UgbGluayB0b28uIEkgZG9uJiMzOTt0Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjFodHRwczovL3guY29tL2thcnBhdGh5L3N0YXR1cy8yMTI1Nzc5NTQxOTUyMjQ2MDM5EgQaAggAGv0CEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoJCAESBXguY29tcgB6AIJAzgIIABAAGAAgACo4CgVpbnVybBUAAAA_GghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwyMWh0dHBzOi8veC5jb20va2FycGF0aHkvc3RhdHVzLzIxMjU3Nzk1NDE5NTIyNDYwMzk6FEFuZHJlaiBLYXJwYXRoeSBvbiBYQsABLi4uIDxiPkNsYXVkZSBDb2RlPC9iPiBkZXNrdG9wIGFwcCwgT3B1cyA1LjUgb24gbWVkaXVtIGFuZCB0dXJuaW5nIG9uIHVsdHJhY29kZS4gSXQmIzM5O3MgZGVwbG95ZWQgaGVyZToga2FycGF0aHkuYWkvdXNhY2l2LyBhbmQgdGhlICZxdW90Oz8mcXVvdDsgaGFzIHRoZSBzb3VyY2UgbGluayB0b28uIEkgZG9uJiMzOTt0Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "X · karpathy",
+      "read_more_link": "https://x.com/karpathy/status/2125779541952246039#:~:text=%2D%20Claude%20decided%20to%20skip,to%20browse%20and%20play%20with."
+    },
+    {
+      "position": 6,
+      "title": "SchoolStatus Connect",
+      "link": "https://connect.schoolstatus.com/users/sign_in",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://connect.schoolstatus.com/users/sign_in&sa=U&ved=2ahUKEwjBke2vws2YAxX8k2oFHVOzEzI4ChAWegQIKBAB&usg=AOvVaw28Zv4XKlOAw7vs8pfDyTcM",
+      "displayed_link": "https://connect.schoolstatus.com › users › sign_in",
+      "snippet": "No information is available for this page.",
+      "about_this_result": {
+        "source": {
+          "source_info_link": "https://connect.schoolstatus.com/users/sign_in"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci5odHRwczovL2Nvbm5lY3Quc2Nob29sc3RhdHVzLmNvbS91c2Vycy9zaWduX2luEgQaAggAGq4BEgIIARoAIgAqADIGCAESAnVzOgBCBAgBEABKAFoAcgB6AIJAiAEIABAAGAAgACo4CgVpbnVybBUAAAA_GghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwyLmh0dHBzOi8vY29ubmVjdC5zY2hvb2xzdGF0dXMuY29tL3VzZXJzL3NpZ25faW46FFNjaG9vbFN0YXR1cyBDb25uZWN0IgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci5odHRwczovL2Nvbm5lY3Quc2Nob29sc3RhdHVzLmNvbS91c2Vycy9zaWduX2luEgQaAggAGq4BEgIIARoAIgAqADIGCAESAnVzOgBCBAgBEABKAFoAcgB6AIJAiAEIABAAGAAgACo4CgVpbnVybBUAAAA_GghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwyLmh0dHBzOi8vY29ubmVjdC5zY2hvb2xzdGF0dXMuY29tL3VzZXJzL3NpZ25faW46FFNjaG9vbFN0YXR1cyBDb25uZWN0IgIQAUgAWABoAA",
+      "source": "SchoolStatus"
+    },
+    {
+      "position": 7,
+      "title": "Return a Business to Active Status | WA Secretary of State",
+      "link": "https://www.sos.wa.gov/corporations-charities/business-entities/return-business-active-status",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.sos.wa.gov/corporations-charities/business-entities/return-business-active-status&sa=U&ved=2ahUKEwjBke2vws2YAxX8k2oFHVOzEzI4ChAWegQILBAB&usg=AOvVaw1aWdTEgKp-96QalWJUNFza",
+      "displayed_link": "https://www.sos.wa.gov › business-entities › return-busin...",
+      "favicon": "https://serpapi.com/searches/6b1d0eeaeb46efdac2435048/images/NRDThDLPzKLUPwv-ZDv8AeWY9eCJuqO5psGAovnllFo.png",
+      "date": "5 days ago",
+      "snippet": "Read Before Use: This page offers general guidance on the steps required to return a business to active status of the business' registration with the Secretary ...",
+      "snippet_highlighted_words": [
+        "status"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Read Before Use: This page offers general guidance on the steps required to return a business to active status of the business' registration with the Secretary ...",
+          "source_info_link": "https://www.sos.wa.gov/corporations-charities/business-entities/return-business-active-status",
+          "icon": "https://serpapi.com/searches/6b1d0eeaeb46efdac2435048/images/NRDThDLPzKLUPwv-ZDv8AY0qnJcmnjBaDl94EU28xGnMq2oSCd8JhZNgT_KbyA9T.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cl1odHRwczovL3d3dy5zb3Mud2EuZ292L2NvcnBvcmF0aW9ucy1jaGFyaXRpZXMvYnVzaW5lc3MtZW50aXRpZXMvcmV0dXJuLWJ1c2luZXNzLWFjdGl2ZS1zdGF0dXMSBBoCCAAawAMSAggAGgAiACoAMgYIARICdXM6AEIECAEQAEoAWgByAHoAgkCaAwgAEAAYACAAKjgKBWludXJsFVy_fEAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybDJdaHR0cHM6Ly93d3cuc29zLndhLmdvdi9jb3Jwb3JhdGlvbnMtY2hhcml0aWVzL2J1c2luZXNzLWVudGl0aWVzL3JldHVybi1idXNpbmVzcy1hY3RpdmUtc3RhdHVzOkFSZXR1cm4gYSBCdXNpbmVzcyB0byBBY3RpdmUgPGI-U3RhdHVzPC9iPiB8IFdBIFNlY3JldGFyeSBvZiBTdGF0ZUKzAVJlYWQgQmVmb3JlIFVzZTogVGhpcyBwYWdlIG9mZmVycyBnZW5lcmFsIGd1aWRhbmNlIG9uIHRoZSBzdGVwcyByZXF1aXJlZCB0byByZXR1cm4gYSBidXNpbmVzcyB0byBhY3RpdmUgPGI-c3RhdHVzPC9iPiBvZiB0aGUgYnVzaW5lc3MmIzM5OyByZWdpc3RyYXRpb24gd2l0aCB0aGUgU2VjcmV0YXJ5Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cl1odHRwczovL3d3dy5zb3Mud2EuZ292L2NvcnBvcmF0aW9ucy1jaGFyaXRpZXMvYnVzaW5lc3MtZW50aXRpZXMvcmV0dXJuLWJ1c2luZXNzLWFjdGl2ZS1zdGF0dXMSBBoCCAAawAMSAggAGgAiACoAMgYIARICdXM6AEIECAEQAEoAWgByAHoAgkCaAwgAEAAYACAAKjgKBWludXJsFVy_fEAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybDJdaHR0cHM6Ly93d3cuc29zLndhLmdvdi9jb3Jwb3JhdGlvbnMtY2hhcml0aWVzL2J1c2luZXNzLWVudGl0aWVzL3JldHVybi1idXNpbmVzcy1hY3RpdmUtc3RhdHVzOkFSZXR1cm4gYSBCdXNpbmVzcyB0byBBY3RpdmUgPGI-U3RhdHVzPC9iPiB8IFdBIFNlY3JldGFyeSBvZiBTdGF0ZUKzAVJlYWQgQmVmb3JlIFVzZTogVGhpcyBwYWdlIG9mZmVycyBnZW5lcmFsIGd1aWRhbmNlIG9uIHRoZSBzdGVwcyByZXF1aXJlZCB0byByZXR1cm4gYSBidXNpbmVzcyB0byBhY3RpdmUgPGI-c3RhdHVzPC9iPiBvZiB0aGUgYnVzaW5lc3MmIzM5OyByZWdpc3RyYXRpb24gd2l0aCB0aGUgU2VjcmV0YXJ5Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Washington Secretary of State (.gov)",
+      "read_more_link": "https://www.sos.wa.gov/corporations-charities/business-entities/return-business-active-status#:~:text=Read%20Before%20Use%3A%20This%20page,does%20not%20constitute%20legal%20advice."
+    },
+    {
+      "position": 8,
+      "title": "Dario Amodei",
+      "link": "https://x.com/DarioAmodei/status/2125656399392690605",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/DarioAmodei/status/2125656399392690605&sa=U&ved=2ahUKEwjBke2vws2YAxX8k2oFHVOzEzI4ChAWegQIJRAB&usg=AOvVaw1KhYO_HXbqxqI12JAQdv5h",
+      "displayed_link": "21.5K+ likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "I have written hundreds of pages of essays and a constant theme in them is the need for AI to be governed by legitimate democratic processes.",
+      "about_this_result": {
+        "source": {
+          "description": "I have written hundreds of pages of essays and a constant theme in them is the need for AI to be governed by legitimate democratic processes.",
+          "source_info_link": "https://x.com/DarioAmodei/status/2125656399392690605",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjRodHRwczovL3guY29tL0RhcmlvQW1vZGVpL3N0YXR1cy8yMTI1NjU2Mzk5MzkyNjkwNjA1EgQaAggAGsoCEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoJCAESBXguY29tcgB6AIJAmwIIABAAGAAgACo4CgVpbnVybBUAAAA_GghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwyNGh0dHBzOi8veC5jb20vRGFyaW9BbW9kZWkvc3RhdHVzLzIxMjU2NTYzOTkzOTI2OTA2MDU6EURhcmlvIEFtb2RlaSBvbiBYQo0BSSBoYXZlIHdyaXR0ZW4gaHVuZHJlZHMgb2YgcGFnZXMgb2YgZXNzYXlzIGFuZCBhIGNvbnN0YW50IHRoZW1lIGluIHRoZW0gaXMgdGhlIG5lZWQgZm9yIEFJIHRvIGJlIGdvdmVybmVkIGJ5IGxlZ2l0aW1hdGUgZGVtb2NyYXRpYyBwcm9jZXNzZXMuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjRodHRwczovL3guY29tL0RhcmlvQW1vZGVpL3N0YXR1cy8yMTI1NjU2Mzk5MzkyNjkwNjA1EgQaAggAGsoCEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoJCAESBXguY29tcgB6AIJAmwIIABAAGAAgACo4CgVpbnVybBUAAAA_GghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwyNGh0dHBzOi8veC5jb20vRGFyaW9BbW9kZWkvc3RhdHVzLzIxMjU2NTYzOTkzOTI2OTA2MDU6EURhcmlvIEFtb2RlaSBvbiBYQo0BSSBoYXZlIHdyaXR0ZW4gaHVuZHJlZHMgb2YgcGFnZXMgb2YgZXNzYXlzIGFuZCBhIGNvbnN0YW50IHRoZW1lIGluIHRoZW0gaXMgdGhlIG5lZWQgZm9yIEFJIHRvIGJlIGdvdmVybmVkIGJ5IGxlZ2l0aW1hdGUgZGVtb2NyYXRpYyBwcm9jZXNzZXMuIgIQAUgAWABoAA",
+      "source": "X · DarioAmodei"
+    },
+    {
+      "position": 9,
+      "title": "Red Tide Current Status",
+      "link": "https://myfwc.com/research/redtide/statewide/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://myfwc.com/research/redtide/statewide/&sa=U&ved=2ahUKEwjBke2vws2YAxX8k2oFHVOzEzI4ChAWegQIJxAB&usg=AOvVaw2PNFACj2Uk1v7yMMIQhAv9",
+      "displayed_link": "https://myfwc.com › research › redtide › statewide",
+      "favicon": "https://serpapi.com/searches/6b1d0eeaeb46efdac2435048/images/NRDThDLPzKLUPwv-ZDv8ASNC2U2IVeOzHPyN0TjqcZY.png",
+      "date": "5 hours ago",
+      "snippet": "This map contains the last eight days of sampling and is updated daily at 5 p.m.. Please be sure to click on individual dots for sampling details. Red Tide ...",
+      "about_this_result": {
+        "source": {
+          "description": "This map contains the last eight days of sampling and is updated daily at 5 p.m.. Please be sure to click on individual dots for sampling details. Red Tide ...",
+          "source_info_link": "https://myfwc.com/research/redtide/statewide/",
+          "icon": "https://serpapi.com/searches/6b1d0eeaeb46efdac2435048/images/NRDThDLPzKLUPwv-ZDv8Ad8AuabM6zRFzke_A_gDXAAtfChFbnFLmRtW8y0CswH0.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci1odHRwczovL215ZndjLmNvbS9yZXNlYXJjaC9yZWR0aWRlL3N0YXRld2lkZS8SBBoCCAAa5AISAggBGgAiACoAMgYIARICdXM6AEIECAEQAEoAWgByAHoAgkC-AggAEAAYACAAKjgKBWludXJsFfRxakAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybDItaHR0cHM6Ly9teWZ3Yy5jb20vcmVzZWFyY2gvcmVkdGlkZS9zdGF0ZXdpZGUvOiRSZWQgVGlkZSBDdXJyZW50IDxiPlN0YXR1czwvYj4gLSBGV0NCpAFUaGlzIG1hcCBjb250YWlucyB0aGUgbGFzdCBlaWdodCBkYXlzIG9mIHNhbXBsaW5nIGFuZCBpcyB1cGRhdGVkIGRhaWx5IGF0IDUgcC5tLi4gUGxlYXNlIGJlIHN1cmUgdG8gY2xpY2sgb24gaW5kaXZpZHVhbCBkb3RzIGZvciBzYW1wbGluZyBkZXRhaWxzLiBSZWQgVGlkZSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci1odHRwczovL215ZndjLmNvbS9yZXNlYXJjaC9yZWR0aWRlL3N0YXRld2lkZS8SBBoCCAAa5AISAggBGgAiACoAMgYIARICdXM6AEIECAEQAEoAWgByAHoAgkC-AggAEAAYACAAKjgKBWludXJsFfRxakAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybDItaHR0cHM6Ly9teWZ3Yy5jb20vcmVzZWFyY2gvcmVkdGlkZS9zdGF0ZXdpZGUvOiRSZWQgVGlkZSBDdXJyZW50IDxiPlN0YXR1czwvYj4gLSBGV0NCpAFUaGlzIG1hcCBjb250YWlucyB0aGUgbGFzdCBlaWdodCBkYXlzIG9mIHNhbXBsaW5nIGFuZCBpcyB1cGRhdGVkIGRhaWx5IGF0IDUgcC5tLi4gUGxlYXNlIGJlIHN1cmUgdG8gY2xpY2sgb24gaW5kaXZpZHVhbCBkb3RzIGZvciBzYW1wbGluZyBkZXRhaWxzLiBSZWQgVGlkZSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "Florida Fish and Wildlife Conservation Commission | FWC",
+      "read_more_link": "https://myfwc.com/research/redtide/statewide/#:~:text=This%20map%20contains%20the%20last,Update%20for%20December%2011%2C%202026"
+    },
+    {
+      "position": 10,
+      "title": "Jahmyr Gibbs injury update: Lions star's practice status up ...",
+      "link": "https://sports.yahoo.com/nfl/breaking-news/article/jahmyr-gibbs-injury-update-lions-stars-practice-status-up-in-the-air-due-to-ankle-issue-193605749.html",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://sports.yahoo.com/nfl/breaking-news/article/jahmyr-gibbs-injury-update-lions-stars-practice-status-up-in-the-air-due-to-ankle-issue-193605749.html&sa=U&ved=2ahUKEwjBke2vws2YAxX8k2oFHVOzEzI4ChAWegQIJBAB&usg=AOvVaw3fZ2aYpCUrmPo2vDbNMOaG",
+      "displayed_link": "https://sports.yahoo.com › nfl › breaking-news › article",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAkFBMVEX___-rhf95I_99Lv9wAP_9_P-yi__u5P9mAP96KP_Jp__8-v93Hf-dYv-2kf-8nf-KR__v5v-le_-gbP_8-P_Gqf_Pr__NuP_k1v_EoP_Js__AmP_axf_59f_eyv_07f_Hov_t3__VvP_Vu__l1f_gzv-WWv-sgP-UU_-lc_94If-JRP-eZ_-BNf-OTf-GPv-YJkFcAAABE0lEQVR4AYzOhWKDMBQF0AsJdIHgrsGp9___bpnRzHtwngLQdEIofvZw0DB3PwYNQHpiFmCrQc45hePuANuD5LvBFgyjOJFBJ41hZ69BJ9uK89ergGSXkCp8VctQI9lAi69E3iaWlLS5wBd50fXpMNRj2nfFBNUMo-0NvDL62YAa1pxBYCOGZVW3oZyTfWi6rntYCOd0ULfhhDCmHyWdMUa4gGLPyInIBF3e_PPlCpXJb6nH2EHz2T6tqAZVfE2Fxk-jRWgZREuMr9ZLhoRFwA4_a_Abcd8xEPiicLcVaI8NF5dQZyuhMyH9jc_ZHnfVEvnBcvAOe6tYwjasetwJmpenvZlqw34vzreWqIsFFzyPjgAAa_YUzAFpU20AAAAASUVORK5CYII.png",
+      "date": "2 days ago",
+      "snippet": "Gibbs will not take part in practice on Wednesday and Thursday due to the injury, and it's unclear if he'll put in work in practice leading up to Week 14.",
+      "about_this_result": {
+        "source": {
+          "description": "Gibbs will not take part in practice on Wednesday and Thursday due to the injury, and it's unclear if he'll put in work in practice leading up to Week 14.",
+          "source_info_link": "https://sports.yahoo.com/nfl/breaking-news/article/jahmyr-gibbs-injury-update-lions-stars-practice-status-up-in-the-air-due-to-ankle-issue-193605749.html",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAkFBMVEX___-rhf95I_99Lv9wAP_9_P-yi__u5P9mAP96KP_Jp__8-v93Hf-dYv-2kf-8nf-KR__v5v-le_-gbP_8-P_Gqf_Pr__NuP_k1v_EoP_Js__AmP_axf_59f_eyv_07f_Hov_t3__VvP_Vu__l1f_gzv-WWv-sgP-UU_-lc_94If-JRP-eZ_-BNf-OTf-GPv-YJkFcAAABE0lEQVR4AYzOhWKDMBQF0AsJdIHgrsGp9___bpnRzHtwngLQdEIofvZw0DB3PwYNQHpiFmCrQc45hePuANuD5LvBFgyjOJFBJ41hZ69BJ9uK89ergGSXkCp8VctQI9lAi69E3iaWlLS5wBd50fXpMNRj2nfFBNUMo-0NvDL62YAa1pxBYCOGZVW3oZyTfWi6rntYCOd0ULfhhDCmHyWdMUa4gGLPyInIBF3e_PPlCpXJb6nH2EHz2T6tqAZVfE2Fxk-jRWgZREuMr9ZLhoRFwA4_a_Abcd8xEPiicLcVaI8NF5dQZyuhMyH9jc_ZHnfVEvnBcvAOe6tYwjasetwJmpenvZlqw34vzreWqIsFFzyPjgAAa_YUzAFpU20AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpkBaHR0cHM6Ly9zcG9ydHMueWFob28uY29tL25mbC9icmVha2luZy1uZXdzL2FydGljbGUvamFobXlyLWdpYmJzLWluanVyeS11cGRhdGUtbGlvbnMtc3RhcnMtcHJhY3RpY2Utc3RhdHVzLXVwLWluLXRoZS1haXItZHVlLXRvLWFua2xlLWlzc3VlLTE5MzYwNTc0OS5odG1sEgQaAggAGvgDEgIIARoAIgAqADIGCAESAnVzOgBCBAgBEABKAFoAcgB6AIJA0gMIABAAGAAgACo4CgVpbnVybBXq7X5AGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwymQFodHRwczovL3Nwb3J0cy55YWhvby5jb20vbmZsL2JyZWFraW5nLW5ld3MvYXJ0aWNsZS9qYWhteXItZ2liYnMtaW5qdXJ5LXVwZGF0ZS1saW9ucy1zdGFycy1wcmFjdGljZS1zdGF0dXMtdXAtaW4tdGhlLWFpci1kdWUtdG8tYW5rbGUtaXNzdWUtMTkzNjA1NzQ5Lmh0bWw6TUphaG15ciBHaWJicyBpbmp1cnkgdXBkYXRlOiBMaW9ucyBzdGFyJiMzOTtzIHByYWN0aWNlIDxiPnN0YXR1czwvYj4gdXAgaW4gLi4uQqIBR2liYnMgd2lsbCBub3QgdGFrZSBwYXJ0IGluIHByYWN0aWNlIG9uIFdlZG5lc2RheSBhbmQgVGh1cnNkYXkgZHVlIHRvIHRoZSBpbmp1cnksIGFuZCBpdCYjMzk7cyB1bmNsZWFyIGlmIGhlJiMzOTtsbCBwdXQgaW4gd29yayBpbiBwcmFjdGljZSBsZWFkaW5nIHVwIHRvIFdlZWsgMTQuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpkBaHR0cHM6Ly9zcG9ydHMueWFob28uY29tL25mbC9icmVha2luZy1uZXdzL2FydGljbGUvamFobXlyLWdpYmJzLWluanVyeS11cGRhdGUtbGlvbnMtc3RhcnMtcHJhY3RpY2Utc3RhdHVzLXVwLWluLXRoZS1haXItZHVlLXRvLWFua2xlLWlzc3VlLTE5MzYwNTc0OS5odG1sEgQaAggAGvgDEgIIARoAIgAqADIGCAESAnVzOgBCBAgBEABKAFoAcgB6AIJA0gMIABAAGAAgACo4CgVpbnVybBXq7X5AGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwymQFodHRwczovL3Nwb3J0cy55YWhvby5jb20vbmZsL2JyZWFraW5nLW5ld3MvYXJ0aWNsZS9qYWhteXItZ2liYnMtaW5qdXJ5LXVwZGF0ZS1saW9ucy1zdGFycy1wcmFjdGljZS1zdGF0dXMtdXAtaW4tdGhlLWFpci1kdWUtdG8tYW5rbGUtaXNzdWUtMTkzNjA1NzQ5Lmh0bWw6TUphaG15ciBHaWJicyBpbmp1cnkgdXBkYXRlOiBMaW9ucyBzdGFyJiMzOTtzIHByYWN0aWNlIDxiPnN0YXR1czwvYj4gdXAgaW4gLi4uQqIBR2liYnMgd2lsbCBub3QgdGFrZSBwYXJ0IGluIHByYWN0aWNlIG9uIFdlZG5lc2RheSBhbmQgVGh1cnNkYXkgZHVlIHRvIHRoZSBpbmp1cnksIGFuZCBpdCYjMzk7cyB1bmNsZWFyIGlmIGhlJiMzOTtsbCBwdXQgaW4gd29yayBpbiBwcmFjdGljZSBsZWFkaW5nIHVwIHRvIFdlZWsgMTQuIgIQAUgAWABoAA",
+      "source": "Yahoo Sports"
+    }
+  ],
+  "pagination": {
+    "current": 2,
+    "previous": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22Claude+Code%22&sca_esv=5d075511ddb09502&gl=us&hl=en&tbs=qdr:m&sxsrf=AKL5yDg5RWSR9TKH5RMHTxG_d7om1iKp5A:1797066493485&ei=_Q4da4GfHfynqtsP0-bOkAM&start=0&sa=N&filter=0&ved=2ahUKEwjBke2vws2YAxX8k2oFHVOzEzI4ChDx0wN6BAgiEAI",
+    "next": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22Claude+Code%22&sca_esv=5d075511ddb09502&gl=us&hl=en&tbs=qdr:m&sxsrf=AKL5yDg5RWSR9TKH5RMHTxG_d7om1iKp5A:1797066493485&ei=_Q4da4GfHfynqtsP0-bOkAM&start=20&sa=N&filter=0&ved=2ahUKEwjBke2vws2YAxX8k2oFHVOzEzI4ChDw0wN6BAgiEAs",
+    "other_pages": {
+      "1": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22Claude+Code%22&sca_esv=5d075511ddb09502&gl=us&hl=en&tbs=qdr:m&sxsrf=AKL5yDg5RWSR9TKH5RMHTxG_d7om1iKp5A:1797066493485&ei=_Q4da4GfHfynqtsP0-bOkAM&start=0&sa=N&filter=0&ved=2ahUKEwjBke2vws2YAxX8k2oFHVOzEzI4ChDy0wN6BAgiEAQ",
+      "3": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22Claude+Code%22&sca_esv=5d075511ddb09502&gl=us&hl=en&tbs=qdr:m&sxsrf=AKL5yDg5RWSR9TKH5RMHTxG_d7om1iKp5A:1797066493485&ei=_Q4da4GfHfynqtsP0-bOkAM&start=20&sa=N&filter=0&ved=2ahUKEwjBke2vws2YAxX8k2oFHVOzEzI4ChDy0wN6BAgiEAc",
+      "4": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22Claude+Code%22&sca_esv=5d075511ddb09502&gl=us&hl=en&tbs=qdr:m&sxsrf=AKL5yDg5RWSR9TKH5RMHTxG_d7om1iKp5A:1797066493485&ei=_Q4da4GfHfynqtsP0-bOkAM&start=30&sa=N&filter=0&ved=2ahUKEwjBke2vws2YAxX8k2oFHVOzEzI4ChDy0wN6BAgiEAk"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 2,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Claude+Code%22&start=0&tbs=qdr%3Am",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Claude+Code%22&start=0&tbs=qdr%3Am",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Claude+Code%22&start=20&tbs=qdr%3Am",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Claude+Code%22&start=20&tbs=qdr%3Am",
+    "other_pages": {
+      "1": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Claude+Code%22&start=0&tbs=qdr%3Am",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Claude+Code%22&start=20&tbs=qdr%3Am",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Claude+Code%22&start=30&tbs=qdr%3Am"
+    }
+  }
+}

@@ -1,0 +1,786 @@
+{
+  "status": "ok",
+  "totalResults": 1616,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Huggingface.co"
+      },
+      "author": "lollomama",
+      "title": "Show HN: Inkling-2-Mini-TTH 0-token decision heads and gated reasoning",
+      "description": "Hi, I just open-sourced Inkling-2-Mini-TTH-v1 (Think-Then-Head), an experiment in mixing Jev/Clef-style 0-token decision heads with confidence-gated think reasoning in one model.Curious to hear feedback :)\n\nComments URL: https://news.ycombinator.com/item?id=5…",
+      "url": "https://huggingface.co/lollofam/Inkling-2-Mini-TTH-v1",
+      "urlToImage": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/lollofam/Inkling-2-Mini-TTH-v1.png",
+      "publishedAt": "2026-12-11T08:09:23Z",
+      "content": "Hugging Face Weights · GitHub Code\r\nAuthor: Lorenzo Famiglini\r\nThink-Then-Head turns a looped language model (Inkling-2-Mini) into a calibrated, zero-violation typed decision engine with conformal se… [+10506 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cbinsights.com"
+      },
+      "author": "Medhabi Ghosh",
+      "title": "Executive Interview: Mindgard",
+      "description": "Peter Garraghan, Founder and Chief Scientist of Mindgard, tells CB Insights how they view the market, customer needs, and their company.   An insurance broker had nine AI models in production. What prompted that team to look for outside help, …\nThe post Execu…",
+      "url": "https://www.cbinsights.com/research/executive-interview-mindgard/",
+      "urlToImage": "https://www.cbinsights.com/images/cbi_logo_marketing@2x.png",
+      "publishedAt": "2026-12-11T06:58:08Z",
+      "content": "Peter Garraghan, Founder and Chief Scientist of Mindgard, tells CB Insights how they view the market, customer needs, and their company.\r\nAn insurance broker had nine AI models in production. What pr… [+19040 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Shivanghi Payal",
+      "title": "DeepSeek's big IPO bet: Chinese AI startup targets $250 billion valuation by next year",
+      "description": "DeepSeek is gearing up for an initial public offering in Shanghai, potentially reaching a staggering valuation of $250 billion. The tech startup intends to file its IPO application by February 6 this year, reflecting skyrocketing investor enthusiasm, even ami…",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/deepseeks-big-ipo-bet-chinese-ai-startup-targets-250-billion-valuation-by-next-year/articleshow/136644411.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136645403/136645403.jpg",
+      "publishedAt": "2026-12-11T06:34:43Z",
+      "content": "Chinese AI startup DeepSeek is preparing to take its AI ambitions to the stock market, with a planned Shanghai IPO that could value the company at a whopping $250 billion.The Hangzhou-based company a… [+4113 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fratellowatches.com"
+      },
+      "author": "Daan de Groot",
+      "title": "Hands-On With The Unimatic × Massena Lab Modello Cinque UT5-G-DS",
+      "description": "A ghost is something invisible that reminds you of a dead person or animal. That sounds a bit morbid, so the recently introduced Ghost Collection by Unimatic × Massena Lab focuses on the invisibility aspect. It consists of the Modello Cinque in Navy Blue and …",
+      "url": "https://www.fratellowatches.com/hands-on-unimatic-x-massena-lab-ut5-g-ds/",
+      "urlToImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Unimatic-Ghost-14.jpg",
+      "publishedAt": "2026-12-11T06:00:00Z",
+      "content": "A ghost is something invisible that reminds you of a dead person or animal. That sounds a bit morbid, so the recently introduced Ghost Collection by Unimatic × Massena Lab focuses on the invisibility… [+4162 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Naturalnews.com"
+      },
+      "author": "Chase Codewell",
+      "title": "CIA Reportedly Sharing Classified Intelligence With Leading AI Companies in Effort to Counter China",
+      "description": "The Central Intelligence Agency (CIA) is sharing top-secret intelligence and analysis gathered overseas with leading U.S. artificial intelligence (AI) companies – a significant shift in practice meant to help domestic firms maintain their lead over China in a…",
+      "url": "https://www.naturalnews.com/2026-12-11-cia-reportedly-sharing-classified-intelligence-ai-companies.html",
+      "urlToImage": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/cia-intelligence-sharing-classified-intelligence-ai-companies-7930-a14c8a8b-original.jpg",
+      "publishedAt": "2026-12-11T06:00:00Z",
+      "content": "The Central Intelligence Agency (CIA) is sharing top-secret intelligence and analysis gathered overseas with leading U.S. artificial intelligence (AI) companies  a significant shift in practice meant… [+9603 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "Peter Hoskins",
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "description": "It comes as advances made by AI are triggering increased concerns about the technology.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg",
+      "publishedAt": "2026-12-11T04:44:15Z",
+      "content": "Amodei studied at California Institute of Technology, earned a doctorate in biophysics from Princeton University, and was a postdoctoral scholar at the Stanford University School of Medicine.\r\nHe wor… [+1690 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Straits Times"
+      },
+      "author": null,
+      "title": "Nvidia chip prices surge in China black market",
+      "description": "Nvidia chip prices surge in China black market after US curbs tighten access to advanced AI hardware. Read more at straitstimes.com.",
+      "url": "https://www.straitstimes.com/business/nvidia-chip-prices-jump-in-china-black-market-after-us-curbs",
+      "urlToImage": "https://cassette.sphdigital.com.sg/image/straitstimes/f4de0d13e1c343664205df656857076eeee103478a14af4b4db73e9daf6e47fa",
+      "publishedAt": "2026-12-11T04:42:00Z",
+      "content": "The Trump administrations latest push to prevent Chinese companies from accessing Nvidias advanced AI hardware has sent the cost of black market chips soaring and prompted some traders to adjust thei… [+5918 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Medical Daily"
+      },
+      "author": "Adam Wells",
+      "title": "AI Scan of 400,000 Reddit Posts Flags Menstrual Changes and Chills Among GLP-1 Users, but Cause Is Unproven",
+      "description": "An AI analysis of more than 400,000 Reddit posts identified menstrual changes, chills, hot flashes and fatigue among GLP-1 users, but cannot establish that the drugs caused these symptoms.",
+      "url": "https://www.medicaldaily.com/ai-review-glp-1-users-menstrual-changes-chills-482284",
+      "urlToImage": "https://d.medicaldaily.com/en/full/489699/woman-experiencing-menstrual-discomfort.jpg?w=1600&h=900&q=88&f=122d6cb021a98dd8f5bb60d993f7d927",
+      "publishedAt": "2026-12-11T04:28:46Z",
+      "content": "An artificial intelligence review of more than 400,000 Reddit posts found that people taking GLP-1 drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound often described side effects that receive litt… [+5934 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNA"
+      },
+      "author": null,
+      "title": "DeepSeek weighs US$250 billion IPO valuation, filing by early February: Sources",
+      "description": "Chinese AI startup DeepSeek is seeking a valuation of around US$250 billion in an initial public offering and aims to file documents for the planned Shanghai listing by early February, two people with knowledge of the matter said.If achieved, the valuation wo…",
+      "url": "https://www.channelnewsasia.com/business/deepseek-ipo-filing-250-billion-valuation-february-2027-6688846",
+      "urlToImage": "https://dam.mediacorp.sg/image/upload/s--IdP7DNMo--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-10T091236Z_2_LYNXMPEMB90TY_RTROPTP_3_CHINA-DEEPSEEK-IPO.JPG?itok=HS60FOVj",
+      "publishedAt": "2026-12-11T02:03:57Z",
+      "content": "DeepSeek develops large language models that are used to power chatbots, coding agents and third-party apps. It has made some of its models openly available, widening their use among developers.\r\nIts… [+1481 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anthropic.com"
+      },
+      "author": null,
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "description": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "urlToImage": "https://alignment.anthropic.com/2026/pretraining-misalignment/og.png",
+      "publishedAt": "2026-12-11T01:42:06Z",
+      "content": "TL;DRWe find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.\r\n1) Intro\r\nIn this post we show that models … [+73312 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.gov.uk"
+      },
+      "author": "Ministry of Defence",
+      "title": "£3.85 billion deal to back 1,200 jobs and keep RAF Typhoons ready to fly, fight and defend the UK",
+      "description": "The RAF's Typhoon fighter jet fleet will remain ready to fly, fight and defend the UK for the next decade under a new £3.85 billion contract.",
+      "url": "https://www.gov.uk/government/news/385-billion-deal-to-back-1200-jobs-and-keep-raf-typhoons-ready-to-fly-fight-and-defend-the-uk",
+      "urlToImage": "https://assets.publishing.service.gov.uk/media/6b1ae07a32c9f5eec411edd2/s960_DefSec_Typhoon1.jpg",
+      "publishedAt": "2026-12-11T00:01:00Z",
+      "content": "<ul>\n <li>\n 10-year agreement will ensure the RAF’s Typhoon fleet remains ready to fly, fight and defend the UK and NATO allies. \r\n\n </li>\n <li>\n Latest contract signed by defence is nearly £4bn inve… [+5793 chars]"
+    },
+    {
+      "source": {
+        "id": "national-geographic",
+        "name": "National Geographic"
+      },
+      "author": "NatGeoTravel",
+      "title": "Could AI Plan Your Next Ski Holiday Better Than You?",
+      "description": "AI-powered research tools are changing how both skiers and operators shape their trips to the slopes.",
+      "url": "https://www.nationalgeographic.com/travel/article/could-ai-plan-your-next-ski-holiday-better-than-you",
+      "urlToImage": "https://i.natgeofe.com/n/61cce588-2d15-4ec3-a21f-92148f703539/lowdown_GettyImages-1433188945_ukHR.jpg",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "content": "This article was produced by National Geographic Traveller(UK).\r\nAsk ChatGPT where you should take your family skiing in the Alps next Easter, and the advice comes thick and fast.\r\nThe big rule for E… [+7076 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Philippine Star"
+      },
+      "author": null,
+      "title": "917Ventures supports Whale’s Philippine expansion as demand for enterprise AI grows",
+      "description": "<p>Global enterprise AI company Whale is expanding into the Philippine market through a distributorship agreement with 917Ventures, Globe’s venture builder, bringing its AI Operating System to businesses seeking to connect artificial intelligence with the sys…",
+      "url": "https://www.philstar.com/business/technology/2026/12/11/2576116/917ventures-supports-whales-philippine-expansion-demand-enterprise-ai-grows",
+      "urlToImage": "https://media.philstar.com/photos/2026/12/11/philstar-business_2026-12-11_07-49-46.jpg",
+      "publishedAt": "2026-12-10T23:53:20Z",
+      "content": "MANILA, Philippines — Global enterprise AI company Whale is expanding into the Philippine market through a distributorship agreement with 917Ventures, Globe’s venture builder, bringing its AI Operati… [+2577 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Zip Zieper",
+      "title": "Turn your newsletter into a conversation with Amazon SES and Amazon Bedrock AgentCore",
+      "description": "A newsletter usually can't be replied to. Amazon SES Autonomous Replies changes that: a reader replies to your email with a question and gets an answer in the same thread, built by a reply engine you choose. This post shows how it works and walks through the …",
+      "url": "https://aws.amazon.com/blogs/messaging-and-targeting/turn-your-newsletter-into-a-conversation-with-amazon-ses-and-amazon-bedrock-agentcore/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/632667547e7cd3e0466547863e1207a8c0c0c549/2026/12/10/MESSAGING-1476-featured-image-1121x630.png",
+      "publishedAt": "2026-12-10T23:24:59Z",
+      "content": "A newsletter is rarely a conversation. It goes out from a no-reply address, and a subscriber who replies with a question about a product, service or tour, a price, a subscription, availability or a d… [+41450 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Machinelearningmastery.com"
+      },
+      "author": "Adrian Tam",
+      "title": "Parallelism for Inference",
+      "description": "Large models create two related problems. A model may not fit in one accelerator once its weights, KV cache, and temporary tensors are included. Even when it fits, or can run by offloading data to host memory, one forward iteration may take too long. Autoregr…",
+      "url": "https://machinelearningmastery.com/parallelism-for-inference/",
+      "urlToImage": "https://machinelearningmastery.com/wp-content/uploads/2026/12/jack-finnigan-Mxqvo8hhY1s-unsplash-scaled.jpg",
+      "publishedAt": "2026-12-10T23:07:02Z",
+      "content": "Large models create two related problems. A model may not fit in one accelerator once its weights, KV cache, and temporary tensors are included. Even when it fits, or can run by offloading data to ho… [+18441 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Ty Borrell",
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "description": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock Ag…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/24/ML-21997-featured-image.png",
+      "publishedAt": "2026-12-10T22:29:27Z",
+      "content": "IT administrators who manage large Apple device fleets face a common challenge: the fleet data they depend on for compliance, configuration, and security is spread across APIs and management consoles… [+20846 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Stanford.edu"
+      },
+      "author": "Melissa De Witte",
+      "title": "Preparing Students to Adapt and Lead in the AI Era",
+      "description": "(Originally published by Stanford Report on December 9, 2026.) In 1962, the British science fiction writer Arthur C. Clarke said there are two explanations for why people fail to predict […]",
+      "url": "https://law.stanford.edu/press/preparing-students-to-adapt-and-lead-in-the-ai-era/",
+      "urlToImage": "https://law.stanford.edu/wp-content/uploads/2026/12/preparing-students-to-adapt-and-lead-in-the-ai-era-2-1200x630.jpg",
+      "publishedAt": "2026-12-10T22:27:37Z",
+      "content": "(Originally published by Stanford Report on December 9, 2026.)\r\nIn CS283: Governing Artificial Intelligence: Law, Policy, and Institutions, students heard from guest speakers, including former policy… [+9526 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Robb Report"
+      },
+      "author": "Bryan Hood",
+      "title": "Masterai Just Unveiled a New Grand Tourer Concept with a V-8",
+      "description": "Maserati has just unveiled the Tridente, a new concept that preview its future design language. The grand tourer is powered by a new V-8.",
+      "url": "https://robbreport.com/motors/cars/maserati-tridente-concept-future-design-v-1238904352/",
+      "urlToImage": "https://robbreport.com/wp-content/uploads/2026/12/maserati-tridente-concept-02.jpg",
+      "publishedAt": "2026-12-10T22:00:00Z",
+      "content": "Maserati is hoping to pump the brakes on its current slide.\r\nThe Italian automaker has just unveiled the Tridente, a concept it says is a preview of its latest new direction. The grand tourer offers … [+2611 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Maria Deutscher",
+      "title": "Conduct raises $100M at $1.35B valuation to speed up ERP upgrades",
+      "description": "Developer tooling startup Conduct AI Ltd. today announced that it has raised $100 million in funding at a $1.35 billion valuation. Returning backer ICONIQ led the Series B round. It co-led Conduct’s previous $60 million raise in June. Two of the other partici…",
+      "url": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Conduct.png",
+      "publishedAt": "2026-12-10T21:27:17Z",
+      "content": "Developer tooling startup Conduct AI Ltd. today announced that it has raised $100 million in funding at a $1.35 billion valuation.\r\nReturning backer ICONIQ led the Series B round. It co-led Conducts … [+4368 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": null,
+      "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+      "description": "<p>Multifactor is the best way to securely share online accounts with people and AI agents. You sign in to an account once, we keep that sign-in working, and a person or an agent uses the account through a link, without anyone being handed the password. We ar…",
+      "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
+      "urlToImage": "https://bookface-images.s3.amazonaws.com/logos/f73883564c36cfedebd2d2a4dd645e59dcb12450.png?1758313721",
+      "publishedAt": "2026-12-10T21:16:05Z",
+      "content": "Multifactor is the best way to securely share online accounts with people and AI agents. You sign in to an account once, we keep that sign-in working, and a person or an agent uses the account throug… [+4281 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Search Engine Journal"
+      },
+      "author": "Dan Taylor",
+      "title": "11 Common Robots.txt Issues And How To Fix Them via @sejournal, @TaylorDanRW",
+      "description": "The right robots.txt rules keep your pages crawlable by Googlebot and let you block AI training bots while staying visible in AI search.\nThe post 11 Common Robots.txt Issues And How To Fix Them appeared first on Search Engine Journal.",
+      "url": "https://www.searchenginejournal.com/11-common-robots-txt-issues-and-how-to-fix-them/598188/",
+      "urlToImage": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/robots-txt-fix-75.webp",
+      "publishedAt": "2026-12-10T20:00:09Z",
+      "content": "Robots.txt is a useful and powerful tool for instructing search engine crawlers on how you want them to crawl your website. Managing this file is a key component of good technical SEO.\r\nIf you are us… [+20001 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Decrypt"
+      },
+      "author": "Jose Antonio Lanz",
+      "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
+      "description": "Researchers at Anthropic found that some undesirable AI behaviors originate in training data and can survive subsequent safety training, but removing problematic material doesn't consistently make AI agents safer overall.",
+      "url": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
+      "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png",
+      "publishedAt": "2026-12-10T19:16:03Z",
+      "content": "In brief\r\n<ul><li>Anthropic found evidence of deceptive and malicious behavior in AI models before they underwent safety training.</li><li>Removing 3% of pretraining data substantially reduced certai… [+3767 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Ram Vittal",
+      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "description": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already us…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/01/ML-22117-featured-image.png",
+      "publishedAt": "2026-12-10T18:52:09Z",
+      "content": "Teams building and deploying AI models need to find, reuse, and govern the assets behind those models. Those assets are scattered across services. Tables live in the data lake, features in a feature … [+18492 chars]"
+    },
+    {
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "author": "Will Knight",
+      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "description": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "urlToImage": "https://media.wired.com/photos/6b18a4fd53fd3609eff7b6a9/16:9/w_2192,h_1233,c_limit/Neuralese-Isnt-Scary-Business.jpg",
+      "publishedAt": "2026-12-10T18:38:50Z",
+      "content": "The most important language in the world may now be one that no human fully understands.\nMicrosoft president Brad Smith caused a stir this week by warning that AI agents are starting to speak a new k… [+4960 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wattsupwiththat.com"
+      },
+      "author": "Guest Blogger",
+      "title": "Mastering Artificial Intelligence",
+      "description": "AIs are merely tools, not oracles, so you need to treat them with the same skepticism as any other source. Remember these systems are built by corporate empires, not angels.\nThe post Mastering Artificial Intelligence appeared first on Watts Up With That?.",
+      "url": "https://wattsupwiththat.com/2026/12/10/mastering-artificial-intelligence/",
+      "urlToImage": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/just-facts-how-to-use-ai-like-a-jedi.webp?fit=1024%2C512&quality=75&ssl=1",
+      "publishedAt": "2026-12-10T18:04:00Z",
+      "content": "Guest Post by James D. Agresti\r\nThe AI revolution is here. The future has arrived. Artificial intelligence is empowering humanity like never before. \r\nStudents use it for homework. Entrepreneurs crea… [+34715 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jalopnik"
+      },
+      "author": "Andy Kalmowitz",
+      "title": "Striking Maserati Tridente Concept Previews The Brand's V8-Powered Future",
+      "description": "A low-volume production run of this car coule happen, but really it's a showcase of Maserati's future design and technology ideas.",
+      "url": "https://www.jalopnik.com/2342387/maserati-tridente-concept-previews-brands-v8-future/",
+      "urlToImage": "https://www.jalopnik.com/img/gallery/striking-maserati-tridente-concept-previews-the-brands-v8-powered-future/l-intro-1796925106.jpg",
+      "publishedAt": "2026-12-10T17:52:44Z",
+      "content": "It's been a rough few years for Maserati, but the storied Italian automaker finally looks ready to turn over a new leaf and start in a new direction. A big part of that will be the return of somethin… [+1600 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Akshaykumar Doddamani",
+      "title": "Hubballi gets North Karnataka’s first AI, AR-VR skill lab",
+      "description": "Hubballi’s GTTC-MSDC launches North Karnataka’s first AI and AR-VR skill lab, offering short-term courses, 8 AI modules, and high-end computing infrastructure.",
+      "url": "https://timesofindia.indiatimes.com/city/hubballi/hubballi-gets-north-karnatakas-first-ai-ar-vr-skill-lab/articleshow/136633095.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136633094/136633094.jpg",
+      "publishedAt": "2026-12-10T17:33:31Z",
+      "content": "Hubballi: North Karnataka’s first integrated artificial intelligence (AI) and augmented reality-virtual reality (AR-VR) laboratories have started functioning at the Govt Tool Room and Training Centre… [+2766 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "IPWatchdog.com"
+      },
+      "author": "Clint Mehall",
+      "title": "Where the PTAB Drew the Line: Five Buckets of AI Inventions One Year After Ex parte Desjardins",
+      "description": "When a client asks whether they have a chance on appeal, you want to give an educated answer. So, let’s look to the case law to see where the PTAB has drawn the eligibility line for AI inventions in the year since Desjardins and what we can learn from it. Bel…",
+      "url": "https://ipwatchdog.com/2026/12/10/where-the-ptab-drew-the-line-five-buckets-of-ai-inventions-one-year-after-ex-parte-desjardins/",
+      "urlToImage": "https://ipwatchdog.com/wp-content/uploads/2016/10/tips-tricks-350.jpg",
+      "publishedAt": "2026-12-10T17:15:55Z",
+      "content": "“Nearly every AI decision in the past year comes down to [whether] the claims look more like [Desjardins or Recentive].\r\nMy prior article on the impact of Desjardins was largely analytical. Im a huge… [+12181 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Dheeraj Hegde",
+      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+      "description": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, de…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22441-featured-image-1121x630.png",
+      "publishedAt": "2026-12-10T17:09:29Z",
+      "content": "Amazon SageMaker AI now offers SageMaker AI optimizer, an agent-guided experience for machine learning (ML) engineers and data scientists. It helps you find or build a model that meets quality, laten… [+17903 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Reason"
+      },
+      "author": "Reason Staff, Billy Binion, Jeff Luse, Marisa Gonzalez, Agustina Vergara Cid, Tosin Akintola, Reem Ibrahim, Katherine Mangu-Ward, Jacob Sullum, Zach Weissmueller, Melissa Mann, Adam Sullivan, Eric Boehm, Phillip Bader, Jackie Pyke, Hilary Hackleman, Katarina Hall, J.D. Tuccille, Christian Britschgi, Meagan O'Rourke, Josh Pauzé, Joe Lancaster, Matthew Petti, Ronald Bailey, Elizabeth Nolan Brown, Veronique de Rugy, Natalie Dowzicky, Cody Huff",
+      "title": "The 2026 Libertarian Gift Guide: 26 Ideas For Misfit Toys, Tinkerers, and Independent Thinkers",
+      "description": "From food and health to games and guns, Reason has all the delightful, off-kilter suggestions you need to make your gift-giving a little less conventional.",
+      "url": "https://reason.com/2026/12/10/the-2026-libertarian-gift-guide-26-ideas-for-misfit-toys-tinkerers-and-independent-thinkers/",
+      "urlToImage": "https://reason.com/wp-content/uploads/2026/12/libertarian-gift-guide-2026-1200x675.jpg",
+      "publishedAt": "2026-12-10T16:57:27Z",
+      "content": "There was a time, not too long ago, when a large chunk of Americans would all gather in front of the television and watch a musical. The Super Bowl halftime show does not count. Prior to the fracturi… [+42058 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Sudipta Sarkar",
+      "title": "A decade of Amazon Redshift at Flutter UKI",
+      "description": "Flutter UKI has run Amazon Redshift for more than a decade. See how the team moved from a single DC1 cluster through RA3 and data sharing to Graviton RG and Amazon Redshift Serverless, benchmarking every major change against replayed production workloads and …",
+      "url": "https://aws.amazon.com/blogs/big-data/a-decade-of-amazon-redshift-at-flutter-uki/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/12/03/BDB-6330-featured-image.png",
+      "publishedAt": "2026-12-10T16:53:43Z",
+      "content": "This post is co-written with Sudipta Sarkar, Camelia Santoma, and Adrian Suciu from Flutter UKI.\r\nFlutter UKI is part of Flutter Entertainment, the worlds #1 online sports betting and gaming operator… [+28202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dcforecasts.com"
+      },
+      "author": "Andrew",
+      "title": "BTCPay Server Closes 181 Security Reports and Ends Zero-Conf Checkout",
+      "description": "BTCPay Server 2.5.0, released Dec. 10, closed 181 security advisory reports since version 2.4.7 and now requires at least one confirmation before settling on-chain invoices.",
+      "url": "https://www.dcforecasts.com/bitcoin-news/btcpay-server-2-5-0-security-reports-confirmation/",
+      "urlToImage": "https://www.dcforecasts.com/wp-content/uploads/2026/12/btcpay-server-2-5-0-security-reports-confirmation.webp",
+      "publishedAt": "2026-12-10T16:38:28Z",
+      "content": "BTCPay Server, the free self-hosted software many Bitcoin merchants use to take payments without a middleman, shipped version 2.5.0 on Dec. 10 with 181 closed security reports behind it.\r\nThe release… [+5988 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BusinessLine"
+      },
+      "author": "Reuters",
+      "title": "DeepSeek weighs $250 billion IPO valuation, filing by early February, people say",
+      "description": "The October valuation jumped from DeepSeek’s June external funding round of $7.4 billion (valued at 351 billion yuan), according to filings by two Chinese investors in July",
+      "url": "https://www.thehindubusinessline.com/markets/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say/article71800061.ece",
+      "urlToImage": "https://bl-i.thgim.com/public/incoming/ggmw1b/article71801047.ece/alternates/LANDSCAPE_1200/2026-12-10T090945Z_41570503_RC2B6OADTQ5K_RTRMADP_3_CHINA-DEEPSEEK-IPO.JPG",
+      "publishedAt": "2026-12-10T16:04:42Z",
+      "content": "Mid-2027 debut possible after expected faster regulatory review, people say IPO valuation target is nearly three times the valuation hit in October funding round DeepSeek raised $15 billion in Octobe… [+4894 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Nilay Patel",
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "description": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owne…",
+      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "publishedAt": "2026-12-10T15:22:40Z",
+      "content": "Decoder<ul><li></li><li></li><li></li></ul>\r\nThis is the ultimate Decoder structure episode.\r\nby\r\nNilay PatelClose\r\nPosts from this author will be added to your daily email digest and your homepage f… [+68402 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.io"
+      },
+      "author": "brrrrrm",
+      "title": "Show HN: Compression_bench - Bounding Kolmogorov Complexity with WASM",
+      "description": "Article URL: https://facebookresearch.github.io/compression_bench/\nComments URL: https://news.ycombinator.com/item?id=50839179\nPoints: 2\n# Comments: 0",
+      "url": "https://facebookresearch.github.io/compression_bench/",
+      "urlToImage": "https://facebookresearch.github.io/compression_bench/og.png",
+      "publishedAt": "2026-12-10T15:06:55Z",
+      "content": "About\r\nThe benchmark is a collection of 10 real files: text, code, logs, video, audio and model\r\n weights. Each file is one task; this site calls them corpora. An agent gets 12h to compress a file as… [+7862 chars]"
+    },
+    {
+      "source": {
+        "id": "breitbart-news",
+        "name": "Breitbart News"
+      },
+      "author": "Lucas Nolan",
+      "title": "Time Magazine Names Anthropic CEO Dario Amodei as 2026 Person of the Year",
+      "description": "Dario Amodei, the CEO of Anthropic, has been named TIME's Person of the Year for 2026, an announcement timed to coincide with his company's gigantic initial public offering on the Nasdaq.\nThe post Time Magazine Names Anthropic CEO Dario Amodei as 2026 Person …",
+      "url": "https://www.breitbart.com/tech/2026/12/10/time-magazine-names-anthropic-ceo-dario-amodei-as-2026-person-of-the-year/",
+      "urlToImage": "https://media.breitbart.com/media/2026/12/Dario-Amodei-is-rich-and-powerful-640x335.jpg",
+      "publishedAt": "2026-12-10T15:02:33Z",
+      "content": "<ul><li>TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year as Anthropic went public November 19 at a $1.5 trillion valuation, six years after founding.</li><li>Anthropic set aside five… [+3859 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kdnuggets.com"
+      },
+      "author": "Iván Palomares Carrascosa",
+      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
+      "description": "Learn how to benchmark three small local LLMs (Llama 3.2, Qwen 2.5, and Phi-3) with Scikit-Ollama on zero-shot and few-shot text classification, comparing accuracy, latency, and common failure modes.",
+      "url": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
+      "urlToImage": "https://www.kdnuggets.com/wp-content/uploads/kdn-which-small-local-llm-is-best-for-text-classification-feature.webp",
+      "publishedAt": "2026-12-10T15:00:00Z",
+      "content": "Introduction\r\nSmall, local large language models (LLMs) have recently gained popularity for cost and data privacy reasons. Python libraries like Scikit-Ollama, which provide wrappers for local Ollama… [+10659 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Singularity Hub"
+      },
+      "author": "Shelly Fan",
+      "title": "ChatGPT and Claude Show Startling Signs They’ve Picked Up the Language of Biology",
+      "description": "General-purpose AI models are learning to predict and design proteins, rivaling specialized biology tools.\nThe post ChatGPT and Claude Show Startling Signs They’ve Picked Up the Language of Biology appeared first on SingularityHub.",
+      "url": "https://singularityhub.com/2026/12/10/chatgpt-and-claude-show-startling-signs-theyve-picked-up-the-language-of-biology/",
+      "urlToImage": "https://singularityhub.com/uploads/2026/12/antibody-structure-1.jpeg?format=webp&optimize=high&precrop=16%3A9%2Csmart",
+      "publishedAt": "2026-12-10T15:00:00Z",
+      "content": "Your favorite chatbot may know far more about protein biology than previously expected.\r\nThanks to AI, scientists can now design proteins that have never existed in nature. Specialized tools such as … [+7561 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "TOI Tech Desk",
+      "title": "Anthropic CEO Dario Amodei named TIME’s 2026 Person of the Year",
+      "description": "Anthropic CEO Dario Amodei has been recognised for his growing influence on the development of artificial intelligence, as the technology raises hopes of scientific breakthroughs as well as concerns over safety and its impact on society.",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ceo-dario-amodei-named-times-2026-person-of-the-year/articleshow/136627530.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136627591/136627591.jpg",
+      "publishedAt": "2026-12-10T14:33:23Z",
+      "content": "Dario Amodei, CEO of AI company Anthropic, has been named TIME magazine’s 2026 Person of the Year. The recognition comes as AI continues to advance rapidly, with Dario Amodei emerging as one of the m… [+4014 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Punch"
+      },
+      "author": "Okiki Adeduyite",
+      "title": "Anthropic CEO Dario Amodei named TIME’s 2026 Person of the Year",
+      "description": "Anthropic CEO Dario Amodei is TIME’s 2026 Person of the Year, recognised for shaping AI development while warning about the risks it poses to society.\n\nRead More: https://punchng.com/anthropic-ceo-dario-amodei-named-times-2026-person-of-the-year/",
+      "url": "https://punchng.com/anthropic-ceo-dario-amodei-named-times-2026-person-of-the-year/",
+      "urlToImage": "https://cdn.punchng.com/wp-content/uploads/2026/12/10150340/AModei_1796911420-640x630.webp",
+      "publishedAt": "2026-12-10T14:09:56Z",
+      "content": "The Chief Executive Officer of artificial intelligence company Anthropic, Dario Amodei, has been named TIME magazines 2026 Person of the Year.\r\nThe magazine announced the selection on Thursday, recog… [+2718 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Oreilly.com"
+      },
+      "author": "Michelle Smith",
+      "title": "Beyond the Book: An Illustrated Guide to AI Agents",
+      "description": "Maarten Grootendorst and Jay Alammar’s collaboration began with a conversation about an open source tool and led to two books, including An Illustrated Guide to AI Agents. In this episode of Beyond the Book, they talk with host Vicki Reyzelman about how conte…",
+      "url": "https://www.oreilly.com/radar/beyond-the-book-an-illustrated-guide-to-ai-agents/",
+      "urlToImage": "https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/USE_THIS_beyond-the-book-radar-1600x840-copy.png",
+      "publishedAt": "2026-12-10T14:00:54Z",
+      "content": "Maarten Grootendorst and Jay Alammars collaboration began with a conversation about an open source tool and led to two books, including An Illustrated Guide to AI Agents. In this episode of Beyond th… [+28122 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "L. Karthick Abhishek Agarwal G. Rajkumar L. Vadivukarasi N. Bhuvaneswari Jamyang Choden",
+      "title": "Comparative mechanical performance and fracture morphology of PLA, carbon-fibre-reinforced PLA, and high-speed PLA fabricated by fused deposition modeling",
+      "description": "This study experimentally compares the mechanical performance and fracture morphology of three commercially available PLA-based filaments fabricated by fused deposition modeling (FDM): conventional PLA, carbon-fibre-reinforced PLA (PLA-CF), and high-speed PLA…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364548",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364548.g009&size=inline",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "content": "Citation: Karthick L, Agarwal A, Rajkumar G, Vadivukarasi L, Bhuvaneswari N, Choden J (2026) Comparative mechanical performance and fracture morphology of PLA, carbon-fibre-reinforced PLA, and high-s… [+48153 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Isabel du Randt, Wenlong C. Chen, Irene Namara, Luicer A. Ingasia Olubayo, Alexander J. Mentzer, Mazvita Muchengeti, Chantal B. de Villiers, Rob Newton, Freddy Sitas, Debbie Bradshaw, Tim Waterboer, June Fabian, Segun Fatumo, Michèle Ramsay, Christopher G. Mathew, Jean-Tristan Brandenburg",
+      "title": "CCR5 regulatory variants associated with HIV-1 infection status in sub-Saharan African populations: A genome-wide association study",
+      "description": "Author summary  Why was this study done?   Genetic differences between people may contribute to variation in HIV-1 infection, but much of the existing research has focused on populations of European ancestry.   African populations are genetically diverse and …",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005313",
+      "urlToImage": "https://journals.plos.org/plosmedicine/article/figure/image?id=10.1371/journal.pmed.1005313.g004&size=inline",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "content": "Citation: du Randt I, Chen WC, Namara I, Olubayo LAI, Mentzer AJ, Muchengeti M, et al. (2026) CCR5 regulatory variants associated with HIV-1 infection status in sub-Saharan African populations: A gen… [+64380 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Xiayun He, Teng Yi, Hui Zhu",
+      "title": "Sustainable design principles for urban public space from the perspective of public art: A case study of Blue Bookstore × UABB Urban Station",
+      "description": "Urban public space is increasingly confronted with challenges such as land scarcity, functional monotony, and considerable environmental impacts, underscoring the urgent need to integrate sustainable design principles. This study investigates the innovative a…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364333",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364333.g010&size=inline",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "content": "Abstract\r\nUrban public space is increasingly confronted with challenges such as land scarcity, functional monotony, and considerable environmental impacts, underscoring the urgent need to integrate s… [+61578 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Guillermo Bustos-Pérez, Shannon P. McPherron",
+      "title": "What secondary flakes tells us about flake fracture and the prediction of flake mass",
+      "description": "Flakes are the primary component of lithic assemblages. Understanding the relationship between variables controlled by past knappers and flake mass is fundamental for reduction studies, understanding aspects of skill, learning, and technological design of sto…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364281",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364281.g008&size=inline",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "content": "1. Introduction\r\nLithic flakes are present since the earliest stone tool industries [14], up until modern stone tool users [511], and they are the main component of Paleolithic stone tools assemblage… [+62383 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Florence Débarre Philippe Huneman",
+      "title": "The death toll of the 1977 ‘Russian’ flu: The emergence of a pseudo-fact",
+      "description": null,
+      "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014826",
+      "urlToImage": "https://journals.plos.org/plospathogens/article/figure/image?id=10.1371/journal.ppat.1014826.g001&size=inline",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "content": "Citation: Débarre F, Huneman P (2026) The death toll of the 1977 Russian flu: The emergence of a pseudo-fact. PLoS Pathog 22(12):\r\n e1014826.\r\nhttps://doi.org/10.1371/journal.ppat.1014826\r\nEditor: Am… [+22480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Substack.com"
+      },
+      "author": null,
+      "title": "The Democratic International: Oligarchy Against Oligarchy",
+      "description": "The “Democratic International” proclaimed in Paris is an alliance of one wing of monopoly capital against another. Property it leaves untouched.",
+      "url": "https://ozcanbuze947071.substack.com/p/the-democratic-international-oligarchy",
+      "urlToImage": "https://substack-post-media.s3.amazonaws.com/public/images/ce1885ef-d4e2-4563-adca-4c7217af1c8d_1200x600.jpeg",
+      "publishedAt": "2026-12-10T13:40:04Z",
+      "content": "A Declaration from Paris\r\nOn 20 November 2026 a seventy-two-page booklet appeared in Paris, in the Libelle series of Éditions du Seuil: Contre loligarchie internationale. Le Manifeste de Paris (Again… [+54717 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hubspot.com"
+      },
+      "author": "Stephanie Trovato",
+      "title": "Probabilistic vs. deterministic AI: Why AI answers change",
+      "description": "A brand might appear in one ChatGPT recommendation and disappear from the next, even with the same prompt. For marketers tracking AI visibility, that inconsistency makes it difficult to tell whether a change reflects a sustained shift in brand presence or ord…",
+      "url": "https://blog.hubspot.com/marketing/probabilistic-vs-deterministic-ai",
+      "urlToImage": "https://53.fs1.hubspotusercontent-na1.net/hubfs/53/blogbot/probabilistic-vs-deterministic-ai-featured-5063214.webp",
+      "publishedAt": "2026-12-10T13:30:02Z",
+      "content": "A brand might appear in one ChatGPT recommendation and disappear from the next, even with the same prompt. For marketers tracking AI visibility, that inconsistency makes it difficult to tell whether … [+17364 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ibtimes.com.au"
+      },
+      "author": "Joe Green",
+      "title": "20 Best SEO Firms in New Zealand for 2027 as AI Search Shakes Up How Kiwi Businesses Get Found Online",
+      "description": "New Zealand businesses are reassessing SEO as AI Overviews and chatbots change online discovery. This guide profiles 20 agencies and outlines services, pricing and selection considerations.",
+      "url": "https://www.ibtimes.com.au/new-zealand-seo-agencies-2027-1880234",
+      "urlToImage": "https://d.ibtimes.com.au/en/full/1897627/20-best-seo-firms-new-zealand-2027.jpg?w=1600&h=900&l=25&t=43&q=88&f=8e89d091883170dba62c0e416a766e1a",
+      "publishedAt": "2026-12-10T12:58:22Z",
+      "content": "AUCKLAND, New Zealand New Zealand businesses heading into 2027 face a search market that looks very different from even two years ago, as AI-generated answers, chatbots and automated shopping tools c… [+18870 chars]"
+    },
+    {
+      "source": {
+        "id": "time",
+        "name": "Time"
+      },
+      "author": "Sam Jacobs",
+      "title": "Why Dario Amodei Is TIME’s 2026 Person of the Year",
+      "description": "TIME’s editor-in-chief explains why we chose Dario Amodei as the 2026 Person of the Year.",
+      "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/",
+      "urlToImage": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1681ab6fcb0f1097/6b1a9b49caa84479ffa7e7b2/01193-time-main.jpg?branch=production&width=1200&quality=75&auto=webp&crop=1200:675&height=675",
+      "publishedAt": "2026-12-10T12:38:09Z",
+      "content": "More than anyone else, Amodei is the author of this dizzying moment. At OpenAI, he championed the importance of what are known as scaling laws, the critical discovery that drove the development of la… [+1335 chars]"
+    },
+    {
+      "source": {
+        "id": "time",
+        "name": "Time"
+      },
+      "author": "Billy Perrigo",
+      "title": "Dario Amodei Is TIME’s 2026 Person of the Year",
+      "description": "The Anthropic CEO is steering a powerful technology poised to change the planet",
+      "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+      "urlToImage": "https://static.time.com/v3/assets/bltea6093859af6183b/blt81d7d37670e2a07c/6b1a9b97d0ef4363fe4ed7eb/social-main.jpg?branch=production&width=1200&quality=75&auto=webp&crop=1200:675&height=675",
+      "publishedAt": "2026-12-10T12:38:02Z",
+      "content": "Of all the luminaries at the Rosewood in 2015, Amodei has done the most to usher humanity into this uncertain moment. Despite his suspicions at the time, he went on to join OpenAI, where he champione… [+1939 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mother Jones"
+      },
+      "author": "Anna Merlan",
+      "title": "The AI Elite Is Preparing for Eternal Life, While Writing Off Yours",
+      "description": "In October, Elon Musk’s face loomed on a gigantic screen facing 2,000 cheering superfans gathered in a large white tent. Two interviewers sat onstage beneath his projection. “We’re all here to support you and the work you’re doing for humanity,” one told him.…",
+      "url": "https://www.motherjones.com/politics/2026/12/ai-musk-thiel-andreessen-accelerationism-posthumanism/",
+      "urlToImage": "https://www.motherjones.com/wp-content/uploads/2026/11/521_OF-AI_2000px.jpg?w=1200&h=630&crop=1",
+      "publishedAt": "2026-12-10T12:30:00Z",
+      "content": "Get your news from a source thats not owned and controlled by oligarchs. Sign up for the free Mother Jones Daily.\r\nIn October, Elon Musks face loomed on a gigantic screen facing 2,000 cheering superf… [+9077 chars]"
+    },
+    {
+      "source": {
+        "id": "fortune",
+        "name": "Fortune"
+      },
+      "author": "Martin Casado Kayvon Fatahalian",
+      "title": "Deep Blue, AlphaGo, now the Riemann hypothesis: the bitter bill and why AI’s showiest wins still don’t pay for themselves",
+      "description": "a16z general partner Martin Casado and Stanford computer scientist Kayvon Fatahalian say brute-force scale only works for markets that can pay for it, and the next AI breakthroughs need far cheaper paths.",
+      "url": "https://fortune.com/2026/12/10/ai-bitter-lesson-capital-scaling-cost-casado-fatahalian/",
+      "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/kasparov-deep-blue-1997.jpg",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "content": "Today, the surest way to develop new AI capability is to throw capital at the problem. The historical dominance of scalable, general purpose techniques over clever engineering in AI has famously been… [+7172 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Machinelearningmastery.com"
+      },
+      "author": "Vinod Chugani",
+      "title": "Chronos vs. TimeGPT vs. Moirai: Which Foundation Model for Time Series Forecasting?",
+      "description": "In this article, you will learn how three leading time series foundation models (TimeGPT, Chronos, and Moirai) differ in architecture, deployment, and capabilities, and how to choose between them for a forecasting workflow.",
+      "url": "https://machinelearningmastery.com/chronos-vs-timegpt-vs-moirai-which-foundation-model-for-time-series-forecasting/",
+      "urlToImage": "https://machinelearningmastery.com/wp-content/uploads/2026/12/aron-visuals-BXOXnQ26B7o-unsplash.jpg",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "content": "In this article, you will learn how three leading time series foundation models (TimeGPT, Chronos, and Moirai) differ in architecture, deployment, and capabilities, and how to choose between them for… [+13938 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sap.com"
+      },
+      "author": "Jonas Kolk",
+      "title": "Enabling Enterprise AI at Scale: SAP’s Research at NeurIPS 2026",
+      "description": "SAP and Prior Labs will present new AI research at NeurIPS 2026. Hear how our researchers are advancing enterprise AI.",
+      "url": "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+      "urlToImage": "https://news.sap.com/wp-content/blogs.dir/1/files/2026/12/07/292821_GettyImages-170451056_medium_uncropped_F.jpg",
+      "publishedAt": "2026-12-10T11:15:00Z",
+      "content": "SAP and Prior Labs will present new AI research at NeurIPS 2026. Hear how our researchers are advancing enterprise AI.\r\nThe annual NeurIPS conference on neural information processing systems brings r… [+12473 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Patheos"
+      },
+      "author": "Gene Veith",
+      "title": "Training AI To Be Moral",
+      "description": "To mitigate the dangers of AI, developers are trying to find a way to train large language models to act morally. Towards that end, Anthropic has drafted \"Claude's Constitution: Our Vision for Claude's Character\" to guide what the chatbot does.",
+      "url": "https://www.patheos.com/blogs/geneveith/2026/12/training-ai-to-be-moral/",
+      "urlToImage": "https://wp-media.patheos.com/blogs/sites/305/2026/12/Claudes-constitution-logo.png",
+      "publishedAt": "2026-12-10T11:00:59Z",
+      "content": "Though AI developers continue to increase the technologys power and abilities, they are continuing to worry about the harm that it can do.  So in an attempt to make it safe, the AI industry is trying… [+7112 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Business Standard"
+      },
+      "author": "Sweta Kumari",
+      "title": "Enterprise security in 2026: AI reshapes threats, puts businesses to test",
+      "description": "From automated vulnerability discovery to cyber intrusions with limited human involvement, AI reshaped cybersecurity threats in 2026, putting existing safeguards to the test",
+      "url": "https://www.business-standard.com/technology/artificial-intelligence/enterprise-security-in-2026-ai-reshapes-threats-puts-businesses-to-test-126121000826_1.html",
+      "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-10/14/full/1791977222-4609.jpg",
+      "publishedAt": "2026-12-10T10:54:29Z",
+      "content": "From automated vulnerability discovery to cyber intrusions with limited human involvement, AI reshaped cybersecurity threats in 2026, putting existing safeguards to the test\r\nAI-powered cyber threats… [+9594 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Protothema.gr"
+      },
+      "author": null,
+      "title": "Pierrakakis: Fiscal responsibility is a prerequisite for national sovereignty, not an obstacle",
+      "description": "Greece and France share a responsibility to preserve Europe’s ability to choose its own destiny for future generations, the Finance Minister and Eurogroup president said\nThe post Pierrakakis: Fiscal responsibility is a prerequisite for national sovereignty, n…",
+      "url": "https://en.protothema.gr/2026/12/10/pierrakakis-fiscal-responsibility-is-a-prerequisite-for-national-sovereignty-not-an-obstacle/",
+      "urlToImage": "https://en.protothema.gr/wp-content/uploads/2026/12/pierakakis-choiseul.jpg",
+      "publishedAt": "2026-12-10T10:47:17Z",
+      "content": "Kyriakos Pierrakakis has called for Europe to achieve greater economic, technological and geopolitical autonomy, accelerating decisions that would enable it to compete with the other major powers.\r\nS… [+17737 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Sanjay Sharma",
+      "title": "Young adults use AI for everything from assignments to emotional support, yet 45% believe it is harming society, study finds",
+      "description": "A new study by Case Western Reserve University researchers has found that 45% of young adults who use large language models (LLMs) believe AI is harming society despite benefiting from it personally. Surveying 357 US adults aged 18 to 26, the research highlig…",
+      "url": "https://timesofindia.indiatimes.com/education/news/young-adults-use-ai-for-everything-from-assignments-to-emotional-support-yet-45-believe-it-is-harming-society-study-finds/articleshow/136613099.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136613210/136613210.jpg",
+      "publishedAt": "2026-12-10T10:13:16Z",
+      "content": "Artificial intelligence (AI) has increasingly become part of how young adults study, work, make decisions and navigate personal relationships. From writing assignments and organising schedules to see… [+3488 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BusinessLine"
+      },
+      "author": "BL Bengaluru Bureau",
+      "title": "1 in 4 SaaS jobs in India demand AI skills, even as sector hiring moderates: foundit Insights Tracker",
+      "description": "India’s Software-as-a-Service (SaaS) hiring market is witnessing a shift towards specialised capabilities, with 24.6% of SaaS job postings mentioning AI-related skills, according to the latest foundit Insights Tracker.",
+      "url": "https://www.thehindubusinessline.com/info-tech/1-in-4-saas-jobs-in-india-demand-ai-skills-even-as-sector-hiring-moderates-foundit-insights-tracker/article71798968.ece",
+      "urlToImage": "https://bl-i.thgim.com/public/incoming/u79nrw/article71799070.ece/alternates/LANDSCAPE_1200/iStock-2207141986.jpg",
+      "publishedAt": "2026-12-10T09:20:24Z",
+      "content": "Indias Software-as-a-Service (SaaS) hiring market is witnessing a shift towards specialised capabilities, with 24.6% of SaaS job postings mentioning AI-related skills, according to the latest foundit… [+3839 chars]"
+    }
+  ]
+}

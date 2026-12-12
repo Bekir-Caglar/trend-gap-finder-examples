@@ -1,0 +1,1207 @@
+{
+  "search_metadata": {
+    "id": "6b1d1ccac8ef26e63a349ad1",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/iNh8vXKx-tj7devPpSblj7vhc3qhg0BSJLekPfnBIl4/6b1d1ccac8ef26e63a349ad1.json",
+    "markdown_endpoint": "https://serpapi.com/searches/iNh8vXKx-tj7devPpSblj7vhc3qhg0BSJLekPfnBIl4/6b1d1ccac8ef26e63a349ad1.md",
+    "created_at": "2026-12-12 10:07:06 UTC",
+    "processed_at": "2026-12-12 10:07:06 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=Data+engineering+Spark+Kafka+tutorial&gl=us&hl=en",
+    "raw_html_file": "https://serpapi.com/searches/iNh8vXKx-tj7devPpSblj7vhc3qhg0BSJLekPfnBIl4/6b1d1ccac8ef26e63a349ad1.html",
+    "total_time_taken": 1.87
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Data engineering Spark Kafka tutorial",
+    "gl": "us",
+    "hl": "en"
+  },
+  "search_information": {
+    "total_results": 149705,
+    "video_results_state": "Results for exact spelling"
+  },
+  "ads_results": [
+    {
+      "position_on_page": 1,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=Clnn5yxwda_X6Dd_6v8IP8KnVaNDJp7qLAZCa59DbFrCQHxABIABgydbGi8Sk_BCCARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABgoWO1gOoAwTIAwqqBLICT9CQjB__Z9rWgftXOfh2c76b35FR3o1dKeYUm8jpEOaf8qSBrYvworvMykVUkEHn7tSTDoAZC730ZYUyjxvkFzxCMpW0i0OoXA26_Es48gllERvQV0OUBEDO_a4JmCc6CfOtwCwRffWU_wHuHDm-Z22qW928OqOwfgAbxV7RkEmAXlS-mTlCy_GJAve6aUKRIZ7pD4P9V1T4kt2FPjOOd2pUvJ5w49GxfIIL4F7fh49SKbAHsGU0x7E3bx5PGoF0TXslf9iIBMtkC2VKK4iKINvBlOkDmTjKlo9YEUyciuCcRwFflOy-gDWmzOt18SbfLnVLWUiA6ESrbMKLPCQdTXLnSlfckLyGIJrC57IvGPLTM6ktS_ftk1jJ8GzPuL5RphvdDuGsshHHN40iE1SkGe_GiAWo7P-0W5IFBwgTeJaP6ymgBm6AB-b68SmQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAe-2bECqAe_2bECqAe3obECqAfVqbECqAfn2rECqAfetbEC0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWJD67sTPzZgDYAGaCWBodHRwczovL3d3dy5lbGFzdGljLmNvL3Jlc291cmNlcy9zZWFyY2gvZWJvb2svYWktd29ya2Zsb3dzLWFpLWFnZW50cy1mcm9tLWF1dG9tYXRpb24tdG8tYXV0b25vbXmxCc5l6XC2Ab1LyAkAyAmKApgLAboLOggDEAUYBCAIKAEwHEABSABYTmAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIFugMFdmljYmbQCxLSDAIQAZoNARKqDQJVU8gNAdINuwJodHRwczovL3d3dy5lbGFzdGljLmNvL3Jlc291cmNlcy9zZWFyY2gvZWJvb2svYWktd29ya2Zsb3dzLWFpLWFnZW50cy1mcm9tLWF1dG9tYXRpb24tdG8tYXV0b25vbXk_dXRtX2NhbXBhaWduPUctRGVtYW5kX0dlbi1BTUVSLU5BLVNlYXJjaC1FTi1SZXRhcmdldGluZy1TTEdfTVFMLVgmdXRtX2NvbnRlbnQ9UXVpY2stUXVlc3Rpb24tVmlld2VycyZ1dG1fc291cmNlPWdvb2dsZSZ1dG1fbWVkaXVtPWNwYyZkZXZpY2U9YyZ1dG1fdGVybT0mdXRtX2lkPTcwMVZ2MDAwMDBoOVpZc0lBTSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjQ1Mzg3NzMwMzK4E____________wGIFAKwFAPAFYGAgEDQFQHYFQHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakX25SZ5QXA-Qy6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMItYzwxM_NmAMVX_1PAh3wVBUNEAEYASAAEgKdL_D_BwE&num=1&cid=CAASqwHkaPNrHHpr1L44Jk-tRzz21t9AYuVD74MF_4AnZPUtHLxgmoYOXHmA2jcMSH9ppjmK2yl48lrmpCRtxjp5PIHxYt5f7RxCzeXsIIszkitRg_EC69OQC_IL6i1goMKYMo-zb0NVasXYNlSbgUt36lS1EDsUCjoXXUzh9RcIq1Yuo1Ac0aAnixrHMb0kNybw4Hr3x5gR3yi50JvtDANkP6L-r_F5WtKi8wcZ8ec&sig=AOD64_3nt83roJVEaMeUGWGMGdzcZWjIRA&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      }
+    },
+    {
+      "position_on_page": 4,
+      "title": "Watch real agents at work",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CLk3Eyxwda_X6Dd_6v8IP8KnVaNaavMWLAcrAlcjUFmQQAiAAYMnWxovEpPwQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAbO9vvADqAMEyAMKqgSxAk_QkIwf_2fa1oH7Vzn4dnO-m9-RUd6NXSnmFJvI6RDmn_Kkga2L8KK7zMpFVJBB5-7Ukw6AGQu99GWFMo8b5Bc8QjKVtItDqFwNuvxLOPIJZREb0FdDlARAzv2uCZgnOgnzrcAsEX31lP8B7hw5vmdtqlvdvDqjsH4AG8Ve0ZBJgF5Uvpk5QsvxiQL3umlCkSGe6Q-D_VdU-JLdhT4zjndqVLyecOPRsXyCC-Be34ePUimwB7BlNMexN28eTxqBdE17JX_YiATLZAtlSiuIiiDbwZTpA5k4ypaPWBFMnIrgnEcBX5TsvoA1pszrdfEm3y5y_JiKjiWOZh_1nKjF-9UjzfqzGQRSHDh8Eu0qvzDYHhC_ROvtdv5JnVxw7pOcUaoPCDqPwx4H5TeDNJAuzUtPiAWMyuKFVJIFBwgTeJ7HpVugBm6AB_-D-UeQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAe-2bECqAe_2bECqAe3obECqAfVqbECqAfn2rECqAfetbEC0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWJD67sTPzZgDYAGaCTdodHRwczovL3d3dy5zYWxlc2ZvcmNlLmNvbS9hZ2VudGZvcmNlL2RlbW9zL2ludGVyYWN0aXZlsQmz2oudnduA68gJAMgJigKYCwG6CzoIAxAFGAQgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBboDBXZpY2Jm0AsS0gwCEAGaDQESqg0CVVPIDQHSDbsCaHR0cHM6Ly93d3cuc2FsZXNmb3JjZS5jb20vYWdlbnRmb3JjZS9kZW1vcy9pbnRlcmFjdGl2ZT9kPTcwMWVkMDAwMDBES2k2dkFBRCZuYz03MDEzeTAwMDAwMjJ1c21BQUEmdXRtX3NvdXJjZT1nb29nbGVkaXNwbGF5bmV0d29yayZ1dG1fbWVkaXVtPWRpc3BsYXkmdXRtX2NhbXBhaWduPWFtZXJfeGNfYWdlbnRmb3JjZV9jcm9zcy1pbmR1c3RyeSZ1dG1fY29udGVudD1lbnRyX3BncC13ZWJydF83MDFlZDAwMDAwREtpNnZBQURfZW5nbGlzaF9pbnRlcmFjdGl2ZS1kZW1vLWxpYnJhcnkmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIyNTYwNjc5MTgwuBP___________8BiBQBsBQDwBWBgIBA0BUB2BUB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF9EBYdz0iUmluhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMItYzwxM_NmAMVX_1PAh3wVBUNEAEYAiAAEgJMHfD_BwE&num=2&cid=CAASqwHkaPNrHHpr1L44Jk-tRzz21t9AYuVD74MF_4AnZPUtHLxgmoYOXHmA2jcMSH9ppjmK2yl48lrmpCRtxjp5PIHxYt5f7RxCzeXsIIszkitRg_EC69OQC_IL6i1goMKYMo-zb0NVasXYNlSbgUt36lS1EDsUCjoXXUzh9RcIq1Yuo1Ac0aAnixrHMb0kNybw4Hr3x5gR3yi50JvtDANkP6L-r_F5WtKi8wcZ8ec&sig=AOD64_0kBxDSlBN8h9Z4h-mS8PH1JedgdA&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Salesforce",
+        "thumbnail": "https://lh5.googleusercontent.com/proxy/XjjoZ8d0TjSVCCHuLwqXLch3aqcNTAeG0Cwulk2_MP0p1POwgpJvsGMq89AF3QBmTggOuagJsLATf7maN7KDqLlwhwjQTd4kqf5QBf9j37SJmESte5r16WcvCU9dUTjNRw"
+      },
+      "description": "No pitch decks here. Just real examples of agents doing real work.",
+      "thumbnail": {
+        "static": "https://lh5.googleusercontent.com/proxy/XjjoZ8d0TjSVCCHuLwqXLch3aqcNTAeG0Cwulk2_MP0p1POwgpJvsGMq89AF3QBmTggOuagJsLATf7maN7KDqLlwhwjQTd4kqf5QBf9j37SJmESte5r16WcvCU9dUTjNRw"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "Redefining Data Engineering",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CrsxEyxwda_X6Dd_6v8IP8KnVaMHKwraLAb-Sv7qDFbCQHxADIABgydbGi8Sk_BCCARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABlYnNhQOoAwTIAwqqBLECT9CQjB__Z9rWgftXOfh2c76b35FR3o1dKeYUm8jpEOaf8qSBrYvworvMykVUkEHn7tSTDoAZC730ZYUyjxvkFzxCMpW0i0OoXA26_Es48gllERvQV0OUBEDO_a4JmCc6CfOtwCwRffWU_wHuHDm-Z22qW928OqOwfgAbxV7RkEmAXlS-mTlCy_GJAve6aUKRIZ7pD4P9V1T4kt2FPjOOd2pUvJ5w49GxfIIL4F7fh49SKbAHsGU0x7E3bx5PGoF0TXslf9iIBMtkC2VKK4iKINvBlOkDmTjKlo9YEUyciuCcRwFflOy-gDWmzOt18SbfLh__mIqHJY4dEcyikMX7pxCol7MZwrLzOHwS7Sq_MNgfBJNDyu1Zyji1XHDuk5xRqg9xV4HQHgflN4M0x2Oed26IBfXY18BWkgUHCBN47PTANqAGboAHhKPfNZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB77ZsQKoB7_ZsQKoB7ehsQKoB9WpsQKoB-fasQKoB961sQLSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRYkPruxM_NmANgAZoJSmh0dHBzOi8vd3d3LnNub3dmbGFrZS5jb20vZW4vcmVkZWZpbmluZy1kYXRhLWVuZ2luZWVyaW5nLWluLXRoZS1hZ2Utb2YtYWkvsQn9lqKOo3mR6MgJAMgJigKYCwG6CzoIAxAFGAQgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBboDBXZpY2Jm0AsS0gwCEAGaDQESqg0CVVPIDQHSDcMCaHR0cHM6Ly93d3cuc25vd2ZsYWtlLmNvbS9lbi9yZWRlZmluaW5nLWRhdGEtZW5naW5lZXJpbmctaW4tdGhlLWFnZS1vZi1haS8_dXRtX3NvdXJjZT1nZGEmdXRtX21lZGl1bT1kaXNwbGF5JnV0bV9jYW1wYWlnbj1uYS11cy1lbi1wcm9zLWRpc3BsYXktZ2RhLWV2Zy1hdWRpZW5jZS1sb29rLWRlbmcmdXRtX2NvbnRlbnQ9Z2RhLWRnaW1hZ2UtZXZnLWViLXJlZGVmaW5pbmctZGF0YS1lbmdpbmVlcmluZy1pbi10aGUtYWdlLW9mLWFpJnV0bV90ZXJtPWMtLXlvdXR1YmUuY29tLTc4MjU4NzUwNzg1OCZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjMyMjExMDM3MzO4E____________wGIFAGwFAPAFYGAgEDQFQHYFQHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXff_OHn0v2Oi6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMItYzwxM_NmAMVX_1PAh3wVBUNEAEYAyAAEgINqvD_BwE&num=3&cid=CAASqwHkaPNrHHpr1L44Jk-tRzz21t9AYuVD74MF_4AnZPUtHLxgmoYOXHmA2jcMSH9ppjmK2yl48lrmpCRtxjp5PIHxYt5f7RxCzeXsIIszkitRg_EC69OQC_IL6i1goMKYMo-zb0NVasXYNlSbgUt36lS1EDsUCjoXXUzh9RcIq1Yuo1Ac0aAnixrHMb0kNybw4Hr3x5gR3yi50JvtDANkP6L-r_F5WtKi8wcZ8ec&sig=AOD64_2x184-gTztY2ofzYauCE4T5gF0Zw&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Snowflake",
+        "thumbnail": "https://lh5.googleusercontent.com/proxy/4fzK8iyY4H5Bz2vgUj-1XQOdTxT1RSuD0PJ-J9SqHmVAkaS871v6MNSyh5mLmZ3wJCIUkzm0vIoi4hQYCwG1cotT8XE0f_RXXfCLd-jzz7M7KyJlM-_Yn-Rq8UTXrkNRCA"
+      },
+      "description": "Data Engineers Are Key to AI Success. Learn About Their Growing Influence and Challenges.",
+      "thumbnail": {
+        "static": "https://lh5.googleusercontent.com/proxy/4fzK8iyY4H5Bz2vgUj-1XQOdTxT1RSuD0PJ-J9SqHmVAkaS871v6MNSyh5mLmZ3wJCIUkzm0vIoi4hQYCwG1cotT8XE0f_RXXfCLd-jzz7M7KyJlM-_Yn-Rq8UTXrkNRCA"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "Copilot can help take on complex work in less time.",
+      "link": "https://www.youtube.com/watch?v=TACqDmz2zpI",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=TACqDmz2zpI",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CUpojyxwda_X6Dd_6v8IP8KnVaK_3qM2LAYKH3u_BFmQQBCAAYMnWxovEpPwQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAenqov1DqAMEyAMKqgTVAk_QkIwf_2fa1oH7Vzn4dnO-m9-RUd6NXSnmFJvI6RDmn_Kkga2L8KK7zMpFVJBB5-7Ukw6AGQu99GWFMo8b5Bc8QjKVtItDqFwNuvxLOPIJZREb0FdDlARAzv2uCZgnOgnzrcAsEX31lP8B7hw5vmdtqlvdvDqjsH4AG8Ve0ZBJgF5Uvpk5QsvxiQL3umlCkSGe6Q-D_VdU-JLdhT4zjndqVLyecOPRsXyCC-Be34ePUimwB7BlNMexN28eTxqBdE17JX_YiATLZAtlSiuIiiDbwZTpA5k4ypaPWBFMnIrgnEcBX5TsvoA1pszrdfEm3y5g8JiKjiWORBGc4ZfX-ECmYal-AZtQ4h_kGw-2epU3Wc6u0E0441gyMmLQ5mThw6QsxUeM2pgV5ZtlqZ2KZkHdIht6EwG6b6OVtCczucrVoIl8MeEQhd3o5TEHCgUGYzc_MjUXiAWT-dTnWpIFCAgTeM-H54IfoAahAYAH6aLz3B6QBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAfVzhuoB77ZsQKoB7_ZsQKoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxApIIC1RBQ3FEbXoyenBJqAgB0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWJD67sTPzZgDYAGaCThodHRwczovL3d3dy5taWNyb3NvZnQuY29tL2VuLXVzL2NvcGlsb3Qvd29yay9pbmRpdmlkdWFsc7EJVJq6uxNNZVDICRfICY8ByAnCAcgJlwK6CzoIAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBA4ACAYgCBboDBXZpY2Jm0AsS4AsBogxFYiIKIGNvbS5taWNyb3NvZnQuYXp1cmVhdXRoZW50aWNhdG9yahoKGGNvbS5taWNyb3NvZnQuYXBwbWFuYWdlcngAiAEA0gwCEAGaDQESqg0CVVPIDQHSDcoHaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL041NzI2MDguNDEwMTAzNllPVVRVQkVWSUFEVjM2MEFVL0IzNjk5NDkxOC40NjA3MDU2MzM7ZGNfdHJrX2FpZD02NTU2NDQ1NzM7ZGNfdHJrX2NpZD0yNjg4NTQ4NzY7ZGNfZGJtX3Rva2VuPUFPamVMTkVBQUFBOENqUUtEQWdBRlFBQUFBQWRBQUFBQUJJTUNBQVZBQUFBQUIwQUFBQUFJaFFJa19uVTUxcW9Bcy1INTRJZnNBS3BzUDdyQTBBN0VLSEFfN0lkZ1dDQVVYaVNDRjQzUkc1UElzTTJDUT09O2RjX2xhdD07ZGNfcmRpZD07dGFnX2Zvcl9jaGlsZF9kaXJlY3RlZF90cmVhdG1lbnQ9O3RmdWE9O2x0ZD07ZGNfdGR2PTE7O2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0JwaEpZN1VQZllvbEwzUVg2cGZ5YlRJWFlKR1ZIX2ZYQXRhWlJZNDYydkNLdW55TXFaZ0RGS1BYbzhsbWRhUE5fQlp5Q1BxN2thUXhLcXF3O2Vwcz1BSGFzOGNBREhYdUZ6M3BSZWh0MEJtcDQtLUdmVUZOcWJPTTA5bUZ1UEJDMGFsc0VrQ0RVcHJuUng1N180ZTdkM0k1YUgyZDhVWTFSUWtOQU0yM3d1MVNYWUZTVl9KZWoxS1p2d3Z4X21kblRJUWU5QUpJO2NpZD1DQUVTbWdIZzlxb0JrbmhXQlRqbTVkRjVhWEZLak5uV2RjaHl0bThXdENlSVNtWFlHNFptZjE1MXJBNXBkNkdZeUxXSklSWmJ3OU1ETEUza1V1RGQtWlM2SkZ2S3VFQWRaOHpwdUJDNkNfQ1ZEbGdFT01Ub0E4TDJjTjVEVThTVnhiU3hQTlJYMzB0Y29TdVBvOVUxZElORDMtVHA5cFhlT1Y2N0xfU1dHclZIMzM4VUU3bVlYaGt3WWhzVzVpRjI4SjNHRFVPSnZrb2FaM29fcUZxZjtkY19wdWJpZD02P2h0dHBzOi8vd3d3Lm1pY3Jvc29mdC5jb20vZW4tdXMvY29waWxvdC93b3JrL2luZGl2aWR1YWxzP09DSUQ9QUlEY21tbDVhcmpvem5fT0xBXzM2OTk0OTE4XzQ2MDcwNTYzM18yNjg4NTQ4NzYmc2l0ZUlEPTEwNjU3OTU1JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yNDM3NjU4OTQ1ObATsov9JrgT____________AYgUAbAUA8AVgYCAQNAVAdgVAZgWAagWAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqReEBiHR0xxMXroXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMItYzwxM_NmAMVX_1PAh3wVBUNEAEYBCAAEgK3mfD_BwE&num=4&cid=CAASqwHkaPNrHHpr1L44Jk-tRzz21t9AYuVD74MF_4AnZPUtHLxgmoYOXHmA2jcMSH9ppjmK2yl48lrmpCRtxjp5PIHxYt5f7RxCzeXsIIszkitRg_EC69OQC_IL6i1goMKYMo-zb0NVasXYNlSbgUt36lS1EDsUCjoXXUzh9RcIq1Yuo1Ac0aAnixrHMb0kNybw4Hr3x5gR3yi50JvtDANkP6L-r_F5WtKi8wcZ8ec&ad_cpn=%5BCPN%5D&sig=AOD64_1lmOJU-Jf0_WOSvEGHvdKg1X3BoQ&ctype=110&video_id=TACqDmz2zpI&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Microsoft Copilot",
+        "thumbnail": "https://yt3.ggpht.com/proxy/QZsKF8uymkSSgcIQLIQR24pXjFAAm9dvPTDfUaFKTKVhufA2nyuKNgKVJ73VlYIcXjZEP9v4jeIWvI_odsUd2vLGbwu2LBXFzREk6wueOsaeosEuFlEckTDTqpmm9hHvSVQiZIKMrYJzz_HqIvZPEstVdqmRJvG1lrA307PP6MnUFR6Utes5ybs3BElWa4CfsoUiaChSBwkQDXJf0MefcdVXul4Z5ziGzUlo9MDI4y5V8ofhmMJC2VZqMKUUHkKMYci6=w68-h68-nd"
+      },
+      "description": "Intelligence Built for Work",
+      "thumbnail": {
+        "static": "https://tpc.googlesyndication.com/simgad/16640424065469916674"
+      }
+    },
+    {
+      "position_on_page": 19,
+      "title": "Go from doc to deck in seconds.",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C6xqtyxwda_X6Dd_6v8IP8KnVaKD-hu6KAfj4uvbrFmQQBSAAYMnWxovEpPwQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAfq9k7UCqAMEyAMKqgSyAk_QkIwf_2fa1oH7Vzn4dnO-m9-RUd6NXSnmFJvI6RDmn_Kkga2L8KK7zMpFVJBB5-7Ukw6AGQu99GWFMo8b5Bc8QjKVtItDqFwNuvxLOPIJZREb0FdDlARAzv2uCZgnOgnzrcAsEX31lP8B7hw5vmdtqlvdvDqjsH4AG8Ve0ZBJgF5Uvpk5QsvxiQL3umlCkSGe6Q-D_VdU-JLdhT4zjndqVLyecOPRsXyCC-Be34ePUimwB7BlNMexN28eTxqBdE17JX_YiATLZAtlSiuIiiDbwZTpA5k4ypaPWBFMnIrgnEcBX5TsvoA1pszrdfEm3y57zZiKjiWOJ0-97YrF--hui0F_3JB2VteZwueyLxjy0yCyExnz7dVYjK5rz7i-UaYb3Ujh6ewWxzeNIhNHvye9wogFzcudjVuSBQgIE3ijiuPgAaAGboAH7sHsygGQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAe-2bECqAe_2bECqAe3obECqAfVqbECqAfn2rECqAfetbEC0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWJD67sTPzZgDYAGaCTRodHRwczovL3d3dy5hdGxhc3NpYW4uY29tL3NvZnR3YXJlL2NvbmZsdWVuY2Uvc2xpZGVzsQmwh2ba-7XLb8gJAMgJigKYCwG6CzoIAxAFGAQgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBboDBXZpY2Jm0AsSogxIYh4KHGNvbS5hdGxhc3NpYW4uY29uZmx1ZW5jZS5hcHBqIQofY29tLmF0bGFzc2lhbi5hbmRyb2lkLmppcmEuY29yZXgAiAEA0gwCEAGaDQESqg0CVVPIDQHSDdwCaHR0cHM6Ly93d3cuYXRsYXNzaWFuLmNvbS9zb2Z0d2FyZS9jb25mbHVlbmNlL3NsaWRlcz91dG1fc291cmNlPWdvb2dsZSZ1dG1fbWVkaXVtPXBhaWQtZGlzcGxheSZ1dG1fY2FtcGFpZ249UDpjb25mbHVlbmNlfE86cHBtfFY6ZGVtYW5kZ2VufEc6dXN8TDplbnxGOmF3YXJlfFQ6cHJvc3BlY3Rpbmd8WjpkZW1hbmRnZW58STppbWMtY29uZmx1ZW5jZS1zbGlkZXN8QTphbGxhfEQ6YWxsZCZ1dG1fY29udGVudD17YWRncm91cG5hbWV9X2ltYWdlLWNvcmUtYnJhbmQtZGVmYXVsdC1zbGlkZXMtbXVsdGktbmEtcG9saXNoZWQtbWFraW5nYWRlY2smZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0NDU1Mzc0Mjg1uBP___________8BsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF76Da0AfithruhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMItYzwxM_NmAMVX_1PAh3wVBUNEAEYBSAAEgJhjvD_BwE&num=5&cid=CAASqwHkaPNrHHpr1L44Jk-tRzz21t9AYuVD74MF_4AnZPUtHLxgmoYOXHmA2jcMSH9ppjmK2yl48lrmpCRtxjp5PIHxYt5f7RxCzeXsIIszkitRg_EC69OQC_IL6i1goMKYMo-zb0NVasXYNlSbgUt36lS1EDsUCjoXXUzh9RcIq1Yuo1Ac0aAnixrHMb0kNybw4Hr3x5gR3yi50JvtDANkP6L-r_F5WtKi8wcZ8ec&sig=AOD64_2o55dxNjAab2jP6UueTgkW7YFjwg&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Atlassian",
+        "thumbnail": "https://lh4.googleusercontent.com/proxy/kugWmQFUd8cnQf2hPNsd5mOybooVhLeytsWQxLIiUz76xLvEAGHaZimFHL0HrfLrjsLKYZ5JYtHwymIvFHHMaoBDQlUMXL_uM-kWB9u4_0bXi_WKeSSTjQPB6dRYhHdVlIM"
+      },
+      "description": "Stop rebuilding your doc slide by slide. Let Rovo in Confluence create the deck for you.",
+      "thumbnail": {
+        "static": "https://lh4.googleusercontent.com/proxy/kugWmQFUd8cnQf2hPNsd5mOybooVhLeytsWQxLIiUz76xLvEAGHaZimFHL0HrfLrjsLKYZ5JYtHwymIvFHHMaoBDQlUMXL_uM-kWB9u4_0bXi_WKeSSTjQPB6dRYhHdVlIM"
+      }
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 2,
+      "title": "Spark Kafka Cassandra | End to End Streaming Project",
+      "link": "https://www.youtube.com/watch?v=wNnTNTVdglM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=wNnTNTVdglM",
+      "video_id": "wNnTNTVdglM",
+      "channel": {
+        "name": "Data Engineering",
+        "channel_id": "UC9xghV-TcBwGvK-aEMhpt5w",
+        "link": "https://www.youtube.com/@dataengineeringtamil",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/X3DYIN4rhQElqZYEjyh-wrox6JLlcQ-SV8-gy_SgWKXY6sShS7lNRbhr3eB6CU1iZk8ojJEB8DI=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4y ago",
+      "views": 98374,
+      "length": "30:51",
+      "description": "SparkStreaming #Kafka #Cassandra | End to End Streaming Project Spark Installation Video - https://bit.ly/3uCMtV9 Kafka ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/wNnTNTVdglM/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj98JOQBhjg6gQg4KgB&rs=AOn4CLBWoXYFRqA7Ud_h-qe1h18DdKZZIQ"
+      }
+    },
+    {
+      "position_on_page": 3,
+      "title": "Real-Time Traffic Data Engineering Project | Kafka + Spark + Delta Lake",
+      "link": "https://www.youtube.com/watch?v=yBc_UVnVhfY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=yBc_UVnVhfY",
+      "video_id": "yBc_UVnVhfY",
+      "channel": {
+        "name": "Data with Jay",
+        "channel_id": "UCGa6G29zQLjG-sVs-fufUCA",
+        "link": "https://www.youtube.com/@Data_with_Jay",
+        "thumbnail": "https://yt3.ggpht.com/ePS4jCnFiSyfHRAELwFZIAqRyRwaw0aJwkF--6bqd-DCScv2zTdnaRH2ET6CzCK60deASj2k=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "8mo ago",
+      "views": 9581,
+      "length": "4:26:16",
+      "description": "I built a complete End-to-End Real-Time Traffic Data Engineering Project using Kafka, PySpark, and Delta Lake, This project ...",
+      "extensions": [
+        "How-to"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/yBc_UVnVhfY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjPlPvNBhjg6gQg4KgB&rs=AOn4CLCx6Gg_cY-1Dk1xx4bcTLK7cK-sig",
+        "rich": "https://i.ytimg.com/an_webp/yBc_UVnVhfY/mqdefault_6s.webp?du=3000&sqp=COyH9NgG&rs=AOn4CLDXtrpUKWuIH1FfnlDxl1UqSXeIWg"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/yBc_UVnVhfY/hqdefault.jpg",
+          "time_start": 0
+        },
+        {
+          "title": "Project Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/yBc_UVnVhfY/hqdefault.jpg",
+          "time_start": 42
+        },
+        {
+          "title": "Architecture Overview",
+          "thumbnail": "https://i.ytimg.com/vi/yBc_UVnVhfY/hqdefault.jpg",
+          "time_start": 130
+        },
+        {
+          "title": "Infra Setup",
+          "thumbnail": "https://i.ytimg.com/vi/yBc_UVnVhfY/hqdefault.jpg",
+          "time_start": 480
+        },
+        {
+          "title": "Data Source Setup",
+          "thumbnail": "https://i.ytimg.com/vi/yBc_UVnVhfY/hqdefault.jpg",
+          "time_start": 2280
+        },
+        {
+          "title": "Bronze Transformation",
+          "thumbnail": "https://i.ytimg.com/vi/yBc_UVnVhfY/hqdefault.jpg",
+          "time_start": 4471
+        },
+        {
+          "title": "Silver Transformation",
+          "thumbnail": "https://i.ytimg.com/vi/yBc_UVnVhfY/hqdefault.jpg",
+          "time_start": 7548
+        },
+        {
+          "title": "Gold Transformation",
+          "thumbnail": "https://i.ytimg.com/vi/yBc_UVnVhfY/hqdefault.jpg",
+          "time_start": 10276
+        },
+        {
+          "title": "Hive Meta store Initialization",
+          "thumbnail": "https://i.ytimg.com/vi/yBc_UVnVhfY/hqdefault.jpg",
+          "time_start": 12342
+        },
+        {
+          "title": "Power BI Connection",
+          "thumbnail": "https://i.ytimg.com/vi/yBc_UVnVhfY/hqdefault.jpg",
+          "time_start": 13900
+        },
+        {
+          "title": "Dashboard Creation",
+          "thumbnail": "https://i.ytimg.com/vi/yBc_UVnVhfY/hqdefault.jpg",
+          "time_start": 14448
+        }
+      ]
+    },
+    {
+      "position_on_page": 5,
+      "title": "End-to-End Spark Streaming Project | Databricks + Kafka + PostgreSQL + Real-Time Dashboard",
+      "link": "https://www.youtube.com/watch?v=SsE5ZfxtiOI",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=SsE5ZfxtiOI",
+      "video_id": "SsE5ZfxtiOI",
+      "channel": {
+        "name": "DataBeli",
+        "channel_id": "UC0-9Czb5dLSHBqrwm1QgejA",
+        "link": "https://www.youtube.com/@DataBeli",
+        "thumbnail": "https://yt3.ggpht.com/w50fQQPxmjbHJX2C5wDbfnrL9Vn6tzmyGBQEx-km7-HT6svDqw_h2DKli3Y0VTsHI9Ukjds38A=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5mo ago",
+      "views": 88080,
+      "length": "4:40:04",
+      "description": "Learn Spark Structured Streaming by building a complete real-world Data Engineering project from scratch! In this hands-on ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiXgsLSBhjg6gQg4KgB&rs=AOn4CLAT7F8d2Eix1C9LGxoA6raY8YxHTA"
+      },
+      "chapters": [
+        {
+          "title": "Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCJ7ocB3IxZd-xEFiH7dwuZWUTBeQ",
+          "time_start": 0
+        },
+        {
+          "title": "What is Stream Processing",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_150833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDRtAuRg8IXurbWR9RWNoUD2kIeWg",
+          "time_start": 143
+        },
+        {
+          "title": "FinGuard - Fraud Detection Use Case",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_311933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDzhTTxlqfsZvVg0zw7bGPF75VfSA",
+          "time_start": 311
+        },
+        {
+          "title": "Overall Project Architecture",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_488800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBzHj1UF-N4U1gQTervynp1by0zig",
+          "time_start": 484
+        },
+        {
+          "title": "Kafka Architecture",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_710366.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAIY20asYW1CdbSwxeWicYR1BpEcQ",
+          "time_start": 710
+        },
+        {
+          "title": "Confluent Kafka Setup",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_1176800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCVLLxlyMXF6d6eX06fi8GTbzquZg",
+          "time_start": 1176
+        },
+        {
+          "title": "Kafka Producer Setup",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_1642166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCmyaHKLkwVqOlMZb8rwrdQTlJ_Xw",
+          "time_start": 1637
+        },
+        {
+          "title": "Spark - Kafka data connection",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_1957166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBGV-vxzCMsB3vHI4NUGcxw6sNKWg",
+          "time_start": 1949
+        },
+        {
+          "title": "Spark Streaming - Kafka data consumption",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_3093133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOieaiiZsF07pmKjF8L93Va_PUhQ",
+          "time_start": 3087
+        },
+        {
+          "title": "Spark Streaming - Trigger Types",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_3482066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB9_4JtYBE2vu24nC1aBdcv0HdVCg",
+          "time_start": 3462
+        },
+        {
+          "title": "Secret Scope Setup",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_4122033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAi0D4j7Qj81Tad7HlvBUmhKUGlTg",
+          "time_start": 4121
+        },
+        {
+          "title": "Kafka connection Lakeflow Spark Declarative Pipeline",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_4731066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCuKIbu3Wqy_bc4nEE3vxWba6ogaQ",
+          "time_start": 4721
+        },
+        {
+          "title": "Streaming transactions - load bronze to silver",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_5706066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAU3WrfV-NAJ72JD8G49PCYpONpvw",
+          "time_start": 5680
+        },
+        {
+          "title": "Postgres SQL Setup",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_7072933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDrEpck4hXxa0AOeJaAlHJbsENsaQ",
+          "time_start": 7070
+        },
+        {
+          "title": "Ingest historical data from Postgres using Lakeflow Connect",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_7361033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDw_yQtn14W_emYHnrz5eGAgCeIQQ",
+          "time_start": 7340
+        },
+        {
+          "title": "Customer data - bronze to silver ingestion",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_7900000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDQ3h5Kv9VLMCDFKUzFjL5UJOex7w",
+          "time_start": 7900
+        },
+        {
+          "title": "Stream-Static Join",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_8919866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD5EPlDmJeZX-zb6je88rBQGMB8NQ",
+          "time_start": 8912
+        },
+        {
+          "title": "Gmail SMTP App password set up",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_9965800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA6JGOYHyVFO9AFQ5GuYxx_PiW0xQ",
+          "time_start": 9942
+        },
+        {
+          "title": "Real time alert using SDP pipeline",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_10410900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCGLipwf4QG38rb8x7reSzROSqTsA",
+          "time_start": 10404
+        },
+        {
+          "title": "Streaming JSON files setup",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_11374233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBspgyaier0c-820hP0P_z28Lj8-A",
+          "time_start": 11350
+        },
+        {
+          "title": "Streaming file ingestion using Auto Loader",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_11717300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDL5GpVZJkMn8Kw1LvM82bEDo_QJQ",
+          "time_start": 11717
+        },
+        {
+          "title": "SDP - Streaming files load source to bronze",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_12196200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD_Z2F-jOfuBJBLeConxkmCmNBnug",
+          "time_start": 12195
+        },
+        {
+          "title": "fraud watchlist - bronze to silver load",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_12747133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBPFT_zmNnQW-Oxi1vL5uHl5685CA",
+          "time_start": 12745
+        },
+        {
+          "title": "Stateless vs Stateful stream processing",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_13193133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDjXD2JH9xOZfEbq86TIRu-IYK_nA",
+          "time_start": 13164
+        },
+        {
+          "title": "Using watermark in streaming",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_13411066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDNVeDXAcf8WD-ne9kFAeiJisS2RQ",
+          "time_start": 13395
+        },
+        {
+          "title": "Stream Stream Join",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_13633033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA7zx87HhH-5f6HH_qp6JgYqb5I1Q",
+          "time_start": 13633
+        },
+        {
+          "title": "Email alert for fraud watchlist",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_14155100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDDv3aOXl9cNF-5yAHbNHOc8lXnLw",
+          "time_start": 14144
+        },
+        {
+          "title": "Types of windows in Streaming data",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_14733966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAAXUCSarJfaxUeo5k5cqz9PET7jg",
+          "time_start": 14732
+        },
+        {
+          "title": "Aggregations on Streaming Data",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_14928933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA947hY80VwVx7Mmsnk1WDEc1SYyw",
+          "time_start": 14926
+        },
+        {
+          "title": "End to End Streaming Data Flow",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_15646966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDHvBlb6_nntD-8DYGP41BwD3KbCQ",
+          "time_start": 15634
+        },
+        {
+          "title": "Dashboard with near real time data refresh",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_15904900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC2Rz4Coiz0-l6-dl-SrOZ7n3WHqA",
+          "time_start": 15901
+        },
+        {
+          "title": "End to End orchestration with Lakeflow jobs",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_16425333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBJ1_yonV0IUX8w3a_seC_IIO1XaA",
+          "time_start": 16425
+        },
+        {
+          "title": "Conclusion",
+          "thumbnail": "https://i.ytimg.com/vi/SsE5ZfxtiOI/hqdefault_16695866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCYbY8v4wXv5e9h7fTi3T_1YXe5Fg",
+          "time_start": 16680
+        }
+      ]
+    },
+    {
+      "position_on_page": 9,
+      "title": "1.2 Billion Records Per Hour High Performance Kafka and Spark - End to End Data Engineering Project",
+      "link": "https://www.youtube.com/watch?v=d6AFh31fO7Y",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=d6AFh31fO7Y",
+      "video_id": "d6AFh31fO7Y",
+      "channel": {
+        "name": "CodeWithYu",
+        "channel_id": "UCAEOtPgh29aXEt31O17Wfjg",
+        "link": "https://www.youtube.com/@CodeWithYu",
+        "thumbnail": "https://yt3.ggpht.com/O14zEMejyawhs2WVfsKt9SqYaH4eFDolwsh4Ij_U_MdMsWCmPmtt671QR9DcebcKATa05Gqa=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 24452,
+      "length": "2:17:32",
+      "description": "PART 2: https://youtu.be/I2K6uCpxL8E Ever wondered how to process 1 billion records per hour seamlessly? In this video, we ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/d6AFh31fO7Y/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjUjbm6Bhjg6gQg4KgB&rs=AOn4CLAZLQho3Fs4LB77zYKqHQDuRJYAOg",
+        "rich": "https://i.ytimg.com/an_webp/d6AFh31fO7Y/mqdefault_6s.webp?du=3000&sqp=COqL9NgG&rs=AOn4CLAuFqpZr37tIXAQIUHa1yXMdKcv3g"
+      },
+      "chapters": [
+        {
+          "title": "Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/d6AFh31fO7Y/hqdefault_15300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCqoKCBrjsEPMEBe-qHSOIJQsawcA",
+          "time_start": 0
+        },
+        {
+          "title": "High Level Architecture Whiteboard",
+          "thumbnail": "https://i.ytimg.com/vi/d6AFh31fO7Y/hqdefault_152133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB9uNQBauwXseig2sgsak3wYdpFQQ",
+          "time_start": 151
+        },
+        {
+          "title": "Data Storage Estimation with workings!",
+          "thumbnail": "https://i.ytimg.com/vi/d6AFh31fO7Y/hqdefault_794100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCwGmkf-Kt4hkvmzy1_6OLa_9rfxA",
+          "time_start": 775
+        },
+        {
+          "title": "Clean Architecture",
+          "thumbnail": "https://i.ytimg.com/vi/d6AFh31fO7Y/hqdefault_1773933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC3PPfz6HSskxmJynYDVIfwrbx3BQ",
+          "time_start": 1773
+        },
+        {
+          "title": "System Architecture",
+          "thumbnail": "https://i.ytimg.com/vi/d6AFh31fO7Y/hqdefault_1844066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDqn29bw52TNbFbFX6p4-cPJxXw2A",
+          "time_start": 1839
+        },
+        {
+          "title": "System Architecture Setup and Coding",
+          "thumbnail": "https://i.ytimg.com/vi/d6AFh31fO7Y/hqdefault_2214833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLArTuJODQpzFdB4If0bCorFtAmNOA",
+          "time_start": 2187
+        },
+        {
+          "title": "Python Producer",
+          "thumbnail": "https://i.ytimg.com/vi/d6AFh31fO7Y/hqdefault_3517300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAMCPCWZOtybEiK4NQ2kJyjFzqm2g",
+          "time_start": 3501
+        },
+        {
+          "title": "Java Producer (yay! 😁)",
+          "thumbnail": "https://i.ytimg.com/vi/d6AFh31fO7Y/hqdefault_5372766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBXP_LF0HEjecBBe5PgIp_CohyDFw",
+          "time_start": 5367
+        },
+        {
+          "title": "300,000 records per second!",
+          "thumbnail": "https://i.ytimg.com/vi/d6AFh31fO7Y/hqdefault_5612000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDyuzSMnos2Sh0_LKtdkhVHezwVfg",
+          "time_start": 5597
+        },
+        {
+          "title": "Apache Spark Consumer",
+          "thumbnail": "https://i.ytimg.com/vi/d6AFh31fO7Y/hqdefault_5794400.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAXtB9FCTiIcn1RqazBnXkzHrxvEQ",
+          "time_start": 5781
+        },
+        {
+          "title": "Spark Job Optimisation and Statistics",
+          "thumbnail": "https://i.ytimg.com/vi/d6AFh31fO7Y/hqdefault_7458133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBiSDbkqaMnmFO1eR10AMBtlTYj7g",
+          "time_start": 7430
+        },
+        {
+          "title": "Cluster Health issues",
+          "thumbnail": "https://i.ytimg.com/vi/d6AFh31fO7Y/hqdefault_8137100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDWPMYsPOZ0I5Wn9skxyZeLV7qTjQ",
+          "time_start": 8126
+        },
+        {
+          "title": "Part 1 Outro",
+          "thumbnail": "https://i.ytimg.com/vi/d6AFh31fO7Y/hqdefault_8153000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAdjdHLlq5XFQx0ZSUKDlLWz6QPeA",
+          "time_start": 8138
+        }
+      ]
+    },
+    {
+      "position_on_page": 10,
+      "title": "Kafka Tutorial for Beginners | Everything you need to get started",
+      "link": "https://www.youtube.com/watch?v=QkdkLdMBuL0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=QkdkLdMBuL0",
+      "video_id": "QkdkLdMBuL0",
+      "channel": {
+        "name": "TechWorld with Nana",
+        "channel_id": "UCdngmbVKX1Tgre699-XLlUA",
+        "link": "https://www.youtube.com/@TechWorldwithNana",
+        "thumbnail": "https://yt3.ggpht.com/ZAuMKdMcyV3mhX857oCGWzQAQ4AqZhiDIO76MTC_DqckrujSNg5Mh2AQh6ngWYv7bzfu7TBoj24=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 1588695,
+      "length": "18:33",
+      "description": "Step by Step DevOps Roadmap PDF: https://bit.ly/4jv2qDH Apache Kafka Tutorial | Everything you need to know: What is Kafka, ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/QkdkLdMBuL0/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiA_oa-Bhjg6gQg4KgB&rs=AOn4CLAgV6OvjnBQWf7fgaRA0bESAeu1vw",
+        "rich": "https://i.ytimg.com/an_webp/QkdkLdMBuL0/mqdefault_6s.webp?du=3000&sqp=CKGi9NgG&rs=AOn4CLAn3izOpA5nbKNI4WnQ40RF-hoBKA"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/QkdkLdMBuL0/hqdefault_4866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAzyriQoXBVAXPn_rYXcO2jT04qtw",
+          "time_start": 0
+        },
+        {
+          "title": "Without Kafka Broker",
+          "thumbnail": "https://i.ytimg.com/vi/QkdkLdMBuL0/hqdefault_81933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDu3Ew9ft13v9QEdv_yvQIMOOQD6A",
+          "time_start": 56
+        },
+        {
+          "title": "What is Kafka, Main Concepts",
+          "thumbnail": "https://i.ytimg.com/vi/QkdkLdMBuL0/hqdefault_205933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDleMu4Cr43hF0LaSTOwi8yswyBdg",
+          "time_start": 185
+        },
+        {
+          "title": "Is Kafka a Replacement for Database?",
+          "thumbnail": "https://i.ytimg.com/vi/QkdkLdMBuL0/hqdefault_545766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAlvHtXN14G_lO7NhbuPFvaPsW1Rg",
+          "time_start": 532
+        },
+        {
+          "title": "Real-Time Processing - Stream API",
+          "thumbnail": "https://i.ytimg.com/vi/QkdkLdMBuL0/hqdefault_627233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDHLuG7lkyMnsLk9pvg48feR3E9ZA",
+          "time_start": 607
+        },
+        {
+          "title": "Partitions",
+          "thumbnail": "https://i.ytimg.com/vi/QkdkLdMBuL0/hqdefault_720766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDaA-Qv7NETwbyLHdgCuPq4qHVSxw",
+          "time_start": 700
+        },
+        {
+          "title": "Consumer Groups",
+          "thumbnail": "https://i.ytimg.com/vi/QkdkLdMBuL0/hqdefault_805200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAKO_LKK8dH5aEnrQPzI35nvV_2Xg",
+          "time_start": 802
+        },
+        {
+          "title": "Kafka Broker",
+          "thumbnail": "https://i.ytimg.com/vi/QkdkLdMBuL0/hqdefault_913133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCmGGJ2uJTtm2V5NY5Tc725TQ5N7w",
+          "time_start": 907
+        },
+        {
+          "title": "Kafka vs Standard Message Broker",
+          "thumbnail": "https://i.ytimg.com/vi/QkdkLdMBuL0/hqdefault_968200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBVBxn-JnLcJjCdn53POp2AaK1MNQ",
+          "time_start": 940
+        },
+        {
+          "title": "Zookeeper and KRaft",
+          "thumbnail": "https://i.ytimg.com/vi/QkdkLdMBuL0/hqdefault_1077066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAzWMTYkiIxZa5EH9zEsL0yWb_iQw",
+          "time_start": 1062
+        }
+      ]
+    },
+    {
+      "position_on_page": 11,
+      "title": "Apache Spark in 100 Seconds",
+      "link": "https://www.youtube.com/watch?v=IELMSD2kdmk",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=IELMSD2kdmk",
+      "video_id": "IELMSD2kdmk",
+      "channel": {
+        "name": "Fireship",
+        "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+        "link": "https://www.youtube.com/@Fireship",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/3fPNbkf_xPyCleq77ZhcxyeorY97NtMHVNUbaAON_RBDH9ydL4hJkjxC8x_4mpuopkB8oI7Ct6Y=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 619155,
+      "length": "3:20",
+      "description": "Try Brilliant free for 30 days https://brilliant.org/fireship You'll also get 20% off an annual premium subscription. Learn the basics of ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/IELMSD2kdmk/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi91_K5Bhjg6gQg4KgB&rs=AOn4CLC1ZTGrGbGn-CPXiPin7JvIwSJDFg",
+        "rich": "https://i.ytimg.com/an_webp/IELMSD2kdmk/mqdefault_6s.webp?du=3000&sqp=CKqa9NgG&rs=AOn4CLCCKOjRVhdapILlbvLZ0CfIHfXMMA"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to Spark",
+          "thumbnail": "https://i.ytimg.com/vi/IELMSD2kdmk/hqdefault_12200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAuWKeLlhJr-LEOosUcsNOJCzj4yA",
+          "time_start": 0
+        },
+        {
+          "title": "In-memory processing power",
+          "thumbnail": "https://i.ytimg.com/vi/IELMSD2kdmk/hqdefault_38033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAuCvQjcgsBB-Ln4ocnzakT-ftKjQ",
+          "time_start": 37
+        },
+        {
+          "title": "Data analysis in practice",
+          "thumbnail": "https://i.ytimg.com/vi/IELMSD2kdmk/hqdefault_63866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCwMkfIadtY0YTtjKVUCSeEt3KVCw",
+          "time_start": 60
+        },
+        {
+          "title": "Machine learning with MLlib",
+          "thumbnail": "https://i.ytimg.com/vi/IELMSD2kdmk/hqdefault_148966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLASKmcoJNlG5leqvY2p1tbUlN3mIA",
+          "time_start": 125
+        },
+        {
+          "title": "Final thoughts and resources",
+          "thumbnail": "https://i.ytimg.com/vi/IELMSD2kdmk/hqdefault_159033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDmOJvA3y6ZIwwE9Wt-EpH3K6SOYg",
+          "time_start": 152
+        }
+      ]
+    },
+    {
+      "position_on_page": 12,
+      "title": "The five levels of Apache Spark - Data Engineering",
+      "link": "https://www.youtube.com/watch?v=9TibcMalgh0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=9TibcMalgh0",
+      "video_id": "9TibcMalgh0",
+      "channel": {
+        "name": "DataExpert",
+        "channel_id": "UCAq9f7jFEA7Mtl3qOZy2h1A",
+        "link": "https://www.youtube.com/@EcZachly_",
+        "thumbnail": "https://yt3.ggpht.com/qxcPhn_hMUsixQOyibbUBDakTbgZ7BOXKoZTXwTDvqKsyDKyiGdZZjCNwZqmcBOcIFEwDuB_=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 72716,
+      "length": "3:00",
+      "description": "Apache Spark has levels to it: - Level 0 You can run spark-shell or pyspark, it means you can start - Level 1 You understand the ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/9TibcMalgh0/hq720_2.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhyIEYoOjAP&rs=AOn4CLBkQ8QWaABAN2w7UBARAUCC2Htp1w",
+        "rich": "https://i.ytimg.com/an_webp/9TibcMalgh0/mqdefault_6s.webp?du=3000&sqp=CP6a9NgG&rs=AOn4CLAAY4mrSGBJBXTvGme4DUG-eeto6g"
+      },
+      "chapters": [
+        {
+          "title": "Spark installation",
+          "thumbnail": "https://i.ytimg.com/vi/9TibcMalgh0/hqdefault_1000.jpg?sqp=-oaymwE2CNACELwBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhyIEYoOjAP&rs=AOn4CLDKC62KB-6oQObsGpMQJnuS2NpPiA",
+          "time_start": 0
+        },
+        {
+          "title": "Spark fundamentals",
+          "thumbnail": "https://i.ytimg.com/vi/9TibcMalgh0/hqdefault_23866.jpg?sqp=-oaymwE2CNACELwBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhyIEYoOjAP&rs=AOn4CLBNMZQkG9-z8Bgki3B5QL8jxDYfAg",
+          "time_start": 9
+        },
+        {
+          "title": "Query optimization",
+          "thumbnail": "https://i.ytimg.com/vi/9TibcMalgh0/hqdefault_48800.jpg?sqp=-oaymwE2CNACELwBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhyIEYoOjAP&rs=AOn4CLC83IGnMcHlom1e7aPUeWV5kR5Ydg",
+          "time_start": 44
+        },
+        {
+          "title": "Performance tuning",
+          "thumbnail": "https://i.ytimg.com/vi/9TibcMalgh0/hqdefault_115966.jpg?sqp=-oaymwE2CNACELwBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhyIEYoOjAP&rs=AOn4CLBdXDQXh-1GZK6tJXiG57jjSRA3wQ",
+          "time_start": 96
+        },
+        {
+          "title": "Cluster management",
+          "thumbnail": "https://i.ytimg.com/vi/9TibcMalgh0/hqdefault_164100.jpg?sqp=-oaymwE2CNACELwBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhyIEYoOjAP&rs=AOn4CLCnlOGhW0-z3IuERfmMWW2Gh5p2Hw",
+          "time_start": 152
+        }
+      ]
+    },
+    {
+      "position_on_page": 16,
+      "title": "Apache Kafka for Data Engineering - Full Course (Python, KRaft, Spark Streaming Project)",
+      "link": "https://www.youtube.com/watch?v=Lb5UDslK6ZE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=Lb5UDslK6ZE",
+      "video_id": "Lb5UDslK6ZE",
+      "channel": {
+        "name": "FlowForge Lab",
+        "channel_id": "UCg_jEuNFkrzfY4cgpF1ODnQ",
+        "link": "https://www.youtube.com/@FlowForgeLab-o2q",
+        "thumbnail": "https://yt3.ggpht.com/7coOUlCYjZzs1r860eviPOQMWK_nxiP3h4qLcrzFjunOgTC6zorV7k7C103aBLRYb1flHlkzr2E=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1mo ago",
+      "views": 632,
+      "length": "2:27:25",
+      "description": "Learn Apache Kafka for data engineering from zero, hands-on, on your own computer. We run Kafka 4.4 locally in KRaft mode (no ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgij3MfXBhjg6gQg4KgB&rs=AOn4CLA1zf7s8z0adZkA1FLH9MHh02buvg"
+      },
+      "chapters": [
+        {
+          "title": "01. Welcome: ShopFlow goes real time, and the plan",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_0.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3bnCx4cdl-2Md-Buz6E8e9Qt9uw",
+          "time_start": 0
+        },
+        {
+          "title": "02. Setup: Kafka 4.4, Python, confluent-kafka and PySpark",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_329333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAfa-bfJXfgcW6GDsSYV-H1Y_ES_w",
+          "time_start": 329
+        },
+        {
+          "title": "03. Kafka concepts: brokers, topics, partitions, offsets, groups, KRaft",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_822333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBp57rNdPQoBVm5ah7FUfeR8feoEg",
+          "time_start": 822
+        },
+        {
+          "title": "04. Running Kafka locally in KRaft mode",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_1200766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAOeU1zqeo9AzStWZd7bFaNdTu4Ag",
+          "time_start": 1187
+        },
+        {
+          "title": "05. Topics and the console tools",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_1724233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLALOknEHnOyX7epI8ur3TQtDYvluQ",
+          "time_start": 1695
+        },
+        {
+          "title": "06. Your first Python producer",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_2122266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB8rl9Ip9ZT-NjmZez2sEj-0xPDXA",
+          "time_start": 2100
+        },
+        {
+          "title": "07. Your first Python consumer, offsets and lag",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_2414166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBwoZnHBNeaqdc0UsV-NIY8brP1KQ",
+          "time_start": 2391
+        },
+        {
+          "title": "08. Keys, partitions and ordering",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_2748266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDUjU1E3sfB3K3g5ZJKiPpsvMT6BA",
+          "time_start": 2748
+        },
+        {
+          "title": "09. JSON events and a schema",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_3091100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDV2lpsodKXq-XMJA3ZGzaWehHkMw",
+          "time_start": 3091
+        },
+        {
+          "title": "10. A safe producer: acks, idempotence and batching",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_3589200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCJLwURLnPnm8J85KQw-5sZQxW2Ow",
+          "time_start": 3561
+        },
+        {
+          "title": "11. Manual commits and at-least-once processing",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_4000033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZ2NPCHzV8t6uhMuRzeqH51FpFOw",
+          "time_start": 4000
+        },
+        {
+          "title": "12. Consumer groups and rebalancing",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_4412033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCtXD5-16CvIN62AAEtaVI3OI1X1A",
+          "time_start": 4412
+        },
+        {
+          "title": "13. Offsets, lag, replay and retention",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_4858966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBqhjNw0fsF5sX4KK_HQrCnjopD3A",
+          "time_start": 4831
+        },
+        {
+          "title": "14. Error handling and a dead-letter topic",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_5236933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBwBM0cnO1fafxhw_10h20rrrtulA",
+          "time_start": 5226
+        },
+        {
+          "title": "15. Stream processing: consume, transform, produce, exactly once",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_5761000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAZmZ8kXBoBCW5KYDIgAN83AKlLrA",
+          "time_start": 5761
+        },
+        {
+          "title": "16. The live ShopFlow event stream",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_6239366.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBJPBiqOiHQWFpwtAJF8DTIYeg1kQ",
+          "time_start": 6239
+        },
+        {
+          "title": "17. PySpark Structured Streaming from Kafka",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_6579466.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAyKZlgcBwVJyR2blHL2iO-9HNeYg",
+          "time_start": 6579
+        },
+        {
+          "title": "18. Streaming into partitioned Parquet with checkpoints",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_7040333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBWGiL_BeM3ThRIkCi2e3oCcnikCA",
+          "time_start": 7040
+        },
+        {
+          "title": "19. Event-time windows and watermarks",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_7492266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA693t3rSqikSIo2fp7ahwHzSEERQ",
+          "time_start": 7492
+        },
+        {
+          "title": "20. Final project: live orders to Parquet and a report",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_7854233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC3cyAIAkzzHp9_XmcvXkGVgdyi7Q",
+          "time_start": 7854
+        },
+        {
+          "title": "21. Interview questions about Kafka",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_8280200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCRE2HAHEM1egoA3WQS7IbKo99skg",
+          "time_start": 8259
+        },
+        {
+          "title": "22. Recap and next steps",
+          "thumbnail": "https://i.ytimg.com/vi/Lb5UDslK6ZE/hqdefault_8620166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD2PsC2ETP_FcLJGEGil-X7ooMvZQ",
+          "time_start": 8606
+        }
+      ]
+    },
+    {
+      "position_on_page": 20,
+      "title": "Build a Real-Time Data Pipeline Using Kafka & Spark for AnalyticsEnd-to-End Data Engineering Project",
+      "link": "https://www.youtube.com/watch?v=Ev_EMeTeLVM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=Ev_EMeTeLVM",
+      "video_id": "Ev_EMeTeLVM",
+      "channel": {
+        "name": "CodeVisium",
+        "channel_id": "UCMdMecdyLIdktAYFWmmBFNw",
+        "link": "https://www.youtube.com/@codevisium",
+        "thumbnail": "https://yt3.ggpht.com/qF6n3MsCac6AkYvX7Bta_KCuzynxQT1HPGkaYWezh85SvY1F-gy4Itc-24SMpf-8-ZHblbBPrw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "9mo ago",
+      "views": 618,
+      "length": "0:10",
+      "description": "This project focuses on building a real-time streaming data pipeline, similar to what companies like: Uber Netflix Amazon Fintech ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/Ev_EMeTeLVM/hq720_2.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhlIGUoZTAP&rs=AOn4CLAn8iLMKFR-UDNmpxLLR-whQ3bayg"
+      }
+    },
+    {
+      "position_on_page": 21,
+      "title": "Learn Kafka in 10 Minutes | Most Important Skill for Data Engineering",
+      "link": "https://www.youtube.com/watch?v=Ydts27Qa8H0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=Ydts27Qa8H0",
+      "video_id": "Ydts27Qa8H0",
+      "channel": {
+        "name": "Darshil Parmar",
+        "channel_id": "UCChmJrVa8kDg05JfCmxpLRw",
+        "link": "https://www.youtube.com/@DarshilParmar",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mUNZYA241x8k-yZXsDihTmRNfDJrhqK_6HcoErfirXLg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 262156,
+      "length": "12:45",
+      "description": "Become a Job-Ready Data Engineer: https://datavidhya.com/ Check website for latest discount Learn more about courses here ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/Ydts27Qa8H0/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjeuIa0Bhjg6gQg4KgB&rs=AOn4CLBTbPUkYgDhuvmZSvyKj-lF34dHMw",
+        "rich": "https://i.ytimg.com/an_webp/Ydts27Qa8H0/mqdefault_6s.webp?du=3000&sqp=CNWI9NgG&rs=AOn4CLDWf_ZCqq2slzUlQ1WiPicvhBNs8g"
+      },
+      "chapters": [
+        {
+          "title": "The need for real-time data",
+          "thumbnail": "https://i.ytimg.com/vi/Ydts27Qa8H0/hqdefault_8966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDid5wQspZmnNdkKY-cupka-PMvgg",
+          "time_start": 0
+        },
+        {
+          "title": "Limitations of batch processing",
+          "thumbnail": "https://i.ytimg.com/vi/Ydts27Qa8H0/hqdefault_34233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBHyxs2b2_yAbdLLG7kipxvoQygWw",
+          "time_start": 14
+        },
+        {
+          "title": "The rise of Apache Kafka",
+          "thumbnail": "https://i.ytimg.com/vi/Ydts27Qa8H0/hqdefault_72200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAx_F4tFs5UqHYoI98-V0J3rsG_UQ",
+          "time_start": 68
+        },
+        {
+          "title": "Kafka architecture explained",
+          "thumbnail": "https://i.ytimg.com/vi/Ydts27Qa8H0/hqdefault_136966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA17nkqEiGFWjqtJi-braQIVh5DRA",
+          "time_start": 111
+        },
+        {
+          "title": "Topics, partitions, and offsets",
+          "thumbnail": "https://i.ytimg.com/vi/Ydts27Qa8H0/hqdefault_269933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDM_jzI1R1atyEn4KolsXOSuMjA2A",
+          "time_start": 246
+        },
+        {
+          "title": "Setting up Kafka locally",
+          "thumbnail": "https://i.ytimg.com/vi/Ydts27Qa8H0/hqdefault_404033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCMmLxoHrgNtNDMeoxZTEL7wDd82Q",
+          "time_start": 379
+        },
+        {
+          "title": "Command line data streaming",
+          "thumbnail": "https://i.ytimg.com/vi/Ydts27Qa8H0/hqdefault_480866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC9wRRe2jHIqMAAdsnAdw1z2ybyiA",
+          "time_start": 480
+        },
+        {
+          "title": "Programming Kafka with Python",
+          "thumbnail": "https://i.ytimg.com/vi/Ydts27Qa8H0/hqdefault_662866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-mdV95bkK0wVuJDEQfisrsPYcMw",
+          "time_start": 662
+        }
+      ]
+    },
+    {
+      "position_on_page": 22,
+      "title": "Real-Time Data Pipeline with Apache Kafka and AWS | AWS MSK | Hands-on Data Engineering Project",
+      "link": "https://www.youtube.com/watch?v=G87fm-tjhmY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=G87fm-tjhmY",
+      "video_id": "G87fm-tjhmY",
+      "channel": {
+        "name": "AWS Made Easy",
+        "channel_id": "UCNidNPDvXcl2fXJzb0QLtFw",
+        "link": "https://www.youtube.com/@AWS-Made-Easy",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mXmFPQ3a68UxL4DbOKSQ7ccF-01EdTZcORcIegs2pidA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 26886,
+      "length": "52:39",
+      "description": "This is a hands-on end to end data engineering project on AWS. In this project we have demonstrated how you can build real time ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/G87fm-tjhmY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgijkJ68Bhjg6gQg4KgB&rs=AOn4CLCNqy8Zge2ch_fBLdpCbIfnoixgNw",
+        "rich": "https://i.ytimg.com/an_webp/G87fm-tjhmY/mqdefault_6s.webp?du=3000&sqp=CPCX9NgG&rs=AOn4CLCOZA2wSv9NxqttQBJOmxm9eoL7kQ"
+      },
+      "chapters": [
+        {
+          "title": "Pipeline architecture overview",
+          "thumbnail": "https://i.ytimg.com/vi/G87fm-tjhmY/hqdefault_13900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDJrilyw-ODZgGsX5aFg1lmPcT52w",
+          "time_start": 0
+        },
+        {
+          "title": "Project roadmap",
+          "thumbnail": "https://i.ytimg.com/vi/G87fm-tjhmY/hqdefault_344866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCwCSQSOIHmo7cHJXYEE2hbmttbNA",
+          "time_start": 320
+        },
+        {
+          "title": "Database and S3 setup",
+          "thumbnail": "https://i.ytimg.com/vi/G87fm-tjhmY/hqdefault_397866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD6q0yhaduA6d8fDaHTQNJylTb3ow",
+          "time_start": 397
+        },
+        {
+          "title": "Configuring VPC connectivity",
+          "thumbnail": "https://i.ytimg.com/vi/G87fm-tjhmY/hqdefault_701000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCY0FieJlABgSlPnZLDUZes3-5mOg",
+          "time_start": 673
+        },
+        {
+          "title": "Enabling Change Data Capture",
+          "thumbnail": "https://i.ytimg.com/vi/G87fm-tjhmY/hqdefault_841866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBcWFB13Qg5Y4DLmjvRXmvR-1wpYw",
+          "time_start": 831
+        },
+        {
+          "title": "Creating the MSK cluster",
+          "thumbnail": "https://i.ytimg.com/vi/G87fm-tjhmY/hqdefault_1162866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAS6mNi6srIctagcIS-1XlRBoTSsQ",
+          "time_start": 1141
+        },
+        {
+          "title": "Setting up IAM and plugins",
+          "thumbnail": "https://i.ytimg.com/vi/G87fm-tjhmY/hqdefault_1344866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB8pn09Ac76pjpLLh40EdG9z9YgdA",
+          "time_start": 1331
+        },
+        {
+          "title": "Deploying the source connector",
+          "thumbnail": "https://i.ytimg.com/vi/G87fm-tjhmY/hqdefault_1594866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD36D1kvkYoD_NlhiskJbnq4kH5Aw",
+          "time_start": 1593
+        },
+        {
+          "title": "Verifying Kafka data",
+          "thumbnail": "https://i.ytimg.com/vi/G87fm-tjhmY/hqdefault_2191000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD4zxkMHqxP0DhiWFpzX0YBfd-rEg",
+          "time_start": 2180
+        },
+        {
+          "title": "Deploying S3 sink and testing",
+          "thumbnail": "https://i.ytimg.com/vi/G87fm-tjhmY/hqdefault_2747866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZ8ZJguIUGzLbgE-PwcHKbeWov3w",
+          "time_start": 2718
+        }
+      ]
+    },
+    {
+      "position_on_page": 24,
+      "title": "Spark Streaming Vs Kafka Streams 🧐🧐 #kafka #spark #ytshorts #dataengineering",
+      "link": "https://www.youtube.com/watch?v=VojfOdUJxAY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=VojfOdUJxAY",
+      "video_id": "VojfOdUJxAY",
+      "channel": {
+        "name": "Techtter",
+        "channel_id": "UCYkBpFo2fKzFCoWCPmVwVqA",
+        "link": "https://www.youtube.com/@Techtter",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_k15vrFH2F84z8wCeOErY_EgPKLbaDAhf3Nx20kbsulWjg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 15119,
+      "length": "1:01",
+      "description": "Difference between Kafka Streams and Spark Structured Streaming Framework. - Spark Streaming vs Kafka Streams The ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/VojfOdUJxAY/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhHIDwofzAPovOX_wMOCIG6pbsGGODqBCDgqAE=&rs=AOn4CLBoUrN8IPsg2kDhtH6ZHe0bskRQKg",
+        "rich": "https://i.ytimg.com/an_webp/VojfOdUJxAY/mqdefault_6s.webp?du=3000&sqp=CI6b9NgG&rs=AOn4CLBfn4ldFrNCst7EperArz4obL6fFg"
+      }
+    },
+    {
+      "position_on_page": 25,
+      "title": "Kafka in 100 Seconds",
+      "link": "https://www.youtube.com/watch?v=uvb00oaa3k8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=uvb00oaa3k8",
+      "video_id": "uvb00oaa3k8",
+      "channel": {
+        "name": "Fireship",
+        "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+        "link": "https://www.youtube.com/@Fireship",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/3fPNbkf_xPyCleq77ZhcxyeorY97NtMHVNUbaAON_RBDH9ydL4hJkjxC8x_4mpuopkB8oI7Ct6Y=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3y ago",
+      "views": 1253576,
+      "length": "2:35",
+      "description": "Apache Kafka is a distributed event streaming platform used to handle large amounts of realtime data. Learn the basics of Kafka in ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/uvb00oaa3k8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi03vadBhjg6gQg4KgB&rs=AOn4CLB1tCBm97Vpjl6RIV-WAezNf6J7nA",
+        "rich": "https://i.ytimg.com/an_webp/uvb00oaa3k8/mqdefault_6s.webp?du=3000&sqp=CK-59NgG&rs=AOn4CLAP-ZafzGrM5-2mIG3XKdEE6VQ5lQ"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to Kafka",
+          "thumbnail": "https://i.ytimg.com/vi/uvb00oaa3k8/hqdefault_11900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDmdFUgQ-bolPWDs2Lx85hXfm_QPA",
+          "time_start": 0
+        },
+        {
+          "title": "Core architecture",
+          "thumbnail": "https://i.ytimg.com/vi/uvb00oaa3k8/hqdefault_30866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDu4btzJkrtZHHwra47lQicAVkOMg",
+          "time_start": 17
+        },
+        {
+          "title": "Data streaming and APIs",
+          "thumbnail": "https://i.ytimg.com/vi/uvb00oaa3k8/hqdefault_45866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC837PkkunxoUbeT5tKrjMeF66b6g",
+          "time_start": 39
+        },
+        {
+          "title": "Use cases and adoption",
+          "thumbnail": "https://i.ytimg.com/vi/uvb00oaa3k8/hqdefault_65866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDNhv1ZL7yc8aJXYWTzJfjbdTUomA",
+          "time_start": 63
+        },
+        {
+          "title": "Setting up the environment",
+          "thumbnail": "https://i.ytimg.com/vi/uvb00oaa3k8/hqdefault_77866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD9AKSM5r5riXOa3Nysl15abQyOYg",
+          "time_start": 74
+        },
+        {
+          "title": "Creating and producing data",
+          "thumbnail": "https://i.ytimg.com/vi/uvb00oaa3k8/hqdefault_88866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC656jizlrys_Jnnr4joJjRpoyEgw",
+          "time_start": 84
+        },
+        {
+          "title": "Consuming data records",
+          "thumbnail": "https://i.ytimg.com/vi/uvb00oaa3k8/hqdefault_122866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDqnk_BArHXSa423D8r41n3Y5qM_A",
+          "time_start": 105
+        },
+        {
+          "title": "Advanced stream processing",
+          "thumbnail": "https://i.ytimg.com/vi/uvb00oaa3k8/hqdefault_124866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBN48v4Pyae1X-X80o3t5I78xK6eg",
+          "time_start": 124
+        }
+      ]
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 6,
+      "title": "Kafka + Spark Streaming Interview Questions",
+      "link": "https://www.youtube.com/playlist?list=PLp8qtTIke0EVVglK9nkmAkiWGIb8NMmDc",
+      "channel": {
+        "name": "Data Architect Studio",
+        "channel_id": "UCGnwMQLcCsDQzGh_vufQBtw",
+        "link": "https://www.youtube.com/@DataArchitectStudio"
+      },
+      "videos": [
+        {
+          "title": "Spark Streaming Interview Questions for Experienced | real time Scenarios | Data Engineer | P6",
+          "length": "10:41",
+          "link": "https://www.youtube.com/watch?v=P_UPiQAKzbw&list=PLp8qtTIke0EVVglK9nkmAkiWGIb8NMmDc"
+        },
+        {
+          "title": "Spark Streaming Interview Questions for Experienced | real life Scenarios | Data Engineer | P5",
+          "length": "14:18",
+          "link": "https://www.youtube.com/watch?v=j8Jue41tFtA&list=PLp8qtTIke0EVVglK9nkmAkiWGIb8NMmDc"
+        }
+      ],
+      "video_count": 6,
+      "thumbnail": "https://i.ytimg.com/vi/P_UPiQAKzbw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBUzIA4Q-yvzU1MtXUsg_MxlY7mlg"
+    },
+    {
+      "position_on_page": 8,
+      "title": "Apache Spark, Hadoop Project with Kafka and Python, End to End Development | Code Walk-through",
+      "link": "https://www.youtube.com/playlist?list=PLe1T0uBrDrfOuXNGWSoP5KmRIN_ESkCIE",
+      "channel": {
+        "name": "DataMaking",
+        "channel_id": "UCFQucNX7WsUwaWGNTrn6bIQ",
+        "link": "https://www.youtube.com/@DataMaking"
+      },
+      "videos": [
+        {
+          "title": "End to End Project using Spark/Hadoop | Code Walkthrough | Architecture | Part 1 | DM | DataMaking",
+          "length": "10:04",
+          "link": "https://www.youtube.com/watch?v=nmy8_Aeqd9Q&list=PLe1T0uBrDrfOuXNGWSoP5KmRIN_ESkCIE"
+        },
+        {
+          "title": "End to End Project using Spark/Hadoop | Code Walkthrough | Kafka Producer | Part 2 | DM | DataMaking",
+          "length": "13:20",
+          "link": "https://www.youtube.com/watch?v=7ffhyoYZz9E&list=PLe1T0uBrDrfOuXNGWSoP5KmRIN_ESkCIE"
+        }
+      ],
+      "video_count": 8,
+      "thumbnail": "https://i.ytimg.com/vi/nmy8_Aeqd9Q/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCtNnK1eb2dbQaswwyhhnsKg9h7VA"
+    },
+    {
+      "position_on_page": 14,
+      "title": "Apache Kafka Series (in English)",
+      "link": "https://www.youtube.com/playlist?list=PLlBQ_B5-H_xhEHUC6OWI0eide_4wbt8Eo",
+      "channel": {
+        "name": "Data Engineering Minds",
+        "channel_id": "UCya8wCkH9PSQQgT-50ohYvQ",
+        "link": "https://www.youtube.com/@DataEngineeringMinds"
+      },
+      "videos": [
+        {
+          "title": "Apache Kafka - Introduction & Architecture | Apache Kafka Series - Part 01",
+          "length": "44:07",
+          "link": "https://www.youtube.com/watch?v=sa1SkPWifBk&list=PLlBQ_B5-H_xhEHUC6OWI0eide_4wbt8Eo&pp=0gcJCSQF0aJEHMZM"
+        },
+        {
+          "title": "How to launch a Kafka Cluster | Kafka Topics | Kafka Clients | Apache Kafka Series - Part 02",
+          "length": "56:07",
+          "link": "https://www.youtube.com/watch?v=gwrslUOSez8&list=PLlBQ_B5-H_xhEHUC6OWI0eide_4wbt8Eo"
+        }
+      ],
+      "video_count": 9,
+      "thumbnail": "https://i.ytimg.com/vi/sa1SkPWifBk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBRYSWp2P9FVgVaobtLrfXjnLxKmw"
+    },
+    {
+      "position_on_page": 15,
+      "title": "Spark Structured Streaming with Kafka: The Latest Guide",
+      "link": "https://www.youtube.com/playlist?list=PLGCTB_rNVNUNbuEY4kW6lf9El8B2yiWEo",
+      "channel": {
+        "name": "Anirvan Decodes",
+        "channel_id": "UC9OkcSTlCoXozkkgBVyvlxw",
+        "link": "https://www.youtube.com/@anirvandecodes"
+      },
+      "videos": [
+        {
+          "title": "Spark Structured Streaming with Kafka playlist launch",
+          "length": "8:27",
+          "link": "https://www.youtube.com/watch?v=v7GKarqCAGw&list=PLGCTB_rNVNUNbuEY4kW6lf9El8B2yiWEo"
+        },
+        {
+          "title": "Understanding Apache Kafka for Real-Time Streaming",
+          "length": "6:04",
+          "link": "https://www.youtube.com/watch?v=QaUOKvDsOp8&list=PLGCTB_rNVNUNbuEY4kW6lf9El8B2yiWEo"
+        }
+      ],
+      "video_count": 15,
+      "thumbnail": "https://i.ytimg.com/vi/v7GKarqCAGw/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCd5dV5dGBBk4B8oucQbPL-VSwxKA"
+    },
+    {
+      "position_on_page": 17,
+      "title": "Building Data Pipelines with Apache Kafka® and Confluent | Data Pipelines Tutorials",
+      "link": "https://www.youtube.com/playlist?list=PLa7VYi0yPIH1MculjFWJxs-aENPxRHHOS",
+      "channel": {
+        "name": "Confluent, an IBM Company",
+        "channel_id": "UCmZz-Gj3caLLzEWBtbYUXaA",
+        "link": "https://www.youtube.com/@Confluent"
+      },
+      "videos": [
+        {
+          "title": "Building Data Pipelines with Apache Kafka and Confluent Course Trailer | Confluent Developer",
+          "length": "1:13",
+          "link": "https://www.youtube.com/watch?v=LHnlIIdVJ7c&list=PLa7VYi0yPIH1MculjFWJxs-aENPxRHHOS"
+        },
+        {
+          "title": "Data Pipelines: Introduction to Streaming Data Pipelines",
+          "length": "9:37",
+          "link": "https://www.youtube.com/watch?v=BXOD6pncb7s&list=PLa7VYi0yPIH1MculjFWJxs-aENPxRHHOS"
+        }
+      ],
+      "video_count": 13,
+      "thumbnail": "https://i.ytimg.com/vi/LHnlIIdVJ7c/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBOdRYp7BkU3tmxcBOcRjwyqsXFZQ"
+    },
+    {
+      "position_on_page": 18,
+      "title": "Spark Streaming with PySpark | Structured Streaming Tutorial 2025",
+      "link": "https://www.youtube.com/playlist?list=PL2IsFZBGM_IEtp2fF5xxZCS9CYBSHV2WW",
+      "channel": {
+        "name": "Ease With Data",
+        "channel_id": "UCadVGkh-CrparnJIgmv5Iuw",
+        "link": "https://www.youtube.com/@easewithdata"
+      },
+      "videos": [
+        {
+          "title": "01 Spark Streaming Tutorial 2025 | Spark Streaming Training | Spark Streaming with PySpark",
+          "length": "1:32",
+          "link": "https://www.youtube.com/watch?v=qxKCqcxRawc&list=PL2IsFZBGM_IEtp2fF5xxZCS9CYBSHV2WW"
+        },
+        {
+          "title": "02 How Spark Streaming Works",
+          "length": "6:46",
+          "link": "https://www.youtube.com/watch?v=FxyRQSeWga8&list=PL2IsFZBGM_IEtp2fF5xxZCS9CYBSHV2WW"
+        }
+      ],
+      "video_count": 17,
+      "thumbnail": "https://i.ytimg.com/vi/qxKCqcxRawc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDkhAp1PhWCfCs4hqo7LL3MKzVSDw"
+    },
+    {
+      "position_on_page": 23,
+      "title": "Apache Spark",
+      "link": "https://www.youtube.com/playlist?list=PLLa_h7BriLH0FzTY5aBFpH-vciOiEf4Br",
+      "channel": {
+        "name": "Data Engineering",
+        "channel_id": "UC9xghV-TcBwGvK-aEMhpt5w",
+        "link": "https://www.youtube.com/@dataengineeringtamil"
+      },
+      "videos": [
+        {
+          "title": "All about [What is Big Data] ?",
+          "length": "39:26",
+          "link": "https://www.youtube.com/watch?v=rsOSrEbK7sU&list=PLLa_h7BriLH0FzTY5aBFpH-vciOiEf4Br"
+        },
+        {
+          "title": "Big Data Engineering Road Map",
+          "length": "19:00",
+          "link": "https://www.youtube.com/watch?v=YHiS441Bk1E&list=PLLa_h7BriLH0FzTY5aBFpH-vciOiEf4Br"
+        }
+      ],
+      "video_count": 40,
+      "thumbnail": "https://i.ytimg.com/vi/rsOSrEbK7sU/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD5xIOjE2C9SDwhZ9Dmigf_14q3HA"
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=Data+engineering+Spark+Kafka+tutorial&gl=us&hl=en",
+    "next": "https://www.youtube.com/results?gl=us&hl=en&search_query=Data%20engineering%20Spark%20Kafka%20tutorial&sp=SBSCAQt3Tm5UTlRWZGdsTYIBC3lCY19VVm5WaGZZggELU3NFNVpmeHRpT0mCASJQTHA4cXRUSWtlMEVWVmdsSzlua21Ba2lXR0liOE5NbURjggEiUExlMVQwdUJyRHJmT3VYTkdXU29QNUttUklOX0VTa0NJRYIBC2Q2QUZoMzFmTzdZggELUWtka0xkTUJ1TDCCAQtJRUxNU0Qya2Rta4IBCzlUaWJjTWFsZ2gwggEiUExsQlFfQjUtSF94aEVIVUM2T1dJMGVpZGVfNHdidDhFb4IBIlBMR0NUQl9yTlZOVU5idUVZNGtXNmxmOUVsOEIyeWlXRW-CAQtMYjVVRHNsSzZaRYIBIlBMYTdWWWkweVBJSDFNY3VsakZXSnhzLWFFTlB4UkhIT1OCASJQTDJJc0ZaQkdNX0lFdHAyZkY1eHhaQ1M5Q1lCU0hWMldXggELRXZfRU1lVGVMVk2CAQtZZHRzMjdRYThIMIIBC0c4N2ZtLXRqaG1ZggEiUExMYV9oN0JyaUxIMEZ6VFk1YUJGcEgtdmNpT2lFZjRCcoIBC1ZvamZPZFVKeEFZggELdXZiMDBvYWEzaziyAQYKBAgZEAI%253D",
+    "next_page_token": "SBSCAQt3Tm5UTlRWZGdsTYIBC3lCY19VVm5WaGZZggELU3NFNVpmeHRpT0mCASJQTHA4cXRUSWtlMEVWVmdsSzlua21Ba2lXR0liOE5NbURjggEiUExlMVQwdUJyRHJmT3VYTkdXU29QNUttUklOX0VTa0NJRYIBC2Q2QUZoMzFmTzdZggELUWtka0xkTUJ1TDCCAQtJRUxNU0Qya2Rta4IBCzlUaWJjTWFsZ2gwggEiUExsQlFfQjUtSF94aEVIVUM2T1dJMGVpZGVfNHdidDhFb4IBIlBMR0NUQl9yTlZOVU5idUVZNGtXNmxmOUVsOEIyeWlXRW-CAQtMYjVVRHNsSzZaRYIBIlBMYTdWWWkweVBJSDFNY3VsakZXSnhzLWFFTlB4UkhIT1OCASJQTDJJc0ZaQkdNX0lFdHAyZkY1eHhaQ1M5Q1lCU0hWMldXggELRXZfRU1lVGVMVk2CAQtZZHRzMjdRYThIMIIBC0c4N2ZtLXRqaG1ZggEiUExMYV9oN0JyaUxIMEZ6VFk1YUJGcEgtdmNpT2lFZjRCcoIBC1ZvamZPZFVKeEFZggELdXZiMDBvYWEzaziyAQYKBAgZEAI%3D"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&gl=us&hl=en&search_query=Data+engineering+Spark+Kafka+tutorial",
+    "next": "https://serpapi.com/search.json?engine=youtube&gl=us&hl=en&search_query=Data+engineering+Spark+Kafka+tutorial&sp=SBSCAQt3Tm5UTlRWZGdsTYIBC3lCY19VVm5WaGZZggELU3NFNVpmeHRpT0mCASJQTHA4cXRUSWtlMEVWVmdsSzlua21Ba2lXR0liOE5NbURjggEiUExlMVQwdUJyRHJmT3VYTkdXU29QNUttUklOX0VTa0NJRYIBC2Q2QUZoMzFmTzdZggELUWtka0xkTUJ1TDCCAQtJRUxNU0Qya2Rta4IBCzlUaWJjTWFsZ2gwggEiUExsQlFfQjUtSF94aEVIVUM2T1dJMGVpZGVfNHdidDhFb4IBIlBMR0NUQl9yTlZOVU5idUVZNGtXNmxmOUVsOEIyeWlXRW-CAQtMYjVVRHNsSzZaRYIBIlBMYTdWWWkweVBJSDFNY3VsakZXSnhzLWFFTlB4UkhIT1OCASJQTDJJc0ZaQkdNX0lFdHAyZkY1eHhaQ1M5Q1lCU0hWMldXggELRXZfRU1lVGVMVk2CAQtZZHRzMjdRYThIMIIBC0c4N2ZtLXRqaG1ZggEiUExMYV9oN0JyaUxIMEZ6VFk1YUJGcEgtdmNpT2lFZjRCcoIBC1ZvamZPZFVKeEFZggELdXZiMDBvYWEzaziyAQYKBAgZEAI%253D",
+    "next_page_token": "SBSCAQt3Tm5UTlRWZGdsTYIBC3lCY19VVm5WaGZZggELU3NFNVpmeHRpT0mCASJQTHA4cXRUSWtlMEVWVmdsSzlua21Ba2lXR0liOE5NbURjggEiUExlMVQwdUJyRHJmT3VYTkdXU29QNUttUklOX0VTa0NJRYIBC2Q2QUZoMzFmTzdZggELUWtka0xkTUJ1TDCCAQtJRUxNU0Qya2Rta4IBCzlUaWJjTWFsZ2gwggEiUExsQlFfQjUtSF94aEVIVUM2T1dJMGVpZGVfNHdidDhFb4IBIlBMR0NUQl9yTlZOVU5idUVZNGtXNmxmOUVsOEIyeWlXRW-CAQtMYjVVRHNsSzZaRYIBIlBMYTdWWWkweVBJSDFNY3VsakZXSnhzLWFFTlB4UkhIT1OCASJQTDJJc0ZaQkdNX0lFdHAyZkY1eHhaQ1M5Q1lCU0hWMldXggELRXZfRU1lVGVMVk2CAQtZZHRzMjdRYThIMIIBC0c4N2ZtLXRqaG1ZggEiUExMYV9oN0JyaUxIMEZ6VFk1YUJGcEgtdmNpT2lFZjRCcoIBC1ZvamZPZFVKeEFZggELdXZiMDBvYWEzaziyAQYKBAgZEAI%3D"
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "search_metadata": {
+    "id": "6b1c14c9a4e3cfe164971412",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/tB9-Qplgqv_gjBpxufEyAJbEfLJLKCDcmIJFgtrC33Q/6b1c14c9a4e3cfe164971412.json",
+    "markdown_endpoint": "https://serpapi.com/searches/tB9-Qplgqv_gjBpxufEyAJbEfLJLKCDcmIJFgtrC33Q/6b1c14c9a4e3cfe164971412.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/tB9-Qplgqv_gjBpxufEyAJbEfLJLKCDcmIJFgtrC33Q/6b1c14c9a4e3cfe164971412.json_with_pixel_position",
+    "created_at": "2026-12-11 15:20:41 UTC",
+    "processed_at": "2026-12-11 15:20:41 UTC",
+    "google_url": "https://www.google.com/search?q=site%3Ax.com%2F%2A%2Fstatus+%22Large+Language+Models%22+%28issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug%29&oq=site%3Ax.com%2F%2A%2Fstatus+%22Large+Language+Models%22+%28issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug%29&hl=en&gl=us&tbs=qdr:y&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/tB9-Qplgqv_gjBpxufEyAJbEfLJLKCDcmIJFgtrC33Q/6b1c14c9a4e3cfe164971412.html",
+    "total_time_taken": 2.06
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "site:x.com/*/status \"Large Language Models\" (issue OR broken OR tutorial OR latency OR \"how to\" OR limitation OR bug)",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop",
+    "tbs": "qdr:y",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "site:x.com/*/status \"Large Language Models\" (issue OR broken OR tutorial OR latency OR \"how to\" OR limitation OR bug)",
+    "total_results": 1660,
+    "time_taken_displayed": 0.27,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_images": [
+    {
+      "source": "https://x.com/_odsc/status/2128899672911626577",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyyrOEJQv2JPL1NGsfMkddLOBnxLlbbPC_bxVnE20JCp6kZT4rukyfsxo&s",
+      "original": "https://pbs.twimg.com/card_img/2128899674811637760/qvkhVO7S?format=jpg&name=medium",
+      "title": "ODSC (Open Data Science Conference) AI on X: \"Learn how to ...",
+      "source_name": "X"
+    },
+    {
+      "source": "https://x.com/SciFi/status/2122514155307499665",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9q6M3oWX46S5W8EmzwGT1iqSHzDJOjjTh9L-Q_GRjt6qdOM6F2zimxK4&s",
+      "original": "https://pbs.twimg.com/media/HXSvYFYXcAAL3zU?format=webp&name=large",
+      "title": "Artificial Intelligence Papers on X: \"Evaluating Large ...",
+      "source_name": "X"
+    },
+    {
+      "source": "https://x.com/HowToPrompt__/status/2096168099737436570",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXmYwPTJ4jEWMOdrJR0SXBcqU-mIcD7KGqBHuyug6rmCtJHPfwLhO0XpU&s",
+      "original": "https://pbs.twimg.com/media/HRcVcg5bwAA9aeP?format=webp&name=large",
+      "title": "How To Prompt on X: \"Harvard published a paper with a ...",
+      "source_name": "X"
+    },
+    {
+      "source": "https://x.com/JamieJBartlett/status/2042532038746526158",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO4wdK0AyWmyyBYQIuc3X_SmzOZIE-hsBIUnRzsSx48kq6fIr794goUqU&s",
+      "original": "https://pbs.twimg.com/media/HFiIEA7W0AEJbnh?format=webp&name=large",
+      "title": "Jamie Bartlett 🇬🇧 on X: \"I rarely come on here. But ...",
+      "source_name": "X"
+    },
+    {
+      "source": "https://x.com/SciFi/status/2126458224454864993",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWee3qGIVFeB7M-gmTgFMhSpfPvoXk3Wm2UGHTCi5-pC6R0tg49jx78BU&s",
+      "original": "https://pbs.twimg.com/media/HYKyfI-XkAAhaIx?format=png&name=large",
+      "title": "Artificial Intelligence Papers on X: \"REFORGE: LLM-Assisted ...",
+      "source_name": "X"
+    },
+    {
+      "source": "https://x.com/hardmaru/status/2098531497737412956",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFBfL47kQf82IvXnsIxP3o0O1Qbj5lBInq1eRnPBiL3R2fWbYQAmDIX50&s",
+      "original": "https://pbs.twimg.com/media/HR95wuiacAAqfLX?format=jpg&name=large",
+      "title": "hardmaru on X: \"Do large language models actually understand ...",
+      "source_name": "X"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Mark Kretschmann on X",
+      "link": "https://x.com/mark_k/status/2036101426464587934",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/mark_k/status/2036101426464587934&sa=U&ved=2ahUKEwjRsLTi08uYAxU_s4QIHTsEEPsQFnoECB4QAQ&usg=AOvVaw0IrKh7qk76R6kTTKhiBXGR",
+      "displayed_link": "30+ likes",
+      "thumbnail": "https://serpapi.com/searches/6b1c14c9a4e3cfe164971412/images/1Fx2HDiFon-CcMU271cGqA2BtBOqTlZEI1Ug7-udk8k.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "A recent paper by researchers Xiaoyu Ma and David Patterson warns that serving large language models is becoming economically unsustainable. The primary ...",
+      "snippet_highlighted_words": [
+        "large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A recent paper by researchers Xiaoyu Ma and David Patterson warns that serving large language models is becoming economically unsustainable. The primary ...",
+          "source_info_link": "https://x.com/mark_k/status/2036101426464587934",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci9odHRwczovL3guY29tL21hcmtfay9zdGF0dXMvMjAzNjEwMTQyNjQ2NDU4NzkzNBIEGgIIABrFAxIAGgIIASIAKgAyBggBEgJ1czoAQgQIARAASgBaAHIAegCCQJ8DCAAQABgAIAAqDAoFbGFyZ2UVwrUFQCoPCghsYW5ndWFnZRXCtQVAKg0KBm1vZGVscxXCtQVAKj0KBWlzc3VlFdcJ6j8aBmhvdyB0bxoMaXY7cDtsYXRlbmN5Gg9pdjtwO2xpbWl0YXRpb24aCGl2O3A7YnVnMi9odHRwczovL3guY29tL21hcmtfay9zdGF0dXMvMjAzNjEwMTQyNjQ2NDU4NzkzNDpEVGhlIEFJIGluZHVzdHJ5IGlzIGZhY2luZyBhbiBpbmZlcmVuY2UgaGFyZHdhcmUgY3Jpc2lzLiBBIHJlY2VudCAuLi5CqAFBIHJlY2VudCBwYXBlciBieSByZXNlYXJjaGVycyBYaWFveXUgTWEgYW5kIERhdmlkIFBhdHRlcnNvbiB3YXJucyB0aGF0IHNlcnZpbmcgPGI-bGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPiBpcyBiZWNvbWluZyBlY29ub21pY2FsbHkgdW5zdXN0YWluYWJsZS4gVGhlIHByaW1hcnkmbmJzcDsuLi5SBmhvdyB0byICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci9odHRwczovL3guY29tL21hcmtfay9zdGF0dXMvMjAzNjEwMTQyNjQ2NDU4NzkzNBIEGgIIABrFAxIAGgIIASIAKgAyBggBEgJ1czoAQgQIARAASgBaAHIAegCCQJ8DCAAQABgAIAAqDAoFbGFyZ2UVwrUFQCoPCghsYW5ndWFnZRXCtQVAKg0KBm1vZGVscxXCtQVAKj0KBWlzc3VlFdcJ6j8aBmhvdyB0bxoMaXY7cDtsYXRlbmN5Gg9pdjtwO2xpbWl0YXRpb24aCGl2O3A7YnVnMi9odHRwczovL3guY29tL21hcmtfay9zdGF0dXMvMjAzNjEwMTQyNjQ2NDU4NzkzNDpEVGhlIEFJIGluZHVzdHJ5IGlzIGZhY2luZyBhbiBpbmZlcmVuY2UgaGFyZHdhcmUgY3Jpc2lzLiBBIHJlY2VudCAuLi5CqAFBIHJlY2VudCBwYXBlciBieSByZXNlYXJjaGVycyBYaWFveXUgTWEgYW5kIERhdmlkIFBhdHRlcnNvbiB3YXJucyB0aGF0IHNlcnZpbmcgPGI-bGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPiBpcyBiZWNvbWluZyBlY29ub21pY2FsbHkgdW5zdXN0YWluYWJsZS4gVGhlIHByaW1hcnkmbmJzcDsuLi5SBmhvdyB0byICEAFIAFgAaAA",
+      "source": "X · mark_k",
+      "read_more_link": "https://x.com/mark_k/status/2036101426464587934#:~:text=A%20recent%20paper%20by%20researchers,rather%20than%20raw%20computing%20power."
+    },
+    {
+      "position": 2,
+      "title": "Kyronis on X: \"ChatGPT has now a big problem. ...",
+      "link": "https://x.com/kyronis_talks/status/2106972835122176028",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/kyronis_talks/status/2106972835122176028&sa=U&ved=2ahUKEwjRsLTi08uYAxU_s4QIHTsEEPsQFnoECCAQAQ&usg=AOvVaw2CpbElj_6UrDdL9QwPIgf7",
+      "displayed_link": "680+ likes",
+      "thumbnail": "https://serpapi.com/searches/6b1c14c9a4e3cfe164971412/images/1Fx2HDiFon-CcMU271cGqEkEjwB7tu3vwyDzwGxmqu0.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "ChatGPT has now a big problem. Researchers at Oxford and Cambridge exposed a massive threat to large language models.” They call it “model collapse.",
+      "snippet_highlighted_words": [
+        "large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "ChatGPT has now a big problem. Researchers at Oxford and Cambridge exposed a massive threat to large language models.” They call it “model collapse.",
+          "source_info_link": "https://x.com/kyronis_talks/status/2106972835122176028",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3guY29tL2t5cm9uaXNfdGFsa3Mvc3RhdHVzLzIxMDY5NzI4MzUxMjIxNzYwMjgSBBoCCAAawwMSAggAGgIIASIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQJsDCAAQABgAIAAqDAoFbGFyZ2UVZT87QCoPCghsYW5ndWFnZRX4zSBAKg0KBm1vZGVscxVBUGNAKj0KBWlzc3VlFcgCCz8aBmhvdyB0bxoMaXY7cDtsYXRlbmN5Gg9pdjtwO2xpbWl0YXRpb24aCGl2O3A7YnVnMjZodHRwczovL3guY29tL2t5cm9uaXNfdGFsa3Mvc3RhdHVzLzIxMDY5NzI4MzUxMjIxNzYwMjg6Qkt5cm9uaXMgb24gWDogJnF1b3Q7Q2hhdEdQVCBoYXMgbm93IGEgYmlnIHByb2JsZW0uIFJlc2VhcmNoZXJzIC4uLkKfAUNoYXRHUFQgaGFzIG5vdyBhIGJpZyBwcm9ibGVtLiBSZXNlYXJjaGVycyBhdCBPeGZvcmQgYW5kIENhbWJyaWRnZSBleHBvc2VkIGEgbWFzc2l2ZSB0aHJlYXQgdG8gPGI-bGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPi7igJ0gVGhleSBjYWxsIGl0IOKAnG1vZGVsIGNvbGxhcHNlLlIGaG93IHRvIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjZodHRwczovL3guY29tL2t5cm9uaXNfdGFsa3Mvc3RhdHVzLzIxMDY5NzI4MzUxMjIxNzYwMjgSBBoCCAAawwMSAggAGgIIASIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQJsDCAAQABgAIAAqDAoFbGFyZ2UVZT87QCoPCghsYW5ndWFnZRX4zSBAKg0KBm1vZGVscxVBUGNAKj0KBWlzc3VlFcgCCz8aBmhvdyB0bxoMaXY7cDtsYXRlbmN5Gg9pdjtwO2xpbWl0YXRpb24aCGl2O3A7YnVnMjZodHRwczovL3guY29tL2t5cm9uaXNfdGFsa3Mvc3RhdHVzLzIxMDY5NzI4MzUxMjIxNzYwMjg6Qkt5cm9uaXMgb24gWDogJnF1b3Q7Q2hhdEdQVCBoYXMgbm93IGEgYmlnIHByb2JsZW0uIFJlc2VhcmNoZXJzIC4uLkKfAUNoYXRHUFQgaGFzIG5vdyBhIGJpZyBwcm9ibGVtLiBSZXNlYXJjaGVycyBhdCBPeGZvcmQgYW5kIENhbWJyaWRnZSBleHBvc2VkIGEgbWFzc2l2ZSB0aHJlYXQgdG8gPGI-bGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPi7igJ0gVGhleSBjYWxsIGl0IOKAnG1vZGVsIGNvbGxhcHNlLlIGaG93IHRvIgIQAUgAWABoAA",
+      "source": "X · kyronis_talks"
+    },
+    {
+      "position": 3,
+      "title": "Post",
+      "link": "https://x.com/thesupermannx/status/2103805052817453255",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/thesupermannx/status/2103805052817453255&sa=U&ved=2ahUKEwjRsLTi08uYAxU_s4QIHTsEEPsQFnoECB0QAQ&usg=AOvVaw3QlqQKLMYsqKDkBjQbSdD5",
+      "displayed_link": "3.6K+ likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Researchers at Oxford and Cambridge exposed a massive threat to large language models.” They call it “model collapse.\" Internet ecosystem is rapidly changing, ...",
+      "snippet_highlighted_words": [
+        "large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Researchers at Oxford and Cambridge exposed a massive threat to large language models.” They call it “model collapse.\" Internet ecosystem is rapidly changing, ...",
+          "source_info_link": "https://x.com/thesupermannx/status/2103805052817453255",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3guY29tL3RoZXN1cGVybWFubngvc3RhdHVzLzIxMDM4MDUwNTI4MTc0NTMyNTUSBBoCCAAapAMSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkD-AggAEAAYACAAKgwKBWxhcmdlFWU_O0AqDwoIbGFuZ3VhZ2UV-M0gQCoNCgZtb2RlbHMVQVBjQCo9CgVpc3N1ZRXIAgs_GgZob3cgdG8aDGl2O3A7bGF0ZW5jeRoPaXY7cDtsaW1pdGF0aW9uGghpdjtwO2J1ZzI2aHR0cHM6Ly94LmNvbS90aGVzdXBlcm1hbm54L3N0YXR1cy8yMTAzODA1MDUyODE3NDUzMjU1Og1TdXBlcm1hbiBvbiBYQrcBUmVzZWFyY2hlcnMgYXQgT3hmb3JkIGFuZCBDYW1icmlkZ2UgZXhwb3NlZCBhIG1hc3NpdmUgdGhyZWF0IHRvIDxiPmxhcmdlIGxhbmd1YWdlIG1vZGVsczwvYj4u4oCdIFRoZXkgY2FsbCBpdCDigJxtb2RlbCBjb2xsYXBzZS4mcXVvdDsgSW50ZXJuZXQgZWNvc3lzdGVtIGlzIHJhcGlkbHkgY2hhbmdpbmcsJm5ic3A7Li4uUgZob3cgdG8iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjZodHRwczovL3guY29tL3RoZXN1cGVybWFubngvc3RhdHVzLzIxMDM4MDUwNTI4MTc0NTMyNTUSBBoCCAAapAMSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkD-AggAEAAYACAAKgwKBWxhcmdlFWU_O0AqDwoIbGFuZ3VhZ2UV-M0gQCoNCgZtb2RlbHMVQVBjQCo9CgVpc3N1ZRXIAgs_GgZob3cgdG8aDGl2O3A7bGF0ZW5jeRoPaXY7cDtsaW1pdGF0aW9uGghpdjtwO2J1ZzI2aHR0cHM6Ly94LmNvbS90aGVzdXBlcm1hbm54L3N0YXR1cy8yMTAzODA1MDUyODE3NDUzMjU1Og1TdXBlcm1hbiBvbiBYQrcBUmVzZWFyY2hlcnMgYXQgT3hmb3JkIGFuZCBDYW1icmlkZ2UgZXhwb3NlZCBhIG1hc3NpdmUgdGhyZWF0IHRvIDxiPmxhcmdlIGxhbmd1YWdlIG1vZGVsczwvYj4u4oCdIFRoZXkgY2FsbCBpdCDigJxtb2RlbCBjb2xsYXBzZS4mcXVvdDsgSW50ZXJuZXQgZWNvc3lzdGVtIGlzIHJhcGlkbHkgY2hhbmdpbmcsJm5ic3A7Li4uUgZob3cgdG8iAhABSABYAGgA",
+      "source": "X · thesupermannx",
+      "read_more_link": "https://x.com/thesupermannx/status/2103805052817453255#:~:text=Researchers%20at%20Oxford%20and%20Cambridge,of%20the%20text%20found%20online."
+    },
+    {
+      "position": 4,
+      "title": "\"How to Scale Your LLM Model\" is a technical book ...",
+      "link": "https://x.com/antoniolupetti/status/2077469501973758228",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/antoniolupetti/status/2077469501973758228&sa=U&ved=2ahUKEwjRsLTi08uYAxU_s4QIHTsEEPsQFnoECB8QAQ&usg=AOvVaw2Pz0yhJaWroFdzjgEwGz2x",
+      "displayed_link": "350+ likes",
+      "thumbnail": "https://serpapi.com/searches/6b1c14c9a4e3cfe164971412/images/1Fx2HDiFon-CcMU271cGqGfc6kOnz3iTJrhWHG2aihQ.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "\"How to Scale Your LLM Model\" is a technical book on the foundations and systems behind large language models. It covers compute, memory, parallelism ...",
+      "snippet_highlighted_words": [
+        "How to",
+        "large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "\"How to Scale Your LLM Model\" is a technical book on the foundations and systems behind large language models. It covers compute, memory, parallelism ...",
+          "source_info_link": "https://x.com/antoniolupetti/status/2077469501973758228",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjdodHRwczovL3guY29tL2FudG9uaW9sdXBldHRpL3N0YXR1cy8yMDc3NDY5NTAxOTczNzU4MjI4EgQaAggAGuoDEgAaAggBIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAxAMIABAAGAAgACoMCgVsYXJnZRWESRJAKg8KCGxhbmd1YWdlFYRJEkAqDQoGbW9kZWxzFYRJEkAqPQoFaXNzdWUVp0KGQBoGaG93IHRvGgxpdjtwO2xhdGVuY3kaD2l2O3A7bGltaXRhdGlvbhoIaXY7cDtidWcyN2h0dHBzOi8veC5jb20vYW50b25pb2x1cGV0dGkvc3RhdHVzLzIwNzc0Njk1MDE5NzM3NTgyMjg6U0FudG9uaW8gTHVwZXR0aSBvbiBYOiAmcXVvdDsmcXVvdDs8Yj5Ib3cgdG88L2I-IFNjYWxlIFlvdXIgTExNIE1vZGVsJnF1b3Q7IGlzIGEgLi4uQrYBJnF1b3Q7PGI-SG93IHRvPC9iPiBTY2FsZSBZb3VyIExMTSBNb2RlbCZxdW90OyBpcyBhIHRlY2huaWNhbCBib29rIG9uIHRoZSBmb3VuZGF0aW9ucyBhbmQgc3lzdGVtcyBiZWhpbmQgPGI-bGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPi4gSXQgY292ZXJzIGNvbXB1dGUsIG1lbW9yeSwgcGFyYWxsZWxpc20mbmJzcDsuLi5SBmhvdyB0byICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjdodHRwczovL3guY29tL2FudG9uaW9sdXBldHRpL3N0YXR1cy8yMDc3NDY5NTAxOTczNzU4MjI4EgQaAggAGuoDEgAaAggBIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAxAMIABAAGAAgACoMCgVsYXJnZRWESRJAKg8KCGxhbmd1YWdlFYRJEkAqDQoGbW9kZWxzFYRJEkAqPQoFaXNzdWUVp0KGQBoGaG93IHRvGgxpdjtwO2xhdGVuY3kaD2l2O3A7bGltaXRhdGlvbhoIaXY7cDtidWcyN2h0dHBzOi8veC5jb20vYW50b25pb2x1cGV0dGkvc3RhdHVzLzIwNzc0Njk1MDE5NzM3NTgyMjg6U0FudG9uaW8gTHVwZXR0aSBvbiBYOiAmcXVvdDsmcXVvdDs8Yj5Ib3cgdG88L2I-IFNjYWxlIFlvdXIgTExNIE1vZGVsJnF1b3Q7IGlzIGEgLi4uQrYBJnF1b3Q7PGI-SG93IHRvPC9iPiBTY2FsZSBZb3VyIExMTSBNb2RlbCZxdW90OyBpcyBhIHRlY2huaWNhbCBib29rIG9uIHRoZSBmb3VuZGF0aW9ucyBhbmQgc3lzdGVtcyBiZWhpbmQgPGI-bGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPi4gSXQgY292ZXJzIGNvbXB1dGUsIG1lbW9yeSwgcGFyYWxsZWxpc20mbmJzcDsuLi5SBmhvdyB0byICEAFIAFgAaAA",
+      "source": "X · antoniolupetti",
+      "read_more_link": "https://x.com/antoniolupetti/status/2077469501973758228#:~:text=%22How%20to%20Scale%20Your%20LLM,It%20covers%20compute%2C%20memory%2C%20parallelism"
+    },
+    {
+      "position": 5,
+      "title": "Matt Dancho (Business Science) on X",
+      "link": "https://x.com/mdancho84/status/2117958318224277820",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/mdancho84/status/2117958318224277820&sa=U&ved=2ahUKEwjRsLTi08uYAxU_s4QIHTsEEPsQFnoECDkQAQ&usg=AOvVaw2CJ-HZeZcp4ESjjavNWlnF",
+      "displayed_link": "180+ likes",
+      "thumbnail": "https://serpapi.com/searches/6b1c14c9a4e3cfe164971412/images/1Fx2HDiFon-CcMU271cGqG2-R6oF5TucLU9cbqOE3DA.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "This is the foundation of large language models, and common pre-training methods and model architectures will be discussed here.",
+      "snippet_highlighted_words": [
+        "large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This is the foundation of large language models, and common pre-training methods and model architectures will be discussed here.",
+          "source_info_link": "https://x.com/mdancho84/status/2117958318224277820",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjJodHRwczovL3guY29tL21kYW5jaG84NC9zdGF0dXMvMjExNzk1ODMxODIyNDI3NzgyMBIEGgIIABqjAxIAGgIIASIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQP0CCAAQABgAIAAqDAoFbGFyZ2UVFbs1QCoPCghsYW5ndWFnZRUVuzVAKg0KBm1vZGVscxUlaUVAKj0KBWlzc3VlFSy0mD8aBmhvdyB0bxoMaXY7cDtsYXRlbmN5Gg9pdjtwO2xpbWl0YXRpb24aCGl2O3A7YnVnMjJodHRwczovL3guY29tL21kYW5jaG84NC9zdGF0dXMvMjExNzk1ODMxODIyNDI3NzgyMDpATWF0dCBEYW5jaG8gKEJ1c2luZXNzIFNjaWVuY2UpIG9uIFg6ICZxdW90O1RoaXMgMjc3LXBhZ2UgUERGIC4uLkKHAVRoaXMgaXMgdGhlIGZvdW5kYXRpb24gb2YgPGI-bGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPiwgYW5kIGNvbW1vbiBwcmUtdHJhaW5pbmcgbWV0aG9kcyBhbmQgbW9kZWwgYXJjaGl0ZWN0dXJlcyB3aWxsIGJlIGRpc2N1c3NlZCBoZXJlLlIGaG93IHRvIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjJodHRwczovL3guY29tL21kYW5jaG84NC9zdGF0dXMvMjExNzk1ODMxODIyNDI3NzgyMBIEGgIIABqjAxIAGgIIASIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQP0CCAAQABgAIAAqDAoFbGFyZ2UVFbs1QCoPCghsYW5ndWFnZRUVuzVAKg0KBm1vZGVscxUlaUVAKj0KBWlzc3VlFSy0mD8aBmhvdyB0bxoMaXY7cDtsYXRlbmN5Gg9pdjtwO2xpbWl0YXRpb24aCGl2O3A7YnVnMjJodHRwczovL3guY29tL21kYW5jaG84NC9zdGF0dXMvMjExNzk1ODMxODIyNDI3NzgyMDpATWF0dCBEYW5jaG8gKEJ1c2luZXNzIFNjaWVuY2UpIG9uIFg6ICZxdW90O1RoaXMgMjc3LXBhZ2UgUERGIC4uLkKHAVRoaXMgaXMgdGhlIGZvdW5kYXRpb24gb2YgPGI-bGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPiwgYW5kIGNvbW1vbiBwcmUtdHJhaW5pbmcgbWV0aG9kcyBhbmQgbW9kZWwgYXJjaGl0ZWN0dXJlcyB3aWxsIGJlIGRpc2N1c3NlZCBoZXJlLlIGaG93IHRvIgIQAUgAWABoAA",
+      "source": "X · mdancho84",
+      "read_more_link": "https://x.com/mdancho84/status/2117958318224277820#:~:text=This%20is%20the%20foundation%20of,architectures%20will%20be%20discussed%20here."
+    },
+    {
+      "position": 6,
+      "title": "Diego Forero MD, PhD - X",
+      "link": "https://x.com/daforerog/status/2080825109661548826",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/daforerog/status/2080825109661548826&sa=U&ved=2ahUKEwjRsLTi08uYAxU_s4QIHTsEEPsQFnoECDoQAQ&usg=AOvVaw2_4AziiIaX66ds4Kw89-wL",
+      "displayed_link": "10+ likes",
+      "thumbnail": "https://serpapi.com/searches/6b1c14c9a4e3cfe164971412/images/1Fx2HDiFon-CcMU271cGqGGGKvO0lZo4hBuzk2SzIzY.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Tutorial: guidance on the use of large language models for medical research https://t.co/mrFs8MvZ5b.",
+      "snippet_highlighted_words": [
+        "Tutorial",
+        "large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tutorial: guidance on the use of large language models for medical research https://t.co/mrFs8MvZ5b.",
+          "source_info_link": "https://x.com/daforerog/status/2080825109661548826",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjJodHRwczovL3guY29tL2RhZm9yZXJvZy9zdGF0dXMvMjA4MDgyNTEwOTY2MTU0ODgyNhIEGgIIABqZAxIAGgIIASIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQPMCCAAQABgAIAAqDAoFbGFyZ2UVoOk4QCoPCghsYW5ndWFnZRWg6ThAKg0KBm1vZGVscxWg6ThAKj0KBWlzc3VlFRc6cUAaBmhvdyB0bxoMaXY7cDtsYXRlbmN5Gg9pdjtwO2xpbWl0YXRpb24aCGl2O3A7YnVnMjJodHRwczovL3guY29tL2RhZm9yZXJvZy9zdGF0dXMvMjA4MDgyNTEwOTY2MTU0ODgyNjpMRGllZ28gRm9yZXJvIE1ELCBQaEQgb24gWDogJnF1b3Q7PGI-VHV0b3JpYWw8L2I-OiBndWlkYW5jZSBvbiB0aGUgdXNlIG9mIC4uLkJyPGI-VHV0b3JpYWw8L2I-OiBndWlkYW5jZSBvbiB0aGUgdXNlIG9mIDxiPmxhcmdlIGxhbmd1YWdlIG1vZGVsczwvYj4gZm9yIG1lZGljYWwgcmVzZWFyY2ggaHR0cHM6Ly90LmNvL21yRnM4TXZaNWIuUgZob3cgdG8iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjJodHRwczovL3guY29tL2RhZm9yZXJvZy9zdGF0dXMvMjA4MDgyNTEwOTY2MTU0ODgyNhIEGgIIABqZAxIAGgIIASIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQPMCCAAQABgAIAAqDAoFbGFyZ2UVoOk4QCoPCghsYW5ndWFnZRWg6ThAKg0KBm1vZGVscxWg6ThAKj0KBWlzc3VlFRc6cUAaBmhvdyB0bxoMaXY7cDtsYXRlbmN5Gg9pdjtwO2xpbWl0YXRpb24aCGl2O3A7YnVnMjJodHRwczovL3guY29tL2RhZm9yZXJvZy9zdGF0dXMvMjA4MDgyNTEwOTY2MTU0ODgyNjpMRGllZ28gRm9yZXJvIE1ELCBQaEQgb24gWDogJnF1b3Q7PGI-VHV0b3JpYWw8L2I-OiBndWlkYW5jZSBvbiB0aGUgdXNlIG9mIC4uLkJyPGI-VHV0b3JpYWw8L2I-OiBndWlkYW5jZSBvbiB0aGUgdXNlIG9mIDxiPmxhcmdlIGxhbmd1YWdlIG1vZGVsczwvYj4gZm9yIG1lZGljYWwgcmVzZWFyY2ggaHR0cHM6Ly90LmNvL21yRnM4TXZaNWIuUgZob3cgdG8iAhABSABYAGgA",
+      "source": "X · daforerog"
+    },
+    {
+      "position": 7,
+      "title": "Big Brain AI on X: \"Pioneer of causal AI, Judea Pearl ...",
+      "link": "https://x.com/realBigBrainAI/status/2024175555466465369",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/realBigBrainAI/status/2024175555466465369&sa=U&ved=2ahUKEwjRsLTi08uYAxU_s4QIHTsEEPsQFnoECDgQAQ&usg=AOvVaw1LFnk0OydrEO9RuRF1ZuFs",
+      "displayed_link": "1K+ likes",
+      "thumbnail": "https://serpapi.com/searches/6b1c14c9a4e3cfe164971412/images/1Fx2HDiFon-CcMU271cGqA5widTOlLkGl_Jf3iaIkKY.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "... limitation that are not crossable ... large language models who gives any credence at all to large language models.",
+      "snippet_highlighted_words": [
+        "limitation",
+        "large language models",
+        "large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "... limitation that are not crossable ... large language models who gives any credence at all to large language models.",
+          "source_info_link": "https://x.com/realBigBrainAI/status/2024175555466465369",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjdodHRwczovL3guY29tL3JlYWxCaWdCcmFpbkFJL3N0YXR1cy8yMDI0MTc1NTU1NDY2NDY1MzY5EgQaAggAGrUDEgIIABoCCAEiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCNAwgAEAAYACAAKgwKBWxhcmdlFZnrDEAqDwoIbGFuZ3VhZ2UVmesMQCoNCgZtb2RlbHMVRBhnQCo9CgVpc3N1ZRVQn1E_GgZob3cgdG8aDGl2O3A7bGF0ZW5jeRoPaXY7cDtsaW1pdGF0aW9uGghpdjtwO2J1ZzI3aHR0cHM6Ly94LmNvbS9yZWFsQmlnQnJhaW5BSS9zdGF0dXMvMjAyNDE3NTU1NTQ2NjQ2NTM2OTpGQmlnIEJyYWluIEFJIG9uIFg6ICZxdW90O1Bpb25lZXIgb2YgY2F1c2FsIEFJLCBKdWRlYSBQZWFybCwgYXJndWVzIC4uLkKMAS4uLiA8Yj5saW1pdGF0aW9uPC9iPiB0aGF0IGFyZSBub3QgY3Jvc3NhYmxlIC4uLiA8Yj5sYXJnZSBsYW5ndWFnZSBtb2RlbHM8L2I-IHdobyBnaXZlcyBhbnkgY3JlZGVuY2UgYXQgYWxsIHRvIDxiPmxhcmdlIGxhbmd1YWdlIG1vZGVsczwvYj4uUgZob3cgdG8iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjdodHRwczovL3guY29tL3JlYWxCaWdCcmFpbkFJL3N0YXR1cy8yMDI0MTc1NTU1NDY2NDY1MzY5EgQaAggAGrUDEgIIABoCCAEiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCNAwgAEAAYACAAKgwKBWxhcmdlFZnrDEAqDwoIbGFuZ3VhZ2UVmesMQCoNCgZtb2RlbHMVRBhnQCo9CgVpc3N1ZRVQn1E_GgZob3cgdG8aDGl2O3A7bGF0ZW5jeRoPaXY7cDtsaW1pdGF0aW9uGghpdjtwO2J1ZzI3aHR0cHM6Ly94LmNvbS9yZWFsQmlnQnJhaW5BSS9zdGF0dXMvMjAyNDE3NTU1NTQ2NjQ2NTM2OTpGQmlnIEJyYWluIEFJIG9uIFg6ICZxdW90O1Bpb25lZXIgb2YgY2F1c2FsIEFJLCBKdWRlYSBQZWFybCwgYXJndWVzIC4uLkKMAS4uLiA8Yj5saW1pdGF0aW9uPC9iPiB0aGF0IGFyZSBub3QgY3Jvc3NhYmxlIC4uLiA8Yj5sYXJnZSBsYW5ndWFnZSBtb2RlbHM8L2I-IHdobyBnaXZlcyBhbnkgY3JlZGVuY2UgYXQgYWxsIHRvIDxiPmxhcmdlIGxhbmd1YWdlIG1vZGVsczwvYj4uUgZob3cgdG8iAhABSABYAGgA",
+      "source": "X · realBigBrainAI",
+      "read_more_link": "https://x.com/realBigBrainAI/status/2024175555466465369#:~:text=There%20is%20not%20a%20single,all%20to%20large%20language%20models."
+    },
+    {
+      "position": 8,
+      "title": "Nature Protocols - X",
+      "link": "https://x.com/NatureProtocols/status/2080600405457985753",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/NatureProtocols/status/2080600405457985753&sa=U&ved=2ahUKEwjRsLTi08uYAxU_s4QIHTsEEPsQFnoECDwQAQ&usg=AOvVaw1k9HZuTj8RflTmCXpXYhQ5",
+      "displayed_link": "6 likes",
+      "thumbnail": "https://serpapi.com/searches/6b1c14c9a4e3cfe164971412/images/1Fx2HDiFon-CcMU271cGqPkhmDPkWIqGdX1qq2N2n50.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "New Article! Tutorial: guidance on the use of large language models for medical research https://t.co/4gu080qk1t.",
+      "snippet_highlighted_words": [
+        "Tutorial",
+        "large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "New Article! Tutorial: guidance on the use of large language models for medical research https://t.co/4gu080qk1t.",
+          "source_info_link": "https://x.com/NatureProtocols/status/2080600405457985753",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3guY29tL05hdHVyZVByb3RvY29scy9zdGF0dXMvMjA4MDYwMDQwNTQ1Nzk4NTc1MxIEGgIIABquAxIAGgIIASIAKgAyBggBEgJ1czoAQgQIARAASgBaAHIAegCCQIgDCAAQABgAIAAqDAoFbGFyZ2UVhiElQCoPCghsYW5ndWFnZRWGISVAKg0KBm1vZGVscxWGISVAKj0KBWlzc3VlFYkzW0AaBmhvdyB0bxoMaXY7cDtsYXRlbmN5Gg9pdjtwO2xpbWl0YXRpb24aCGl2O3A7YnVnMjhodHRwczovL3guY29tL05hdHVyZVByb3RvY29scy9zdGF0dXMvMjA4MDYwMDQwNTQ1Nzk4NTc1MzpOTmF0dXJlIFByb3RvY29scyBvbiBYOiAmcXVvdDtOZXcgQXJ0aWNsZSEgPGI-VHV0b3JpYWw8L2I-OiBndWlkYW5jZSBvbiB0aGUgLi4uQn9OZXcgQXJ0aWNsZSEgPGI-VHV0b3JpYWw8L2I-OiBndWlkYW5jZSBvbiB0aGUgdXNlIG9mIDxiPmxhcmdlIGxhbmd1YWdlIG1vZGVsczwvYj4gZm9yIG1lZGljYWwgcmVzZWFyY2ggaHR0cHM6Ly90LmNvLzRndTA4MHFrMXQuUgZob3cgdG8iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjhodHRwczovL3guY29tL05hdHVyZVByb3RvY29scy9zdGF0dXMvMjA4MDYwMDQwNTQ1Nzk4NTc1MxIEGgIIABquAxIAGgIIASIAKgAyBggBEgJ1czoAQgQIARAASgBaAHIAegCCQIgDCAAQABgAIAAqDAoFbGFyZ2UVhiElQCoPCghsYW5ndWFnZRWGISVAKg0KBm1vZGVscxWGISVAKj0KBWlzc3VlFYkzW0AaBmhvdyB0bxoMaXY7cDtsYXRlbmN5Gg9pdjtwO2xpbWl0YXRpb24aCGl2O3A7YnVnMjhodHRwczovL3guY29tL05hdHVyZVByb3RvY29scy9zdGF0dXMvMjA4MDYwMDQwNTQ1Nzk4NTc1MzpOTmF0dXJlIFByb3RvY29scyBvbiBYOiAmcXVvdDtOZXcgQXJ0aWNsZSEgPGI-VHV0b3JpYWw8L2I-OiBndWlkYW5jZSBvbiB0aGUgLi4uQn9OZXcgQXJ0aWNsZSEgPGI-VHV0b3JpYWw8L2I-OiBndWlkYW5jZSBvbiB0aGUgdXNlIG9mIDxiPmxhcmdlIGxhbmd1YWdlIG1vZGVsczwvYj4gZm9yIG1lZGljYWwgcmVzZWFyY2ggaHR0cHM6Ly90LmNvLzRndTA4MHFrMXQuUgZob3cgdG8iAhABSABYAGgA",
+      "source": "X · NatureProtocols"
+    },
+    {
+      "position": 9,
+      "title": "Y Combinator on X: \"Make LLMs Easy to Train",
+      "link": "https://x.com/ycombinator/status/2019086375157735486",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/ycombinator/status/2019086375157735486&sa=U&ved=2ahUKEwjRsLTi08uYAxU_s4QIHTsEEPsQFnoECDsQAQ&usg=AOvVaw2M98ajIf4LaKXaEsMjg_Rs",
+      "displayed_link": "10+ likes",
+      "thumbnail": "https://serpapi.com/searches/6b1c14c9a4e3cfe164971412/images/1Fx2HDiFon-CcMU271cGqL4wiA15GlsRSY6bGjV3yoc.png",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "We think there's an opportunity for an AI-native system focused on helping teams figure out what to build, not just how to build it. ... large language models is ...",
+      "snippet_highlighted_words": [
+        "how to",
+        "large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "We think there's an opportunity for an AI-native system focused on helping teams figure out what to build, not just how to build it. ... large language models is ...",
+          "source_info_link": "https://x.com/ycombinator/status/2019086375157735486",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjRodHRwczovL3guY29tL3ljb21iaW5hdG9yL3N0YXR1cy8yMDE5MDg2Mzc1MTU3NzM1NDg2EgQaAggAGswDEgIIABoCCAEiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCkAwgAEAAYACAAKgwKBWxhcmdlFWry8D8qDwoIbGFuZ3VhZ2UV5S7pPyoNCgZtb2RlbHMV0IAAQCo9CgVpc3N1ZRXSxGY-GgZob3cgdG8aDGl2O3A7bGF0ZW5jeRoPaXY7cDtsaW1pdGF0aW9uGghpdjtwO2J1ZzI0aHR0cHM6Ly94LmNvbS95Y29tYmluYXRvci9zdGF0dXMvMjAxOTA4NjM3NTE1NzczNTQ4NjowWSBDb21iaW5hdG9yIG9uIFg6ICZxdW90O01ha2UgTExNcyBFYXN5IHRvIFRyYWluQrwBV2UgdGhpbmsgdGhlcmUmIzM5O3MgYW4gb3Bwb3J0dW5pdHkgZm9yIGFuIEFJLW5hdGl2ZSBzeXN0ZW0gZm9jdXNlZCBvbiBoZWxwaW5nIHRlYW1zIGZpZ3VyZSBvdXQgd2hhdCB0byBidWlsZCwgbm90IGp1c3QgPGI-aG93IHRvPC9iPiBidWlsZCBpdC4gLi4uIDxiPmxhcmdlIGxhbmd1YWdlIG1vZGVsczwvYj4gaXMmbmJzcDsuLi5SBmhvdyB0byICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjRodHRwczovL3guY29tL3ljb21iaW5hdG9yL3N0YXR1cy8yMDE5MDg2Mzc1MTU3NzM1NDg2EgQaAggAGswDEgIIABoCCAEiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCkAwgAEAAYACAAKgwKBWxhcmdlFWry8D8qDwoIbGFuZ3VhZ2UV5S7pPyoNCgZtb2RlbHMV0IAAQCo9CgVpc3N1ZRXSxGY-GgZob3cgdG8aDGl2O3A7bGF0ZW5jeRoPaXY7cDtsaW1pdGF0aW9uGghpdjtwO2J1ZzI0aHR0cHM6Ly94LmNvbS95Y29tYmluYXRvci9zdGF0dXMvMjAxOTA4NjM3NTE1NzczNTQ4NjowWSBDb21iaW5hdG9yIG9uIFg6ICZxdW90O01ha2UgTExNcyBFYXN5IHRvIFRyYWluQrwBV2UgdGhpbmsgdGhlcmUmIzM5O3MgYW4gb3Bwb3J0dW5pdHkgZm9yIGFuIEFJLW5hdGl2ZSBzeXN0ZW0gZm9jdXNlZCBvbiBoZWxwaW5nIHRlYW1zIGZpZ3VyZSBvdXQgd2hhdCB0byBidWlsZCwgbm90IGp1c3QgPGI-aG93IHRvPC9iPiBidWlsZCBpdC4gLi4uIDxiPmxhcmdlIGxhbmd1YWdlIG1vZGVsczwvYj4gaXMmbmJzcDsuLi5SBmhvdyB0byICEAFIAFgAaAA",
+      "source": "X · ycombinator",
+      "read_more_link": "https://x.com/ycombinator/status/2019086375157735486#:~:text=We%20think%20there's%20an%20opportunity,just%20how%20to%20build%20it.&text=Make%20LLMs%20Easy%20to%20Train,models%20is%20still%20surprisingly%20difficult."
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=site:x.com/*/status+%22Large+Language+Models%22+(issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug)&sca_esv=cc7c6b3b64cf5186&hl=en&gl=us&tbs=qdr:y&sxsrf=AKL5yDh0ovpOoWxhBsjwiolbRQVPqCg_Bg:1797002443438&ei=yxQca5GfGr_mkvQPu4jA2A8&start=10&sa=N&filter=0&sstk=AYl2yk-UxMZ16fNXhm6Ywn5EzYipjst3ouS2q5xxd8cJXzx1YEKjIM5hYMt0jDhAzKDTJKw1GVSppLzu71c0nFRSdoFhbkdndq3alQ&ved=2ahUKEwjRsLTi08uYAxU_s4QIHTsEEPsQ8NMDegQILBAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=site%3Ax.com%2F%2A%2Fstatus+%22Large+Language+Models%22+%28issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug%29&start=10&tbs=qdr%3Ay",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=site%3Ax.com%2F%2A%2Fstatus+%22Large+Language+Models%22+%28issue+OR+broken+OR+tutorial+OR+latency+OR+%22how+to%22+OR+limitation+OR+bug%29&start=10&tbs=qdr%3Ay"
+  }
+}

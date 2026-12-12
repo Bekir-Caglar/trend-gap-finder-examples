@@ -1,0 +1,1121 @@
+{
+  "search_metadata": {
+    "id": "6b1d0d9ce65cadc381f6fada",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/_csQxrAtLvI1Blc_XVFO8wec3v8FhVo584VzfyHjlzw/6b1d0d9ce65cadc381f6fada.json",
+    "markdown_endpoint": "https://serpapi.com/searches/_csQxrAtLvI1Blc_XVFO8wec3v8FhVo584VzfyHjlzw/6b1d0d9ce65cadc381f6fada.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/_csQxrAtLvI1Blc_XVFO8wec3v8FhVo584VzfyHjlzw/6b1d0d9ce65cadc381f6fada.json_with_pixel_position",
+    "created_at": "2026-12-12 09:02:20 UTC",
+    "processed_at": "2026-12-12 09:02:20 UTC",
+    "google_url": "https://www.google.com/search?q=%22AI+Agents%22+tutorial&oq=%22AI+Agents%22+tutorial&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/_csQxrAtLvI1Blc_XVFO8wec3v8FhVo584VzfyHjlzw/6b1d0d9ce65cadc381f6fada.html",
+    "total_time_taken": 0.96
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "\"AI Agents\" tutorial",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "\"AI Agents\" tutorial",
+    "total_results": 11800000,
+    "time_taken_displayed": 0.23,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "AI agents explained: Build your first agent in 8 minutes",
+      "link": "https://www.youtube.com/watch?v=Zqno_vux6d8&vl=en-US",
+      "thumbnail": "https://serpapi.com/searches/6b1d0d9ce65cadc381f6fada/images/m7zD2bz3rgyviNM8mqqSJej2EskJkuCDUW11xMcUnUY.jpg",
+      "channel": "Google Cloud Tech",
+      "duration": "8:29",
+      "platform": "YouTube",
+      "date": "Jun 10, 2026",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTWE69l_LYAWhQy8yZ1fe5BUcDcSLlwCsUZhw"
+    },
+    {
+      "position": 2,
+      "title": "Building AI Agents that actually work (Full Course)",
+      "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM",
+      "thumbnail": "https://serpapi.com/searches/6b1d0d9ce65cadc381f6fada/images/FuWYxLtLhhc4oTVldJV_nTeWSN4bh5t1H3U7UoG8WZo.jpg",
+      "channel": "Greg Isenberg",
+      "duration": "58:56",
+      "platform": "YouTube",
+      "date": "Mar 17, 2026",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSkZ1bJ4LQBvEZVhTWKl9OQjm_qq8J7h4AJWA",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Intro",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=0"
+        },
+        {
+          "time": "01:35",
+          "title": "Agents vs Chat",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=95"
+        },
+        {
+          "time": "03:22",
+          "title": "The Agent Loop",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=202"
+        },
+        {
+          "time": "05:46",
+          "title": "How Agents work",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=346"
+        },
+        {
+          "time": "06:39",
+          "title": "Demoing Agents (Claude Code, Codex, Antigravity)",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=399"
+        },
+        {
+          "time": "08:52",
+          "title": "Security and Agent Permissions",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=532"
+        },
+        {
+          "time": "10:43",
+          "title": "Comparing Results Across Three Platforms",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=643"
+        },
+        {
+          "time": "13:57",
+          "title": "Startup Idea: Cold Email Website Offer",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=837"
+        },
+        {
+          "time": "14:50",
+          "title": "Folder Structure and Department-Based Agents",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=890"
+        },
+        {
+          "time": "15:52",
+          "title": "Onboarding an Agent Like a Real Employee",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=952"
+        },
+        {
+          "time": "17:05",
+          "title": "Voice-to-Text With Monologue and WhisperFlow",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=1025"
+        },
+        {
+          "time": "18:04",
+          "title": "Chat Memory vs. Agent Memory",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=1084"
+        },
+        {
+          "time": "22:20",
+          "title": "Context Engineering Over Prompt Engineering",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=1340"
+        },
+        {
+          "time": "24:29",
+          "title": "How Memory Compounds and Reduces Errors",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=1469"
+        },
+        {
+          "time": "30:27",
+          "title": "How Big Can memory md Get?",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=1827"
+        },
+        {
+          "time": "31:43",
+          "title": "Connecting Tools via MCP (Model Context Protocol)",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=1903"
+        },
+        {
+          "time": "34:49",
+          "title": "Working in Claude Code for High-Value Tasks",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=2089"
+        },
+        {
+          "time": "37:09",
+          "title": "Why the Real Value Is in Stacking, Not Summarizing",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=2229"
+        },
+        {
+          "time": "40:04",
+          "title": "What Are Skills? (SOPs for AI)",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=2404"
+        },
+        {
+          "time": "43:08",
+          "title": "Creating Skills",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=2588"
+        },
+        {
+          "time": "48:36",
+          "title": "Real-World Example: Ads Analyst Skill: 4-Hour Process in Minutes",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=2916"
+        },
+        {
+          "time": "50:37",
+          "title": "Chaining Skills together",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=3037"
+        },
+        {
+          "time": "52:01",
+          "title": "Real-World Example: Automated Car Search",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=3121"
+        },
+        {
+          "time": "53:34",
+          "title": "OpenClaw and Migrating Agents to More Autonomous Platforms",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=3214"
+        },
+        {
+          "time": "56:28",
+          "title": "Global vs. Project-Level Skills, Context, and MCPs",
+          "link": "https://www.youtube.com/watch?v=eA9Zf2-qYYM&t=3388"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "AI Agents FULL COURSE 2027 (2 Hours, 100% FREE)",
+      "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4",
+      "thumbnail": "https://serpapi.com/searches/6b1d0d9ce65cadc381f6fada/images/2GAIPyTNNWEfpKLNVXkP0IG-D8tNH4d88-T026WEYLY.jpg",
+      "channel": "Nick Saraev",
+      "duration": "2:13:15",
+      "platform": "YouTube",
+      "date": "Mar 8, 2026",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcS9FqP8TLSAC43Q5BUWoMNsngJR6KRx_idAMw",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Introduction to AI Agent Full Course",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=0"
+        },
+        {
+          "time": "02:14",
+          "title": "Multi-Agent Chrome MCP Workflow Demonstration",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=134"
+        },
+        {
+          "time": "04:28",
+          "title": "Core Agent Workflow",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=268"
+        },
+        {
+          "time": "09:09",
+          "title": "Understanding AI Agent Architecture",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=549"
+        },
+        {
+          "time": "13:18",
+          "title": "The Three Major AI Agent Platforms (Codex, Claude Code, Antigravity)",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=798"
+        },
+        {
+          "time": "22:29",
+          "title": "Platform-Specific Performance Insights",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=1349"
+        },
+        {
+          "time": "25:43",
+          "title": "Self-Modifying System Prompts",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=1543"
+        },
+        {
+          "time": "34:57",
+          "title": "Standardizing Workflows with Agent Skills",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=2097"
+        },
+        {
+          "time": "47:20",
+          "title": "Video-to-Action Pipeline",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=2840"
+        },
+        {
+          "time": "56:07",
+          "title": "Implementing Stochastic Multi-Agent Consensus",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=3367"
+        },
+        {
+          "time": "01:04:44",
+          "title": "Agent Suggestions Unveiled",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=3884"
+        },
+        {
+          "time": "01:05:08",
+          "title": "Consensus Reports and Insights",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=3908"
+        },
+        {
+          "time": "01:06:05",
+          "title": "Harnessing Multiple Agents",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=3965"
+        },
+        {
+          "time": "01:07:41",
+          "title": "Agent Chat Rooms Explained",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=4061"
+        },
+        {
+          "time": "01:10:34",
+          "title": "Debate and Collaboration Among Agents",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=4234"
+        },
+        {
+          "time": "01:13:25",
+          "title": "Sub-Agent Verification Loops",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=4405"
+        },
+        {
+          "time": "01:20:56",
+          "title": "Prompt Contracts Introduced",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=4856"
+        },
+        {
+          "time": "01:24:23",
+          "title": "Crafting Effective Prompt Contracts",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=5063"
+        },
+        {
+          "time": "01:27:40",
+          "title": "Reverse Prompting for Clarity",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=5260"
+        },
+        {
+          "time": "01:31:41",
+          "title": "Context Management Strategies",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=5501"
+        },
+        {
+          "time": "01:37:34",
+          "title": "Multi-Agent Chrome Automation",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=5854"
+        },
+        {
+          "time": "01:48:49",
+          "title": "Understanding MCP Tools and Skills",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=6529"
+        },
+        {
+          "time": "01:53:34",
+          "title": "Context Compression Techniques",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=6814"
+        },
+        {
+          "time": "01:59:19",
+          "title": "Optimizing Token Usage",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=7159"
+        },
+        {
+          "time": "02:11:30",
+          "title": "LLM Pricing Principles",
+          "link": "https://www.youtube.com/watch?v=EsTrWCV0Ph4&t=7890"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "FULL AI Agents Course for Beginners in 2026! (Become a PRO!)",
+      "link": "https://www.youtube.com/watch?v=c6Hxnu4JoOw",
+      "thumbnail": "https://serpapi.com/searches/6b1d0d9ce65cadc381f6fada/images/s1An6wdLhx_Mh8--4yJ5ymdmBWLt5CmwtqCuj7rYQBE.jpg",
+      "channel": "AI Master",
+      "duration": "30:18",
+      "platform": "YouTube",
+      "date": "Oct 3, 2026",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRsiE9e2fsZBOgn4aiVT2AHi2MoECCASmPstA",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "AI Agents Full Course",
+          "link": "https://www.youtube.com/watch?v=c6Hxnu4JoOw&t=0"
+        },
+        {
+          "time": "00:19",
+          "title": "AI Agent Demo",
+          "link": "https://www.youtube.com/watch?v=c6Hxnu4JoOw&t=19"
+        },
+        {
+          "time": "01:54",
+          "title": "What AI Agents Are",
+          "link": "https://www.youtube.com/watch?v=c6Hxnu4JoOw&t=114"
+        },
+        {
+          "time": "05:30",
+          "title": "MCP: Giving Agents Tools",
+          "link": "https://www.youtube.com/watch?v=c6Hxnu4JoOw&t=330"
+        },
+        {
+          "time": "08:26",
+          "title": "Claude Code",
+          "link": "https://www.youtube.com/watch?v=c6Hxnu4JoOw&t=506"
+        },
+        {
+          "time": "10:00",
+          "title": "Codex",
+          "link": "https://www.youtube.com/watch?v=c6Hxnu4JoOw&t=600"
+        },
+        {
+          "time": "11:24",
+          "title": "Antigravity",
+          "link": "https://www.youtube.com/watch?v=c6Hxnu4JoOw&t=684"
+        },
+        {
+          "time": "13:33",
+          "title": "Grok Bot",
+          "link": "https://www.youtube.com/watch?v=c6Hxnu4JoOw&t=813"
+        },
+        {
+          "time": "15:30",
+          "title": "Hermes Agent",
+          "link": "https://www.youtube.com/watch?v=c6Hxnu4JoOw&t=930"
+        },
+        {
+          "time": "17:21",
+          "title": "OpenClaw",
+          "link": "https://www.youtube.com/watch?v=c6Hxnu4JoOw&t=1041"
+        },
+        {
+          "time": "18:43",
+          "title": "Choosing the Right Agent",
+          "link": "https://www.youtube.com/watch?v=c6Hxnu4JoOw&t=1123"
+        },
+        {
+          "time": "20:09",
+          "title": "How Much Control to Give",
+          "link": "https://www.youtube.com/watch?v=c6Hxnu4JoOw&t=1209"
+        },
+        {
+          "time": "21:50",
+          "title": "The Prompt Contract",
+          "link": "https://www.youtube.com/watch?v=c6Hxnu4JoOw&t=1310"
+        },
+        {
+          "time": "27:08",
+          "title": "Agent Memory",
+          "link": "https://www.youtube.com/watch?v=c6Hxnu4JoOw&t=1628"
+        },
+        {
+          "time": "29:30",
+          "title": "Final Thoughts",
+          "link": "https://www.youtube.com/watch?v=c6Hxnu4JoOw&t=1770"
+        }
+      ]
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "How to use AI agents for beginners?",
+      "type": "ai_overview",
+      "page_token": "TZhNs3icHdBBcpswAADA6QPyhF5zjC0cp41nPJ3BAQdSZEtIQnDJCAmbWBK4tjA2x76jx5zymDwgr0mml33A_n01L43--HaqndsfZ6NR3_c327bdmupGtnYkjpdGjqQwphRSz-5-3IFfGzkPushf_Il8RHGQG2VyUjxAD_VfktUyXuPGdHwwU_aAxlCzQ6Edyuz5Qpt9Aun5kgC1K73psqIgzpbhMteQI2Yo4chBgLVo4Epq5aA17YrgBQI4ymmcyQWIE33bV0StCStiZLbjNIwPwp6fKsqS0u45G1iXEz-sLH7MbQSQjp_YjuUpVZ3SPycpjU-pdwYoK1BqgVM7fBTcR9mjufAh8koCm6BWHSW-zlPwmwZhzQECxN4j6RVWDBhDv31BtF4lAZ3gIYRyUB3JlEfGNYdZ3SnCuPQcTT23LrWaUnS9kaf55Pr_5_x5Y91sf2i3b_JQCVepZ-He9ferf5_05ItX",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=TZhNs3icHdBBcpswAADA6QPyhF5zjC0cp41nPJ3BAQdSZEtIQnDJCAmbWBK4tjA2x76jx5zymDwgr0mml33A_n01L43--HaqndsfZ6NR3_c327bdmupGtnYkjpdGjqQwphRSz-5-3IFfGzkPushf_Il8RHGQG2VyUjxAD_VfktUyXuPGdHwwU_aAxlCzQ6Edyuz5Qpt9Aun5kgC1K73psqIgzpbhMteQI2Yo4chBgLVo4Epq5aA17YrgBQI4ymmcyQWIE33bV0StCStiZLbjNIwPwp6fKsqS0u45G1iXEz-sLH7MbQSQjp_YjuUpVZ3SPycpjU-pdwYoK1BqgVM7fBTcR9mjufAh8koCm6BWHSW-zlPwmwZhzQECxN4j6RVWDBhDv31BtF4lAZ3gIYRyUB3JlEfGNYdZ3SnCuPQcTT23LrWaUnS9kaf55Pr_5_x5Y91sf2i3b_JQCVepZ-He9ferf5_05ItX",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGJIcGxVMDkyTVhkaWNFcFBjbFJCWDNSTE9FODRUbVV3YkhvM05HVkdOVkJHYVZOZlExVjJaM1ppVUMwMlRXVlFjekV3ZVY4emFHNUVSSGhmY2xrNFREWm5kSE5OV21sQ1NtZFBiMmxDVTBwMlQwMURVWHB3U0dsaVp4SVhibEV3WkdFdFMxQkJZVjlVTlU1dlVITm1abXMwVVRRYUlrRklUakJGTjBaUGNGVkhNblIzTW1VeGFWOHdjVlU0UzJsUGVFVm1aek51ZDBFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoSmhhU0JoWjJWdWRITWdkSFYwYjNKcFlXd1FBSDNqcFNNXyIsInF1ZXN0aW9uIjoiSG93IHRvIHVzZSBBSSBhZ2VudHMgZm9yIGJlZ2lubmVycz8iLCJsayI6IkdpSm9iM2NnZEc4Z2RYTmxJR0ZwSUdGblpXNTBjeUJtYjNJZ1ltVm5hVzV1WlhKeiIsImJzIjoiYzIyT3NRdUNRQnlGYWYxTkRSRjEwME90cWVGMGNRa2tIQ29hYWdpYUx6czlDZV9FdTRqLS0yeElEZG9lZk45N1BEcVF2ek5QT0lPSGxkanNJUXFwblVWdUdseGxVV290RzV0RUFmTlVyNG55cjBaSFd2Nk90YWtTZDRrZzVDdk9PUVFxbzUxS29nWHpmX2UtWnNnSEhxM0p1eWpoSUJvSnB5Uml1RmN0TFV6ZVgwMmlLWnNNUUhlT1lwcW5RaU50Rjdhbk0yNW1XR0pzbHJVd2EyRlJ1d19zaXVQUkd3IiwiaWQiOiJmY19uUTBkYS1LUEFhX1Q1Tm9Qc2ZmazRRNF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGJIcGxVMDkyTVhkaWNFcFBjbFJCWDNSTE9FODRUbVV3YkhvM05HVkdOVkJHYVZOZlExVjJaM1ppVUMwMlRXVlFjekV3ZVY4emFHNUVSSGhmY2xrNFREWm5kSE5OV21sQ1NtZFBiMmxDVTBwMlQwMURVWHB3U0dsaVp4SVhibEV3WkdFdFMxQkJZVjlVTlU1dlVITm1abXMwVVRRYUlrRklUakJGTjBaUGNGVkhNblIzTW1VeGFWOHdjVlU0UzJsUGVFVm1aek51ZDBFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoSmhhU0JoWjJWdWRITWdkSFYwYjNKcFlXd1FBSDNqcFNNXyIsInF1ZXN0aW9uIjoiSG93IHRvIHVzZSBBSSBhZ2VudHMgZm9yIGJlZ2lubmVycz8iLCJsayI6IkdpSm9iM2NnZEc4Z2RYTmxJR0ZwSUdGblpXNTBjeUJtYjNJZ1ltVm5hVzV1WlhKeiIsImJzIjoiYzIyT3NRdUNRQnlGYWYxTkRSRjEwME90cWVGMGNRa2tIQ29hYWdpYUx6czlDZV9FdTRqLS0yeElEZG9lZk45N1BEcVF2ek5QT0lPSGxkanNJUXFwblVWdUdseGxVV290RzV0RUFmTlVyNG55cjBaSFd2Nk90YWtTZDRrZzVDdk9PUVFxbzUxS29nWHpmX2UtWnNnSEhxM0p1eWpoSUJvSnB5Uml1RmN0TFV6ZVgwMmlLWnNNUUhlT1lwcW5RaU50Rjdhbk0yNW1XR0pzbHJVd2EyRlJ1d19zaXVQUkd3IiwiaWQiOiJmY19uUTBkYS1LUEFhX1Q1Tm9Qc2ZmazRRNF8xIn0%3D"
+    },
+    {
+      "question": "How to use AI to make $10,000 a month?",
+      "type": "ai_overview",
+      "page_token": "bCaLb3icHdBLcpswAADQ6QF6hG6zjA2EdPCMp1PZwpgUuQj0QZuMLGHLlQA3KMHOsufosqseJgfIaTrTd4T364879fb9w4vx_jwuZrNpmm6Pw3B07a0aupkcr72aKencXiq7uP98H3w5qCV83oLVzy0oCYaN067pxXfG6V21trHm6sIjOFUw2aEayGZuLM3cQ-Wgl5YKkjZXHOZTXQPf2CJqmLrTmRlReCFtmq_IGpxIlk8KUkdgvhEcW0HiUP3I1yRCVxTRCrGjZxTzilwqxhJAA3eg0D-gTb7CxLiq1xkO4KQYxnti8qIb5_ssNXWg0yL9-trWgkp22Sp25gzGsQwSVPRFKIjBJEwANPqZ1MA2VfCNwNTwoAzqLilVKDr5ijECw6kkZldAEuFeexHmYxkh3lAc7mrBG35meBXYYhPPcYeEnm4O6mUZ3fz_XD4eOr84Pw3Hv-qplb7Vj9K_2U8ff_8DoCiHxw",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=bCaLb3icHdBLcpswAADQ6QF6hG6zjA2EdPCMp1PZwpgUuQj0QZuMLGHLlQA3KMHOsufosqseJgfIaTrTd4T364879fb9w4vx_jwuZrNpmm6Pw3B07a0aupkcr72aKencXiq7uP98H3w5qCV83oLVzy0oCYaN067pxXfG6V21trHm6sIjOFUw2aEayGZuLM3cQ-Wgl5YKkjZXHOZTXQPf2CJqmLrTmRlReCFtmq_IGpxIlk8KUkdgvhEcW0HiUP3I1yRCVxTRCrGjZxTzilwqxhJAA3eg0D-gTb7CxLiq1xkO4KQYxnti8qIb5_ssNXWg0yL9-trWgkp22Sp25gzGsQwSVPRFKIjBJEwANPqZ1MA2VfCNwNTwoAzqLilVKDr5ijECw6kkZldAEuFeexHmYxkh3lAc7mrBG35meBXYYhPPcYeEnm4O6mUZ3fz_XD4eOr84Pw3Hv-qplb7Vj9K_2U8ff_8DoCiHxw",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGJIcGxVMDkyTVhkaWNFcFBjbFJCWDNSTE9FODRUbVV3YkhvM05HVkdOVkJHYVZOZlExVjJaM1ppVUMwMlRXVlFjekV3ZVY4emFHNUVSSGhmY2xrNFREWm5kSE5OV21sQ1NtZFBiMmxDVTBwMlQwMURVWHB3U0dsaVp4SVhibEV3WkdFdFMxQkJZVjlVTlU1dlVITm1abXMwVVRRYUlrRklUakJGTjBaUGNGVkhNblIzTW1VeGFWOHdjVlU0UzJsUGVFVm1aek51ZDBFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoSmhhU0JoWjJWdWRITWdkSFYwYjNKcFlXd1FBSDNqcFNNXyIsInF1ZXN0aW9uIjoiSG93IHRvIHVzZSBBSSB0byBtYWtlICQxMCwwMDAgYSBtb250aD8iLCJsayI6ImM1TlN6c2d2VnlqSlZ5Z3RUbFZJekFTeGNoT3pVeFVNRFlCQUlWRWhOei12SkFNQSIsImJzIjoiYzIyT3NRdUNRQnlGYWYxTkRSRjEwME90cWVGMGNRa2tIQ29hYWdpYUx6czlDZV9FdTRqLS0yeElEZG9lZk45N1BEcVF2ek5QT0lPSGxkanNJUXFwblVWdUdseGxVV290RzV0RUFmTlVyNG55cjBaSFd2Nk90YWtTZDRrZzVDdk9PUVFxbzUxS29nWHpmX2UtWnNnSEhxM0p1eWpoSUJvSnB5Uml1RmN0TFV6ZVgwMmlLWnNNUUhlT1lwcW5RaU50Rjdhbk0yNW1XR0pzbHJVd2EyRlJ1d19zaXVQUkd3IiwiaWQiOiJmY19uUTBkYS1LUEFhX1Q1Tm9Qc2ZmazRRNF8xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGJIcGxVMDkyTVhkaWNFcFBjbFJCWDNSTE9FODRUbVV3YkhvM05HVkdOVkJHYVZOZlExVjJaM1ppVUMwMlRXVlFjekV3ZVY4emFHNUVSSGhmY2xrNFREWm5kSE5OV21sQ1NtZFBiMmxDVTBwMlQwMURVWHB3U0dsaVp4SVhibEV3WkdFdFMxQkJZVjlVTlU1dlVITm1abXMwVVRRYUlrRklUakJGTjBaUGNGVkhNblIzTW1VeGFWOHdjVlU0UzJsUGVFVm1aek51ZDBFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoSmhhU0JoWjJWdWRITWdkSFYwYjNKcFlXd1FBSDNqcFNNXyIsInF1ZXN0aW9uIjoiSG93IHRvIHVzZSBBSSB0byBtYWtlICQxMCwwMDAgYSBtb250aD8iLCJsayI6ImM1TlN6c2d2VnlqSlZ5Z3RUbFZJekFTeGNoT3pVeFVNRFlCQUlWRWhOei12SkFNQSIsImJzIjoiYzIyT3NRdUNRQnlGYWYxTkRSRjEwME90cWVGMGNRa2tIQ29hYWdpYUx6czlDZV9FdTRqLS0yeElEZG9lZk45N1BEcVF2ek5QT0lPSGxkanNJUXFwblVWdUdseGxVV290RzV0RUFmTlVyNG55cjBaSFd2Nk90YWtTZDRrZzVDdk9PUVFxbzUxS29nWHpmX2UtWnNnSEhxM0p1eWpoSUJvSnB5Uml1RmN0TFV6ZVgwMmlLWnNNUUhlT1lwcW5RaU50Rjdhbk0yNW1XR0pzbHJVd2EyRlJ1d19zaXVQUkd3IiwiaWQiOiJmY19uUTBkYS1LUEFhX1Q1Tm9Qc2ZmazRRNF8xIn0%3D"
+    },
+    {
+      "question": "What are the 7 types of AI agents?",
+      "type": "ai_overview",
+      "page_token": "Z82fd3icHdBRToMwAADQeACP4O8-XVs2jUsWM5QCizLX0nbwY7qWjUkLZDSC-_QcfvrlYTyAp9F4gpe8909zqKufs03pXNvNxuO-7y_3TbM3xaVq7Fh2b7UaK2nMVqpqdnV9BW93ah50vX_X9P6akSAz2gijB7pJ4LrWp0dc1tSamFBIVd2WLIQis84vBBhUeHMgfNky0U6Z1f0qLfmWEZnUyUAPAFHALUFdL-v9JON8IiNcssDkGQWIe4s3wtyTskukT7wteJ6KaoplRGLxsvCYLVMKDUiBdsI6IS04aaNQ-hL_OXgjkWl5QLz8HscrXlGMpuQxJOUDc-u1wDt-z1db6J9ymx8THIDwsPRpMOlJqmMRmUjDJeLYAB2RYYOGMMc3MBH4NROuozD3Rjv1OvdG_2Pz5511s_bY7L_UsZCu0M_SfVcX5x-_ENp_TA",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Z82fd3icHdBRToMwAADQeACP4O8-XVs2jUsWM5QCizLX0nbwY7qWjUkLZDSC-_QcfvrlYTyAp9F4gpe8909zqKufs03pXNvNxuO-7y_3TbM3xaVq7Fh2b7UaK2nMVqpqdnV9BW93ah50vX_X9P6akSAz2gijB7pJ4LrWp0dc1tSamFBIVd2WLIQis84vBBhUeHMgfNky0U6Z1f0qLfmWEZnUyUAPAFHALUFdL-v9JON8IiNcssDkGQWIe4s3wtyTskukT7wteJ6KaoplRGLxsvCYLVMKDUiBdsI6IS04aaNQ-hL_OXgjkWl5QLz8HscrXlGMpuQxJOUDc-u1wDt-z1db6J9ymx8THIDwsPRpMOlJqmMRmUjDJeLYAB2RYYOGMMc3MBH4NROuozD3Rjv1OvdG_2Pz5511s_bY7L_UsZCu0M_SfVcX5x-_ENp_TA",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGJIcGxVMDkyTVhkaWNFcFBjbFJCWDNSTE9FODRUbVV3YkhvM05HVkdOVkJHYVZOZlExVjJaM1ppVUMwMlRXVlFjekV3ZVY4emFHNUVSSGhmY2xrNFREWm5kSE5OV21sQ1NtZFBiMmxDVTBwMlQwMURVWHB3U0dsaVp4SVhibEV3WkdFdFMxQkJZVjlVTlU1dlVITm1abXMwVVRRYUlrRklUakJGTjBaUGNGVkhNblIzTW1VeGFWOHdjVlU0UzJsUGVFVm1aek51ZDBFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoSmhhU0JoWjJWdWRITWdkSFYwYjNKcFlXd1FBSDNqcFNNXyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIDcgdHlwZXMgb2YgQUkgYWdlbnRzPyIsImxrIjoiR2hRM0lIUjVjR1Z6SUc5bUlHRnBJR0ZuWlc1MGN3IiwiYnMiOiJjMjJPc1F1Q1FCeUZhZjFORFJGMTAwT3RxZUYwY1Fra0hDb2FhZ2lhTHpzOUNlX0V1NGotLTJ4SURkb2VmTjk3UERxUXZ6TlBPSU9IbGRqc0lRcXBuVVZ1R2x4bFVXb3RHNXRFQWZOVXI0bnlyMFpIV3Y2T3Rha1NkNGtnNUN2T09RUXFvNTFLb2dYemZfZS1ac2dISHEzSnV5amhJQm9KcHlSaXVGY3RMVXplWDAyaUtac01RSGVPWXBxblFpTnRGN2FuTTI1bVdHSnNsclV3YTJGUnV3X3NpdVBSR3ciLCJpZCI6ImZjX25RMGRhLUtQQWFfVDVOb1BzZmZrNFE0XzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGJIcGxVMDkyTVhkaWNFcFBjbFJCWDNSTE9FODRUbVV3YkhvM05HVkdOVkJHYVZOZlExVjJaM1ppVUMwMlRXVlFjekV3ZVY4emFHNUVSSGhmY2xrNFREWm5kSE5OV21sQ1NtZFBiMmxDVTBwMlQwMURVWHB3U0dsaVp4SVhibEV3WkdFdFMxQkJZVjlVTlU1dlVITm1abXMwVVRRYUlrRklUakJGTjBaUGNGVkhNblIzTW1VeGFWOHdjVlU0UzJsUGVFVm1aek51ZDBFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoSmhhU0JoWjJWdWRITWdkSFYwYjNKcFlXd1FBSDNqcFNNXyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIDcgdHlwZXMgb2YgQUkgYWdlbnRzPyIsImxrIjoiR2hRM0lIUjVjR1Z6SUc5bUlHRnBJR0ZuWlc1MGN3IiwiYnMiOiJjMjJPc1F1Q1FCeUZhZjFORFJGMTAwT3RxZUYwY1Fra0hDb2FhZ2lhTHpzOUNlX0V1NGotLTJ4SURkb2VmTjk3UERxUXZ6TlBPSU9IbGRqc0lRcXBuVVZ1R2x4bFVXb3RHNXRFQWZOVXI0bnlyMFpIV3Y2T3Rha1NkNGtnNUN2T09RUXFvNTFLb2dYemZfZS1ac2dISHEzSnV5amhJQm9KcHlSaXVGY3RMVXplWDAyaUtac01RSGVPWXBxblFpTnRGN2FuTTI1bVdHSnNsclV3YTJGUnV3X3NpdVBSR3ciLCJpZCI6ImZjX25RMGRhLUtQQWFfVDVOb1BzZmZrNFE0XzEifQ%3D%3D"
+    },
+    {
+      "question": "Can ChatGPT do AI agents?",
+      "type": "ai_overview",
+      "page_token": "csjOrXicHZDBTsIwAEDjB_gJXjkCLQ4jCTEZrCBhM-vabvRCunZjuHZT1ljc0e_w6MmP8QP8Gon3l_eS9_Glj039e5VV1r50s9HIOTc8tO1BF0PZmpHo3hs5kkLrXMh6Nr2bgodSzoPO-YvW-THFwU4rnepowp79sNCRwTCEEoX9jkoPG5AwEDvSRKRgfJGB-1WxVJkymoq-StK02kZGn0KKysQcXL7ePO7SzkqE8IWygmpHJrzDFCCRqQ2HqGUJ2MpU1STTZwYpTOrKkgkjuMG1CvArM5fWyhNi7C15swGX9pTAc8ypBxllMLn4iqZOEPRwuMLVlto4TlHJluwpB37PDT9FKBivjhs_CW4dJupR9QhLplDe83KbAsBIxPIAHONnf41rS-Mxx4NSvs0ng_9j831p7Ozl1B6-5akQtlB7YX_qm-vPP65if1g",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=csjOrXicHZDBTsIwAEDjB_gJXjkCLQ4jCTEZrCBhM-vabvRCunZjuHZT1ljc0e_w6MmP8QP8Gon3l_eS9_Glj039e5VV1r50s9HIOTc8tO1BF0PZmpHo3hs5kkLrXMh6Nr2bgodSzoPO-YvW-THFwU4rnepowp79sNCRwTCEEoX9jkoPG5AwEDvSRKRgfJGB-1WxVJkymoq-StK02kZGn0KKysQcXL7ePO7SzkqE8IWygmpHJrzDFCCRqQ2HqGUJ2MpU1STTZwYpTOrKkgkjuMG1CvArM5fWyhNi7C15swGX9pTAc8ypBxllMLn4iqZOEPRwuMLVlto4TlHJluwpB37PDT9FKBivjhs_CW4dJupR9QhLplDe83KbAsBIxPIAHONnf41rS-Mxx4NSvs0ng_9j831p7Ozl1B6-5akQtlB7YX_qm-vPP65if1g",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGJIcGxVMDkyTVhkaWNFcFBjbFJCWDNSTE9FODRUbVV3YkhvM05HVkdOVkJHYVZOZlExVjJaM1ppVUMwMlRXVlFjekV3ZVY4emFHNUVSSGhmY2xrNFREWm5kSE5OV21sQ1NtZFBiMmxDVTBwMlQwMURVWHB3U0dsaVp4SVhibEV3WkdFdFMxQkJZVjlVTlU1dlVITm1abXMwVVRRYUlrRklUakJGTjBaUGNGVkhNblIzTW1VeGFWOHdjVlU0UzJsUGVFVm1aek51ZDBFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoSmhhU0JoWjJWdWRITWdkSFYwYjNKcFlXd1FBSDNqcFNNXyIsInF1ZXN0aW9uIjoiQ2FuIENoYXRHUFQgZG8gQUkgYWdlbnRzPyIsImxrIjoiR2hoallXNGdZMmhoZEdkd2RDQmtieUJoYVNCaFoyVnVkSE0iLCJicyI6ImMyMk9zUXVDUUJ5RmFmMU5EUkYxMDBPdHFlRjBjUWtrSENvYWFnaWFMenM5Q2VfRXU0ai0tMnhJRGRvZWZOOTdQRHFRdnpOUE9JT0hsZGpzSVFxcG5VVnVHbHhsVVdvdEc1dEVBZk5VcjRueXIwWkhXdjZPdGFrU2Q0a2c1Q3ZPT1FRcW81MUtvZ1h6Zl9lLVpzZ0hIcTNKdXlqaElCb0pweVJpdUZjdExVemVYMDJpS1pzTVFIZU9ZcHFuUWlOdEY3YW5NMjVtV0dKc2xyVXdhMkZSdXdfc2l1UFJHdyIsImlkIjoiZmNfblEwZGEtS1BBYV9UNU5vUHNmZms0UTRfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGJIcGxVMDkyTVhkaWNFcFBjbFJCWDNSTE9FODRUbVV3YkhvM05HVkdOVkJHYVZOZlExVjJaM1ppVUMwMlRXVlFjekV3ZVY4emFHNUVSSGhmY2xrNFREWm5kSE5OV21sQ1NtZFBiMmxDVTBwMlQwMURVWHB3U0dsaVp4SVhibEV3WkdFdFMxQkJZVjlVTlU1dlVITm1abXMwVVRRYUlrRklUakJGTjBaUGNGVkhNblIzTW1VeGFWOHdjVlU0UzJsUGVFVm1aek51ZDBFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoSmhhU0JoWjJWdWRITWdkSFYwYjNKcFlXd1FBSDNqcFNNXyIsInF1ZXN0aW9uIjoiQ2FuIENoYXRHUFQgZG8gQUkgYWdlbnRzPyIsImxrIjoiR2hoallXNGdZMmhoZEdkd2RDQmtieUJoYVNCaFoyVnVkSE0iLCJicyI6ImMyMk9zUXVDUUJ5RmFmMU5EUkYxMDBPdHFlRjBjUWtrSENvYWFnaWFMenM5Q2VfRXU0ai0tMnhJRGRvZWZOOTdQRHFRdnpOUE9JT0hsZGpzSVFxcG5VVnVHbHhsVVdvdEc1dEVBZk5VcjRueXIwWkhXdjZPdGFrU2Q0a2c1Q3ZPT1FRcW81MUtvZ1h6Zl9lLVpzZ0hIcTNKdXlqaElCb0pweVJpdUZjdExVemVYMDJpS1pzTVFIZU9ZcHFuUWlOdEY3YW5NMjVtV0dKc2xyVXdhMkZSdXdfc2l1UFJHdyIsImlkIjoiZmNfblEwZGEtS1BBYV9UNU5vUHNmZms0UTRfMSJ9"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "To build a basic AI agent, you [Highlight start] pair an LLM with a goal, memory, and tools inside a loop where the model observes results, reasons about the next step, and acts until the task is done [Highlight end] . Unlike a standard chatbot that gives one reply at a time, an agent works toward an outcome across multiple steps.",
+        "snippet_highlighted_words": [
+          "[Highlight start] pair an LLM with a goal, memory, and tools inside a loop where the model observes results, reasons about the next step, and acts until the task is done [Highlight end]"
+        ],
+        "reference_indexes": [
+          0,
+          4,
+          5,
+          9,
+          10
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Core Building Blocks"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Model (the brain): Handles reasoning, planning, and deciding what to do next."
+          },
+          {
+            "snippet": "Instructions & goal: Define the agent's role, rules, and what \"done\" looks like."
+          },
+          {
+            "snippet": "Tools (the hands): Give the agent ways to take action, such as calling APIs, searching the web, reading/writing files, or querying a database."
+          },
+          {
+            "snippet": "Memory & context: Keeps track of conversation history, project facts, and past step results."
+          },
+          {
+            "snippet": "The agent loop: Runs observe → think → act repeatedly until the goal is met or a stop condition is hit.",
+            "reference_indexes": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Step-by-Step: Build Your First Agent"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Pick a narrow, clear job: Start with one specific workflow, like summarizing daily news into a file or triaging support tickets.",
+            "reference_indexes": [
+              2,
+              9
+            ]
+          },
+          {
+            "snippet": "Write clear instructions: State what the agent should do, how to format outputs, and when to stop or ask for help.",
+            "reference_indexes": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "snippet": "Add one or two tools: Start small—for example, a search or file-saving tool—with tight permissions so it can't make unintended changes.",
+            "reference_indexes": [
+              0,
+              2,
+              4,
+              9
+            ]
+          },
+          {
+            "snippet": "Connect the loop: Send the goal, context, and available tools to the model. If it requests a tool call, run that tool, feed the output back into the context, and let the model take the next step.",
+            "reference_indexes": [
+              4,
+              5,
+              10
+            ]
+          },
+          {
+            "snippet": "Test, add guardrails, and iterate: Check edge cases, validate structured outputs, add human-in-the-loop approval for risky actions, and refine instructions based on failures.",
+            "reference_indexes": [
+              2,
+              3,
+              6,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Helpful Guides & Frameworks"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Code & SDK guides: Check out OpenAI's practical guide to building agents for foundations, orchestration, and guardrails, Microsoft's AI Agents for Beginners repository for structured lessons, or Brian Jenney's practical guide for TypeScript and Next.js workflow patterns.",
+            "snippet_links": [
+              {
+                "text": "OpenAI's practical guide to building agents",
+                "link": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/"
+              },
+              {
+                "text": "Microsoft's AI Agents for Beginners repository",
+                "link": "https://github.com/microsoft/ai-agents-for-beginners"
+              },
+              {
+                "text": "Brian Jenney's practical guide",
+                "link": "https://brianjenney.medium.com/a-practical-guide-on-building-ai-agents-30efce169473"
+              }
+            ],
+            "reference_indexes": [
+              2,
+              6,
+              7
+            ]
+          },
+          {
+            "snippet": "No-code & Python tools: On Reddit's r/AI_Agents thread, multiple users recommend tools like n8n for visual/self-hosted workflows, CrewAI or LangGraph for Python orchestration, and Streamlit for quick UIs.",
+            "snippet_links": [
+              {
+                "text": "Reddit's r/AI_Agents thread",
+                "link": "https://www.reddit.com/r/AI_Agents/comments/1il8b1i/my_guide_on_what_tools_to_use_to_build_ai_agents/"
+              }
+            ],
+            "reference_indexes": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "These walkthroughs show how to build agents across no-code platforms and pure Python so you can see the loop in action:"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Tell me:"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Your coding comfort level (no-code, Python, TypeScript, etc.)"
+          },
+          {
+            "snippet": "The task you want the agent to do"
+          },
+          {
+            "snippet": "Whether you want a code example or tool recommendations"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "I can map out a tailored starter build for your exact project."
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Building AI Agents that actually work (Full Course)",
+        "link": "https://www.youtube.com/watch?t=137&v=eA9Zf2-qYYM",
+        "snippet": "AI agents offer a more advanced alternative to chat models by transitioning from a question-to-answer format to a goal-to-result approach, enabling them to plan an...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFUD9QoQQJOLhF8-1kN3HUOVFUNvprzjMCUNgBYyBCDuu-kZ9EzabxFj7PGAi3FrrYDB9EjbCL1AcNVwc_LjEZfOymrn2hAU0e_JWN"
+      },
+      {
+        "index": 1,
+        "title": "The AI Agent Tutorial That Should've Been Your First (no code)",
+        "link": "https://www.youtube.com/watch?t=1&v=GchXMRwuWxE",
+        "snippet": "In this video, I'll show you how to build your first AI agent from scratch on the N8N platform in three relatively simple steps. Step one: give your agent a brain.",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNjyaXDyEIoqY5MQdBdkrrDdV0nfQ_AJhp17fbP9kb2n1P6NtCFXI13TelaE3TTtRQYK7MRFAMQhnElTCjvY9OwCoOOdw_WH9c-jh6"
+      },
+      {
+        "index": 2,
+        "title": "A Practical Guide to Building AI Agents | OpenAI",
+        "link": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+        "snippet": "# A practical guide to building agents * Introduction * What is an agent? * When should you build an agent? * Agent design foundations Selecting your models Defini...",
+        "source": "OpenAI",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://openai.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_VJcoxHHXqCgNZhG7ylcROodBXJohuo-s0CT6By0b9h3Fqy5wIpv9lQHEaVSk_KA_WbU3994TVtR3Ah8k-fWp7Z1Xmc_z3Yw0ZUkG"
+      },
+      {
+        "index": 3,
+        "title": "How to Build an AI Agent with Claude Code (Claude AI Agent Tutorial)",
+        "link": "https://www.youtube.com/watch?t=9&v=bcM9dP_uXJU",
+        "snippet": "An AI agent with Claude Code can be built without writing code, using the Claude desktop app's built-in code workspace to create projects and manage files. This ag...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGA8zMnDX7FaAr6F0DkRM7KBoZkLl4jSlI7v8z7mNiIIO7jd46HmvCgFbBHjE5sILf0ERELcgUJ-NCM6CcCDR4lt8YceE723immp8O"
+      },
+      {
+        "index": 4,
+        "title": "Building AI Agents in Pure Python - Beginner Course",
+        "link": "https://www.youtube.com/watch?v=c9AnqCeyxbI",
+        "snippet": "Build AI agents in pure Python without frameworks or third-party tools. The process involves three steps: calling an LLM using an API, understanding conversation h...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8PypZACbhgURQi7-n0DlgkgEIe95jRy3nxtfODfSkme-TzSAfmcGY6Ad0CJKEdCaYCT3qLCY0AjtzN2xozVj4zdOwqZHV4wIcbUl2"
+      },
+      {
+        "index": 5,
+        "title": "AI agents explained: Build your first agent in 8 minutes",
+        "link": "https://www.youtube.com/watch?t=12&v=Zqno_vux6d8&vl=en-US",
+        "snippet": "An AI agent is software that can decide and take action, unlike traditional chatbots that generate a single response. AI agents look at requests, determine necessa...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKzow8pkJ5QEDHqrNHeCnw2FoCjhxAhlQM66LsjvquuDtzvAK1Otw7H_LN6-69_JG-844mFIiuaxRo7Guj3cTuKYTMCYQDI9M1YV8z"
+      },
+      {
+        "index": 6,
+        "title": "A Practical Guide on Building AI Agents | by Brian Jenney | Medium",
+        "link": "https://brianjenney.medium.com/a-practical-guide-on-building-ai-agents-30efce169473",
+        "snippet": "AI agents: convert unstructured user text into structured instructions (JSON) and execute actions. Architecture: Single Responsibility Principle; Selector (Orchest...",
+        "source": "Medium",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://brianjenney.medium.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9JAJGZszx6SflhBofoIIRYnIO2P4C8TRgpHhaur9gtmw-5Ezc3k_wv9Ltt536ErqNAs2MsaAvFo91Lm3Y_DIdID1MjlWV6XcL3316"
+      },
+      {
+        "index": 7,
+        "title": "GitHub - microsoft/ai-agents-for-beginners: 18 Lessons to Get Started Building AI Agents · GitHub",
+        "link": "https://github.com/microsoft/ai-agents-for-beginners",
+        "snippet": "# Folders and files | Name | Name | Name | Last commit message | Last commit date | | --- | --- | --- | --- | --- | | 00-course-setup | 00-course-setup | 00-course...",
+        "source": "GitHub",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://github.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQK_MGQQPVdJN0IGUxkZRL4YcgGJfDsWWIzXDQnp_Jw5tRIIzLIs8khikKspdf9_a-moJMmQf_j3JgumfKDj77I_INEzwE-rxGYYpun"
+      },
+      {
+        "index": 8,
+        "title": "My guide on what tools to use to build AI agents (if you are a newb) - Reddit",
+        "link": "https://www.reddit.com/r/AI_Agents/comments/1il8b1i/my_guide_on_what_tools_to_use_to_build_ai_agents/",
+        "snippet": "Beginner AI Agent Tools: Recommended tools for new AI agent builders include GPTs for personal assistants, n8n for automation with tool calls due to its open-sourc...",
+        "source": "Reddit",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-NIm5kSGKIwHjh6bY46clFdHCWXOw5AdP3BUVadNruOpLJGAmk5Z5UJg-puvwPbTzEmZpLMO1z0mMLqGtZ8ds8xSW5uVKUrePP_Yc"
+      },
+      {
+        "index": 9,
+        "title": "Build Your First AI Agent in 10 Minutes — No Coding",
+        "link": "https://www.youtube.com/watch?t=15&v=7ReHiROdPbE",
+        "snippet": "Build a useful AI agent using Claude Co-work by describing the desired outcome in natural language, testing and improving the results, and then automating its exec...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYgPb1Q7MPKRlpMNSoN7ez3dZ2A0lOBt3z2VmXA4dIgNQXn2KGemskt-4bGTNK4cxKWax1woprZWo2uf7OLsWfiXiJFGLY6u66Fm_4"
+      },
+      {
+        "index": 10,
+        "title": "FULL AI Agents Course for Beginners in 2026! (Become a PRO!)",
+        "link": "https://www.youtube.com/watch?t=105&v=c6Hxnu4JoOw",
+        "snippet": "An AI agent is a language model augmented with three components: tools, memory, and a goal. The language model serves as the \"brain,\" handling understanding and de...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQADhzLrhf3nymb6KJobOhvmVDXsuPiq5LyBkiXy-ulCB6jH4BkwXt-yxfgTVTNuZGFIhX1UHcFUCLredhUL91JJW4ON5hd9V9LXSz1"
+      },
+      {
+        "index": 11,
+        "title": "Full Course (Lessons 1-10) AI Agents for Beginners",
+        "link": "https://www.youtube.com/watch?t=26&v=OhI005_aJkA",
+        "snippet": "An AI agent leverages a large language model (LLM) for reasoning, memory to store conversation context or long-term data for improvement, and various tools accesse...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrNh_mQNrnHoiMO1ENVpMpeGECry9hQ2OC_uV7fVP-kTGGVuwG9KiQPriqv4Mm7rAegCgqnUly1eIvUnE6VCadBO8U191jU6akPJv_"
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "A practical guide to building agents",
+      "link": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/&sa=U&ved=2ahUKEwii0uSHwc2YAxWvKVkFHbE7OewQFnoECB4QAQ&usg=AOvVaw3y32VujEOyyFNQzBCBVNro",
+      "displayed_link": "https://openai.com › business › guides-and-resources",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABEElEQVR4AbTJIWyDQACG0d-rWsxENQ6Jwi0YFLIWRTKFxecc6pIzJzF4QTKDT23lSby5BPUt6ZJe2i1ze_aJP_x_-ly5_z2PU7ne1rIYm4_tR9YDsNeaFqP3l9wFx6AJgPLylLN6rrpEcBaiQko6dR_YDq4659po55SL8D1ujI0MLGpbl_K84nr8SWbSCBj5lNrvWewQCy1wU0gZsDV-ABi603nHtI9sJ0KW9d_paCxBjwy6wawyQiwdg2VPiZeBY5S10j3XjJRNoxWMqn20DB4tKeeWTUWhDfqJsX9rSRl0gLUQe20McpCSSwWAUxdBgaek0rQ6lQEwFS_JZ1cNebWFrVaElInLlNmv0TNpYgIAMy6KDbFgKo8AAAAASUVORK5CYII.png",
+      "date": "Jan 15, 2026",
+      "snippet": "A comprehensive guide to designing, orchestrating, and deploying AI agents—covering use cases, model selection, tool design, guardrails, ...",
+      "snippet_highlighted_words": [
+        "AI agents"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A comprehensive guide to designing, orchestrating, and deploying AI agents—covering use cases, model selection, tool design, guardrails, ...",
+          "source_info_link": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABEElEQVR4AbTJIWyDQACG0d-rWsxENQ6Jwi0YFLIWRTKFxecc6pIzJzF4QTKDT23lSby5BPUt6ZJe2i1ze_aJP_x_-ly5_z2PU7ne1rIYm4_tR9YDsNeaFqP3l9wFx6AJgPLylLN6rrpEcBaiQko6dR_YDq4659po55SL8D1ujI0MLGpbl_K84nr8SWbSCBj5lNrvWewQCy1wU0gZsDV-ABi603nHtI9sJ0KW9d_paCxBjwy6wawyQiwdg2VPiZeBY5S10j3XjJRNoxWMqn20DB4tKeeWTUWhDfqJsX9rSRl0gLUQe20McpCSSwWAUxdBgaek0rQ6lQEwFS_JZ1cNebWFrVaElInLlNmv0TNpYgIAMy6KDbFgKo8AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CllodHRwczovL29wZW5haS5jb20vYnVzaW5lc3MvZ3VpZGVzLWFuZC1yZXNvdXJjZXMvYS1wcmFjdGljYWwtZ3VpZGUtdG8tYnVpbGRpbmctYWktYWdlbnRzLxIEGgIIABqqAxICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIQDCAAQABgAIAAqCQoCYWkVsH4sQCoNCgZhZ2VudHMVB9J7QCovCgh0dXRvcmlhbBUAAAAAGgZsZXNzb24aCXR1dG9yaWFscxoLd2Fsa3Rocm91Z2gyWWh0dHBzOi8vb3BlbmFpLmNvbS9idXNpbmVzcy9ndWlkZXMtYW5kLXJlc291cmNlcy9hLXByYWN0aWNhbC1ndWlkZS10by1idWlsZGluZy1haS1hZ2VudHMvOjdBIFByYWN0aWNhbCBHdWlkZSB0byBCdWlsZGluZyA8Yj5BSSBBZ2VudHM8L2I-IC0gT3BlbkFJQpoBQSBjb21wcmVoZW5zaXZlIGd1aWRlIHRvIGRlc2lnbmluZywgb3JjaGVzdHJhdGluZywgYW5kIGRlcGxveWluZyA8Yj5BSSBhZ2VudHM8L2I-4oCUY292ZXJpbmcgdXNlIGNhc2VzLCBtb2RlbCBzZWxlY3Rpb24sIHRvb2wgZGVzaWduLCBndWFyZHJhaWxzLCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CllodHRwczovL29wZW5haS5jb20vYnVzaW5lc3MvZ3VpZGVzLWFuZC1yZXNvdXJjZXMvYS1wcmFjdGljYWwtZ3VpZGUtdG8tYnVpbGRpbmctYWktYWdlbnRzLxIEGgIIABqqAxICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIQDCAAQABgAIAAqCQoCYWkVsH4sQCoNCgZhZ2VudHMVB9J7QCovCgh0dXRvcmlhbBUAAAAAGgZsZXNzb24aCXR1dG9yaWFscxoLd2Fsa3Rocm91Z2gyWWh0dHBzOi8vb3BlbmFpLmNvbS9idXNpbmVzcy9ndWlkZXMtYW5kLXJlc291cmNlcy9hLXByYWN0aWNhbC1ndWlkZS10by1idWlsZGluZy1haS1hZ2VudHMvOjdBIFByYWN0aWNhbCBHdWlkZSB0byBCdWlsZGluZyA8Yj5BSSBBZ2VudHM8L2I-IC0gT3BlbkFJQpoBQSBjb21wcmVoZW5zaXZlIGd1aWRlIHRvIGRlc2lnbmluZywgb3JjaGVzdHJhdGluZywgYW5kIGRlcGxveWluZyA8Yj5BSSBhZ2VudHM8L2I-4oCUY292ZXJpbmcgdXNlIGNhc2VzLCBtb2RlbCBzZWxlY3Rpb24sIHRvb2wgZGVzaWduLCBndWFyZHJhaWxzLCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "OpenAI"
+    },
+    {
+      "position": 2,
+      "title": "A Practical Guide on Building AI Agents - Brian Jenney - Medium",
+      "link": "https://brianjenney.medium.com/a-practical-guide-on-building-ai-agents-30efce169473",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://brianjenney.medium.com/a-practical-guide-on-building-ai-agents-30efce169473&sa=U&ved=2ahUKEwii0uSHwc2YAxWvKVkFHbE7OewQFnoECB8QAQ&usg=AOvVaw29ZNfQS3k3uG1ZOgGIZ7IW",
+      "displayed_link": "120+ likes",
+      "date": "1 year ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAABoaGihoaF7e3vY2Nj___-IiIi4uLjn5-eRkZHAwMBSUlLMzMyrq6soKCgGBgZDQ0P19fVk5p_sAAAABnRSTlMATMj7_53kV_qKAAAA1klEQVR4AXzQBQKDMAADwAIB6oL9_6lLbb4FS3u4EGIYJ3xkGgfBzPiRmdfhZwYx_sZRTL9xEviTisvKoEWyL08IpbU2DVkVntFyxtXqWe0rBk7FUp19xxCJCYzcGi4qddwTdWdTR0WrJTqekbgBp0JBqR0eCEdlWQpytD2jIUo4VOTnbNsDQXTeV4z5s48n3KgXOr7eFjtxa3jwvBdE4sc0xMXPfsGF444mP6OhWsBcS-nlxydqxWVb93xofd3YpHLEbzmQI27Dl0zwJjC8SRNvosabHQBLtxLm1NJXrAAAAABJRU5ErkJggg.png",
+      "snippet": "Some studies show AI agents have ~70% success rate for common office tasks. With multiple agents, your chance of failure increases as you ...",
+      "snippet_highlighted_words": [
+        "AI agents"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Some studies show AI agents have ~70% success rate for common office tasks. With multiple agents, your chance of failure increases as you ...",
+          "source_info_link": "https://brianjenney.medium.com/a-practical-guide-on-building-ai-agents-30efce169473",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAABoaGihoaF7e3vY2Nj___-IiIi4uLjn5-eRkZHAwMBSUlLMzMyrq6soKCgGBgZDQ0P19fVk5p_sAAAABnRSTlMATMj7_53kV_qKAAAA1klEQVR4AXzQBQKDMAADwAIB6oL9_6lLbb4FS3u4EGIYJ3xkGgfBzPiRmdfhZwYx_sZRTL9xEviTisvKoEWyL08IpbU2DVkVntFyxtXqWe0rBk7FUp19xxCJCYzcGi4qddwTdWdTR0WrJTqekbgBp0JBqR0eCEdlWQpytD2jIUo4VOTnbNsDQXTeV4z5s48n3KgXOr7eFjtxa3jwvBdE4sc0xMXPfsGF444mP6OhWsBcS-nlxydqxWVb93xofd3YpHLEbzmQI27Dl0zwJjC8SRNvosabHQBLtxLm1NJXrAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ClNodHRwczovL2JyaWFuamVubmV5Lm1lZGl1bS5jb20vYS1wcmFjdGljYWwtZ3VpZGUtb24tYnVpbGRpbmctYWktYWdlbnRzLTMwZWZjZTE2OTQ3MxIEGgIIABqyAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIwDCAAQABgAIAAqCQoCYWkVfsZ4QCoNCgZhZ2VudHMVdVRzQCovCgh0dXRvcmlhbBX4dIc-GgZsZXNzb24aCXR1dG9yaWFscxoLd2Fsa3Rocm91Z2gyU2h0dHBzOi8vYnJpYW5qZW5uZXkubWVkaXVtLmNvbS9hLXByYWN0aWNhbC1ndWlkZS1vbi1idWlsZGluZy1haS1hZ2VudHMtMzBlZmNlMTY5NDczOkZBIFByYWN0aWNhbCBHdWlkZSBvbiBCdWlsZGluZyA8Yj5BSSBBZ2VudHM8L2I-IC0gQnJpYW4gSmVubmV5IC0gTWVkaXVtQpkBU29tZSBzdHVkaWVzIHNob3cgPGI-QUkgYWdlbnRzPC9iPiBoYXZlIH43MCUgc3VjY2VzcyByYXRlIGZvciBjb21tb24gb2ZmaWNlIHRhc2tzLiBXaXRoIG11bHRpcGxlIGFnZW50cywgeW91ciBjaGFuY2Ugb2YgZmFpbHVyZSBpbmNyZWFzZXMgYXMgeW91Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ClNodHRwczovL2JyaWFuamVubmV5Lm1lZGl1bS5jb20vYS1wcmFjdGljYWwtZ3VpZGUtb24tYnVpbGRpbmctYWktYWdlbnRzLTMwZWZjZTE2OTQ3MxIEGgIIABqyAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIwDCAAQABgAIAAqCQoCYWkVfsZ4QCoNCgZhZ2VudHMVdVRzQCovCgh0dXRvcmlhbBX4dIc-GgZsZXNzb24aCXR1dG9yaWFscxoLd2Fsa3Rocm91Z2gyU2h0dHBzOi8vYnJpYW5qZW5uZXkubWVkaXVtLmNvbS9hLXByYWN0aWNhbC1ndWlkZS1vbi1idWlsZGluZy1haS1hZ2VudHMtMzBlZmNlMTY5NDczOkZBIFByYWN0aWNhbCBHdWlkZSBvbiBCdWlsZGluZyA8Yj5BSSBBZ2VudHM8L2I-IC0gQnJpYW4gSmVubmV5IC0gTWVkaXVtQpkBU29tZSBzdHVkaWVzIHNob3cgPGI-QUkgYWdlbnRzPC9iPiBoYXZlIH43MCUgc3VjY2VzcyByYXRlIGZvciBjb21tb24gb2ZmaWNlIHRhc2tzLiBXaXRoIG11bHRpcGxlIGFnZW50cywgeW91ciBjaGFuY2Ugb2YgZmFpbHVyZSBpbmNyZWFzZXMgYXMgeW91Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Medium · Brian Jenney",
+      "read_more_link": "https://brianjenney.medium.com/a-practical-guide-on-building-ai-agents-30efce169473#:~:text=Some%20studies%20show%20AI%20agents,increases%20as%20you%20add%20agents."
+    },
+    {
+      "position": 3,
+      "title": "microsoft/ai-agents-for-beginners: 18 Lessons to Get ...",
+      "link": "https://github.com/microsoft/ai-agents-for-beginners",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://github.com/microsoft/ai-agents-for-beginners&sa=U&ved=2ahUKEwii0uSHwc2YAxWvKVkFHbE7OewQFnoECC0QAQ&usg=AOvVaw10JbGstgpNuCWN8qryR4E5",
+      "displayed_link": "https://github.com › microsoft › ai-agents-for-beginners",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png",
+      "snippet": "This course has lessons covering the fundamentals of building AI Agents. Each lesson covers its own topic so start wherever you like!",
+      "snippet_highlighted_words": [
+        "AI Agents",
+        "lesson"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This course has lessons covering the fundamentals of building AI Agents. Each lesson covers its own topic so start wherever you like!",
+          "source_info_link": "https://github.com/microsoft/ai-agents-for-beginners",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjRodHRwczovL2dpdGh1Yi5jb20vbWljcm9zb2Z0L2FpLWFnZW50cy1mb3ItYmVnaW5uZXJzEgQaAggAGo8DEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA6QIIABAAGAAgACoJCgJhaRUGn6hAKg0KBmFnZW50cxXsuKJAKi8KCHR1dG9yaWFsFWtZgz4aBmxlc3NvbhoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaDI0aHR0cHM6Ly9naXRodWIuY29tL21pY3Jvc29mdC9haS1hZ2VudHMtZm9yLWJlZ2lubmVyczpIR2l0SHViIC0gbWljcm9zb2Z0LzxiPmFpLWFnZW50czwvYj4tZm9yLWJlZ2lubmVyczogMTggTGVzc29ucyB0byBHZXQgLi4uQpMBVGhpcyBjb3Vyc2UgaGFzIGxlc3NvbnMgY292ZXJpbmcgdGhlIGZ1bmRhbWVudGFscyBvZiBidWlsZGluZyA8Yj5BSSBBZ2VudHM8L2I-LiBFYWNoIDxiPmxlc3NvbjwvYj4gY292ZXJzIGl0cyBvd24gdG9waWMgc28gc3RhcnQgd2hlcmV2ZXIgeW91IGxpa2UhIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjRodHRwczovL2dpdGh1Yi5jb20vbWljcm9zb2Z0L2FpLWFnZW50cy1mb3ItYmVnaW5uZXJzEgQaAggAGo8DEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA6QIIABAAGAAgACoJCgJhaRUGn6hAKg0KBmFnZW50cxXsuKJAKi8KCHR1dG9yaWFsFWtZgz4aBmxlc3NvbhoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaDI0aHR0cHM6Ly9naXRodWIuY29tL21pY3Jvc29mdC9haS1hZ2VudHMtZm9yLWJlZ2lubmVyczpIR2l0SHViIC0gbWljcm9zb2Z0LzxiPmFpLWFnZW50czwvYj4tZm9yLWJlZ2lubmVyczogMTggTGVzc29ucyB0byBHZXQgLi4uQpMBVGhpcyBjb3Vyc2UgaGFzIGxlc3NvbnMgY292ZXJpbmcgdGhlIGZ1bmRhbWVudGFscyBvZiBidWlsZGluZyA8Yj5BSSBBZ2VudHM8L2I-LiBFYWNoIDxiPmxlc3NvbjwvYj4gY292ZXJzIGl0cyBvd24gdG9waWMgc28gc3RhcnQgd2hlcmV2ZXIgeW91IGxpa2UhIgIQAUgAWABoAA",
+      "source": "GitHub",
+      "read_more_link": "https://github.com/microsoft/ai-agents-for-beginners#:~:text=This%20course%20has%20lessons%20covering,so%20start%20wherever%20you%20like!"
+    },
+    {
+      "position": 4,
+      "title": "The 2026 Guide to AI Agents",
+      "link": "https://www.ibm.com/think/ai-agents",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.ibm.com/think/ai-agents&sa=U&ved=2ahUKEwii0uSHwc2YAxWvKVkFHbE7OewQFnoECCoQAQ&usg=AOvVaw2z-iDZx-bdU02gq2vRDv8b",
+      "displayed_link": "https://www.ibm.com › think › ai-agents",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAKlBMVEWHjZZHcEyHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZb1o-AuAAAADnRSTlP-AAoZ6YuxMkJgxZx00nACI7QAAAEASURBVCiRjZLrdsQgCISHizeM7_-6BbRNN92zp_yICZ_BYRD0IfAvOIHKRFyB-YQTdcKIDLP-0AMZlahABIWogl___AgnZtlly3yWTSEmRGJb2KMVccS81zd9jgWs8d6ECp1TQ9kDer0rhIbkK6vfUJaw2s6YMi-5oSi44Zw20Bgq37ABAa1mGDp5om3YoTWgnghY4-nQmZSA3YW4lB6wSO5pUf_AjA1DR8NSpnfQB7X2aBOWkVEOjPHr8nVpSj7RKZMubcAuc1e8T8nwPt0tu5Yjf4Ezku1ejpxOMkzYThrSFcG2kV-m4ocO5rG9-TOypqFGb_Z6qXsp_ff3xxv_BVLvB4QqKcy9AAAAAElFTkSuQmCC.png",
+      "snippet": "Leverage educational content like explainers, hands-on tutorials, videos, podcasts and much more crafted by IBM experts, covering all aspects of AI agents.",
+      "snippet_highlighted_words": [
+        "tutorials",
+        "AI agents"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Leverage educational content like explainers, hands-on tutorials, videos, podcasts and much more crafted by IBM experts, covering all aspects of AI agents.",
+          "source_info_link": "https://www.ibm.com/think/ai-agents",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAKlBMVEWHjZZHcEyHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZb1o-AuAAAADnRSTlP-AAoZ6YuxMkJgxZx00nACI7QAAAEASURBVCiRjZLrdsQgCISHizeM7_-6BbRNN92zp_yICZ_BYRD0IfAvOIHKRFyB-YQTdcKIDLP-0AMZlahABIWogl___AgnZtlly3yWTSEmRGJb2KMVccS81zd9jgWs8d6ECp1TQ9kDer0rhIbkK6vfUJaw2s6YMi-5oSi44Zw20Bgq37ABAa1mGDp5om3YoTWgnghY4-nQmZSA3YW4lB6wSO5pUf_AjA1DR8NSpnfQB7X2aBOWkVEOjPHr8nVpSj7RKZMubcAuc1e8T8nwPt0tu5Yjf4Ezku1ejpxOMkzYThrSFcG2kV-m4ocO5rG9-TOypqFGb_Z6qXsp_ff3xxv_BVLvB4QqKcy9AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiNodHRwczovL3d3dy5pYm0uY29tL3RoaW5rL2FpLWFnZW50cxIEGgIIABr0AhICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQM4CCAAQABgAIAAqCQoCYWkVumOlQCoNCgZhZ2VudHMVvLSTQCovCgh0dXRvcmlhbBUAAAAAGgZsZXNzb24aCXR1dG9yaWFscxoLd2Fsa3Rocm91Z2gyI2h0dHBzOi8vd3d3LmlibS5jb20vdGhpbmsvYWktYWdlbnRzOihUaGUgMjAyNiBHdWlkZSB0byA8Yj5BSSBBZ2VudHM8L2I-IC0gSUJNQqkBTGV2ZXJhZ2UgZWR1Y2F0aW9uYWwgY29udGVudCBsaWtlIGV4cGxhaW5lcnMsIGhhbmRzLW9uIDxiPnR1dG9yaWFsczwvYj4sIHZpZGVvcywgcG9kY2FzdHMgYW5kIG11Y2ggbW9yZSBjcmFmdGVkIGJ5IElCTSBleHBlcnRzLCBjb3ZlcmluZyBhbGwgYXNwZWN0cyBvZiA8Yj5BSSBhZ2VudHM8L2I-LiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiNodHRwczovL3d3dy5pYm0uY29tL3RoaW5rL2FpLWFnZW50cxIEGgIIABr0AhICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQM4CCAAQABgAIAAqCQoCYWkVumOlQCoNCgZhZ2VudHMVvLSTQCovCgh0dXRvcmlhbBUAAAAAGgZsZXNzb24aCXR1dG9yaWFscxoLd2Fsa3Rocm91Z2gyI2h0dHBzOi8vd3d3LmlibS5jb20vdGhpbmsvYWktYWdlbnRzOihUaGUgMjAyNiBHdWlkZSB0byA8Yj5BSSBBZ2VudHM8L2I-IC0gSUJNQqkBTGV2ZXJhZ2UgZWR1Y2F0aW9uYWwgY29udGVudCBsaWtlIGV4cGxhaW5lcnMsIGhhbmRzLW9uIDxiPnR1dG9yaWFsczwvYj4sIHZpZGVvcywgcG9kY2FzdHMgYW5kIG11Y2ggbW9yZSBjcmFmdGVkIGJ5IElCTSBleHBlcnRzLCBjb3ZlcmluZyBhbGwgYXNwZWN0cyBvZiA8Yj5BSSBhZ2VudHM8L2I-LiICEAFIAFgAaAA",
+      "source": "IBM"
+    },
+    {
+      "position": 5,
+      "title": "How to get started with AI Agents: A Beginner's Guide?",
+      "link": "https://www.reddit.com/r/AI_Agents/comments/1k618ou/how_to_get_started_with_ai_agents_a_beginners/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.reddit.com/r/AI_Agents/comments/1k618ou/how_to_get_started_with_ai_agents_a_beginners/&sa=U&ved=2ahUKEwii0uSHwc2YAxWvKVkFHbE7OewQFnoECDcQAQ&usg=AOvVaw1hZmHXbKYRzsFRNpii7PBu",
+      "displayed_link": "20+ comments",
+      "date": "1 year ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png",
+      "snippet": "Hello, I want to explore the world of AI agents. Is there a guide I can follow to learn? I'm considering starting with n8n and exploring Google's ...",
+      "about_this_result": {
+        "source": {
+          "description": "It provides a comprehensive overview of different types of AI agents, their capabilities, and use cases. ... It also goes over a step-by-step ...",
+          "source_info_link": "https://www.reddit.com/r/AI_Agents/comments/1k618ou/how_to_get_started_with_ai_agents_a_beginners/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmJodHRwczovL3d3dy5yZWRkaXQuY29tL3IvQUlfQWdlbnRzL2NvbW1lbnRzLzFrNjE4b3UvaG93X3RvX2dldF9zdGFydGVkX3dpdGhfYWlfYWdlbnRzX2FfYmVnaW5uZXJzLxIEGgIIABrHAxIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCjAwgAEAAYACAAKgkKAmFpFeREgUAqDQoGYWdlbnRzFQ1aekAqLwoIdHV0b3JpYWwVzAQOPRoGbGVzc29uGgl0dXRvcmlhbHMaC3dhbGt0aHJvdWdoMmJodHRwczovL3d3dy5yZWRkaXQuY29tL3IvQUlfQWdlbnRzL2NvbW1lbnRzLzFrNjE4b3UvaG93X3RvX2dldF9zdGFydGVkX3dpdGhfYWlfYWdlbnRzX2FfYmVnaW5uZXJzLzpKSG93IHRvIGdldCBzdGFydGVkIHdpdGggPGI-QUkgQWdlbnRzPC9iPjogQSBCZWdpbm5lciYjMzk7cyBHdWlkZT8gLSBSZWRkaXRCnQFJdCBwcm92aWRlcyBhIGNvbXByZWhlbnNpdmUgb3ZlcnZpZXcgb2YgZGlmZmVyZW50IHR5cGVzIG9mIDxiPkFJIGFnZW50czwvYj4sIHRoZWlyIGNhcGFiaWxpdGllcywgYW5kIHVzZSBjYXNlcy4gLi4uIEl0IGFsc28gZ29lcyBvdmVyIGEgc3RlcC1ieS1zdGVwJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmJodHRwczovL3d3dy5yZWRkaXQuY29tL3IvQUlfQWdlbnRzL2NvbW1lbnRzLzFrNjE4b3UvaG93X3RvX2dldF9zdGFydGVkX3dpdGhfYWlfYWdlbnRzX2FfYmVnaW5uZXJzLxIEGgIIABrHAxIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCjAwgAEAAYACAAKgkKAmFpFeREgUAqDQoGYWdlbnRzFQ1aekAqLwoIdHV0b3JpYWwVzAQOPRoGbGVzc29uGgl0dXRvcmlhbHMaC3dhbGt0aHJvdWdoMmJodHRwczovL3d3dy5yZWRkaXQuY29tL3IvQUlfQWdlbnRzL2NvbW1lbnRzLzFrNjE4b3UvaG93X3RvX2dldF9zdGFydGVkX3dpdGhfYWlfYWdlbnRzX2FfYmVnaW5uZXJzLzpKSG93IHRvIGdldCBzdGFydGVkIHdpdGggPGI-QUkgQWdlbnRzPC9iPjogQSBCZWdpbm5lciYjMzk7cyBHdWlkZT8gLSBSZWRkaXRCnQFJdCBwcm92aWRlcyBhIGNvbXByZWhlbnNpdmUgb3ZlcnZpZXcgb2YgZGlmZmVyZW50IHR5cGVzIG9mIDxiPkFJIGFnZW50czwvYj4sIHRoZWlyIGNhcGFiaWxpdGllcywgYW5kIHVzZSBjYXNlcy4gLi4uIEl0IGFsc28gZ29lcyBvdmVyIGEgc3RlcC1ieS1zdGVwJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Reddit · r/AI_Agents"
+    },
+    {
+      "position": 6,
+      "title": "How to Build an AI Agent",
+      "link": "https://developer.nvidia.com/topics/ai/agentic-ai-learning-path/how-to-build-an-ai-agent",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://developer.nvidia.com/topics/ai/agentic-ai-learning-path/how-to-build-an-ai-agent&sa=U&ved=2ahUKEwii0uSHwc2YAxWvKVkFHbE7OewQFnoECDAQAQ&usg=AOvVaw3cNE4FgJs_gyWAKSTgCwdf",
+      "displayed_link": "https://developer.nvidia.com › agentic-ai-learning-path",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAACLElEQVR4Ae3WA4wlQRSF4bVt27YRrG3btm3bRrC2bds2xjZ75k9yk9yM7Uq-h1vV1ee9ViVKaKFpCS2hTb6UaAJuRpA-YQmwDT4RZE5od54MG2EJZ3hHegAGlcAM3IQVRkg9BYqgJ47BJUID0NkQl-Apk9_ASrEdc9EUKWV8fmyEe7gCUCyMM_CGGSYiWyDngAETGZNC-qvgXagD8CUxhsMRBvYhk_SlQ3fswnhUQ2tshJ1M9gLFZXxaHIMRogCywUEY8MYEdZwnwkLq3zEKKVTw3DgPHxlXVZ2we2GEJMB1VZwrtVy4K7XXqIXE2IY_aOzn6ngoY82QXurJ8TEkAbaq4gCpDZHvXsjl9xyAHQojMRaqS3KpGjslpP9AIThL8R2SICMspTbEbwBxHofVCbkNicUMFcpL-oM8CeeqjsFSGwoDZsjnN4DihUUSPAW2qB3-QnWMhFlQAVLisXTYoCgSY6_U3qCEDiA-oZm6aT1Qfdf9HL7MWA1PHUCHKIj_6sTLiqRYKhs5Yz3WYAlaIDkyYj6cZFs3zEIyPb_MNRkeQd2IysFE_epiUi8t6UdJ0JJoj-3qXuCNiyjjZ87EaIrnIboVy9n9RAbZYxqyBHEO2GA_avuZJx16y1xGaJ8FKTFFXQmOuIxlWIK5GIzaSK22y4C22AfriHgaZsBAnIIJhqu-tCiDzliKO3CJtPWA7HQTbOAII-LXAzF5RSQB6qBfBKmUKKEltJjQfAHHiLcdp8EE6gAAAABJRU5ErkJggg.png",
+      "snippet": "Learn about the foundational concepts and build AI agents using NVIDIA Nemotron open-source models with open weights, training data, and recipes.",
+      "snippet_highlighted_words": [
+        "AI agents"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Learn about the foundational concepts and build AI agents using NVIDIA Nemotron open-source models with open weights, training data, and recipes.",
+          "source_info_link": "https://developer.nvidia.com/topics/ai/agentic-ai-learning-path/how-to-build-an-ai-agent",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAACLElEQVR4Ae3WA4wlQRSF4bVt27YRrG3btm3bRrC2bds2xjZ75k9yk9yM7Uq-h1vV1ee9ViVKaKFpCS2hTb6UaAJuRpA-YQmwDT4RZE5od54MG2EJZ3hHegAGlcAM3IQVRkg9BYqgJ47BJUID0NkQl-Apk9_ASrEdc9EUKWV8fmyEe7gCUCyMM_CGGSYiWyDngAETGZNC-qvgXagD8CUxhsMRBvYhk_SlQ3fswnhUQ2tshJ1M9gLFZXxaHIMRogCywUEY8MYEdZwnwkLq3zEKKVTw3DgPHxlXVZ2we2GEJMB1VZwrtVy4K7XXqIXE2IY_aOzn6ngoY82QXurJ8TEkAbaq4gCpDZHvXsjl9xyAHQojMRaqS3KpGjslpP9AIThL8R2SICMspTbEbwBxHofVCbkNicUMFcpL-oM8CeeqjsFSGwoDZsjnN4DihUUSPAW2qB3-QnWMhFlQAVLisXTYoCgSY6_U3qCEDiA-oZm6aT1Qfdf9HL7MWA1PHUCHKIj_6sTLiqRYKhs5Yz3WYAlaIDkyYj6cZFs3zEIyPb_MNRkeQd2IysFE_epiUi8t6UdJ0JJoj-3qXuCNiyjjZ87EaIrnIboVy9n9RAbZYxqyBHEO2GA_avuZJx16y1xGaJ8FKTFFXQmOuIxlWIK5GIzaSK22y4C22AfriHgaZsBAnIIJhqu-tCiDzliKO3CJtPWA7HQTbOAII-LXAzF5RSQB6qBfBKmUKKEltJjQfAHHiLcdp8EE6gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ClhodHRwczovL2RldmVsb3Blci5udmlkaWEuY29tL3RvcGljcy9haS9hZ2VudGljLWFpLWxlYXJuaW5nLXBhdGgvaG93LXRvLWJ1aWxkLWFuLWFpLWFnZW50EgQaAggAGpsDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA9QIIABAAGAAgACoJCgJhaRUUUpVAKg0KBmFnZW50cxWBUIg_Ki8KCHR1dG9yaWFsFb_o0DgaBmxlc3NvbhoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaDJYaHR0cHM6Ly9kZXZlbG9wZXIubnZpZGlhLmNvbS90b3BpY3MvYWkvYWdlbnRpYy1haS1sZWFybmluZy1wYXRoL2hvdy10by1idWlsZC1hbi1haS1hZ2VudDorSG93IHRvIEJ1aWxkIGFuIEFJIEFnZW50IC0gTlZJRElBIERldmVsb3BlckKYAUxlYXJuIGFib3V0IHRoZSBmb3VuZGF0aW9uYWwgY29uY2VwdHMgYW5kIGJ1aWxkIDxiPkFJIGFnZW50czwvYj4gdXNpbmcgTlZJRElBIE5lbW90cm9uIG9wZW4tc291cmNlIG1vZGVscyB3aXRoIG9wZW4gd2VpZ2h0cywgdHJhaW5pbmcgZGF0YSwgYW5kIHJlY2lwZXMuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ClhodHRwczovL2RldmVsb3Blci5udmlkaWEuY29tL3RvcGljcy9haS9hZ2VudGljLWFpLWxlYXJuaW5nLXBhdGgvaG93LXRvLWJ1aWxkLWFuLWFpLWFnZW50EgQaAggAGpsDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA9QIIABAAGAAgACoJCgJhaRUUUpVAKg0KBmFnZW50cxWBUIg_Ki8KCHR1dG9yaWFsFb_o0DgaBmxlc3NvbhoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaDJYaHR0cHM6Ly9kZXZlbG9wZXIubnZpZGlhLmNvbS90b3BpY3MvYWkvYWdlbnRpYy1haS1sZWFybmluZy1wYXRoL2hvdy10by1idWlsZC1hbi1haS1hZ2VudDorSG93IHRvIEJ1aWxkIGFuIEFJIEFnZW50IC0gTlZJRElBIERldmVsb3BlckKYAUxlYXJuIGFib3V0IHRoZSBmb3VuZGF0aW9uYWwgY29uY2VwdHMgYW5kIGJ1aWxkIDxiPkFJIGFnZW50czwvYj4gdXNpbmcgTlZJRElBIE5lbW90cm9uIG9wZW4tc291cmNlIG1vZGVscyB3aXRoIG9wZW4gd2VpZ2h0cywgdHJhaW5pbmcgZGF0YSwgYW5kIHJlY2lwZXMuIgIQAUgAWABoAA",
+      "source": "NVIDIA Developer"
+    },
+    {
+      "position": 7,
+      "title": "How to Build Your First AI Agent in Claude Code (It Runs ...",
+      "link": "https://www.youtube.com/watch?v=p_8qG98AtgY",
+      "displayed_link": "152.8K+ views",
+      "date": "1 month ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo5RLzTM6Gqg_6wwcj9PWTEnyZ8sfQ8OCICm04fkg5_Rs3SoDsktSHrw&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "0:00 Intro · 0:27 What you need before you start · 0:47 What an AI agent actually is · 2:12 Claude or Claude Code: which one for AI agents? · 4:13 ...",
+      "duration": "19:23",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Intro",
+          "link": "https://www.youtube.com/watch?v=p_8qG98AtgY&t=0"
+        },
+        {
+          "time": "00:27",
+          "title": "What you need before you start",
+          "link": "https://www.youtube.com/watch?v=p_8qG98AtgY&t=27"
+        },
+        {
+          "time": "00:47",
+          "title": "What an AI agent actually is",
+          "link": "https://www.youtube.com/watch?v=p_8qG98AtgY&t=47"
+        },
+        {
+          "time": "02:12",
+          "title": "Claude or Claude Code: which one for AI agents?",
+          "link": "https://www.youtube.com/watch?v=p_8qG98AtgY&t=132"
+        },
+        {
+          "time": "04:13",
+          "title": "Step 1: Give your agent a home (folder)",
+          "link": "https://www.youtube.com/watch?v=p_8qG98AtgY&t=253"
+        },
+        {
+          "time": "05:50",
+          "title": "Step 2: Write the rulebook with CLAUDE.md",
+          "link": "https://www.youtube.com/watch?v=p_8qG98AtgY&t=350"
+        },
+        {
+          "time": "07:25",
+          "title": "Step 3: Connectors and the three piles",
+          "link": "https://www.youtube.com/watch?v=p_8qG98AtgY&t=445"
+        },
+        {
+          "time": "08:28",
+          "title": "Step 4: Plan mode and the four-part brief",
+          "link": "https://www.youtube.com/watch?v=p_8qG98AtgY&t=508"
+        },
+        {
+          "time": "11:09",
+          "title": "Step 5: Fix the first draft with feedback",
+          "link": "https://www.youtube.com/watch?v=p_8qG98AtgY&t=669"
+        },
+        {
+          "time": "12:18",
+          "title": "Step 6: Save the routine as a skill",
+          "link": "https://www.youtube.com/watch?v=p_8qG98AtgY&t=738"
+        },
+        {
+          "time": "13:15",
+          "title": "Step 7: Run the agent with subagents",
+          "link": "https://www.youtube.com/watch?v=p_8qG98AtgY&t=795"
+        },
+        {
+          "time": "15:05",
+          "title": "Step 8: Add a checker that catches mistakes",
+          "link": "https://www.youtube.com/watch?v=p_8qG98AtgY&t=905"
+        },
+        {
+          "time": "16:29",
+          "title": "Step 9: Send the emails yourself",
+          "link": "https://www.youtube.com/watch?v=p_8qG98AtgY&t=989"
+        },
+        {
+          "time": "17:05",
+          "title": "Step 10: Next week and from your phone",
+          "link": "https://www.youtube.com/watch?v=p_8qG98AtgY&t=1025"
+        },
+        {
+          "time": "18:40",
+          "title": "The recipe for any AI agent",
+          "link": "https://www.youtube.com/watch?v=p_8qG98AtgY&t=1120"
+        }
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "0:00 Intro · 0:27 What you need before you start · 0:47 What an AI agent actually is · 2:12 Claude or Claude Code: which one for AI agents? · 4:13 ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PXBfOHFHOThBdGdZEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PXBfOHFHOThBdGdZEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSgnhN8q0JT9k6hoSjr5nESxXzD3cnJTP3Y2Q",
+      "source": "YouTube · Teacher's Tech"
+    },
+    {
+      "position": 8,
+      "title": "Building AI Agents",
+      "link": "https://www.geeksforgeeks.org/artificial-intelligence/building-ai-agents/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.geeksforgeeks.org/artificial-intelligence/building-ai-agents/&sa=U&ved=2ahUKEwii0uSHwc2YAxWvKVkFHbE7OewQFnoECDMQAQ&usg=AOvVaw1nlPwo30TB1ly1KKO9sjSJ",
+      "displayed_link": "https://www.geeksforgeeks.org › artificial-intelligence",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEwujUQvjUUujEUvjUUujUUujUUujUUvjUYvjUYvjUYujUUvjUUvjUYwi0MvjUYvjUaDgY7PAAAAEXRSTlMACRRIe7hrNKX_21qN6SD0zVxKFHYAAACqSURBVHgB3Y8FkgMgEASxlcGW_7_2sPPkAUmjXei4t8N7_0RCTETEclZkSZK7HhSbXJbUI43PaiejxHWgzVUFpqRh9R6V0levaD7C0pYS3C9kgAc0uIdUEIx_hRh4As9FQssHg-GHrEWF9kWYb9Z8pceBlYzR4o5bDZ1X2kUy6yvmQK5RmAzVBUKrRYoaTtCY10uGrTKOfEUKqQGg4rdwnpLZ_0zkfskr8gHhwgjM82lwXwAAAABJRU5ErkJggg.png",
+      "date": "Apr 30, 2026",
+      "snippet": "Building AI agents means creating software that can perform tasks intelligently and autonomously. This involves defining what the agent ...",
+      "snippet_highlighted_words": [
+        "AI agents"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Fundamental Workflow...",
+            "link": "https://www.geeksforgeeks.org/artificial-intelligence/building-ai-agents/#:~:text=Fundamental%20Workflow%20Patterns"
+          },
+          {
+            "title": "Key Implementation Details",
+            "link": "https://www.geeksforgeeks.org/artificial-intelligence/building-ai-agents/#:~:text=Key%20Implementation%20Details"
+          },
+          {
+            "title": "Technical Features And...",
+            "link": "https://www.geeksforgeeks.org/artificial-intelligence/building-ai-agents/#:~:text=Technical%20Features%20and%20Flexibility"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Building AI agents means creating software that can perform tasks intelligently and autonomously. This involves defining what the agent ...",
+          "source_info_link": "https://www.geeksforgeeks.org/artificial-intelligence/building-ai-agents/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEwujUQvjUUujEUvjUUujUUujUUujUUvjUYvjUYvjUYujUUvjUUvjUYwi0MvjUYvjUaDgY7PAAAAEXRSTlMACRRIe7hrNKX_21qN6SD0zVxKFHYAAACqSURBVHgB3Y8FkgMgEASxlcGW_7_2sPPkAUmjXei4t8N7_0RCTETEclZkSZK7HhSbXJbUI43PaiejxHWgzVUFpqRh9R6V0levaD7C0pYS3C9kgAc0uIdUEIx_hRh4As9FQssHg-GHrEWF9kWYb9Z8pceBlYzR4o5bDZ1X2kUy6yvmQK5RmAzVBUKrRYoaTtCY10uGrTKOfEUKqQGg4rdwnpLZ_0zkfskr8gHhwgjM82lwXwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CklodHRwczovL3d3dy5nZWVrc2ZvcmdlZWtzLm9yZy9hcnRpZmljaWFsLWludGVsbGlnZW5jZS9idWlsZGluZy1haS1hZ2VudHMvEgQaAggAGosDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgIIAXoAgkDjAggAEAAYACAAKgkKAmFpFfJBkEAqDQoGYWdlbnRzFTtRl0AqLwoIdHV0b3JpYWwVQnZ2PRoGbGVzc29uGgl0dXRvcmlhbHMaC3dhbGt0aHJvdWdoMklodHRwczovL3d3dy5nZWVrc2ZvcmdlZWtzLm9yZy9hcnRpZmljaWFsLWludGVsbGlnZW5jZS9idWlsZGluZy1haS1hZ2VudHMvOilCdWlsZGluZyA8Yj5BSSBBZ2VudHM8L2I-IC0gR2Vla3Nmb3JHZWVrc0KXAUJ1aWxkaW5nIDxiPkFJIGFnZW50czwvYj4gbWVhbnMgY3JlYXRpbmcgc29mdHdhcmUgdGhhdCBjYW4gcGVyZm9ybSB0YXNrcyBpbnRlbGxpZ2VudGx5IGFuZCBhdXRvbm9tb3VzbHkuIFRoaXMgaW52b2x2ZXMgZGVmaW5pbmcgd2hhdCB0aGUgYWdlbnQmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CklodHRwczovL3d3dy5nZWVrc2ZvcmdlZWtzLm9yZy9hcnRpZmljaWFsLWludGVsbGlnZW5jZS9idWlsZGluZy1haS1hZ2VudHMvEgQaAggAGosDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgIIAXoAgkDjAggAEAAYACAAKgkKAmFpFfJBkEAqDQoGYWdlbnRzFTtRl0AqLwoIdHV0b3JpYWwVQnZ2PRoGbGVzc29uGgl0dXRvcmlhbHMaC3dhbGt0aHJvdWdoMklodHRwczovL3d3dy5nZWVrc2ZvcmdlZWtzLm9yZy9hcnRpZmljaWFsLWludGVsbGlnZW5jZS9idWlsZGluZy1haS1hZ2VudHMvOilCdWlsZGluZyA8Yj5BSSBBZ2VudHM8L2I-IC0gR2Vla3Nmb3JHZWVrc0KXAUJ1aWxkaW5nIDxiPkFJIGFnZW50czwvYj4gbWVhbnMgY3JlYXRpbmcgc29mdHdhcmUgdGhhdCBjYW4gcGVyZm9ybSB0YXNrcyBpbnRlbGxpZ2VudGx5IGFuZCBhdXRvbm9tb3VzbHkuIFRoaXMgaW52b2x2ZXMgZGVmaW5pbmcgd2hhdCB0aGUgYWdlbnQmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "GeeksforGeeks",
+      "read_more_link": "https://www.geeksforgeeks.org/artificial-intelligence/building-ai-agents/#:~:text=Building%20AI%20agents%20means%20creating,learning%20and%20natural%20language%20processing."
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Ai agents tutorial for beginners",
+      "link": "https://www.google.com/search?sca_esv=5d075511ddb09502&hl=en&gl=us&sxsrf=AKL5yDhmtUWglGmBAsiX9FV47CxyqcXAyw:1797066141027&q=Ai+agents+tutorial+for+beginners&sa=X&ved=2ahUKEwii0uSHwc2YAxWvKVkFHbE7OewQ1QJ6BAgnEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Ai+agents+tutorial+for+beginners"
+    },
+    {
+      "block_position": 1,
+      "query": "Create your own AI agent for free",
+      "link": "https://www.google.com/search?sca_esv=5d075511ddb09502&hl=en&gl=us&sxsrf=AKL5yDhmtUWglGmBAsiX9FV47CxyqcXAyw:1797066141027&q=Create+your+own+AI+agent+for+free&sa=X&ved=2ahUKEwii0uSHwc2YAxWvKVkFHbE7OewQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Create+your+own+AI+agent+for+free"
+    },
+    {
+      "block_position": 1,
+      "query": "How to build AI agents for beginners",
+      "link": "https://www.google.com/search?sca_esv=5d075511ddb09502&hl=en&gl=us&sxsrf=AKL5yDhmtUWglGmBAsiX9FV47CxyqcXAyw:1797066141027&q=How+to+build+AI+agents+for+beginners&sa=X&ved=2ahUKEwii0uSHwc2YAxWvKVkFHbE7OewQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=How+to+build+AI+agents+for+beginners"
+    },
+    {
+      "block_position": 1,
+      "query": "Build AI agents from scratch with Python",
+      "link": "https://www.google.com/search?sca_esv=5d075511ddb09502&hl=en&gl=us&sxsrf=AKL5yDhmtUWglGmBAsiX9FV47CxyqcXAyw:1797066141027&q=Build+AI+agents+from+scratch+with+Python&sa=X&ved=2ahUKEwii0uSHwc2YAxWvKVkFHbE7OewQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Build+AI+agents+from+scratch+with+Python"
+    },
+    {
+      "block_position": 1,
+      "query": "Ai agents tutorial github",
+      "link": "https://www.google.com/search?sca_esv=5d075511ddb09502&hl=en&gl=us&sxsrf=AKL5yDhmtUWglGmBAsiX9FV47CxyqcXAyw:1797066141027&q=Ai+agents+tutorial+github&sa=X&ved=2ahUKEwii0uSHwc2YAxWvKVkFHbE7OewQ1QJ6BAgyEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Ai+agents+tutorial+github"
+    },
+    {
+      "block_position": 1,
+      "query": "How to build an AI agent with ChatGPT",
+      "link": "https://www.google.com/search?sca_esv=5d075511ddb09502&hl=en&gl=us&sxsrf=AKL5yDhmtUWglGmBAsiX9FV47CxyqcXAyw:1797066141027&q=How+to+build+an+AI+agent+with+ChatGPT&sa=X&ved=2ahUKEwii0uSHwc2YAxWvKVkFHbE7OewQ1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=How+to+build+an+AI+agent+with+ChatGPT"
+    },
+    {
+      "block_position": 1,
+      "query": "Building AI agents with LangChain",
+      "link": "https://www.google.com/search?sca_esv=5d075511ddb09502&hl=en&gl=us&sxsrf=AKL5yDhmtUWglGmBAsiX9FV47CxyqcXAyw:1797066141027&q=Building+AI+agents+with+LangChain&sa=X&ved=2ahUKEwii0uSHwc2YAxWvKVkFHbE7OewQ1QJ6BAgsEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Building+AI+agents+with+LangChain"
+    },
+    {
+      "block_position": 1,
+      "query": "How to build AI agents in Copilot",
+      "link": "https://www.google.com/search?sca_esv=5d075511ddb09502&hl=en&gl=us&sxsrf=AKL5yDhmtUWglGmBAsiX9FV47CxyqcXAyw:1797066141027&q=How+to+build+AI+agents+in+Copilot&sa=X&ved=2ahUKEwii0uSHwc2YAxWvKVkFHbE7OewQ1QJ6BAgpEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=How+to+build+AI+agents+in+Copilot"
+    }
+  ],
+  "scholarly_articles": {
+    "title": "Scholarly articles for \"AI Agents\" tutorial",
+    "link": "https://scholar.google.com/scholar?q=%22AI+Agents%22+tutorial&hl=en&as_sdt=0&as_vis=1&oi=scholart",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar&hl=en&q=https%3A%2F%2Fscholar.google.com%2Fscholar%3Fq%3D%2522AI%2BAgents%2522%2Btutorial%26hl%3Den%26as_sdt%3D0%26as_vis%3D1%26oi%3Dscholart",
+    "articles": [
+      {
+        "title": "Ai agents that matter",
+        "link": "https://arxiv.org/pdf/2407.01502?",
+        "highlighted_words": [
+          "Ai agents"
+        ],
+        "author": "‎Kapoor"
+      },
+      {
+        "title": "… ai models to agentic ai: A tutorial on future intelligent …",
+        "link": "https://arxiv.org/pdf/2505.22311?",
+        "highlighted_words": [
+          "tutorial"
+        ],
+        "author": "‎Jiang"
+      }
+    ]
+  },
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=%22AI+Agents%22+tutorial&sca_esv=5d075511ddb09502&hl=en&gl=us&sxsrf=AKL5yDhmtUWglGmBAsiX9FV47CxyqcXAyw:1797066141027&ei=nQ0da-KPAa_T5NoPsffk4Q4&start=10&sa=N&sstk=AYl2yk92J16qqzb79Raab84ToGKGwU2hKQPdYfdARs8PqBoyLlPeQQs5ynzlTCBentttzpKGgX0XzlmLLwd4Eoy2Xzzzrkn88lcPnw&ved=2ahUKEwii0uSHwc2YAxWvKVkFHbE7OewQ8NMDegQIRxAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%22AI+Agents%22+tutorial&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%22AI+Agents%22+tutorial&start=10"
+  }
+}

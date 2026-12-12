@@ -1,0 +1,45 @@
+{
+  "status": "ok",
+  "totalResults": 17340,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Pypi.org"
+      },
+      "author": null,
+      "title": "cartograph-cli 0.8.2",
+      "description": "Widget library manager for AI agents — CLI",
+      "url": "https://pypi.org/project/cartograph-cli/0.8.2/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T21:18:29Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "TheLostSwede",
+      "title": "(PR) HP Launches New ElitePad and HP EliteBook X",
+      "description": "Today at HP Amplify Conference, HP Inc. announced new commercial innovations designed to create connected workplace experiences that help people work more effectively and organizations scale AI with confidence. As work increasingly spans locations, devices, a…",
+      "url": "https://www.techpowerup.com/355651/hp-launches-new-elitepad-and-hp-elitebook-x",
+      "urlToImage": "https://www.techpowerup.com/img/oA2svj8TuA4kF9R3.jpg",
+      "publishedAt": "2026-12-09T21:12:20Z",
+      "content": "Today at HP Amplify Conference, HP Inc. announced new commercial innovations designed to create connected workplace experiences that help people work more effectively and organizations scale AI with … [+9348 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pypi.org"
+      },
+      "author": null,
+      "title": "dingo-pack 0.5.8",
+      "description": "The pack eats in order: heavy-job slots, memory admission and a crash-recovery session roster for many AI agents on one machine.",
+      "url": "https://pypi.org/project/dingo-pack/0.5.8/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T21:05:47Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    }
+  ]
+}

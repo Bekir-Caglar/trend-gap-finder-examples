@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 353,
+  "articles": [
+    {
+      "id": "407b6073cc6bce054e7e835d2dbeba8d",
+      "title": "Enterprise security in 2026: AI reshapes threats, puts businesses to test",
+      "description": "From automated vulnerability discovery to cyber intrusions with limited human involvement, AI reshaped cybersecurity threats in 2026, putting existing safeguards to the test",
+      "content": "From automated vulnerability discovery to cyber intrusions with limited human involvement, AI reshaped cybersecurity threats in 2026, putting existing safeguards to the test\nAI-powered cyber threats raise new cybersecurity challenges in 2026. (Image:... [9579 chars]",
+      "url": "https://www.business-standard.com/technology/artificial-intelligence/enterprise-security-in-2026-ai-reshapes-threats-puts-businesses-to-test-126121000826_1.html",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-10/14/thumb/fitandfill/1200X628/1791977222-4609.jpg",
+      "publishedAt": "2026-12-10T10:54:25Z",
+      "lang": "en",
+      "source": {
+        "id": "44d394a4e765f82b49b452e4302a72b0",
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "a8ea4b47119c421c9e929465f6884429",
+      "title": "Infosys cofounder says cybersecurity could become next big money-maker for Indian IT firms",
+      "description": "Kris Gopalakrishnan has likened cybersecurity repairs to a Y2K-style opportunity for Indian IT firms. AI-led vulnerability discovery could expand demand while automation lowers delivery costs.",
+      "content": "For years, businesses have relied on software systems that were written decades ago. While these systems continue to run banking operations, business applications and critical infrastructure, many carry security weaknesses that have gone unnoticed. N... [3343 chars]",
+      "url": "https://www.indiatoday.in/technology/news/story/infosys-cofounder-says-cybersecurity-could-become-next-big-money-maker-for-indian-it-firms-3057493-2026-12-09",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/infosys--ai--it-companies--cybersecurity--y2k-09293745-16x9_0.jpg?VersionId=hDxQ5tQ12VXMM0Tyj0vXgqnXmKbdvoo2",
+      "publishedAt": "2026-12-09T07:34:46Z",
+      "lang": "en",
+      "source": {
+        "id": "c73686fdf0e30639d57eddaf7a77236e",
+        "name": "India Today",
+        "url": "https://www.indiatoday.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "845228b2ab9aa7f7c3b2ba5365510be4",
+      "title": "CSM Technologies Gets CERT-In Empanelment for Cybersecurity Audits",
+      "description": "Recognition authorises Bhubaneswar-based firm to conduct security audits, vulnerability assessments and penetration testing for government and other organisations.",
+      "content": "Bhubaneswar-based CSM Technologies Limited, an AI-first technology company specialising in GovTech and enterprise digital transformation, has been empanelled by the Indian Computer Emergency Response Team (CERT-In), under the Ministry of Electronics ... [2088 chars]",
+      "url": "https://www.deccanchronicle.com/technology/csm-technologies-gets-cert-in-empanelment-for-cybersecurity-audits-2011628",
+      "image": "https://www.deccanchronicle.com/h-upload/2026/12/07/2123447-csm.jpg",
+      "publishedAt": "2026-12-07T10:39:48Z",
+      "lang": "en",
+      "source": {
+        "id": "214d496d625fc657723cf4da80cff8ce",
+        "name": "Deccan Chronicle",
+        "url": "https://www.deccanchronicle.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "5536cd4edc98aa01154666652674df82",
+      "title": "China-linked hackers suspected of using AI tool to breach CIA, FBI and other US agency networks: Report",
+      "description": "The open-source framework, initially developed for cybersecurity defence, can automate reconnaissance and vulnerability exploitation, allowing attackers to scale up operations with limited human intervention.",
+      "content": "50+ Live Trades a month\nLive Trades 50+ calls/month\n1-6 Months ACTIVE\nPotential upside* 25.24%\nChinese-linked hackers are suspected of exploiting artificial intelligence tools to infiltrate computer systems across multiple US government agencies, inc... [6175 chars]",
+      "url": "https://www.moneycontrol.com/world/china-linked-hackers-suspected-of-using-ai-tool-to-breach-cia-fbi-and-other-us-agency-networks-report-article-14096543.html",
+      "image": "https://images.moneycontrol.com/static-mcnews/2025/08/20250803074043_1.png",
+      "publishedAt": "2026-12-05T03:21:38Z",
+      "lang": "en",
+      "source": {
+        "id": "fd3677545b80d5db7541de8e111d27ba",
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "92720ca63a1ef9a1000438c324ca702a",
+      "title": "RBI asks banks, lenders to plug cybersecurity gaps",
+      "description": "\"This is a vulnerability that has been known, and we are asking entities to verify and confirm through auditors to ensure that such vulnerabilities do not exist,\" RBI deputy governor J Swaminathan said at the post-monetary policy press conference on Friday.",
+      "content": "Synopsis\n\"This is a vulnerability that has been known, and we are asking entities to verify and confirm through auditors to ensure that such vulnerabilities do not exist,\" RBI deputy governor J Swaminathan said at the post-monetary policy press confe... [1587 chars]",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-asks-banks-lenders-to-plug-cybersecurity-gaps/articleshow/136465066.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-812596,resizemode-75,msid-136465066/industry/banking/finance/banking/rbi-asks-banks-lenders-to-plug-cybersecurity-gaps.jpg",
+      "publishedAt": "2026-12-04T19:52:51Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "a6314df13525832e948de90b0e719c79",
+      "title": "RBI asks banks, lenders to plug cybersecurity gaps",
+      "description": "\"This is a vulnerability that has been known, and we are asking entities to verify and confirm through auditors to ensure that such vulnerabilities do not exist,\" RBI deputy governor J Swaminathan said at the post-monetary policy press conference on Friday.",
+      "content": "Synopsis\n\"This is a vulnerability that has been known, and we are asking entities to verify and confirm through auditors to ensure that such vulnerabilities do not exist,\" RBI deputy governor J Swaminathan said at the post-monetary policy press confe... [263 chars]",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-asks-banks-lenders-to-plug-cybersecurity-gaps/articleshow/136469449.cms",
+      "image": "https://img.etimg.com/thumb/msid-136465074,width-1200,height-900,imgsize-812596,overlay-etmarkets/articleshow.jpg",
+      "publishedAt": "2026-12-04T19:52:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "ffa2b8e27c39a45f82a968b7d5e456bc",
+      "title": "Exclusive-Anthropic plans announcement around the security of post-quantum encryption, sources say",
+      "description": "WASHINGTON, Nov ⁠30 (Reuters) - The AI company Anthropic plans an announcement to ⁠do with the security of post-quantum encryption, three sources ‌familiar with the matter told Reuters, following days of speculation it had found a significant vulnerability in one of the many encryption algorithms that underpin modern ​cybersecurity.",
+      "content": "WASHINGTON, Nov ⁠30 (Reuters) - The AI company Anthropic plans an announcement to ⁠do with the security of post-quantum encryption, three sources ‌familiar with the matter told Reuters, following days of speculation it had found a significant vulnera... [1457 chars]",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/11/30/exclusive-anthropic-plans-announcement-around-the-security-of-post-quantum-encryption-sources-say",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/11/30/4239368.jpg",
+      "publishedAt": "2026-11-30T15:37:00Z",
+      "lang": "en",
+      "source": {
+        "id": "1e30d944d63d9090db5a2c2e28a8772f",
+        "name": "The Star",
+        "url": "https://www.thestar.com.my",
+        "country": "my"
+      }
+    },
+    {
+      "id": "fb9f3487373340f31f85fe5a3918b6b7",
+      "title": "India's free government software has a security flaw that could expose your data to hackers: Why updating it may not be enough",
+      "description": "A security vulnerability in DIGIT, a free government software platform used by more than 20,000 local government entities in India, could expose sensitive citizen records to hackers. While CERT-In has asked organisations to upgrade, cybersecurity expert warns that installing a patch alone may not be enough to protect people's data.",
+      "content": "A software platform designed to make government services more accessible could also become a gateway for cybercriminals if its security is not maintained. DIGIT, a free digital infrastructure platform used by thousands of government bodies in India a... [8490 chars]",
+      "url": "https://www.firstpost.com/tech/indias-free-government-software-has-a-security-flaw-that-could-expose-your-data-to-hackers-why-updating-it-may-not-be-enough-14063571.html",
+      "image": "https://images.firstpost.com/uploads/2026/11/Cybersecurity-2026-11-b1eea099b0225879448b39bc1c0a6c7c-1200x675.jpg?im=FitAndFill,width=1200,height=675",
+      "publishedAt": "2026-11-30T09:27:41Z",
+      "lang": "en",
+      "source": {
+        "id": "a7ae5ecb2b2c41a3addf1d2e51ceb032",
+        "name": "Firstpost",
+        "url": "https://www.firstpost.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "9d3671819a94d963c90441bef45148fb",
+      "title": "Coforge upgrades Nuuron platform to accelerate enterprise",
+      "description": "IT services firm Coforge has announced the expansion of its enterprise artificial intelligence (AI) platform, Coforge Nuuron, with new agentic AI capabilities aimed at accelerating cybersecurity vulnerability remediation and reducing security risks across enterprise systems, as per a company statement.",
+      "content": "New Delhi [India], November 25 (ANI): IT services firm Coforge has announced the expansion of its enterprise artificial intelligence (AI) platform, Coforge Nuuron, with new agentic AI capabilities aimed at accelerating cybersecurity vulnerability rem... [2987 chars]",
+      "url": "https://www.tribuneindia.com/news/business/coforge-upgrades-nuuron-platform-to-accelerate-enterprise-wide-cybersecurity-remediation/",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTA0N2ZhNTUwLWU4Y2QtMTFmMS05NjM3LTViY2YwYzFjMTk4YS5qcGc=",
+      "publishedAt": "2026-11-25T12:37:39Z",
+      "lang": "en",
+      "source": {
+        "id": "c5725557f39c24c8b029ee39900a8406",
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "f59b99d5a91d2fb6c5cc62d890883a3d",
+      "title": "Coforge upgrades Nuuron platform to accelerate enterprise-wide cybersecurity remediation",
+      "description": "IT services firm Coforge has announced the expansion of its enterprise artificial intelligence (AI) platform, Coforge Nuuron, with new agentic AI capabilities aimed at accelerating cybersecurity vulnerability remediation and reducing security risks across enterprise systems, as per a company statement.",
+      "content": "New Delhi [India], November 25 (ANI): IT services firm Coforge has announced the expansion of its enterprise artificial intelligence (AI) platform, Coforge Nuuron, with new agentic AI capabilities aimed at accelerating cybersecurity vulnerability rem... [1194 chars]",
+      "url": "https://www.aninews.in/news/business/coforge-upgrades-nuuron-platform-to-accelerate-enterprise-wide-cybersecurity-remediation20261125180429/",
+      "image": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261125115751-thumbnail-320x180-70.jpg",
+      "publishedAt": "2026-11-25T12:34:29Z",
+      "lang": "en",
+      "source": {
+        "id": "f282f77e41f55d72f00fefcaccc92954",
+        "name": "ANI (Asian News International)",
+        "url": "https://www.aninews.in",
+        "country": "in"
+      }
+    }
+  ]
+}

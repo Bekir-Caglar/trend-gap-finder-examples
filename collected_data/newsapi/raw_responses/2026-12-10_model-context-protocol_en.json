@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "totalResults": 2437,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Pypi.org"
+      },
+      "author": null,
+      "title": "mcp-vulnerabilities 1.7.80",
+      "description": "Open-Source OSV-Compliant Model Context Protocol (MCP) Vulnerability Advisory Database",
+      "url": "https://pypi.org/project/mcp-vulnerabilities/1.7.80/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T20:07:55Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pypi.org"
+      },
+      "author": null,
+      "title": "qualys-cli-mcp 1.0.0",
+      "description": "Model Context Protocol (MCP) server giving any LLM secure, audited access to the Qualys Cloud Platform (VM, PM, WAS, TotalCloud, Container Security, CSAM, and more).",
+      "url": "https://pypi.org/project/qualys-cli-mcp/1.0.0/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T20:03:02Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "ZDNet"
+      },
+      "author": "David Gewirtz",
+      "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
+      "description": "The new plugin can categorize transactions, reconcile bank accounts, and manage bills – but as a long-time Claude and QuickBooks user, I have concerns.",
+      "url": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
+      "urlToImage": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2264430514.jpg?resize=1200,675",
+      "publishedAt": "2026-12-09T19:58:53Z",
+      "content": "<ul><li>Claude can now reconcile accounts and update QuickBooks records.</li><li>Intuits Accountant Suite brings client books into Claude.</li><li>My year-end cleanup shows why Id review every AI cha… [+8655 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Github.com"
+      },
+      "author": "glitch003",
+      "title": "Show HN: BoxCop – Open-source local guardrails for AI coding agents on macOS",
+      "description": "Local, open-source security for Macs running AI coding agents. Blocks known malicious npm/PyPI packages, sandboxes npm install scripts, blocks threat domains, and checks local software health. No t...",
+      "url": "https://github.com/LIT-Protocol/boxcop",
+      "urlToImage": "https://opengraph.githubassets.com/c165cc8727bdee483fdfc75644a22fab32d9b42a1ea0eed2d169bf5c1759cfa7/LIT-Protocol/boxcop",
+      "publishedAt": "2026-12-09T19:51:36Z",
+      "content": "BoxCop is a free, open-source macOS app (Apple Silicon, macOS 14+, beta) that puts deterministic local guardrails around AI coding agents and daily package installs.\r\nCoding agents run npm install, p… [+15908 chars]"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 1486,
+  "articles": [
+    {
+      "id": "fff5cd505d6db410ce2355f8a5fbaeb5",
+      "title": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term",
+      "description": "A group of cryptography experts say preventing researchers from using models such as Claude to crack codes makes it harder to find new vulnerabilities",
+      "content": "Dozens of cybersecurity experts have criticized leading artificial intelligence companies for adding antihacking measures to their models and said this could stall research into how to make the Internet safer.\nIn a letter dated December 11, researche... [2180 chars]",
+      "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/",
+      "image": "https://static.scientificamerican.com/dam/asset/7a61d9fc-eb43-4bda-b162-77e7cc75d050/Anthropic.jpg?m=1793039091.625&w=1200",
+      "publishedAt": "2026-12-11T17:30:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9290338c23f31e3f547a2dbfa1c52c03",
+        "name": "Scientific American",
+        "url": "https://www.scientificamerican.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "09a2392d1f24722256aa7f3a5ef04b43",
+      "title": "I asked VS Code, Claude Code, and Google Antigravity to create a complex finance dashboard, and only one was ready for my business",
+      "description": "From prompts to business-ready software",
+      "content": "Building a simple to-do list or a note-taking app is one thing, but creating a finance dashboard that I can actually rely on to manage my business is a different challenge. From tracking revenue and expenses to generating financial reports and visual... [5309 chars]",
+      "url": "https://www.xda-developers.com/asked-vs-code-claude-code-google-antigravity-to-create-complex-finance-dashboard-only-one-was-ready-for-my-business/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/claude-code-vs-vs-code-vs-antigravity.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-11T11:00:20Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "e83702a45db2817d59582f0b29e73707",
+      "title": "Vinod Khosla wants to hire this 23-year-old who used AI to do the work of a 10-person team: Indian-American billionaire praises her for building own AI marketing team using Claude Code",
+      "description": "Vinod Khosla commended Haneen Azhar for successfully employing AI to replace ten employees in marketing tasks. Azhar initially faced job insecurity as automation progressed, prompting her to seek new opportunities. Following her achievements at Lindy, she received a 40% salary increase and attracted recruiters' attention. Recently, she accepted a new role at Ramp, a highly valued fintech startup.",
+      "content": "Synopsis\nVinod Khosla commended Haneen Azhar for successfully employing AI to replace ten employees in marketing tasks. Azhar initially faced job insecurity as automation progressed, prompting her to seek new opportunities. Following her achievements... [3215 chars]",
+      "url": "https://economictimes.indiatimes.com/news/new-updates/vinod-khosla-wants-to-hire-this-23-year-old-who-used-ai-to-do-the-work-of-a-10-person-team-indian-american-billionaire-praises-her-to-building-own-ai-marketing-team-using-claude-code/articleshow/136644415.cms",
+      "image": "https://img.etimg.com/thumb/msid-136646299,width-1200,height-900,imgsize-1567501,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-12-11T07:04:00Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "62229ac135e14d3721c1f2ed21dd0485",
+      "title": "Nobody makes the app you want, so I had Claude Code build my own Sheets, Spotify, and photo browser",
+      "description": "The best app for the job is the one I described to Claude.",
+      "content": "Every app I've ever downloaded has had the same problem. It's not made for me. It's packed with generic features so a crowd of people with different needs will be able to accomplish what they want with the software. I've become so used to adapting to... [5929 chars]",
+      "url": "https://www.xda-developers.com/claude-code-build-your-own-apps/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/vibe-coded-apps-claude-code-featured.avif?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-11T07:00:20Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "614947f7538382223ef0b256aab4ad6e",
+      "title": "I made Claude Code talk like a caveman, and it's way more practical than you think",
+      "description": "We're one step away from communicating via grunting, and it's better this way",
+      "content": "For the past few months I have been working on a website centered around one of my favorite games for a personal project, and Claude Code has been indispensable in helping me. While I know my way around standard HTML and CSS well, the site isn't just... [5446 chars]",
+      "url": "https://www.xda-developers.com/i-made-claude-code-talk-like-a-caveman-and-its-way-more-practical-than-you-think/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/img_8893.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-10T22:30:21Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "939a986f3460de10229a9170f1547ee3",
+      "title": "AWS lets AI agents search SageMaker models alongside company data",
+      "description": "SageMaker AI now lists models, datasets and evaluators in AWS Glue Data Catalog with lineage, and coding agents such as Claude Code can search it via MCP.",
+      "content": "Amazon SageMaker AI now registers models, feature groups, evaluators and datasets in AWS Glue Data Catalog, with lineage from source data to deployment. Linked to AWS Context, the catalogue can be searched in plain language by coding agents such as C... [1796 chars]",
+      "url": "https://thenextweb.com/news/aws-sagemaker-ai-glue-data-catalog-aws-context-agents",
+      "image": "https://media.thenextweb.com/2026/11/aws-office-sign-houston-glass-building.jpg",
+      "publishedAt": "2026-12-10T19:58:02Z",
+      "lang": "en",
+      "source": {
+        "id": "11c2fbf226e7334e9f93bb78243a79cc",
+        "name": "TNW",
+        "url": "https://thenextweb.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "efb10a8ec0ab5e2c0e2ddb187c051eed",
+      "title": "The latest Unreal Engine update lets game developers generate assets with AI.",
+      "description": "Epic Games is “all in on AI”, and Unreal Engine 5.9 includes Unreal Canvas, an “experimental” feature that can generate “concept art, images, 3D meshes, and video” directly in the Unreal Engine editor, the company says. The Unreal Assistant also allows developers to work with AI tools like Claude Code and Codex in Unreal Engine.\n[Media: https://www.youtube.com/watch?v=x2YWe9HJlOw]",
+      "content": "J\nYoutube\nThe latest Unreal Engine update lets game developers generate assets with AI.\nEpic Games is “all in on AI”, and Unreal Engine 5.9 includes Unreal Canvas, an “experimental” feature that can generate “concept art, images, 3D meshes, and video... [704 chars]",
+      "url": "https://www.theverge.com/games/1053876/the-latest-unreal-engine-update-lets-game-developers-generate-assets-with-ai",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
+      "publishedAt": "2026-12-10T18:23:48Z",
+      "lang": "en",
+      "source": {
+        "id": "cb749b89c7dc92dc2d517a49bb9a43ab",
+        "name": "The Verge",
+        "url": "https://www.theverge.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "2df2d4e2514734c429eddb81b2cb0c4d",
+      "title": "I asked Claude Code, Codex, and Google Antigravity to build the same web app, and my least favorite won",
+      "description": "Never judge a coding agent by its previous builds",
+      "content": "Spotify vs. Apple Music, Netflix vs. Amazon Prime Video, iOS vs. Android, and macOS vs. Windows all feel like debates from decades ago now that some of the most heated discussions in tech revolve around which coding agent is better. I'm sure I'm not ... [8371 chars]",
+      "url": "https://www.xda-developers.com/asked-claude-code-codex-google-antigravity-to-build-same-web-app/",
+      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/macbook-showing-three-chrome-windows-of-reading-library-apps-from-folio-claude-and-antigravity.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-10T15:30:22Z",
+      "lang": "en",
+      "source": {
+        "id": "891063cd06eaab8a5cf530418fb4c0be",
+        "name": "XDA Developers",
+        "url": "https://www.xda-developers.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "b258f8b09d03303008229caa5629b6da",
+      "title": "coded with Claude and Codex in 2026",
+      "description": "I used Claude Code and ChatGPT Codex to build several projects this past year, some of which resulted in products or updates I shipped to customers.",
+      "content": "ZDNET’s business brief\nEight of my 12 AI coding projects were major builds.\nI went from idea to Mac App Store submission in a week.\nI built local AI tools to flag news and design Etsy shirts.\nWhen Codex became available in late 2025 and I first put i... [11314 chars]",
+      "url": "https://www.zdnet.com/innovation/vibe-coding-projects-with-claude-codex-2026/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/12-projects-I-vibe-coded-with-Claude-and-Codex-in-2026-including-my-Etsy-business.jpg",
+      "publishedAt": "2026-12-10T14:36:19Z",
+      "lang": "en",
+      "source": {
+        "id": "e3ea77287229069329f8a7580f62ec08",
+        "name": "ZDNet",
+        "url": "https://www.zdnet.com",
+        "country": "us"
+      }
+    },
+    {
+      "id": "9bda81b16a76049426d2306a4c09da30",
+      "title": "iDenfy launches its official connector for Claude and becomes MCP-compatible",
+      "description": "Users can now run the AI-powered iDenfy agent on Claude and Claude Code, directly connecting to iDenfy’s KYC/KYB and AML platform",
+      "content": "Users can now run the AI-powered iDenfy agent on Claude and Claude Code, directly connecting to iDenfy’s KYC/KYB and AML platform\n-- iDenfy, the global identity verification and fraud prevention company, has presented its Model Context Protocol (MCP)... [4506 chars]",
+      "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/plentisoft/idenfy-launches-its-official-connector-for-claude-and-becomes-mcp-compatible/2487211",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/09/1343547.jpg",
+      "publishedAt": "2026-12-09T21:02:46Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    }
+  ]
+}

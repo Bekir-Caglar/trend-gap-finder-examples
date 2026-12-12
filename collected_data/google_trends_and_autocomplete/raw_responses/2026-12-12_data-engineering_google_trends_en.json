@@ -1,0 +1,26 @@
+{
+  "search_metadata": {
+    "id": "6b1d1cd1e6dcec3f5e4e21ca",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/q8KuYHRBEIONEKJ2Mt9usT6MNYhRVYspidZGQMf8tOo/6b1d1cd1e6dcec3f5e4e21ca.json",
+    "markdown_endpoint": "https://serpapi.com/searches/q8KuYHRBEIONEKJ2Mt9usT6MNYhRVYspidZGQMf8tOo/6b1d1cd1e6dcec3f5e4e21ca.md",
+    "created_at": "2026-12-12 10:07:13 UTC",
+    "processed_at": "2026-12-12 10:07:13 UTC",
+    "google_trends_url": "https://trends.google.com/trends/embed/explore/TIMESERIES?hl=en&tz=420&req=%7B%22comparisonItem%22%3A%5B%7B%22keyword%22%3A%22Data+engineering+Spark+Kafka%22%2C%22geo%22%3A%22%22%2C%22time%22%3A%22today+3-m%22%7D%5D%2C%22category%22%3A0%2C%22property%22%3A%22%22%7D",
+    "raw_html_file": "https://serpapi.com/searches/q8KuYHRBEIONEKJ2Mt9usT6MNYhRVYspidZGQMf8tOo/6b1d1cd1e6dcec3f5e4e21ca.html",
+    "prettify_html_file": "https://serpapi.com/searches/q8KuYHRBEIONEKJ2Mt9usT6MNYhRVYspidZGQMf8tOo/6b1d1cd1e6dcec3f5e4e21ca.prettify",
+    "total_time_taken": 1.32
+  },
+  "search_parameters": {
+    "engine": "google_trends",
+    "q": "Data engineering Spark Kafka",
+    "hl": "en",
+    "date": "today 3-m",
+    "tz": "420",
+    "data_type": "TIMESERIES"
+  },
+  "search_information": {
+    "organic_results_state": "Fully empty"
+  },
+  "error": "Google Trends hasn't returned any results for this query."
+}

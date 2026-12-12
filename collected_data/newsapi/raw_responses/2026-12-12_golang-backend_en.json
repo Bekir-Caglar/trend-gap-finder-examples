@@ -1,0 +1,45 @@
+{
+  "status": "ok",
+  "totalResults": 3,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "Go 1.27.5 and Go 1.26.12 are released with 6 security fixes",
+      "description": "Posted by Alan Coopersmith on Dec 08-------- Forwarded Message --------\nSubject: [security] Go 1.27.5 and Go 1.26.12 are released\nDate: Tue, 8 Dec 2026 17:24:13 +0000\nFrom: announce () golang org\nTo: golang-nuts () googlegroups com\n\nHello gophers,\n\nWe have ju…",
+      "url": "https://seclists.org/oss-sec/2026/q4/1032",
+      "urlToImage": "https://seclists.org/images/oss-sec-img.png",
+      "publishedAt": "2026-12-08T17:35:43Z",
+      "content": "oss-sec\r\nmailing list archives\r\nFrom: Alan Coopersmith &lt;alan.coopersmith () oracle com&gt;Date: Tue, 8 Dec 2026 09:33:41 -0800\r\n-------- Forwarded Message --------\r\nSubject: [security] Go 1.27.5 a… [+4350 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Internet"
+      },
+      "author": "info@thehackernews.com (The Hacker News)",
+      "title": "⚡ Weekly Recap: N-able 0-Days, Windows 0-Days, Chrome 0-Days, Fridge 0-Days, and More Bad Days",
+      "description": "A default password opened doors it never should have. A trusted update delivered malware. Even a security feature became a way to break in. Different stories, same problem: the things meant to protect us aren't always doing their job.\n\nMeanwhile, AI is making…",
+      "url": "https://thehackernews.com/2026/11/weekly-recap-n-able-0-days-windows-0.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMhM3PBYlJasSU7OztYuQsJDnDRFYwqV1-X9Nt1mTlAhFe0YQXSr0XrdCfo47u2DGAE8qSNw32LuPlMxoeTOBjakeXiHpHjFSXw7rsy8FdCldY2E6MuX9uKGM2McoGsaXUGDY2MYBsRAGXUDMGqzkT4wWlEezGDQho_f7d6MYNG2HAeW9FKeldRJrh0kj3/s1700-nu-rw-lo-l85-e365/recaps.jpg",
+      "publishedAt": "2026-11-16T13:27:20Z",
+      "content": "A default password opened doors it never should have. A trusted update delivered malware. Even a security feature became a way to break in. Different stories, same problem: the things meant to protec… [+22153 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fedoraproject.org"
+      },
+      "author": "admin",
+      "title": "Fedora Community Blog: TWIF: November 02 to 08, 2026",
+      "description": "Across the Fedora ecosystem this week, the primary focus was the highly anticipated release of Fedora Linux 45, with teams including Release Engineering...",
+      "url": "https://communityblog.fedoraproject.org/this-week-in-fedora-2026-11-02/",
+      "urlToImage": "https://communityblog.fedoraproject.org/wp-content/uploads/2026/11/this-week-in-fedora.jpg",
+      "publishedAt": "2026-11-11T17:02:45Z",
+      "content": "This Week in Fedora (TWIF) is the Fedora community’s weekly report on project news, decisions, and contribution opportunities. Across the Fedora ecosystem this week, the primary focus was the highly … [+51145 chars]"
+    }
+  ]
+}

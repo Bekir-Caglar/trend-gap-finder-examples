@@ -1,0 +1,59 @@
+{
+  "search_metadata": {
+    "id": "6b1c157af9bee9a73527f4e3",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/INXbtTo9o_MAsWBwRMA7wH5BsDwRyevBmlrUQc9L7kc/6b1c157af9bee9a73527f4e3.json",
+    "markdown_endpoint": "https://serpapi.com/searches/INXbtTo9o_MAsWBwRMA7wH5BsDwRyevBmlrUQc9L7kc/6b1c157af9bee9a73527f4e3.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/INXbtTo9o_MAsWBwRMA7wH5BsDwRyevBmlrUQc9L7kc/6b1c157af9bee9a73527f4e3.json_with_pixel_position",
+    "created_at": "2026-12-11 15:23:38 UTC",
+    "processed_at": "2026-12-11 15:23:38 UTC",
+    "google_url": "https://www.google.com/search?q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Model+Context+Protocol%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&oq=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Model+Context+Protocol%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&hl=tr&gl=tr&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/INXbtTo9o_MAsWBwRMA7wH5BsDwRyevBmlrUQc9L7kc/6b1c157af9bee9a73527f4e3.html",
+    "total_time_taken": 2.45
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "(site:x.com OR site:twitter.com) inurl:status \"Model Context Protocol\" (yapay zeka OR yazılım OR geliştirici OR rehber)",
+    "google_domain": "google.com",
+    "hl": "tr",
+    "gl": "tr",
+    "device": "desktop",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "(site:x.com OR site:twitter.com) inurl:status \"Model Context Protocol\" (yapay zeka OR yazılım OR geliştirici OR rehber)",
+    "total_results": 1,
+    "time_taken_displayed": 0.16,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "X API ve X geliştirici dokümanları için MCP sunucuları",
+      "link": "https://translate.google.com/translate?u=https://docs.x.com/tools/mcp&hl=tr&sl=en&tl=tr&client=srp",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://translate.google.com/translate%3Fu%3Dhttps://docs.x.com/tools/mcp%26hl%3Dtr%26sl%3Den%26tl%3Dtr%26client%3Dsrp&sa=U&ved=2ahUKEwjJjOC21MuYAxWYM0QIHYdQFaQQFnoECBkQAQ&usg=AOvVaw18SRU1UaFh_apGiUqqgWDb",
+      "displayed_link": "https://docs.x.com › Getting Started › Agent Resources",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABFklEQVR4AaWSIYzEIBBFP7Y-qVhXX7XmxEr0ujV1-PWprqoPWZ96gxyLrETWoBHjUJhecum1tMHtU8Bk4M__4BvEsSjwMmSt1dipPqbCxs-yznZZh71Vrea4TcYe7czPrfrkCRljlHgFAgCBR5hv-fuV8zV0GgCBamGJE4_4AeYggZsNL1wYYoc7E2qKCldqCi36NOp0iM4UewKm5DVK9Dyg8Vw2CuQlVDJlhxtvBCbuIArF2q0jWueagiJB7KJEx1MhNs09vAN0ULgyBA2oNAHO33FGJQIAnTrIRNXZW3Z_STR2qfFO71PN_2tUkQAT7tkQS9x3Og5oA2Wmc3dEO_NseR2x0Zp3NpMia4l0_iPF3rmffsMv9_R8MaLZP34AAAAASUVORK5CYII.png",
+      "snippet": "AI araçlarından X ile çalışmak için iki adet MCP (Model Context Protocol) sunucusu mevcuttur: Sunucu, Ne işe yarar? URL. X MCP, X API uç noktalarını çağırın ...",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AI araçlarından X ile çalışmak için iki adet MCP (Model Context Protocol) sunucusu mevcuttur: Sunucu, Ne işe yarar? URL. X MCP, X API uç noktalarını çağırın ...",
+          "source_info_link": "https://translate.google.com/translate?u=https://docs.x.com/tools/mcp&hl=tr&sl=en&tl=tr&client=srp",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABFklEQVR4AaWSIYzEIBBFP7Y-qVhXX7XmxEr0ujV1-PWprqoPWZ96gxyLrETWoBHjUJhecum1tMHtU8Bk4M__4BvEsSjwMmSt1dipPqbCxs-yznZZh71Vrea4TcYe7czPrfrkCRljlHgFAgCBR5hv-fuV8zV0GgCBamGJE4_4AeYggZsNL1wYYoc7E2qKCldqCi36NOp0iM4UewKm5DVK9Dyg8Vw2CuQlVDJlhxtvBCbuIArF2q0jWueagiJB7KJEx1MhNs09vAN0ULgyBA2oNAHO33FGJQIAnTrIRNXZW3Z_STR2qfFO71PN_2tUkQAT7tkQS9x3Og5oA2Wmc3dEO_NseR2x0Zp3NpMia4l0_iPF3rmffsMv9_R8MaLZP34AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "tr"
+        ],
+        "regions": [
+          "TR"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChxodHRwczovL2RvY3MueC5jb20vdG9vbHMvbWNwEgQaAggAGvgEEgIIABoAIgAqADIGCAESAnRyOgBCBAgBECFKAFoAcgB6AIJA0gQIIRAAGAAgACoMCgVpbnVybBUAAAAAKoYBCgZzdGF0dXMVAAAAABoFY2hlY2saBGluZm8aCHByb2dyZXNzGgRzdGF0GgVzdGF0ZRoGc3RhdGVzGgZzdGF0aXMaBXN0YXRzGgVzdGF0dRoIc3RhdHVzZXMaBnN0YXTDvBoHc3RhdMO8cxoJc3RhdMO8c8O8GgdzdHJhdHVzGgZkdXJ1bXUqDAoFbW9kZWwVDReNPyoOCgdjb250ZXh0FRxANz8qDwoIcHJvdG9jb2wVHEA3PyoMCgV5YXBheRWbKXU_KgsKBHpla2EVrq5UQDJiaHR0cHM6Ly90cmFuc2xhdGUuZ29vZ2xlLmNvbS90cmFuc2xhdGU_dT1odHRwczovL2RvY3MueC5jb20vdG9vbHMvbWNwJmhsPXRyJnNsPWVuJnRsPXRyJmNsaWVudD1zcnA6RlggQVBJIHZlIFggPGI-Z2VsacWfdGlyaWNpPC9iPiBkb2vDvG1hbmxhcsSxIGnDp2luIE1DUCBzdW51Y3VsYXLEsSAtIFhCugFBSSBhcmHDp2xhcsSxbmRhbiBYIGlsZSDDp2FsxLHFn21hayBpw6dpbiBpa2kgYWRldCBNQ1AgKDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-KSBzdW51Y3VzdSBtZXZjdXR0dXI6IFN1bnVjdSwgTmUgacWfZSB5YXJhcj8gVVJMLiBYIE1DUCwgWCBBUEkgdcOnIG5va3RhbGFyxLFuxLEgw6dhxJ_EsXLEsW4mbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChxodHRwczovL2RvY3MueC5jb20vdG9vbHMvbWNwEgQaAggAGvgEEgIIABoAIgAqADIGCAESAnRyOgBCBAgBECFKAFoAcgB6AIJA0gQIIRAAGAAgACoMCgVpbnVybBUAAAAAKoYBCgZzdGF0dXMVAAAAABoFY2hlY2saBGluZm8aCHByb2dyZXNzGgRzdGF0GgVzdGF0ZRoGc3RhdGVzGgZzdGF0aXMaBXN0YXRzGgVzdGF0dRoIc3RhdHVzZXMaBnN0YXTDvBoHc3RhdMO8cxoJc3RhdMO8c8O8GgdzdHJhdHVzGgZkdXJ1bXUqDAoFbW9kZWwVDReNPyoOCgdjb250ZXh0FRxANz8qDwoIcHJvdG9jb2wVHEA3PyoMCgV5YXBheRWbKXU_KgsKBHpla2EVrq5UQDJiaHR0cHM6Ly90cmFuc2xhdGUuZ29vZ2xlLmNvbS90cmFuc2xhdGU_dT1odHRwczovL2RvY3MueC5jb20vdG9vbHMvbWNwJmhsPXRyJnNsPWVuJnRsPXRyJmNsaWVudD1zcnA6RlggQVBJIHZlIFggPGI-Z2VsacWfdGlyaWNpPC9iPiBkb2vDvG1hbmxhcsSxIGnDp2luIE1DUCBzdW51Y3VsYXLEsSAtIFhCugFBSSBhcmHDp2xhcsSxbmRhbiBYIGlsZSDDp2FsxLHFn21hayBpw6dpbiBpa2kgYWRldCBNQ1AgKDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-KSBzdW51Y3VzdSBtZXZjdXR0dXI6IFN1bnVjdSwgTmUgacWfZSB5YXJhcj8gVVJMLiBYIE1DUCwgWCBBUEkgdcOnIG5va3RhbGFyxLFuxLEgw6dhxJ_EsXLEsW4mbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "X"
+    }
+  ]
+}

@@ -1,0 +1,1661 @@
+{
+  "search_metadata": {
+    "id": "6b1d1c919bc9c94e58634f6e",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/u7hD0zjXQ5dOh9jI-WCycg630Tg3Aglx09DqF5S8gTw/6b1d1c919bc9c94e58634f6e.json",
+    "markdown_endpoint": "https://serpapi.com/searches/u7hD0zjXQ5dOh9jI-WCycg630Tg3Aglx09DqF5S8gTw/6b1d1c919bc9c94e58634f6e.md",
+    "created_at": "2026-12-12 10:06:09 UTC",
+    "processed_at": "2026-12-12 10:06:09 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=Kubernetes+DevOps+e%C4%9Fitimi&gl=tr&hl=tr",
+    "raw_html_file": "https://serpapi.com/searches/u7hD0zjXQ5dOh9jI-WCycg630Tg3Aglx09DqF5S8gTw/6b1d1c919bc9c94e58634f6e.html",
+    "total_time_taken": 2.21
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Kubernetes DevOps eğitimi",
+    "gl": "tr",
+    "hl": "tr"
+  },
+  "search_information": {
+    "total_results": 106527,
+    "video_results_state": "Results for exact spelling"
+  },
+  "ads_results": [
+    {
+      "position_on_page": 1,
+      "title": "Plug and Play Solution to Add 360 Blocks and Increase Customization",
+      "link": "https://www.youtube.com/watch?v=ldc4vNKdJQY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=ldc4vNKdJQY",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CUjh4kRwda__BK7japMYP3s228Qu5lZiLf_Dr-aS0FLCQHxABIABgybaLiYikhBCCARdjYS1wdWItNjIxOTgxMTc0NzA0OTM3MaABkKXr0QKoAwTIAwqqBL4CT9CjbM2ul8fy-2X-p9ZumPXS_hrFjNLzMqmKuQ25s0p0zSKWsntZwrVamG60OUtepIhL2N-QZoZt4Fwc3B6dXpi14wYZi0vd8vdqu3OQU5Tq6LU9yN5PWsd54vFPF5SStqkicbQ7TXIqthbZfVIxWn68olXcVz0JMEjz42tSpbqKOc-Wac4mwPOS1-7FP5hfRcu5w2H04RejyxYOx6vIw_fp0Fj9_qjBPKCd4AN5mjtdYQaeEAlcOxp8NqQbJASbJml7y1xC6MXI8SNi4R9U1ZaFG-GI1pyI070qH2Nok4qyDEvv36i2aXsCIyb0GnMulImMZeL4S8ZIqJJqCXeabKUr-pnyzcBDYHLMpWUmqfsRGwkb5YpNTt1KDC8f0eNZmfdXZ00WxV0okWr1ISa5xfk5m4JWrIEGWvxAMWqviAXO9aj3U5IFCAgTeI6ftK4BoAahAYAH2NqUrgGQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAfVzhuoB77ZsQKoB7_ZsQKoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxApIIC2xkYzR2TktkSlFZqAgB0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWOCnuanPzZgDYAGaCR1odHRwczovL2Rlc2lnbndpdGhtaWdodHkuY29tL7EJiu-BhuJJmMjICRfICY8ByAnCAZgLAboLPggDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIGugMJdmlhdGx6YWFh0AsS0gwCEAGaDQESqg0CVVPIDQHSDdICaHR0cHM6Ly9kZXNpZ253aXRobWlnaHR5LmNvbS8_dXRtX3Rlcm09JnV0bV9jYW1wYWlnbj1EZW1hbmQrR2VuKy0rWW91VHViZSwrRGlzY292ZXIsK0dtYWlsKyhSKSstK1RQQSs4NSZ1dG1fc291cmNlPWFkd29yZHMmdXRtX21lZGl1bT1wcGMmaHNhX2FjYz00ODMxNTQxODcyJmhzYV9jYW09MjI1MzAzNzQzNTAmaHNhX2dycD0xNzYxMDczMjM1NDEmaHNhX2FkPTc1MTAwNzEyODcyNyZoc2Ffc3JjPXl0aWYmaHNhX3RndD1hdWQtMjMxMDkzMTMxMTA3MyZoc2Ffa3c9JmhzYV9tdD0maHNhX25ldD1hZHdvcmRzJmhzYV92ZXI9MyZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjI1MzAzNzQzNTC4E____________wGIFAKwFAPAFYGAgEDQFQHYFQHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXRoA42680GeW6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMIv865qc_NmAMVOC3JAh3epi2-EAEYASAAEgJ9jvD_BwE&num=1&cid=CAASwwHkaD-uo3ENhHLzK7o6CZKkZzce2nGZkIe9MUk4f6vKFgZi-0ErL32QENNsWSe_nvcyl5DWfMF0KoNrkLpYuS7G3f_L2VMu0T1t9Ptnz5iIqCS_icjW3XvW4qCaxYMK8HkY8EdqMEiY9suN5VutkIyyctT8va9LK8ZEc6c155xPttRP5QMwGyO6hEdzk7I6fK5Feo6PSxucWcqUvam4I4VRLT9DEJ8vmexQHt9ZgN_uaKdavMU98lQ4snIeowFqdRJWV2I&ad_cpn=%5BCPN%5D&sig=AOD64_3EMj2kQwnm15lnbywaBRKMoLVDWw&ctype=110&video_id=ldc4vNKdJQY&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Maestro",
+        "thumbnail": "https://yt3.ggpht.com/proxy/hAs-aMdfAHpDDBcjrHM7dqvUiJ1Cl46wC0LFKaR3yBTTpcrSxz6TQhnayfeWkFkqgWbyCjtJ7VYIkEjQSTkALzgrV4E__v8wRNeNCg4zvoYTOAp5ufHHirhUe-wTlx62js0v02D2BtB5zSZqV4OYWMXNvGmih_sLlC3720Zxil6rlcG4XQLCRDc8jNiF4p6euIIsBD--ia2XRn9gZcc8QZQzG4Whe7Gd_d6orIwfiJ6ltGGJ2naAKivtO-e0wsv9dmfN=w68-h68-nd"
+      },
+      "description": "Plug and Play Solution to Add 360 Blocks and Increase Customization",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/ldc4vNKdJQY/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAGi85f_Aw4I9uLUsQYY4OoEIOCoAQ==&rs=AOn4CLAwpEO-RfwU6XAavepoXYEeuAbpjA"
+      }
+    },
+    {
+      "position_on_page": 4,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C_Nx_kRwda__BK7japMYP3s228QvQyae6iwGQmufQ2xawkB8QAiAAYMm2i4mIpIQQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYKFjtYDqAMEyAMKqgSmAk_Qo2zNrpfH8vtl_qfWbpj10v4axYzS8zKpirkNubNKdM0ilrJ7WcK1WphutDlLXqSIS9jfkGaGbeBcHNwenV6YteMGGYtL3fL3artzkFOU6ui1PcjeT1rHeeLxTxeUkrapInG0O01yKrYW2X1SMVp-vKJV3Fc9CTBI8-NrUqW6ijnPlmnOJsDzktfuxT-YX0XLucNh9OEXo8sWDseryMP36dBY_f6owTygneADeZo7XWEGnhAJXDsafDakGyQEmyZpe8tcQujFyPEjYuEfVNWWhRvhiNaciNO9Kh9jaJOKsgxL79-oxou6wCTrPsd6VYIcdoNy-T9bK6ELuruLb1t_ufI78-qqt2Zq91gkGsESFRK6lGwycrP1LFmSBflnXqMdlZPBnYgFqOz_tFuSBQcIE3iWj-spoAZugAfm-vEpkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAtIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjgp7mpz82YA2ABmglgaHR0cHM6Ly93d3cuZWxhc3RpYy5jby9yZXNvdXJjZXMvc2VhcmNoL2Vib29rL2FpLXdvcmtmbG93cy1haS1hZ2VudHMtZnJvbS1hdXRvbWF0aW9uLXRvLWF1dG9ub215sQnOZelwtgG9S8gJAMgJigKYCwG6Cz4IAxAFGAQgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBboDCXZpYXRsemFhYdALEtIMAhABmg0BEqoNAlVTyA0B0g27Amh0dHBzOi8vd3d3LmVsYXN0aWMuY28vcmVzb3VyY2VzL3NlYXJjaC9lYm9vay9haS13b3JrZmxvd3MtYWktYWdlbnRzLWZyb20tYXV0b21hdGlvbi10by1hdXRvbm9teT91dG1fY2FtcGFpZ249Ry1EZW1hbmRfR2VuLUFNRVItTkEtU2VhcmNoLUVOLVJldGFyZ2V0aW5nLVNMR19NUUwtWCZ1dG1fY29udGVudD1RdWljay1RdWVzdGlvbi1WaWV3ZXJzJnV0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09Y3BjJmRldmljZT1jJnV0bV90ZXJtPSZ1dG1faWQ9NzAxVnYwMDAwMGg5WllzSUFNJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yNDUzODc3MzAzMrgT____________AYgUArAUA8AVgYCAQNAVAdgVAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRfblJnlBcD5DLoXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMIv865qc_NmAMVOC3JAh3epi2-EAEYAiAAEgKW8vD_BwE&num=2&cid=CAASwwHkaD-uo3ENhHLzK7o6CZKkZzce2nGZkIe9MUk4f6vKFgZi-0ErL32QENNsWSe_nvcyl5DWfMF0KoNrkLpYuS7G3f_L2VMu0T1t9Ptnz5iIqCS_icjW3XvW4qCaxYMK8HkY8EdqMEiY9suN5VutkIyyctT8va9LK8ZEc6c155xPttRP5QMwGyO6hEdzk7I6fK5Feo6PSxucWcqUvam4I4VRLT9DEJ8vmexQHt9ZgN_uaKdavMU98lQ4snIeowFqdRJWV2I&sig=AOD64_2QjFSJrbfD9RuYNFquyhxsvcNMog&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/aBvvD_lMuR0r9dJQrsRYrCrFTr5fJ8Nkf2Ha5eg7VS9rwebxDlGXfXYiSwgh3FJoaEtZI76gZVthxNt8PSQ4i01R-bbmZrbNCFUxpwrIY2s5zhGL7U-7APekHzPIyHE6_Q"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/aBvvD_lMuR0r9dJQrsRYrCrFTr5fJ8Nkf2Ha5eg7VS9rwebxDlGXfXYiSwgh3FJoaEtZI76gZVthxNt8PSQ4i01R-bbmZrbNCFUxpwrIY2s5zhGL7U-7APekHzPIyHE6_Q"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "Starting at $27.50/mo",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CRohRkRwda__BK7japMYP3s228Qvp053NiwGHu-a51xZkEAMgAGDJtouJiKSEEIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGpidvJKKgDBMgDCqoEpwJP0KNsza6Xx_L7Zf6n1m6Y9dL-GsWM0vMyqYq5DbmzSnTNIpaye1nCtVqYbrQ5S16kiEvY35Bmhm3gXBzcHp1emLXjBhmLS93y92q7c5BTlOrotT3I3k9ax3ni8U8XlJK2qSJxtDtNciq2Ftl9UjFafryiVdxXPQkwSPPja1Kluoo5z5ZpzibA85LX7sU_mF9Fy7nDYfThF6PLFg7Hq8jD9-nQWP3-qME8oJ3gA3maO11hBp4QCVw7Gnw2pBskBJsmaXvLXELoxcjxI2LhH1TVloUb4YjWnIjTvSofY2iTirIMS-_fqKDcusAt6z7XQW6tBHaDNq5l3eVkVzK5OomLdSFiE9kAhsEN4eClLVS1jQkzkbZsPmZW_GItDRPbZ1C177nlqhZdiAWts8zKW5IFCAgTeNLYsa8DoAZugAepwaupA5AHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB77ZsQKoB7_ZsQKoB7ehsQKoB9WpsQKoB-fasQKoB961sQLSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRY4Ke5qc_NmANgAZoJJ2h0dHBzOi8vd3d3LnN0YXJsaW5rLmNvbS91cy9yZXNpZGVudGlhbLEJTtZi5qooJGrICQDICYoCmAsBugs-CAMQBRgEIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6Awl2aWF0bHphYWHQCxKiDDNiFQoTY29tLnN0YXJsaW5rLm1vYmlsZWoVChNjb20uc3RhcmxpbmsubW9iaWxleACIAQDSDAIQAZoNARKqDQJVU8gNAdINjAJodHRwczovL3d3dy5zdGFybGluay5jb20vdXMvcmVzaWRlbnRpYWw_cmVmZXJyYWw9UkMtMzAwMjYwNi04MzQ4Mi01NyZ1dG1fc291cmNlPWdvb2dsZSZ1dG1fbWVkaXVtPXBhaWQmdXRtX2NhbXBhaWduPXNsc191c19kbWdfZ2dsX3B0Z19nZW8teWRnJnV0bV9jb250ZW50PXNsc191c19kbWdfZ2dsX3B0Z19nZW8teWRnX3Jlc19pdHBfdjRzX3N0Y19lbi11c19ob2xpZGF5LXNoZWQtNTBvZmYtcHJpY2UmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0NTg0MDY3NTAxuBP___________8BiBQBsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF5x75ibkR7ZcuhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMIv865qc_NmAMVOC3JAh3epi2-EAEYAyAAEgKf1PD_BwE&num=3&cid=CAASwwHkaD-uo3ENhHLzK7o6CZKkZzce2nGZkIe9MUk4f6vKFgZi-0ErL32QENNsWSe_nvcyl5DWfMF0KoNrkLpYuS7G3f_L2VMu0T1t9Ptnz5iIqCS_icjW3XvW4qCaxYMK8HkY8EdqMEiY9suN5VutkIyyctT8va9LK8ZEc6c155xPttRP5QMwGyO6hEdzk7I6fK5Feo6PSxucWcqUvam4I4VRLT9DEJ8vmexQHt9ZgN_uaKdavMU98lQ4snIeowFqdRJWV2I&sig=AOD64_0Dql4dcML6Ni2rIGsw_r95UOFIag&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Starlink",
+        "thumbnail": "https://lh4.googleusercontent.com/proxy/lT_IYlGCFpjesDvdZbqTN1TIGqxlFWRvXP4SdCwHIdVtgFwIbB-hSPvzirh6iEuTaVyBhANsLCz49hreL_0YtYhiPxRnGE-8v8fiSfXjh4Y63KBmFej7CujzG4r_hSzj_8w"
+      },
+      "description": "Order before 12/21 to receive before Christmas",
+      "thumbnail": {
+        "static": "https://lh4.googleusercontent.com/proxy/lT_IYlGCFpjesDvdZbqTN1TIGqxlFWRvXP4SdCwHIdVtgFwIbB-hSPvzirh6iEuTaVyBhANsLCz49hreL_0YtYhiPxRnGE-8v8fiSfXjh4Y63KBmFej7CujzG4r_hSzj_8w"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "One Price, Four AI Tools.",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CYfkGkRwda__BK7japMYP3s228QvUz6LRiwHO1-KZrhawkB8QBCAAYMm2i4mIpIQQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAfKxmdoDqAMEyAMKqgSoAk_QQsaDjpdV8tNlLN_wRIvHxfwA54Lw1iGH0YRfn5lZRtogjJB1e-qzY6l8jSxKT7yMFO2NtkyVX_deBvwkmCeO58UoDqhJwd_wZbBq33ja6_uiOfLedVnXbeTgFxrLtKyZE3-bcUQtN6cE1WheDQ4K9P1IzUUxHDxd8-dREtS6lDnJlW3OJN_yjMju272p4jOzuZpvte0Mo90GQsHqxnabDKYQ_aemgDC7nfYTNZx6UyEZ1BEZQzoFNzb-CTMGgRpwUd9bXqf3gNgzcuoITtWRyyyvuvyatIirxeXOg5OTsuEgbkWrkMB2AiMm9BoNecmKjmXisAW2wGRX5qvciYt1IWIT2ADGr0my56VgJoGICTMcnU4-akJXKQZ-ic1FULv5T8CwPIjEiAWzosqjWpIFBwgTeMbRxCagBqQBgAf2zeYlkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAtIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjgp7mpz82YA2ABmgkvaHR0cHM6Ly93d3cuYmx1ZWhvc3QuY29tL3NwZWNpYWwvc2VtL2FsbC1hY2Nlc3OxCbAhK4q4jNOUyAkAugs-CAMQBRgWIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQaAAgGIAga6Awl2aWF0bHphYWHQCxLgCwHSDAIQAZoNARKqDQJVU8gNAdINtARodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9zZWFyY2hhZHMvbGluay9jbGljaz9saWQ9NTg3MDAwMDkxMjY4MDU4MzMmZHNfYV9jaWQ9ODA4MTYzMjYmZHNfYV9jYWlkPTI0MjM5MTg1NDE0JmRzX2FfYWdpZD0mZHNfYV9maWlkPSZkc19hX2xpZD0mZHNfYV9leHRpZD0mJmRzX2VfYWRpZD0mZHNfZV9tYXRjaHR5cGU9JmRzX2VfZGV2aWNlPWMmZHNfZV9uZXR3b3JrPXgmJmRzX3VybF92PTImZHNfZGVzdF91cmw9aHR0cHM6Ly93d3cuYmx1ZWhvc3QuY29tL3NwZWNpYWwvc2VtL2FsbC1hY2Nlc3M_dXRtX2NhbXBhaWduPXBtYXhfUFBDJnV0bV9zb3VyY2U9Z29vZ2xlYWRzJnV0bV9tZWRpdW09Z2VuZXJpY3NlYXJjaCZjaGFubmVsaWQ9UDNDMTAxUzU3ME4wQjU1NzhBMkQ0NDk5RTAwMDBWMTAxJnNpdGVpZD00NjA5NzIzNiZjcV9zcmM9Z29vZ2xlX2FkcyZjcV9jbXA9MjQyMzkxODU0MTQmY3FfY29uPSZjcV90ZXJtPSZjcV9tZWQ9JmNxX3BsYWM9eW91dHViZS5jb20mY3FfbmV0PXgmY3FfcGx0PWdwJmdjbHNyYz1hdy5kcyZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjQyMzM4MDgxNzmwDrOJ5JAZuBP___________8BiBQEsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpFytGxBrsOmY8uhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMIv865qc_NmAMVOC3JAh3epi2-EAEYBCAAEgJGlPD_BwE&num=4&cid=CAASwwHkaD-uo3ENhHLzK7o6CZKkZzce2nGZkIe9MUk4f6vKFgZi-0ErL32QENNsWSe_nvcyl5DWfMF0KoNrkLpYuS7G3f_L2VMu0T1t9Ptnz5iIqCS_icjW3XvW4qCaxYMK8HkY8EdqMEiY9suN5VutkIyyctT8va9LK8ZEc6c155xPttRP5QMwGyO6hEdzk7I6fK5Feo6PSxucWcqUvam4I4VRLT9DEJ8vmexQHt9ZgN_uaKdavMU98lQ4snIeowFqdRJWV2I&sig=AOD64_3hzUT9Hv9fRvauMwxd5pa1C-rxpw&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Bluehost",
+        "thumbnail": "https://lh6.googleusercontent.com/proxy/R81Xx_yg0r1n0Smd6FG8xe9wh3Gz94UVqRDXrKIPkiL1nmJm5kSCQjpQfBMimV2Tc1e95dU2gMcS8dWthOsRJ8Uqg66rJj9PCjUwJ4SGLnqMtRqHPnas1yUydzragmmS6Zc"
+      },
+      "description": "All four AI models. $20 total, not $20 per tool.",
+      "thumbnail": {
+        "static": "https://lh6.googleusercontent.com/proxy/R81Xx_yg0r1n0Smd6FG8xe9wh3Gz94UVqRDXrKIPkiL1nmJm5kSCQjpQfBMimV2Tc1e95dU2gMcS8dWthOsRJ8Uqg66rJj9PCjUwJ4SGLnqMtRqHPnas1yUydzragmmS6Zc"
+      }
+    },
+    {
+      "position_on_page": 19,
+      "title": "Build Python Pipelines",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CjDFwkRwda__BK7japMYP3s228QvBysK2iwGV5ce5whawkB8QBSAAYMm2i4mIpIQQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAZWJzYUDqAMEyAMKqgSmAk_Qo2zNrpfH8vtl_qfWbpj10v4axYzS8zKpirkNubNKdM0ilrJ7WcK1WphutDlLXqSIS9jfkGaGbeBcHNwenV6YteMGGYtL3fL3artzkFOU6ui1PcjeT1rHeeLxTxeUkrapInG0O01yKrYW2X1SMVp-vKJV3Fc9CTBI8-NrUqW6ijnPlmnOJsDzktfuxT-YX0XLucNh9OEXo8sWDseryMP36dBY_f6owTygneADeZo7XWEGnhAJXDsafDakGyQEmyZpe8tcQujFyPEjYuEfVNWWhRvhiNaciNO9Kh9jaJOKsgxL79-oldC6wCTrPqwtcMEFdoMIghREK6FWcQCLb1t_ufI788y1smFl9xE6O94SFRK6lGwycvrrDUaSBflnXqM7ipbGkogF9djXwFaSBQcIE3js9MA2oAZugAeEo981kAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAtIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjgp7mpz82YA2ABmgltaHR0cHM6Ly93d3cuc25vd2ZsYWtlLmNvbS9lbi9yZXNvdXJjZXMvZWJvb2svdGhlLWFpLW5hdGl2ZS1kYXRhLWVuZ2luZWVyLWZvdW5kYXRpb25zLWZvci1hdXRvbm9tb3VzLWRhdGEtZW5nL7EJIuJFMHPyAS7ICQDICYoCmAsBugs-CAMQBRgEIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6Awl2aWF0bHphYWHQCxLSDAIQAZoNARKqDQJVU8gNAdIN-QJodHRwczovL3d3dy5zbm93Zmxha2UuY29tL2VuL3Jlc291cmNlcy9lYm9vay90aGUtYWktbmF0aXZlLWRhdGEtZW5naW5lZXItZm91bmRhdGlvbnMtZm9yLWF1dG9ub21vdXMtZGF0YS1lbmcvP3V0bV9zb3VyY2U9Z2RhJnV0bV9tZWRpdW09ZGlzcGxheSZ1dG1fY2FtcGFpZ249bmEtdXMtZW4tcHJvcy1kaXNwbGF5LWdkYS1ldmctYXVkaWVuY2UtbG9vay1kZW5nJnV0bV9jb250ZW50PWdkYS1kZ2ltYWdlLWV2Zy1lYi10aGUtYWktbmF0aXZlLWRhdGEtZW5naW5lZXItZm91bmRhdGlvbnMtZm9yLWF1dG9ub21vdXMtZGF0YS1lbmcmdXRtX3Rlcm09Yy0teW91dHViZS5jb20tODMyNDk2OTE5NzcyJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzIyMTEwMzczM7gT____________AYgUArAUA8AVgYCAQNAVAdgVAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRd9_84efS_Y6LoXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMIv865qc_NmAMVOC3JAh3epi2-EAEYBSAAEgKhq_D_BwE&num=5&cid=CAASwwHkaD-uo3ENhHLzK7o6CZKkZzce2nGZkIe9MUk4f6vKFgZi-0ErL32QENNsWSe_nvcyl5DWfMF0KoNrkLpYuS7G3f_L2VMu0T1t9Ptnz5iIqCS_icjW3XvW4qCaxYMK8HkY8EdqMEiY9suN5VutkIyyctT8va9LK8ZEc6c155xPttRP5QMwGyO6hEdzk7I6fK5Feo6PSxucWcqUvam4I4VRLT9DEJ8vmexQHt9ZgN_uaKdavMU98lQ4snIeowFqdRJWV2I&sig=AOD64_0TPdXKcC9CTVDTynKXzyf-C0AzQQ&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Snowflake",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/w3UG8YMula0mydN7PizdV1yyBTrk8MaJ8DeTyGr4fdvGeYT7ovxG6LcvFXQ5CXK7e4QUzt5tKjNg6MtQgIBlO9YdpIXmVY-UFq05o9fyGf2CBSQWlF9i4Qse2j9GruHSlQ"
+      },
+      "description": "Build Toward Autonomous Data Engineering with Snowflake CoCo. Download the Free Ebook.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/w3UG8YMula0mydN7PizdV1yyBTrk8MaJ8DeTyGr4fdvGeYT7ovxG6LcvFXQ5CXK7e4QUzt5tKjNg6MtQgIBlO9YdpIXmVY-UFq05o9fyGf2CBSQWlF9i4Qse2j9GruHSlQ"
+      }
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 2,
+      "title": "Tek Video'da Kubernetes Mimarisi Nasıl Çalışır ⚙️ - Kubernetes Öğren | Devops Yolu",
+      "link": "https://www.youtube.com/watch?v=4zI1jceIMCQ",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=4zI1jceIMCQ",
+      "video_id": "4zI1jceIMCQ",
+      "channel": {
+        "name": "Devops Yolu",
+        "channel_id": "UCQGnCKpQaqJThxutSuHg12A",
+        "link": "https://www.youtube.com/@DevopsYolu",
+        "thumbnail": "https://yt3.ggpht.com/lgmmdSaJ_SKGZxvLmvsuVb_qDVpmI93aWaiEglXvswV2Mllzdx13JjYeL9Zs4vEn6KIaOcnh=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4 yıl önce",
+      "views": 9476,
+      "length": "29:33",
+      "description": "https://www.linkedin.com/in/kemalgokhan/ Merhaba arkadaşlar, Bu video da hızlı bir şekilde k8s yapısını anlatmaya çalıştım.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/4zI1jceIMCQ/hq720.jpg?sqp=-oaymwE9COgCEMoBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Af4JgALQBYoCDAgAEAEYUCBlKF4wD6Lzl_8DDgih_YiUBhjg6gQg4KgB&rs=AOn4CLD9rNb7uqkbP8guH4ozXJJWig7ghQ"
+      }
+    },
+    {
+      "position_on_page": 3,
+      "title": "Complete Kubernetes Course - From BEGINNER to PRO",
+      "link": "https://www.youtube.com/watch?v=2T86xAtR6Fo",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=2T86xAtR6Fo",
+      "video_id": "2T86xAtR6Fo",
+      "channel": {
+        "name": "DevOps Directive",
+        "channel_id": "UC4MdpjzjPuop_qWNAvR23JA",
+        "link": "https://www.youtube.com/@DevOpsDirective",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lUjQeQyFaZmA4peQptxDwOoa89ONEjIDvDWWV9NkRIbA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 yıl önce",
+      "views": 607616,
+      "length": "6:14:41",
+      "description": "Learn to use Kubernetes to deploy and operate your applications! This course covers the foundations of Kubernetes, guides ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/2T86xAtR6Fo/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAGi85f_Aw4I-66utQYY4OoEIOCoAQ==&rs=AOn4CLC6sYjvhG8YddPjK_z0RDSDQVePHw"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 0
+        },
+        {
+          "title": "History and Motivation",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 401
+        },
+        {
+          "title": "Technology Overview",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 728
+        },
+        {
+          "title": "Installation and Set Up (KinD, Civo, GKE)",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 1335
+        },
+        {
+          "title": "Built-in Kubernetes Resources",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 3095
+        },
+        {
+          "title": "Helm",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 10351
+        },
+        {
+          "title": "Demo Application",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 11666
+        },
+        {
+          "title": "Building Container Images",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 12323
+        },
+        {
+          "title": "Deploying the Demo Application",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 12835
+        },
+        {
+          "title": "GKE Logging and Monitoring",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 13722
+        },
+        {
+          "title": "Extending the Kubernetes API",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 13859
+        },
+        {
+          "title": "Deploying Auxiliary Tooling (Cloudnative-pg + Trivy Operator)",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 14229
+        },
+        {
+          "title": "Developer Experience (using Tilt and External Secrets Operator)",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 15299
+        },
+        {
+          "title": "Debugging Applications in Kubernetes",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 16542
+        },
+        {
+          "title": "Deploying to Multiple Environments (Kustomize, Helm, and Kluctl)",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 17184
+        },
+        {
+          "title": "Cluster/Node Upgrades",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 19514
+        },
+        {
+          "title": "Continuous Integration & Continuous Delivery (GitHub Actions + Kluctl GitOps)",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 20118
+        },
+        {
+          "title": "What's Next?",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 22212
+        },
+        {
+          "title": "Outro",
+          "thumbnail": "https://i.ytimg.com/vi/2T86xAtR6Fo/hqdefault.jpg",
+          "time_start": 22396
+        }
+      ]
+    },
+    {
+      "position_on_page": 5,
+      "title": "Kubernetes Explained in 6 Minutes | k8s Architecture",
+      "link": "https://www.youtube.com/watch?v=TlHvYWVUZyc",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=TlHvYWVUZyc",
+      "video_id": "TlHvYWVUZyc",
+      "channel": {
+        "name": "ByteByteGo",
+        "channel_id": "UCZgt6AzoyjslHTC9dz0UoTw",
+        "link": "https://www.youtube.com/@ByteByteGo",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ZDRUyBUwc2WXZzvNKP9VS9myI6Mg2puQLaWyp4hibRu-owlsasZ3DVNGSQJwzO1IU-tqoMiGgdc=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 yıl önce",
+      "views": 2022438,
+      "length": "6:28",
+      "description": "To get better at system design, subscribe to our weekly newsletter: https://bit.ly/3tfAlYD Checkout our bestselling System Design ...",
+      "extensions": [
+        "Altyazılar"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/TlHvYWVUZyc/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAGi85f_Aw4I1sz7nQYY4OoEIOCoAQ==&rs=AOn4CLBoIKJXGCrz6PxFJp-xnxImgRquEQ"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to Kubernetes",
+          "thumbnail": "https://i.ytimg.com/vi/TlHvYWVUZyc/hqdefault_13966.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCLXzLTaQEMPZYgjZItW5yToYDn_Q",
+          "time_start": 0
+        },
+        {
+          "title": "History and naming",
+          "thumbnail": "https://i.ytimg.com/vi/TlHvYWVUZyc/hqdefault_45000.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDodAVN248K-KcXq7aAPZvMcuYV1g",
+          "time_start": 33
+        },
+        {
+          "title": "Cluster architecture",
+          "thumbnail": "https://i.ytimg.com/vi/TlHvYWVUZyc/hqdefault_61866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDh_JaYgYNfCVUU-daIg8nk3YS28w",
+          "time_start": 61
+        },
+        {
+          "title": "Control plane components",
+          "thumbnail": "https://i.ytimg.com/vi/TlHvYWVUZyc/hqdefault_120000.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDKrytJVT4bjauyAO8cdLjktPjzjA",
+          "time_start": 113
+        },
+        {
+          "title": "Worker node components",
+          "thumbnail": "https://i.ytimg.com/vi/TlHvYWVUZyc/hqdefault_196866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBVFQaf1yvyFtSjXu4R4UDM6gTc0A",
+          "time_start": 191
+        },
+        {
+          "title": "Pros and cons",
+          "thumbnail": "https://i.ytimg.com/vi/TlHvYWVUZyc/hqdefault_253000.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAOI9NibKjMAY4RvFAMLbsmrQghSg",
+          "time_start": 247
+        },
+        {
+          "title": "Managed Kubernetes services",
+          "thumbnail": "https://i.ytimg.com/vi/TlHvYWVUZyc/hqdefault_328866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLD3CveBEoKm6W7Uc1vxzxDxd9ss8w",
+          "time_start": 328
+        }
+      ]
+    },
+    {
+      "position_on_page": 6,
+      "title": "Kubernetes Crash Course for Absolute Beginners [NEW]",
+      "link": "https://www.youtube.com/watch?v=s_o8dwzRlu4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=s_o8dwzRlu4",
+      "video_id": "s_o8dwzRlu4",
+      "channel": {
+        "name": "TechWorld with Nana",
+        "channel_id": "UCdngmbVKX1Tgre699-XLlUA",
+        "link": "https://www.youtube.com/@TechWorldwithNana",
+        "thumbnail": "https://yt3.ggpht.com/ZAuMKdMcyV3mhX857oCGWzQAQ4AqZhiDIO76MTC_DqckrujSNg5Mh2AQh6ngWYv7bzfu7TBoj24=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5 yıl önce",
+      "views": 4039422,
+      "length": "1:12:04",
+      "description": "Grab your free DevOps Roadmap: https://bit.ly/44xBHBD Become a DevOps Engineer - Complete DevOps Bootcamp: ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/s_o8dwzRlu4/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAGi85f_Aw4I4artigYY4OoEIOCoAQ==&rs=AOn4CLAJmGhqi2RhUaWvfn87pcRaJ0WAqg"
+      },
+      "chapters": [
+        {
+          "title": "Intro and Course Overview",
+          "thumbnail": "https://i.ytimg.com/vi/s_o8dwzRlu4/hqdefault_1933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLC7bCd5vfzefKjE5hp_34FgUhjn6w",
+          "time_start": 0
+        },
+        {
+          "title": "What is Kubernetes",
+          "thumbnail": "https://i.ytimg.com/vi/s_o8dwzRlu4/hqdefault_104000.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLA0SavONi0rygsArmD5FJocfGho2g",
+          "time_start": 104
+        },
+        {
+          "title": "Kubernetes Architecture",
+          "thumbnail": "https://i.ytimg.com/vi/s_o8dwzRlu4/hqdefault_275933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLA7UTb9zA0FGrsOe8z7a41QE7GEGw",
+          "time_start": 273
+        },
+        {
+          "title": "Node & Pod",
+          "thumbnail": "https://i.ytimg.com/vi/s_o8dwzRlu4/hqdefault_569800.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDTIdVqSTHjj1iJxYTL6s8_T3n2kQ",
+          "time_start": 569
+        },
+        {
+          "title": "Service & Ingress",
+          "thumbnail": "https://i.ytimg.com/vi/s_o8dwzRlu4/hqdefault_739866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAiA6MuVJm3eEFcdHWBxinrX7Fbhg",
+          "time_start": 739
+        },
+        {
+          "title": "ConfigMap & Secret",
+          "thumbnail": "https://i.ytimg.com/vi/s_o8dwzRlu4/hqdefault_872833.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCRK0ZWjld1Sv7tmogEAx-Kov2i9g",
+          "time_start": 871
+        },
+        {
+          "title": "Volume",
+          "thumbnail": "https://i.ytimg.com/vi/s_o8dwzRlu4/hqdefault_1074166.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBJQDy6P4_NLUDxmfpMQc6flX1bfQ",
+          "time_start": 1072
+        },
+        {
+          "title": "Deployment & StatefulSet",
+          "thumbnail": "https://i.ytimg.com/vi/s_o8dwzRlu4/hqdefault_1214133.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDXtzdxT-UYM09Doxk8uPLttI8GoQ",
+          "time_start": 1186
+        },
+        {
+          "title": "Kubernetes Configuration",
+          "thumbnail": "https://i.ytimg.com/vi/s_o8dwzRlu4/hqdefault_1599400.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCgpO5M_pWd97VgdCWCIQQYo0pKQA",
+          "time_start": 1588
+        },
+        {
+          "title": "Minikube and Kubectl - Setup K8s cluster locally",
+          "thumbnail": "https://i.ytimg.com/vi/s_o8dwzRlu4/hqdefault_1961166.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCVhuof0RQJ56fuvGfFt3ZeTEsrNw",
+          "time_start": 1959
+        },
+        {
+          "title": "Complete Demo Project: Deploy WebApp with MongoDB",
+          "thumbnail": "https://i.ytimg.com/vi/s_o8dwzRlu4/hqdefault_2501100.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLD8df0M88lFMWLiMSkpzCwlXDA76A",
+          "time_start": 2477
+        },
+        {
+          "title": "Interacting with Kubernetes Cluster",
+          "thumbnail": "https://i.ytimg.com/vi/s_o8dwzRlu4/hqdefault_3941100.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAJXhHlME-bmmbBu-Wj2alKIzKyJQ",
+          "time_start": 3940
+        },
+        {
+          "title": "Congrats! You made it to the end",
+          "thumbnail": "https://i.ytimg.com/vi/s_o8dwzRlu4/hqdefault_4286933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCd-E4ss6FgqpW1E9Nfd0XZ2M0qyw",
+          "time_start": 4263
+        }
+      ]
+    },
+    {
+      "position_on_page": 8,
+      "title": "Kubernetes Tutorial for Beginners [FULL COURSE in 4 Hours]",
+      "link": "https://www.youtube.com/watch?v=X48VuDVv0do",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=X48VuDVv0do",
+      "video_id": "X48VuDVv0do",
+      "channel": {
+        "name": "TechWorld with Nana",
+        "channel_id": "UCdngmbVKX1Tgre699-XLlUA",
+        "link": "https://www.youtube.com/@TechWorldwithNana",
+        "thumbnail": "https://yt3.ggpht.com/ZAuMKdMcyV3mhX857oCGWzQAQ4AqZhiDIO76MTC_DqckrujSNg5Mh2AQh6ngWYv7bzfu7TBoj24=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "6 yıl önce",
+      "views": 10536237,
+      "length": "3:36:55",
+      "description": "Grab your free DevOps Roadmap: https://bit.ly/3RUQ7UK Become a DevOps Engineer - full educational program: ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/X48VuDVv0do/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAGi85f_Aw4IlYGnrwYY4OoEIOCoAQ==&rs=AOn4CLCtIf0whAT_dZ0_fjtSWldS8T3Vcw"
+      },
+      "chapters": [
+        {
+          "title": "Course Overview",
+          "thumbnail": "https://i.ytimg.com/vi/X48VuDVv0do/hqdefault_15033.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDmubbfV1YuCHe1zvRtbwJrd_W6fw",
+          "time_start": 0
+        },
+        {
+          "title": "What is K8s",
+          "thumbnail": "https://i.ytimg.com/vi/X48VuDVv0do/hqdefault_141300.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAtbXotq2O1-q6ezj0dUnAU5-0cPg",
+          "time_start": 138
+        },
+        {
+          "title": "Main K8s Components",
+          "thumbnail": "https://i.ytimg.com/vi/X48VuDVv0do/hqdefault_321266.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBg9W6YxxqlNNHDYl2HeRwOS6O6vw",
+          "time_start": 320
+        },
+        {
+          "title": "K8s Architecture",
+          "thumbnail": "https://i.ytimg.com/vi/X48VuDVv0do/hqdefault_1350933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDmtP-OEZbGrmT17yt5CPB9vMbniw",
+          "time_start": 1349
+        },
+        {
+          "title": "Minikube and kubectl - Local Setup",
+          "thumbnail": "https://i.ytimg.com/vi/X48VuDVv0do/hqdefault_2087000.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAYtcvH24luMi-xvLeASeAgsA4fNg",
+          "time_start": 2087
+        },
+        {
+          "title": "Main Kubectl Commands - K8s CLI",
+          "thumbnail": "https://i.ytimg.com/vi/X48VuDVv0do/hqdefault_2694200.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCyuu9w3mZQp56mkpPgCPbdIaIxRA",
+          "time_start": 2692
+        },
+        {
+          "title": "K8s YAML Configuration File",
+          "thumbnail": "https://i.ytimg.com/vi/X48VuDVv0do/hqdefault_3733166.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCiQKM3LP8UZM75GZhubeK6DMbR_g",
+          "time_start": 3723
+        },
+        {
+          "title": "Demo Project: MongoDB and MongoExpress",
+          "thumbnail": "https://i.ytimg.com/vi/X48VuDVv0do/hqdefault_4577166.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDwSgTVIHwRfG0lRAcj9qqD3OQZmg",
+          "time_start": 4576
+        },
+        {
+          "title": "Organizing your components with K8s Namespaces",
+          "thumbnail": "https://i.ytimg.com/vi/X48VuDVv0do/hqdefault_6377233.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCTRle5gT6nky_GI4n-a2OzXFIleQ",
+          "time_start": 6376
+        },
+        {
+          "title": "K8s Ingress explained",
+          "thumbnail": "https://i.ytimg.com/vi/X48VuDVv0do/hqdefault_7312033.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDYxdvsQfp4SCOa62hDHpOSS-7nhQ",
+          "time_start": 7312
+        },
+        {
+          "title": "Helm - Package Manager",
+          "thumbnail": "https://i.ytimg.com/vi/X48VuDVv0do/hqdefault_8682033.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCHFvLywk7qVdR10GkxcM9YE3ZhgQ",
+          "time_start": 8657
+        },
+        {
+          "title": "Persisting Data in K8s with Volumes",
+          "thumbnail": "https://i.ytimg.com/vi/X48VuDVv0do/hqdefault_9489033.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDvLlBAoh9Lu3T6FvRZydxaKiYiqg",
+          "time_start": 9487
+        },
+        {
+          "title": "Deploying Stateful Apps with StatefulSet",
+          "thumbnail": "https://i.ytimg.com/vi/X48VuDVv0do/hqdefault_10718200.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBIgvnkMlDlj55FfX7rTF9W7rju5Q",
+          "time_start": 10718
+        },
+        {
+          "title": "K8s Services explained",
+          "thumbnail": "https://i.ytimg.com/vi/X48VuDVv0do/hqdefault_11624200.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBCHxW4aF9ttHE6HTvblAWeT7Wz1A",
+          "time_start": 11623
+        }
+      ]
+    },
+    {
+      "position_on_page": 11,
+      "title": "Kubernetes Interview Questions | Scenario Based K8s Interview Questions and Answers for Devops",
+      "link": "https://www.youtube.com/watch?v=weM2bObz7iI",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=weM2bObz7iI",
+      "video_id": "weM2bObz7iI",
+      "channel": {
+        "name": "Cloud Champ",
+        "channel_id": "UCbg9O0JF3rVKev6wpI5_u5g",
+        "link": "https://www.youtube.com/@cloudchamp",
+        "thumbnail": "https://yt3.ggpht.com/J9IjufbBgAprQzH1V8bmGSeamxa0WgOHBK4ix81zJ1gqReoyO8qpK3BRGPLnovQGEg3fCwkjEA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 yıl önce",
+      "views": 180913,
+      "length": "25:54",
+      "description": "Kubernetes Interview questions and Answers for freshers and experienced devops engineers | Kubernetes scenario based ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/weM2bObz7iI/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAGi85f_Aw4InO3YsQYY4OoEIOCoAQ==&rs=AOn4CLB1BXOA8I_cI5xC8PGIrkuzuD6J8w"
+      }
+    },
+    {
+      "position_on_page": 12,
+      "title": "Kubernetes Zero to Hero: The Complete Beginner’s Guide (2025 Edition)",
+      "link": "https://www.youtube.com/watch?v=MTHGoGUFpvE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=MTHGoGUFpvE",
+      "video_id": "MTHGoGUFpvE",
+      "channel": {
+        "name": "Alta3 Research",
+        "channel_id": "UCCQf3U-8ZudL86fetgxiepg",
+        "link": "https://www.youtube.com/@Alta3Research",
+        "thumbnail": "https://yt3.ggpht.com/jdVZhCGg1rLTAJTC7J3_2Dui3v6afOYcASNkYblrv9zE97CT0b0SbaPndzvEoVdMjeghjAoXdg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 437608,
+      "length": "2:50:08",
+      "description": "Start Learning Kubernetes the Right Way — Try Alta3 Academy FREE for 3 Days!",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/MTHGoGUFpvE/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAGi85f_Aw4Ip-znwQYY4OoEIOCoAQ==&rs=AOn4CLAB5EFBfmsOiOhgvkJoZWDaZIEE7w"
+      }
+    },
+    {
+      "position_on_page": 15,
+      "title": "Day-30 | KUBERNETES IS EASY  | INTRODUCTION TO KUBERNETES| #k8s #devopscourse #kubernetes #devops",
+      "link": "https://www.youtube.com/watch?v=dfxrdoEQe00",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=dfxrdoEQe00",
+      "video_id": "dfxrdoEQe00",
+      "channel": {
+        "name": "Abhishek.Veeramalla",
+        "channel_id": "UCnnQ3ybuyFdzvgv2Ky5jnAA",
+        "link": "https://www.youtube.com/@AbhishekVeeramalla",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/_UK6vFjonYOZkXn6txUMrr4f_E1vBFzcbXVQENAvFrUtaTalpah6NdESZnT0L9w0DlKi0O_DCw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 yıl önce",
+      "views": 715957,
+      "length": "35:13",
+      "description": "Join our 24*7 Career guidance channel: www.youtube.com/abhishekveeramalla/join End to End DevOps Project on Udemy ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/dfxrdoEQe00/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAGi85f_Aw4Ikte6qQYY4OoEIOCoAQ==&rs=AOn4CLB672hgz9wNYv4tvsvE-madRDf20Q"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to Kubernetes",
+          "thumbnail": "https://i.ytimg.com/vi/dfxrdoEQe00/hqdefault_25966.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLD7gcrYY72k918d5CHg30Jbb6t1DA",
+          "time_start": 0
+        },
+        {
+          "title": "Docker vs Kubernetes",
+          "thumbnail": "https://i.ytimg.com/vi/dfxrdoEQe00/hqdefault_257933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLC24suhlU5iPnIZPCLS77KwLhZscA",
+          "time_start": 246
+        },
+        {
+          "title": "Auto healing limitations",
+          "thumbnail": "https://i.ytimg.com/vi/dfxrdoEQe00/hqdefault_580866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBKZnM6Nf_0i7qtfVgru8k-0oHVyQ",
+          "time_start": 551
+        },
+        {
+          "title": "Auto scaling limitations",
+          "thumbnail": "https://i.ytimg.com/vi/dfxrdoEQe00/hqdefault_671866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLD9ss_5vM05-P_0liUV2ScavDhbSQ",
+          "time_start": 671
+        },
+        {
+          "title": "Solving Docker problems",
+          "thumbnail": "https://i.ytimg.com/vi/dfxrdoEQe00/hqdefault_933866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBM-FWQ4zDWjidIAL9HGe3_P1rRNQ",
+          "time_start": 930
+        },
+        {
+          "title": "How Kubernetes works",
+          "thumbnail": "https://i.ytimg.com/vi/dfxrdoEQe00/hqdefault_1202866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBRaN8JSLu8gXKnaFgo2zW9OCXOww",
+          "time_start": 1186
+        },
+        {
+          "title": "Enterprise support and future",
+          "thumbnail": "https://i.ytimg.com/vi/dfxrdoEQe00/hqdefault_1641866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCU3k1VqkzDmba0HIuX4aAK4E0gjw",
+          "time_start": 1640
+        },
+        {
+          "title": "Conclusion",
+          "thumbnail": "https://i.ytimg.com/vi/dfxrdoEQe00/hqdefault_2053866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAscynvJr2n_PU00ULkaOP8kdDZsg",
+          "time_start": 2038
+        }
+      ]
+    },
+    {
+      "position_on_page": 16,
+      "title": "The ONLY Kubernetes Course You'll Ever Need [2026] | Kubernetes For DevOps + AI | Part 1",
+      "link": "https://www.youtube.com/watch?v=H_a5DTKSEjY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=H_a5DTKSEjY",
+      "video_id": "H_a5DTKSEjY",
+      "channel": {
+        "name": "Vishakha Sadhwani",
+        "channel_id": "UCAxuKh1usKOjMOXlemawS0w",
+        "link": "https://www.youtube.com/@vishakha.sadhwani",
+        "thumbnail": "https://yt3.ggpht.com/8tNGedEDJ1YW8j7ntgVdQWi8AjgirnCF6F_gORo-JU1YKZ78yed64KFOqtjjzWQb-mIJEpNv=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "6 ay önce",
+      "views": 55372,
+      "length": "34:42",
+      "description": "Complete Guide w/ Learning Resources: https://www.tech5ense.com/p/week-4-containerization-kubernetes-in-the-ai-era This is ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/H_a5DTKSEjY/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAGi85f_Aw4I_5Kb0QYY4OoEIOCoAQ==&rs=AOn4CLAfovSkltJ1DkH0BLMN1HGSE71TyA"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/H_a5DTKSEjY/hqdefault_17933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDSZs1Va1Q8s-yR2NmMsBn_Eu6kgg",
+          "time_start": 0
+        },
+        {
+          "title": "Why Kubernetes Exists?",
+          "thumbnail": "https://i.ytimg.com/vi/H_a5DTKSEjY/hqdefault_126000.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLANznd7RojxOK1slKFybLkFEQh06w",
+          "time_start": 108
+        },
+        {
+          "title": "Ways To Run Kubernetes",
+          "thumbnail": "https://i.ytimg.com/vi/H_a5DTKSEjY/hqdefault_211866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLD4eA44UpuNzyvjzFQG7wrsDEhmWg",
+          "time_start": 209
+        },
+        {
+          "title": "Kubernetes Architecture",
+          "thumbnail": "https://i.ytimg.com/vi/H_a5DTKSEjY/hqdefault_359933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAe70yZpVXktVUgSTTTFLWUUSWlRQ",
+          "time_start": 330
+        },
+        {
+          "title": "Data Plane Objects",
+          "thumbnail": "https://i.ytimg.com/vi/H_a5DTKSEjY/hqdefault_520900.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDQrE2AV50G0Jl2mNKH-NZNL9RILQ",
+          "time_start": 495
+        },
+        {
+          "title": "Bucket 1",
+          "thumbnail": "https://i.ytimg.com/vi/H_a5DTKSEjY/hqdefault_693733.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDdnIB_rUmq15Q4mcIs1lI0FmJsJw",
+          "time_start": 688
+        },
+        {
+          "title": "Bucket 2",
+          "thumbnail": "https://i.ytimg.com/vi/H_a5DTKSEjY/hqdefault_1086800.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLByFrJ4G1y1RWuwd-mXKkH9_H-cTw",
+          "time_start": 1067
+        },
+        {
+          "title": "Bucket 3",
+          "thumbnail": "https://i.ytimg.com/vi/H_a5DTKSEjY/hqdefault_1234233.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDq2wnRrv5ybSUDMo3SMbJEpHgjnA",
+          "time_start": 1232
+        },
+        {
+          "title": "Bucket 4",
+          "thumbnail": "https://i.ytimg.com/vi/H_a5DTKSEjY/hqdefault_1509233.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAnQRzuet2nxw37phVdS_47InceAQ",
+          "time_start": 1507
+        },
+        {
+          "title": "Bucket 5",
+          "thumbnail": "https://i.ytimg.com/vi/H_a5DTKSEjY/hqdefault_1730100.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLD9-qyH2W9XKh7K8J_KH9aq5Gfcqg",
+          "time_start": 1707
+        },
+        {
+          "title": "Bucket 6",
+          "thumbnail": "https://i.ytimg.com/vi/H_a5DTKSEjY/hqdefault_1805166.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAM8ZietidwvyUBvWDYWFoi57dx1g",
+          "time_start": 1798
+        },
+        {
+          "title": "Summary",
+          "thumbnail": "https://i.ytimg.com/vi/H_a5DTKSEjY/hqdefault_2043000.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBz02lPGuRdZ8ql3BFmX5BsBgorNw",
+          "time_start": 2024
+        },
+        {
+          "title": "Conclusion",
+          "thumbnail": "https://i.ytimg.com/vi/H_a5DTKSEjY/hqdefault_2067000.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLD8YPEHz5SLduCVZG845hIn3Ca36Q",
+          "time_start": 2044
+        }
+      ]
+    },
+    {
+      "position_on_page": 17,
+      "title": "Kubernetes Tutorial for Beginners [1 Hour Course]",
+      "link": "https://www.youtube.com/watch?v=1Lu1F94exhU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=1Lu1F94exhU",
+      "video_id": "1Lu1F94exhU",
+      "channel": {
+        "name": "DevOps Journey",
+        "channel_id": "UC4Snw5yrSDMXys31I18U3gg",
+        "link": "https://www.youtube.com/@DevOpsJourney",
+        "thumbnail": "https://yt3.ggpht.com/zU3hDcr7eahrXDbBb9Hg45FHlgnnivIB7QLCx3ckkoWrWXCCG_jNdPORNg7uVBA2wdvtp86z=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4 yıl önce",
+      "views": 65042,
+      "length": "1:01:19",
+      "description": "In this 1 hour course I will be teaching you everything you need to get started with Kubernetes. This video provides the practical ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/1Lu1F94exhU/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAGi85f_Aw4It9HknAYY4OoEIOCoAQ==&rs=AOn4CLA31KF4Br7rFc5XZ4XTdTJoawe_zw"
+      },
+      "chapters": [
+        {
+          "title": "Intro to Kubernetes Course",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_25000.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCxnOj5OIxEQHSgF8AXxOIp2ZvPuw",
+          "time_start": 0
+        },
+        {
+          "title": "Why Kubernetes / What is Kubernetes",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_83833.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBm-maBlNAHbEYOphmDseoFS3iQ5g",
+          "time_start": 61
+        },
+        {
+          "title": "Kubernetes Architecture",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_159933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLB83uLuEdlfZU1MzEfsRLQ2rX9JSw",
+          "time_start": 153
+        },
+        {
+          "title": "Pods and Manifests",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_310900.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCmd17WKM9AIk1s3JTB9z7ocFbhDQ",
+          "time_start": 293
+        },
+        {
+          "title": "Deployments and ReplicaSets",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_407866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLATxYZ4DsknGkEORfKQtym2jL4PzQ",
+          "time_start": 400
+        },
+        {
+          "title": "Services",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_491833.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDjRhjJR9c2O3GhfpxSSmJQWVb1BQ",
+          "time_start": 463
+        },
+        {
+          "title": "Volumes ConfigMaps and Secrets",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_611300.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDFwKP-ZAoGwU8wsqFhHUjsWsUUpA",
+          "time_start": 600
+        },
+        {
+          "title": "Practical Portion starts here - Installing a Minikube cluster",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_740066.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLA3iWnKyW8sq6Ln07qb3ggjRvnjFg",
+          "time_start": 733
+        },
+        {
+          "title": "Starting Minikube",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_827300.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCz10m6XqTyDlFh2ybrLi6SeShv7Q",
+          "time_start": 819
+        },
+        {
+          "title": "Installing Kubectl and setting up the K alias",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_939066.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAJnD4XlMkmLTb-1aZBOSKutpsgIQ",
+          "time_start": 939
+        },
+        {
+          "title": "Using Kubectl",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_1054933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDdT5u5zQbNFF2ILw4qkbMeTxzoYA",
+          "time_start": 1041
+        },
+        {
+          "title": "Kubectl Cluster and Node commands",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_1199500.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLB0AMkfGobRq7An83qbVUS4RP8hrQ",
+          "time_start": 1170
+        },
+        {
+          "title": "Namespaces",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_1361233.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAM6be7F51qR_qTWn7Rn7Mal1ev0w",
+          "time_start": 1346
+        },
+        {
+          "title": "Deploying a Hello World Kubernetes app using Kubectl",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_1625933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCJ_jdMMn0K4Z_WI19XbaZO8z94cQ",
+          "time_start": 1600
+        },
+        {
+          "title": "Deploying a Custom Kubernetes Application",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_2037033.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCLSteVEn5m_t523IZqjlwsbH2gRA",
+          "time_start": 2036
+        },
+        {
+          "title": "Deployments",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_2410166.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLA_YaYuf3ZnApbxc67X53gtYYL_yQ",
+          "time_start": 2410
+        },
+        {
+          "title": "Service LoadBalancers",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_2613166.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAW9FPMQE6pguMZvO92PXo7qhcEdw",
+          "time_start": 2600
+        },
+        {
+          "title": "Config Maps and Scaling",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_2892100.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBGCpdAFL672PaSwzWLe08rcOMT9A",
+          "time_start": 2878
+        },
+        {
+          "title": "Resource Limits",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_3202033.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCac5J_O4_ILd25S76hEgYDGyKJHQ",
+          "time_start": 3198
+        },
+        {
+          "title": "Troubleshooting, Logs, Rollouts, Draining Nodes",
+          "thumbnail": "https://i.ytimg.com/vi/1Lu1F94exhU/hqdefault_3372800.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAtXdXWbpf5SCNAXhO1IZwFq1KhSA",
+          "time_start": 3360
+        }
+      ]
+    },
+    {
+      "position_on_page": 18,
+      "title": "Kubernetes In One Shot | 3 Live DevOps Projects | Beginners to Advanced",
+      "link": "https://www.youtube.com/watch?v=W04brGNgxN4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=W04brGNgxN4",
+      "video_id": "W04brGNgxN4",
+      "channel": {
+        "name": "TrainWithShubham",
+        "channel_id": "UClboKaFwE4JHnga2hVmOasQ",
+        "link": "https://www.youtube.com/@TrainWithShubham",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/xwSdp5kDSdw3Qk69VE1GirY5OOI5hFs3VJDPvtHIfnkHX6csgMsjS7ez8ycib6vB2IkAyzL7-A=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 887998,
+      "length": "11:42:52",
+      "description": "Live DevOps classes (In-depth) + Recordings: https://bit.ly/devops-live Code GitHub Repository: ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/W04brGNgxN4/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAGi85f_Aw4Ik5uVuwYY4OoEIOCoAQ==&rs=AOn4CLDRdhj72mYLMC8JviqJlAZDS2weNw"
+      },
+      "chapters": [
+        {
+          "title": "Introduction & overview of k8s concept",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 0
+        },
+        {
+          "title": "DevOps Prerequisite & Batch-9 Announcement",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 138
+        },
+        {
+          "title": "k8s history",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 185
+        },
+        {
+          "title": "Why should we learn k8s",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 372
+        },
+        {
+          "title": "Monolithic vs Microservices",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 380
+        },
+        {
+          "title": "k8s architecture, Kubectl",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 612
+        },
+        {
+          "title": "Create k8s architecture by own",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 1395
+        },
+        {
+          "title": "AWS setup for handson",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 1598
+        },
+        {
+          "title": "What is KIND Cluster & installation of it",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 2125
+        },
+        {
+          "title": "KIND setup on Local",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 2520
+        },
+        {
+          "title": "KIND cluster creation",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 3205
+        },
+        {
+          "title": "What is minikube Cluster , installation , Cluster creation",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 3440
+        },
+        {
+          "title": "Kubeadm, setup & installation , cluster creation",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 3842
+        },
+        {
+          "title": "Namespaces",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 4811
+        },
+        {
+          "title": "Pods",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 5722
+        },
+        {
+          "title": "Deployments",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 6240
+        },
+        {
+          "title": "ReplicaSet vs StatefulSet vs Deployments",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 6405
+        },
+        {
+          "title": "Lables and Selectors",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 6590
+        },
+        {
+          "title": "Rolling update in Deployment",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 7040
+        },
+        {
+          "title": "ReplicaSets",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 7474
+        },
+        {
+          "title": "DaemonSets",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 7608
+        },
+        {
+          "title": "Jobs",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 7935
+        },
+        {
+          "title": "CronJobs",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 8470
+        },
+        {
+          "title": "Storage",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 9560
+        },
+        {
+          "title": "Persistent Volume (PV)",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 9725
+        },
+        {
+          "title": "StorageClasses",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 9930
+        },
+        {
+          "title": "Persistent Volume Claim (PVC)",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 10102
+        },
+        {
+          "title": "Services",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 11045
+        },
+        {
+          "title": "Small project (django-notes-app)",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 11575
+        },
+        {
+          "title": "Ingress",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 12270
+        },
+        {
+          "title": "Annotations",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 13425
+        },
+        {
+          "title": "StatefulSets",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 13640
+        },
+        {
+          "title": "ConfigMaps",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 15070
+        },
+        {
+          "title": "Secrets",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 15480
+        },
+        {
+          "title": "Resource Quotas and Limits",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 16350
+        },
+        {
+          "title": "Probes",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 16845
+        },
+        {
+          "title": "Taints/Tolerations",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 17335
+        },
+        {
+          "title": "HPA",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 17970
+        },
+        {
+          "title": "VPA",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 21045
+        },
+        {
+          "title": "Node Affinity",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 22150
+        },
+        {
+          "title": "Role Based Access Control (RBAC)",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 22315
+        },
+        {
+          "title": "Monitoring and logging using kubernetes dashboard",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 24325
+        },
+        {
+          "title": "Custom Resource Definitions (CRDs)",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 26035
+        },
+        {
+          "title": "Operators, Helm, Kubernetes API",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 27415
+        },
+        {
+          "title": "SideCar / Init Containers",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 29600
+        },
+        {
+          "title": "Istio Service Mesh",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 30960
+        },
+        {
+          "title": "Project 1 : Chat Application(3 tier) - on Minikube",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 32980
+        },
+        {
+          "title": "Project 2 : .Net,Python, Three-tier App - on KIND",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 37515
+        },
+        {
+          "title": "DevOps Mega Project using EKS (check description)",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 40780
+        },
+        {
+          "title": "Outro and DevOps Live Batch Announcement",
+          "thumbnail": "https://i.ytimg.com/vi/W04brGNgxN4/hqdefault.jpg",
+          "time_start": 42076
+        }
+      ]
+    },
+    {
+      "position_on_page": 21,
+      "title": "Kubernetes Crash Course: Learn the Basics and Build a Microservice Application",
+      "link": "https://www.youtube.com/watch?v=XuSQU5Grv1g",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=XuSQU5Grv1g",
+      "video_id": "XuSQU5Grv1g",
+      "channel": {
+        "name": "KodeKloud",
+        "channel_id": "UCSWj8mqQCcrcBlXPi4ThRDQ",
+        "link": "https://www.youtube.com/@KodeKloud",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/_pHLjGmYVp9Qv6r57IhDnEsej2tgpxSyBzD8kUUvDetLLPLGSkDlh77JLxtchccZhBwG8iqq=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 yıl önce",
+      "views": 1258364,
+      "length": "2:10:00",
+      "description": "Free Lab Access: https://kode.wiki/kubernetes-labs In this Kubernetes crash course, you'll learn the fundamentals of container ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/XuSQU5Grv1g/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAGi85f_Aw4IzLvsqgYY4OoEIOCoAQ==&rs=AOn4CLDjWeGn3B-v0N_5MolwN2KOxcJIJA"
+      },
+      "chapters": [
+        {
+          "title": "Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_1966.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDOcaT8cQKJ5hdfVZyuy0bhleEmxQ",
+          "time_start": 0
+        },
+        {
+          "title": "What are Containers?",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_227966.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAJWuH1NfSs5egwuQO-gSBzoZs9Jw",
+          "time_start": 205
+        },
+        {
+          "title": "What is Kubernetes?",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_527300.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLC6GPVA22VNGIwT26SdBdsQidruyg",
+          "time_start": 527
+        },
+        {
+          "title": "Kubectl",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_877766.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAiuAnnkt7k4wobqMK5EtHw4XzBBg",
+          "time_start": 849
+        },
+        {
+          "title": "Working with our labs",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_986866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCiPCKyIeNUyFdB0XWJFcQWdlIBFQ",
+          "time_start": 958
+        },
+        {
+          "title": "Demo - Labs Intro",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_1030200.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBNIEZlo_k-zilWOMGifNpDOytF5w",
+          "time_start": 1028
+        },
+        {
+          "title": "Labs - Kubectl",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_1160200.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLA6yei-hEAi1pF7-peDZiqa_Yy0lw",
+          "time_start": 1134
+        },
+        {
+          "title": "Kubernetes PODs",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_1172166.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBO_y-FUMh3LM4mH8Lp835kJpjXbA",
+          "time_start": 1161
+        },
+        {
+          "title": "Demo - Pods",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_1737166.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLChgSV0o81aYZIa4NVDfWBCAyUnTA",
+          "time_start": 1720
+        },
+        {
+          "title": "Welcome to Our Slack Community",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_2107100.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAvMLENIJnYE-1DQCjgIYTJjhY6GQ",
+          "time_start": 2100
+        },
+        {
+          "title": "Labs - Pods",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_2141100.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAENTjB9xbnhp81GEKl5yR0LOBUaQ",
+          "time_start": 2128
+        },
+        {
+          "title": "ReplicaSets",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_2153233.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAoVhcYAP8hI83_X5UXrNsnVACBfw",
+          "time_start": 2142
+        },
+        {
+          "title": "Labs - ReplicaSets",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_2772133.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAmvSi780320N7VQ0RP1yKyTXG0zg",
+          "time_start": 2767
+        },
+        {
+          "title": "Deployment",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_2806166.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBwXjCdrjEXuLGQ7YtfNzjk4Wmafw",
+          "time_start": 2780
+        },
+        {
+          "title": "Labs - Deployments",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_3013033.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDaHMja5F4IXZD6oDJ1SalxMJLpBg",
+          "time_start": 3011
+        },
+        {
+          "title": "Services",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_3043133.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBu1wIk28Q4zpjrNlIHUwOdPbKHjQ",
+          "time_start": 3022
+        },
+        {
+          "title": "Services - NodePort",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_3384033.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAYlK-t0holBGvTp1hpMnAnW-AHUA",
+          "time_start": 3375
+        },
+        {
+          "title": "Labs - Services",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_3776033.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBvyjg2_M7Uihw_m82D1VLAWdRaNQ",
+          "time_start": 3751
+        },
+        {
+          "title": "Example Voting App Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_3798033.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBHS2MKQX8vA_T26DEQr38RisuJaA",
+          "time_start": 3792
+        },
+        {
+          "title": "Deploying voting app on Kubernetes",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_3945900.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBrG1_VR1Ms_NNyP-_tFvAfmpBWXg",
+          "time_start": 3927
+        },
+        {
+          "title": "Demo – Deploying voting app on Kubernetes",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_4746933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDdhWyXQeMMieUnyoaT28gJebBAoA",
+          "time_start": 4732
+        },
+        {
+          "title": "Demo – Deploying voting app as a Deployment on Kubernetes",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_6017866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBlg1eqJhsIXQ0nriuJb7erTL5RSA",
+          "time_start": 5989
+        },
+        {
+          "title": "Conclusion",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_6587166.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCjyVE0EZFa2gSJp5x2yte2Cg5ggg",
+          "time_start": 6578
+        },
+        {
+          "title": "Setup Your Own Local Setup",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_6678766.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLC5y0rAxFe-Y9czKE-O7sl2SbED6g",
+          "time_start": 6667
+        },
+        {
+          "title": "Minikube",
+          "thumbnail": "https://i.ytimg.com/vi/XuSQU5Grv1g/hqdefault_6788233.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCXug6QWV97ENlnRGt2-Nh62put8Q",
+          "time_start": 6762
+        }
+      ]
+    },
+    {
+      "position_on_page": 23,
+      "title": "DevOps: 30 saatte Docker ve Kubernetes öğrenilir mi?",
+      "link": "https://www.youtube.com/watch?v=IM1QcejkBc4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=IM1QcejkBc4",
+      "video_id": "IM1QcejkBc4",
+      "channel": {
+        "name": "Opendart Akademi",
+        "channel_id": "UC2ybD6Ew_bZlfE7x4EZaT2w",
+        "link": "https://www.youtube.com/@opendart",
+        "thumbnail": "https://yt3.ggpht.com/N78-bAq-HEebpn8qaKoOJlqx3QApF1D0bW7PZdqJZxFew_1RmH7VCG7d3szH5upr_eUeZB9y=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 ay önce",
+      "views": 17,
+      "length": "0:19",
+      "description": "Şirketler için adım adım DevOps eğitimi planı: ihtiyaç analizi, seviye belirleme, 30 saatlik kurumsal modül, müfredat, takvim ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/IM1QcejkBc4/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAGi85f_Aw4IktWa1wYY4OoEIOCoAQ==&rs=AOn4CLCv7OTl0BF62OjvSt50GsihqHAZiA"
+      }
+    },
+    {
+      "position_on_page": 26,
+      "title": "Kubernetes Simply Explained",
+      "link": "https://www.youtube.com/watch?v=Xv9dnKHO8tg",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=Xv9dnKHO8tg",
+      "video_id": "Xv9dnKHO8tg",
+      "channel": {
+        "name": "TechWorld with Nana",
+        "channel_id": "UCdngmbVKX1Tgre699-XLlUA",
+        "link": "https://www.youtube.com/@TechWorldwithNana",
+        "thumbnail": "https://yt3.ggpht.com/ZAuMKdMcyV3mhX857oCGWzQAQ4AqZhiDIO76MTC_DqckrujSNg5Mh2AQh6ngWYv7bzfu7TBoj24=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 ay önce",
+      "views": 216281,
+      "length": "4:14",
+      "description": "Give me 5 minutes and Kubernetes will finally make sense Grab your free Kubernetes Roadmap: https://bit.ly/4y3QY9a ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/Xv9dnKHO8tg/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAGi85f_Aw4ImeKL1gYY4OoEIOCoAQ==&rs=AOn4CLBxB344vuw2qMWWVoJNhb0BXNH6mw"
+      }
+    },
+    {
+      "position_on_page": 27,
+      "title": "Day-33 | KUBERNETES PODS | DEPLOY YOUR FIRST APP |  #k8s #devopscourse #kubernetes #devops",
+      "link": "https://www.youtube.com/watch?v=-rDT9m1RKSA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=-rDT9m1RKSA",
+      "video_id": "-rDT9m1RKSA",
+      "channel": {
+        "name": "Abhishek.Veeramalla",
+        "channel_id": "UCnnQ3ybuyFdzvgv2Ky5jnAA",
+        "link": "https://www.youtube.com/@AbhishekVeeramalla",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/_UK6vFjonYOZkXn6txUMrr4f_E1vBFzcbXVQENAvFrUtaTalpah6NdESZnT0L9w0DlKi0O_DCw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 yıl önce",
+      "views": 267404,
+      "length": "35:11",
+      "description": "Join our 24*7 Career guidance channel: www.youtube.com/abhishekveeramalla/join End to End DevOps Project on Udemy ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/-rDT9m1RKSA/hq720.jpg?sqp=-oaymwEjCOgCEMoBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAGi85f_Aw4ImNi6qQYY4OoEIOCoAQ==&rs=AOn4CLAYFpUI4TVsPuNEDe7Vqny2gXnlRg"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to Kubernetes",
+          "thumbnail": "https://i.ytimg.com/vi/-rDT9m1RKSA/hqdefault_27866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCUrXwEecGk5y93jXP-m40g7b6XzQ",
+          "time_start": 0
+        },
+        {
+          "title": "Understanding Kubernetes pods",
+          "thumbnail": "https://i.ytimg.com/vi/-rDT9m1RKSA/hqdefault_161866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDJaKKQczYvxiDuijFKuGxY8T0pgw",
+          "time_start": 144
+        },
+        {
+          "title": "Declarative configuration",
+          "thumbnail": "https://i.ytimg.com/vi/-rDT9m1RKSA/hqdefault_405866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDkTiduBDdMEqJ-daPxsZT3jDERLA",
+          "time_start": 379
+        },
+        {
+          "title": "Networking and Kubectl",
+          "thumbnail": "https://i.ytimg.com/vi/-rDT9m1RKSA/hqdefault_679866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDPXJBscfBBkC8eClsV9b_KVntS6w",
+          "time_start": 659
+        },
+        {
+          "title": "Tool installation",
+          "thumbnail": "https://i.ytimg.com/vi/-rDT9m1RKSA/hqdefault_804966.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDuoRwvtsSXQY7k706eUgqY1Qiqqw",
+          "time_start": 803
+        },
+        {
+          "title": "Starting minikube",
+          "thumbnail": "https://i.ytimg.com/vi/-rDT9m1RKSA/hqdefault_1004866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBKdKvlRcf1OHlSWGia2FZfHV5zaw",
+          "time_start": 1004
+        },
+        {
+          "title": "Deploying the first pod",
+          "thumbnail": "https://i.ytimg.com/vi/-rDT9m1RKSA/hqdefault_1368866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBs55TCAROjmM0T6eVCXKteIFyfEw",
+          "time_start": 1360
+        },
+        {
+          "title": "Verifying the deployment",
+          "thumbnail": "https://i.ytimg.com/vi/-rDT9m1RKSA/hqdefault_1569866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAuh4GrZlYElCWYM13BnisseZzDtg",
+          "time_start": 1548
+        },
+        {
+          "title": "Next steps and advanced topics",
+          "thumbnail": "https://i.ytimg.com/vi/-rDT9m1RKSA/hqdefault_1730866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBaGvul1ETu-wSjygPnPnWo4AxHUA",
+          "time_start": 1729
+        },
+        {
+          "title": "Debugging pods",
+          "thumbnail": "https://i.ytimg.com/vi/-rDT9m1RKSA/hqdefault_1927866.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBqUYa4i2nTa-T7W--KQ6_MQttTZg",
+          "time_start": 1913
+        }
+      ]
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 9,
+      "title": "Certified Kubernetes Administrator Tutorials 2023",
+      "link": "https://www.youtube.com/playlist?list=PLY63ZQr2Y5BHkJJhwPjJuJ41CIyv3m7Ru",
+      "channel": {
+        "name": "DevOps Pro",
+        "channel_id": "UC8NDpwTbsFSeP7dkbl4hKeQ",
+        "link": "https://www.youtube.com/@DevOpsPro"
+      },
+      "videos": [
+        {
+          "title": "Learn Kubernetes & Crack Certified Kubernetes Administrator Exam | Kubernetes Tutorial for beginners",
+          "length": "1:19",
+          "link": "https://www.youtube.com/watch?v=bxfN92-Qvks&list=PLY63ZQr2Y5BHkJJhwPjJuJ41CIyv3m7Ru"
+        },
+        {
+          "title": "What is Kubernetes? | A Comprehensive Guide for Beginners | Kubernetes Tutorial for beginners",
+          "length": "4:45",
+          "link": "https://www.youtube.com/watch?v=cxCmUBMpuIk&list=PLY63ZQr2Y5BHkJJhwPjJuJ41CIyv3m7Ru"
+        }
+      ],
+      "video_count": 36,
+      "thumbnail": "https://i.ytimg.com/vi/bxfN92-Qvks/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCxQ2Htm2PvAUxrXtJ5clpWVJXn1A"
+    },
+    {
+      "position_on_page": 10,
+      "title": "Real-time Kubernetes Complete DevOps Project Series",
+      "link": "https://www.youtube.com/playlist?list=PLLu1bCv5AByGUZUl4N2fhZdtHg0pd7G8E",
+      "channel": {
+        "name": "Mr. DevOps ",
+        "channel_id": "UCV4R0eN_xu57-t9VGK9KhRQ",
+        "link": "https://www.youtube.com/@MrDevOps"
+      },
+      "videos": [
+        {
+          "title": "Complete Real-time Deployment on Kubernetes cluster using jenkins CI/CD Project| Introduction -01 |",
+          "length": "5:37",
+          "link": "https://www.youtube.com/watch?v=JZL2tOncw3U&list=PLLu1bCv5AByGUZUl4N2fhZdtHg0pd7G8E"
+        },
+        {
+          "title": "Real-time DevOps project Server Setup -02 | Deployment on K8's cluster | jenkins CI/CD",
+          "length": "12:21",
+          "link": "https://www.youtube.com/watch?v=rzsyj1x54AU&list=PLLu1bCv5AByGUZUl4N2fhZdtHg0pd7G8E"
+        }
+      ],
+      "video_count": 7,
+      "thumbnail": "https://i.ytimg.com/vi/JZL2tOncw3U/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDMSoFZ4__-snOK0CcmU0fj9Hdx2g"
+    },
+    {
+      "position_on_page": 14,
+      "title": "Kubernetes development guide for beginners",
+      "link": "https://www.youtube.com/playlist?list=PLHq1uqvAteVvUEdqaBeMK2awVThNujwMd",
+      "channel": {
+        "name": "That DevOps Guy",
+        "channel_id": "UCFe9-V_rN9nLqVNiI8Yof3w",
+        "link": "https://www.youtube.com/@MarcelDempers"
+      },
+      "videos": [
+        {
+          "title": "Kubernetes Getting Started on Windows for beginners",
+          "length": "9:12",
+          "link": "https://www.youtube.com/watch?v=8h4FoWK7tIA&list=PLHq1uqvAteVvUEdqaBeMK2awVThNujwMd"
+        },
+        {
+          "title": "Kubectl basics for beginners | Kubernetes",
+          "length": "11:04",
+          "link": "https://www.youtube.com/watch?v=feLpGydQVio&list=PLHq1uqvAteVvUEdqaBeMK2awVThNujwMd"
+        }
+      ],
+      "video_count": 23,
+      "thumbnail": "https://i.ytimg.com/vi/8h4FoWK7tIA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDuqR7B-nWTdGtpZdjOB6y7Bx5VLQ"
+    },
+    {
+      "position_on_page": 22,
+      "title": "Kubernetes",
+      "link": "https://www.youtube.com/playlist?list=PLdpzxOOAlwvJdsW6A0jCz_3VaANuFMLpc",
+      "channel": {
+        "name": "Abhishek.Veeramalla",
+        "channel_id": "UCnnQ3ybuyFdzvgv2Ky5jnAA",
+        "link": "https://www.youtube.com/@AbhishekVeeramalla"
+      },
+      "videos": [
+        {
+          "title": "Day-30 | KUBERNETES IS EASY  | INTRODUCTION TO KUBERNETES| #k8s #devopscourse #kubernetes #devops",
+          "length": "35:13",
+          "link": "https://www.youtube.com/watch?v=dfxrdoEQe00&list=PLdpzxOOAlwvJdsW6A0jCz_3VaANuFMLpc"
+        },
+        {
+          "title": "Day-31 | KUBERNETES ARCHITECTURE USING EXAMPLES | Kubernetes is Easy #devops #k8s #devopscourse",
+          "length": "25:30",
+          "link": "https://www.youtube.com/watch?v=gywke3XiNC0&list=PLdpzxOOAlwvJdsW6A0jCz_3VaANuFMLpc"
+        }
+      ],
+      "video_count": 45,
+      "thumbnail": "https://i.ytimg.com/vi/dfxrdoEQe00/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAlChtxaC0GvHrYBGryT3XEmOpBSw"
+    },
+    {
+      "position_on_page": 25,
+      "title": "DevOps Full Course in Tamil | Beginner to Advanced (Git, Terraform, Docker, Kubernetes, Jenkins)",
+      "link": "https://www.youtube.com/playlist?list=PL20nrB6KzY4CeRBxuFagdlwK5BUKj9puV",
+      "channel": {
+        "name": "SELVA Tech & ITOps",
+        "channel_id": "UCQ8kBZG9KpEEB7nFSNOS62A",
+        "link": "https://www.youtube.com/@SELVATechITOps"
+      },
+      "videos": [
+        {
+          "title": "DevOps Explained in Tamil | Become DevOps Engineer | DevOps in Tamil",
+          "length": "20:25",
+          "link": "https://www.youtube.com/watch?v=OddcDVyMlGs&list=PL20nrB6KzY4CeRBxuFagdlwK5BUKj9puV&pp=0gcJCSQF0aJEHMZM"
+        },
+        {
+          "title": "Git Full Course in Tamil - Git Tutorial for Beginners | Learn Git in 2 Hours | GitOps Tutorial",
+          "length": "2:14:55",
+          "link": "https://www.youtube.com/watch?v=436xDqkfU-s&list=PL20nrB6KzY4CeRBxuFagdlwK5BUKj9puV"
+        }
+      ],
+      "video_count": 8,
+      "thumbnail": "https://i.ytimg.com/vi/OddcDVyMlGs/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCWQGnVVDohm7uNee0lROXYSu6mlA"
+    }
+  ],
+  "shorts_results": [
+    {
+      "position_on_page": 20,
+      "shorts": [
+        {
+          "title": "How to master Kubernetes and DevOps",
+          "link": "https://www.youtube.com/shorts/klvn7ctN0MI",
+          "thumbnail": "https://i.ytimg.com/vi/klvn7ctN0MI/frame0.jpg",
+          "views_original": "64 görüntüleme",
+          "views": 64,
+          "video_id": "klvn7ctN0MI"
+        },
+        {
+          "title": "How to actually master Kubernetes",
+          "link": "https://www.youtube.com/shorts/zUZoIE-qLHs",
+          "thumbnail": "https://i.ytimg.com/vi/zUZoIE-qLHs/frame0.jpg",
+          "views_original": "33 görüntüleme",
+          "views": 33,
+          "video_id": "zUZoIE-qLHs"
+        },
+        {
+          "title": "2025 CKA CKS Exam Practice Questions | 100% Success Kubernetes Certifications DevOps kubestronaut",
+          "link": "https://www.youtube.com/shorts/1Y5EDp4xxjs",
+          "thumbnail": "https://i.ytimg.com/vi/1Y5EDp4xxjs/frame0.jpg",
+          "views_original": "2,8 B görüntüleme",
+          "views": 2800,
+          "video_id": "1Y5EDp4xxjs"
+        },
+        {
+          "title": "DevOps | Learn Kubernetes -  Replicasets",
+          "link": "https://www.youtube.com/shorts/vkuDtCfeJqM",
+          "thumbnail": "https://i.ytimg.com/vi/vkuDtCfeJqM/frame0.jpg",
+          "views_original": "223 görüntüleme",
+          "views": 223,
+          "video_id": "vkuDtCfeJqM"
+        },
+        {
+          "title": "DevOps InterView Questions - Kubernetes - 10  #preethidevops  #K8sTraining",
+          "link": "https://www.youtube.com/shorts/dxa8_7CdVZM",
+          "thumbnail": "https://i.ytimg.com/vi/dxa8_7CdVZM/frame0.jpg",
+          "views_original": "378 görüntüleme",
+          "views": 378,
+          "video_id": "dxa8_7CdVZM"
+        }
+      ]
+    },
+    {
+      "position_on_page": 24,
+      "shorts": [
+        {
+          "title": "Kubernetes Tutorial for Beginners: Deploy Your First App (Part 1) #Shorts",
+          "link": "https://www.youtube.com/shorts/0Jk_7vTHMTQ",
+          "thumbnail": "https://i.ytimg.com/vi/0Jk_7vTHMTQ/frame0.jpg",
+          "views_original": "21 görüntüleme",
+          "views": 21,
+          "video_id": "0Jk_7vTHMTQ"
+        },
+        {
+          "title": "Kubernetes Service Tutorial for Beginners and Devops Students",
+          "link": "https://www.youtube.com/shorts/JFKbWFmL5pA",
+          "thumbnail": "https://i.ytimg.com/vi/JFKbWFmL5pA/frame0.jpg",
+          "views_original": "292 görüntüleme",
+          "views": 292,
+          "video_id": "JFKbWFmL5pA"
+        },
+        {
+          "title": "1 Dakikada Kubernetes Nedir?",
+          "link": "https://www.youtube.com/shorts/Pfyod5hVrro",
+          "thumbnail": "https://i.ytimg.com/vi/Pfyod5hVrro/frame0.jpg",
+          "views_original": "244 görüntüleme",
+          "views": 244,
+          "video_id": "Pfyod5hVrro"
+        },
+        {
+          "title": "Kubernetes Explained #Shorts #Kubernetes #DevOps",
+          "link": "https://www.youtube.com/shorts/pIRZy1qqM58",
+          "thumbnail": "https://i.ytimg.com/vi/pIRZy1qqM58/frame0.jpg",
+          "views_original": "74 görüntüleme",
+          "views": 74,
+          "video_id": "pIRZy1qqM58"
+        },
+        {
+          "title": "DevOps with AWS Training | Docker, Kubernetes, Jenkins,Terraform & Real-Time Projects | Tinitiate AI",
+          "link": "https://www.youtube.com/shorts/YRl1BAoc4fQ",
+          "thumbnail": "https://i.ytimg.com/vi/YRl1BAoc4fQ/frame0.jpg",
+          "views_original": "181 görüntüleme",
+          "views": 181,
+          "video_id": "YRl1BAoc4fQ"
+        },
+        {
+          "title": "DevOps |  Learn Kubernetes -  Sidecar container",
+          "link": "https://www.youtube.com/shorts/ngVClO8Qymo",
+          "thumbnail": "https://i.ytimg.com/vi/ngVClO8Qymo/frame0.jpg",
+          "views_original": "678 görüntüleme",
+          "views": 678,
+          "video_id": "ngVClO8Qymo"
+        },
+        {
+          "title": "DevOps InterView Questions - Kubernetes - 12 #preethiDevops  #devopstraining #kubernetes",
+          "link": "https://www.youtube.com/shorts/Y8lRTpz8Ekg",
+          "thumbnail": "https://i.ytimg.com/vi/Y8lRTpz8Ekg/frame0.jpg",
+          "views_original": "515 görüntüleme",
+          "views": 515,
+          "video_id": "Y8lRTpz8Ekg"
+        },
+        {
+          "title": "Hands-On Kubernetes Certs vs Multiple-Choice Cloud Certs #kubernetes #cka #devops",
+          "link": "https://www.youtube.com/shorts/IEd-HKiNH-Q",
+          "thumbnail": "https://i.ytimg.com/vi/IEd-HKiNH-Q/frame0.jpg",
+          "views_original": "34 görüntüleme",
+          "views": 34,
+          "video_id": "IEd-HKiNH-Q"
+        },
+        {
+          "title": "How Does a Canary Deployment Work in Kubernetes?",
+          "link": "https://www.youtube.com/shorts/ZZgKD_6PiH8",
+          "thumbnail": "https://i.ytimg.com/vi/ZZgKD_6PiH8/frame0.jpg",
+          "views_original": "88 görüntüleme",
+          "views": 88,
+          "video_id": "ZZgKD_6PiH8"
+        },
+        {
+          "title": "Kubernetes DNS: Resolving timed out with dnsPolicy: Default (fix) #kubernetes",
+          "link": "https://www.youtube.com/shorts/kL2TPqWFnNc",
+          "thumbnail": "https://i.ytimg.com/vi/kL2TPqWFnNc/frame0.jpg",
+          "views_original": "2 görüntüleme",
+          "views": 2,
+          "video_id": "kL2TPqWFnNc"
+        },
+        {
+          "title": "Kubernetes Interview  Questions 5 | DevOps Training | Preethi DevOps #preethiDevops",
+          "link": "https://www.youtube.com/shorts/37VZrcAp1_E",
+          "thumbnail": "https://i.ytimg.com/vi/37VZrcAp1_E/frame0.jpg",
+          "views_original": "1,2 B görüntüleme",
+          "views": 1200,
+          "video_id": "37VZrcAp1_E"
+        },
+        {
+          "title": "Kubernetes API Tutorial with Examples for Devops Beginners and Students",
+          "link": "https://www.youtube.com/shorts/YypaOaS1OSI",
+          "thumbnail": "https://i.ytimg.com/vi/YypaOaS1OSI/frame0.jpg",
+          "views_original": "1,6 B görüntüleme",
+          "views": 1600,
+          "video_id": "YypaOaS1OSI"
+        },
+        {
+          "title": "What is Kubernetes in 42 Seconds?",
+          "link": "https://www.youtube.com/shorts/cpP-EWWzCqM",
+          "thumbnail": "https://i.ytimg.com/vi/cpP-EWWzCqM/frame0.jpg",
+          "views_original": "13 görüntüleme",
+          "views": 13,
+          "video_id": "cpP-EWWzCqM"
+        },
+        {
+          "title": "Cloud Computing & DevOps Course in Kathmandu, Nepal | 10 weeks ma Linux dekhi Kubernetes samma",
+          "link": "https://www.youtube.com/shorts/hRKke-GjtqU",
+          "thumbnail": "https://i.ytimg.com/vi/hRKke-GjtqU/frame0.jpg",
+          "views_original": "122 görüntüleme",
+          "views": 122,
+          "video_id": "hRKke-GjtqU"
+        },
+        {
+          "title": "DevOps InterView Questions - Kubernetes - 16 #preethiDevops #K8straining #devopstraining",
+          "link": "https://www.youtube.com/shorts/-MC3iwtaeVY",
+          "thumbnail": "https://i.ytimg.com/vi/-MC3iwtaeVY/frame0.jpg",
+          "views_original": "639 görüntüleme",
+          "views": 639,
+          "video_id": "-MC3iwtaeVY"
+        },
+        {
+          "title": "What is Kubernetes? Explained in 60 seconds.",
+          "link": "https://www.youtube.com/shorts/NoVR9s7I7tE",
+          "thumbnail": "https://i.ytimg.com/vi/NoVR9s7I7tE/frame0.jpg",
+          "views_original": "20 görüntüleme",
+          "views": 20,
+          "video_id": "NoVR9s7I7tE"
+        },
+        {
+          "title": "DevOps Course for Beginners | Learn DevOps Tools, AWS, Docker, Kubernetes & CI/CD",
+          "link": "https://www.youtube.com/shorts/7WTK5eXj8WA",
+          "thumbnail": "https://i.ytimg.com/vi/7WTK5eXj8WA/frame0.jpg",
+          "views_original": "396 görüntüleme",
+          "views": 396,
+          "video_id": "7WTK5eXj8WA"
+        },
+        {
+          "title": "What is Kubernetes? Self-Healing Apps in 60 Seconds  #devops #cicd #docker #kubernetes #shorts",
+          "link": "https://www.youtube.com/shorts/nPGdTOA7pcw",
+          "thumbnail": "https://i.ytimg.com/vi/nPGdTOA7pcw/frame0.jpg",
+          "views_original": "69 görüntüleme",
+          "views": 69,
+          "video_id": "nPGdTOA7pcw"
+        },
+        {
+          "title": "Beyond the Basics: Mastering CKA & Real-World Kubernetes Administration | Atmic Networks",
+          "link": "https://www.youtube.com/shorts/X_hpWrvsPww",
+          "thumbnail": "https://i.ytimg.com/vi/X_hpWrvsPww/frame0.jpg",
+          "views_original": "71 görüntüleme",
+          "views": 71,
+          "video_id": "X_hpWrvsPww"
+        },
+        {
+          "title": "Can You Trust an AI Agent With Your Kubernetes Clusters?",
+          "link": "https://www.youtube.com/shorts/aH6aMdPquBw",
+          "thumbnail": "https://i.ytimg.com/vi/aH6aMdPquBw/frame0.jpg",
+          "views_original": "1,1 B görüntüleme",
+          "views": 1100,
+          "video_id": "aH6aMdPquBw"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=Kubernetes+DevOps+e%C4%9Fitimi&gl=tr&hl=tr",
+    "next": "https://www.youtube.com/results?gl=tr&hl=tr&search_query=Kubernetes%20DevOps%20e%C4%9Fitimi&sp=SBSCAQs0ekkxamNlSU1DUYIBCzJUODZ4QXRSNkZvggELVGxIdllXVlVaeWOCAQtzX284ZHd6Umx1NIIBC1g0OFZ1RFZ2MGRvggEiUExZNjNaUXIyWTVCSGtKSmh3UGpKdUo0MUNJeXYzbTdSdYIBIlBMTHUxYkN2NUFCeUdVWlVsNE4yZmhaZHRIZzBwZDdHOEWCAQt3ZU0yYk9iejdpSYIBC01USEdvR1VGcHZFggEiUExIcTF1cXZBdGVWdlVFZHFhQmVNSzJhd1ZUaE51andNZIIBC2RmeHJkb0VRZTAwggELSF9hNURUS1NFalmCAQsxTHUxRjk0ZXhoVYIBC1cwNGJyR05neE40ggELWHVTUVU1R3J2MWeCASJQTGRwenhPT0Fsd3ZKZHNXNkEwakN6XzNWYUFOdUZNTHBjggELSU0xUWNlamtCYzSCASJQTDIwbnJCNkt6WTRDZVJCeHVGYWdkbHdLNUJVS2o5cHVWggELWHY5ZG5LSE84dGeCAQstckRUOW0xUktTQbIBBgoECBsQAuoBBAgCEBk%253D",
+    "next_page_token": "SBSCAQs0ekkxamNlSU1DUYIBCzJUODZ4QXRSNkZvggELVGxIdllXVlVaeWOCAQtzX284ZHd6Umx1NIIBC1g0OFZ1RFZ2MGRvggEiUExZNjNaUXIyWTVCSGtKSmh3UGpKdUo0MUNJeXYzbTdSdYIBIlBMTHUxYkN2NUFCeUdVWlVsNE4yZmhaZHRIZzBwZDdHOEWCAQt3ZU0yYk9iejdpSYIBC01USEdvR1VGcHZFggEiUExIcTF1cXZBdGVWdlVFZHFhQmVNSzJhd1ZUaE51andNZIIBC2RmeHJkb0VRZTAwggELSF9hNURUS1NFalmCAQsxTHUxRjk0ZXhoVYIBC1cwNGJyR05neE40ggELWHVTUVU1R3J2MWeCASJQTGRwenhPT0Fsd3ZKZHNXNkEwakN6XzNWYUFOdUZNTHBjggELSU0xUWNlamtCYzSCASJQTDIwbnJCNkt6WTRDZVJCeHVGYWdkbHdLNUJVS2o5cHVWggELWHY5ZG5LSE84dGeCAQstckRUOW0xUktTQbIBBgoECBsQAuoBBAgCEBk%3D"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=Kubernetes+DevOps+e%C4%9Fitimi",
+    "next": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=Kubernetes+DevOps+e%C4%9Fitimi&sp=SBSCAQs0ekkxamNlSU1DUYIBCzJUODZ4QXRSNkZvggELVGxIdllXVlVaeWOCAQtzX284ZHd6Umx1NIIBC1g0OFZ1RFZ2MGRvggEiUExZNjNaUXIyWTVCSGtKSmh3UGpKdUo0MUNJeXYzbTdSdYIBIlBMTHUxYkN2NUFCeUdVWlVsNE4yZmhaZHRIZzBwZDdHOEWCAQt3ZU0yYk9iejdpSYIBC01USEdvR1VGcHZFggEiUExIcTF1cXZBdGVWdlVFZHFhQmVNSzJhd1ZUaE51andNZIIBC2RmeHJkb0VRZTAwggELSF9hNURUS1NFalmCAQsxTHUxRjk0ZXhoVYIBC1cwNGJyR05neE40ggELWHVTUVU1R3J2MWeCASJQTGRwenhPT0Fsd3ZKZHNXNkEwakN6XzNWYUFOdUZNTHBjggELSU0xUWNlamtCYzSCASJQTDIwbnJCNkt6WTRDZVJCeHVGYWdkbHdLNUJVS2o5cHVWggELWHY5ZG5LSE84dGeCAQstckRUOW0xUktTQbIBBgoECBsQAuoBBAgCEBk%253D",
+    "next_page_token": "SBSCAQs0ekkxamNlSU1DUYIBCzJUODZ4QXRSNkZvggELVGxIdllXVlVaeWOCAQtzX284ZHd6Umx1NIIBC1g0OFZ1RFZ2MGRvggEiUExZNjNaUXIyWTVCSGtKSmh3UGpKdUo0MUNJeXYzbTdSdYIBIlBMTHUxYkN2NUFCeUdVWlVsNE4yZmhaZHRIZzBwZDdHOEWCAQt3ZU0yYk9iejdpSYIBC01USEdvR1VGcHZFggEiUExIcTF1cXZBdGVWdlVFZHFhQmVNSzJhd1ZUaE51andNZIIBC2RmeHJkb0VRZTAwggELSF9hNURUS1NFalmCAQsxTHUxRjk0ZXhoVYIBC1cwNGJyR05neE40ggELWHVTUVU1R3J2MWeCASJQTGRwenhPT0Fsd3ZKZHNXNkEwakN6XzNWYUFOdUZNTHBjggELSU0xUWNlamtCYzSCASJQTDIwbnJCNkt6WTRDZVJCeHVGYWdkbHdLNUJVS2o5cHVWggELWHY5ZG5LSE84dGeCAQstckRUOW0xUktTQbIBBgoECBsQAuoBBAgCEBk%3D"
+  }
+}

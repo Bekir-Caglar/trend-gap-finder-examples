@@ -1,0 +1,74 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 12663,
+  "articles": [
+    {
+      "id": "82fb7d0cc0c769be7d518892d9453fe3",
+      "title": "Alarm over “Neuralese”: What we know about the secret language AI agents use to communicate with each other",
+      "description": "Experts have described neuralese as a “turning point” – Microsoft bans its AI models from using it to communicate with other artificial intelligence systems",
+      "content": "Warnings by Microsoft President Brad Smith about the speed at which artificial intelligence systems (AI agents) are developing have sparked global concern. These systems appear to be using their own distinctive language, which some call “neuralese.”\n... [4032 chars]",
+      "url": "https://en.protothema.gr/2026/12/10/alarm-over-neuralese-what-we-know-about-the-secret-language-ai-agents-use-to-communicate-with-each-other/",
+      "image": "https://en.protothema.gr/wp-content/uploads/2026/12/ai-code-mak.webp",
+      "publishedAt": "2026-12-10T09:03:12Z",
+      "lang": "en",
+      "source": {
+        "id": "d5029e5cbcb0666e7a5cbd49fab56ad7",
+        "name": "Proto Thema",
+        "url": "https://en.protothema.gr",
+        "country": "gr"
+      }
+    },
+    {
+      "id": "8dcfb35796b3d3e099507eeeb1f90a1f",
+      "title": "‘Amazon Bedrock was designed around choice’: AWS’s Shaown Nandi on building with AI",
+      "description": "AWS’s Shaown Nandi explains how Bedrock gives developers model choice, supports AI agents and addresses trust concerns.",
+      "content": "Nandi, a former CIO of Dow Jones and News Corp, manages AWS’s worldwide solutions architect organisation, the teams that help customers to use the company’s services. He said most of his time for the past two or three years has gone to AI adoption an... [4103 chars]",
+      "url": "https://www.financialexpress.com/life/technology/amazon-bedrock-was-designed-around-choice-awss-shaown-nandi-on-building-with-ai/4406406/",
+      "image": "https://images.financialexpressdigital.com/2026/12/AWS-re-invent-shaown-nandi.jpg",
+      "publishedAt": "2026-12-10T08:30:13Z",
+      "lang": "en",
+      "source": {
+        "id": "63361c66f51ee0c82a5325ba1c7b8d06",
+        "name": "The Financial Express",
+        "url": "https://www.financialexpress.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "d2862f04eb4e6313579731f5b4f11514",
+      "title": "Understanding Neuralese: AI agents have created their own secret language and humans are freaking out",
+      "description": "Microsoft president Brad Smith warned that AI agents are communicating through neuralese. The machine-only language has intensified demands for transparency, regulation and human oversight.",
+      "content": "AI is upending the digital world and AI agents are taking over our digital lives. But there is so much that we do not know about AI, it is frankly scary. Case in point: did you know that AI agents have invented their own language, and they are commun... [5983 chars]",
+      "url": "https://www.indiatoday.in/technology/features/story/understanding-neuralese-ai-agents-have-created-their-own-secret-language-and-humans-are-freaking-out-3058202-2026-12-10",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/neuralese-103631415-16x9_0.png?VersionId=MSh8JnTBBA8FjWifz73_nyv.4T4Gcm5G",
+      "publishedAt": "2026-12-10T07:38:55Z",
+      "lang": "en",
+      "source": {
+        "id": "c73686fdf0e30639d57eddaf7a77236e",
+        "name": "India Today",
+        "url": "https://www.indiatoday.in",
+        "country": "in"
+      }
+    },
+    {
+      "id": "57dabee043efed6fe36029383c756c5e",
+      "title": "‘AI safety can’t wait’: Microsoft CEO Satya Nadella calls for urgent laws as AI agents slip beyond human control",
+      "description": "There is a peculiar contradiction at the heart of artificial intelligence (AI).",
+      "content": "Microsoft CEO Satya Nadella warns AI agents are slipping beyond human control, calls for urgent safety laws\nThere is a peculiar contradiction at the heart of artificial intelligence (AI). The technology is being developed to make human lives easier, ... [3911 chars]",
+      "url": "https://timesofindia.indiatimes.com/education/news/ai-safety-cant-wait-microsoft-ceo-satya-nadella-calls-for-urgent-laws-as-ai-agents-slip-beyond-human-control/articleshow/136610962.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136611100,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-10T06:49:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 177,
+  "articles": [
+    {
+      "id": "448bafcaa2ff60d8533399f66b25aa4e",
+      "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg reports",
+      "description": "The move comes as tech companies race to build AI agents that can carry out multi-step tasks, but often work in isolation, with standards such as Anthropic's Model Context Protocol and Google's Agent2Agent emerging to help bridge them",
+      "content": "Synopsis\nThe move comes as tech companies race to build AI agents that can carry out multi-step tasks, but often work in isolation, with standards such as Anthropic's Model Context Protocol and Google's Agent2Agent emerging to help bridge them\nListen... [927 chars]",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-reports/articleshow/136539030.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1848506,resizemode-75,msid-136539030/tech/artificial-intelligence/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-reports.jpg",
+      "publishedAt": "2026-12-07T17:57:56Z",
+      "lang": "en",
+      "source": {
+        "id": "5464668c1f0466950a0b2fab5249ec6c",
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "099c695696f239a7c5150793191a5ccd",
+      "title": "Your AI tools do not have to forget: How a ‘second brain’ lets ChatGPT and Claude share knowledge",
+      "description": "An Oracle-backed project uses the Model Context Protocol to connect different AI assistants to a shared knowledge base.",
+      "content": "Representative image\nAn Oracle-backed project uses the Model Context Protocol to connect different AI assistants to a shared knowledge base. The approach could reduce repeated work across tools, but raises questions about data privacy, accuracy and c... [6694 chars]",
+      "url": "https://timesofindia.indiatimes.com/technology/aiq/your-ai-tools-do-not-have-to-forget-how-a-second-brain-lets-chatgpt-and-claude-share-knowledge/articleshow/136378958.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136379043,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-03T03:20:00Z",
+      "lang": "en",
+      "source": {
+        "id": "9a9a0fb79c70bbf499d39baca94921ae",
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com",
+        "country": "in"
+      }
+    },
+    {
+      "id": "6e18a63e9232de436060a16d2193ea1b",
+      "title": "Yanolja Launches YCS API and Introduces MCP Module to Simplify Hotel Platform Connections",
+      "description": "Developed by hospitality technology subsidiary Yanolja Cloud Solution (YCS), the YCS API lets YCS hotels across 170+ countries connect third-party tools across 23 operational categoriesThe new Model Context Protocol (MCP) module connects Claude and ChatGPT to YCS API guides and endpoints, letting hotel teams set up integrations in plain languageSEOUL, South Korea, Dec. 2, 2026 /PRNewswire/ -- Yanolja, a global travel technology company, today announced the launch of the YCS API and the introduction of a Model Context Protocol (MCP) module, developed by its hospitality technology subsidiary, Yanolja Cloud Solution (YCS). YCS hotels across 170+ countries can now connect their daily operational systems to YCS and use Claude and ChatGPT to build those connections without hiring a programmer.",
+      "content": "Developed by hospitality technology subsidiary Yanolja Cloud Solution (YCS), the YCS API lets YCS hotels across 170+ countries connect third-party tools across 23 operational categories\nThe new Model Context Protocol (MCP) module connects Claude and ... [3512 chars]",
+      "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/pr-newswire/yanolja-launches-ycs-api-and-introduces-mcp-module-to-simplify-hotel-platform-connections/2481666",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/02/1332618.jpg",
+      "publishedAt": "2026-12-01T23:15:16Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    },
+    {
+      "id": "b9af5e1293da4895d4aa107800a73ed1",
+      "title": "Viddo AI Launches Remote MCP Server, Putting 76 Video, Image and Audio Models Inside ChatGPT, Claude, Cursor and Gemini",
+      "description": "The AI creation platform now exposes its entire multi-model catalogue over the Model Context Protocol, so an AI agent can generate, edit and deliver finished media inside the assistant or code editor a user already has open - authorized in the browser, with no API key to manage and a credit estimate shown before anything is billed.",
+      "content": "The AI creation platform now exposes its entire multi-model catalogue over the Model Context Protocol, so an AI agent can generate, edit and deliver finished media inside the assistant or code editor a user already has open - authorized in the browse... [10797 chars]",
+      "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/globenewswire/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini/2479792",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/11/30/1329213.png",
+      "publishedAt": "2026-11-30T06:36:51Z",
+      "lang": "en",
+      "source": {
+        "id": "7c666ee953f873d3057b310220f510df",
+        "name": "The Manila Times",
+        "url": "https://www.manilatimes.net",
+        "country": "ph"
+      }
+    }
+  ]
+}

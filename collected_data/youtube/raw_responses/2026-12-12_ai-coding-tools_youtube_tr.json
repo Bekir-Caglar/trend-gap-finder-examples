@@ -1,0 +1,1869 @@
+{
+  "search_metadata": {
+    "id": "6b1d0dc11736b7e8df5c3235",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/i-EKaAhP5Q9LN6QVC5exHhLUquck-Cm0Mivkee92Gn0/6b1d0dc11736b7e8df5c3235.json",
+    "markdown_endpoint": "https://serpapi.com/searches/i-EKaAhP5Q9LN6QVC5exHhLUquck-Cm0Mivkee92Gn0/6b1d0dc11736b7e8df5c3235.md",
+    "created_at": "2026-12-12 09:02:57 UTC",
+    "processed_at": "2026-12-12 09:02:57 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=Claude+Code+e%C4%9Fitimi&gl=tr&hl=tr",
+    "raw_html_file": "https://serpapi.com/searches/i-EKaAhP5Q9LN6QVC5exHhLUquck-Cm0Mivkee92Gn0/6b1d0dc11736b7e8df5c3235.html",
+    "total_time_taken": 2.51
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Claude Code eğitimi",
+    "gl": "tr",
+    "hl": "tr"
+  },
+  "search_information": {
+    "total_results": 1757760,
+    "video_results_state": "Results for exact spelling"
+  },
+  "ads_results": [
+    {
+      "position_on_page": 1,
+      "title": "Total Protection Has Never Been Easier. See Why Customers Choose CrowdStrike For EPP.",
+      "link": "https://www.youtube.com/watch?v=QKmDXz0_ei8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=QKmDXz0_ei8",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cyt6Ewg0da5e-KLjopMYPgsueuAG1pcWJiwHL9I6evBawkB8QASAAYMm-3obIo5AZggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYS7q_wCqAMEyAMKqgSlAk_QBG4D2IxWxZfgnZ_HJ41AP-o0n8owbuAtAfgpJz-6_Wug20xEQnAhzBH8TZ_97PJAJ-YyxxDQnnuYCXs-dRs3oaVQjgNOOoEfbKMg8nAVwvV5HotCwdP_JfQjYoijHdRGh_KQ2XfjRZhqljYtYQHZCYh1dGKK9uEbixc1fVHwTmtv44iZm4NA2clLu1txY7Mm2sIbwK79P6pmWQcFlmMyqkwLvJ5cVOLa_eFJlFjDcJY05e_do_bAc6f_yaZa51AriUZhGZZ5eq52tqeKGU09UeNSEmhvSWzZl822uvAVN63ixxcIAuJ6PTwMl75jsm6uu4h2aU3-Otrek5mtA8Zkm1X_E7hmk3kI7Nz1irT1NHvIzS6_ADOqTm7LN-t8zAiwUzY4iAXb0pSfW5IFBwgTeMSl2jqgBqEBgAecju05kAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgH1c4bqAe-2bECqAe_2bECqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQKSCAtRS21EWHowX2VpOKgIAdIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjQ_d2Zwc2YA2ABmgk9aHR0cHM6Ly93d3cuY3Jvd2RzdHJpa2UuY29tL2VuLXVzL3Byb2R1Y3RzL3RyaWFscy90cnktZmFsY29uL7EJ3eqzo9Gh8OzICRfICY8ByAnCAcgJlwKYCwG6Cz4IAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBboDCXZpYXRsemFhYdALEqIMRGIdChtjb20uY3Jvd2RzdHJpa2UuZmFsY29uZXZlbnRqHgocY29tLmNyb3dkc3RyaWtlLmZhbGNvbm1vYmlsZXgAiAEA0gwCEAHaDCYKCxDQx9H9ouLOkp0BEgIBAxoNGNvSlJ9bIL-tgKaABkABSgIQH5oNARKqDQJVU8gNAdINmwJodHRwczovL3d3dy5jcm93ZHN0cmlrZS5jb20vZW4tdXMvcHJvZHVjdHMvdHJpYWxzL3RyeS1mYWxjb24vP3V0bV9zb3VyY2U9eW91dCZ1dG1fbWVkaXVtPWRpcyZ1dG1fY2FtcGFpZ249ZW5kcCZ1dG1fdGVybT1kZ2VuX2xhbF90cmlhbCZ1dG1fbGFuZ3VhZ2U9ZW4tdXMmdXRtX2NvbnRlbnQ9Y3J3ZC1zYWlhLWFtZXItdXMtZW4tbGtsLWl0ZG0tdHJsLXRyZXEtZGdlbl92MV9jMV94LXgtdmlkJmNxX3BsYWM9eW91dHViZS5jb20mZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0NDkyOTc2NDc1uBP___________8BiBQCsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF2bzbFRv_odZuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIl6femcHNmAMVODTJAh2CpQcXEAEYASAAEgKfG_D_BwE&num=1&cid=CAASqwHkaCFAg1OidNvW_7i2isU6E6OjlksZZjlLSSclobS0rfKPuWse7g09CtyKssM30oIWZJmKOk_xcVqeMDW2diNaxP_hVsTpa2yN0R38zlAZRPk5JiDEOYZjPLmU8w_pCgkm9jB3VCm7gwtpECF8cJ6S7XoY4NBvfcAPXUwrmidk4sULtQj9uxO4fg6q3SEXZQis9yrAJcU16fAxuJwB7valdNZWmYImV_goE-c&ad_cpn=%5BCPN%5D&sig=AOD64_134hoJnDsJ8aSNaKf795pUIeZ8tQ&ctype=110&video_id=QKmDXz0_ei8&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "CrowdStrike",
+        "thumbnail": "https://yt3.ggpht.com/proxy/OlFkuBaPVLl-OSKcmGpSAjJJOfkrjdTZmtJZlpVWb4rfWt--7ZS1cmvLDS4UAItSyZV8yFTWDBSXKhqiM01q8CjN2wkLxIhvH81d9LP_0dhtAiLjChvH1TSekxZvHsaMGuUK_6j5A9uzc3Bw6BCaeDku-8dWb0oHiHU7nnATPX8HtI0hbl9X0wQZiCbz2174grI47f_1hrNilbIIG56lUc3FgsfD_IXIm4LjkD0HJMumUZSixAR3ysem3UlsPC9SD3rZfEA=w68-h68-nd"
+      },
+      "description": "Continuously Strengthened By A World-Class Team Dedicated To Stopping Adversaries.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/QKmDXz0_ei8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj_yMPPBhjg6gQg4KgB&rs=AOn4CLA4M9E2I7P4xZrAca9x4ktTX1OpKA"
+      }
+    },
+    {
+      "position_on_page": 4,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CiReZwg0da5e-KLjopMYPgsueuAHQyae6iwGQmufQ2xawkB8QAiAAYMm-3obIo5AZggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYKFjtYDqAMEyAMKqgSgAk_QBG4D2IxWxZfgnZ_HJ41AP-o0n8owbuAtAfgpJz-6_Wug20xEQnAhzBH8TZ_97PJAJ-YyxxDQnnuYCXs-dRs3oaVQjgNOOoEfbKMg8nAVwvV5HotCwdP_JfQjYoijHdRGh_KQ2XfjRZhqljYtYQHZCYh1dGKK9uEbixc1fVHwTmtv44iZm4NA2clLu1txY7Mm2sIbwK79P6pmWQcFlmMyqkwLvJ5cVOLa_eFJlFjDcJY05e_do_bAc6f_yaZa51AriUZhGZZ5eq52tqeKGU09UeNSEmhvSWzZl822uvAVAtbixxcIAuAaX2wMl74xmF-9u4hSpwz-OtreiZojlCM0ZOvlmrUyy_o8K2MkZYfRcaRyNrqTzYVZr0UD9RbmzogFqOz_tFuSBQcIE3iWj-spoAZugAfm-vEpkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxAtIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjQ_d2Zwc2YA2ABmglgaHR0cHM6Ly93d3cuZWxhc3RpYy5jby9yZXNvdXJjZXMvc2VhcmNoL2Vib29rL2FpLXdvcmtmbG93cy1haS1hZ2VudHMtZnJvbS1hdXRvbWF0aW9uLXRvLWF1dG9ub215sQnOZelwtgG9S8gJAMgJigKYCwG6Cz4IAxAFGAQgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBboDCXZpYXRsemFhYdALEtIMAhAB2gwmCgsQsKi-p6i70vePARICAQMaDRio7P-0WyCF0cyn8QVAAUoCEB-aDQESqg0CVVPIDQHSDbsCaHR0cHM6Ly93d3cuZWxhc3RpYy5jby9yZXNvdXJjZXMvc2VhcmNoL2Vib29rL2FpLXdvcmtmbG93cy1haS1hZ2VudHMtZnJvbS1hdXRvbWF0aW9uLXRvLWF1dG9ub215P3V0bV9jYW1wYWlnbj1HLURlbWFuZF9HZW4tQU1FUi1OQS1TZWFyY2gtRU4tUmV0YXJnZXRpbmctU0xHX01RTC1YJnV0bV9jb250ZW50PVF1aWNrLVF1ZXN0aW9uLVZpZXdlcnMmdXRtX3NvdXJjZT1nb29nbGUmdXRtX21lZGl1bT1jcGMmZGV2aWNlPWMmdXRtX3Rlcm09JnV0bV9pZD03MDFWdjAwMDAwaDlaWXNJQU0mZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0NTM4NzczMDMyuBP___________8BiBQCsBQDwBWBgIBA0BUB2BUB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF9uUmeUFwPkMuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIl6femcHNmAMVODTJAh2CpQcXEAEYAiAAEgIi8_D_BwE&num=2&cid=CAASqwHkaCFAg1OidNvW_7i2isU6E6OjlksZZjlLSSclobS0rfKPuWse7g09CtyKssM30oIWZJmKOk_xcVqeMDW2diNaxP_hVsTpa2yN0R38zlAZRPk5JiDEOYZjPLmU8w_pCgkm9jB3VCm7gwtpECF8cJ6S7XoY4NBvfcAPXUwrmidk4sULtQj9uxO4fg6q3SEXZQis9yrAJcU16fAxuJwB7valdNZWmYImV_goE-c&sig=AOD64_3eXq4gZDsYn9n80THxl8r0tPXCiw&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh4.googleusercontent.com/proxy/7zKqS6NrdsTa-3U0uqUc45PlG1Rs-h1v_SIk1gBD8299dZ33x62rSmBt44DYakk4noohcOQbL77dWyxhu7SjyuxINdkt_bAKHQsjKcGMlCA4tm1L542pWiqu5OXi_uNatw"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh4.googleusercontent.com/proxy/7zKqS6NrdsTa-3U0uqUc45PlG1Rs-h1v_SIk1gBD8299dZ33x62rSmBt44DYakk4noohcOQbL77dWyxhu7SjyuxINdkt_bAKHQsjKcGMlCA4tm1L542pWiqu5OXi_uNatw"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "Unlock your free Microsoft Copilot trial offer and experience all the benefits for 30 days",
+      "link": "https://www.youtube.com/watch?v=941ZCLQRbWg",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=941ZCLQRbWg",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CqARzwg0da5e-KLjopMYPgsueuAGv96jNiwGSh82MyhZkEAMgAGDJvt6GyKOQGYIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAHp6qL9Q6gDBMgDCqoExAJP0ARuA9iMVsWX4J2fxyeNQD_qNJ_KMG7gLQH4KSc_uv1roNtMREJwIcwR_E2f_ezyQCfmMscQ0J57mAl7PnUbN6GlUI4DTjqBH2yjIPJwFcL1eR6LQsHT_yX0I2KIox3URofykNl340WYapY2LWEB2QmIdXRiivbhG4sXNX1R8E5rb-OImZuDQNnJS7tbcWOzJtrCG8Cu_T-qZlkHBZZjMqpMC7yeXFTi2v3hSZRYw3CWNOXv3aP2wHOn_8mmWudQK4lGYRmWeXqudranihlNPVHjUhJob0ls2ZfNtrrwFWLx4sceCALSTSpsEoW9rFW9nHaQBpyn2aLTPBVfhntD4Vx_CdriveBiAotr0xgV31JZfBqvFd-F9UnYfwPr13J_64m9p4ooxyTN4PL6cS2NFFSNmrioI1b7o2A_u65u2-RsenyIBZP51OdakgUICBN4z4fngh-gBqEBgAfpovPcHpAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECkggLOTQxWkNMUVJiV2eoCAHSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRY0P3dmcHNmANgAZoJOGh0dHBzOi8vd3d3Lm1pY3Jvc29mdC5jb20vZW4tdXMvY29waWxvdC93b3JrL2luZGl2aWR1YWxzsQlKHne-0OHK2sgJF8gJjwHICcIByAmXAroLPggDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEDgAIBiAIFugMJdmlhdGx6YWFh0AsS4AsBogxFYiIKIGNvbS5taWNyb3NvZnQuYXp1cmVhdXRoZW50aWNhdG9yahoKGGNvbS5taWNyb3NvZnQuYXBwbWFuYWdlcngAiAEA0gwCEAHaDCYKCxDg6NOGkJCC5_wBEgIBAxoNGJP51OdaINbp56LlBUABSgIQH5oNARKqDQJVU8gNAdINygdodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjU3MjYwOC40MTAxMDM2WU9VVFVCRVZJQURWMzYwQVUvQjM2OTk0OTE4LjQ2MzE3NjI4NDtkY190cmtfYWlkPTY1NzY3NDg1ODtkY190cmtfY2lkPTI3MDc0Mjc1MjtkY19kYm1fdG9rZW49QU9qZUxORUFBQUE4Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUlrX25VNTFxb0FzLUg1NElmc0FLcHNQN3JBMEE3RUtIQV83SWRkbE5pNFFNa1hoTnlWbWh3TTg4QlFRPT07ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTs7ZGNfdHJhbnNwYXJlbnQ9MTtkY19ydWk9MTtkY19lcHM9QUhhczhjRFZpbHVIV0MzR0J6dkNXUTRua2o1NzZZVnRKY0dRcllVeDJ5NnltMzBMbkVud280ZDQxbWt3UFhPaXdaNHF2Q2RRcmtHQUF0bmtqZkNRbGc7ZXBzPUFIYXM4Y0RMUWs3UXJWdWZZVzZWY2tGZWJBeDRCM1R0ODA2dm4tMTF0c183S0VkNTVObHZmVXJ5ZTJVcU5Cd29ad3BxNFh0NTlMOHFWU0lXeTZDajNLSC1qWFU3dmk1WDEwY2ZsMlhxS0lyQkZRVHplMVk7Y2lkPUNBRVNtZ0hnOXFvQmtuaFdCVGptNWRGNWFYRktqTm5XZGNoeXRtOFd0Q2VJU21YWUc0Wm1mMTUxckE1cGQ2R1l5TFdKSVJaYjNoWnoxUERKZnBIekZ4VHl0YVgzcGJocEwxSUhMd19hTVFaSzFOdURjNF8tQjg3M3dMVmd1TnFrZ3hVS0NtS2tma0tEVUN1UG85VTFkSU5EMy1UcDlwWGVPVjY3TF9TV0dyVkgzMzhVRTdtWXpQcmUtSEwtTGhiZHNSaWkyckp3UGN1QWw3MFE2UVFCO2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS9lbi11cy9jb3BpbG90L3dvcmsvaW5kaXZpZHVhbHM_T0NJRD1BSURjbW1sNWFyam96bl9PTEFfMzY5OTQ5MThfNDYzMTc2Mjg0XzI3MDc0Mjc1MiZzaXRlSUQ9MTA2NTc5NTUmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0Mzc2NTg5NDU5sBOyi_0muBP___________8BsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF4QGIdHTHExeuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIl6femcHNmAMVODTJAh2CpQcXEAEYAyAAEgJrCPD_BwE&num=3&cid=CAASqwHkaCFAg1OidNvW_7i2isU6E6OjlksZZjlLSSclobS0rfKPuWse7g09CtyKssM30oIWZJmKOk_xcVqeMDW2diNaxP_hVsTpa2yN0R38zlAZRPk5JiDEOYZjPLmU8w_pCgkm9jB3VCm7gwtpECF8cJ6S7XoY4NBvfcAPXUwrmidk4sULtQj9uxO4fg6q3SEXZQis9yrAJcU16fAxuJwB7valdNZWmYImV_goE-c&ad_cpn=%5BCPN%5D&sig=AOD64_3ju84UB6OnxbN6fvsHSRuWo5hyeQ&ctype=110&video_id=941ZCLQRbWg&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Microsoft Copilot",
+        "thumbnail": "https://yt3.ggpht.com/proxy/QZsKF8uymkSSgcIQLIQR24pXjFAAm9dvPTDfUaFKTKVhufA2nyuKNgKVJ73VlYIcXjZEP9v4jeIWvI_odsUd2vLGbwu2LBXFzREk6wueOsaeosEuFlEckTDTqpmm9hHvSVQiZIKMrYJzz_HqIvZPEstVdqmRJvG1lrA307PP6MnUFR6Utes5ybs3BElWa4CfsoUiaChSBwkQDXJf0MefcdVXul4Z5ziGzUlo9MDI4y5V8ofhmMJC2VZqMKUUHkKMYci6=w68-h68-nd"
+      },
+      "description": "Microsoft Copilot first month free",
+      "thumbnail": {
+        "static": "https://tpc.googlesyndication.com/simgad/7385004385950086784"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "Type to create it, with new AI tools from Squarespace.",
+      "link": "https://www.youtube.com/watch?v=THTWc69K0c4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=THTWc69K0c4",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CD0CYwg0da5e-KLjopMYPgsueuAGK6fSxiwHqzeqtshawkB8QBCAAYMm-3obIo5AZggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAfClvdICqAMEyAMKqgTFAk_QBG4D2IxWxZfgnZ_HJ41AP-o0n8owbuAtAfgpJz-6_Wug20xEQnAhzBH8TZ_97PJAJ-YyxxDQnnuYCXs-dRs3oaVQjgNOOoEfbKMg8nAVwvV5HotCwdP_JfQjYoijHdRGh_KQ2XfjRZhqljYtYQHZCYh1dGKK9uEbixc1fVHwTmtv44iZm4NA2clLu1txY7Mm2sIbwK79P6pmWQcFlmMyqkwLvJ5cVOLa_eFJlFjDcJY05e_do_bAc6f_yaZa51AriUZhGZZ5eq52tqeKGU09UeNSEmhvSWzZl822uvAVLvrixxoIArAERFYPhb2sVb2cdpAGnJveotM8FTT4fWz_XH_pmmC-4GICi2uDho5Pa2LILII0f5lZIPkjuN9ydBP-OaELBwPlJMbzRpNQcTYCdo2WrBUlOu4Tdh27oHh30kFb3NCIBbqSqqJRkgUICBN4pPnhrQGgBqEBgAf42cKtAZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECkggLVEhUV2M2OUswYzSoCAHSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRY0P3dmcHNmANgAZoJN2h0dHBzOi8vd3d3LnNxdWFyZXNwYWNlLmNvbS93ZWJzaXRlcy9haS13ZWJzaXRlLWJ1aWxkZXKxCUcA2X2CmBZfyAkXyAmPAcgJwgHICZcCugs-CAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgLYAQOAAgGIAgW6Awl2aWF0bHphYWHQCxLgCwGiDFFiIAoeY29tLnNxdWFyZXNwYWNlLnNxdWFyZXNwYWNlYXBwaigKJmNvbS5zcXVhcmVzcGFjZS5hbmRyb2lkLnNxdWFyZXNwYWNlYXBweACIAQDSDAIQAdoMJgoLEJDUhJn7kJuSoQESAgEDGg0YupKqolEgusrchZ8FQAFKAhAfmg0BEqoNAlVTyA0B0g22CGh0dHBzOi8vYWQuZG91YmxlY2xpY2submV0L2RkbS90cmFja2Nsay9ONzE4Njc5LjMxNTlHT09HTEUvQjM0NDQ1NDg5LjQ1ODIzOTUzNztkY190cmtfYWlkPTY1MjY4MzY4NjtkY190cmtfY2lkPTI2NjQ4NTEwMTtkY19kYm1fdG9rZW49QU9qZUxORUFBQUE2Q2pNS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloTUl1cEtxb2xHb0FvUGd0UUt3QXRfQzhPVURRRHNRdTRDMEF1U0ZFMkdhQVZZUmF5VHlPeWFxY2RBPTtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xO2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0F1TlR6dXFiSER0cTRaSmljakw5Z3N3THlsNFBoRkhMSUFKV0dpaE9iMURNcDdPTEt1SVp6LUlGSmZtUDRhU3pqcm43VzhDUFkxWmJ6VjZnO2Vwcz1BSGFzOGNCamtkZUVRaE9OZVY3ejVLYndwY190cnMtZzFKR0UxemtuTTVTNWVFTjV4Q0syOEJ2bnUtOU90RTVNWXZaQVRONHdhMHNJMDVqbERFUUdjOHQwOEt5ejc2S3RWOHlSbXI3NkViYzBLdlFYdFE0O2NpZD1DQUVTbWdIZzlxb0JrbmhXQlRqbTVkRjVhWEZLak5uV2RjaHl0bThXdENlSVNtWFlHNFptZjE1MXJBNXBkNkdZeUxXSklSWmIzaFp6MVBESmZwSHpGeFR5dGFYM3BiaHBMMUlITHdfYU1RWksxTnVEYzRfLUI4NzN3TFZndU5xa2d4VUtDbUtrZmtLRFVDdVBvOVUxZElORDMtVHA5cFhlT1Y2N0xfU1dHclZIMzM4VUU3bVl6UHJlLUhMLUxoYmRzUmlpMnJKd1BjdUFsNzBRNlFRQjtkY19wdWJpZD02P2h0dHBzOi8vd3d3LnNxdWFyZXNwYWNlLmNvbS93ZWJzaXRlcy9haS13ZWJzaXRlLWJ1aWxkZXI_Y2hhbm5lbD12aWRlb19wcm9ncmFtbWF0aWMmc3ViY2hhbm5lbD1ONzE4Njc5LjMxNTlHT09HTEUmY2FtcGFpZ249MzQ0NDU0ODkmc3ViY2FtcGFpZ249NDU4MjM5NTM3XzY1MjY4MzY4NiZzb3VyY2U9MjY2NDg1MTAxJnV0bV9tZWRpdW09dmlkZW9fcHJvZ3JhbW1hdGljJnV0bV9zb3VyY2U9TjcxODY3OS4zMTU5R09PR0xFJnV0bV9jb250ZW50PSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjE4MTUyNjU1OTSwE-3p9Ca4E____________wGIFAGwFAPAFYGAgEDQFQHYFQGYFgGoFgHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXzYBTjhs5jVi6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIl6femcHNmAMVODTJAh2CpQcXEAEYBCAAEgIsG_D_BwE&num=4&cid=CAASqwHkaCFAg1OidNvW_7i2isU6E6OjlksZZjlLSSclobS0rfKPuWse7g09CtyKssM30oIWZJmKOk_xcVqeMDW2diNaxP_hVsTpa2yN0R38zlAZRPk5JiDEOYZjPLmU8w_pCgkm9jB3VCm7gwtpECF8cJ6S7XoY4NBvfcAPXUwrmidk4sULtQj9uxO4fg6q3SEXZQis9yrAJcU16fAxuJwB7valdNZWmYImV_goE-c&ad_cpn=%5BCPN%5D&sig=AOD64_0wtPoymgqBaItbjoPydbt5DgAPQg&ctype=110&video_id=THTWc69K0c4&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Squarespace",
+        "thumbnail": "https://yt3.ggpht.com/proxy/OV0yjYL3Kk9I_i7Omx09d9RPjt0_v4WbF7A4zOK17mKSTTLGS6IO5mPBrpBATxaPMOmf0MGg_Ub91n5qb0n0PLL_J9gidUb63dm9kE-Nwkg_7ZqLObNCs5G-E0YLi1MvkceqjxZndTLsAbHnJpP7OC_QAhOQZtbUFk8jZD838Uhn1Ibf0TfqBSYqRLc2WV7uen0op44FyOJoJOb0pAE2hP68C2i7Kf-ZIeH6Z7WWqDm3UWjzKA17dHtTZKxulgfXUtKJF44=w68-h68-nd"
+      },
+      "description": "Build a website, create images, and see how it shows up online, with Squarespace.",
+      "thumbnail": {
+        "static": "https://tpc.googlesyndication.com/simgad/2093598882664731748"
+      }
+    },
+    {
+      "position_on_page": 19,
+      "title": "Gemini API: Access Google's family of multimodal AI models with your API key",
+      "link": "https://www.youtube.com/watch?v=K5wH297944g",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=K5wH297944g",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CWV8swg0da5e-KLjopMYPgsueuAH12dXBiwG-stbUhRVkEAUgAGDJvt6GyKOQGYIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGu7_bPAqgDBKoEqAJP0ARuA9iMVsWX4J2fxyeNQD_qNJ_KMG7gLQH4KSc_uv1roNtMREJwIcwR_E2f_ezyQCfmMscQ0J57mAl7PnUbN6GlUI4DTjqBH2yjIPJwFcL1eR6LQsHT_yX0I2KIox3URofykNl340WYapY2LWEB2QmIdXRiivbhG4sXNX1R8E5rb-OImZuDQNnJS7tbcWOzJtrCG8Cu_T-qZlkHBZZjMqpMC7yeXFTi2v3hSZRYw3CWNOXv3aP2wHOn_8mmWudQK4lGYRmWeXqudranihlNPVHjUhJob0ls2ZfNtrrwFRLNmsceAAIzJ4N3pr5xh_eyDccptbXqyMcnWSxICZ5B900ObZhiiOrcoJxeBrkTOMlt4MQAp--JQXvjQajfUNSBTqVJt2aq84gF5__ym1eSBQwIEjCIx_f3vfuBziuSBQgIE3iZsamwAaAGVYAHupCJsAGQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAfVzhuoB77ZsQKoB7_ZsQKoB5UIqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQKSCAtLNXdIMjk3OTQ0Z6gIAdIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjQ_d2Zwc2YA2ABmgkjaHR0cHM6Ly9haXN0dWRpby5nb29nbGUuY29tL3dlbGNvbWWxCSjKkDX187jVyAkXyAmPAcgJkAHICcIBmAsBugs-CAMQBRgWIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgm6Awl2aWF0bHphYWHQCxKiDCVqHgocY29tLmdvb2dsZS5hbmRyb2lkLmFwcHMuYmFyZHgAiAEA0gwCEAHaDCUKChCQj47l6dfIp0USAgEDGg0Y5__ym1cg4N2LhdEFQAFKAhAfmg0BEqoNAlVTyA0B0g21AWh0dHBzOi8vYWlzdHVkaW8uZ29vZ2xlLmNvbS93ZWxjb21lP3V0bV9zb3VyY2U9UE1BWCZ1dG1fbWVkaXVtPWRpc3BsYXkmdXRtX2NhbXBhaWduPUNsb3VkLVNTLURSLUFJUy1GWTI2LWdsb2JhbC1wbWF4LTE3MTM1NzgmdXRtX2NvbnRlbnQ9cG1heCZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM0MTIzOTE5MTGwDqXb5OQYuBP___________8BiBQBsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwG6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIl6femcHNmAMVODTJAh2CpQcXEAEYBSAAEgLDgfD_BwE&num=5&cid=CAASqwHkaCFAg1OidNvW_7i2isU6E6OjlksZZjlLSSclobS0rfKPuWse7g09CtyKssM30oIWZJmKOk_xcVqeMDW2diNaxP_hVsTpa2yN0R38zlAZRPk5JiDEOYZjPLmU8w_pCgkm9jB3VCm7gwtpECF8cJ6S7XoY4NBvfcAPXUwrmidk4sULtQj9uxO4fg6q3SEXZQis9yrAJcU16fAxuJwB7valdNZWmYImV_goE-c&ad_cpn=%5BCPN%5D&sig=AOD64_0DVf-EFVLULbP6E_G5Q7awt_-tIQ&ctype=110&video_id=K5wH297944g&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D",
+      "channel": {
+        "name": "Google AI Studio",
+        "thumbnail": "https://yt3.ggpht.com/proxy/4BEsticMScpvghItFrfg-I96_BFSr6ehju4ZPKDvF1orJBDZ0pObi9sVKJ7J1L7a6sC9IYoBX6dQ_X3viNRVaRcBifPxWgZMkYffpKjEKgr9HKvEx5RoXZkh3JeFNql_2qIj7mCBXXFjrdGn330HYUiLVTgn1HvA95dPtab7hPamusMvh1Cjuel-sgkM0RyagVZXXDb85OJffdz5yb_vkA7UMR4i6uD9W1zt4lkmGqQHfavDn5YCCtblXZZyKWo7loxRfj4=w68-h68-nd"
+      },
+      "description": "Build with the Gemini API in Google AI Studio.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/K5wH297944g/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiDtPzQBhjg6gQg4KgB&rs=AOn4CLAGxmwnW7FfQjNLAcRR9KFUpQYBgg"
+      }
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 2,
+      "title": "CLAUDE CODE FULL KURS 3+ SAAT: Kur ve Sat (2026)",
+      "link": "https://www.youtube.com/watch?v=Xu2SIKz8B58",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=Xu2SIKz8B58",
+      "video_id": "Xu2SIKz8B58",
+      "channel": {
+        "name": "burhan kocabıyık",
+        "channel_id": "UC-lC0JVjzwjE-br2uBjn10w",
+        "link": "https://www.youtube.com/@burhan.kocabiyik",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/GutEa6LUg2Pg4uJwWEDUOfyhkenb1_boIFfWQFpgXEmoD_G4ObSXYf3Bs6WYrCPzDNugLOwu1Xs=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "6 ay önce",
+      "views": 264450,
+      "length": "3:06:23",
+      "description": "Bahsedilen tüm dosyalara ücretsiz erişin ⤵️ https://benburhan.gumroad.com/l/bsrxgi Yapay Zeka ile Otomasyon Kurulumu: ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiggt7TBhjg6gQg4KgB&rs=AOn4CLBDf1kZLSXyQCC8WQGRYoPtwrH7Pg",
+        "rich": "https://i.ytimg.com/an_webp/Xu2SIKz8B58/mqdefault_6s.webp?du=3000&sqp=CL7589gG&rs=AOn4CLAGEV7vPzdJuXC7D-suIx9RUlk_NA"
+      },
+      "chapters": [
+        {
+          "title": "Giriş",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_14133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDW6WOQXYmdqz976GfMn3pYK0OUKQ",
+          "time_start": 0
+        },
+        {
+          "title": "Cloud Code kurulumu",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_175000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDmB1DCLdfZsqXfg7sDXmAyr5a7xw",
+          "time_start": 150
+        },
+        {
+          "title": "Cloud Code neden önemli?",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_410133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCtuRIpr6HDSoYHeGKKBMUBpIL6wA",
+          "time_start": 397
+        },
+        {
+          "title": "Cloud MD dosyası ve ilk proje",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_718033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAKwf7fK26XGkTk1gFw95fU3yEfkw",
+          "time_start": 716
+        },
+        {
+          "title": "Komutlar, plugin'ler ve bağlantılar",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_1306866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDS-ztm0pF-x_ROAV7_RAd27GhEYA",
+          "time_start": 1280
+        },
+        {
+          "title": "Sıfırdan web uygulaması inşa etme",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_1680033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCn2CGCh4QH8GR6nrzjKbvewdnUgg",
+          "time_start": 1680
+        },
+        {
+          "title": "Yetenekler (Skills) ve ajan sistemi",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_2258900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBBbI7C_0BV_GPGbedpBobGpPnsdg",
+          "time_start": 2252
+        },
+        {
+          "title": "Sub-agent'ları sıfırdan kurma",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_2632066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCVxpS6DWt3A_3vGywRqccXLWdhHQ",
+          "time_start": 2630
+        },
+        {
+          "title": "MCP ve Connector'lar",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_2976600.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2DVoUy9GkPSVgmhEVvdKyQ7tZ0w",
+          "time_start": 2970
+        },
+        {
+          "title": "İş modelleri ve N8N",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_3102000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDIKs0c2i4CfQIo5Chb_Sd-MYZtow",
+          "time_start": 3074
+        },
+        {
+          "title": "Uygulama vs Otomasyon, B2B/B2C satış",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_3584900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBj2VQF6US5TmNahKT0nEj2HAfuUg",
+          "time_start": 3569
+        },
+        {
+          "title": "UGC video otomasyonu",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_3900000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCTaM4eq5c5WLcGbipBOzBc6tTKnw",
+          "time_start": 3886
+        },
+        {
+          "title": "Müşteri vakası: e-ticaret reklam sistemi",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_4207066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAQuEMqGDSfCytN7SmLznks0Ju3tQ",
+          "time_start": 4202
+        },
+        {
+          "title": "Ürün görseli hizmeti",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_4355900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAHh12IcQ42sCeQotKenSniFI67Yw",
+          "time_start": 4348
+        },
+        {
+          "title": "Sosyal medya içerik üretimi",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_4891900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBrZabysFp5xYxt5GVMIK6hbk1Vpw",
+          "time_start": 4875
+        },
+        {
+          "title": "YouTube ve kaydırmalı içerik sistemi",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_5260000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA3hg04WIaYrr41LEag07ngby5U5A",
+          "time_start": 5232
+        },
+        {
+          "title": "Sıfırdan müşteri bulma sistemi",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_6052000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDylrJKP0Xei6Hy6uJv3JCxu_BgpQ",
+          "time_start": 6052
+        },
+        {
+          "title": "Apify ile müşteri çıkarma",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_6175133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCA4rXGDPvvqrGXxFEPqcrAPZsemQ",
+          "time_start": 6158
+        },
+        {
+          "title": "Gmail bağlantısı ve lead toplama",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_6508033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAjFw44bhjQYz2rd_BvW7n_u7jwFQ",
+          "time_start": 6503
+        },
+        {
+          "title": "Routines: GitHub ve buluta deploy",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_7326133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA3ZaZHcJGuxuP_-LxeccL87L5GVQ",
+          "time_start": 7326
+        },
+        {
+          "title": "Modal.com'a 7/24 deploy",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_7530700.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAHBKr-wq-wy7y0x1zXN62eA1-ogw",
+          "time_start": 7516
+        },
+        {
+          "title": "Müşteri projelerinde çalışma yöntemi",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_7981200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2t-oZQ4TVX-rFWRLgcpMzEMHVJg",
+          "time_start": 7958
+        },
+        {
+          "title": "Vaka: 120.000 müşteri segmentasyonu",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_8031166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBpCI5RqrWKyuq9N2RD7fRYcRRXOA",
+          "time_start": 8024
+        },
+        {
+          "title": "B2C uygulama (UGC motoru)",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_8270900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBuRnnXWCXhhiUgOhAof1xQtZkdIg",
+          "time_start": 8252
+        },
+        {
+          "title": "Fiyatlandırma stratejisi (LTV/CAC)",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_8597833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA0LYj7rkwR9u200BOihvhZ8hg-ZQ",
+          "time_start": 8588
+        },
+        {
+          "title": "Viral içerik bulma uygulaması",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_9139100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB_ibtZAx9oM8LhoH5HcxQi0_6lwg",
+          "time_start": 9113
+        },
+        {
+          "title": "SaaS pazarının büyümesi",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_9370066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDXsDPTTe6ee4Yqn9zWMes4k5RNiA",
+          "time_start": 9347
+        },
+        {
+          "title": "En çok kullandığım yetenekler",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_9490000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA0mwZqlttmZA4Oq0t-XXUkSvdoeQ",
+          "time_start": 9474
+        },
+        {
+          "title": "Vaka: SEO ile müşteri bulma",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_9810333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBfxo2w54xFio8jjzRwGOGTEeWdUw",
+          "time_start": 9797
+        },
+        {
+          "title": "Ajan sistemleri (GOAT, Hermes, Paper Clip)",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_10148333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCjUy6xrtxSMcruCdLW8nMv-kcAUA",
+          "time_start": 10131
+        },
+        {
+          "title": "Sıfırdan başarıya yol haritası",
+          "thumbnail": "https://i.ytimg.com/vi/Xu2SIKz8B58/hqdefault_10351033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAvfGL-Ohe1A2Lh7ed9YXn9gXgtRw",
+          "time_start": 10339
+        }
+      ]
+    },
+    {
+      "position_on_page": 3,
+      "title": "CLAUDE CODE FULL KURS 2 SAAT: Kur ve Sat (2026)",
+      "link": "https://www.youtube.com/watch?v=qm0ZlYezt1Q",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=qm0ZlYezt1Q",
+      "video_id": "qm0ZlYezt1Q",
+      "channel": {
+        "name": "burhan kocabıyık",
+        "channel_id": "UC-lC0JVjzwjE-br2uBjn10w",
+        "link": "https://www.youtube.com/@burhan.kocabiyik",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/GutEa6LUg2Pg4uJwWEDUOfyhkenb1_boIFfWQFpgXEmoD_G4ObSXYf3Bs6WYrCPzDNugLOwu1Xs=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "9 ay önce",
+      "views": 362508,
+      "length": "2:05:07",
+      "description": "Bahsedilen tüm dosyalara ücretsiz erişin ⤵️ https://benburhan.gumroad.com/l/bsrxgi DOA'ya katıl, ilk müşterini bul: ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/qm0ZlYezt1Q/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiH9rfNBhjg6gQg4KgB&rs=AOn4CLBq0Ibz_ePcDfacPGgHkfxdqizLtg",
+        "rich": "https://i.ytimg.com/an_webp/qm0ZlYezt1Q/mqdefault_6s.webp?du=3000&sqp=CODt89gG&rs=AOn4CLDE-ASSeeXNRetizoV-775P8ifbtQ"
+      },
+      "chapters": [
+        {
+          "title": "Giriş: Claude Code ile Geleceğe Yatırım",
+          "thumbnail": "https://i.ytimg.com/vi/qm0ZlYezt1Q/hqdefault_14166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCMdFbjzcveMJ4vQGsCzrIzjuRfMg",
+          "time_start": 0
+        },
+        {
+          "title": "Bölüm 1: Cloud Code Temelleri ve Kurs İçeriği",
+          "thumbnail": "https://i.ytimg.com/vi/qm0ZlYezt1Q/hqdefault_97000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOHIYPDzuqBGlqlFZSTbgOI-HUeA",
+          "time_start": 70
+        },
+        {
+          "title": "Bölüm 2: Kurulum, Abonelik ve Başlangıç Ayarları",
+          "thumbnail": "https://i.ytimg.com/vi/qm0ZlYezt1Q/hqdefault_572266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD1PaPFTAHHEgX_juwyDkEPZAka_Q",
+          "time_start": 571
+        },
+        {
+          "title": "Bölüm 3: Terminal Kullanımı ve VS Code Terminolojisi",
+          "thumbnail": "https://i.ytimg.com/vi/qm0ZlYezt1Q/hqdefault_1085833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBFVr4rY3s1gMQDDTyISyDM09_RmA",
+          "time_start": 1080
+        },
+        {
+          "title": "Bölüm 4: Proje Beyni: CLAUDE.md ve Hafıza Yönetimi",
+          "thumbnail": "https://i.ytimg.com/vi/qm0ZlYezt1Q/hqdefault_1319866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAAtK2Sj4O1fwQ6UBiSzTPwJBh1Ow",
+          "time_start": 1300
+        },
+        {
+          "title": "Bölüm 5: Web Uygulaması Geliştirme: İlk Projeye Başlangıç",
+          "thumbnail": "https://i.ytimg.com/vi/qm0ZlYezt1Q/hqdefault_2109133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCnpsYOKREpf-9jMUTedltW4OqNig",
+          "time_start": 2098
+        },
+        {
+          "title": "Bölüm 6: Claude Code Özellikleri ve Verimli Kodlama",
+          "thumbnail": "https://i.ytimg.com/vi/qm0ZlYezt1Q/hqdefault_2908100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLABe9HoZx014K0DqdB2LP3H9ccNAA",
+          "time_start": 2904
+        },
+        {
+          "title": "Bölüm 7: Cloud İçerisinde Aksiyon ve Debugging",
+          "thumbnail": "https://i.ytimg.com/vi/qm0ZlYezt1Q/hqdefault_3241100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCaHQbaJVCXPX7BzG71zl5Usgmpbg",
+          "time_start": 3237
+        },
+        {
+          "title": "Bölüm 8: Skills: Yeni Yetenekler Ekleme",
+          "thumbnail": "https://i.ytimg.com/vi/qm0ZlYezt1Q/hqdefault_3720933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDneOrbZVTMGDhWMaWBB_smG-TtiA",
+          "time_start": 3706
+        },
+        {
+          "title": "Bölüm 9: MCP (Model Context Protocol) ve Araç Entegrasyonu",
+          "thumbnail": "https://i.ytimg.com/vi/qm0ZlYezt1Q/hqdefault_4147200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAp2yo43K0TilTkOisZ-ZS5aCo1qg",
+          "time_start": 4130
+        },
+        {
+          "title": "Bölüm 10: Chrome'da Claude Code ve Arayüz Testleri",
+          "thumbnail": "https://i.ytimg.com/vi/qm0ZlYezt1Q/hqdefault_4557033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAR53ncz_7rJ7m-RVOx3vs51MTrPQ",
+          "time_start": 4552
+        },
+        {
+          "title": "Bölüm 11: Sub-Agent ve Ajan Takımları Kurma",
+          "thumbnail": "https://i.ytimg.com/vi/qm0ZlYezt1Q/hqdefault_4905433.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCiq9YlA34_5rpWtRCCNpBcOH5kHA",
+          "time_start": 4885
+        },
+        {
+          "title": "Bölüm 12: Git Worktrees ve Versiyon Yönetimi",
+          "thumbnail": "https://i.ytimg.com/vi/qm0ZlYezt1Q/hqdefault_5534033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDKMq0pt4MBiu4j21TaHuWzfX3D9Q",
+          "time_start": 5529
+        },
+        {
+          "title": "Bölüm 13: Pluginler ve Extensionlar ile Güçlendirme",
+          "thumbnail": "https://i.ytimg.com/vi/qm0ZlYezt1Q/hqdefault_5954400.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD8Jpl0fG2v_lmUtW_xtBTQuX0Hzw",
+          "time_start": 5944
+        },
+        {
+          "title": "Bölüm 14: Uygulamayı Canlıya Alma ve Deployment",
+          "thumbnail": "https://i.ytimg.com/vi/qm0ZlYezt1Q/hqdefault_6510033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBxFASdYy59KcFg05Mm0uj4X7aa9g",
+          "time_start": 6489
+        },
+        {
+          "title": "Bölüm 15: Kurs Özeti ve Gelecek Vizyonu",
+          "thumbnail": "https://i.ytimg.com/vi/qm0ZlYezt1Q/hqdefault_7225000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC0SOvl5HQiy4ij3Hp_IgjVCzuiZA",
+          "time_start": 7215
+        }
+      ]
+    },
+    {
+      "position_on_page": 5,
+      "title": "Claude'a Nereden BAŞLAMALISIN ? - Sıfırdan Claude ve Claude Code",
+      "link": "https://www.youtube.com/watch?v=U7S1rhUMo4s",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=U7S1rhUMo4s",
+      "video_id": "U7S1rhUMo4s",
+      "channel": {
+        "name": "YUSUF",
+        "channel_id": "UCvtcSlWVG8Rwn6DynTw7oGA",
+        "link": "https://www.youtube.com/@YUSUF1",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/N_syNgyOXO0tQbdObnaKiuum6itKWLLDv2MLOHpsIParWw1ZOHPXEux1HAJjP_I9tdG0f-NM=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "8 gün önce",
+      "views": 39483,
+      "length": "11:49",
+      "description": "Claude'a Sıfırdan Başla ücretsiz eğitim seti ➡️ https://itobe.com/community/ai-game-club Merhaba, ben Yusuf! Videolarımın ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/U7S1rhUMo4s/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiI_cXYBhjg6gQg4KgB&rs=AOn4CLCdTNQPMjZwhL_t5IZMIWeOpnvB9w",
+        "rich": "https://i.ytimg.com/an_webp/U7S1rhUMo4s/mqdefault_6s.webp?du=3000&sqp=CKHk89gG&rs=AOn4CLAiAYHhUjOJ_U8U_gZlerCnsf-u7Q"
+      }
+    },
+    {
+      "position_on_page": 6,
+      "title": "Claude Code Eğitimi: 33 Dakikada Sıfırdan Öğren | Claude Code Nasıl Kullanılır?",
+      "link": "https://www.youtube.com/watch?v=x5CyhtC5f1Q",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=x5CyhtC5f1Q",
+      "video_id": "x5CyhtC5f1Q",
+      "channel": {
+        "name": "Ömer Göçmen | Yapay Zeka & Otomasyon",
+        "channel_id": "UCaRvIDBtMJ687xSLPxLOS2Q",
+        "link": "https://www.youtube.com/@omergcmen",
+        "thumbnail": "https://yt3.ggpht.com/TwztRkq6R9rQ0-0I7WfFAPZsifmQwyOI5P-YzHxQV_5ARVgQycJutZV-tptLDzTjklq1A-o7Cg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "13 gün önce",
+      "views": 25808,
+      "length": "32:48",
+      "description": "Claude Code eğitimi: sadece 33 dakikanı ayır, Claude Code'u sıfırdan ve güncel haliyle öğren. Claude Code nasıl kullanılır, hangi ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj5yavYBhjg6gQg4KgB&rs=AOn4CLBQ1Ws8Zvy6ADzclrLMOAL3mrtXXw",
+        "rich": "https://i.ytimg.com/an_webp/x5CyhtC5f1Q/mqdefault_6s.webp?du=3000&sqp=CNyP9NgG&rs=AOn4CLBoQCojX19dh0acwF2ZZwktsg3egg"
+      },
+      "chapters": [
+        {
+          "title": "Claude Code eğitimi: bu videoda neler var?",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_30000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDo_-XOPj6YhWI888nhHYKdxocr2w",
+          "time_start": 0
+        },
+        {
+          "title": "Claude Code masaüstü uygulaması: sohbet ve kod farkı",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_108166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDgJfs_xOt5G0Lv08bOFokAV65hQA",
+          "time_start": 94
+        },
+        {
+          "title": "Claude Code modelleri: Opus 5.5 ve Fable 5.2 maliyet testi",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_217266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBSIYrYW40PCmlZmfAfvQkh2IuPdA",
+          "time_start": 194
+        },
+        {
+          "title": "Claude Code çaba seviyesi: ekstra yüksek gerçekten gerekli mi?",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_297833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD-CyhvbJ7COeNbmCGABtngsb1PvA",
+          "time_start": 275
+        },
+        {
+          "title": "Claude Code'da klasör, yerel ve bulut ortam seçimi",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_375933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCyiSXd4wqdUSuybvszztDQ9JNdvA",
+          "time_start": 358
+        },
+        {
+          "title": "Claude Code izin modları ve planlama modu",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_430933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD__V2ZHZWWbIIjBWF--Z5Jyg3ofw",
+          "time_start": 418
+        },
+        {
+          "title": "CLAUDE.md dosyası: ana kurallar ve proje kuralları",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_522133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCYcA0sBNgyI-MxEBvqCKmph9f2BQ",
+          "time_start": 521
+        },
+        {
+          "title": "Claude Code'a UI UX Pro Max skill kurulumu",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_619866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCpZFybN-I96_HEXUuZbDimjKo25A",
+          "time_start": 605
+        },
+        {
+          "title": "Claude Code bağlam penceresi ve bağdaştırıcılar (MCP)",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_749766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA02ASbRnfr9TRfyt0hBJG_nkiyjQ",
+          "time_start": 725
+        },
+        {
+          "title": "Claude Code ayarları: çıktı stili, eklentiler, kullanım",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_880766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB50DNNEgJm6z_4CxpCaTzI3_9Yjw",
+          "time_start": 868
+        },
+        {
+          "title": "Claude Code projeler: bilgisayar kapalıyken bulutta geliştirme",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_997333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBMFk9IdTJakl2XMy0pwEuqSrYvjA",
+          "time_start": 989
+        },
+        {
+          "title": "Claude Code yapıtlar ve tasarım sistemi oluşturma",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_1059133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCV6F5JdSe1LpTSstkRplL7c_0aNg",
+          "time_start": 1058
+        },
+        {
+          "title": "Claude Code zamanlanmış görevler ile otomasyon",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_1307233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBl_g4hXJv8len8_wpFTlb3zNLSdg",
+          "time_start": 1280
+        },
+        {
+          "title": "Claude Code ile veri kaydı: Supabase mi Firebase mi?",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_1373366.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA3vJzw_EvExzL6hPJH8imwqhmg5w",
+          "time_start": 1356
+        },
+        {
+          "title": "Claude Code'un yaptığı otel sitesi: ilk tasarım",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_1507300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBs_nDNq7OycVEB8jSus8Z8THxcIA",
+          "time_start": 1493
+        },
+        {
+          "title": "Claude Code alt ajanlar (sub agent) ile paralel iş",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_1592866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAs3dUDaiX9PxMxsGDinTHdyH4k1A",
+          "time_start": 1585
+        },
+        {
+          "title": "Claude Code /advisor komutu: Sonnet çalışır, Fable yönetir",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_1713833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-3yU6WGtSNPFR6GEDEdqlXITVYw",
+          "time_start": 1685
+        },
+        {
+          "title": "5 Claude Code alt ajanı aynı odada oyun oynuyor",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_1824166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAjMin9k6YeUfFdyJpQnA4b6RFjPg",
+          "time_start": 1801
+        },
+        {
+          "title": "Claude Code ile rezervasyon ve admin paneli olan dinamik site",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_1854066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB1FU9FYsugK-BSeC3nLKG8HvxiGw",
+          "time_start": 1840
+        },
+        {
+          "title": "Firebase Firestore'da kayıtlar ve kullanıcılar",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_1912066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBBcIp7QGFarT0UE5YR98DAnQZsLw",
+          "time_start": 1904
+        },
+        {
+          "title": "Claude Code eğitimi kapanış",
+          "thumbnail": "https://i.ytimg.com/vi/x5CyhtC5f1Q/hqdefault_1958833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBPJnknlOLFSdCTCXMgQiX5L9vMNg",
+          "time_start": 1949
+        }
+      ]
+    },
+    {
+      "position_on_page": 8,
+      "title": "CLAUDE CODE FULL KURS 1.5 SAAT: 0'dan başla tüm sistemi öğren",
+      "link": "https://www.youtube.com/watch?v=wjvUIPylcy0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=wjvUIPylcy0",
+      "video_id": "wjvUIPylcy0",
+      "channel": {
+        "name": "Esad Kılıç",
+        "channel_id": "UCxMqPdLkDoM_pMxfyPYg6xg",
+        "link": "https://www.youtube.com/@esadcom",
+        "thumbnail": "https://yt3.ggpht.com/ixwpl_4JcN_XUH6Vsx8OnkofC89ZDd95CDvv839Y0Vdk_UvOwmlSc-rVrKkzlMeZO9qYg5zP=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "8 ay önce",
+      "views": 38706,
+      "length": "1:28:07",
+      "description": "Bu videoda 0'dan Claude Code'un tüm sisteminin üzerinden geçtik! Kendi sistemini kurmak ve ilk gelirini kazanmak için buradan ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/wjvUIPylcy0/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgito7XOBhjg6gQg4KgB&rs=AOn4CLCA7rN4Hk6eqKWPCvh9jimaml-8Uw",
+        "rich": "https://i.ytimg.com/an_webp/wjvUIPylcy0/mqdefault_6s.webp?du=3000&sqp=CK7589gG&rs=AOn4CLB9VI1rR4QzpatnohJsbYOl1lGTEg"
+      }
+    },
+    {
+      "position_on_page": 9,
+      "title": "CLAUDE CODE FULL KURS v2.0: 0'dan ajan sistemlerini öğren",
+      "link": "https://www.youtube.com/watch?v=4HvhtlTAMMg",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=4HvhtlTAMMg",
+      "video_id": "4HvhtlTAMMg",
+      "channel": {
+        "name": "Esad Kılıç",
+        "channel_id": "UCxMqPdLkDoM_pMxfyPYg6xg",
+        "link": "https://www.youtube.com/@esadcom",
+        "thumbnail": "https://yt3.ggpht.com/ixwpl_4JcN_XUH6Vsx8OnkofC89ZDd95CDvv839Y0Vdk_UvOwmlSc-rVrKkzlMeZO9qYg5zP=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "6 ay önce",
+      "views": 32426,
+      "length": "1:19:14",
+      "description": "Bu videoda 0'dan Claude Code'un tüm sisteminin üzerinden geçtik! Kendi sistemini kurmak ve ilk gelirini kazanmak için buradan ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/4HvhtlTAMMg/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiezpXRBhjg6gQg4KgB&rs=AOn4CLBw7hfwjX4T9wAJDeXBHTWerVFzkw",
+        "rich": "https://i.ytimg.com/an_webp/4HvhtlTAMMg/mqdefault_6s.webp?du=3000&sqp=COiI9NgG&rs=AOn4CLDhyEyr_QgBt14UF9ZSWQ3MmVD-ZQ"
+      }
+    },
+    {
+      "position_on_page": 10,
+      "title": "Claude Code'un Kuralları Değişti: Yeni 5 Kural",
+      "link": "https://www.youtube.com/watch?v=Ru5vtumHM1U",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=Ru5vtumHM1U",
+      "video_id": "Ru5vtumHM1U",
+      "channel": {
+        "name": "Mert Durmazer",
+        "channel_id": "UCCtwhjWO0NGOAhWOgv3DKFA",
+        "link": "https://www.youtube.com/@DigitalAcademyTurkiye",
+        "thumbnail": "https://yt3.ggpht.com/AL5hSwitBAvbGYpG4NUSCsDyDCALGLL8u_EZSrqDAlzSQm7kA3qY7rRNJZxURttGhXNweoPHOg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 hf. önce",
+      "views": 18602,
+      "length": "12:26",
+      "description": "Topluluğa katıl, ilk müşterini garantile: https://www.skool.com/otomasyon ➡️ Tüm yapay zeka ajanı kurs kaynaklarını %100 ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/Ru5vtumHM1U/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjujpLYBhjg6gQg4KgB&rs=AOn4CLCW0hJyHblCejOtqmqoCE18Dk71Cw",
+        "rich": "https://i.ytimg.com/an_webp/Ru5vtumHM1U/mqdefault_6s.webp?du=3000&sqp=CJLz89gG&rs=AOn4CLAJlUT66toyAnGS5CuqenILVD7esw"
+      },
+      "chapters": [
+        {
+          "title": "Ekip tavsiyelerini değiştirdi",
+          "thumbnail": "https://i.ytimg.com/vi/Ru5vtumHM1U/hqdefault_4266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAtRtW5MdwVmHnptq-X8oveNqupSg",
+          "time_start": 0
+        },
+        {
+          "title": "Eskiden bizim yaptığımız beş iş",
+          "thumbnail": "https://i.ytimg.com/vi/Ru5vtumHM1U/hqdefault_53166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCuK5qcsWhI1g65aqM8dj0dXGIPpQ",
+          "time_start": 44
+        },
+        {
+          "title": "1. CLAUDE.md'de ne kalır?",
+          "thumbnail": "https://i.ytimg.com/vi/Ru5vtumHM1U/hqdefault_104133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBwFefNuCFnFJ-jASXYXmehpvf0cg",
+          "time_start": 81
+        },
+        {
+          "title": "Talimat denetimi: komut ne dedi?",
+          "thumbnail": "https://i.ytimg.com/vi/Ru5vtumHM1U/hqdefault_107900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAv09BsO_Hsvd7hpyFxNb06moXIbA",
+          "time_start": 107
+        },
+        {
+          "title": "2. Her komutu onaylamak zorunda mıyım?",
+          "thumbnail": "https://i.ytimg.com/vi/Ru5vtumHM1U/hqdefault_189933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCRYsfM3-M0og_K-Tlq4_aMuRu6fA",
+          "time_start": 173
+        },
+        {
+          "title": "Auto mode'u denedim",
+          "thumbnail": "https://i.ytimg.com/vi/Ru5vtumHM1U/hqdefault_209966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDDaSKJkxSzqAkiZURL2w2kdE07-g",
+          "time_start": 208
+        },
+        {
+          "title": "3. Claude'un asla yapmaması gereken ne?",
+          "thumbnail": "https://i.ytimg.com/vi/Ru5vtumHM1U/hqdefault_277166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDzMy0q8Y94TL12K2RjJXvP6JD9Jw",
+          "time_start": 262
+        },
+        {
+          "title": "Yasak kuralı: önce ve sonra",
+          "thumbnail": "https://i.ytimg.com/vi/Ru5vtumHM1U/hqdefault_312066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDoPQx59oK5-z9dTvXXeRrTh4s8eQ",
+          "time_start": 302
+        },
+        {
+          "title": "4. Testim çalışırken ne okuyor?",
+          "thumbnail": "https://i.ytimg.com/vi/Ru5vtumHM1U/hqdefault_358333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCkudkEZMj6I83Hp3JoY9lfthgVLA",
+          "time_start": 330
+        },
+        {
+          "title": "Kum havuzu: önce ve sonra",
+          "thumbnail": "https://i.ytimg.com/vi/Ru5vtumHM1U/hqdefault_378266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC6_mZzKms59HleiiXlIhFiZ4wuLQ",
+          "time_start": 377
+        },
+        {
+          "title": "5. Bitti dediğinde gerçekten bitti mi?",
+          "thumbnail": "https://i.ytimg.com/vi/Ru5vtumHM1U/hqdefault_451066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBLX29b-oGmLZIQay2yVZTZumRoOA",
+          "time_start": 424
+        },
+        {
+          "title": "Kanca: çıkış kodu 1 ve 2",
+          "thumbnail": "https://i.ytimg.com/vi/Ru5vtumHM1U/hqdefault_464866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBR-I3yhlMfP9YH74n4DykKSYNFIw",
+          "time_start": 454
+        },
+        {
+          "title": "Oturumu kim başlatacak?",
+          "thumbnail": "https://i.ytimg.com/vi/Ru5vtumHM1U/hqdefault_509033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAfzSkweJ8hp2cm0lmX0udbK9satw",
+          "time_start": 500
+        },
+        {
+          "title": "Toparlama ve benim görüşüm",
+          "thumbnail": "https://i.ytimg.com/vi/Ru5vtumHM1U/hqdefault_547066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAMhtwQcoWhmgghrP7Fi68_-OXC_w",
+          "time_start": 536
+        }
+      ]
+    },
+    {
+      "position_on_page": 11,
+      "title": "30 Dakikada Claude Code Eğitimi | İLK AJANINI KUR.",
+      "link": "https://www.youtube.com/watch?v=j1_Emk-8mz0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=j1_Emk-8mz0",
+      "video_id": "j1_Emk-8mz0",
+      "channel": {
+        "name": "Fatih Demirel",
+        "channel_id": "UCeV4loGiv5O6N5JYSvYLfJw",
+        "link": "https://www.youtube.com/@fatihdemirelai",
+        "thumbnail": "https://yt3.ggpht.com/qhRM7lixInMUhAQXMqUWzDxPzmz4ZDYVvDRHDr-6YcNsubTmwI_2IVPafpj7zzKfBFX-3Nt3aQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 hf. önce",
+      "views": 68844,
+      "length": "31:36",
+      "description": "Bu videoda Claude Code'u sıfırdan kurup en önemli özelliklerini tek tek gerçek bir örnekle kullanıyorum: model ve efor, iyi prompt, ...",
+      "extensions": [
+        "Altyazılar"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/j1_Emk-8mz0/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiv0q3YBhjg6gQg4KgB&rs=AOn4CLA8OtPLhTUJwES7QZz0N9wL3peW6g",
+        "rich": "https://i.ytimg.com/an_webp/j1_Emk-8mz0/mqdefault_6s.webp?du=3000&sqp=CJWE9NgG&rs=AOn4CLBQORL9bgFJ4koLW_fyibYvAEUvwg"
+      },
+      "chapters": [
+        {
+          "title": "Giriş",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_3000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBrUDpm2iCyX2uqATMGoQoVGU-SXw",
+          "time_start": 0
+        },
+        {
+          "title": "Başlarken",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_146966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAWXnIACr2YIshCODdkEj7hvfSv9A",
+          "time_start": 120
+        },
+        {
+          "title": "İlk oturum",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_267866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCq_q-WrmGSZf13u0tBknI1iGGxmw",
+          "time_start": 246
+        },
+        {
+          "title": "Model ve efor",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_366766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDP0ARfQP8wRX167hnM9On9cPTlFw",
+          "time_start": 355
+        },
+        {
+          "title": "Çalışma modları",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_464233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAbqMBYLTWieaLulxZ65MXDUNzeZA",
+          "time_start": 441
+        },
+        {
+          "title": "İyi prompt",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_521200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCYoLZYdZugXmSPWS4MXBZH6EBBlw",
+          "time_start": 517
+        },
+        {
+          "title": "Claude'a göstermek",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_684166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDHnD0XuqcFGVi4ex-AJPHnkyVIKg",
+          "time_start": 678
+        },
+        {
+          "title": "Araştırma",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_749133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA--_W8c7LOgV4g4d5FBqtAZKFYWA",
+          "time_start": 734
+        },
+        {
+          "title": "Hafıza",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_845100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLChP-rMV2_F3imANbOKJyBQhtZ05w",
+          "time_start": 816
+        },
+        {
+          "title": "MCP",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_947066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAzfi1kTcJdUDl8_lxiXipR2Bn-tA",
+          "time_start": 942
+        },
+        {
+          "title": "API",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_1079533.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA3FBDFWOv0xg7PWuFfskw-BojsCA",
+          "time_start": 1050
+        },
+        {
+          "title": "CLI",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_1178066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLATY357gDCMkXUvK096z5udiEYn-g",
+          "time_start": 1171
+        },
+        {
+          "title": "GitHub",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_1232100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLABzJhirnwEA4VcCMW1kbiZk_SEYw",
+          "time_start": 1232
+        },
+        {
+          "title": "Site yayını",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_1312966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC40gS7AhgPvraCYK7Rv6m3lmAlig",
+          "time_start": 1310
+        },
+        {
+          "title": "Skill",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_1391000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDXxTaAwRwPb6Ym3zP6e79P1oi9UQ",
+          "time_start": 1391
+        },
+        {
+          "title": "Ajanlar",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_1497933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBwFgLqIsPAeP2h0cG5h-nT2TydnA",
+          "time_start": 1491
+        },
+        {
+          "title": "Rutinler",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_1635900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDjy6co0HW_ZML-H4xN-Sq2nPAIXg",
+          "time_start": 1606
+        },
+        {
+          "title": "Context ve limit",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_1677800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBkjey9eeZkUqj5BsZip6bTysoJ4A",
+          "time_start": 1671
+        },
+        {
+          "title": "Kapanış",
+          "thumbnail": "https://i.ytimg.com/vi/j1_Emk-8mz0/hqdefault_1754766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAvca3TkTEJe54ACoCYCutq4JZoDg",
+          "time_start": 1740
+        }
+      ]
+    },
+    {
+      "position_on_page": 12,
+      "title": "Claude Code 6 Seviyede Öğren: Kodlamadan Yazılım Yap",
+      "link": "https://www.youtube.com/watch?v=s2KVJirRoRs",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=s2KVJirRoRs",
+      "video_id": "s2KVJirRoRs",
+      "channel": {
+        "name": "İsa Nurdoğdu",
+        "channel_id": "UCm-y1LbSTb46c22u1fdpKSQ",
+        "link": "https://www.youtube.com/@isanurdogdu",
+        "thumbnail": "https://yt3.ggpht.com/0-wOY_8M-QlvSiR8Xy3neWQjlyXeTbhSkX9kKQms_BeLg14-yGkwieYwEH581YgzegW5Skf6vAo=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "8 ay önce",
+      "views": 131019,
+      "length": "1:08:53",
+      "description": "AI ile işini büyüt → https://operiqo.com 00:00 Giriş 01:27 Seviye 0: Claude Code Nedir ? Kurulum, Maliyet ve Temel Komutlar ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/s2KVJirRoRs/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjNrKPOBhjg6gQg4KgB&rs=AOn4CLBh-cBqZMAQo1B0xAJ5GAP3y9TBjQ",
+        "rich": "https://i.ytimg.com/an_webp/s2KVJirRoRs/mqdefault_6s.webp?du=3000&sqp=CPfc89gG&rs=AOn4CLA1d4ZPyc-8Km3LwNEWrtgxsxX1Ng"
+      },
+      "chapters": [
+        {
+          "title": "Giriş",
+          "thumbnail": "https://i.ytimg.com/vi/s2KVJirRoRs/hqdefault_26000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBO_t1paVXTk23_FmVwwGBt_eVEqg",
+          "time_start": 0
+        },
+        {
+          "title": "Seviye 0: Claude Code Nedir ? Kurulum, Maliyet ve Temel Komutlar",
+          "thumbnail": "https://i.ytimg.com/vi/s2KVJirRoRs/hqdefault_87233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCPwxCyuTNbP0T3Mo23Cn1Z6G9rZQ",
+          "time_start": 87
+        },
+        {
+          "title": "Seviye 1: Komutçu — Claude'a Komut Vermek",
+          "thumbnail": "https://i.ytimg.com/vi/s2KVJirRoRs/hqdefault_1122800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDJ4AorUN6g9rQxZC0EYuYY91WHwQ",
+          "time_start": 1120
+        },
+        {
+          "title": "Seviye 2: Planlayıcı — Claude ile Plan Yapmak",
+          "thumbnail": "https://i.ytimg.com/vi/s2KVJirRoRs/hqdefault_1454866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCudRaxdaOzESheVVeFtbcdg2srBw",
+          "time_start": 1425
+        },
+        {
+          "title": "Seviye 3: Bağlam Mühendisi — Claude Token Yönetimi",
+          "thumbnail": "https://i.ytimg.com/vi/s2KVJirRoRs/hqdefault_1906066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBs6Ri6va7XgnXLWkbN9yJUz2JBpA",
+          "time_start": 1905
+        },
+        {
+          "title": "Seviye 4: Araç Ustası — MCP ve Dış Araç Bağlantısı",
+          "thumbnail": "https://i.ytimg.com/vi/s2KVJirRoRs/hqdefault_2553866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAr5-Byy0iVmBphb4xRy47VNyIzwA",
+          "time_start": 2539
+        },
+        {
+          "title": "Seviye 5: Yetenekli Usta — Skills ile Özelleştirme",
+          "thumbnail": "https://i.ytimg.com/vi/s2KVJirRoRs/hqdefault_3061100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC0odhIAh2qoj0adG1-b7JukHjEJw",
+          "time_start": 3037
+        },
+        {
+          "title": "Seviye 6: Orkestratör — Çoklu Agent Kurulumu",
+          "thumbnail": "https://i.ytimg.com/vi/s2KVJirRoRs/hqdefault_3337266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAud_E-LjjaL3ioBHbI9uzI85PjGQ",
+          "time_start": 3328
+        }
+      ]
+    },
+    {
+      "position_on_page": 14,
+      "title": "Yeni Başlayanlar İçin En Kapsamlı Claude AI Rehberi",
+      "link": "https://www.youtube.com/watch?v=9oJySubZRSA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=9oJySubZRSA",
+      "video_id": "9oJySubZRSA",
+      "channel": {
+        "name": "Metics Media",
+        "channel_id": "UCuwpzP90g1LuGk6JUNms_AQ",
+        "link": "https://www.youtube.com/@MeticsMedia",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/FBsGsD6I9gJup-VfLmqFVg9MZw_WkU8Q3K7zH3hi-_O5ZzHXtu7r0o-XjIkIqTmcoR4a-JA4=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4 ay önce",
+      "views": 3906836,
+      "length": "1:00:49",
+      "description": "Yeni başlayanlar için eksiksiz Claude AI eğitimi: ilk promptunuzdan siz yokken Claude'un çalışmasına kadar 6 seviyenin ...",
+      "extensions": [
+        "4K",
+        "Altyazılar"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi_lc/9oJySubZRSA/hq720_tr.jpg?sqp=CJCa9NgG-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DMhIwaHR0cHM6Ly9pLnl0aW1nLmNvbS92aS85b0p5U3ViWlJTQS9ocWRlZmF1bHQuanBn&rs=AOn4CLAZKJ_69t21iNvwjaHLa3n3Jl6bmg",
+        "rich": "https://i.ytimg.com/an_webp/9oJySubZRSA/mqdefault_6s.webp?du=3000&sqp=CLD689gG&rs=AOn4CLB42z-0giLLicuxtVlW4B9teF20uA"
+      }
+    },
+    {
+      "position_on_page": 15,
+      "title": "CLAUDE CODE 0'DAN UZMANLIĞA KURS 5 SAAT: Öğren & Sat (2026)",
+      "link": "https://www.youtube.com/watch?v=l0R78lVQxEo",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=l0R78lVQxEo",
+      "video_id": "l0R78lVQxEo",
+      "channel": {
+        "name": "Mert Durmazer",
+        "channel_id": "UCCtwhjWO0NGOAhWOgv3DKFA",
+        "link": "https://www.youtube.com/@DigitalAcademyTurkiye",
+        "thumbnail": "https://yt3.ggpht.com/AL5hSwitBAvbGYpG4NUSCsDyDCALGLL8u_EZSrqDAlzSQm7kA3qY7rRNJZxURttGhXNweoPHOg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "9 ay önce",
+      "views": 39073,
+      "length": "4:57:50",
+      "description": "5 GÜNLÜK ÜCRETSiZ CANLI YAYIN SERİSİ AI ile para kazanmanın 15 yolunu 5 günde açıklıyorum. Her gün farklı konu, her gün ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/l0R78lVQxEo/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjd0cfNBhjg6gQg4KgB&rs=AOn4CLDn4069hlZ5jSqc4_wNNouAmd5z5g",
+        "rich": "https://i.ytimg.com/an_webp/l0R78lVQxEo/mqdefault_6s.webp?du=3000&sqp=COaT9NgG&rs=AOn4CLBH4rtYCMiZDGyjb5x_H7_eCD2l4A"
+      },
+      "chapters": [
+        {
+          "title": "Giriş: Bu Videoda Neler Öğreneceksiniz?",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_20866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDbKUNQU8H-7vlZwhdbY0WGdJ3Xvw",
+          "time_start": 0
+        },
+        {
+          "title": "Claude Code Nedir ve Neden Bu Kadar Güçlü?",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_102433.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBxNm-qqDp_elL2oKRwiJrnIxGIIA",
+          "time_start": 102
+        },
+        {
+          "title": "Claude Üyelik Planları ve Kurulum Adımları",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_213933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDvA2RKNPFHwyRV63COPwotsFPrJw",
+          "time_start": 210
+        },
+        {
+          "title": "Terminal Ayarları, Model Seçimi ve İlk Komutlar",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_347800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDnvoaFzqhD4FN7RaNzc14NBTgxzQ",
+          "time_start": 335
+        },
+        {
+          "title": "VS Code, Antigravity ve Geliştirme Ortamları",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_692266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCj6dChGQzyrOptbGlmxg84tOM6uQ",
+          "time_start": 692
+        },
+        {
+          "title": "CLAUDE.md Dosyası: Projelerin Temel Taşı",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_1207700.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDOqLCPcpaZCTnEUvlHK-m2wXpOug",
+          "time_start": 1200
+        },
+        {
+          "title": "İlk Proje: Claude Code ile Web Sitesi Tasarımı",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_1456233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDULmw9ttxs9rZzhCEqkWG3C4zdzw",
+          "time_start": 1440
+        },
+        {
+          "title": "Skills Sistemi: Tekrar Kullanılabilir İş Akışları",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_1575166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAkJGigmhynNyYExopHOW4uZlslwg",
+          "time_start": 1560
+        },
+        {
+          "title": "Skill ile Profesyonel Site Tasarımı (Canlı Demo)",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_1879200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBU8LR_c52feokqi9UUHf-XbHLiHA",
+          "time_start": 1871
+        },
+        {
+          "title": "Skill Creator ve Eval Sistemi ile Kalite Kontrolü",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_2251166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAakZubK6xvDoQRXBA9smmgeKrHJw",
+          "time_start": 2240
+        },
+        {
+          "title": "Skill vs Skillsiz Karşılaştırma: Stripe ve Linear Örnekleri",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_2540100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDJhTM9Nifx_BX8jh7q9LUZEr3G3g",
+          "time_start": 2520
+        },
+        {
+          "title": "GitHub'a Push ve Vercel ile Canlıya Alma",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_3003033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCSt3S0UDDZRmNt2iVU8jCl35xhCQ",
+          "time_start": 3000
+        },
+        {
+          "title": "Team Agents: Birden Fazla AI Çalışan Aynı Anda",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_3198066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBgtqwWpiWb7cvYYrWuHBSEsY1O2w",
+          "time_start": 3184
+        },
+        {
+          "title": "Klasör Yapısı ve Proje Mimarisi Detayları",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_3618966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDySPMzE-CwzsI8tywsCz68BUIuqw",
+          "time_start": 3600
+        },
+        {
+          "title": "SaaS Uygulama Geliştirme: Teklif Oluşturucu (Proposal Generator)",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_4043000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCN0m64jY3qxajFb9-aNwBgO9NWKw",
+          "time_start": 4020
+        },
+        {
+          "title": "Context Yönetimi, Slash Komutları ve Maliyet Kontrolü",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_4802966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLByxrMthcM_kdTOUdGxPhHtCr-zxg",
+          "time_start": 4800
+        },
+        {
+          "title": "Skill Creator 2.0 ile Kendi Skill'lerinizi Oluşturun",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_5401866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAXGZ6VNqBp1uAhSWuSWYz4BtHdjQ",
+          "time_start": 5400
+        },
+        {
+          "title": "Opus 4.6 Süper Güçleri ve Yeni Özellikler",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_6499800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCITBtMG5ZyzTqa9eiDBrU-nWXyUA",
+          "time_start": 6480
+        },
+        {
+          "title": "Open Code ile Ücretsiz Modelleri Kullanma",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_7447900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCfG1cWx5ml2RETg5PsRwmFWSDfEA",
+          "time_start": 7440
+        },
+        {
+          "title": "Agent Teams Demo: Ajan Takımları ile Paralel Çalışma",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_7707833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAT2cFD0F2iEPlkrQXZyDGDdzNs1g",
+          "time_start": 7680
+        },
+        {
+          "title": "AI Otomasyon Ajansı İş Modeli ve Gelir Stratejileri",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_9261700.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDhv4ZMxFu8wlbE7NidDt-VIz1xnQ",
+          "time_start": 9240
+        },
+        {
+          "title": "Mega Proje: Tek Promptla 5 Web Sitesi Üretimi (20 AI Çalışan)",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_9604733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDHcA1zeoeje2JcpjFJum1a79Yn9A",
+          "time_start": 9600
+        },
+        {
+          "title": "Agentic Workflow Devrimi: Geleceğin Çalışma Şekli",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_10816966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB-xHRIWKXQSCm2OudyZ-4EDxYVeg",
+          "time_start": 10800
+        },
+        {
+          "title": "Agent Cloud: Kişisel AI Asistan ve MCP Bağlantıları",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_12619133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCOy2f8O9hy7G6AwezsTcD6k_EH_Q",
+          "time_start": 12600
+        },
+        {
+          "title": "AI Reklam Ajansı: Görsel Üretimden Video Kampanyasına",
+          "thumbnail": "https://i.ytimg.com/vi/l0R78lVQxEo/hqdefault_14361166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDPoL-hA2yI7_aioPKRZB28rq_auw",
+          "time_start": 14340
+        }
+      ]
+    },
+    {
+      "position_on_page": 16,
+      "title": "CLAUDE’U BUGÜN ÖĞRENSEM BÖYLE BAŞLARDIM..",
+      "link": "https://www.youtube.com/watch?v=_mFaBrLWC3o",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=_mFaBrLWC3o",
+      "video_id": "_mFaBrLWC3o",
+      "channel": {
+        "name": "Can Deger",
+        "channel_id": "UCL1Rp1QrhuRhl-sjP5KYwhw",
+        "link": "https://www.youtube.com/@CanDeger",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/rYgjRLryhKHn7nKqguYFxxPhPk_gH_1L6z7IgJ9xhJ4ByNawCYXCwBCCoOhBfAGZv2s_5asFiQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 ay önce",
+      "views": 254593,
+      "length": "10:55",
+      "description": "reklam https://chatllm.abacus.ai/cdr ChatLLM'e yeni modeller ve birkaç güzel özellik daha eklendi. Özellikle Fable 5 gibi yeni ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/_mFaBrLWC3o/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjK0cHXBhjg6gQg4KgB&rs=AOn4CLCUZ3JyBwuiyWTe4kUdelTG9UjF2Q",
+        "rich": "https://i.ytimg.com/an_webp/_mFaBrLWC3o/mqdefault_6s.webp?du=3000&sqp=CPL-89gG&rs=AOn4CLDySpiI2TfNbXElmCI_vnYBGLSnJw"
+      }
+    },
+    {
+      "position_on_page": 17,
+      "title": "Bana 27 Dakika Verin, Size Claude’u Profesyonelce Kullanmayı Öğreteyim",
+      "link": "https://www.youtube.com/watch?v=w5Qp6eHwdwE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=w5Qp6eHwdwE",
+      "video_id": "w5Qp6eHwdwE",
+      "channel": {
+        "name": "Abdullah Yılmaz",
+        "channel_id": "UC3nFeCbJH9CN59IIxzD_btQ",
+        "link": "https://www.youtube.com/@wabyilmaz",
+        "thumbnail": "https://yt3.ggpht.com/4dHdOne13B4EFWQoVflRBxcpZC1q3pTj-t3VXhw-vctjQVURfUFimYGVnlsOuaYctKcqxDIoxQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 ay önce",
+      "views": 165666,
+      "length": "27:48",
+      "description": "Claude Cowork ile dosya düzenleme, geri bildirim analizi ve rapor hazırlama gibi işleri devretmek. • Claude Code ile ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/w5Qp6eHwdwE/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjzhoPWBhjg6gQg4KgB&rs=AOn4CLAfOVc8aHRYk8Mnw3eH3wH8TWKFkw",
+        "rich": "https://i.ytimg.com/an_webp/w5Qp6eHwdwE/mqdefault_6s.webp?du=3000&sqp=CLKF9NgG&rs=AOn4CLBxArlca3tQi1uc_coN7_YZsldWqw"
+      },
+      "chapters": [
+        {
+          "title": "Giriş",
+          "thumbnail": "https://i.ytimg.com/vi/w5Qp6eHwdwE/hqdefault_24966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBarNE3qJ-tUvZnjZsNRZpKe8IOMQ",
+          "time_start": 0
+        },
+        {
+          "title": "Claude'un Hafızasını Kurun",
+          "thumbnail": "https://i.ytimg.com/vi/w5Qp6eHwdwE/hqdefault_88066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC8MmxszvL6sw_EodlOT7ZPVAz5pw",
+          "time_start": 88
+        },
+        {
+          "title": "Doğru Modeli Seçin",
+          "thumbnail": "https://i.ytimg.com/vi/w5Qp6eHwdwE/hqdefault_265833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCK97U8heYgschODsca5F4TEejEIA",
+          "time_start": 244
+        },
+        {
+          "title": "Perspektif Prompting",
+          "thumbnail": "https://i.ytimg.com/vi/w5Qp6eHwdwE/hqdefault_347900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDg8vlw7cw5hQuojeHt9jd5FJeTVg",
+          "time_start": 344
+        },
+        {
+          "title": "Cevap Vermeden Önce Sor Tekniği",
+          "thumbnail": "https://i.ytimg.com/vi/w5Qp6eHwdwE/hqdefault_488866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBb_GFDBu2uibKvPiq0ck7QJO-Qyg",
+          "time_start": 459
+        },
+        {
+          "title": "Örnek Göstererek Prompt Yazma",
+          "thumbnail": "https://i.ytimg.com/vi/w5Qp6eHwdwE/hqdefault_630800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAHl5NYX_j-aoQQqaYYgD_kiMPzug",
+          "time_start": 608
+        },
+        {
+          "title": "Skills ile Tekrarlanan İşleri Otomatikleştirin",
+          "thumbnail": "https://i.ytimg.com/vi/w5Qp6eHwdwE/hqdefault_742300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBNw82sI1LQARYd_smKbLSkbGL4mQ",
+          "time_start": 734
+        },
+        {
+          "title": "Claude'u Uygulamalarınıza Bağlayın",
+          "thumbnail": "https://i.ytimg.com/vi/w5Qp6eHwdwE/hqdefault_842166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDIWn5OCe2lX7gE34QmoJYNDJ0S6Q",
+          "time_start": 842
+        },
+        {
+          "title": "Tarayıcıda Sizin İçin Çalıştırın",
+          "thumbnail": "https://i.ytimg.com/vi/w5Qp6eHwdwE/hqdefault_976133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAgR9OWzta1Ts0mcmyWaUUQRx1ycw",
+          "time_start": 952
+        },
+        {
+          "title": "Cowork ile Bilgisayarınızda İş Yaptırın",
+          "thumbnail": "https://i.ytimg.com/vi/w5Qp6eHwdwE/hqdefault_1067066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDN5Js4W2IHicxUgfpwYj9abL8ISg",
+          "time_start": 1058
+        },
+        {
+          "title": "Claude Code ile Kendi Yazılımlarınızı Yapın",
+          "thumbnail": "https://i.ytimg.com/vi/w5Qp6eHwdwE/hqdefault_1187033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCfU_rR82gqY1KT5Rrc4pTA8-6DlQ",
+          "time_start": 1180
+        },
+        {
+          "title": "Tersine Mühendislik ile İyi Sonuçları Kopyalanabilir Sisteme Dönüştürün",
+          "thumbnail": "https://i.ytimg.com/vi/w5Qp6eHwdwE/hqdefault_1342000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD66248a7vUKpYhooE57ySXT2VjtA",
+          "time_start": 1326
+        },
+        {
+          "title": "Kapanış",
+          "thumbnail": "https://i.ytimg.com/vi/w5Qp6eHwdwE/hqdefault_1534966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCdOjgvu6Dbp68FqiTNELFB-HTDNA",
+          "time_start": 1515
+        }
+      ]
+    },
+    {
+      "position_on_page": 20,
+      "title": "16 Dakikadan Kısa Sürede Claude’un %95’ini Öğren",
+      "link": "https://www.youtube.com/watch?v=wDcyv7U0P-Q",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=wDcyv7U0P-Q",
+      "video_id": "wDcyv7U0P-Q",
+      "channel": {
+        "name": "Berk Sezgin",
+        "channel_id": "UCwtxRSl0MXdESwgAx61hBfg",
+        "link": "https://www.youtube.com/@nBerkSezgin",
+        "thumbnail": "https://yt3.ggpht.com/mUd7unr1EnOr3Gypo8nIhpEgBweQ1-zH8s2duh1N4yzJsIub1QcwtNTnxsd9QWn_5gzRN8vZcg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 ay önce",
+      "views": 398425,
+      "length": "16:15",
+      "description": "Claude nasıl kullanılır? Bu Türkçe Claude rehberinde; Claude Code, Cowork, Skills, Projects ve otomasyon dahil 14 özelliği ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/wDcyv7U0P-Q/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj7tc_VBhjg6gQg4KgB&rs=AOn4CLDsGn_wNaxgIu09wiU76T73QpWRmg",
+        "rich": "https://i.ytimg.com/an_webp/wDcyv7U0P-Q/mqdefault_6s.webp?du=3000&sqp=CPCB9NgG&rs=AOn4CLAGd-8PybXH7deQ9SKc_Xj6hjRrFw"
+      }
+    },
+    {
+      "position_on_page": 21,
+      "title": "Claude Code'u Bilmezsen Geride Kalıyorsun: Sıfırdan Eksiksiz Rehber",
+      "link": "https://www.youtube.com/watch?v=FR6xeigr2eY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=FR6xeigr2eY",
+      "video_id": "FR6xeigr2eY",
+      "channel": {
+        "name": "Ahmet Demirci | AI Builder",
+        "channel_id": "UCGiieJyYwbuaR2Suuu4aB6Q",
+        "link": "https://www.youtube.com/@ahmetbuilder",
+        "thumbnail": "https://yt3.ggpht.com/GZjZOv2Zd2k8qMr8dxFIXhE0fdvolKFcFBZ83b5S7CAlS_KiCaQsOO4GiK4Yy7Xd1NeEUxYRAQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4 hf. önce",
+      "views": 44471,
+      "length": "1:07:30",
+      "description": "Claude Code nedir, nasıl kurulur ve kod bilmeden bilgisayardaki gerçek işlerde nasıl kullanılır? Bu eksiksiz rehberde Anthropic'in ...",
+      "extensions": [
+        "Altyazılar"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/FR6xeigr2eY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiW_fXXBhjg6gQg4KgB&rs=AOn4CLClHIRWF1l7EuLtsmxMPVVeQpI5QQ",
+        "rich": "https://i.ytimg.com/an_webp/FR6xeigr2eY/mqdefault_6s.webp?du=3000&sqp=COb689gG&rs=AOn4CLB74_cu6tR3a2UNko3rYVg44lcHuQ"
+      },
+      "chapters": [
+        {
+          "title": "Giriş: Bu Rehberde Neler Var?",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_1966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCHxiMOJP1ayPGUP7mM9udI13cpHg",
+          "time_start": 0
+        },
+        {
+          "title": "Claude Code Nedir? Sohbetten Farkı",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_76966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC8h4Ir4UNi8efg9Jd1MWq4j4UO6g",
+          "time_start": 52
+        },
+        {
+          "title": "Kurulum ve Planlar (Free, Pro, Max)",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_153800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDbodc9RICOnCCJPHWeOhdgrFu5lQ",
+          "time_start": 130
+        },
+        {
+          "title": "Prompt Kutusu ve Çalışma Klasörü",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_253833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCdLDoRA342tL5vnJDmBAxYIbzDZA",
+          "time_start": 249
+        },
+        {
+          "title": "İlk İstek: Dosyaları Okuma ve Düzenleme",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_439800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCYOkoB05KyVM5A0sXU-AZP50TUVw",
+          "time_start": 439
+        },
+        {
+          "title": "İzin Modları (Manual, Auto, Plan Mode)",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_549700.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDaRD7bEQY6Cha-_Wt4S7O5yXOC9g",
+          "time_start": 527
+        },
+        {
+          "title": "Model ve Çaba (Effort): Opus, Sonnet, Haiku",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_823166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCR3d7Fvse7mrXafonOzyXJUq_qGw",
+          "time_start": 822
+        },
+        {
+          "title": "Token ve Bağlam Penceresi (Context Window)",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_1144266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDyMPW89bF0vvVpzcQ8i3dguDt_DA",
+          "time_start": 1117
+        },
+        {
+          "title": "Bağlam Yönetimi: /clear, /compact ve Context Rot",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_1372200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAu2w6g8DLfZUi6Xb078u7QIBnPSg",
+          "time_start": 1352
+        },
+        {
+          "title": "Önbellek (Prompt Caching) Nasıl Çalışır?",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_1620066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLChi-LuHysCwYQjjnCV06vUeroXwA",
+          "time_start": 1602
+        },
+        {
+          "title": "Limitler (5 Saatlik / Haftalık) ve /usage",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_1837033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAA5wW8HkZ7qZXl4ucjbgimnBHH0g",
+          "time_start": 1836
+        },
+        {
+          "title": "CLAUDE.md: Proje Hafızası (/init)",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_1978000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBLIokwzFkAcs8eGDvVn4H3jhfeFA",
+          "time_start": 1977
+        },
+        {
+          "title": "Geri Alma (Checkpoint ve /rewind)",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_2185466.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD1k7HalaqfI8pEmwQMVaEdDfScQw",
+          "time_start": 2185
+        },
+        {
+          "title": "Skill (Beceri) Nedir? (/slash ve SKILL.md)",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_2374966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCHCVs2l2X1A4e6q3ajha8HLMv0xw",
+          "time_start": 2374
+        },
+        {
+          "title": "Kendi Skill'ini Oluşturma ve Kapsamlar",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_2487900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBXtM39B_tpY8TVISSjvscuv9ctDg",
+          "time_start": 2486
+        },
+        {
+          "title": "Bağdaştırıcılar (MCP): Gmail ve Drive",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_2868966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAk3quQnVK_8m2SUkr34n9TSSmVWQ",
+          "time_start": 2843
+        },
+        {
+          "title": "Özel MCP (Firecrawl, Apify) ve Prompt Injection",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_3087833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBaGEKKkvUvsxrosegUcvijB5kFdQ",
+          "time_start": 3059
+        },
+        {
+          "title": "Alt Ajanlar (Subagents) ve Paralel Çalışma",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_3264300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDbd1Xvms6dvjFDER0GQzt0oVJ3Qw",
+          "time_start": 3264
+        },
+        {
+          "title": "Kendi Alt Ajanını Kurma ve Maliyet",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_3420833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-VCIEC5XqkYBFXBrVtQKCESITGQ",
+          "time_start": 3394
+        },
+        {
+          "title": "Hook (Kanca): Kesin Kurallar Koyma",
+          "thumbnail": "https://i.ytimg.com/vi/FR6xeigr2eY/hqdefault_3577233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCk1oreTLSNELxfyWvqI2gITvm2YQ",
+          "time_start": 3557
+        }
+      ]
+    },
+    {
+      "position_on_page": 22,
+      "title": "Claude Code Nasıl Kullanılır? 6 Ayda Öğrendiğim Her Şey (20 Dakikada)",
+      "link": "https://www.youtube.com/watch?v=ABdwSofKI04",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=ABdwSofKI04",
+      "video_id": "ABdwSofKI04",
+      "channel": {
+        "name": "Uğur Keşkekçi",
+        "channel_id": "UCUfRsfirIzYWaVe54w13Uxg",
+        "link": "https://www.youtube.com/@UgurKeskekciYazilim",
+        "thumbnail": "https://yt3.ggpht.com/65Aln1iRkFoVYuVTseTVDtc-4lTIVRbJneoyMrByOOIPGks_hVEJ-LsGc59U6dF64DQgKoWU=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4 ay önce",
+      "views": 37303,
+      "length": "24:29",
+      "description": "Claude Code'u 6 ayda öğrendim; bu videoda günlük işimde en çok kullandığım kısmını 20 dakikada, 3 seviyede anlatıyorum.",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/ABdwSofKI04/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi-7fjVBhjg6gQg4KgB&rs=AOn4CLDIksh-ySePGyu-uoQd0HrDh6H7eQ",
+        "rich": "https://i.ytimg.com/an_webp/ABdwSofKI04/mqdefault_6s.webp?du=3000&sqp=CODt89gG&rs=AOn4CLBLg0UQ5j4D25F_XNgV9lAUTXqEZw"
+      },
+      "chapters": [
+        {
+          "title": "Giriş",
+          "thumbnail": "https://i.ytimg.com/vi/ABdwSofKI04/hqdefault_2266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBFvZ1Al3ANPvd2vYaXw0YgZrv7UQ",
+          "time_start": 0
+        },
+        {
+          "title": "Seviye 1 — Claude Code Nedir?",
+          "thumbnail": "https://i.ytimg.com/vi/ABdwSofKI04/hqdefault_82766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC0_LvhiZjpjlkxarTjLgnIyNcHSA",
+          "time_start": 60
+        },
+        {
+          "title": "Modeller: Opus, Sonnet, Haiku",
+          "thumbnail": "https://i.ytimg.com/vi/ABdwSofKI04/hqdefault_255100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDG6DuJUiMmUphZEJVGpKNc0BJlxQ",
+          "time_start": 239
+        },
+        {
+          "title": "Seviye 2 — Günlük Kullanım (Analiz, Plan Modu, Kod Yazma)",
+          "thumbnail": "https://i.ytimg.com/vi/ABdwSofKI04/hqdefault_384800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCoS24qSVcMJbGsEdfthOvQsDXcbQ",
+          "time_start": 363
+        },
+        {
+          "title": "Seviye 3 — İleri Seviye (Skills, Test & Connectors)",
+          "thumbnail": "https://i.ytimg.com/vi/ABdwSofKI04/hqdefault_813166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZzrHVOz7bmf2zh6Tx44pZFNZFGA",
+          "time_start": 813
+        }
+      ]
+    },
+    {
+      "position_on_page": 23,
+      "title": "Claude AI Nasıl Kullanılır? | A'dan Z'ye Claude Rehberi (Cowork & Code) 🔥🔥",
+      "link": "https://www.youtube.com/watch?v=HR-JauWHQMM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=HR-JauWHQMM",
+      "video_id": "HR-JauWHQMM",
+      "channel": {
+        "name": "Zeoside",
+        "channel_id": "UCOkBC3SR8BWLXhw_NvpNi0w",
+        "link": "https://www.youtube.com/@zeoside",
+        "thumbnail": "https://yt3.ggpht.com/H47xQez-fyiPGtwXLfRpgJDMNxtP2gMuVDplOnKEMtPy2vsgkqlPXgz3xhYBTADkJ97sv3WQq68=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "9 ay önce",
+      "views": 181411,
+      "length": "13:17",
+      "description": "Yapay zeka dünyası sadece ChatGPT'den ibaret değil! Bu videoda, Anthropic tarafından geliştirilen ve son dönemin en güçlü ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/HR-JauWHQMM/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj-tPfMBhjg6gQg4KgB&rs=AOn4CLCycRnWLu4Us15RysLpB9EM7eDhwg",
+        "rich": "https://i.ytimg.com/an_webp/HR-JauWHQMM/mqdefault_6s.webp?du=3000&sqp=CKiI9NgG&rs=AOn4CLDw1Hs6GGxmkCRFTWYtJXyAuMAzHw"
+      },
+      "chapters": [
+        {
+          "title": "Claude AI Nedir ve Anthropic Kimdir?",
+          "thumbnail": "https://i.ytimg.com/vi/HR-JauWHQMM/hqdefault_25866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBdQHf1Ilq-nYA75sao-hEk07hlsA",
+          "time_start": 0
+        },
+        {
+          "title": "Hangi Modeli Seçmeli? (Haiku, Sonnet, Opus Farkları)",
+          "thumbnail": "https://i.ytimg.com/vi/HR-JauWHQMM/hqdefault_39000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB6e9lM-LXByEr4lpL6SUF30LSNrw",
+          "time_start": 36
+        },
+        {
+          "title": "Claude AI Arayüzü, Projeler ve Arama Özelliği",
+          "thumbnail": "https://i.ytimg.com/vi/HR-JauWHQMM/hqdefault_141133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCH59646MtpuvQMriL9Fyu8uLpqfA",
+          "time_start": 115
+        },
+        {
+          "title": "Claude Artifacts ile Web Sitesi ve Oyun Geliştirme",
+          "thumbnail": "https://i.ytimg.com/vi/HR-JauWHQMM/hqdefault_206800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBQsNhQgsQiBqelDTDKqEnXE3vsjw",
+          "time_start": 198
+        },
+        {
+          "title": "Claude Code Nedir ve Bilgisayara Nasıl Kurulur?",
+          "thumbnail": "https://i.ytimg.com/vi/HR-JauWHQMM/hqdefault_309900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCwDEFOIOlG9WYmjocz3jcsNSCH8w",
+          "time_start": 292
+        },
+        {
+          "title": "Claude Masaüstü Uygulaması ve Cowork (Dosya Düzenleme)",
+          "thumbnail": "https://i.ytimg.com/vi/HR-JauWHQMM/hqdefault_338866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-TXEE94o-fm9UZ2Eib3Kn1h7eqg",
+          "time_start": 325
+        },
+        {
+          "title": "Claude ile Kod Yazmak: Sıfırdan 3310 Yılan Oyunu Yapımı",
+          "thumbnail": "https://i.ytimg.com/vi/HR-JauWHQMM/hqdefault_419466.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB5crCjxiZhqp21yuIm0QJpf62j2g",
+          "time_start": 419
+        },
+        {
+          "title": "Claude ve Remotion ile Kodlayarak Animasyon Hazırlama",
+          "thumbnail": "https://i.ytimg.com/vi/HR-JauWHQMM/hqdefault_511666.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD0ZrOMkpM-4YBskAf9CYd1rHc-tg",
+          "time_start": 494
+        },
+        {
+          "title": "Canva, Google Drive Entegrasyonları ve Custom Styles",
+          "thumbnail": "https://i.ytimg.com/vi/HR-JauWHQMM/hqdefault_712900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB7ACWZxmYhdAOag2wGeeYt_Mla8w",
+          "time_start": 692
+        },
+        {
+          "title": "Kapanış ve Değerlendirme",
+          "thumbnail": "https://i.ytimg.com/vi/HR-JauWHQMM/hqdefault_776866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDUUMDih43HlVD8ojsnHkEki_Srlw",
+          "time_start": 757
+        }
+      ]
+    },
+    {
+      "position_on_page": 25,
+      "title": "Claude Code Nasıl Kullanılır? Bilmen Gereken 10 Güncel Özellik",
+      "link": "https://www.youtube.com/watch?v=-ETUeoogRqo",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=-ETUeoogRqo",
+      "video_id": "-ETUeoogRqo",
+      "channel": {
+        "name": "Ömer Göçmen | Yapay Zeka & Otomasyon",
+        "channel_id": "UCaRvIDBtMJ687xSLPxLOS2Q",
+        "link": "https://www.youtube.com/@omergcmen",
+        "thumbnail": "https://yt3.ggpht.com/TwztRkq6R9rQ0-0I7WfFAPZsifmQwyOI5P-YzHxQV_5ARVgQycJutZV-tptLDzTjklq1A-o7Cg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 ay önce",
+      "views": 27299,
+      "length": "13:39",
+      "description": "Claude Code nasıl kullanılır, nasıl verimli kullanılır? Bu videoda Claude Code'u baştan sona Türkçe anlatıyorum. Şu an en iyi ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/-ETUeoogRqo/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi-o4jXBhjg6gQg4KgB&rs=AOn4CLBcLofQkeiYElPFOv_OKlfLSGwy3w",
+        "rich": "https://i.ytimg.com/an_webp/-ETUeoogRqo/mqdefault_6s.webp?du=3000&sqp=CNbt89gG&rs=AOn4CLBxUIhIGupz-7XJGgY9hHeZFXCJCg"
+      },
+      "chapters": [
+        {
+          "title": "Claude Opus 5.5 ile Claude Code nasıl öğrenilir?",
+          "thumbnail": "https://i.ytimg.com/vi/-ETUeoogRqo/hqdefault.jpg",
+          "time_start": 0
+        },
+        {
+          "title": "Neden Claude Chat değil Claude Code? Kod çalıştıran yapay zekâ",
+          "thumbnail": "https://i.ytimg.com/vi/-ETUeoogRqo/hqdefault.jpg",
+          "time_start": 113
+        },
+        {
+          "title": "Claude Code Projects: bilgisayar kapalıyken çalışan yapay zekâ ajanları",
+          "thumbnail": "https://i.ytimg.com/vi/-ETUeoogRqo/hqdefault.jpg",
+          "time_start": 137
+        },
+        {
+          "title": "Claude Code proje kurulumu: GitHub reposu ve 2 analist ajan",
+          "thumbnail": "https://i.ytimg.com/vi/-ETUeoogRqo/hqdefault.jpg",
+          "time_start": 242
+        },
+        {
+          "title": "Claude Code komutları: çoğu kişinin bilmediği komutlar",
+          "thumbnail": "https://i.ytimg.com/vi/-ETUeoogRqo/hqdefault.jpg",
+          "time_start": 369
+        },
+        {
+          "title": "Claude Code /doctor ile CLAUDE.md temizliği",
+          "thumbnail": "https://i.ytimg.com/vi/-ETUeoogRqo/hqdefault.jpg",
+          "time_start": 389
+        },
+        {
+          "title": "Claude Code /output-style ile cevap stilini değiştirme",
+          "thumbnail": "https://i.ytimg.com/vi/-ETUeoogRqo/hqdefault.jpg",
+          "time_start": 426
+        },
+        {
+          "title": "Claude Code /advisor: Sonnet çalışırken Opus danışman",
+          "thumbnail": "https://i.ytimg.com/vi/-ETUeoogRqo/hqdefault.jpg",
+          "time_start": 484
+        },
+        {
+          "title": "Claude Code /btw: Claude çalışırken yan sohbet",
+          "thumbnail": "https://i.ytimg.com/vi/-ETUeoogRqo/hqdefault.jpg",
+          "time_start": 513
+        },
+        {
+          "title": "Claude Code Mods: kod yazmadan kendi modunu yaptırma",
+          "thumbnail": "https://i.ytimg.com/vi/-ETUeoogRqo/hqdefault.jpg",
+          "time_start": 553
+        },
+        {
+          "title": "Claude Google Docs: Claude for Google Workspace kurulumu",
+          "thumbnail": "https://i.ytimg.com/vi/-ETUeoogRqo/hqdefault.jpg",
+          "time_start": 634
+        },
+        {
+          "title": "Claude Excel: 30 saniyede satış raporu ve grafik",
+          "thumbnail": "https://i.ytimg.com/vi/-ETUeoogRqo/hqdefault.jpg",
+          "time_start": 721
+        },
+        {
+          "title": "Claude Code bölünmüş görünüm: sohbetleri yan yana yönetme",
+          "thumbnail": "https://i.ytimg.com/vi/-ETUeoogRqo/hqdefault.jpg",
+          "time_start": 805
+        }
+      ]
+    },
+    {
+      "position_on_page": 26,
+      "title": "Claude Code Türkçe Tam Eğitim: Kod Yazmadan Uygulama Kur (ve Sat)",
+      "link": "https://www.youtube.com/watch?v=NtHM4shbq9s",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=NtHM4shbq9s",
+      "video_id": "NtHM4shbq9s",
+      "channel": {
+        "name": "Future with Serdar",
+        "channel_id": "UCMq3At3UChCy2IaX-DJBdLA",
+        "link": "https://www.youtube.com/@futurewithserdar",
+        "thumbnail": "https://yt3.ggpht.com/qgohzjgKb7SmaJTEeUTSeR0KjQrqwVfOxX1blF4sXEw7zgrGw2N6pVxVKnPdL8jJragF6Ywy=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 ay önce",
+      "views": 3868,
+      "length": "1:05:58",
+      "description": "Kod yazmayı bilmeden, sadece düz Türkçeyle tarif ederek gerçek uygulamalar kurmayı - ve kurduğunu satmayı - baştan sona ...",
+      "extensions": [
+        "Altyazılar"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/NtHM4shbq9s/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjj2qTWBhjg6gQg4KgB&rs=AOn4CLDTO2oTLUw_cAFiRaWnf8TcGkZQ9Q",
+        "rich": "https://i.ytimg.com/an_webp/NtHM4shbq9s/mqdefault_6s.webp?du=3000&sqp=CNWD9NgG&rs=AOn4CLBtQ5xHunhMa3sctWFgW6Ne2Bjr5A"
+      },
+      "chapters": [
+        {
+          "title": "Açılış",
+          "thumbnail": "https://i.ytimg.com/vi/NtHM4shbq9s/hqdefault_14966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA9INIIFNQJy1kLKvU08ZajTFn1Rg",
+          "time_start": 0
+        },
+        {
+          "title": "M1: Giriş, Kurulum ve İlk Komut",
+          "thumbnail": "https://i.ytimg.com/vi/NtHM4shbq9s/hqdefault_45833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCngGH3pJZQQSHvV2zmB80m_fuoTg",
+          "time_start": 35
+        },
+        {
+          "title": "M2: İlk Proje: Sen Tarif Et, O Yapsın",
+          "thumbnail": "https://i.ytimg.com/vi/NtHM4shbq9s/hqdefault_344800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA0ECzZJ7Br7vcNUcGz9PBQSFdcRQ",
+          "time_start": 337
+        },
+        {
+          "title": "M3: CLAUDE.md - Projenin Beyni",
+          "thumbnail": "https://i.ytimg.com/vi/NtHM4shbq9s/hqdefault_702766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2ggxYpql72Zja9EFAMwiWE1_3iQ",
+          "time_start": 681
+        },
+        {
+          "title": "M4: Doğrulama Döngüsü - Asıl Süper Güç",
+          "thumbnail": "https://i.ytimg.com/vi/NtHM4shbq9s/hqdefault_978800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA5DNSIXsaUASPOlec1ifIhpO0Cbg",
+          "time_start": 968
+        },
+        {
+          "title": "M5: Güvenli Çalışma: İzinler ve Plan Modu",
+          "thumbnail": "https://i.ytimg.com/vi/NtHM4shbq9s/hqdefault_1287200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCqm9AP4pBZCzRlI6u5eGHOj3G01w",
+          "time_start": 1271
+        },
+        {
+          "title": "M6: .claude Klasörü ve Özel Komutlar",
+          "thumbnail": "https://i.ytimg.com/vi/NtHM4shbq9s/hqdefault_1580133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLApfRoMvjfuQn4vvo7MeI_SmAicjQ",
+          "time_start": 1569
+        },
+        {
+          "title": "M7: Bağlam ve Token - Claude'un Aklını Yönetmek",
+          "thumbnail": "https://i.ytimg.com/vi/NtHM4shbq9s/hqdefault_1891133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDIyypLbP_PdPd8GxZjBhBwoCbCew",
+          "time_start": 1877
+        },
+        {
+          "title": "M8: Skills - Claude'a Kalıcı Uzmanlık",
+          "thumbnail": "https://i.ytimg.com/vi/NtHM4shbq9s/hqdefault_2267100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB_AbcY-QOOvPWhXELAfNhBn3XTUA",
+          "time_start": 2256
+        },
+        {
+          "title": "M9: MCP - Claude'u Dış Dünyaya Bağla",
+          "thumbnail": "https://i.ytimg.com/vi/NtHM4shbq9s/hqdefault_2616133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAa8Fl32lbkjMN2ntH3wOgezd0HSA",
+          "time_start": 2606
+        },
+        {
+          "title": "M10: Alt Ajanlar ve Ajan Takımları",
+          "thumbnail": "https://i.ytimg.com/vi/NtHM4shbq9s/hqdefault_2953033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC9RppTGyciRgvr9ZnEERECOMP_ag",
+          "time_start": 2927
+        },
+        {
+          "title": "M11: Büyük Proje: Teklif Üreteci (Kur ve Sat)",
+          "thumbnail": "https://i.ytimg.com/vi/NtHM4shbq9s/hqdefault_3252133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAVDKxnA76Mj9Aedmjv6izE_LKzHQ",
+          "time_start": 3245
+        },
+        {
+          "title": "M12: Yayına Al, Büyüt ve Kapanış",
+          "thumbnail": "https://i.ytimg.com/vi/NtHM4shbq9s/hqdefault_3702000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAPB8Kp0wono6UFh8gsdh9da3ry0w",
+          "time_start": 3686
+        },
+        {
+          "title": "Kapanış ve Topluluk",
+          "thumbnail": "https://i.ytimg.com/vi/NtHM4shbq9s/hqdefault_3924066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDwur9CZEZAKDKrcifAxkso5YZLQQ",
+          "time_start": 3922
+        }
+      ]
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 18,
+      "title": "Herkes İçin Claude Rehberi (Claude 101) - Sıfırdan Zirveye",
+      "link": "https://www.youtube.com/playlist?list=PL_mAm8Vuj1oJ65oo-JMDmy37wzFSEclRy",
+      "channel": {
+        "name": "Hande Aksu ",
+        "channel_id": "UCFWzA7s8FCfZYAdpUIhw2rw",
+        "link": "https://www.youtube.com/@HandeAksu"
+      },
+      "videos": [
+        {
+          "title": "Herkes İçin Claude Rehberi — Sıfırdan Başlıyoruz | Claude 101 Bölüm 1",
+          "length": "15:54",
+          "link": "https://www.youtube.com/watch?v=bJDf7cdrVz8&list=PL_mAm8Vuj1oJ65oo-JMDmy37wzFSEclRy"
+        },
+        {
+          "title": "Herkes İçin Claude Rehberi — Chat, Cowork, Code, Prompt | Claude 101 Bölüm 2",
+          "length": "28:27",
+          "link": "https://www.youtube.com/watch?v=SMXqBBYrrvc&list=PL_mAm8Vuj1oJ65oo-JMDmy37wzFSEclRy"
+        }
+      ],
+      "video_count": 6,
+      "thumbnail": "https://i.ytimg.com/vi/bJDf7cdrVz8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBkkvkESfzz75zo2tjAR8b_RA4CAg"
+    }
+  ],
+  "shorts_results": [
+    {
+      "position_on_page": 24,
+      "shorts": [
+        {
+          "title": "Claude Code'u Yanlış Kullanıyorsun! İşlerini Kendi Kendine Yapan YZ Sistemi 7 Taktik #claude",
+          "link": "https://www.youtube.com/shorts/i3xR4dTIwUk",
+          "thumbnail": "https://i.ytimg.com/vi/i3xR4dTIwUk/frame0.jpg",
+          "views_original": "239 görüntüleme",
+          "views": 239,
+          "video_id": "i3xR4dTIwUk"
+        },
+        {
+          "title": "Claude'u doğru kullan: tüm temeller tek videoda",
+          "link": "https://www.youtube.com/shorts/LtQ64x5xrGU",
+          "thumbnail": "https://i.ytimg.com/vi/LtQ64x5xrGU/frame0.jpg",
+          "views_original": "5,8 B görüntüleme",
+          "views": 5800,
+          "video_id": "LtQ64x5xrGU"
+        },
+        {
+          "title": "Claude artık sen istemeden çalışıyor: Claude Duet'i denedim",
+          "link": "https://www.youtube.com/shorts/3cFaQHfYXNs",
+          "thumbnail": "https://i.ytimg.com/vi/3cFaQHfYXNs/frame0.jpg",
+          "views_original": "674 görüntüleme",
+          "views": 674,
+          "video_id": "3cFaQHfYXNs"
+        },
+        {
+          "title": "Claude Code Plan Mode for Beginners: /init, /plan and CLAUDE.md",
+          "link": "https://www.youtube.com/shorts/hnRgY0BFzzU",
+          "thumbnail": "https://i.ytimg.com/vi/hnRgY0BFzzU/frame0.jpg",
+          "views_original": "268 görüntüleme",
+          "views": 268,
+          "video_id": "hnRgY0BFzzU"
+        },
+        {
+          "title": "Claude Code Nasıl Kurulur? Adım Adım Rehber",
+          "link": "https://www.youtube.com/shorts/AUh7iTNblP0",
+          "thumbnail": "https://i.ytimg.com/vi/AUh7iTNblP0/frame0.jpg",
+          "views_original": "22 B görüntüleme",
+          "views": 22000,
+          "video_id": "AUh7iTNblP0"
+        }
+      ]
+    },
+    {
+      "position_on_page": 27,
+      "shorts": [
+        {
+          "title": "Claude Code Nedir Nasıl Kurulur",
+          "link": "https://www.youtube.com/shorts/LGLVI7TGi3I",
+          "thumbnail": "https://i.ytimg.com/vi/LGLVI7TGi3I/frame0.jpg",
+          "views_original": "31 B görüntüleme",
+          "views": 31000,
+          "video_id": "LGLVI7TGi3I"
+        },
+        {
+          "title": "Claude Code explained (Part 3)",
+          "link": "https://www.youtube.com/shorts/NNFsbRJq0j4",
+          "thumbnail": "https://i.ytimg.com/vi/NNFsbRJq0j4/frame0.jpg",
+          "views_original": "99 görüntüleme",
+          "views": 99,
+          "video_id": "NNFsbRJq0j4"
+        },
+        {
+          "title": "Claude Code ücretsiz nasıl kullanılır? (FreeLLMAPI, OmniRoute)",
+          "link": "https://www.youtube.com/shorts/WF_wP6dgHGQ",
+          "thumbnail": "https://i.ytimg.com/vi/WF_wP6dgHGQ/frame0.jpg",
+          "views_original": "44 B görüntüleme",
+          "views": 44000,
+          "video_id": "WF_wP6dgHGQ"
+        },
+        {
+          "title": "Is Claude Code Is Better Than Cursor and Copilot?",
+          "link": "https://www.youtube.com/shorts/8v8va3TeJyM",
+          "thumbnail": "https://i.ytimg.com/vi/8v8va3TeJyM/frame0.jpg",
+          "views_original": "1,5 B görüntüleme",
+          "views": 1500,
+          "video_id": "8v8va3TeJyM"
+        },
+        {
+          "title": "Claude code rehberi",
+          "link": "https://www.youtube.com/shorts/poBgz6Zcft0",
+          "thumbnail": "https://i.ytimg.com/vi/poBgz6Zcft0/frame0.jpg",
+          "views_original": "2,6 B görüntüleme",
+          "views": 2600,
+          "video_id": "poBgz6Zcft0"
+        },
+        {
+          "title": "Everything Claude Code: 181 Yetenek ve 47 Alt Ajanlık Kurulum",
+          "link": "https://www.youtube.com/shorts/B4Zx7bdzd80",
+          "thumbnail": "https://i.ytimg.com/vi/B4Zx7bdzd80/frame0.jpg",
+          "views_original": "173 görüntüleme",
+          "views": 173,
+          "video_id": "B4Zx7bdzd80"
+        },
+        {
+          "title": "Claude Code ile Kendi Yapay Zeka Destekli Video Editörünü Kur",
+          "link": "https://www.youtube.com/shorts/E6RF-GMKFq0",
+          "thumbnail": "https://i.ytimg.com/vi/E6RF-GMKFq0/frame0.jpg",
+          "views_original": "47 B görüntüleme",
+          "views": 47000,
+          "video_id": "E6RF-GMKFq0"
+        },
+        {
+          "title": "6 Claude Code Commands You'll Use Every Day #Shorts",
+          "link": "https://www.youtube.com/shorts/Y56iR31hcbU",
+          "thumbnail": "https://i.ytimg.com/vi/Y56iR31hcbU/frame0.jpg",
+          "views_original": "1 B görüntüleme",
+          "views": 1000,
+          "video_id": "Y56iR31hcbU"
+        },
+        {
+          "title": "%100 ÜCRETSİZ AI Kodlama Aracı! Claude Code’a Para Vermeyin | Freebuff",
+          "link": "https://www.youtube.com/shorts/3-5G3Sffgxw",
+          "thumbnail": "https://i.ytimg.com/vi/3-5G3Sffgxw/frame0.jpg",
+          "views_original": "85 B görüntüleme",
+          "views": 85000,
+          "video_id": "3-5G3Sffgxw"
+        },
+        {
+          "title": "Claude Skills Explained (Free Plan Too) 🧩",
+          "link": "https://www.youtube.com/shorts/k5q-qclRvhg",
+          "thumbnail": "https://i.ytimg.com/vi/k5q-qclRvhg/frame0.jpg",
+          "views_original": "249 görüntüleme",
+          "views": 249,
+          "video_id": "k5q-qclRvhg"
+        },
+        {
+          "title": "Claude Code: 3 free resources #shorts",
+          "link": "https://www.youtube.com/shorts/MQ-v3dkwbhQ",
+          "thumbnail": "https://i.ytimg.com/vi/MQ-v3dkwbhQ/frame0.jpg",
+          "views_original": "8 görüntüleme",
+          "views": 8,
+          "video_id": "MQ-v3dkwbhQ"
+        },
+        {
+          "title": "5 Claude Code mistakes in 30 seconds #Shorts",
+          "link": "https://www.youtube.com/shorts/tax9-yTCINU",
+          "thumbnail": "https://i.ytimg.com/vi/tax9-yTCINU/frame0.jpg",
+          "views_original": "134 görüntüleme",
+          "views": 134,
+          "video_id": "tax9-yTCINU"
+        },
+        {
+          "title": "Claude Code vs Grok Build vs Codex? Your Spec Matters More",
+          "link": "https://www.youtube.com/shorts/JqA48-uCK3c",
+          "thumbnail": "https://i.ytimg.com/vi/JqA48-uCK3c/frame0.jpg",
+          "views_original": "162 görüntüleme",
+          "views": 162,
+          "video_id": "JqA48-uCK3c"
+        },
+        {
+          "title": "Claude Code Yeteneklerini (Skills) Sıfırdan Oluştur!",
+          "link": "https://www.youtube.com/shorts/KYxXWW2bYIQ",
+          "thumbnail": "https://i.ytimg.com/vi/KYxXWW2bYIQ/frame0.jpg",
+          "views_original": "58 B görüntüleme",
+          "views": 58000,
+          "video_id": "KYxXWW2bYIQ"
+        },
+        {
+          "title": "Hiç kod bilmeden Claude Code ile nereden başlanır",
+          "link": "https://www.youtube.com/shorts/D8Yua8XGAqM",
+          "thumbnail": "https://i.ytimg.com/vi/D8Yua8XGAqM/frame0.jpg",
+          "views_original": "3,6 B görüntüleme",
+          "views": 3600,
+          "video_id": "D8Yua8XGAqM"
+        },
+        {
+          "title": "Böyle bir 3D site istiyorsan bu 3 şeyi kur | Claude Code ile web sitesi",
+          "link": "https://www.youtube.com/shorts/lUT0s91Bxmk",
+          "thumbnail": "https://i.ytimg.com/vi/lUT0s91Bxmk/frame0.jpg",
+          "views_original": "1,5 B görüntüleme",
+          "views": 1500,
+          "video_id": "lUT0s91Bxmk"
+        },
+        {
+          "title": "Claude Code Nedir? Kolay Kurulum #claudecode #yapayzeka",
+          "link": "https://www.youtube.com/shorts/JNh_m0qD2h8",
+          "thumbnail": "https://i.ytimg.com/vi/JNh_m0qD2h8/frame0.jpg",
+          "views_original": "31 B görüntüleme",
+          "views": 31000,
+          "video_id": "JNh_m0qD2h8"
+        },
+        {
+          "title": "18 Claude Code commands in under 20 seconds",
+          "link": "https://www.youtube.com/shorts/Skng2JPCFY8",
+          "thumbnail": "https://i.ytimg.com/vi/Skng2JPCFY8/frame0.jpg",
+          "views_original": "1,8 B görüntüleme",
+          "views": 1800,
+          "video_id": "Skng2JPCFY8"
+        },
+        {
+          "title": "Master Claude in 2027 With These 3 Free Videos",
+          "link": "https://www.youtube.com/shorts/kSTkYbuZfo8",
+          "thumbnail": "https://i.ytimg.com/vi/kSTkYbuZfo8/frame0.jpg",
+          "views_original": "5,2 B görüntüleme",
+          "views": 5200,
+          "video_id": "kSTkYbuZfo8"
+        },
+        {
+          "title": "Claude Code'da tek prompt'la agent ekibi kur",
+          "link": "https://www.youtube.com/shorts/5bVxWCIA1Yk",
+          "thumbnail": "https://i.ytimg.com/vi/5bVxWCIA1Yk/frame0.jpg",
+          "views_original": "799 görüntüleme",
+          "views": 799,
+          "video_id": "5bVxWCIA1Yk"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=Claude+Code+e%C4%9Fitimi&gl=tr&hl=tr",
+    "next": "https://www.youtube.com/results?gl=tr&hl=tr&search_query=Claude%20Code%20e%C4%9Fitimi&sp=SBSCAQtYdTJTSUt6OEI1OIIBC3FtMFpsWWV6dDFRggELVTdTMXJoVU1vNHOCAQt4NUN5aHRDNWYxUYIBC3dqdlVJUHlsY3kwggELNEh2aHRsVEFNTWeCAQtSdTV2dHVtSE0xVYIBC2oxX0Vtay04bXowggELczJLVkppclJvUnOCAQs5b0p5U3ViWlJTQYIBC2wwUjc4bFZReEVvggELX21GYUJyTFdDM2-CAQt3NVFwNmVId2R3RYIBIlBMX21BbThWdWoxb0o2NW9vLUpNRG15Mzd3ekZTRWNsUnmCAQt3RGN5djdVMFAtUYIBC0ZSNnhlaWdyMmVZggELQUJkd1NvZktJMDSCAQtIUi1KYXVXSFFNTYIBCy1FVFVlb29nUnFvggELTnRITTRzaGJxOXOyAQYKBAgbEALqAQQIAhAZ",
+    "next_page_token": "SBSCAQtYdTJTSUt6OEI1OIIBC3FtMFpsWWV6dDFRggELVTdTMXJoVU1vNHOCAQt4NUN5aHRDNWYxUYIBC3dqdlVJUHlsY3kwggELNEh2aHRsVEFNTWeCAQtSdTV2dHVtSE0xVYIBC2oxX0Vtay04bXowggELczJLVkppclJvUnOCAQs5b0p5U3ViWlJTQYIBC2wwUjc4bFZReEVvggELX21GYUJyTFdDM2-CAQt3NVFwNmVId2R3RYIBIlBMX21BbThWdWoxb0o2NW9vLUpNRG15Mzd3ekZTRWNsUnmCAQt3RGN5djdVMFAtUYIBC0ZSNnhlaWdyMmVZggELQUJkd1NvZktJMDSCAQtIUi1KYXVXSFFNTYIBCy1FVFVlb29nUnFvggELTnRITTRzaGJxOXOyAQYKBAgbEALqAQQIAhAZ"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=Claude+Code+e%C4%9Fitimi",
+    "next": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=Claude+Code+e%C4%9Fitimi&sp=SBSCAQtYdTJTSUt6OEI1OIIBC3FtMFpsWWV6dDFRggELVTdTMXJoVU1vNHOCAQt4NUN5aHRDNWYxUYIBC3dqdlVJUHlsY3kwggELNEh2aHRsVEFNTWeCAQtSdTV2dHVtSE0xVYIBC2oxX0Vtay04bXowggELczJLVkppclJvUnOCAQs5b0p5U3ViWlJTQYIBC2wwUjc4bFZReEVvggELX21GYUJyTFdDM2-CAQt3NVFwNmVId2R3RYIBIlBMX21BbThWdWoxb0o2NW9vLUpNRG15Mzd3ekZTRWNsUnmCAQt3RGN5djdVMFAtUYIBC0ZSNnhlaWdyMmVZggELQUJkd1NvZktJMDSCAQtIUi1KYXVXSFFNTYIBCy1FVFVlb29nUnFvggELTnRITTRzaGJxOXOyAQYKBAgbEALqAQQIAhAZ",
+    "next_page_token": "SBSCAQtYdTJTSUt6OEI1OIIBC3FtMFpsWWV6dDFRggELVTdTMXJoVU1vNHOCAQt4NUN5aHRDNWYxUYIBC3dqdlVJUHlsY3kwggELNEh2aHRsVEFNTWeCAQtSdTV2dHVtSE0xVYIBC2oxX0Vtay04bXowggELczJLVkppclJvUnOCAQs5b0p5U3ViWlJTQYIBC2wwUjc4bFZReEVvggELX21GYUJyTFdDM2-CAQt3NVFwNmVId2R3RYIBIlBMX21BbThWdWoxb0o2NW9vLUpNRG15Mzd3ekZTRWNsUnmCAQt3RGN5djdVMFAtUYIBC0ZSNnhlaWdyMmVZggELQUJkd1NvZktJMDSCAQtIUi1KYXVXSFFNTYIBCy1FVFVlb29nUnFvggELTnRITTRzaGJxOXOyAQYKBAgbEALqAQQIAhAZ"
+  }
+}

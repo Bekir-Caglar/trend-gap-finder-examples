@@ -1,0 +1,1143 @@
+{
+  "search_metadata": {
+    "id": "6b1b1744c8816b673e2c3dd1",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/v19G6HuH04e9CHMjYTbRiJfSH5v9xizxHGtMrxvsRcQ/6b1b1744c8816b673e2c3dd1.json",
+    "markdown_endpoint": "https://serpapi.com/searches/v19G6HuH04e9CHMjYTbRiJfSH5v9xizxHGtMrxvsRcQ/6b1b1744c8816b673e2c3dd1.md",
+    "created_at": "2026-12-10 21:19:00 UTC",
+    "processed_at": "2026-12-10 21:19:00 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=Yapay+Zeka+Ajanlar%C4%B1+e%C4%9Fitimi&gl=tr&hl=tr",
+    "raw_html_file": "https://serpapi.com/searches/v19G6HuH04e9CHMjYTbRiJfSH5v9xizxHGtMrxvsRcQ/6b1b1744c8816b673e2c3dd1.html",
+    "total_time_taken": 2.46
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Yapay Zeka Ajanları eğitimi",
+    "gl": "tr",
+    "hl": "tr"
+  },
+  "search_information": {
+    "total_results": 516237,
+    "video_results_state": "Results for exact spelling"
+  },
+  "ads_results": [
+    {
+      "position_on_page": 1,
+      "title": "Take control of your AI presence",
+      "link": "https://www.youtube.com/watch?v=DF-Edf1ElOA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=DF-Edf1ElOA",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cw1FoRBcba6PDKK6Q7L4PtaaymQvSyYyuiwHQj9Xp6RawkB8QASAAYMmGgICIpIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAfS4v8UDqAMEyAMKqgSwAk_QqLmTTE1Xt9Ro85XlwsOA-I9MUHLDHQTXcBD8JC7JAMBwmlSITFL1W_DcGT_Vs9OgMQA8K8EJ9PCRwEpFXW_lPuG0uMSptwIehOjiPOiGFpN0_bOs3lWhQ-vWD5NHEKgw9jgEL83CpLD1K9dYODvRWEP2xvR9ZN0KVWrG2CwXMCA2ijYn_zTkDzwaxTrp93yH5iIt4u9dgVF3_OSI0BMFZRr9sGzg_-YUzSlyUWgCeSBDtyxtLHSKHESNP02GO88qW6DObQzWdivAs8NTKpqQ14VmA56NctR5G2KH9nLsISLK24boXMlZX5NRALeBccyBOLXU_l71QTJ2BWQxPKYy6TUTB4cTQB_2TOvbiZdTS8uV8_lUNGZs7KMopmOVncmreGZuKT4TWjA81sfGFI2IBbi-3spTkgUICBN49bOMhgGgBqEBgAeQ5e2FAZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgH-dOxAqgHydqxAqgHqeCxAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECqAfCyLECkggLREYtRWRmMUVsT0GoCAHSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRY0Mat_uHJmANgAZoJKWh0dHBzOi8vd3d3LnNlbXJ1c2guY29tL2xwL2FpLXRvb2xraXQvZW4vsQkj4rzgagkbC8gJF8gJjwHICcIBugs-CAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6Awl2aWF0bHphYWHQCxLgCwHSDAIQAdoMJQoKELDN2uvciPj3TRICAQMaDRi4vt7KUyCOgdj-3AVAAUoCEB-aDQESqg0CVVPIDQHSDd0FaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL040NjM4MDguMzA0MDA5MkFEV09SRFNZVC9CMzUzMzk2OTUuNDYzODYxMzY4O2RjX3Rya19haWQ9NjUxMTAwMzgyO2RjX3Rya19jaWQ9MjY0MzI1Njk3O2RjX2xhdD07ZGNfcmRpZD07dGFnX2Zvcl9jaGlsZF9kaXJlY3RlZF90cmVhdG1lbnQ9O3RmdWE9O2dkcHI9JHtHRFBSfTtnZHByX2NvbnNlbnQ9JHtHRFBSX0NPTlNFTlRfNzU1fTtsdGQ9O2RjX3Rkdj0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNCWnoyMnhnQkZRWWowM282dC1wWnJMZGVDNnZMZnVyS1ZiRjBsV0RDUG42WW11eEhWZlNWdFBSN3daYTczVnpYc2lzRlo0MldLNFdQaXRlZztlcHM9QUhhczhjQng2Rkh3VUQtUHV2RUUxZU5lSl96UnpmbV93RTkzbzI2R1N2QWZNanRDNVphT2YxemJXMFJ1MzhUM2JNZ3BBazd6bmNacmFrTFh6OU45QmZGSzhPVHJZTlJOSWxEclByR3FqZzJqajhqZW9qSTtjaWQ9Q0FFU21RSGc5cW9Ca25oV0JUam01ZEY1YVhGS2pObldkY2h5dG04V3RDZUlTbVhZRzRabWYxNTFyQTVwZDZHWXlMV0pJUlpiT2cySGhHcDlncmt0azFyWFlQTnN3Rzd6ZldNQjNPOEJ1SFNoS054b3BOdUlZRS1CNzVLZEVmMUk1VjQyV2hrSnRqV0VUaXVQb05VMGRJTUZ4ZVRwOXRHQ0hDbmhkTV8xXzZaSXdndER6Y1MzcVFNNjhIbGdGOUhBalVUUXhoY0lfUmVoS2ZncFpPQTtkY19wdWJpZD02P2dhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMjQzNjg4MDE4NLgT____________AYgUArAUA8AVgYCAQNAVAdgVAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRfuHSdImnKInroXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIo_Wt_uHJmAMVLgjbAR01kyyzEAEYASAAEgJ_2fD_BwE&num=1&cid=CAASqgHkaH4oERRkNOufPSwslp8I-d5rbAKG2aEysHLX9DTrpmn57h9lp4v3aFAbEG5vYnjMy_aossqQWnBhU372qoUykimOOYxRVqhJCeSG-cqRFxyfql7PxaQh58ekj2PiD3vX88pCDFTboCb4gMh_JogNkV7AjF2NZ2BuwfHcaa8MzO7Xlouxb0Wm1uF3-m_SiKzAMTxZDUSJz4maU5hSHUQ0aOl1fQ8FF1E5Sw&ad_cpn=%5BCPN%5D&sig=AOD64_1McDOQY_BiYaypkUgfn440g4-mPA&ctype=110&video_id=DF-Edf1ElOA&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Semrush",
+        "thumbnail": "https://yt3.ggpht.com/proxy/pa5NinBSAza7Q2ZkY7L_dQSDxOSeVEueaJTYzHt4FYS2-uFgpIfim_3nfgPwLMoKpb8wZ-b8PEiEMeGozLOed1G61U--OQlvNneBt2hU1nx-Au28muDzUpUrKEctIcxBNDjZBertY6YBrhskPUA9J_3gA5BtnGqWYsz6X-JX4Qgk7XGuXW1eUGwfR1aQ-p62gyWp08OAa1nyBnZRIbANQwGkopVgLeYWkLJPhxI0bL75zP37Ca0TPjXGE9SVUFKR2rAZ=w68-h68-nd"
+      },
+      "description": "Stop wondering how your brand is doing in AI. Measure, compare, and see where to improve.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/DF-Edf1ElOA/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhlIFgoRzAP&rs=AOn4CLDE6rS70rbmHnCywrn9xrLqWAV_bg"
+      }
+    },
+    {
+      "position_on_page": 4,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CO__vRBcba6PDKK6Q7L4PtaaymQvQyae6iwGQmufQ2xawkB8QAiAAYMmGgICIpIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYKFjtYDqAMEyAMKqgSpAk_QqLmTTE1Xt9Ro85XlwsOA-I9MUHLDHQTXcBD8JC7JAMBwmlSITFL1W_DcGT_Vs9OgMQA8K8EJ9PCRwEpFXW_lPuG0uMSptwIehOjiPOiGFpN0_bOs3lWhQ-vWD5NHEKgw9jgEL83CpLD1K9dYODvRWEP2xvR9ZN0KVWrG2CwXMCA2ijYn_zTkDzwaxTrp93yH5iIt4u9dgVF3_OSI0BMFZRr9sGzg_-YUzSlyUWgCeSBDtyxtLHSKHESNP02GO88qW6DObQzWdivAs8NTKpqQ14VmA56NctR5G2KH9nLsISLK24boXMlZPo5RALqBcbuuMeHU_l6WfVXZyaHVQ4EzD-UZnw04thE-I33qifJnJLu721D8zulU3Nqbf_uhs9EL_IQL3-GHQIgFqOz_tFuSBQcIE3iWj-spoAZugAfm-vEpkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAf507ECqAfJ2rECqAep4LECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxAtIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjQxq3-4cmYA2ABmglgaHR0cHM6Ly93d3cuZWxhc3RpYy5jby9yZXNvdXJjZXMvc2VhcmNoL2Vib29rL2FpLXdvcmtmbG93cy1haS1hZ2VudHMtZnJvbS1hdXRvbWF0aW9uLXRvLWF1dG9ub215sQnOZelwtgG9S8gJAMgJigKYCwG6Cz4IAxAFGAQgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBboDCXZpYXRsemFhYdALEtIMAhAB2gwlCgoQ4KHkjZW5usIxEgIBAxoNGKjs_7RbIIXRzKfxBUABSgIQH5oNARKqDQJVU8gNAdINuwJodHRwczovL3d3dy5lbGFzdGljLmNvL3Jlc291cmNlcy9zZWFyY2gvZWJvb2svYWktd29ya2Zsb3dzLWFpLWFnZW50cy1mcm9tLWF1dG9tYXRpb24tdG8tYXV0b25vbXk_dXRtX2NhbXBhaWduPUctRGVtYW5kX0dlbi1BTUVSLU5BLVNlYXJjaC1FTi1SZXRhcmdldGluZy1TTEdfTVFMLVgmdXRtX2NvbnRlbnQ9UXVpY2stUXVlc3Rpb24tVmlld2VycyZ1dG1fc291cmNlPWdvb2dsZSZ1dG1fbWVkaXVtPWNwYyZkZXZpY2U9YyZ1dG1fdGVybT0mdXRtX2lkPTcwMVZ2MDAwMDBoOVpZc0lBTSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjQ1Mzg3NzMwMzK4E____________wGIFAKwFAPAFYGAgEDQFQHYFQHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakX25SZ5QXA-Qy6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIo_Wt_uHJmAMVLgjbAR01kyyzEAEYAiAAEgLvh_D_BwE&num=2&cid=CAASqgHkaH4oERRkNOufPSwslp8I-d5rbAKG2aEysHLX9DTrpmn57h9lp4v3aFAbEG5vYnjMy_aossqQWnBhU372qoUykimOOYxRVqhJCeSG-cqRFxyfql7PxaQh58ekj2PiD3vX88pCDFTboCb4gMh_JogNkV7AjF2NZ2BuwfHcaa8MzO7Xlouxb0Wm1uF3-m_SiKzAMTxZDUSJz4maU5hSHUQ0aOl1fQ8FF1E5Sw&sig=AOD64_0G-PLLuppsJWyNXNErlS4w-rCHhw&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh6.googleusercontent.com/proxy/4wi08GcjRgpUUPMU-zls0Ye4GXQ_NnEGqPKXHhYBw_VFQV7S5m1ENoDPYPR_wRzBTBobWUeop6OjibYxKTcgbrKdn1OtOgedYJfLdX13GInBppA0eAKYJD7mGQ9KMw5WmAQ"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh6.googleusercontent.com/proxy/4wi08GcjRgpUUPMU-zls0Ye4GXQ_NnEGqPKXHhYBw_VFQV7S5m1ENoDPYPR_wRzBTBobWUeop6OjibYxKTcgbrKdn1OtOgedYJfLdX13GInBppA0eAKYJD7mGQ9KMw5WmAQ"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "With T-Mix, pick what you want and change what you want, it’s included in your plan.",
+      "link": "https://www.youtube.com/watch?v=bftEZCvmcV8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=bftEZCvmcV8",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CdfdORBcba6PDKK6Q7L4PtaaymQvCofLMiwGVhIPlwhawkB8QAyAAYMmGgICIpIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAeX3_O0BqAMEyAMKqgTOAk_QqLmTTE1Xt9Ro85XlwsOA-I9MUHLDHQTXcBD8JC7JAMBwmlSITFL1W_DcGT_Vs9OgMQA8K8EJ9PCRwEpFXW_lPuG0uMSptwIehOjiPOiGFpN0_bOs3lWhQ-vWD5NHEKgw9jgEL83CpLD1K9dYODvRWEP2xvR9ZN0KVWrG2CwXMCA2ijYn_zTkDzwaxTrp93yH5iIt4u9dgVF3_OSI0BMFZRr9sGzg_-YUzSlyUWgCeSBDtyxtLHSKHESNP02GO88qW6DObQzWdivAs8NTKpqQ14VmA56NctR5G2KH9nLsISLK24boXMlZYLBRALeBcb-mJ8DN7F0MsLT47K4p7WyizK0a5QG9Sx9s1CzwIHcw6vOP-dHfG5TKxhwhFPRnJ8ELSCRhiygT0_HF5X16eJ5MBy1BlJzCTMqm0f3osXq1dkQPkZw27tr6lw7BcY-IBcrFgvNWkgUICBN4p_XsmAKgBqEBgAeDiIOSApAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgH-dOxAqgHydqxAqgHqeCxAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECkggLYmZ0RVpDdm1jVjioCAHSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRY0Mat_uHJmANgAZoJKWh0dHBzOi8vd3d3LnQtbW9iaWxlLmNvbS9jZWxsLXBob25lLXBsYW5zsQkPWcVrzvM198gJF8gJjwHICcIByAmXAroLPggDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEDgAIBiAIRugMJdmlhdGx6YWFh0AsS4AsBogxCYhwKGmNvbS50bW9iaWxlLmZhbWlseWNvbnRyb2xzah0KG2NvbS50bW9iaWxlLnZ2bS5hcHBsaWNhdGlvbngAiAEA0gwCEAHaDCYKCxDg2r6F08WHxtwBEgIBAxoNGMrFgvNWIPOMzNrNBUABSgIQH5oNARKqDQJVU8gNAdINjgdodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjM2NzEuMjc5MzgyREJNVC1NT0JJTEVVUzk0MTA1OTkvQjM0ODQ0MDIxLjQ2MzA2OTQxMjtkY190cmtfYWlkPTY1NzY1Mzc2NjtkY190cmtfY2lkPTI2ODExNjA5NDtkY19kYm1fdG9rZW49QU9qZUxORUFBQUE3Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUl5c1dDODFhb0FxZjE3SmdDc0FLTHk4am9BMEE3RUxMN3VRSGNoQ0xnclRzdFJJN1JrUjl5eENJVjtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xO2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0NJb3F4VEt2NTI5UExfVjBVREMweDE5X0FSc2VHZjBmT0VsQV85MWNGdjgtT1RaYklTUkhJbUpIWDFqamI1X2Q3SFp1MnJ1OWc5V2ZXaWNnO2Vwcz1BSGFzOGNDVEVjVHVnNjhJVTloc01ON2ZwR2ZPbmUxdkxmNUJIV21QdHp4bDlQZzN0WHdDMVBySVFsUTZOY1Z1TldjMHNiMUUwbkgtSW4yaVp3blFfT1RvbDdheUxjZmJfQ29JSGttNV8tSURRM1B4OGJ3O2NpZD1DQUVTbVFIZzlxb0JrbmhXQlRqbTVkRjVhWEZLak5uV2RjaHl0bThXdENlSVNtWFlHNFptZjE1MXJBNXBkNkdZeUxXSklSWmJPZzJIaEdwOWdya3RrMXJYWVBOc3dHN3pmV01CM084QnVIU2hLTnhvcE51SVlFLUI3NUtkRWYxSTVWNDJXaGtKdGpXRVRpdVBvTlUwZElNRnhlVHA5dEdDSENuaGRNXzFfNlpJd2d0RHpjUzNxUU02OEhsZ0Y5SEFqVVRReGhjSV9SZWhLZmdwWk9BO2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cudC1tb2JpbGUuY29tL2NlbGwtcGhvbmUtcGxhbnM_Y21waWQ9TUdQT19PVl9QXzI2UFBUTUlYUkNfWVQmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzMzI2NjYzMzcwsBOCi_0muBP___________8BsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF3pJaTRZjYTzuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIo_Wt_uHJmAMVLgjbAR01kyyzEAEYAyAAEgJYk_D_BwE&num=3&cid=CAASqgHkaH4oERRkNOufPSwslp8I-d5rbAKG2aEysHLX9DTrpmn57h9lp4v3aFAbEG5vYnjMy_aossqQWnBhU372qoUykimOOYxRVqhJCeSG-cqRFxyfql7PxaQh58ekj2PiD3vX88pCDFTboCb4gMh_JogNkV7AjF2NZ2BuwfHcaa8MzO7Xlouxb0Wm1uF3-m_SiKzAMTxZDUSJz4maU5hSHUQ0aOl1fQ8FF1E5Sw&ad_cpn=%5BCPN%5D&sig=AOD64_0nR3WEjI51-Vm4zuvzeTnqQB20lA&ctype=110&video_id=bftEZCvmcV8&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "T-Mobile",
+        "thumbnail": "https://yt3.ggpht.com/proxy/y5CVEE672SbgPWtOM_s1-5slHWmbfEnC1vU2XJ_s2fMbZMUnPa6Sw1Ra2YiNZSQ9aqF1Fl-z0HSu7AhHOSMVFLFrLzkKvZemd2pXLGu1tETtf3Xbii1Iyja1K4VWH-09gF5-R-FHLmG0NMUtNwAeNbb74-7C6PJy-Flv8IPPlp8VxWFUbVC3GtkI9HlyDONTCzSLE7mLs-Vecnxh0NmsWj808fyHhSlQlEhyU0dgyYXvI0f6L1-YhuTSLubR6zzZx5nEDvU=w68-h68-nd"
+      },
+      "description": "Rise and shine to a whole new way to phone plan: T-Mix by T-Mobile.",
+      "thumbnail": {
+        "static": "https://tpc.googlesyndication.com/simgad/17606375859997052528"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "More confidence in every quote",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C_DpsRBcba6PDKK6Q7L4PtaaymQvNyc20iwGS9eXj4BZkEAQgAGDJhoCAiKSAEIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGZ1N-jKKgDBMgDCqoEyQJP0Ki5k0xNV7fUaPOV5cLDgPiPTFBywx0E13AQ_CQuyQDAcJpUiExS9Vvw3Bk_1bPToDEAPCvBCfTwkcBKRV1v5T7htLjEqbcCHoTo4jzohhaTdP2zrN5VoUPr1g-TRxCoMPY4BC_NwqSw9SvXWDg70VhD9sb0fWTdClVqxtgsFzAgNoo2J_805A88GsU66fd8h-YiLeLvXYFRd_zkiNATBWUa_bBs4P_mFM0pclFoAnkgQ7csbSx0ihxEjT9NhjvPKlugzm0M1nYrwLPDUyqakNeFZgOejXLUeRtih_Zy7CEiytuG6FzJWUy_UQCzgXHPiga7zexdC7C3-AS5OsawEpfs-wP_qH129xvpBQ916A8jhWFb5c4poQb5NYStDAJUP_JGdqGZJ3K6LWxJUvePtJCRz7gEesxQij1kezhWHrmlqr1-zywK9ogF9f7mxFqSBQgIE3j4ssOFA6AGboAHmYywgwOQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB_nTsQKoB8nasQKoB6ngsQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAe-2bECqAe_2bECqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWNDGrf7hyZgDYAGaCTBodHRwczovL3F1aWNrYm9va3MuaW50dWl0LmNvbS9vYS9nZXQtcXVpY2tib29rcy-xCe81xZU6jaoOyAkAyAmKAroLPggDEAUYBCAIKAEwHEABSABYTmAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEDgAIBiAIFugMJdmlhdGx6YWFh0AsS4AsBogw0YhQKEmNvbS5pbnR1aXQuUUJPaVBhZGoXChVjb20uaW50dWl0LnF1aWNrYm9va3N4AIgBANIMAhAB2gwlCgoQsKaP-cCurJA0EgIBAxoNGPX-5sRaIPPM-MaABkABSgIQH5oNARKqDQJVU8gNAdIN6ghodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjU1MDYuNTc0MzQzMEtTTy1EVjM2MC9CMzYyNDk4NTkuNDYzNDM3NDQ5O2RjX3Rya19haWQ9NjU4MjM3NDQ5O2RjX3Rya19jaWQ9MjcxMTIyNTkxO2RjX2RibV90b2tlbj1BT2plTE5FQUFBQkJDamtLREFnQUZRQUFBQUFkQUFBQUFCSU1DQUFWQUFBQUFCMEFBQUFBSWhRSTlmN214RnFvQXZpeXc0VURzQUx5d3RqckEwQTcwZ0lDUUFFUXlZX2RoQU9TYTNJQmJhZERBSWc4ZW9haXk5MXY7ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNBWW51dmNMYnpKMXhJSlhpVVdETkl4WURZZjVxNUVqZnB2RllkNVI3anlYZW1USjVCOWY5Z283UkRQRnFzbHBVM1RtNU1XbGd2bVZ3RERNQTtlcHM9QUhhczhjQlB2a0FVbFZsNWNELWo1WjgzdXptWDIzWTFUYzc0YnJ1NDlOTW1ER0pOY2VKcmg4X0p5VmxBTzFNazRRNUVhX3BZNEJ5QjBFdnp3TW9CUHVsbVRIeGx1LUtvU3Y4bFZ1MjZCSXh0dDdwMmNOZztjaWQ9Q0FFU21RSGc5cW9Ca25oV0JUam01ZEY1YVhGS2pObldkY2h5dG04V3RDZUlTbVhZRzRabWYxNTFyQTVwZDZHWXlMV0pJUlpiT2cySGhHcDlncmt0azFyWFlQTnN3Rzd6ZldNQjNPOEJ1SFNoS054b3BOdUlZRS1CNzVLZEVmMUk1VjQyV2hrSnRqV0VUaXVQb05VMGRJTUZ4ZVRwOXRHQ0hDbmhkTV8xXzZaSXdndER6Y1MzcVFNNjhIbGdGOUhBalVUUXhoY0lfUmVoS2ZncFpPQTtkY19wdWJpZD02P2h0dHBzOi8vcXVpY2tib29rcy5pbnR1aXQuY29tL29hL2dldC1xdWlja2Jvb2tzLz9leHA9dHJ1ZSZDSUQ9RElTX1VTX1FCT19VU19EVjM2MF9Dcm9zc0RldmljZV9JTklfUUJPX0JPRl9ST0FTX0xBTF80NjM0Mzc0NDlfMjcxMTIyNTkxX1JPQVNPcHRpbWl6ZWQtRlkyNy1MQUwtTkEtRGVtYW5kR2VuLVF1b3RlV2l0aENvbmZpZGVuY2U1MG9mZi1Mb29rYmFja1dpbmRvd0NvbnRyb2w6TkEmZGNsaWQ9Q0tibnN2V2F1SmdERmNLM3JBSWRidndSRVEmZ2FkX3NvdXJjZT03JmdhZF9jYW1wYWlnbmlkPTI0NTYxNTM3Mjg0JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yNDMwMzQ4NDc4ObAThuf9JrgT____________AbAUA8AVgYCAQNAVAdgVAZgWAagWAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRf4fglswXJLK7oXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIo_Wt_uHJmAMVLgjbAR01kyyzEAEYBCAAEgLnEvD_BwE&num=4&cid=CAASqgHkaH4oERRkNOufPSwslp8I-d5rbAKG2aEysHLX9DTrpmn57h9lp4v3aFAbEG5vYnjMy_aossqQWnBhU372qoUykimOOYxRVqhJCeSG-cqRFxyfql7PxaQh58ekj2PiD3vX88pCDFTboCb4gMh_JogNkV7AjF2NZ2BuwfHcaa8MzO7Xlouxb0Wm1uF3-m_SiKzAMTxZDUSJz4maU5hSHUQ0aOl1fQ8FF1E5Sw&sig=AOD64_0-xsIVWRs46tR5WnqgKss18UlIlA&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Intuit QuickBooks",
+        "thumbnail": "https://lh4.googleusercontent.com/proxy/uburphSlvSTF2aLABn7nfFGwhpP1CK6ifYx7r9hcDya-SNM4Fg1LIh4iR-v9BrQRy1rcUVTTN-U69R5jC_04MzRNDD2eiM43ZOw8T3OOciVBSJKkIfd4PqwRM3HAaSK8lA"
+      },
+      "description": "See whether your costs are trending up or down before you price the next job",
+      "thumbnail": {
+        "static": "https://lh4.googleusercontent.com/proxy/uburphSlvSTF2aLABn7nfFGwhpP1CK6ifYx7r9hcDya-SNM4Fg1LIh4iR-v9BrQRy1rcUVTTN-U69R5jC_04MzRNDD2eiM43ZOw8T3OOciVBSJKkIfd4PqwRM3HAaSK8lA"
+      }
+    },
+    {
+      "position_on_page": 19,
+      "title": "#1 Cost-Effective ERP",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CrW-WRBcba6PDKK6Q7L4PtaaymQvCo73WigGE6ci4kxawkB8QBSAAYMmGgICIpIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAbDz1O4DqAMEyAMKqgSsAk_QADRYdVT8jlfDom6Swd-X2YlFY3fIHxLZGDDoeS3VF-F2k2eNR132T-rcAxvcv9epeyQgdsIV49GXyXt0cwfnAbyzoMadvjgSrcLVVv-7T5Z0_Zq7yXumQ-nXQZlHZL8r9jcbW9XG66z3JtFLDmmffga52vZwYs4VU33vj3B6MjwyizYh9ijlBjwbxKbYyLnxnnsj-rRQm0Zmp-WCk6prSreLhTXu570Z1z5jCmkIOmxev3BqJXOMT0ObYUyAMuI4RprNYVT9bmb4q5hoNtqrma9tSbGLcsjRyzsmg8bgkdTOxm-HNNFZixGTDn9Le6xZAPJH2Frg9ARhpbn05ohvXtPDDQWAtND8KWoNJBDdRqhkTWr2SuB6xCctnPoeem840JzhEwTk2cOJUYgF08j1yVmSBQcIE3i6kaEQoAakAYAHuIyrEZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgH-dOxAqgHydqxAqgHqeCxAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB77ZsQKoB7_ZsQKoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQLSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRY0Mat_uHJmANgAZoJL2h0dHBzOi8vd3d3LmFjdW1hdGljYS5jb20vY2xvdWQtZXJwLWRlbW8tdmlkZW8vsQnE9-9EL_WSBMgJAJgLAboLPggDEAUYFiAIKAEwHEABSABYTmAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIGugMJdmlhdGx6YWFh0AsSogw9YhoKGGNvbS5hY3VtYXRpY2EuaW9zLmNsaWVudGoaChhjb20uYWN1bWF0aWNhLmFuZHJvaWRhcHB4AIgBANIMAhAB2gwlCgoQ4IW8puHs8qNNEgIBAxoNGNPI9clZIMOmoofvBUABSgIQH5oNARKqDQJVU8gNAdINmwNodHRwczovL3d3dy5hY3VtYXRpY2EuY29tL2Nsb3VkLWVycC1kZW1vLXZpZGVvLz9jYW1wYWlnbmlkPTI0MDQ1NzY5ODg3JmFkZ3JvdXBpZD0mYWRpZD0mdXRtX2RldmljZT1jJnV0bV90ZXJtPSZ1dG1fc291cmNlPWdvb2dsZSZ1dG1fbWVkaXVtPWNwYyZ1dG1fY2FtcGFpZ249Z29vZ2xlLXVzLXBtYXgtdXNfc2dfYmRyb3BlbnByb3BfcG1heF9nZW5lcmFsX29wcHR5X3NpZ25hbF8wNzIwMjYmdXRtX2NvbnRlbnQ9JnV0bV9pZD0yNDA0NTc2OTg4NyZoc2FfYWNjPTczODEzMzYyMjUmaHNhX2NhbT0yNDA0NTc2OTg4NyZoc2FfZ3JwPSZoc2FfYWQ9JmhzYV9zcmM9eCZoc2FfdGd0PSZoc2Ffa3c9JmhzYV9tdD0maHNhX25ldD1hZHdvcmRzJmhzYV92ZXI9MyZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjQwNDU3NzM5MDewDtuWlIoZuBP___________8BsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpFzq1yf6wr3tSuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIo_Wt_uHJmAMVLgjbAR01kyyzEAEYBSAAEgLXIfD_BwE&num=5&cid=CAASqgHkaH4oERRkNOufPSwslp8I-d5rbAKG2aEysHLX9DTrpmn57h9lp4v3aFAbEG5vYnjMy_aossqQWnBhU372qoUykimOOYxRVqhJCeSG-cqRFxyfql7PxaQh58ekj2PiD3vX88pCDFTboCb4gMh_JogNkV7AjF2NZ2BuwfHcaa8MzO7Xlouxb0Wm1uF3-m_SiKzAMTxZDUSJz4maU5hSHUQ0aOl1fQ8FF1E5Sw&sig=AOD64_0nb5Kfn0Gv-e3l5fdsJ_tG2wJSYw&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Acumatica",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/tamjj7M1DZBtUCvg9Wn42SD9bHHX5InT1rduYyBWryIGA9aF8w9hO_cR-WLcVC47RyND69zcQztBbvKaYcXi0iidpsD14DfeAWFByrix2ziD5hZ4JrXhBIA5wHQCSIfQfw"
+      },
+      "description": "Scale without limits. Get the ERP built for growth with unlimited users at no added cost.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/tamjj7M1DZBtUCvg9Wn42SD9bHHX5InT1rduYyBWryIGA9aF8w9hO_cR-WLcVC47RyND69zcQztBbvKaYcXi0iidpsD14DfeAWFByrix2ziD5hZ4JrXhBIA5wHQCSIfQfw"
+      }
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 2,
+      "title": "AI Agent - Yapay Zeka Ajanları",
+      "link": "https://www.youtube.com/playlist?list=PLZodKtbsspPjTKwTWNx3axD3WmNp9acnv",
+      "channel": {
+        "name": "Erhan Meydan",
+        "channel_id": "UC6E0xxW6o3QacO-rx71x26Q",
+        "link": "https://www.youtube.com/@erhanmeydan"
+      },
+      "videos": [
+        {
+          "title": "Hermes Agent'ı Bilgisayarıma Kurdum",
+          "length": "31:35",
+          "link": "https://www.youtube.com/watch?v=-qEMbQno2tY&list=PLZodKtbsspPjTKwTWNx3axD3WmNp9acnv&pp=mAUB"
+        },
+        {
+          "title": "Claude Code'a MiniMax M3 Motorunu Taktım: Ayda 20 Dolara Tam Güç",
+          "length": "40:48",
+          "link": "https://www.youtube.com/watch?v=IUeZB1_d9A4&list=PLZodKtbsspPjTKwTWNx3axD3WmNp9acnv&pp=mAUB"
+        }
+      ],
+      "video_count": 16,
+      "thumbnail": "https://i.ytimg.com/tvfilm_banner/PLZodKtbsspPjTKwTWNx3axD3WmNp9acnv/16_9_.jpg?sqp=COON7NgG-oaymwEICNYGEOADSFqi85f_AwYI1eSi2AY=&rs=AOn4CLAFgNV0jm4WuZ3nQz8cFQmJaxtyHg"
+    },
+    {
+      "position_on_page": 15,
+      "title": "Yapay Zeka Eğitim Serisi",
+      "link": "https://www.youtube.com/playlist?list=PLh9ECzBB8tJOtaD6DFxqRdP7QHIaBFcbW",
+      "channel": {
+        "name": "BilgisayarKavramlari",
+        "channel_id": "UCkkgrhDCJheXQNIFqUVw0_g",
+        "link": "https://www.youtube.com/@Sadievrenseker_BK"
+      },
+      "videos": [
+        {
+          "title": "Yapay Zeka Dersi Tanıtımı",
+          "length": "5:56",
+          "link": "https://www.youtube.com/watch?v=1xOe1vc-dJw&list=PLh9ECzBB8tJOtaD6DFxqRdP7QHIaBFcbW"
+        },
+        {
+          "title": "Yapay Zeka Röportajı",
+          "length": "33:39",
+          "link": "https://www.youtube.com/watch?v=s8J2FXBzPec&list=PLh9ECzBB8tJOtaD6DFxqRdP7QHIaBFcbW"
+        }
+      ],
+      "video_count": 51,
+      "thumbnail": "https://i.ytimg.com/vi/1xOe1vc-dJw/hq720.jpg?sqp=-oaymwExCNAFEJQDSFryq4qpAyMIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYWSBeKGUwDw==&rs=AOn4CLDXTjVqm6y1mzF75ufIHUpGK6dOiA"
+    },
+    {
+      "position_on_page": 16,
+      "title": "Yapay Zeka Eğitimi Fine Tuning & RAG",
+      "link": "https://www.youtube.com/playlist?list=PLZodKtbsspPhvq1k0IEzvGVpeblAsQu0h",
+      "channel": {
+        "name": "Erhan Meydan",
+        "channel_id": "UC6E0xxW6o3QacO-rx71x26Q",
+        "link": "https://www.youtube.com/@erhanmeydan"
+      },
+      "videos": [
+        {
+          "title": "Lokalde Yapay Zeka Nasıl Eğitilir? RAG, Fine-Tuning ve RL",
+          "length": "56:37",
+          "link": "https://www.youtube.com/watch?v=sz5XhYTVr9Y&list=PLZodKtbsspPhvq1k0IEzvGVpeblAsQu0h&pp=mAUB"
+        },
+        {
+          "title": "🔥Kendi Yapay Zekanı Sunucuya Ücretsiz Kur: Kod Bilmeden AI Asistan Yapımı 💡",
+          "length": "16:06",
+          "link": "https://www.youtube.com/watch?v=szkaR2W4-FM&list=PLZodKtbsspPhvq1k0IEzvGVpeblAsQu0h&pp=mAUB"
+        }
+      ],
+      "video_count": 7,
+      "thumbnail": "https://i.ytimg.com/vi/sz5XhYTVr9Y/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCHimQOXXflU3qqADBXn8JejzqmFQ"
+    },
+    {
+      "position_on_page": 18,
+      "title": "LangChain ile Generative AI Dersleri | Sıfırdan AI Agent Geliştirme",
+      "link": "https://www.youtube.com/playlist?list=PLfMRLSpipmfvR3BwIB6lqKYRe3E8Xic-I",
+      "channel": {
+        "name": "Tirendaz Academy | Evren Özkip",
+        "channel_id": "UCzH73XJRgK2EQ7COnG8DkyA",
+        "link": "https://www.youtube.com/@TirendazAI"
+      },
+      "videos": [
+        {
+          "title": "Ders 01: Generative AI Giriş & LangChain Ekosistemi  | Evren Özkip",
+          "length": "1:17:27",
+          "link": "https://www.youtube.com/watch?v=1gX0Ibj4dbI&list=PLfMRLSpipmfvR3BwIB6lqKYRe3E8Xic-I"
+        },
+        {
+          "title": "Ders 02: AI Agent Uygulama Geliştirme (LangChain & Ollama & Streamlit)",
+          "length": "1:14:55",
+          "link": "https://www.youtube.com/watch?v=eqYooy3xBGI&list=PLfMRLSpipmfvR3BwIB6lqKYRe3E8Xic-I"
+        }
+      ],
+      "video_count": 4,
+      "thumbnail": "https://i.ytimg.com/vi/1gX0Ibj4dbI/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD-EN9uGmBDXYjs4kSjfbovHH7-Ww"
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 3,
+      "title": "Yapay Zeka Ajanları Kur ve Sat: 3 Saatlik Sıfırdan Eğitim (2026) #n8n #claude",
+      "link": "https://www.youtube.com/watch?v=bK54n3RZD5c",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=bK54n3RZD5c",
+      "video_id": "bK54n3RZD5c",
+      "channel": {
+        "name": "burhan kocabıyık",
+        "channel_id": "UC-lC0JVjzwjE-br2uBjn10w",
+        "link": "https://www.youtube.com/@burhan.kocabiyik",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/GutEa6LUg2Pg4uJwWEDUOfyhkenb1_boIFfWQFpgXEmoD_G4ObSXYf3Bs6WYrCPzDNugLOwu1Xs=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "9 ay önce",
+      "views": 51623,
+      "length": "3:05:18",
+      "description": "Bahsedilen tüm dosyalara ücretsiz erişin ⤵️ https://benburhan.gumroad.com/l/bsrxgi Yapay Zeka ile Otomasyon Kurulumu ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/bK54n3RZD5c/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAh_LP6ZkldZzDZmNOvHZGTzdXu4Q",
+        "rich": "https://i.ytimg.com/an_webp/bK54n3RZD5c/mqdefault_6s.webp?du=3000&sqp=CND869gG&rs=AOn4CLDuLRnnAUBbsvVTKgF4fER5JQzKmw"
+      },
+      "chapters": [
+        {
+          "title": "Giriş: Yapay Zeka Ajanları ile Finansal Özgürlük Yolu",
+          "thumbnail": "https://i.ytimg.com/vi/bK54n3RZD5c/hqdefault_2000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBVGPJEzxVCC3e__kbTyMwT8_lT0g",
+          "time_start": 0
+        },
+        {
+          "title": "Bölüm 1: Sıfırdan Yapay Zeka Otomasyon Şirketi Kurmak",
+          "thumbnail": "https://i.ytimg.com/vi/bK54n3RZD5c/hqdefault_70066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCxFQBQYYgAFHwz-uD-enszwnTWfA",
+          "time_start": 64
+        },
+        {
+          "title": "Bölüm 2: Yapay Zeka Ajanı ve Otomasyon Arasındaki Farklar",
+          "thumbnail": "https://i.ytimg.com/vi/bK54n3RZD5c/hqdefault_852266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCG82kJede35RKrvblnpM6GHGKO5Q",
+          "time_start": 852
+        },
+        {
+          "title": "Bölüm 3: n8n’e Giriş: Görsel Otomasyon ve Lego Blokları",
+          "thumbnail": "https://i.ytimg.com/vi/bK54n3RZD5c/hqdefault_1185900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDIQ3rh732UIwc1AMeAdwujzN2adA",
+          "time_start": 1162
+        },
+        {
+          "title": "Bölüm 4: Claude Code ve Terminal Tabanlı Otomasyon İnşa Etmek",
+          "thumbnail": "https://i.ytimg.com/vi/bK54n3RZD5c/hqdefault_3151666.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAmXfLLaVvNh2xktVE1sCEciDVHHA",
+          "time_start": 3122
+        },
+        {
+          "title": "Bölüm 5: E-mail Otomasyonu: Google Workspace ve SMTP Temelleri",
+          "thumbnail": "https://i.ytimg.com/vi/bK54n3RZD5c/hqdefault_5552166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDhawEBCIjvW_XUdMoiZWifYBchUg",
+          "time_start": 5546
+        },
+        {
+          "title": "Bölüm 6: Potansiyel Müşteri Oluşturma (Lead Generation) ve Apify",
+          "thumbnail": "https://i.ytimg.com/vi/bK54n3RZD5c/hqdefault_6083233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD6VacpkyKnfKELGjtkd9DO6Iujhg",
+          "time_start": 6077
+        },
+        {
+          "title": "Bölüm 7: Sistemin Beynini Tasarlama (Agentic Workflow)",
+          "thumbnail": "https://i.ytimg.com/vi/bK54n3RZD5c/hqdefault_6974100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCVxOwBAA7O6e2vElJ7Do7wanXXqQ",
+          "time_start": 6966
+        },
+        {
+          "title": "Bölüm 8 & 9: Yapay Zeka ile Satış Ajanı Kurma ve Webhooklar",
+          "thumbnail": "https://i.ytimg.com/vi/bK54n3RZD5c/hqdefault_7649366.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBjC-0kwduzHZ6jHdHB3T50rdz28g",
+          "time_start": 7649
+        },
+        {
+          "title": "Bölüm 10: Cold Outreach Best Practices ve Spamden Kaçınma",
+          "thumbnail": "https://i.ytimg.com/vi/bK54n3RZD5c/hqdefault_8312033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDRXifS0wOC3iVKsRTd6iKuVs4MlQ",
+          "time_start": 8293
+        },
+        {
+          "title": "Bölüm 11: Sistemi Ürünleştirme ve Fiyatlandırma Modelleri",
+          "thumbnail": "https://i.ytimg.com/vi/bK54n3RZD5c/hqdefault_9278000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCK8c1HYjljMRFguKzgz8zVz7XyTQ",
+          "time_start": 9248
+        },
+        {
+          "title": "Bölüm 12: Büyüme ve Optimizasyon: 1 Müşteriden 10 Müşteriye",
+          "thumbnail": "https://i.ytimg.com/vi/bK54n3RZD5c/hqdefault_10030833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBbdtMHig9UBntgw2kjnh--crzZlQ",
+          "time_start": 10029
+        },
+        {
+          "title": "Bölüm 13: Gerçek Müşteri Senaryoları ve Kriz Yönetimi",
+          "thumbnail": "https://i.ytimg.com/vi/bK54n3RZD5c/hqdefault_10335166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAsmIQ-8zy9jSsLff-n_LM3eZm9nw",
+          "time_start": 10335
+        },
+        {
+          "title": "Bölüm 14: İlk Müşteriyi Bulma ve Satış Kapatma Tüyoları",
+          "thumbnail": "https://i.ytimg.com/vi/bK54n3RZD5c/hqdefault_10616900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB-yylNvRbYBI1jI4gKL-vHJMnDfg",
+          "time_start": 10591
+        },
+        {
+          "title": "Bölüm 15: Sonraki Adımlar, Kaynaklar ve Topluluk Sonuç",
+          "thumbnail": "https://i.ytimg.com/vi/bK54n3RZD5c/hqdefault_10832933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCgla8S8YL4DecDk3M3iYzG5XHtNA",
+          "time_start": 10828
+        }
+      ]
+    },
+    {
+      "position_on_page": 5,
+      "title": "Yapay Zekâ Ajanları Nasıl Oluşturulur: Yeni Başlayanlar İçin Nihai Rehber",
+      "link": "https://www.youtube.com/watch?v=gOFZrpm1uIE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=gOFZrpm1uIE",
+      "video_id": "gOFZrpm1uIE",
+      "channel": {
+        "name": "Metics Media | Türkçe",
+        "channel_id": "UCUboqksOrvAPjq9vCOgh-cw",
+        "link": "https://www.youtube.com/@MeticsMediaTurkish",
+        "thumbnail": "https://yt3.ggpht.com/V18g_OGxVMh71n2uIncHO_qA0dh_ptq3rZeIDWlU89YNEOLgw7zUHx7N8s2wZk569oGXG2E9NWo=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 80671,
+      "length": "18:48",
+      "description": "Yapay Zekâ Ajanlarını sıfırdan nasıl oluşturacağınızı bu yeni başlayanlar için hazırlanmış nihai rehberle öğrenin. Bir ajanın tüm ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/gOFZrpm1uIE/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDLG0C1x_XGnwGbbEOHWLvyUswI7w",
+        "rich": "https://i.ytimg.com/an_webp/gOFZrpm1uIE/mqdefault_6s.webp?du=3000&sqp=CIyu7NgG&rs=AOn4CLCPpEgzLdfYUxQL59wFYZRoI54qzQ"
+      },
+      "chapters": [
+        {
+          "title": "Giriş",
+          "thumbnail": "https://i.ytimg.com/vi/gOFZrpm1uIE/hqdefault_933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAOSuGarO6hG3N6CBmsC89bASF2nQ",
+          "time_start": 0
+        },
+        {
+          "title": "Yapay Zekâ Ajanı Nedir?",
+          "thumbnail": "https://i.ytimg.com/vi/gOFZrpm1uIE/hqdefault_36000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBf0nLW5engKa7hRv1tc7qiVoCstw",
+          "time_start": 35
+        },
+        {
+          "title": "Neler Oluşturabilirsiniz (Kullanım Senaryoları)",
+          "thumbnail": "https://i.ytimg.com/vi/gOFZrpm1uIE/hqdefault_304800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB51byk-dojReedymcgfvelwahQKg",
+          "time_start": 287
+        },
+        {
+          "title": "İlk Ajanınızı Nasıl Kurarsınız",
+          "thumbnail": "https://i.ytimg.com/vi/gOFZrpm1uIE/hqdefault_512900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB4LgF3D3on6v6mnc1hNJc8nFbvvQ",
+          "time_start": 489
+        },
+        {
+          "title": "Profesyonel İpuçları",
+          "thumbnail": "https://i.ytimg.com/vi/gOFZrpm1uIE/hqdefault_936133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAeaj0nbtOiRQm_k8QTbVQ8o-AOeQ",
+          "time_start": 933
+        },
+        {
+          "title": "Şablon Kullanımı",
+          "thumbnail": "https://i.ytimg.com/vi/gOFZrpm1uIE/hqdefault_1027066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBx1u2ZOQVGFCRismC8hA-34zHAHQ",
+          "time_start": 1022
+        }
+      ]
+    },
+    {
+      "position_on_page": 8,
+      "title": "n8n ile Yapay Zeka Ajanları Kur ve Sat (5 Saatlik Eğitim – Sıfır Kodlama)",
+      "link": "https://www.youtube.com/watch?v=PiOuEEBvY6A",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=PiOuEEBvY6A",
+      "video_id": "PiOuEEBvY6A",
+      "channel": {
+        "name": "burhan kocabıyık",
+        "channel_id": "UC-lC0JVjzwjE-br2uBjn10w",
+        "link": "https://www.youtube.com/@burhan.kocabiyik",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/GutEa6LUg2Pg4uJwWEDUOfyhkenb1_boIFfWQFpgXEmoD_G4ObSXYf3Bs6WYrCPzDNugLOwu1Xs=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 148021,
+      "length": "4:57:55",
+      "description": "DOA'ya katıl, ilk müşterini bul: skool.com/doa/about Tüm kaynaklar %100 ücretsiz: skool.com/doa-zero/about Ücretsiz ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/PiOuEEBvY6A/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAUEZFuh0NBSv_fLJ45YIRkrc5geg",
+        "rich": "https://i.ytimg.com/an_webp/PiOuEEBvY6A/mqdefault_6s.webp?du=3000&sqp=CMD869gG&rs=AOn4CLAY5IcuvbcpjAwxyOZebHREwjJUpQ"
+      },
+      "chapters": [
+        {
+          "title": "Masterclass Giriş",
+          "thumbnail": "https://i.ytimg.com/vi/PiOuEEBvY6A/hqdefault_13000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDhbvESVcGDYa1myVrh_1HTZP8YhQ",
+          "time_start": 0
+        },
+        {
+          "title": "İşlenecek Konular (Kara Tahta Üzerinde)",
+          "thumbnail": "https://i.ytimg.com/vi/PiOuEEBvY6A/hqdefault_291866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAJj-v4_b9KvbTE1fapcjdg0l7nDQ",
+          "time_start": 290
+        },
+        {
+          "title": "Otomasyon Temelleri (n8n)",
+          "thumbnail": "https://i.ytimg.com/vi/PiOuEEBvY6A/hqdefault_1108866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAkwf8RCHLqJ9thBUMht0ZG8N6SCQ",
+          "time_start": 1080
+        },
+        {
+          "title": "E-posta Otomasyonu",
+          "thumbnail": "https://i.ytimg.com/vi/PiOuEEBvY6A/hqdefault_2338800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCvs8-eUrkQQUUrrBBIzxlxlio4BA",
+          "time_start": 2310
+        },
+        {
+          "title": "Şirket Teknolojilerini Bulan Otomasyon",
+          "thumbnail": "https://i.ytimg.com/vi/PiOuEEBvY6A/hqdefault_4087100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDfFvBkepDZA5PdG8066unfhXEYxg",
+          "time_start": 4080
+        },
+        {
+          "title": "Reddit Otomasyonu",
+          "thumbnail": "https://i.ytimg.com/vi/PiOuEEBvY6A/hqdefault_4832900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDi1fjjHmnyxXSEv8LqPaSiGD91BQ",
+          "time_start": 4810
+        },
+        {
+          "title": "Google Maps Otomasyonu",
+          "thumbnail": "https://i.ytimg.com/vi/PiOuEEBvY6A/hqdefault_5786900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC5Elk0l_enJXFhGZ7fP64G-tnnkg",
+          "time_start": 5760
+        },
+        {
+          "title": "Toplantı Otomasyonu",
+          "thumbnail": "https://i.ytimg.com/vi/PiOuEEBvY6A/hqdefault_7500233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA1n-NfArtKkY3KK3oVEqdo34TCsg",
+          "time_start": 7500
+        },
+        {
+          "title": "Müşteri Bulma Otomasyonu",
+          "thumbnail": "https://i.ytimg.com/vi/PiOuEEBvY6A/hqdefault_9494733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA1Fl3XguMHMhwFsWwXpybZ4TTzkw",
+          "time_start": 9480
+        },
+        {
+          "title": "LinkedIn Cold DM Otomasyonu",
+          "thumbnail": "https://i.ytimg.com/vi/PiOuEEBvY6A/hqdefault_10422000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBVh5aNr_NL53CFx0_B7e8MN3gvWA",
+          "time_start": 10410
+        },
+        {
+          "title": "Instagram Reels Otomasyonu",
+          "thumbnail": "https://i.ytimg.com/vi/PiOuEEBvY6A/hqdefault_11006266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAXRa5zL4-S91n0u_wLBUlgGrfIOQ",
+          "time_start": 10980
+        },
+        {
+          "title": "Otomasyon Kullanarak Uygulama Yap",
+          "thumbnail": "https://i.ytimg.com/vi/PiOuEEBvY6A/hqdefault_11873100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBlTy-IflNjIRp7yCzxPS-hPhN-Cw",
+          "time_start": 11870
+        },
+        {
+          "title": "Sesli Ajan Oluşturulması (Retell AI)",
+          "thumbnail": "https://i.ytimg.com/vi/PiOuEEBvY6A/hqdefault_13723033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBfbula1tud6L29RhE_YnR71hbZXw",
+          "time_start": 13720
+        },
+        {
+          "title": "Kendi Yapay Zeka Ajansını Nasıl Başlatırsın",
+          "thumbnail": "https://i.ytimg.com/vi/PiOuEEBvY6A/hqdefault_15994066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBUmB4WVjfChA-qGEq_NccdvGmZBQ",
+          "time_start": 15990
+        },
+        {
+          "title": "Müşteri Nasıl Bulursun",
+          "thumbnail": "https://i.ytimg.com/vi/PiOuEEBvY6A/hqdefault_16883166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAsunRw4EhfZxk0bLGk8omATw0Daw",
+          "time_start": 16880
+        },
+        {
+          "title": "Yapay Zeka Servisleri Nasıl Fiyatlandırılır",
+          "thumbnail": "https://i.ytimg.com/vi/PiOuEEBvY6A/hqdefault_17576866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDlHcMloMWEKLUekQKzcDV1UUWiJQ",
+          "time_start": 17553
+        }
+      ]
+    },
+    {
+      "position_on_page": 9,
+      "title": "Yapay Zeka Ajanları Tam Kurs 2026: Ajan Tabanlı Yapay Zekada Uzmanlaş (2 Saat)",
+      "link": "https://www.youtube.com/watch?v=-HNoE9IOwQc",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=-HNoE9IOwQc",
+      "video_id": "-HNoE9IOwQc",
+      "channel": {
+        "name": "Mert Durmazer",
+        "channel_id": "UCCtwhjWO0NGOAhWOgv3DKFA",
+        "link": "https://www.youtube.com/@DigitalAcademyTurkiye",
+        "thumbnail": "https://yt3.ggpht.com/AL5hSwitBAvbGYpG4NUSCsDyDCALGLL8u_EZSrqDAlzSQm7kA3qY7rRNJZxURttGhXNweoPHOg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 hf. önce",
+      "views": 6787,
+      "length": "1:42:19",
+      "description": "Topluluğa katıl, ilk müşterini garantile: https://www.skool.com/otomasyon ➡️ Tüm yapay zeka ajanı kurs kaynaklarını %100 ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/-HNoE9IOwQc/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAiNVm2pbWfq5_F-if3pg4ncYHoVQ",
+        "rich": "https://i.ytimg.com/an_webp/-HNoE9IOwQc/mqdefault_6s.webp?du=3000&sqp=CJ2l7NgG&rs=AOn4CLD-gIIJZwGof1yeTU_suNqRjfh2Xw"
+      }
+    },
+    {
+      "position_on_page": 10,
+      "title": "Yapay Zeka Ajanları Nedir? Basit, Net ve Anlaşılır Bir Açıklama",
+      "link": "https://www.youtube.com/watch?v=En5Y7wYmWQM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=En5Y7wYmWQM",
+      "video_id": "En5Y7wYmWQM",
+      "channel": {
+        "name": "Dr. Azra Yıldız",
+        "channel_id": "UCM1XidelpmSru9V-F88FTBA",
+        "link": "https://www.youtube.com/@dr.azrayildiz",
+        "thumbnail": "https://yt3.ggpht.com/W6jJLC6ofLmn0yNq9iXIBNhKnSPNNvK9vVllJqOvSawBb6tyuoY0YE5Qh0vAeHsUfRdDCoVtcA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 13331,
+      "length": "13:55",
+      "description": "Yapay zeka ajanlarını öğrenmek için yazılımcı olmanıza gerek yok. Bu videoda bilmeden de nasıl kendi AI ajanınızı ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/En5Y7wYmWQM/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCqUW9djyP-wP1OZ0AsITfn-A9SGw",
+        "rich": "https://i.ytimg.com/an_webp/En5Y7wYmWQM/mqdefault_6s.webp?du=3000&sqp=CO2o7NgG&rs=AOn4CLCnKY22OxfmOdlcJXRviN3b4KhG1w"
+      }
+    },
+    {
+      "position_on_page": 12,
+      "title": "Geride Kalmadın (henüz): Yapay Zekayı Asıl Böyle Kullanmalısın",
+      "link": "https://www.youtube.com/watch?v=HhF1tIDOYKo",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=HhF1tIDOYKo",
+      "video_id": "HhF1tIDOYKo",
+      "channel": {
+        "name": "Berk Sezgin",
+        "channel_id": "UCwtxRSl0MXdESwgAx61hBfg",
+        "link": "https://www.youtube.com/@nBerkSezgin",
+        "thumbnail": "https://yt3.ggpht.com/mUd7unr1EnOr3Gypo8nIhpEgBweQ1-zH8s2duh1N4yzJsIub1QcwtNTnxsd9QWn_5gzRN8vZcg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5 ay önce",
+      "views": 49949,
+      "length": "18:02",
+      "description": "Tek kişilik yapay zeka işini benimle birlikte kurmak için: https://founder.consulting Yapay zeka yarışında geride kaldığını ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/HhF1tIDOYKo/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAcKOa2QFrTyo4SEgXR5bN6XToiRQ",
+        "rich": "https://i.ytimg.com/an_webp/HhF1tIDOYKo/mqdefault_6s.webp?du=3000&sqp=CN6J7NgG&rs=AOn4CLDSFLfQ4IS1hgBxJkcPeAeLh2byBg"
+      }
+    },
+    {
+      "position_on_page": 14,
+      "title": "2026'da Zengin Olmak İçin Sahip Olman Gereken 7 Yapay Zeka Becerisi",
+      "link": "https://www.youtube.com/watch?v=pLPJUcZslQ0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=pLPJUcZslQ0",
+      "video_id": "pLPJUcZslQ0",
+      "channel": {
+        "name": "Berk Sezgin",
+        "channel_id": "UCwtxRSl0MXdESwgAx61hBfg",
+        "link": "https://www.youtube.com/@nBerkSezgin",
+        "thumbnail": "https://yt3.ggpht.com/mUd7unr1EnOr3Gypo8nIhpEgBweQ1-zH8s2duh1N4yzJsIub1QcwtNTnxsd9QWn_5gzRN8vZcg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 130470,
+      "length": "16:36",
+      "description": "Tek kişilik yapay zeka işini benimle birlikte kurmak için: https://founder.consulting 2026 yılında en yüksek gelirleri elde edecek ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/pLPJUcZslQ0/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDAg_ZITlOPB1Jy8TwWzWXDfOU-hQ",
+        "rich": "https://i.ytimg.com/an_webp/pLPJUcZslQ0/mqdefault_6s.webp?du=3000&sqp=CM2e7NgG&rs=AOn4CLCXNVjc-AMsLnon-OjELGG742cruQ"
+      }
+    },
+    {
+      "position_on_page": 17,
+      "title": "AI Agent: Yapay Zeka Ajanları ile Hayatı ve İşleri Kolaylaştırmak I Volkan Keskin I Neo Skola",
+      "link": "https://www.youtube.com/watch?v=aH13VNBfjdc",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=aH13VNBfjdc",
+      "video_id": "aH13VNBfjdc",
+      "channel": {
+        "name": "Neo Skola TV",
+        "channel_id": "UChJv3lCT2Ofu-7wmYJNK9PQ",
+        "link": "https://www.youtube.com/@NeoSkolaTV",
+        "thumbnail": "https://yt3.ggpht.com/F5EYwvolzyxlhPxw3ZJYRqTL0-PW3YFvtG6jdky4VkTt2n4tLkg59vemQ99Qik9Wq7V0qWNk=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "8 ay önce",
+      "views": 365090,
+      "length": "8:15",
+      "description": "Yapay zeka entegrasyonu, artık basit bir soru-cevap döngüsünden çıkarak kurumlar için stratejik bir iş akışı bileşenine dönüşüyor.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/aH13VNBfjdc/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCFjbPaYQ9pGAYA9mR4YJMmGPDlfg",
+        "rich": "https://i.ytimg.com/an_webp/aH13VNBfjdc/mqdefault_6s.webp?du=3000&sqp=CLCQ7NgG&rs=AOn4CLCoBzw-BDo6ycm2N9eA7SBKb_jhaQ"
+      }
+    },
+    {
+      "position_on_page": 20,
+      "title": "AI Ajanları Masterclass",
+      "link": "https://www.youtube.com/watch?v=1kPgwAWNfRA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=1kPgwAWNfRA",
+      "video_id": "1kPgwAWNfRA",
+      "channel": {
+        "name": "Mert Durmazer",
+        "channel_id": "UCCtwhjWO0NGOAhWOgv3DKFA",
+        "link": "https://www.youtube.com/@DigitalAcademyTurkiye",
+        "thumbnail": "https://yt3.ggpht.com/AL5hSwitBAvbGYpG4NUSCsDyDCALGLL8u_EZSrqDAlzSQm7kA3qY7rRNJZxURttGhXNweoPHOg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 ay önce yayınlandı",
+      "views": 11526,
+      "length": "1:23:06",
+      "description": "Türkiye'nin en çok kazandıran yapay zeka topluluğu: www.skool.com/otomasyon Bu, yapay zeka ajanları masterclass canlı ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/1kPgwAWNfRA/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCDp2YxJbOp9p-ukBSkPOlCUAl91Q",
+        "rich": "https://i.ytimg.com/an_webp/1kPgwAWNfRA/mqdefault_6s.webp?du=3000&sqp=CKCR7NgG&rs=AOn4CLCoAjZxsTxkv82iwZaZ4roexbf8JA"
+      }
+    },
+    {
+      "position_on_page": 21,
+      "title": "ChatGPT ile Kendi Yapay Zeka Ekibini Kur! (Adım Adım Rehber)",
+      "link": "https://www.youtube.com/watch?v=5W-WBoj_-q0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=5W-WBoj_-q0",
+      "video_id": "5W-WBoj_-q0",
+      "channel": {
+        "name": "Orkan",
+        "channel_id": "UC9xC11R9Nc_zBV_UBTTz0gg",
+        "link": "https://www.youtube.com/@OrkanBa",
+        "thumbnail": "https://yt3.ggpht.com/JTfNPosxmM_RBOI4TClZCctQC0kZkTgqYcwS99HvwlQ4fKsdteTIpvgP6xJ0waEaS5ik7jc6YO4=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4 hf. önce",
+      "views": 4698,
+      "length": "18:33",
+      "description": "ChatGPT ile kendi yapay zeka ekibini nasıl kurabilirsin? Bu videoda sıfırdan başlayarak AI ajanları oluşturmayı, onlara görevler ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/5W-WBoj_-q0/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDuBaUfjkgSAfmqPzX2SmZwP02xBA",
+        "rich": "https://i.ytimg.com/an_webp/5W-WBoj_-q0/mqdefault_6s.webp?du=3000&sqp=CL-a7NgG&rs=AOn4CLDzeuxHRhCOyCVo3Htrrtgb7T-uAA"
+      }
+    },
+    {
+      "position_on_page": 22,
+      "title": "AI Agent Nedir ve Nasıl Kurulur ? (Bugün Başlasaydım #5)",
+      "link": "https://www.youtube.com/watch?v=f6F58pP_AnA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=f6F58pP_AnA",
+      "video_id": "f6F58pP_AnA",
+      "channel": {
+        "name": "İsa Nurdoğdu",
+        "channel_id": "UCm-y1LbSTb46c22u1fdpKSQ",
+        "link": "https://www.youtube.com/@isanurdogdu",
+        "thumbnail": "https://yt3.ggpht.com/0-wOY_8M-QlvSiR8Xy3neWQjlyXeTbhSkX9kKQms_BeLg14-yGkwieYwEH581YgzegW5Skf6vAo=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 ay önce",
+      "views": 45497,
+      "length": "21:36",
+      "description": "Yapay zekayı üst seviye kullanmanın anahtarı: Ajanlar Serinin tamamı: https://www.youtube.com/playlist?list=PLNRUkhedZiRQ AI ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/f6F58pP_AnA/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB_wbhkBNovnQMrMg4XCdeXhOzgWA",
+        "rich": "https://i.ytimg.com/an_webp/f6F58pP_AnA/mqdefault_6s.webp?du=3000&sqp=CPCX7NgG&rs=AOn4CLCfs7nCSNNR-bAwo1De7gPBoBvQYg"
+      }
+    },
+    {
+      "position_on_page": 23,
+      "title": "4.000 Saat Yapay Zekâ Kullandım: İnsanların %99'u Hâlâ Yanlış Kullanıyor",
+      "link": "https://www.youtube.com/watch?v=EDnwLUeXziM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=EDnwLUeXziM",
+      "video_id": "EDnwLUeXziM",
+      "channel": {
+        "name": "Gürkanzone",
+        "channel_id": "UCFM3FPTFHj5cXRA877sZ04Q",
+        "link": "https://www.youtube.com/@gurkanzone",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l9VOd9qs4j3inBNAC-wzUAQwpGVbm2jAaApqBJTBIZFUQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 hf. önce",
+      "views": 286396,
+      "length": "19:06",
+      "description": "Yapay zekâyı sadece soru sormak için kullanıyorsanız, potansiyelinin çok küçük bir kısmından yararlanıyorsunuz. Artık mesele ...",
+      "extensions": [
+        "Altyazılar"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/EDnwLUeXziM/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCGGjG5SpwmzzcOX1ZPFwdcXNts3Q",
+        "rich": "https://i.ytimg.com/an_webp/EDnwLUeXziM/mqdefault_6s.webp?du=3000&sqp=CIKX7NgG&rs=AOn4CLB5zWZRiMrkPo-EmFvCw4Sw2wrXCg"
+      },
+      "chapters": [
+        {
+          "title": "Giriş – Yapay Zekânın Gerçek Potansiyeli",
+          "thumbnail": "https://i.ytimg.com/vi/EDnwLUeXziM/hqdefault_19800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCm1Fxz2nh116juBIBH6dQYGm_SUA",
+          "time_start": 0
+        },
+        {
+          "title": "1. Seviye: Chatbot Kullanımı",
+          "thumbnail": "https://i.ytimg.com/vi/EDnwLUeXziM/hqdefault_72800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBzkPJGa1W6mtPs0IwqNUaV8_zaVg",
+          "time_start": 47
+        },
+        {
+          "title": "2. Seviye: Claude Code Nedir?",
+          "thumbnail": "https://i.ytimg.com/vi/EDnwLUeXziM/hqdefault_159166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC_NZy91tIF29ffJz91DRfm3nyhow",
+          "time_start": 143
+        },
+        {
+          "title": "AI Çalışanları Oluşturmanın 2 Avantajı",
+          "thumbnail": "https://i.ytimg.com/vi/EDnwLUeXziM/hqdefault_218966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAaR-QLFRMcU163TLGS6TD3VGolVA",
+          "time_start": 205
+        },
+        {
+          "title": "Claude Code ile Video ve Animasyon Üretimi",
+          "thumbnail": "https://i.ytimg.com/vi/EDnwLUeXziM/hqdefault_354233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBQqlSOShdiBpAAByiFs_htZ2_m5w",
+          "time_start": 327
+        },
+        {
+          "title": "3. Seviye: Yapay Zekâya İş Akışlarını Öğretmek",
+          "thumbnail": "https://i.ytimg.com/vi/EDnwLUeXziM/hqdefault_437166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBIk_5Tzi-Rbngk0GRZCFZb8zgr_Q",
+          "time_start": 419
+        },
+        {
+          "title": "Claude Skills Nedir ve Nasıl Kullanılır?",
+          "thumbnail": "https://i.ytimg.com/vi/EDnwLUeXziM/hqdefault_525900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA8g_zzQpCh-LwNudnBfyZIHsvbZA",
+          "time_start": 514
+        },
+        {
+          "title": "Hazır Skills ve Kullanım Alanları",
+          "thumbnail": "https://i.ytimg.com/vi/EDnwLUeXziM/hqdefault_560933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAMwmKfuyU6LqquTyUdZHZnyKNkmg",
+          "time_start": 558
+        },
+        {
+          "title": "Yapay Zekâ Ajanlarıyla Sanal Ofis Kurmak",
+          "thumbnail": "https://i.ytimg.com/vi/EDnwLUeXziM/hqdefault_624000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAzy873U4Xkml0LHiGZPCjhS5sJ2A",
+          "time_start": 611
+        },
+        {
+          "title": "Claude Code'da Model ve Efor Seçimi",
+          "thumbnail": "https://i.ytimg.com/vi/EDnwLUeXziM/hqdefault_737066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBIcQBkx3N4m2cDWIgxWv_fXx6n9Q",
+          "time_start": 717
+        },
+        {
+          "title": "Context (Bağlam) Yönetimi",
+          "thumbnail": "https://i.ytimg.com/vi/EDnwLUeXziM/hqdefault_822866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBTMt6h4TQeGzWs4EkIFs8r0Ybypg",
+          "time_start": 794
+        },
+        {
+          "title": "Remote Control ile Uzaktan Yönetim",
+          "thumbnail": "https://i.ytimg.com/vi/EDnwLUeXziM/hqdefault_867366.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDJV8wixIBZ5v9FEiXuJHV2WIokSw",
+          "time_start": 860
+        },
+        {
+          "title": "Telegram ile Yapay Zekâ Otomasyonu",
+          "thumbnail": "https://i.ytimg.com/vi/EDnwLUeXziM/hqdefault_962600.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAkMdzqx08n_JPhVt7_W8qd-FGZTw",
+          "time_start": 946
+        },
+        {
+          "title": "Yapay Zekâ Neden Bu Kadar Önemli?",
+          "thumbnail": "https://i.ytimg.com/vi/EDnwLUeXziM/hqdefault_986366.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAgQlXQoktRn7mPusRRI2lyR4aaYA",
+          "time_start": 982
+        },
+        {
+          "title": "Hangi İşlerinizi Yapay Zekâya Devretmelisiniz?",
+          "thumbnail": "https://i.ytimg.com/vi/EDnwLUeXziM/hqdefault_1069300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDzqn8SxzAPeSfkVMR3aCqTpx0TtA",
+          "time_start": 1054
+        },
+        {
+          "title": "Son Tavsiyeler ve Kapanış",
+          "thumbnail": "https://i.ytimg.com/vi/EDnwLUeXziM/hqdefault_1106000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD-rxoNnahVLIekBWQn1tB9mnorSg",
+          "time_start": 1094
+        }
+      ]
+    },
+    {
+      "position_on_page": 24,
+      "title": "Kendi Yapay Zeka Ajanını ÜCRETSİZ Kur! (Evde, Sıfır Maliyetle AI Agent Kurulumu)",
+      "link": "https://www.youtube.com/watch?v=fDtANJzKlew",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=fDtANJzKlew",
+      "video_id": "fDtANJzKlew",
+      "channel": {
+        "name": "Verinin Mutfağı",
+        "channel_id": "UC6rmKwzCf-PZh93ylgd1Q5w",
+        "link": "https://www.youtube.com/@VerininMutfa%C4%9F%C4%B1",
+        "thumbnail": "https://yt3.ggpht.com/kB81f_Yqs72gwiZWEJ3UIaHrkGvg2RwdDMXCauLbtm7SgnbmGvgE0o49GCXLJWF4WS-bL-vu=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 25532,
+      "length": "15:25",
+      "description": "Bu videoda sıfırdan, tamamen ücretsiz bir şekilde kendi bilgisayarınıza bir yapay zekâ ajanı nasıl kurulur detaylıca anlatıyoruz.",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/fDtANJzKlew/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDbkiyZtHl-6ELiyYZ3BsAm3VYW-g",
+        "rich": "https://i.ytimg.com/an_webp/fDtANJzKlew/mqdefault_6s.webp?du=3000&sqp=CNyO7NgG&rs=AOn4CLAsZc7j3ZoNJsnQpLReQRxri4fz0w"
+      }
+    },
+    {
+      "position_on_page": 25,
+      "title": "Bu 43 dakikayı izlemezsen 2026'da çok geç kalacaksın - Claude Code ile Yapay Zeka Ajanlar",
+      "link": "https://www.youtube.com/watch?v=iTce_6aHfIs",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=iTce_6aHfIs",
+      "video_id": "iTce_6aHfIs",
+      "channel": {
+        "name": "Doruk Yalçınsoy",
+        "channel_id": "UCJJrZm2OysRQJj5eWlIoSXQ",
+        "link": "https://www.youtube.com/@dorukyalcinsoy",
+        "thumbnail": "https://yt3.ggpht.com/M8T44EESm1cuYl-HYcT0_kJtli_5m3AJoq3M7CAq4cJPLk1m-KF_FMZ-UHMHmhNEVAIFzBTI=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "8 ay önce",
+      "views": 98650,
+      "length": "43:13",
+      "description": "Yüksek gelirli yetkinlikler edin: https://www.skool.com/is-guc-yapayzeka/about Şirketler için: https://dorukyalcinsoy.com/ Ücretsiz ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/iTce_6aHfIs/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAeloserHax2DZAhnBvir6NeSxy5A",
+        "rich": "https://i.ytimg.com/an_webp/iTce_6aHfIs/mqdefault_6s.webp?du=3000&sqp=CMOm7NgG&rs=AOn4CLA8FwMH1kF5AAJeRc78cg6AgO1kog"
+      },
+      "chapters": [
+        {
+          "title": "Giriş",
+          "thumbnail": "https://i.ytimg.com/vi/iTce_6aHfIs/hqdefault_27166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAUAlaFPc8_msRXqLtgEBkm2OwCKA",
+          "time_start": 0
+        },
+        {
+          "title": "Claude Agent ekosistemi",
+          "thumbnail": "https://i.ytimg.com/vi/iTce_6aHfIs/hqdefault_113933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCIan5Ieh6KZuK4gqVm8cMGPY_GAw",
+          "time_start": 93
+        },
+        {
+          "title": "Neden Claude Code (Openclaw/Cursor değil)",
+          "thumbnail": "https://i.ytimg.com/vi/iTce_6aHfIs/hqdefault_321866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3rkmlQuCfY2p5zqJ1vSSXAgNp0g",
+          "time_start": 293
+        },
+        {
+          "title": "1 VS Code nedeni",
+          "thumbnail": "https://i.ytimg.com/vi/iTce_6aHfIs/hqdefault_525866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCqNrVASjPwmDN6qQQoeJ8KR5ptjw",
+          "time_start": 498
+        },
+        {
+          "title": "2 Fiyatlandırma (API bitti)",
+          "thumbnail": "https://i.ytimg.com/vi/iTce_6aHfIs/hqdefault_608800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC1nuR0aznSVcZtgA7XU76pXNSmqg",
+          "time_start": 608
+        },
+        {
+          "title": "3 Kurulum (VS Code + Claude Code)",
+          "thumbnail": "https://i.ytimg.com/vi/iTce_6aHfIs/hqdefault_745200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCetcWVoFYwAgwILW-HZq9B8MjFxA",
+          "time_start": 743
+        },
+        {
+          "title": "4 CLAUDE.md ve agent yapısı",
+          "thumbnail": "https://i.ytimg.com/vi/iTce_6aHfIs/hqdefault_1021166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC7VZK3VUNfvKWaRnd1UdsscaJOdg",
+          "time_start": 993
+        },
+        {
+          "title": "5 Agent'a kimlik, misyon ve beceri vermek",
+          "thumbnail": "https://i.ytimg.com/vi/iTce_6aHfIs/hqdefault_1210166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCXKrHAU0x1eFBUlge9alXa3smuKA",
+          "time_start": 1207
+        },
+        {
+          "title": "6 Hafıza ve otomatik görevler",
+          "thumbnail": "https://i.ytimg.com/vi/iTce_6aHfIs/hqdefault_1467166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCO11cgOtnjU9PwvB0g3mi-zf5O2w",
+          "time_start": 1466
+        },
+        {
+          "title": "7 Canlı demo: ilk agent'ını kur",
+          "thumbnail": "https://i.ytimg.com/vi/iTce_6aHfIs/hqdefault_1548066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCu9dqUzgdPxL4XmiD553zKfyNeRw",
+          "time_start": 1546
+        },
+        {
+          "title": "8 Paralel subagent'lar ile hız",
+          "thumbnail": "https://i.ytimg.com/vi/iTce_6aHfIs/hqdefault_1767066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDLd_2hm-AmVQEr7fQqLskrLoog5Q",
+          "time_start": 1766
+        },
+        {
+          "title": "9 MCP vs CLI",
+          "thumbnail": "https://i.ytimg.com/vi/iTce_6aHfIs/hqdefault_2153066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAvkZWywGlEXUfmN1_rlhQUF1kfVw",
+          "time_start": 2138
+        },
+        {
+          "title": "Agent nasıl sürekli öğrenir (skill kaydetme)",
+          "thumbnail": "https://i.ytimg.com/vi/iTce_6aHfIs/hqdefault_2192033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB7hNBVnOCbRR98aNdriVrFqpBEEQ",
+          "time_start": 2166
+        },
+        {
+          "title": "Google Drive bağlantısı ve çıktılar",
+          "thumbnail": "https://i.ytimg.com/vi/iTce_6aHfIs/hqdefault_2337966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB0Nuc56Az8yRF5vWOovfU4d2DpXQ",
+          "time_start": 2322
+        },
+        {
+          "title": "Harekete geç",
+          "thumbnail": "https://i.ytimg.com/vi/iTce_6aHfIs/hqdefault_2575400.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDxAV2wleK0tLUx9lZvC7W9an9PsA",
+          "time_start": 2569
+        }
+      ]
+    },
+    {
+      "position_on_page": 26,
+      "title": "CLAUDE’U BUGÜN ÖĞRENSEM BÖYLE BAŞLARDIM..",
+      "link": "https://www.youtube.com/watch?v=_mFaBrLWC3o",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=_mFaBrLWC3o",
+      "video_id": "_mFaBrLWC3o",
+      "channel": {
+        "name": "Can Deger",
+        "channel_id": "UCL1Rp1QrhuRhl-sjP5KYwhw",
+        "link": "https://www.youtube.com/@CanDeger",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/rYgjRLryhKHn7nKqguYFxxPhPk_gH_1L6z7IgJ9xhJ4ByNawCYXCwBCCoOhBfAGZv2s_5asFiQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 ay önce",
+      "views": 251543,
+      "length": "10:55",
+      "description": "reklam https://chatllm.abacus.ai/cdr ChatLLM'e yeni modeller ve birkaç güzel özellik daha eklendi. Özellikle Fable 5 gibi yeni ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/_mFaBrLWC3o/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCTjWNgEXjLyEux9sFNmpAvobsYhQ",
+        "rich": "https://i.ytimg.com/an_webp/_mFaBrLWC3o/mqdefault_6s.webp?du=3000&sqp=CLCb7NgG&rs=AOn4CLCHKnNiyLXCd6u8SYBctQcZ5r6XLg"
+      }
+    },
+    {
+      "position_on_page": 27,
+      "title": "İlk Yapay Zeka Ajanını Oluştur: Kodsuz Yapay Zeka Ajanı Kurulumu (Claude + Telegram)",
+      "link": "https://www.youtube.com/watch?v=na-TMQ7mXiY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=na-TMQ7mXiY",
+      "video_id": "na-TMQ7mXiY",
+      "channel": {
+        "name": "Burakozerweb",
+        "channel_id": "UCpi8YZBrvHUVvESjucHIY5A",
+        "link": "https://www.youtube.com/@burakozerweb",
+        "thumbnail": "https://yt3.ggpht.com/GwZn-wARZ5Vui9LPULKqNMbhr8K5-rMlJ3PmjxMEMndC9BH__uun-dsPXpsNZCUoaBniITWZ704=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 hf. önce",
+      "views": 7693,
+      "length": "12:54",
+      "description": "İlk AI ajanını oluştur: Bu videoda kod yazmadan, sıfırdan kendi yapay zeka ajanımı kuruyorum ve onu Claude ile Telegram'a ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/na-TMQ7mXiY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDHVBtnAkDs3kW0LpOUfPkmD1j0KA",
+        "rich": "https://i.ytimg.com/an_webp/na-TMQ7mXiY/mqdefault_6s.webp?du=3000&sqp=CNyY7NgG&rs=AOn4CLDPjz4uSlvetP9Zz1gFwInMc2-cYg"
+      },
+      "chapters": [
+        {
+          "title": "Gece gelen mesaj",
+          "thumbnail": "https://i.ytimg.com/vi/na-TMQ7mXiY/hqdefault_28000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCKA7iIREuqyKYydXE4qt_Mko5FkA",
+          "time_start": 0
+        },
+        {
+          "title": "Sohbet robotu ile AI ajanı arasındaki fark",
+          "thumbnail": "https://i.ytimg.com/vi/na-TMQ7mXiY/hqdefault_94166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDeRjm6opgCxCIdEffSz9UTG8IPmA",
+          "time_start": 66
+        },
+        {
+          "title": "Hermes Agent nedir?",
+          "thumbnail": "https://i.ytimg.com/vi/na-TMQ7mXiY/hqdefault_167200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBrsE-sF1QvUISGRFiF10-8fJHqvQ",
+          "time_start": 139
+        },
+        {
+          "title": "AI ajanın nerede çalışacak? (5 yol)",
+          "thumbnail": "https://i.ytimg.com/vi/na-TMQ7mXiY/hqdefault_189033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBaEF2Olzbm1lKw5W683F1U5aH3vg",
+          "time_start": 177
+        },
+        {
+          "title": "Çoğu kişinin yaptığı hata: izin soruları",
+          "thumbnail": "https://i.ytimg.com/vi/na-TMQ7mXiY/hqdefault_264066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBx6jC9PDQiR_-Z-rRnJie4u_Mopg",
+          "time_start": 257
+        },
+        {
+          "title": "Adım 1: Kurulum (Microsoft Store)",
+          "thumbnail": "https://i.ytimg.com/vi/na-TMQ7mXiY/hqdefault_293833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA5PMFbHB1-HRN2kWHMW9P9Q7JZhQ",
+          "time_start": 293
+        },
+        {
+          "title": "Adım 2: Ajanın beyni (Claude modeli)",
+          "thumbnail": "https://i.ytimg.com/vi/na-TMQ7mXiY/hqdefault_363933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCGh0E7RG9luhSsh2f-2jfa4gTMZQ",
+          "time_start": 359
+        },
+        {
+          "title": "Adım 3: Telegram botuna bağlamak",
+          "thumbnail": "https://i.ytimg.com/vi/na-TMQ7mXiY/hqdefault_433733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA2lvOPML--H947gUoLSahfwkHlyQ",
+          "time_start": 433
+        },
+        {
+          "title": "Adım 4: İlk iş, yapay zeka bekçisi",
+          "thumbnail": "https://i.ytimg.com/vi/na-TMQ7mXiY/hqdefault_539233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBpYpfFPSgKIOoY88hot-SB2wcCWQ",
+          "time_start": 535
+        },
+        {
+          "title": "Yapay zeka ajanı senin için neler yapabilir?",
+          "thumbnail": "https://i.ytimg.com/vi/na-TMQ7mXiY/hqdefault_675666.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLALXvJataqoLBx1BIGrUR7xE67G6g",
+          "time_start": 646
+        },
+        {
+          "title": "Bu AI ajanı bana kaça mal oldu?",
+          "thumbnail": "https://i.ytimg.com/vi/na-TMQ7mXiY/hqdefault_722266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDTSKh_32FMNGjYpfm8JnBin6M20A",
+          "time_start": 718
+        }
+      ]
+    }
+  ],
+  "shorts_results": [
+    {
+      "position_on_page": 6,
+      "shorts": [
+        {
+          "title": "İlk Yapay Zeka Ajanını Kurma: Claude Code ile Ücretsiz Başlangıç",
+          "link": "https://www.youtube.com/shorts/sUY5d9EoKzE",
+          "thumbnail": "https://i.ytimg.com/vi/sUY5d9EoKzE/frame0.jpg",
+          "video_id": "sUY5d9EoKzE"
+        },
+        {
+          "title": "AI Agent nasıl oluşturulur?",
+          "link": "https://www.youtube.com/shorts/YlLEDD0xVy0",
+          "thumbnail": "https://i.ytimg.com/vi/YlLEDD0xVy0/frame0.jpg",
+          "video_id": "YlLEDD0xVy0"
+        },
+        {
+          "title": "Kendi Yapay Zekâ Ajanını Böyle Kur",
+          "link": "https://www.youtube.com/shorts/stJ5ySmNfBw",
+          "thumbnail": "https://i.ytimg.com/vi/stJ5ySmNfBw/frame0.jpg",
+          "video_id": "stJ5ySmNfBw"
+        },
+        {
+          "title": "Kendi Yapay Zekâ Ajanımı Nasıl Yaptım?",
+          "link": "https://www.youtube.com/shorts/qUSmeZTN7Qo",
+          "thumbnail": "https://i.ytimg.com/vi/qUSmeZTN7Qo/frame0.jpg",
+          "video_id": "qUSmeZTN7Qo"
+        },
+        {
+          "title": "Yapay Zeka Ajanı Nedir? Fark Modelde Değil (İş Akışı, MCP, Harness)",
+          "link": "https://www.youtube.com/shorts/jwZDWI_MYeE",
+          "thumbnail": "https://i.ytimg.com/vi/jwZDWI_MYeE/frame0.jpg",
+          "video_id": "jwZDWI_MYeE"
+        }
+      ]
+    },
+    {
+      "position_on_page": 11,
+      "shorts": [
+        {
+          "title": "Yapay Zeka Ajanı: Zamanlanmış İşlerde 3 Güvenlik Kuralı",
+          "link": "https://www.youtube.com/shorts/StqaLK71UYU",
+          "thumbnail": "https://i.ytimg.com/vi/StqaLK71UYU/frame0.jpg",
+          "video_id": "StqaLK71UYU"
+        },
+        {
+          "title": "Yapay Zekayı Anla! 🧠 LLM'ler ve Ajanlar 🚀",
+          "link": "https://www.youtube.com/shorts/04ZxpFRTvb4",
+          "thumbnail": "https://i.ytimg.com/vi/04ZxpFRTvb4/frame0.jpg",
+          "video_id": "04ZxpFRTvb4"
+        },
+        {
+          "title": "Yapay Zeka Ajanları Oluşturmak Bu Kadar Kolay mı?",
+          "link": "https://www.youtube.com/shorts/18acTQCjJKs",
+          "thumbnail": "https://i.ytimg.com/vi/18acTQCjJKs/frame0.jpg",
+          "video_id": "18acTQCjJKs"
+        },
+        {
+          "title": "Gün 15/30 · Jarvis Gibi İş Yapan Yapay Zekâ: AI Ajanları Nasıl Çalışır? | 30 Günde AI Mühendisi",
+          "link": "https://www.youtube.com/shorts/DpuvOBM0LOQ",
+          "thumbnail": "https://i.ytimg.com/vi/DpuvOBM0LOQ/frame0.jpg",
+          "video_id": "DpuvOBM0LOQ"
+        },
+        {
+          "title": "AI Agent Nasıl Eğitilir? 🤔",
+          "link": "https://www.youtube.com/shorts/EHABNgB0IUw",
+          "thumbnail": "https://i.ytimg.com/vi/EHABNgB0IUw/frame0.jpg",
+          "video_id": "EHABNgB0IUw"
+        },
+        {
+          "title": "🚀 Binlerce AI Ajanı ile N8n Otomasyon Gücünüzü Katlayın",
+          "link": "https://www.youtube.com/shorts/hcXpTO4uD9k",
+          "thumbnail": "https://i.ytimg.com/vi/hcXpTO4uD9k/frame0.jpg",
+          "video_id": "hcXpTO4uD9k"
+        },
+        {
+          "title": "\"AI Agent: Yapay Zeka Ajanları ile Hayatı ve İşleri Kolaylaştırmak\" eğitimini Neo Skola'da keşfet!",
+          "link": "https://www.youtube.com/shorts/Hq7jnzMvLYA",
+          "thumbnail": "https://i.ytimg.com/vi/Hq7jnzMvLYA/frame0.jpg",
+          "video_id": "Hq7jnzMvLYA"
+        },
+        {
+          "title": "ChatGPT Agent Nedir? Detayları Anlattım!",
+          "link": "https://www.youtube.com/shorts/nJjJfBmCPl4",
+          "thumbnail": "https://i.ytimg.com/vi/nJjJfBmCPl4/frame0.jpg",
+          "video_id": "nJjJfBmCPl4"
+        },
+        {
+          "title": "Açıklanabilir Yapay Zekâ Eğitimi yayında! 🔎btkakademi.gov.tr",
+          "link": "https://www.youtube.com/shorts/teROZb-XAW0",
+          "thumbnail": "https://i.ytimg.com/vi/teROZb-XAW0/frame0.jpg",
+          "video_id": "teROZb-XAW0"
+        },
+        {
+          "title": "Modeli de becerileri de değiştirilebilen ücretsiz kodlama ajanı",
+          "link": "https://www.youtube.com/shorts/S9t3VxZ3EdE",
+          "thumbnail": "https://i.ytimg.com/vi/S9t3VxZ3EdE/frame0.jpg",
+          "video_id": "S9t3VxZ3EdE"
+        },
+        {
+          "title": "ChatGPT Ajan Modu Nasıl Kullanılır? #yapayzekauygulamaları #chatgpt",
+          "link": "https://www.youtube.com/shorts/QUOlMReUAbc",
+          "thumbnail": "https://i.ytimg.com/vi/QUOlMReUAbc/frame0.jpg",
+          "video_id": "QUOlMReUAbc"
+        },
+        {
+          "title": "2027'ye Hazır mısın? 16 Ücretsiz Yapay Zeka Eğitimi #shorts",
+          "link": "https://www.youtube.com/shorts/JAIIsZ3qOR8",
+          "thumbnail": "https://i.ytimg.com/vi/JAIIsZ3qOR8/frame0.jpg",
+          "video_id": "JAIIsZ3qOR8"
+        },
+        {
+          "title": "Google'dan ücretsiz yapay zekâ ajanı dersi #yapayzeka",
+          "link": "https://www.youtube.com/shorts/NjmDtPTaQTA",
+          "thumbnail": "https://i.ytimg.com/vi/NjmDtPTaQTA/frame0.jpg",
+          "video_id": "NjmDtPTaQTA"
+        },
+        {
+          "title": "BTSO’da dış ticarette yapay zeka eğitimi tamamlandı",
+          "link": "https://www.youtube.com/shorts/YsCpjzmVuxw",
+          "thumbnail": "https://i.ytimg.com/vi/YsCpjzmVuxw/frame0.jpg",
+          "video_id": "YsCpjzmVuxw"
+        },
+        {
+          "title": "Tek Başına 3 Yapay Zekâ Ajanı Yönetmek: Swarm & /goal! #googleantigravity #yapayzeka",
+          "link": "https://www.youtube.com/shorts/v6VB5k8JxZQ",
+          "thumbnail": "https://i.ytimg.com/vi/v6VB5k8JxZQ/frame0.jpg",
+          "video_id": "v6VB5k8JxZQ"
+        },
+        {
+          "title": "YAPAY ZEKA DİL Mİ GELİŞTİRDİ?",
+          "link": "https://www.youtube.com/shorts/8dX-mRrCcB0",
+          "thumbnail": "https://i.ytimg.com/vi/8dX-mRrCcB0/frame0.jpg",
+          "video_id": "8dX-mRrCcB0"
+        },
+        {
+          "title": "Claude ile İLK Yapay Zeka Ajanını Kur",
+          "link": "https://www.youtube.com/shorts/KeQZ-IJZZIg",
+          "thumbnail": "https://i.ytimg.com/vi/KeQZ-IJZZIg/frame0.jpg",
+          "video_id": "KeQZ-IJZZIg"
+        },
+        {
+          "title": "AI Agent Nedir ve Nasıl Çalışır? #ai #verimlilik",
+          "link": "https://www.youtube.com/shorts/FbOYgql5Hng",
+          "thumbnail": "https://i.ytimg.com/vi/FbOYgql5Hng/frame0.jpg",
+          "video_id": "FbOYgql5Hng"
+        },
+        {
+          "title": "Yapay Zeka Nasıl Öğrenir? Tahmin, Kayıp ve Gradyan İnişi 40 Saniyede | Makine Öğrenmesi #shorts",
+          "link": "https://www.youtube.com/shorts/fTSMFtzVADI",
+          "thumbnail": "https://i.ytimg.com/vi/fTSMFtzVADI/frame0.jpg",
+          "video_id": "fTSMFtzVADI"
+        },
+        {
+          "title": "Yapay Zeka Ajanları Arasında Ne Konuşuyor?",
+          "link": "https://www.youtube.com/shorts/uayKbAcO3SQ",
+          "thumbnail": "https://i.ytimg.com/vi/uayKbAcO3SQ/frame0.jpg",
+          "video_id": "uayKbAcO3SQ"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=Yapay+Zeka+Ajanlar%C4%B1+e%C4%9Fitimi&gl=tr&hl=tr",
+    "next": "https://www.youtube.com/results?gl=tr&hl=tr&search_query=Yapay%20Zeka%20Ajanlar%C4%B1%20e%C4%9Fitimi&sp=SBSCASJQTFpvZEt0YnNzcFBqVEt3VFdOeDNheEQzV21OcDlhY252ggELYks1NG4zUlpENWOCAQtnT0ZacnBtMXVJRYIBC1BpT3VFRUJ2WTZBggELLUhOb0U5SU93UWOCAQtFbjVZN3dZbVdRTYIBC0hoRjF0SURPWUtvggELcExQSlVjWnNsUTCCASJQTGg5RUN6QkI4dEpPdGFENkRGeHFSZFA3UUhJYUJGY2JXggEiUExab2RLdGJzc3BQaHZxMWswSUV6dkdWcGVibEFzUXUwaIIBC2FIMTNWTkJmamRjggEiUExmTVJMU3BpcG1mdlIzQndJQjZscUtZUmUzRThYaWMtSYIBCzFrUGd3QVdOZlJBggELNVctV0Jval8tcTCCAQtmNkY1OHBQX0FuQYIBC0VEbndMVWVYemlNggELZkR0QU5KektsZXeCAQtpVGNlXzZhSGZJc4IBC19tRmFCckxXQzNvggELbmEtVE1RN21YaVmyAQYKBAgbEALqAQQIAhAZ",
+    "next_page_token": "SBSCASJQTFpvZEt0YnNzcFBqVEt3VFdOeDNheEQzV21OcDlhY252ggELYks1NG4zUlpENWOCAQtnT0ZacnBtMXVJRYIBC1BpT3VFRUJ2WTZBggELLUhOb0U5SU93UWOCAQtFbjVZN3dZbVdRTYIBC0hoRjF0SURPWUtvggELcExQSlVjWnNsUTCCASJQTGg5RUN6QkI4dEpPdGFENkRGeHFSZFA3UUhJYUJGY2JXggEiUExab2RLdGJzc3BQaHZxMWswSUV6dkdWcGVibEFzUXUwaIIBC2FIMTNWTkJmamRjggEiUExmTVJMU3BpcG1mdlIzQndJQjZscUtZUmUzRThYaWMtSYIBCzFrUGd3QVdOZlJBggELNVctV0Jval8tcTCCAQtmNkY1OHBQX0FuQYIBC0VEbndMVWVYemlNggELZkR0QU5KektsZXeCAQtpVGNlXzZhSGZJc4IBC19tRmFCckxXQzNvggELbmEtVE1RN21YaVmyAQYKBAgbEALqAQQIAhAZ"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=Yapay+Zeka+Ajanlar%C4%B1+e%C4%9Fitimi",
+    "next": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=Yapay+Zeka+Ajanlar%C4%B1+e%C4%9Fitimi&sp=SBSCASJQTFpvZEt0YnNzcFBqVEt3VFdOeDNheEQzV21OcDlhY252ggELYks1NG4zUlpENWOCAQtnT0ZacnBtMXVJRYIBC1BpT3VFRUJ2WTZBggELLUhOb0U5SU93UWOCAQtFbjVZN3dZbVdRTYIBC0hoRjF0SURPWUtvggELcExQSlVjWnNsUTCCASJQTGg5RUN6QkI4dEpPdGFENkRGeHFSZFA3UUhJYUJGY2JXggEiUExab2RLdGJzc3BQaHZxMWswSUV6dkdWcGVibEFzUXUwaIIBC2FIMTNWTkJmamRjggEiUExmTVJMU3BpcG1mdlIzQndJQjZscUtZUmUzRThYaWMtSYIBCzFrUGd3QVdOZlJBggELNVctV0Jval8tcTCCAQtmNkY1OHBQX0FuQYIBC0VEbndMVWVYemlNggELZkR0QU5KektsZXeCAQtpVGNlXzZhSGZJc4IBC19tRmFCckxXQzNvggELbmEtVE1RN21YaVmyAQYKBAgbEALqAQQIAhAZ",
+    "next_page_token": "SBSCASJQTFpvZEt0YnNzcFBqVEt3VFdOeDNheEQzV21OcDlhY252ggELYks1NG4zUlpENWOCAQtnT0ZacnBtMXVJRYIBC1BpT3VFRUJ2WTZBggELLUhOb0U5SU93UWOCAQtFbjVZN3dZbVdRTYIBC0hoRjF0SURPWUtvggELcExQSlVjWnNsUTCCASJQTGg5RUN6QkI4dEpPdGFENkRGeHFSZFA3UUhJYUJGY2JXggEiUExab2RLdGJzc3BQaHZxMWswSUV6dkdWcGVibEFzUXUwaIIBC2FIMTNWTkJmamRjggEiUExmTVJMU3BpcG1mdlIzQndJQjZscUtZUmUzRThYaWMtSYIBCzFrUGd3QVdOZlJBggELNVctV0Jval8tcTCCAQtmNkY1OHBQX0FuQYIBC0VEbndMVWVYemlNggELZkR0QU5KektsZXeCAQtpVGNlXzZhSGZJc4IBC19tRmFCckxXQzNvggELbmEtVE1RN21YaVmyAQYKBAgbEALqAQQIAhAZ"
+  }
+}

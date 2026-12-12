@@ -1,0 +1,405 @@
+{
+  "search_metadata": {
+    "id": "6b1d1ccf7ec0295fa860cea9",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/f36L3XEbvbrttdexkdm2bNe1uL8ftYmIqz7BSF1legM/6b1d1ccf7ec0295fa860cea9.json",
+    "markdown_endpoint": "https://serpapi.com/searches/f36L3XEbvbrttdexkdm2bNe1uL8ftYmIqz7BSF1legM/6b1d1ccf7ec0295fa860cea9.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/f36L3XEbvbrttdexkdm2bNe1uL8ftYmIqz7BSF1legM/6b1d1ccf7ec0295fa860cea9.json_with_pixel_position",
+    "created_at": "2026-12-12 10:07:11 UTC",
+    "processed_at": "2026-12-12 10:07:11 UTC",
+    "google_url": "https://www.google.com/search?q=%22Data+engineering+Spark+Kafka%22+tutorial&oq=%22Data+engineering+Spark+Kafka%22+tutorial&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/f36L3XEbvbrttdexkdm2bNe1uL8ftYmIqz7BSF1legM/6b1d1ccf7ec0295fa860cea9.html",
+    "total_time_taken": 1.05
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "\"Data engineering Spark Kafka\" tutorial",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "\"Data engineering Spark Kafka\" tutorial",
+    "total_results": 669,
+    "time_taken_displayed": 0.21,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Data Engineering Training 2026 | Egypt Data Builders",
+      "link": "https://www.facebook.com/61578109123983/videos/data-engineering-training-2026/1047686394448483/",
+      "thumbnail": "https://serpapi.com/searches/6b1d1ccf7ec0295fa860cea9/images/0ag_6k96Ul-3Pl9_Ey0cidb7quPeBLvoCdUzxOTA-kQ.jpg",
+      "channel": "Egypt Data Builders",
+      "duration": "0:22",
+      "platform": "Facebook",
+      "date": "Jun 19, 2026"
+    },
+    {
+      "position": 2,
+      "title": "Egypt Data Builders on Reels",
+      "link": "https://www.facebook.com/61578109123983/videos/1320960293508892/",
+      "thumbnail": "https://serpapi.com/searches/6b1d1ccf7ec0295fa860cea9/images/MwSXnfVmts0i9v2DZhXz2UU4vbElP3CJvhBIdSzjhag.jpg",
+      "channel": "Egypt Data Builders",
+      "duration": "1:08",
+      "platform": "Facebook",
+      "date": "Jun 3, 2026"
+    },
+    {
+      "position": 3,
+      "title": "Data Analysis = Python + R",
+      "link": "https://www.facebook.com/gammal.tech/videos/data-analysis-python-r/2213377606245504/",
+      "thumbnail": "https://serpapi.com/searches/6b1d1ccf7ec0295fa860cea9/images/wtirCYNKUh72dh6rS32uEskEymctfBDLBFzfwr0T2SI.jpg",
+      "channel": "Gammal Tech",
+      "duration": "0:08",
+      "platform": "Facebook",
+      "date": "1 month ago"
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "How many days will it take to learn Apache Kafka?",
+      "type": "ai_overview",
+      "page_token": "syfOwnicHZNBcqM4GIUXc5bOxukO4NAJqUpNgY0E2OAgkAjauAQCy0ECHEhjs5u7zEXmGnOaYXrxv2_3Fu9_76-_5blt_v3jHzGO_fDy8DBN049T151k9aPs1AMbbm35UHfyXP9Zyc_yddN32xC6awIbLW1RcnD1rz0OJz4HxoEEdeJiA7cRZIa1wTf9EmpgLEk-lQ35KGdfxx7HXKOKQlNPZo6obnnINc8lHg26lmFuPM4lJCKfnW313mlRSnYpxiZJZbLHQUAJEGmjv_GPRkdSwlKTt7gFLFPBr9IYJ4yvdarIplRjm3nRBalhJjr5SBv6WGSgy1Tv4_cgD5WQ2Lhe0xl0kSIBw31GVdTQlPZEddoe61tM0DrEYpMCFBJlZnmTa8jjt8gDQSyFwlk-ki11QiM0Dp4TV9AkxI2n6l1OMQm6ENKJqd6soO4naXlDeBz278KI8OgcXD4w2IeRskTqUoHdyEfEuu4zvY8NsskzqVEpzULSGG1BWGj5XGE-Vi2e8kbSwrDMJe-IAv4RSgsT0ielHgThLEDigSFu-FDgaOIq8vKGxyUEkLadWaXoV7EGB5oFAoFoj7dBcgCc5IZ-SF2zjTQxhjM_x5gkePlZgpGfeNRMYMCS5voTtUGYbMmlgBZMFGh4RlQmwRXpwEEz7yigu6wtEzA7G24gEWVmimS_jzJdY7o9HiA9Fxr4hKcRJHr_c0kUIs_Z0enu8up100qx9rbi7DasprOUq_O4GllTrcZuJSv22a7snpWiWu1Y3bBva3Cn_i-l7T-aUxDbmW0z25ls33ZsenLs3cLdwv3CfefYJ9-dbNe5Laed3GsCrbUPdVG0zYlCYJY3Z82y6-BDqfkeEszAJw6fT8VSyFI9nuJ3R-SGkL47CqpG8WYt3ofFu1pYL6wXxne_R_N6rNX4ohiX98dFu5eK3x_P_OX3lo6aM3FmtsmSlqnG5u37c110dnPU74_X4bN-sb23p6_ahPP--_MXs66W54iiZi393BB3uGDH_ra29SfrSXvStLVhPuv_AZfqRSM",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=syfOwnicHZNBcqM4GIUXc5bOxukO4NAJqUpNgY0E2OAgkAjauAQCy0ECHEhjs5u7zEXmGnOaYXrxv2_3Fu9_76-_5blt_v3jHzGO_fDy8DBN049T151k9aPs1AMbbm35UHfyXP9Zyc_yddN32xC6awIbLW1RcnD1rz0OJz4HxoEEdeJiA7cRZIa1wTf9EmpgLEk-lQ35KGdfxx7HXKOKQlNPZo6obnnINc8lHg26lmFuPM4lJCKfnW313mlRSnYpxiZJZbLHQUAJEGmjv_GPRkdSwlKTt7gFLFPBr9IYJ4yvdarIplRjm3nRBalhJjr5SBv6WGSgy1Tv4_cgD5WQ2Lhe0xl0kSIBw31GVdTQlPZEddoe61tM0DrEYpMCFBJlZnmTa8jjt8gDQSyFwlk-ki11QiM0Dp4TV9AkxI2n6l1OMQm6ENKJqd6soO4naXlDeBz278KI8OgcXD4w2IeRskTqUoHdyEfEuu4zvY8NsskzqVEpzULSGG1BWGj5XGE-Vi2e8kbSwrDMJe-IAv4RSgsT0ielHgThLEDigSFu-FDgaOIq8vKGxyUEkLadWaXoV7EGB5oFAoFoj7dBcgCc5IZ-SF2zjTQxhjM_x5gkePlZgpGfeNRMYMCS5voTtUGYbMmlgBZMFGh4RlQmwRXpwEEz7yigu6wtEzA7G24gEWVmimS_jzJdY7o9HiA9Fxr4hKcRJHr_c0kUIs_Z0enu8up100qx9rbi7DasprOUq_O4GllTrcZuJSv22a7snpWiWu1Y3bBva3Cn_i-l7T-aUxDbmW0z25ls33ZsenLs3cLdwv3CfefYJ9-dbNe5Laed3GsCrbUPdVG0zYlCYJY3Z82y6-BDqfkeEszAJw6fT8VSyFI9nuJ3R-SGkL47CqpG8WYt3ofFu1pYL6wXxne_R_N6rNX4ohiX98dFu5eK3x_P_OX3lo6aM3FmtsmSlqnG5u37c110dnPU74_X4bN-sb23p6_ahPP--_MXs66W54iiZi393BB3uGDH_ra29SfrSXvStLVhPuv_AZfqRSM",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVNUVXdTbVZ3Y0ZadlRHZGFRaTFSY25WeVNqSXplbGN4WTNWT1EzVjJZM1ZSTlROeVUyaGtiV0pvYkdSbGVqRlNjakJmZDB4MmVWUk5lak5ZVnpoTlZGaEZaRTVpUlc1WVJGVjVWSEpvT0VGT05qbGlZa0o2YXpWQmR4SVhNRUozWkdFMWJsTkdXa3MxYlhSclVDMDRabUp2UVdzYUlrRklUakJGTjBWMVVHTkdRbEZIZWkxU2RGWjRSWEYzUldwS1pWUlFSMEpNVEVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpVmtZWFJoSUdWdVoybHVaV1Z5YVc1bklITndZWEpySUd0aFptdGhJSFIxZEc5eWFXRnNFQUI5TXJNTFB3IiwicXVlc3Rpb24iOiJIb3cgbWFueSBkYXlzIHdpbGwgaXQgdGFrZSB0byBsZWFybiBBcGFjaGUgS2Fma2E/IiwibGsiOiJHakJvYjNjZ2JXRnVlU0JrWVhseklIZHBiR3dnYVhRZ2RHRnJaU0IwYnlCc1pXRnliaUJoY0dGamFHVWdhMkZtYTJFIiwiYnMiOiJjNDJQTVE3Q01CQUVSZXVLQ3BBTHVCZEFNQS13RUEySWtvTDZTQzdFc25FaTJ5TEs3M0d3a2dhRXFHOW5kb19kMmZaWXRfQkEyMEdCbllkV0dRTXFRRUJORUdvd2hNN0N2c0c4SWpoanFWRUt3YlBxRHdnVHBIdUlIZGpxNUFmUHBVR253WWNlYzJUb2lUWklBWHlwX0VENUx4R1dzODIxd2dBeEZtS21VR1ZKam14T2NLUFFFdG0wRU5BV3FVT0tqS19iMzRnZWtYY24yN0Y1WEpwRWhMNGJINUppd1dmUm96OVAwOGtMIiwiaWQiOiJmY18wQndkYTVuU0ZaSzVtdGtQLThmYm9Ba18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVNUVXdTbVZ3Y0ZadlRHZGFRaTFSY25WeVNqSXplbGN4WTNWT1EzVjJZM1ZSTlROeVUyaGtiV0pvYkdSbGVqRlNjakJmZDB4MmVWUk5lak5ZVnpoTlZGaEZaRTVpUlc1WVJGVjVWSEpvT0VGT05qbGlZa0o2YXpWQmR4SVhNRUozWkdFMWJsTkdXa3MxYlhSclVDMDRabUp2UVdzYUlrRklUakJGTjBWMVVHTkdRbEZIZWkxU2RGWjRSWEYzUldwS1pWUlFSMEpNVEVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpVmtZWFJoSUdWdVoybHVaV1Z5YVc1bklITndZWEpySUd0aFptdGhJSFIxZEc5eWFXRnNFQUI5TXJNTFB3IiwicXVlc3Rpb24iOiJIb3cgbWFueSBkYXlzIHdpbGwgaXQgdGFrZSB0byBsZWFybiBBcGFjaGUgS2Fma2E%2FIiwibGsiOiJHakJvYjNjZ2JXRnVlU0JrWVhseklIZHBiR3dnYVhRZ2RHRnJaU0IwYnlCc1pXRnliaUJoY0dGamFHVWdhMkZtYTJFIiwiYnMiOiJjNDJQTVE3Q01CQUVSZXVLQ3BBTHVCZEFNQS13RUEySWtvTDZTQzdFc25FaTJ5TEs3M0d3a2dhRXFHOW5kb19kMmZaWXRfQkEyMEdCbllkV0dRTXFRRUJORUdvd2hNN0N2c0c4SWpoanFWRUt3YlBxRHdnVHBIdUlIZGpxNUFmUHBVR253WWNlYzJUb2lUWklBWHlwX0VENUx4R1dzODIxd2dBeEZtS21VR1ZKam14T2NLUFFFdG0wRU5BV3FVT0tqS19iMzRnZWtYY24yN0Y1WEpwRWhMNGJINUppd1dmUm96OVAwOGtMIiwiaWQiOiJmY18wQndkYTVuU0ZaSzVtdGtQLThmYm9Ba18xIn0%3D"
+    },
+    {
+      "question": "Is Apache Spark still relevant?",
+      "type": "ai_overview",
+      "page_token": "Ln6Y2HicHZNNcqNIEEYXc5bujd1tCkTbcoRjAiQoQAYZqB-ojQJRIEQVIAlsELu5y1xirjKnGaYXmW-T8RZf5PfX3_Lcin__-Kcahkv_-vQ0juPPU9edZPEz75qnrL-3-VPZyXP5ZyFv-dvmFm59aGlxIxTUenGgDp_vmNR89tQ98crYwipuA5ip6w2-g6uv2ENO0jEXpM5nF2CHY66whkEdxDOPGFg7kaWfczyoTJN-qq7mHJIqnc1tkXRKgMgOYawTJON37HmM2BUS4IM3ehZLCXNF3sPWW9HGGwkdRoyHFDVkkzeDSZz8XkA-EUC-UkB6X8hrnNiUQjYdoS4zulZyDH4FsbLKrDVc3GbQ6B8RYDsGmY2EpfjOJYuRd6cOQwi6IAS2unfMjoFIi9qAhWfgciDvqKnUPY0I09w5WO6ymsShxCsCvVtRByqaWUIwaVkbfHFrPXKVpSgJzgnwcGTxy1EMfUijDkkDkC2pfQhU5PCRz-FIcXDdk4sTglzLE3sXoqheskJMY3WgTA6_g5RQEtPWDgNkd0exhsiyphxXOhd2mGJWHq3qGoPqms32bsm6p4IIrNkJAjwpkClYHX0FGlZYa09ZLa-FGKdITMne8UoixZ3ZrCF0pfnUFoi6KneqFiU2jFuhsuTiRAr4hVTZ7rcmRNILc-0CUxyYtPb2KeIyqomOZ76NUZDibeRHkZv4lqcxaIGjDCAVPTgm0Q1vlBVrvK-Q9tlGCSYfintAqxqT0-r79c3tH4xLllfFQ3zJbuKhH85SPtwKWXxl7fBNs783_z-p4a700QsNahiZYY6Ga5gGO5nGbuFu4fvC9840Tq41GpZ5X0Y5WWWc-KcwMatUraRrB2OaeDfXCZSMTr3rePIIiZpSXflYL4794igWlgvLheH332V5O5TN8NpkXD4elt29FvzxcOavvzt0UMyRZ3ob22ynN4P4-PFSHjtDHNTHw9TfylfD-Xj-LHU4v_94-czW09oxq2OZtey2IVZ_xabxTTPA8_pZeVYUTdVfwH9hEkAk",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Ln6Y2HicHZNNcqNIEEYXc5bujd1tCkTbcoRjAiQoQAYZqB-ojQJRIEQVIAlsELu5y1xirjKnGaYXmW-T8RZf5PfX3_Lcin__-Kcahkv_-vQ0juPPU9edZPEz75qnrL-3-VPZyXP5ZyFv-dvmFm59aGlxIxTUenGgDp_vmNR89tQ98crYwipuA5ip6w2-g6uv2ENO0jEXpM5nF2CHY66whkEdxDOPGFg7kaWfczyoTJN-qq7mHJIqnc1tkXRKgMgOYawTJON37HmM2BUS4IM3ehZLCXNF3sPWW9HGGwkdRoyHFDVkkzeDSZz8XkA-EUC-UkB6X8hrnNiUQjYdoS4zulZyDH4FsbLKrDVc3GbQ6B8RYDsGmY2EpfjOJYuRd6cOQwi6IAS2unfMjoFIi9qAhWfgciDvqKnUPY0I09w5WO6ymsShxCsCvVtRByqaWUIwaVkbfHFrPXKVpSgJzgnwcGTxy1EMfUijDkkDkC2pfQhU5PCRz-FIcXDdk4sTglzLE3sXoqheskJMY3WgTA6_g5RQEtPWDgNkd0exhsiyphxXOhd2mGJWHq3qGoPqms32bsm6p4IIrNkJAjwpkClYHX0FGlZYa09ZLa-FGKdITMne8UoixZ3ZrCF0pfnUFoi6KneqFiU2jFuhsuTiRAr4hVTZ7rcmRNILc-0CUxyYtPb2KeIyqomOZ76NUZDibeRHkZv4lqcxaIGjDCAVPTgm0Q1vlBVrvK-Q9tlGCSYfintAqxqT0-r79c3tH4xLllfFQ3zJbuKhH85SPtwKWXxl7fBNs783_z-p4a700QsNahiZYY6Ga5gGO5nGbuFu4fvC9840Tq41GpZ5X0Y5WWWc-KcwMatUraRrB2OaeDfXCZSMTr3rePIIiZpSXflYL4794igWlgvLheH332V5O5TN8NpkXD4elt29FvzxcOavvzt0UMyRZ3ob22ynN4P4-PFSHjtDHNTHw9TfylfD-Xj-LHU4v_94-czW09oxq2OZtey2IVZ_xabxTTPA8_pZeVYUTdVfwH9hEkAk",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVNUVXdTbVZ3Y0ZadlRHZGFRaTFSY25WeVNqSXplbGN4WTNWT1EzVjJZM1ZSTlROeVUyaGtiV0pvYkdSbGVqRlNjakJmZDB4MmVWUk5lak5ZVnpoTlZGaEZaRTVpUlc1WVJGVjVWSEpvT0VGT05qbGlZa0o2YXpWQmR4SVhNRUozWkdFMWJsTkdXa3MxYlhSclVDMDRabUp2UVdzYUlrRklUakJGTjBWMVVHTkdRbEZIZWkxU2RGWjRSWEYzUldwS1pWUlFSMEpNVEVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpVmtZWFJoSUdWdVoybHVaV1Z5YVc1bklITndZWEpySUd0aFptdGhJSFIxZEc5eWFXRnNFQUI5TXJNTFB3IiwicXVlc3Rpb24iOiJJcyBBcGFjaGUgU3Bhcmsgc3RpbGwgcmVsZXZhbnQ/IiwibGsiOiJHaDVwY3lCaGNHRmphR1VnYzNCaGNtc2djM1JwYkd3Z2NtVnNaWFpoYm5RIiwiYnMiOiJjNDJQTVE3Q01CQUVSZXVLQ3BBTHVCZEFNQS13RUEySWtvTDZTQzdFc25FaTJ5TEs3M0d3a2dhRXFHOW5kb19kMmZaWXRfQkEyMEdCbllkV0dRTXFRRUJORUdvd2hNN0N2c0c4SWpoanFWRUt3YlBxRHdnVHBIdUlIZGpxNUFmUHBVR253WWNlYzJUb2lUWklBWHlwX0VENUx4R1dzODIxd2dBeEZtS21VR1ZKam14T2NLUFFFdG0wRU5BV3FVT0tqS19iMzRnZWtYY24yN0Y1WEpwRWhMNGJINUppd1dmUm96OVAwOGtMIiwiaWQiOiJmY18wQndkYTVuU0ZaSzVtdGtQLThmYm9Ba18xIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVNUVXdTbVZ3Y0ZadlRHZGFRaTFSY25WeVNqSXplbGN4WTNWT1EzVjJZM1ZSTlROeVUyaGtiV0pvYkdSbGVqRlNjakJmZDB4MmVWUk5lak5ZVnpoTlZGaEZaRTVpUlc1WVJGVjVWSEpvT0VGT05qbGlZa0o2YXpWQmR4SVhNRUozWkdFMWJsTkdXa3MxYlhSclVDMDRabUp2UVdzYUlrRklUakJGTjBWMVVHTkdRbEZIZWkxU2RGWjRSWEYzUldwS1pWUlFSMEpNVEVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpVmtZWFJoSUdWdVoybHVaV1Z5YVc1bklITndZWEpySUd0aFptdGhJSFIxZEc5eWFXRnNFQUI5TXJNTFB3IiwicXVlc3Rpb24iOiJJcyBBcGFjaGUgU3Bhcmsgc3RpbGwgcmVsZXZhbnQ%2FIiwibGsiOiJHaDVwY3lCaGNHRmphR1VnYzNCaGNtc2djM1JwYkd3Z2NtVnNaWFpoYm5RIiwiYnMiOiJjNDJQTVE3Q01CQUVSZXVLQ3BBTHVCZEFNQS13RUEySWtvTDZTQzdFc25FaTJ5TEs3M0d3a2dhRXFHOW5kb19kMmZaWXRfQkEyMEdCbllkV0dRTXFRRUJORUdvd2hNN0N2c0c4SWpoanFWRUt3YlBxRHdnVHBIdUlIZGpxNUFmUHBVR253WWNlYzJUb2lUWklBWHlwX0VENUx4R1dzODIxd2dBeEZtS21VR1ZKam14T2NLUFFFdG0wRU5BV3FVT0tqS19iMzRnZWtYY24yN0Y1WEpwRWhMNGJINUppd1dmUm96OVAwOGtMIiwiaWQiOiJmY18wQndkYTVuU0ZaSzVtdGtQLThmYm9Ba18xIn0%3D"
+    },
+    {
+      "question": "What is the difference between Kafka and Spark?",
+      "type": "ai_overview",
+      "page_token": "ncAs5HicHZPNcqM4FIUX8yydjTMdgSCJU5WaAhuwsY3DjySjjQtL_DhIQGw5YHb9KlPzVPM0w_Ti3LO7t-q75_z6R5yb-t8__q6U6q5vT0993_8s27YU-U_Wyqfsem_YU9GKc_FXLi7sfdGy5c5z9INeg0T34y0Jblvku3z09T32i9hBOmoCL9PnC3TXvnbAVQynPavxJxvXGlpxxAGV1DO1eOQR1earyDHPDCmdQrFLdWNkHq7S0V7mhxYECd4kCJk4EfF0x6fYrZJa--BNrUVCeAyIeyjnPZH-NyaqR2goEokXTHI7leKG6hpGIDVih8KgHm5EakFUm10uS53X_GuP_GcKbY8If4lhkHGp9RFK-8hhY1yDIXYADAlX0z4cgqjZOX7IXctIEE5Soi64oV0wpmO-LCHT3MUOIpOvKI1E1UY1gjtcDhkRA4a2ixN7TJLKz7xwILX64kBDgZx7SO-2CHEVHQJAPumWkHkaJb6e1b6BDhGKPZXuXa4opgXDvIrc-T5ZCYSSgCTOsOWoS0Otg4T4foj9ljR-ljj0GXnGwMlc0GWgKMF2DJ0-WtrV3rUBw-53ALplLA11GIPNfhl9x9q8OWmRthvZxIq7sQjCVOIP1FhjKNxN2Ahjp1XPCfGrwCuH07A-TDwg9RztJAKP1FftdIguaAEMOv0jJNdsAXxAP8MRN4HKJYYPX--kytTsfJ2pKp_xc1Hkl7xh-eyUqz7Pm9kmK-psljV8FnfZpf4B3Qf5f_CstWH2fmgRy8osu7fWlm3R0rY2k28m306-bW2rXDu95dj3SaB0vrFeVXxhd-xug8xDJfWEpBLfKTE_aWyf6SGCE5zb2lEVlapae-6NLuyEee49G4-pFS5LK1y1k_pJhhU6D79b8X4spHqTGRePx2m2bzl_PJ752--yHIHd88xsYpduTKnqjz9fi1Nr1Uf4eByul-LNWn283ArzdH1d5cGoGZ3JO7bXwYDkMXfgbgx_QEt7mb-AFwCgbr7q_wFAxzoL",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=ncAs5HicHZPNcqM4FIUX8yydjTMdgSCJU5WaAhuwsY3DjySjjQtL_DhIQGw5YHb9KlPzVPM0w_Ti3LO7t-q75_z6R5yb-t8__q6U6q5vT0993_8s27YU-U_Wyqfsem_YU9GKc_FXLi7sfdGy5c5z9INeg0T34y0Jblvku3z09T32i9hBOmoCL9PnC3TXvnbAVQynPavxJxvXGlpxxAGV1DO1eOQR1earyDHPDCmdQrFLdWNkHq7S0V7mhxYECd4kCJk4EfF0x6fYrZJa--BNrUVCeAyIeyjnPZH-NyaqR2goEokXTHI7leKG6hpGIDVih8KgHm5EakFUm10uS53X_GuP_GcKbY8If4lhkHGp9RFK-8hhY1yDIXYADAlX0z4cgqjZOX7IXctIEE5Soi64oV0wpmO-LCHT3MUOIpOvKI1E1UY1gjtcDhkRA4a2ixN7TJLKz7xwILX64kBDgZx7SO-2CHEVHQJAPumWkHkaJb6e1b6BDhGKPZXuXa4opgXDvIrc-T5ZCYSSgCTOsOWoS0Otg4T4foj9ljR-ljj0GXnGwMlc0GWgKMF2DJ0-WtrV3rUBw-53ALplLA11GIPNfhl9x9q8OWmRthvZxIq7sQjCVOIP1FhjKNxN2Ahjp1XPCfGrwCuH07A-TDwg9RztJAKP1FftdIguaAEMOv0jJNdsAXxAP8MRN4HKJYYPX--kytTsfJ2pKp_xc1Hkl7xh-eyUqz7Pm9kmK-psljV8FnfZpf4B3Qf5f_CstWH2fmgRy8osu7fWlm3R0rY2k28m306-bW2rXDu95dj3SaB0vrFeVXxhd-xug8xDJfWEpBLfKTE_aWyf6SGCE5zb2lEVlapae-6NLuyEee49G4-pFS5LK1y1k_pJhhU6D79b8X4spHqTGRePx2m2bzl_PJ752--yHIHd88xsYpduTKnqjz9fi1Nr1Uf4eByul-LNWn283ArzdH1d5cGoGZ3JO7bXwYDkMXfgbgx_QEt7mb-AFwCgbr7q_wFAxzoL",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVNUVXdTbVZ3Y0ZadlRHZGFRaTFSY25WeVNqSXplbGN4WTNWT1EzVjJZM1ZSTlROeVUyaGtiV0pvYkdSbGVqRlNjakJmZDB4MmVWUk5lak5ZVnpoTlZGaEZaRTVpUlc1WVJGVjVWSEpvT0VGT05qbGlZa0o2YXpWQmR4SVhNRUozWkdFMWJsTkdXa3MxYlhSclVDMDRabUp2UVdzYUlrRklUakJGTjBWMVVHTkdRbEZIZWkxU2RGWjRSWEYzUldwS1pWUlFSMEpNVEVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpVmtZWFJoSUdWdVoybHVaV1Z5YVc1bklITndZWEpySUd0aFptdGhJSFIxZEc5eWFXRnNFQUI5TXJNTFB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBkaWZmZXJlbmNlIGJldHdlZW4gS2Fma2EgYW5kIFNwYXJrPyIsImxrIjoiR2k1M2FHRjBJR2x6SUhSb1pTQmthV1ptWlhKbGJtTmxJR0psZEhkbFpXNGdhMkZtYTJFZ1lXNWtJSE53WVhKciIsImJzIjoiYzQyUE1RN0NNQkFFUmV1S0NwQUx1QmRBTUEtd0VBMklrb0w2U0M3RXNuRWkyeUxLNzNHd2tnYUVxRzluZG9fZDJmWll0X0JBMjBHQm5ZZFdHUU1xUUVCTkVHb3doTTdDdnNHOElqaGpxVkVLd2JQcUR3Z1RwSHVJSGRqcTVBZlBwVUdud1ljZWMyVG9pVFpJQVh5cF9FRDVMeEdXczgyMXdnQXhGbUttVUdWSmpteE9jS1BRRXRtMEVOQVdxVU9LaktfYjM0Z2VrWGNuMjdGNVhKcEVoTDRiSDVKaXdXZlJvejlQMDhrTCIsImlkIjoiZmNfMEJ3ZGE1blNGWks1bXRrUC04ZmJvQWtfMSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVNUVXdTbVZ3Y0ZadlRHZGFRaTFSY25WeVNqSXplbGN4WTNWT1EzVjJZM1ZSTlROeVUyaGtiV0pvYkdSbGVqRlNjakJmZDB4MmVWUk5lak5ZVnpoTlZGaEZaRTVpUlc1WVJGVjVWSEpvT0VGT05qbGlZa0o2YXpWQmR4SVhNRUozWkdFMWJsTkdXa3MxYlhSclVDMDRabUp2UVdzYUlrRklUakJGTjBWMVVHTkdRbEZIZWkxU2RGWjRSWEYzUldwS1pWUlFSMEpNVEVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpVmtZWFJoSUdWdVoybHVaV1Z5YVc1bklITndZWEpySUd0aFptdGhJSFIxZEc5eWFXRnNFQUI5TXJNTFB3IiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSBkaWZmZXJlbmNlIGJldHdlZW4gS2Fma2EgYW5kIFNwYXJrPyIsImxrIjoiR2k1M2FHRjBJR2x6SUhSb1pTQmthV1ptWlhKbGJtTmxJR0psZEhkbFpXNGdhMkZtYTJFZ1lXNWtJSE53WVhKciIsImJzIjoiYzQyUE1RN0NNQkFFUmV1S0NwQUx1QmRBTUEtd0VBMklrb0w2U0M3RXNuRWkyeUxLNzNHd2tnYUVxRzluZG9fZDJmWll0X0JBMjBHQm5ZZFdHUU1xUUVCTkVHb3doTTdDdnNHOElqaGpxVkVLd2JQcUR3Z1RwSHVJSGRqcTVBZlBwVUdud1ljZWMyVG9pVFpJQVh5cF9FRDVMeEdXczgyMXdnQXhGbUttVUdWSmpteE9jS1BRRXRtMEVOQVdxVU9LaktfYjM0Z2VrWGNuMjdGNVhKcEVoTDRiSDVKaXdXZlJvejlQMDhrTCIsImlkIjoiZmNfMEJ3ZGE1blNGWks1bXRrUC04ZmJvQWtfMSJ9"
+    },
+    {
+      "question": "Is Kafka easy to learn?",
+      "type": "ai_overview",
+      "page_token": "3DrosHicHZPLcqM4GIUX8yydTdIdrpPYVakuFCMwtuVwkQTauGQJmxjJ-IKDYdePMft5qnmaoXtx_u9fncWpc379qz6P9X9__VO17ek6fX7uuu7Hvmn2qvwhGv3Mr_1RPO8a9bn7WaqLeHs_N7NV4NtU10amT-k6aG9LnBzkEFlrEu1SH1v4iAJuTd5xb55XBmwFKTpRk4MY5iYOJZYG0yxwzXSQCTMnYeK7nwK3FrPVqrCcQQSkKgYwK_PGQBlZZBi7JFPpEkcRI7DKavNDHiRPlAqEofr4CB2qo69V0HYYt0WmybvQJiCh6Eu_tmnQRqRmDqfwjPB9jvOoWOlKYet-zwZ4ZsaECXLysR0tssBFhVbBmkYEY_RVUvNGwyrjQd2XOXKElgANZCGIclFQtUmdHEQ9cXPrdC0hybHld1sTAIarKybI4rRpV6TCWZaE0lTtkqhOBIxzzW5iUEzSah2bVVzqyEEU2zKvrVjVznomF9lQ3VOffSajb-LPe0nZhcHkQlMzpaHCWKNU4hMQlumLGhZlqLLtoaKxlTBGCSZh8jeroU-z6CZ8BOkMO_EArqXfuWkAe1azZJmaXEIEy1nyhY3TGcGE5obRY4MVhQnWMnBvLFxZqapWdMw5naFbouohpuYs1mqGjqSham8hgkBuTWyET0cG0Tk-KMBrgtcQqHQQNs-h7Veii4-yLjJyG_15OpBWBm28zCpd6Ang92aJaOtKc4zPPt2R8h_Ob_Pr44Lvav5YjmV8bJtHVfLL8ZsNH_TvPnpzx-2i2KOexz3QeXMPeGwPvMXIxcjlyGUDvP3c7zwf9KOMvZ-n-WqfWlBzy98zCocyBca2B9fx77eHTeHFs70Xh82obpTjxf7DnzG8bXa6nWou1dNmvM20lE-bTzn9s5GNATrJ3WMK2cLVbf3x_XW3bbx64zxt7tfLbuqFHy-3nRsMy--vNz65T0JQbXf8yC7vxL-eMfC-2Z75MnkxXgzDttxX839Oajhf",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=3DrosHicHZPLcqM4GIUX8yydTdIdrpPYVakuFCMwtuVwkQTauGQJmxjJ-IKDYdePMft5qnmaoXtx_u9fncWpc379qz6P9X9__VO17ek6fX7uuu7Hvmn2qvwhGv3Mr_1RPO8a9bn7WaqLeHs_N7NV4NtU10amT-k6aG9LnBzkEFlrEu1SH1v4iAJuTd5xb55XBmwFKTpRk4MY5iYOJZYG0yxwzXSQCTMnYeK7nwK3FrPVqrCcQQSkKgYwK_PGQBlZZBi7JFPpEkcRI7DKavNDHiRPlAqEofr4CB2qo69V0HYYt0WmybvQJiCh6Eu_tmnQRqRmDqfwjPB9jvOoWOlKYet-zwZ4ZsaECXLysR0tssBFhVbBmkYEY_RVUvNGwyrjQd2XOXKElgANZCGIclFQtUmdHEQ9cXPrdC0hybHld1sTAIarKybI4rRpV6TCWZaE0lTtkqhOBIxzzW5iUEzSah2bVVzqyEEU2zKvrVjVznomF9lQ3VOffSajb-LPe0nZhcHkQlMzpaHCWKNU4hMQlumLGhZlqLLtoaKxlTBGCSZh8jeroU-z6CZ8BOkMO_EArqXfuWkAe1azZJmaXEIEy1nyhY3TGcGE5obRY4MVhQnWMnBvLFxZqapWdMw5naFbouohpuYs1mqGjqSham8hgkBuTWyET0cG0Tk-KMBrgtcQqHQQNs-h7Veii4-yLjJyG_15OpBWBm28zCpd6Ang92aJaOtKc4zPPt2R8h_Ob_Pr44Lvav5YjmV8bJtHVfLL8ZsNH_TvPnpzx-2i2KOexz3QeXMPeGwPvMXIxcjlyGUDvP3c7zwf9KOMvZ-n-WqfWlBzy98zCocyBca2B9fx77eHTeHFs70Xh82obpTjxf7DnzG8bXa6nWou1dNmvM20lE-bTzn9s5GNATrJ3WMK2cLVbf3x_XW3bbx64zxt7tfLbuqFHy-3nRsMy--vNz65T0JQbXf8yC7vxL-eMfC-2Z75MnkxXgzDttxX839Oajhf",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVNUVXdTbVZ3Y0ZadlRHZGFRaTFSY25WeVNqSXplbGN4WTNWT1EzVjJZM1ZSTlROeVUyaGtiV0pvYkdSbGVqRlNjakJmZDB4MmVWUk5lak5ZVnpoTlZGaEZaRTVpUlc1WVJGVjVWSEpvT0VGT05qbGlZa0o2YXpWQmR4SVhNRUozWkdFMWJsTkdXa3MxYlhSclVDMDRabUp2UVdzYUlrRklUakJGTjBWMVVHTkdRbEZIZWkxU2RGWjRSWEYzUldwS1pWUlFSMEpNVEVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpVmtZWFJoSUdWdVoybHVaV1Z5YVc1bklITndZWEpySUd0aFptdGhJSFIxZEc5eWFXRnNFQUI5TXJNTFB3IiwicXVlc3Rpb24iOiJJcyBLYWZrYSBlYXN5IHRvIGxlYXJuPyIsImxrIjoiR2hacGN5QnJZV1pyWVNCbFlYTjVJSFJ2SUd4bFlYSnUiLCJicyI6ImM0MlBNUTdDTUJBRVJldUtDcEFMdUJkQU1BLXdFQTJJa29MNlNDN0VzbkVpMnlMSzczR3drZ2FFcUc5bmRvX2QyZlpZdF9CQTIwR0JuWWRXR1FNcVFFQk5FR293aE03Q3ZzRzhJamhqcVZFS3diUHFEd2dUcEh1SUhkanE1QWZQcFVHbndZY2VjMlRvaVRaSUFYeXBfRUQ1THhHV3M4MjF3Z0F4Rm1LbVVHVkpqbXhPY0tQUUV0bTBFTkFXcVVPS2pLX2IzNGdla1hjbjI3RjVYSnBFaEw0Ykg1Sml3V2ZSb3o5UDA4a0wiLCJpZCI6ImZjXzBCd2RhNW5TRlpLNW10a1AtOGZib0FrXzEifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVNUVXdTbVZ3Y0ZadlRHZGFRaTFSY25WeVNqSXplbGN4WTNWT1EzVjJZM1ZSTlROeVUyaGtiV0pvYkdSbGVqRlNjakJmZDB4MmVWUk5lak5ZVnpoTlZGaEZaRTVpUlc1WVJGVjVWSEpvT0VGT05qbGlZa0o2YXpWQmR4SVhNRUozWkdFMWJsTkdXa3MxYlhSclVDMDRabUp2UVdzYUlrRklUakJGTjBWMVVHTkdRbEZIZWkxU2RGWjRSWEYzUldwS1pWUlFSMEpNVEVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpVmtZWFJoSUdWdVoybHVaV1Z5YVc1bklITndZWEpySUd0aFptdGhJSFIxZEc5eWFXRnNFQUI5TXJNTFB3IiwicXVlc3Rpb24iOiJJcyBLYWZrYSBlYXN5IHRvIGxlYXJuPyIsImxrIjoiR2hacGN5QnJZV1pyWVNCbFlYTjVJSFJ2SUd4bFlYSnUiLCJicyI6ImM0MlBNUTdDTUJBRVJldUtDcEFMdUJkQU1BLXdFQTJJa29MNlNDN0VzbkVpMnlMSzczR3drZ2FFcUc5bmRvX2QyZlpZdF9CQTIwR0JuWWRXR1FNcVFFQk5FR293aE03Q3ZzRzhJamhqcVZFS3diUHFEd2dUcEh1SUhkanE1QWZQcFVHbndZY2VjMlRvaVRaSUFYeXBfRUQ1THhHV3M4MjF3Z0F4Rm1LbVVHVkpqbXhPY0tQUUV0bTBFTkFXcVVPS2pLX2IzNGdla1hjbjI3RjVYSnBFaEw0Ykg1Sml3V2ZSb3o5UDA4a0wiLCJpZCI6ImZjXzBCd2RhNW5TRlpLNW10a1AtOGZib0FrXzEifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "oUtrVXicjZHNjtowFIWlPke7rDcMkN8ZQLIqBwYCGSgZWjKwQY5jYpMfB9skMMs-S1d9mHbfp2k0mgfo4uhI3z269-reHz9zXmZ_PzwzrSs16vebpumlQqQ57RFR9LG6laR_FLmShH1hOaQlUOIiCYWESVHQnojfAU_eEUhzeFHgVkMbEAUNQDk0vCbBbrmZ7gO30Nm6OzjGAmXgrT88HAs9KnCS3x14MvKshb4ld4cWiBFNwBl-tqwJ1rhDy5SXlEpepp1NhWXWCfAxw225oy9aSI5zUORSQAO7Q6M-5YPMs5HRJWjtn9nim-ubV8s8RPmKocHTlqrdTnWtPIjmmRhbSeRvRcgn66Nsrnp4ZQ_7aBmVBWNVtby8fD3FoTteunJOXhqfOvbstN2yVVwXl_B8q-Sswe7MIEo8r1J79jAfErTIre19_BrPTddinHt7Z4VZs6Drx8BdNOhtVwXzbTBeZtyvNwIUksAxQk6KViGKEMLIa9Ai9VCAWrX-1PqT8FDo71A4SVsJFCKgCD5QVUPHJMR2h_HQNg2b2g-gSPWtgo4DVCmhCQjWNBXyBhXF7Ue7pmGCmibtwdj34LHh--755L8OrB26RptyvJv6x_o0rcLQddKwTWpo_le01-O_iKTttOSA9e_s08c__wAC2dK4",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=oUtrVXicjZHNjtowFIWlPke7rDcMkN8ZQLIqBwYCGSgZWjKwQY5jYpMfB9skMMs-S1d9mHbfp2k0mgfo4uhI3z269-reHz9zXmZ_PzwzrSs16vebpumlQqQ57RFR9LG6laR_FLmShH1hOaQlUOIiCYWESVHQnojfAU_eEUhzeFHgVkMbEAUNQDk0vCbBbrmZ7gO30Nm6OzjGAmXgrT88HAs9KnCS3x14MvKshb4ld4cWiBFNwBl-tqwJ1rhDy5SXlEpepp1NhWXWCfAxw225oy9aSI5zUORSQAO7Q6M-5YPMs5HRJWjtn9nim-ubV8s8RPmKocHTlqrdTnWtPIjmmRhbSeRvRcgn66Nsrnp4ZQ_7aBmVBWNVtby8fD3FoTteunJOXhqfOvbstN2yVVwXl_B8q-Sswe7MIEo8r1J79jAfErTIre19_BrPTddinHt7Z4VZs6Drx8BdNOhtVwXzbTBeZtyvNwIUksAxQk6KViGKEMLIa9Ai9VCAWrX-1PqT8FDo71A4SVsJFCKgCD5QVUPHJMR2h_HQNg2b2g-gSPWtgo4DVCmhCQjWNBXyBhXF7Ue7pmGCmibtwdj34LHh--755L8OrB26RptyvJv6x_o0rcLQddKwTWpo_le01-O_iKTttOSA9e_s08c__wAC2dK4"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "If someone had only 12 months to become job-ready in ...",
+      "link": "https://www.facebook.com/61590268415940/posts/if-someone-had-only-12-months-to-become-job-ready-in-data-engineering-what-shoul/122097900597342280/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.facebook.com/61590268415940/posts/if-someone-had-only-12-months-to-become-job-ready-in-data-engineering-what-shoul/122097900597342280/&sa=U&ved=2ahUKEwiZ-qjHz82YAxWSnCYFHfvjFpQQFnoECCEQAQ&usg=AOvVaw25FB7CPFZsQj8JtsiLmPWx",
+      "displayed_link": "6 months ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png",
+      "snippet": "Which skill do you think is hardest in Data Engineering: Spark, Kafka, or Cloud?",
+      "snippet_highlighted_words": [
+        "Data Engineering: Spark, Kafka"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Which skill do you think is hardest in Data Engineering: Spark, Kafka, or Cloud?",
+          "source_info_link": "https://www.facebook.com/61590268415940/posts/if-someone-had-only-12-months-to-become-job-ready-in-data-engineering-what-shoul/122097900597342280/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpIBaHR0cHM6Ly93d3cuZmFjZWJvb2suY29tLzYxNTkwMjY4NDE1OTQwL3Bvc3RzL2lmLXNvbWVvbmUtaGFkLW9ubHktMTItbW9udGhzLXRvLWJlY29tZS1qb2ItcmVhZHktaW4tZGF0YS1lbmdpbmVlcmluZy13aGF0LXNob3VsLzEyMjA5NzkwMDU5NzM0MjI4MC8SBBoCCAAa2QMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAtQMIABAAGAAgACoLCgRkYXRhFZib3EAqEgoLZW5naW5lZXJpbmcVgGSPQCoMCgVzcGFyaxWsAydAKgwKBWthZmthFTHcHUAqQQoIdHV0b3JpYWwVPPfKPhoNZG9jdW1lbnRhdGlvbhoHZXhhbXBsZRoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMpIBaHR0cHM6Ly93d3cuZmFjZWJvb2suY29tLzYxNTkwMjY4NDE1OTQwL3Bvc3RzL2lmLXNvbWVvbmUtaGFkLW9ubHktMTItbW9udGhzLXRvLWJlY29tZS1qb2ItcmVhZHktaW4tZGF0YS1lbmdpbmVlcmluZy13aGF0LXNob3VsLzEyMjA5NzkwMDU5NzM0MjI4MC86PUlmIHNvbWVvbmUgaGFkIG9ubHkgMTIgbW9udGhzIHRvIGJlY29tZSBqb2ItcmVhZHkgaW4gRGF0YSAuLi5CV1doaWNoIHNraWxsIGRvIHlvdSB0aGluayBpcyBoYXJkZXN0IGluIDxiPkRhdGEgRW5naW5lZXJpbmc6IFNwYXJrLCBLYWZrYTwvYj4sIG9yIENsb3VkPyICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpIBaHR0cHM6Ly93d3cuZmFjZWJvb2suY29tLzYxNTkwMjY4NDE1OTQwL3Bvc3RzL2lmLXNvbWVvbmUtaGFkLW9ubHktMTItbW9udGhzLXRvLWJlY29tZS1qb2ItcmVhZHktaW4tZGF0YS1lbmdpbmVlcmluZy13aGF0LXNob3VsLzEyMjA5NzkwMDU5NzM0MjI4MC8SBBoCCAAa2QMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAtQMIABAAGAAgACoLCgRkYXRhFZib3EAqEgoLZW5naW5lZXJpbmcVgGSPQCoMCgVzcGFyaxWsAydAKgwKBWthZmthFTHcHUAqQQoIdHV0b3JpYWwVPPfKPhoNZG9jdW1lbnRhdGlvbhoHZXhhbXBsZRoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMpIBaHR0cHM6Ly93d3cuZmFjZWJvb2suY29tLzYxNTkwMjY4NDE1OTQwL3Bvc3RzL2lmLXNvbWVvbmUtaGFkLW9ubHktMTItbW9udGhzLXRvLWJlY29tZS1qb2ItcmVhZHktaW4tZGF0YS1lbmdpbmVlcmluZy13aGF0LXNob3VsLzEyMjA5NzkwMDU5NzM0MjI4MC86PUlmIHNvbWVvbmUgaGFkIG9ubHkgMTIgbW9udGhzIHRvIGJlY29tZSBqb2ItcmVhZHkgaW4gRGF0YSAuLi5CV1doaWNoIHNraWxsIGRvIHlvdSB0aGluayBpcyBoYXJkZXN0IGluIDxiPkRhdGEgRW5naW5lZXJpbmc6IFNwYXJrLCBLYWZrYTwvYj4sIG9yIENsb3VkPyICEAFIAFgAaAA",
+      "source": "Facebook"
+    },
+    {
+      "position": 2,
+      "title": "Yusuf Ganiyu airscholar",
+      "link": "https://github.com/airscholar",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://github.com/airscholar&sa=U&ved=2ahUKEwiZ-qjHz82YAxWSnCYFHfvjFpQQFnoECCQQAQ&usg=AOvVaw1cWNxsuJ9uukr2Lj8VRzu4",
+      "displayed_link": "https://github.com › airscholar",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png",
+      "snippet": "Hi, I'm Yusuf Ganiyu (@airscholar) ; AI & Machine Learning (MLOps, LLMs, Generative AI, Vector Databases); Big Data Engineering (Spark, Kafka, Airflow, ...",
+      "snippet_highlighted_words": [
+        "Data Engineering (Spark, Kafka"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Hi, I'm Yusuf Ganiyu (@airscholar) ; AI & Machine Learning (MLOps, LLMs, Generative AI, Vector Databases); Big Data Engineering (Spark, Kafka, Airflow, ...",
+          "source_info_link": "https://github.com/airscholar",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ch1odHRwczovL2dpdGh1Yi5jb20vYWlyc2Nob2xhchIEGgIIABqhAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQPsCCAAQABgAIAAqCwoEZGF0YRXIA2xAKhIKC2VuZ2luZWVyaW5nFWJcAEAqDAoFc3BhcmsV0XHHPyoMCgVrYWZrYRVX_qM_KkEKCHR1dG9yaWFsFQAAAAAaDWRvY3VtZW50YXRpb24aB2V4YW1wbGUaBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFsczIdaHR0cHM6Ly9naXRodWIuY29tL2FpcnNjaG9sYXI6IFl1c3VmIEdhbml5dSBhaXJzY2hvbGFyIC0gR2l0SHViQq8BSGksIEkmIzM5O20gWXVzdWYgR2FuaXl1IChAYWlyc2Nob2xhcikgOyBBSSAmYW1wOyBNYWNoaW5lIExlYXJuaW5nIChNTE9wcywgTExNcywgR2VuZXJhdGl2ZSBBSSwgVmVjdG9yIERhdGFiYXNlcyk7IEJpZyA8Yj5EYXRhIEVuZ2luZWVyaW5nIChTcGFyaywgS2Fma2E8L2I-LCBBaXJmbG93LCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ch1odHRwczovL2dpdGh1Yi5jb20vYWlyc2Nob2xhchIEGgIIABqhAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQPsCCAAQABgAIAAqCwoEZGF0YRXIA2xAKhIKC2VuZ2luZWVyaW5nFWJcAEAqDAoFc3BhcmsV0XHHPyoMCgVrYWZrYRVX_qM_KkEKCHR1dG9yaWFsFQAAAAAaDWRvY3VtZW50YXRpb24aB2V4YW1wbGUaBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFsczIdaHR0cHM6Ly9naXRodWIuY29tL2FpcnNjaG9sYXI6IFl1c3VmIEdhbml5dSBhaXJzY2hvbGFyIC0gR2l0SHViQq8BSGksIEkmIzM5O20gWXVzdWYgR2FuaXl1IChAYWlyc2Nob2xhcikgOyBBSSAmYW1wOyBNYWNoaW5lIExlYXJuaW5nIChNTE9wcywgTExNcywgR2VuZXJhdGl2ZSBBSSwgVmVjdG9yIERhdGFiYXNlcyk7IEJpZyA8Yj5EYXRhIEVuZ2luZWVyaW5nIChTcGFyaywgS2Fma2E8L2I-LCBBaXJmbG93LCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "GitHub",
+      "read_more_link": "https://github.com/airscholar#:~:text=%F0%9F%91%8B%20Hi%2C%20I'm%20Yusuf%20Ganiyu,(%40airscholar)&text=%F0%9F%A4%96%20AI%20%26%20Machine%20Learning,(Spark%2C%20Kafka%2C%20Airflow%2C%20Flink%2C%20dbt)"
+    },
+    {
+      "position": 3,
+      "title": "Learn Big Data Technologies with Day 5 of the 7-Day Series",
+      "link": "https://www.linkedin.com/posts/pooja-jain-898253106_data-engineering-spark-activity-7353750017574146049-P6Ko",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.linkedin.com/posts/pooja-jain-898253106_data-engineering-spark-activity-7353750017574146049-P6Ko&sa=U&ved=2ahUKEwiZ-qjHz82YAxWSnCYFHfvjFpQQFnoECDEQAQ&usg=AOvVaw1ASnbv_iyoI8DZkQPWN1If",
+      "displayed_link": "180+ reactions",
+      "date": "1 year ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAm0lEQVR4AWP4__8_RRhMyLfs3sNQvOk_KRikB24ATNB2yhEQJtoQuAEwzVAAYtPVAMJe4Cjf8l-0bsd_RkIGQAGc_ej9t_-TDt_7_-vPXzD_6Yfv_-2nHSXWAAT49P33_z9__4HZl559JM2Aqm3XwXyXGcfA_H___pFmgFj9DjCfp3IrTIgkA5ADbbAbQA6mKDPp9x7YBTOAIgwAVba5DGceMlQAAAAASUVORK5CYII.png",
+      "snippet": "... Tutorial by Databricks - https://lnkd.in/gaUZqNm5 - Learn Kafka ... data #engineering #spark #kafka #bigdata #reeltorealdata #Day5 | 64 ...",
+      "snippet_highlighted_words": [
+        "Tutorial",
+        "data #engineering #spark #kafka"
+      ],
+      "sitelinks": {
+        "list": [
+          {
+            "title": "Rick Dronkers - Still debating MQLs vs.",
+            "link": "https://www.linkedin.com/posts/rickdronkers_still-debating-mqls-vs-sqls-%3F%3F%3F%3F%3F-activity-7349390821651058688-PROx",
+            "date": "Jul 11, 2025"
+          },
+          {
+            "title": "Web Analytics is rarely explained in terms of actual strategy.",
+            "link": "https://www.linkedin.com/posts/marco-giordano96_web-analytics-is-rarely-explained-in-terms-activity-7374457222678069249-zeo6",
+            "date": "Sep 18, 2025"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "... Tutorial by Databricks - https://lnkd.in/gaUZqNm5 - Learn Kafka ... data #engineering #spark #kafka #bigdata #reeltorealdata #Day5 | 64 ...",
+          "source_info_link": "https://www.linkedin.com/posts/pooja-jain-898253106_data-engineering-spark-activity-7353750017574146049-P6Ko",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAm0lEQVR4AWP4__8_RRhMyLfs3sNQvOk_KRikB24ATNB2yhEQJtoQuAEwzVAAYtPVAMJe4Cjf8l-0bsd_RkIGQAGc_ej9t_-TDt_7_-vPXzD_6Yfv_-2nHSXWAAT49P33_z9__4HZl559JM2Aqm3XwXyXGcfA_H___pFmgFj9DjCfp3IrTIgkA5ADbbAbQA6mKDPp9x7YBTOAIgwAVba5DGceMlQAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmxodHRwczovL3d3dy5saW5rZWRpbi5jb20vcG9zdHMvcG9vamEtamFpbi04OTgyNTMxMDZfZGF0YS1lbmdpbmVlcmluZy1zcGFyay1hY3Rpdml0eS03MzUzNzUwMDE3NTc0MTQ2MDQ5LVA2S28SBBoCCAAa-wMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA1wMIABAAGAAgACoLCgRkYXRhFRL-uUAqEgoLZW5naW5lZXJpbmcVtxEBQCoMCgVzcGFyaxWI7kZAKgwKBWthZmthFUhwB0AqQQoIdHV0b3JpYWwVMaK7PhoNZG9jdW1lbnRhdGlvbhoHZXhhbXBsZRoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMmxodHRwczovL3d3dy5saW5rZWRpbi5jb20vcG9zdHMvcG9vamEtamFpbi04OTgyNTMxMDZfZGF0YS1lbmdpbmVlcmluZy1zcGFyay1hY3Rpdml0eS03MzUzNzUwMDE3NTc0MTQ2MDQ5LVA2S286OkxlYXJuIEJpZyBEYXRhIFRlY2hub2xvZ2llcyB3aXRoIERheSA1IG9mIHRoZSA3LURheSBTZXJpZXNCogEuLi4gPGI-VHV0b3JpYWw8L2I-IGJ5IERhdGFicmlja3MgLSBodHRwczovL2xua2QuaW4vZ2FVWnFObTUgLSBMZWFybiBLYWZrYSAuLi4gPGI-ZGF0YSAjZW5naW5lZXJpbmcgI3NwYXJrICNrYWZrYTwvYj4gI2JpZ2RhdGEgI3JlZWx0b3JlYWxkYXRhICNEYXk1IHwgNjQmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmxodHRwczovL3d3dy5saW5rZWRpbi5jb20vcG9zdHMvcG9vamEtamFpbi04OTgyNTMxMDZfZGF0YS1lbmdpbmVlcmluZy1zcGFyay1hY3Rpdml0eS03MzUzNzUwMDE3NTc0MTQ2MDQ5LVA2S28SBBoCCAAa-wMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA1wMIABAAGAAgACoLCgRkYXRhFRL-uUAqEgoLZW5naW5lZXJpbmcVtxEBQCoMCgVzcGFyaxWI7kZAKgwKBWthZmthFUhwB0AqQQoIdHV0b3JpYWwVMaK7PhoNZG9jdW1lbnRhdGlvbhoHZXhhbXBsZRoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMmxodHRwczovL3d3dy5saW5rZWRpbi5jb20vcG9zdHMvcG9vamEtamFpbi04OTgyNTMxMDZfZGF0YS1lbmdpbmVlcmluZy1zcGFyay1hY3Rpdml0eS03MzUzNzUwMDE3NTc0MTQ2MDQ5LVA2S286OkxlYXJuIEJpZyBEYXRhIFRlY2hub2xvZ2llcyB3aXRoIERheSA1IG9mIHRoZSA3LURheSBTZXJpZXNCogEuLi4gPGI-VHV0b3JpYWw8L2I-IGJ5IERhdGFicmlja3MgLSBodHRwczovL2xua2QuaW4vZ2FVWnFObTUgLSBMZWFybiBLYWZrYSAuLi4gPGI-ZGF0YSAjZW5naW5lZXJpbmcgI3NwYXJrICNrYWZrYTwvYj4gI2JpZ2RhdGEgI3JlZWx0b3JlYWxkYXRhICNEYXk1IHwgNjQmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "LinkedIn · Pooja Jain"
+    },
+    {
+      "position": 4,
+      "title": "I Cracked Adobe, Tesla, Amazon, Salesforce & 20 ...",
+      "link": "https://medium.com/@nishchayagrawal/i-cracked-adobe-tesla-amazon-salesforce-20-product-based-companies-2ea69b30247f",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://medium.com/%40nishchayagrawal/i-cracked-adobe-tesla-amazon-salesforce-20-product-based-companies-2ea69b30247f&sa=U&ved=2ahUKEwiZ-qjHz82YAxWSnCYFHfvjFpQQFnoECCYQAQ&usg=AOvVaw3gbjroo288iJc7S2Y84eez",
+      "displayed_link": "3 months ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAABwcHCoqKifn58bGxt8fHzKysr___8rKyv5-fnW1tbp6emQkJCsrKxaWlq0tLTBwcE-Pj777dpoAAAABnRSTlMAS8D5_5mXKh4CAAAA3ElEQVR4AXzRUQ6EIAwEUNRZClgFQb3_UbfQEDUbd76qL5WMGGOGccJPpnEwkg9e8pE9vGYw4zuOZnrHyeBPFC055zw0wTkKN8TMzEHHZWWOuCMJJh03QXpgrlr0IzLmB-6L4KzHZ0Ub947-EF3q4rI3zByuzSLogDOiYeCICxGZVxmsYuR8x9DaJFQkL3UoX-iTvNg2xbPVvrB37ZgfeGr7_tl0Q_2HXjEjSe0HWnlWJGz1DEXEAsla2lyXcIj2K6O6Wvr1kQXCnL7DG9l4kwneBIY3aeJN1HizAwDOfRO3mlC3PQAAAABJRU5ErkJggg.png",
+      "snippet": "Finally, I practiced SQL, Python, Data Engineering, Spark, Kafka, System Design and project-based interview questions. The biggest lesson?",
+      "snippet_highlighted_words": [
+        "Data Engineering, Spark, Kafka",
+        "lesson"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Finally, I practiced SQL, Python, Data Engineering, Spark, Kafka, System Design and project-based interview questions. The biggest lesson?",
+          "source_info_link": "https://medium.com/@nishchayagrawal/i-cracked-adobe-tesla-amazon-salesforce-20-product-based-companies-2ea69b30247f",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAABwcHCoqKifn58bGxt8fHzKysr___8rKyv5-fnW1tbp6emQkJCsrKxaWlq0tLTBwcE-Pj777dpoAAAABnRSTlMAS8D5_5mXKh4CAAAA3ElEQVR4AXzRUQ6EIAwEUNRZClgFQb3_UbfQEDUbd76qL5WMGGOGccJPpnEwkg9e8pE9vGYw4zuOZnrHyeBPFC055zw0wTkKN8TMzEHHZWWOuCMJJh03QXpgrlr0IzLmB-6L4KzHZ0Ub947-EF3q4rI3zByuzSLogDOiYeCICxGZVxmsYuR8x9DaJFQkL3UoX-iTvNg2xbPVvrB37ZgfeGr7_tl0Q_2HXjEjSe0HWnlWJGz1DEXEAsla2lyXcIj2K6O6Wvr1kQXCnL7DG9l4kwneBIY3aeJN1HizAwDOfRO3mlC3PQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CnNodHRwczovL21lZGl1bS5jb20vQG5pc2hjaGF5YWdyYXdhbC9pLWNyYWNrZWQtYWRvYmUtdGVzbGEtYW1hem9uLXNhbGVzZm9yY2UtMjAtcHJvZHVjdC1iYXNlZC1jb21wYW5pZXMtMmVhNjliMzAyNDdmEgQaAggAGv4DEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQNoDCAAQABgAIAAqCwoEZGF0YRXDeKRAKhIKC2VuZ2luZWVyaW5nFTWGPEAqDAoFc3BhcmsVudEnQCoMCgVrYWZrYRUGDhJAKkEKCHR1dG9yaWFsFQAAAAAaDWRvY3VtZW50YXRpb24aB2V4YW1wbGUaBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFsczJzaHR0cHM6Ly9tZWRpdW0uY29tL0BuaXNoY2hheWFncmF3YWwvaS1jcmFja2VkLWFkb2JlLXRlc2xhLWFtYXpvbi1zYWxlc2ZvcmNlLTIwLXByb2R1Y3QtYmFzZWQtY29tcGFuaWVzLTJlYTY5YjMwMjQ3ZjpASSBDcmFja2VkIEFkb2JlLCBUZXNsYSwgQW1hem9uLCBTYWxlc2ZvcmNlICZhbXA7IDIwKyBQcm9kdWN0IC4uLkKYAUZpbmFsbHksIEkgcHJhY3RpY2VkIFNRTCwgUHl0aG9uLCA8Yj5EYXRhIEVuZ2luZWVyaW5nLCBTcGFyaywgS2Fma2E8L2I-LCBTeXN0ZW0gRGVzaWduIGFuZCBwcm9qZWN0LWJhc2VkIGludGVydmlldyBxdWVzdGlvbnMuIFRoZSBiaWdnZXN0IDxiPmxlc3NvbjwvYj4_IgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CnNodHRwczovL21lZGl1bS5jb20vQG5pc2hjaGF5YWdyYXdhbC9pLWNyYWNrZWQtYWRvYmUtdGVzbGEtYW1hem9uLXNhbGVzZm9yY2UtMjAtcHJvZHVjdC1iYXNlZC1jb21wYW5pZXMtMmVhNjliMzAyNDdmEgQaAggAGv4DEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQNoDCAAQABgAIAAqCwoEZGF0YRXDeKRAKhIKC2VuZ2luZWVyaW5nFTWGPEAqDAoFc3BhcmsVudEnQCoMCgVrYWZrYRUGDhJAKkEKCHR1dG9yaWFsFQAAAAAaDWRvY3VtZW50YXRpb24aB2V4YW1wbGUaBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFsczJzaHR0cHM6Ly9tZWRpdW0uY29tL0BuaXNoY2hheWFncmF3YWwvaS1jcmFja2VkLWFkb2JlLXRlc2xhLWFtYXpvbi1zYWxlc2ZvcmNlLTIwLXByb2R1Y3QtYmFzZWQtY29tcGFuaWVzLTJlYTY5YjMwMjQ3ZjpASSBDcmFja2VkIEFkb2JlLCBUZXNsYSwgQW1hem9uLCBTYWxlc2ZvcmNlICZhbXA7IDIwKyBQcm9kdWN0IC4uLkKYAUZpbmFsbHksIEkgcHJhY3RpY2VkIFNRTCwgUHl0aG9uLCA8Yj5EYXRhIEVuZ2luZWVyaW5nLCBTcGFyaywgS2Fma2E8L2I-LCBTeXN0ZW0gRGVzaWduIGFuZCBwcm9qZWN0LWJhc2VkIGludGVydmlldyBxdWVzdGlvbnMuIFRoZSBiaWdnZXN0IDxiPmxlc3NvbjwvYj4_IgIQAUgAWABoAA",
+      "source": "Medium · Nishchay Agarwal",
+      "read_more_link": "https://medium.com/@nishchayagrawal/i-cracked-adobe-tesla-amazon-salesforce-20-product-based-companies-2ea69b30247f#:~:text=Finally%2C%20I%20practiced%20SQL%2C%20Python%2C,The%20biggest%20lesson%3F"
+    },
+    {
+      "position": 5,
+      "title": "Spark Kafka Client Not Using Certs from Default truststore",
+      "link": "https://community.databricks.com/t5/data-engineering/spark-kafka-client-not-using-certs-from-default-truststore/td-p/120330",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://community.databricks.com/t5/data-engineering/spark-kafka-client-not-using-certs-from-default-truststore/td-p/120330&sa=U&ved=2ahUKEwiZ-qjHz82YAxWSnCYFHfvjFpQQFnoECCMQAQ&usg=AOvVaw2VitcnmwB4Byw50pjsK0nC",
+      "displayed_link": "https://community.databricks.com › td-p",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEz_NiD_NiD_NiD_NiD_NiD_NiD_NiD_NiD_NiD_NiD_NiD_NiD_NiD_NiD_NiD_NiDP1um4AAAAEXRSTlMAEle6r6KCR5E1KAggc8ll3XjND-EAAAEWSURBVHgBdVMJAgMRDGQTCUL4_2trtnp375Fh5BI-rhjD1RUP4iNeUIlEKOkfWjNJCaEIZf2ial42AzJdsL0rdn9Ti5q8P0eH-2HvOjZYtyLNbn_803aSrPGX4qkArXPWT1nNLL6Vi7CUTexhjQlkHS1Yydy3_xAqFoqD1OnD4D8Ng6Nnjmw4V5AkTnpmlkohOiJsPk4nlWOUmQpWzYnVJU3Z_iste00uS6a1BcVTvbsCO-OviTtsneFmG_SMMx2GkvEYC8ZgCwo9MtjpPp23CPUaWU8GG2XP2PMJd5yVt4veDdWD4884g-2SIbjhpNvyUWzDdCTLdrHf20SKYU8rn23yrBLiFNTvb2t2xHTVufy3qf8fhxsIDAvlz5pE6QAAAABJRU5ErkJggg.png",
+      "date": "May 27, 2025",
+      "snippet": "Hi Team, I'm working on connecting Databricks to an external Kafka cluster secured with SASL_SSL (SCRAM-SHA-512 + certificate trust).",
+      "about_this_result": {
+        "source": {
+          "description": "Hi Team, I'm working on connecting Databricks to an external Kafka cluster secured with SASL_SSL (SCRAM-SHA-512 + certificate trust).",
+          "source_info_link": "https://community.databricks.com/t5/data-engineering/spark-kafka-client-not-using-certs-from-default-truststore/td-p/120330",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEz_NiD_NiD_NiD_NiD_NiD_NiD_NiD_NiD_NiD_NiD_NiD_NiD_NiD_NiD_NiD_NiDP1um4AAAAEXRSTlMAEle6r6KCR5E1KAggc8ll3XjND-EAAAEWSURBVHgBdVMJAgMRDGQTCUL4_2trtnp375Fh5BI-rhjD1RUP4iNeUIlEKOkfWjNJCaEIZf2ial42AzJdsL0rdn9Ti5q8P0eH-2HvOjZYtyLNbn_803aSrPGX4qkArXPWT1nNLL6Vi7CUTexhjQlkHS1Yydy3_xAqFoqD1OnD4D8Ng6Nnjmw4V5AkTnpmlkohOiJsPk4nlWOUmQpWzYnVJU3Z_iste00uS6a1BcVTvbsCO-OviTtsneFmG_SMMx2GkvEYC8ZgCwo9MtjpPp23CPUaWU8GG2XP2PMJd5yVt4veDdWD4884g-2SIbjhpNvyUWzDdCTLdrHf20SKYU8rn23yrBLiFNTvb2t2xHTVufy3qf8fhxsIDAvlz5pE6QAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CntodHRwczovL2NvbW11bml0eS5kYXRhYnJpY2tzLmNvbS90NS9kYXRhLWVuZ2luZWVyaW5nL3NwYXJrLWthZmthLWNsaWVudC1ub3QtdXNpbmctY2VydHMtZnJvbS1kZWZhdWx0LXRydXN0c3RvcmUvdGQtcC8xMjAzMzASBBoCCAAa8QMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAzQMIABAAGAAgACoLCgRkYXRhFTWUL0AqEgoLZW5naW5lZXJpbmcVjU_bPyoMCgVzcGFyaxWPkmNAKgwKBWthZmthFYOWckAqQQoIdHV0b3JpYWwVAAAAABoNZG9jdW1lbnRhdGlvbhoHZXhhbXBsZRoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMntodHRwczovL2NvbW11bml0eS5kYXRhYnJpY2tzLmNvbS90NS9kYXRhLWVuZ2luZWVyaW5nL3NwYXJrLWthZmthLWNsaWVudC1ub3QtdXNpbmctY2VydHMtZnJvbS1kZWZhdWx0LXRydXN0c3RvcmUvdGQtcC8xMjAzMzA6OlNwYXJrIEthZmthIENsaWVudCBOb3QgVXNpbmcgQ2VydHMgZnJvbSBEZWZhdWx0IHRydXN0c3RvcmVCiQFIaSBUZWFtLCBJJiMzOTttIHdvcmtpbmcgb24gY29ubmVjdGluZyBEYXRhYnJpY2tzIHRvIGFuIGV4dGVybmFsIEthZmthIGNsdXN0ZXIgc2VjdXJlZCB3aXRoIFNBU0xfU1NMIChTQ1JBTS1TSEEtNTEyICsgY2VydGlmaWNhdGUgdHJ1c3QpLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CntodHRwczovL2NvbW11bml0eS5kYXRhYnJpY2tzLmNvbS90NS9kYXRhLWVuZ2luZWVyaW5nL3NwYXJrLWthZmthLWNsaWVudC1ub3QtdXNpbmctY2VydHMtZnJvbS1kZWZhdWx0LXRydXN0c3RvcmUvdGQtcC8xMjAzMzASBBoCCAAa8QMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAzQMIABAAGAAgACoLCgRkYXRhFTWUL0AqEgoLZW5naW5lZXJpbmcVjU_bPyoMCgVzcGFyaxWPkmNAKgwKBWthZmthFYOWckAqQQoIdHV0b3JpYWwVAAAAABoNZG9jdW1lbnRhdGlvbhoHZXhhbXBsZRoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMntodHRwczovL2NvbW11bml0eS5kYXRhYnJpY2tzLmNvbS90NS9kYXRhLWVuZ2luZWVyaW5nL3NwYXJrLWthZmthLWNsaWVudC1ub3QtdXNpbmctY2VydHMtZnJvbS1kZWZhdWx0LXRydXN0c3RvcmUvdGQtcC8xMjAzMzA6OlNwYXJrIEthZmthIENsaWVudCBOb3QgVXNpbmcgQ2VydHMgZnJvbSBEZWZhdWx0IHRydXN0c3RvcmVCiQFIaSBUZWFtLCBJJiMzOTttIHdvcmtpbmcgb24gY29ubmVjdGluZyBEYXRhYnJpY2tzIHRvIGFuIGV4dGVybmFsIEthZmthIGNsdXN0ZXIgc2VjdXJlZCB3aXRoIFNBU0xfU1NMIChTQ1JBTS1TSEEtNTEyICsgY2VydGlmaWNhdGUgdHJ1c3QpLiICEAFIAFgAaAA",
+      "source": "Databricks"
+    },
+    {
+      "position": 6,
+      "title": "Data Engineering & AI Course",
+      "link": "https://www.digitaledify.ai/programs/ai-data-engineering-course",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.digitaledify.ai/programs/ai-data-engineering-course&sa=U&ved=2ahUKEwiZ-qjHz82YAxWSnCYFHfvjFpQQFnoECCcQAQ&usg=AOvVaw0D0P7e72nrN4wlvf-UBEYy",
+      "displayed_link": "https://www.digitaledify.ai › Programs › AI & Data",
+      "favicon": "https://serpapi.com/searches/6b1d1ccf7ec0295fa860cea9/images/ueHj_qLmhCSvWWJiJFnrSwhvTaH3oJSzATvGGytIiGY.png",
+      "snippet": "Data Engineering · Spark · Kafka · Lakehouse · dbt · Fabric · AI pipelines · Enrolling now. Data Engineering & AI. A career-focused, code-first program: build ...",
+      "snippet_highlighted_words": [
+        "Data Engineering · Spark · Kafka"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Data Engineering · Spark · Kafka · Lakehouse · dbt · Fabric · AI pipelines · Enrolling now. Data Engineering & AI. A career-focused, code-first program: build ...",
+          "source_info_link": "https://www.digitaledify.ai/programs/ai-data-engineering-course",
+          "icon": "https://serpapi.com/searches/6b1d1ccf7ec0295fa860cea9/images/ueHj_qLmhCSvWWJiJFnrS98BiU2XtuH8RiBcyXZprrOxaxeo-AZ0aGpvJbM791db.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cj9odHRwczovL3d3dy5kaWdpdGFsZWRpZnkuYWkvcHJvZ3JhbXMvYWktZGF0YS1lbmdpbmVlcmluZy1jb3Vyc2USBBoCCAAa2wMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAtwMIABAAGAAgACoLCgRkYXRhFRTcpUAqEgoLZW5naW5lZXJpbmcVutaHQCoMCgVzcGFyaxU7q8k_KgwKBWthZmthFXNEtz8qQQoIdHV0b3JpYWwVAAAAABoNZG9jdW1lbnRhdGlvbhoHZXhhbXBsZRoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMj9odHRwczovL3d3dy5kaWdpdGFsZWRpZnkuYWkvcHJvZ3JhbXMvYWktZGF0YS1lbmdpbmVlcmluZy1jb3Vyc2U6MERhdGEgRW5naW5lZXJpbmcgJmFtcDsgQUkgQ291cnNlIHwgRGlnaXRhbCBFZGlmeUK5ATxiPkRhdGEgRW5naW5lZXJpbmcgwrcgU3BhcmsgwrcgS2Fma2E8L2I-IMK3IExha2Vob3VzZSDCtyBkYnQgwrcgRmFicmljIMK3IEFJIHBpcGVsaW5lcyDCtyBFbnJvbGxpbmcgbm93LiBEYXRhIEVuZ2luZWVyaW5nICZhbXA7IEFJLiBBIGNhcmVlci1mb2N1c2VkLCBjb2RlLWZpcnN0IHByb2dyYW06IGJ1aWxkJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cj9odHRwczovL3d3dy5kaWdpdGFsZWRpZnkuYWkvcHJvZ3JhbXMvYWktZGF0YS1lbmdpbmVlcmluZy1jb3Vyc2USBBoCCAAa2wMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAtwMIABAAGAAgACoLCgRkYXRhFRTcpUAqEgoLZW5naW5lZXJpbmcVutaHQCoMCgVzcGFyaxU7q8k_KgwKBWthZmthFXNEtz8qQQoIdHV0b3JpYWwVAAAAABoNZG9jdW1lbnRhdGlvbhoHZXhhbXBsZRoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMj9odHRwczovL3d3dy5kaWdpdGFsZWRpZnkuYWkvcHJvZ3JhbXMvYWktZGF0YS1lbmdpbmVlcmluZy1jb3Vyc2U6MERhdGEgRW5naW5lZXJpbmcgJmFtcDsgQUkgQ291cnNlIHwgRGlnaXRhbCBFZGlmeUK5ATxiPkRhdGEgRW5naW5lZXJpbmcgwrcgU3BhcmsgwrcgS2Fma2E8L2I-IMK3IExha2Vob3VzZSDCtyBkYnQgwrcgRmFicmljIMK3IEFJIHBpcGVsaW5lcyDCtyBFbnJvbGxpbmcgbm93LiBEYXRhIEVuZ2luZWVyaW5nICZhbXA7IEFJLiBBIGNhcmVlci1mb2N1c2VkLCBjb2RlLWZpcnN0IHByb2dyYW06IGJ1aWxkJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Digital Edify",
+      "read_more_link": "https://www.digitaledify.ai/programs/ai-data-engineering-course#:~:text=Data%20Engineering%20%C2%B7%20Spark%20%C2%B7,A%20career%2Dfocused%2C%20code%2Dfirst%20program%3A%20build"
+    },
+    {
+      "position": 7,
+      "title": "Data Science Curriculum (B.Tech) - Level Up Coding",
+      "link": "https://levelup.gitconnected.com/data-science-curriculum-b-tech-05ee39880cbc",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://levelup.gitconnected.com/data-science-curriculum-b-tech-05ee39880cbc&sa=U&ved=2ahUKEwiZ-qjHz82YAxWSnCYFHfvjFpQQFnoECCIQAQ&usg=AOvVaw3cLlPw086ls-pRW3jmivi-",
+      "displayed_link": "https://levelup.gitconnected.com › ...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAABwcHCoqKifn58bGxt8fHzKysr___8rKyv5-fnW1tbp6emQkJCsrKxaWlq0tLTBwcE-Pj777dpoAAAABnRSTlMAS8D5_5mXKh4CAAAA3ElEQVR4AXzRUQ6EIAwEUNRZClgFQb3_UbfQEDUbd76qL5WMGGOGccJPpnEwkg9e8pE9vGYw4zuOZnrHyeBPFC055zw0wTkKN8TMzEHHZWWOuCMJJh03QXpgrlr0IzLmB-6L4KzHZ0Ub947-EF3q4rI3zByuzSLogDOiYeCICxGZVxmsYuR8x9DaJFQkL3UoX-iTvNg2xbPVvrB37ZgfeGr7_tl0Q_2HXjEjSe0HWnlWJGz1DEXEAsla2lyXcIj2K6O6Wvr1kQXCnL7DG9l4kwneBIY3aeJN1HizAwDOfRO3mlC3PQAAAABJRU5ErkJggg.png",
+      "date": "Jun 24, 2026",
+      "snippet": "Core areas such as programming, statistics, software engineering, data engineering, Spark, Kafka, Flink, Data Product engineering, MLOps ...",
+      "snippet_highlighted_words": [
+        "data engineering, Spark, Kafka"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Core areas such as programming, statistics, software engineering, data engineering, Spark, Kafka, Flink, Data Product engineering, MLOps ...",
+          "source_info_link": "https://levelup.gitconnected.com/data-science-curriculum-b-tech-05ee39880cbc",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAABwcHCoqKifn58bGxt8fHzKysr___8rKyv5-fnW1tbp6emQkJCsrKxaWlq0tLTBwcE-Pj777dpoAAAABnRSTlMAS8D5_5mXKh4CAAAA3ElEQVR4AXzRUQ6EIAwEUNRZClgFQb3_UbfQEDUbd76qL5WMGGOGccJPpnEwkg9e8pE9vGYw4zuOZnrHyeBPFC055zw0wTkKN8TMzEHHZWWOuCMJJh03QXpgrlr0IzLmB-6L4KzHZ0Ub947-EF3q4rI3zByuzSLogDOiYeCICxGZVxmsYuR8x9DaJFQkL3UoX-iTvNg2xbPVvrB37ZgfeGr7_tl0Q_2HXjEjSe0HWnlWJGz1DEXEAsla2lyXcIj2K6O6Wvr1kQXCnL7DG9l4kwneBIY3aeJN1HizAwDOfRO3mlC3PQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkxodHRwczovL2xldmVsdXAuZ2l0Y29ubmVjdGVkLmNvbS9kYXRhLXNjaWVuY2UtY3VycmljdWx1bS1iLXRlY2gtMDVlZTM5ODgwY2JjEgQaAggAGssDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJApQMIABAAGAAgACoLCgRkYXRhFWU7f0AqEgoLZW5naW5lZXJpbmcVXBjlPyoMCgVzcGFyaxU1Jr4_KgwKBWthZmthFUFEpT8qQQoIdHV0b3JpYWwVAAAAABoNZG9jdW1lbnRhdGlvbhoHZXhhbXBsZRoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMkxodHRwczovL2xldmVsdXAuZ2l0Y29ubmVjdGVkLmNvbS9kYXRhLXNjaWVuY2UtY3VycmljdWx1bS1iLXRlY2gtMDVlZTM5ODgwY2JjOjJEYXRhIFNjaWVuY2UgQ3VycmljdWx1bSAoQi5UZWNoKSAtIExldmVsIFVwIENvZGluZ0KYAUNvcmUgYXJlYXMgc3VjaCBhcyBwcm9ncmFtbWluZywgc3RhdGlzdGljcywgc29mdHdhcmUgZW5naW5lZXJpbmcsIDxiPmRhdGEgZW5naW5lZXJpbmcsIFNwYXJrLCBLYWZrYTwvYj4sIEZsaW5rLCBEYXRhIFByb2R1Y3QgZW5naW5lZXJpbmcsIE1MT3BzJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkxodHRwczovL2xldmVsdXAuZ2l0Y29ubmVjdGVkLmNvbS9kYXRhLXNjaWVuY2UtY3VycmljdWx1bS1iLXRlY2gtMDVlZTM5ODgwY2JjEgQaAggAGssDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJApQMIABAAGAAgACoLCgRkYXRhFWU7f0AqEgoLZW5naW5lZXJpbmcVXBjlPyoMCgVzcGFyaxU1Jr4_KgwKBWthZmthFUFEpT8qQQoIdHV0b3JpYWwVAAAAABoNZG9jdW1lbnRhdGlvbhoHZXhhbXBsZRoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMkxodHRwczovL2xldmVsdXAuZ2l0Y29ubmVjdGVkLmNvbS9kYXRhLXNjaWVuY2UtY3VycmljdWx1bS1iLXRlY2gtMDVlZTM5ODgwY2JjOjJEYXRhIFNjaWVuY2UgQ3VycmljdWx1bSAoQi5UZWNoKSAtIExldmVsIFVwIENvZGluZ0KYAUNvcmUgYXJlYXMgc3VjaCBhcyBwcm9ncmFtbWluZywgc3RhdGlzdGljcywgc29mdHdhcmUgZW5naW5lZXJpbmcsIDxiPmRhdGEgZW5naW5lZXJpbmcsIFNwYXJrLCBLYWZrYTwvYj4sIEZsaW5rLCBEYXRhIFByb2R1Y3QgZW5naW5lZXJpbmcsIE1MT3BzJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Level Up Coding",
+      "read_more_link": "https://levelup.gitconnected.com/data-science-curriculum-b-tech-05ee39880cbc#:~:text=Core%20areas%20such%20as%20programming%2C,evaluation%20should%20reach%20Engineering%20Proficiency."
+    },
+    {
+      "position": 8,
+      "title": "Founding Backend Engineer – AI & Data - Job Board",
+      "link": "https://jobs.nonlinearproject.com/jobs/ac4cc9d0-b5de-4043-80c2-abe30da20968",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://jobs.nonlinearproject.com/jobs/ac4cc9d0-b5de-4043-80c2-abe30da20968&sa=U&ved=2ahUKEwiZ-qjHz82YAxWSnCYFHfvjFpQQFnoECCUQAQ&usg=AOvVaw1eBMtm9cRcgT6ulacfKaDj",
+      "displayed_link": "https://jobs.nonlinearproject.com › Clipbook",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAZlBMVEUaGRkZGBgbGhoVFBQWFRWop6bU09LMy8rW1dWFg4MLCAiysbHHxsXBwL_z8vFEQkLq6ejp6Ofl5OPs6-r7-vm-vbzu7evf3t3k4-Lr6ul3dXUyLy9gXV0iHx-UkpFLSUg8OTlraWnndVTQAAABFUlEQVR4AY3T23KEIAwGYBUEy2I2AVdgT23f_yWrRdPDZGz_K8h8k3BBmv-k5XQ_CzvoOOpXod50b2zN8OIarXV7Mt6O1pted59gBM7ZtQswgBQiTV5VcJlpC4xq7WAppZQTjAyw1NB0dc0CSk4p5G8gxAowhpuSQI7conetDFjcXXcI5uGhZcAtnu4QFITXcT4CBN6iACLh3mKOFAQQiIeUkmWATGSAM08hCaA9AY-JAij2LUc8ADSo60RHwDzUyEOIJODO_M4SJaDdc6IjoNTD7ENikEDj7tyCvkDMSJhXoFvXTwG3L3zZgIcCABHSCtQtQ83M37433lrr7WUBunHvg61ZF0faNLUcuCAta7cc-P53PgBN0zJrveARIQAAAABJRU5ErkJggg.png",
+      "date": "Aug 15, 2026",
+      "snippet": "... Data Engineering: Spark, Kafka, Flink, BigQuery, streaming pipelines, ETL at scale. - Distributed Systems: High-volume scaling, fault ...",
+      "snippet_highlighted_words": [
+        "Data Engineering: Spark, Kafka"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "... Data Engineering: Spark, Kafka, Flink, BigQuery, streaming pipelines, ETL at scale. - Distributed Systems: High-volume scaling, fault ...",
+          "source_info_link": "https://jobs.nonlinearproject.com/jobs/ac4cc9d0-b5de-4043-80c2-abe30da20968",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAZlBMVEUaGRkZGBgbGhoVFBQWFRWop6bU09LMy8rW1dWFg4MLCAiysbHHxsXBwL_z8vFEQkLq6ejp6Ofl5OPs6-r7-vm-vbzu7evf3t3k4-Lr6ul3dXUyLy9gXV0iHx-UkpFLSUg8OTlraWnndVTQAAABFUlEQVR4AY3T23KEIAwGYBUEy2I2AVdgT23f_yWrRdPDZGz_K8h8k3BBmv-k5XQ_CzvoOOpXod50b2zN8OIarXV7Mt6O1pted59gBM7ZtQswgBQiTV5VcJlpC4xq7WAppZQTjAyw1NB0dc0CSk4p5G8gxAowhpuSQI7conetDFjcXXcI5uGhZcAtnu4QFITXcT4CBN6iACLh3mKOFAQQiIeUkmWATGSAM08hCaA9AY-JAij2LUc8ADSo60RHwDzUyEOIJODO_M4SJaDdc6IjoNTD7ENikEDj7tyCvkDMSJhXoFvXTwG3L3zZgIcCABHSCtQtQ83M37433lrr7WUBunHvg61ZF0faNLUcuCAta7cc-P53PgBN0zJrveARIQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CktodHRwczovL2pvYnMubm9ubGluZWFycHJvamVjdC5jb20vam9icy9hYzRjYzlkMC1iNWRlLTQwNDMtODBjMi1hYmUzMGRhMjA5NjgSBBoCCAAazgMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAqgMIABAAGAAgACoLCgRkYXRhFUCDc0AqEgoLZW5naW5lZXJpbmcVwJhJQCoMCgVzcGFyaxVryWs_KgwKBWthZmthFWvJaz8qQQoIdHV0b3JpYWwVAAAAABoNZG9jdW1lbnRhdGlvbhoHZXhhbXBsZRoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMktodHRwczovL2pvYnMubm9ubGluZWFycHJvamVjdC5jb20vam9icy9hYzRjYzlkMC1iNWRlLTQwNDMtODBjMi1hYmUzMGRhMjA5Njg6N0ZvdW5kaW5nIEJhY2tlbmQgRW5naW5lZXIg4oCTIEFJICZhbXA7IERhdGEgLSBKb2IgQm9hcmRCmQEuLi4gPGI-RGF0YSBFbmdpbmVlcmluZzogU3BhcmssIEthZmthPC9iPiwgRmxpbmssIEJpZ1F1ZXJ5LCBzdHJlYW1pbmcgcGlwZWxpbmVzLCBFVEwgYXQgc2NhbGUuIC0gRGlzdHJpYnV0ZWQgU3lzdGVtczogSGlnaC12b2x1bWUgc2NhbGluZywgZmF1bHQmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CktodHRwczovL2pvYnMubm9ubGluZWFycHJvamVjdC5jb20vam9icy9hYzRjYzlkMC1iNWRlLTQwNDMtODBjMi1hYmUzMGRhMjA5NjgSBBoCCAAazgMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAqgMIABAAGAAgACoLCgRkYXRhFUCDc0AqEgoLZW5naW5lZXJpbmcVwJhJQCoMCgVzcGFyaxVryWs_KgwKBWthZmthFWvJaz8qQQoIdHV0b3JpYWwVAAAAABoNZG9jdW1lbnRhdGlvbhoHZXhhbXBsZRoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMktodHRwczovL2pvYnMubm9ubGluZWFycHJvamVjdC5jb20vam9icy9hYzRjYzlkMC1iNWRlLTQwNDMtODBjMi1hYmUzMGRhMjA5Njg6N0ZvdW5kaW5nIEJhY2tlbmQgRW5naW5lZXIg4oCTIEFJICZhbXA7IERhdGEgLSBKb2IgQm9hcmRCmQEuLi4gPGI-RGF0YSBFbmdpbmVlcmluZzogU3BhcmssIEthZmthPC9iPiwgRmxpbmssIEJpZ1F1ZXJ5LCBzdHJlYW1pbmcgcGlwZWxpbmVzLCBFVEwgYXQgc2NhbGUuIC0gRGlzdHJpYnV0ZWQgU3lzdGVtczogSGlnaC12b2x1bWUgc2NhbGluZywgZmF1bHQmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "nonlinearproject.com",
+      "read_more_link": "https://jobs.nonlinearproject.com/jobs/ac4cc9d0-b5de-4043-80c2-abe30da20968#:~:text=TECHNICAL%20AREAS%20WHERE%20DEPTH%20MATTERS,scaling%2C%20fault%20tolerance%2C%20eventual%20consistency."
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Data engineering spark kafka tutorial github",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDiGDUgMN53J1-1-BzSnVHfg17hEgQ:1797070032361&q=Data+engineering+spark+kafka+tutorial+github&sa=X&ved=2ahUKEwiZ-qjHz82YAxWSnCYFHfvjFpQQ1QJ6BAhPEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Data+engineering+spark+kafka+tutorial+github"
+    },
+    {
+      "block_position": 1,
+      "query": "Data engineering end-to-end project",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDiGDUgMN53J1-1-BzSnVHfg17hEgQ:1797070032361&q=Data+engineering+end-to-end+project&sa=X&ved=2ahUKEwiZ-qjHz82YAxWSnCYFHfvjFpQQ1QJ6BAhVEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Data+engineering+end-to-end+project"
+    },
+    {
+      "block_position": 1,
+      "query": "End-to-end data engineering project GitHub",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDiGDUgMN53J1-1-BzSnVHfg17hEgQ:1797070032361&q=End-to-end+data+engineering+project+GitHub&sa=X&ved=2ahUKEwiZ-qjHz82YAxWSnCYFHfvjFpQQ1QJ6BAhUEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=End-to-end+data+engineering+project+GitHub"
+    },
+    {
+      "block_position": 1,
+      "query": "AWS end-to-end data engineering project GitHub",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDiGDUgMN53J1-1-BzSnVHfg17hEgQ:1797070032361&q=AWS+end-to-end+data+engineering+project+GitHub&sa=X&ved=2ahUKEwiZ-qjHz82YAxWSnCYFHfvjFpQQ1QJ6BAhWEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=AWS+end-to-end+data+engineering+project+GitHub"
+    },
+    {
+      "block_position": 1,
+      "query": "Streaming data engineering project",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDiGDUgMN53J1-1-BzSnVHfg17hEgQ:1797070032361&q=Streaming+data+engineering+project&sa=X&ved=2ahUKEwiZ-qjHz82YAxWSnCYFHfvjFpQQ1QJ6BAhSEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Streaming+data+engineering+project"
+    },
+    {
+      "block_position": 1,
+      "query": "Data pipeline projects GitHub",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDiGDUgMN53J1-1-BzSnVHfg17hEgQ:1797070032361&q=Data+pipeline+projects+GitHub&sa=X&ved=2ahUKEwiZ-qjHz82YAxWSnCYFHfvjFpQQ1QJ6BAhTEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Data+pipeline+projects+GitHub"
+    },
+    {
+      "block_position": 1,
+      "query": "Streaming data data engineering",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDiGDUgMN53J1-1-BzSnVHfg17hEgQ:1797070032361&q=Streaming+data+data+engineering&sa=X&ved=2ahUKEwiZ-qjHz82YAxWSnCYFHfvjFpQQ1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Streaming+data+data+engineering"
+    },
+    {
+      "block_position": 1,
+      "query": "Data mastery lab",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDiGDUgMN53J1-1-BzSnVHfg17hEgQ:1797070032361&q=Data+mastery+lab&sa=X&ved=2ahUKEwiZ-qjHz82YAxWSnCYFHfvjFpQQ1QJ6BAhQEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Data+mastery+lab"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=%22Data+engineering+Spark+Kafka%22+tutorial&sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDiGDUgMN53J1-1-BzSnVHfg17hEgQ:1797070032361&ei=0Bwda5nSFZK5mtkP-8fboAk&start=10&sa=N&sstk=AYl2yk_Ki3Kuwo6MZhaorRXbdlNat9o6bY5KZPiFO4-9hfUyLg7s6CYjtjtVo3OqHk6K2D7HN2BBVcHX0qP_nuvasRuRMIrPdYZFgQ&ved=2ahUKEwiZ-qjHz82YAxWSnCYFHfvjFpQQ8NMDegQIQhAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%22Data+engineering+Spark+Kafka%22+tutorial&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%22Data+engineering+Spark+Kafka%22+tutorial&start=10"
+  }
+}

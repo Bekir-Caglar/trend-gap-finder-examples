@@ -1,0 +1,979 @@
+{
+  "search_metadata": {
+    "id": "6b1d1c84607e1df4bfdd317b",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/3beXieU56apGrugj2bbpk68qANWJg8YWQhwefTZEtwU/6b1d1c84607e1df4bfdd317b.json",
+    "markdown_endpoint": "https://serpapi.com/searches/3beXieU56apGrugj2bbpk68qANWJg8YWQhwefTZEtwU/6b1d1c84607e1df4bfdd317b.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/3beXieU56apGrugj2bbpk68qANWJg8YWQhwefTZEtwU/6b1d1c84607e1df4bfdd317b.json_with_pixel_position",
+    "created_at": "2026-12-12 10:05:56 UTC",
+    "processed_at": "2026-12-12 10:05:56 UTC",
+    "google_url": "https://www.google.com/search?q=%22Rust+programming%22+tutorial&oq=%22Rust+programming%22+tutorial&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/3beXieU56apGrugj2bbpk68qANWJg8YWQhwefTZEtwU/6b1d1c84607e1df4bfdd317b.html",
+    "total_time_taken": 1.9
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "\"Rust programming\" tutorial",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "\"Rust programming\" tutorial",
+    "total_results": 286000,
+    "time_taken_displayed": 0.21,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Learn the Rust programming language - Course for beginners",
+      "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0",
+      "thumbnail": "https://serpapi.com/searches/6b1d1c84607e1df4bfdd317b/images/2XqkvryiQ1yRgz6Rx1RfGenu3Hxv5P0z1BRkUcufYYM.jpg",
+      "channel": "Francesco Ciulla",
+      "duration": "3:30:58",
+      "platform": "YouTube",
+      "date": "May 6, 2025",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Intro",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=0"
+        },
+        {
+          "time": "00:43",
+          "title": "Hello World",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=43"
+        },
+        {
+          "time": "03:38",
+          "title": "Comments",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=218"
+        },
+        {
+          "time": "15:03",
+          "title": "Primitives - Literals and Operators, Tuples, Arrays, and Slices",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=903"
+        },
+        {
+          "time": "25:41",
+          "title": "Custom Types - Structures, Enums, use, C-like, Testcase: linked-list, Constants",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=1541"
+        },
+        {
+          "time": "37:15",
+          "title": "Variable Bindings - Mutability, Scope and Shadowing, Declare First, Freezing",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=2235"
+        },
+        {
+          "time": "47:47",
+          "title": "Conversion - From and Into, TryFrom and TryIntro",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=2867"
+        },
+        {
+          "time": "52:45",
+          "title": "Expressions",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=3165"
+        },
+        {
+          "time": "59:30",
+          "title": "The Match statement: Destructuring tuples, Arrays, slices, structs, Fuards, binding",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=3570"
+        },
+        {
+          "time": "01:06:18",
+          "title": "Flow of Control - if-let, let-else, while -let",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=3978"
+        },
+        {
+          "time": "01:09:08",
+          "title": "Functions, Associated functions and methods",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=4148"
+        },
+        {
+          "time": "01:22:06",
+          "title": "Higher Order and Diverging Functions",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=4926"
+        },
+        {
+          "time": "01:24:19",
+          "title": "Modules - visibility, Struct Visibility, use declaration, super and self, file hierarchy",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=5059"
+        },
+        {
+          "time": "01:28:32",
+          "title": "Crates - Creating a Library, Using a Library",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=5312"
+        },
+        {
+          "time": "01:34:55",
+          "title": "Attributes - deda_code, Crates, cfg, Custom",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=5695"
+        },
+        {
+          "time": "01:38:17",
+          "title": "Generics - Functions, Traits, Bounds, testcase: empty bounds, Multiple Bounds, Where clauses, New type idiom, Associated Item, The Problem, Associated Types",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=5897"
+        },
+        {
+          "time": "01:49:31",
+          "title": "Scoping rules - RAII, Ownership and moves, Mutability, Partial Moves",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=6571"
+        },
+        {
+          "time": "01:56:35",
+          "title": "Borrowing - Mutability, Partial Moves",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=6995"
+        },
+        {
+          "time": "02:04:16",
+          "title": "Lifetimes - Explicit Annotation, Functions, Methods, Structs, Traits, Bounds, Coercion, Static, Elision",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=7456"
+        },
+        {
+          "time": "02:31:52",
+          "title": "macro rules - Syntax: Designators, Overload, Repeat, DRY (Don't repeat yourself), DSL (Domain Specific Languages)",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=9112"
+        },
+        {
+          "time": "02:38:05",
+          "title": "Error Handling - panic, abort and unwind, Option and unwrap, unpacking option with ?, Combinators map - and_then, defaults, Result: map, aliases, Early Returns, ? operator",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=9485"
+        },
+        {
+          "time": "02:53:38",
+          "title": "Error Handling - Multiple error types, Pulling Result out of Options, Defining an error type, Boxing errors, other use cases of ?, wrapping errors, iterating over Results",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=10418"
+        },
+        {
+          "time": "03:11:59",
+          "title": "Std mics - Threads, Channels, Path, File IO, open, create, read_lines, Child Processes: Pipes, Wait, filesystem Operations, Program arguments, arguments, parsing, Foreign Function Interface",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=11519"
+        },
+        {
+          "time": "03:22:05",
+          "title": "Testing - Unit Testing, documentation, Integration Testing, Dev-dependencies",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=12125"
+        },
+        {
+          "time": "03:28:49",
+          "title": "Congratulations, you did it! What's Next?",
+          "link": "https://www.youtube.com/watch?v=gAX3Zj-JGE0&t=12529"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Rust Course 2027 – Complete Rust Programming for Beginners",
+      "link": "https://www.youtube.com/watch?v=tS1PFlTmpuU",
+      "thumbnail": "https://serpapi.com/searches/6b1d1c84607e1df4bfdd317b/images/ckqHB4H199EqDksUxYFJMEewyCpqsontm5pxzcQ4wwg.jpg",
+      "channel": "Codynn",
+      "duration": "1:17:30",
+      "platform": "YouTube",
+      "date": "Jul 17, 2026",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTFlciteioLtoPhPpzRfLLnbVvLd_vBiv_XBQ",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "What You'll Learn in Rust",
+          "link": "https://www.youtube.com/watch?v=tS1PFlTmpuU&t=0"
+        },
+        {
+          "time": "00:19",
+          "title": "Setting Up Rust",
+          "link": "https://www.youtube.com/watch?v=tS1PFlTmpuU&t=19"
+        },
+        {
+          "time": "03:14",
+          "title": "Cargo and Hello World",
+          "link": "https://www.youtube.com/watch?v=tS1PFlTmpuU&t=194"
+        },
+        {
+          "time": "07:23",
+          "title": "Variables and Mutability",
+          "link": "https://www.youtube.com/watch?v=tS1PFlTmpuU&t=443"
+        },
+        {
+          "time": "13:45",
+          "title": "Data Types",
+          "link": "https://www.youtube.com/watch?v=tS1PFlTmpuU&t=825"
+        },
+        {
+          "time": "20:49",
+          "title": "Functions",
+          "link": "https://www.youtube.com/watch?v=tS1PFlTmpuU&t=1249"
+        },
+        {
+          "time": "24:47",
+          "title": "Control Flow",
+          "link": "https://www.youtube.com/watch?v=tS1PFlTmpuU&t=1487"
+        },
+        {
+          "time": "31:29",
+          "title": "Ownership",
+          "link": "https://www.youtube.com/watch?v=tS1PFlTmpuU&t=1889"
+        },
+        {
+          "time": "33:59",
+          "title": "Borrowing and References",
+          "link": "https://www.youtube.com/watch?v=tS1PFlTmpuU&t=2039"
+        },
+        {
+          "time": "42:30",
+          "title": "Structs",
+          "link": "https://www.youtube.com/watch?v=tS1PFlTmpuU&t=2550"
+        },
+        {
+          "time": "47:37",
+          "title": "Enums and Pattern Matching",
+          "link": "https://www.youtube.com/watch?v=tS1PFlTmpuU&t=2857"
+        },
+        {
+          "time": "56:39",
+          "title": "Option, Result and Error Handling",
+          "link": "https://www.youtube.com/watch?v=tS1PFlTmpuU&t=3399"
+        },
+        {
+          "time": "01:02:42",
+          "title": "Collections: Vec, String and HashMap",
+          "link": "https://www.youtube.com/watch?v=tS1PFlTmpuU&t=3762"
+        },
+        {
+          "time": "01:08:32",
+          "title": "Traits and Generics",
+          "link": "https://www.youtube.com/watch?v=tS1PFlTmpuU&t=4112"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Rust Tutorial for Beginners - Full Course (With Notes and ...",
+      "link": "https://www.youtube.com/watch?v=qP7LzZqGh30",
+      "thumbnail": "https://serpapi.com/searches/6b1d1c84607e1df4bfdd317b/images/yO63429OQFYrcIx6UkzGs_sukJy_vFmPZZTGgd3sIQk.jpg",
+      "channel": "Harkirat Singh",
+      "duration": "4:01:40",
+      "platform": "YouTube",
+      "date": "Apr 29, 2024",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "20 - 1. Preface",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=0"
+        },
+        {
+          "time": "03:27",
+          "title": "2. Syllabus",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=207"
+        },
+        {
+          "time": "09:59",
+          "title": "3. Why rust? Isn't Node.js enough?",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=599"
+        },
+        {
+          "time": "23:04",
+          "title": "4. Initializing rust locally",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=1384"
+        },
+        {
+          "time": "26:48",
+          "title": "5.Initialising a rust project",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=1608"
+        },
+        {
+          "time": "30:16",
+          "title": "6.VSCode setup + Hello world",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=1816"
+        },
+        {
+          "time": "36:27",
+          "title": "7.Simple Variables in Rust",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=2187"
+        },
+        {
+          "time": "01:03:41",
+          "title": "8. Conditionals, loops…",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=3821"
+        },
+        {
+          "time": "01:13:08",
+          "title": "9. Functions",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=4388"
+        },
+        {
+          "time": "01:14:45",
+          "title": "10.Memory Management in Rust",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=4485"
+        },
+        {
+          "time": "01:28:32",
+          "title": "11. Jargon #0- Mutability",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=5312"
+        },
+        {
+          "time": "01:36:02",
+          "title": "12.Jargon #1 - Stack vs heap",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=5762"
+        },
+        {
+          "time": "02:12:49",
+          "title": "13. Jargon #2 - Ownership",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=7969"
+        },
+        {
+          "time": "02:45:11",
+          "title": "14. Jargon #3 - Borrowing and references",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=9911"
+        },
+        {
+          "time": "03:07:12",
+          "title": "15. Structs",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=11232"
+        },
+        {
+          "time": "03:14:14",
+          "title": "16. Implementing structs",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=11654"
+        },
+        {
+          "time": "03:18:41",
+          "title": "17. Enums",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=11921"
+        },
+        {
+          "time": "03:25:29",
+          "title": "18. Pattern matching",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=12329"
+        },
+        {
+          "time": "03:30:07",
+          "title": "19. Error handling",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=12607"
+        },
+        {
+          "time": "03:47:44",
+          "title": "20. Option enum",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=13664"
+        },
+        {
+          "time": "03:53:57",
+          "title": "21. Cargo, packages and external deps",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=14037"
+        },
+        {
+          "time": "03:59:59",
+          "title": "22. Project ideas",
+          "link": "https://www.youtube.com/watch?v=qP7LzZqGh30&t=14399"
+        }
+      ]
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Is Rust programming easy to learn?",
+      "type": "ai_overview",
+      "page_token": "5N4taHicHdBBbuIwFABQ9R7TbZeFAKECCY2gcUgytWkcOyZ_UzmOgdQmSakhbZejOcqs5jBzgJ6mUt8R3u-_tm7M59Xl4Fz3Oh8M-r6_3bft3upb1R4H8vW9UQMlrS2lMvPp3dT7uVMLdI5X9y_xKuUUFbaywlSYNiGXIYU8oElhYJNZgnMUvyk-m7IcahwlZzIqPBHxCQz3vkIHlxnoMhSe6Hg5kQhiEoQf5Eh_baK4x8MkYtt4kjPu2JasS691WZC8lGw50WJ2qVDcE059vrY1zpNOPxufctVr2_mppQ_aDD317uFCeJYbPAJT1TwCq1H4CCMIOEvE1uvWZdhFGjkqm3bEwllKn2mDDlXLm8oUDDAx7pF-LD12nKVKgF8GsCre2jrlhw1GfEw57FhEGmEg2zA4qSDsMw4-EyAIcrIc-ueqv9mpy2J88_25eNod3bw7tft_6qSl09WTdP_N9Y8_X7bkiSo",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=5N4taHicHdBBbuIwFABQ9R7TbZeFAKECCY2gcUgytWkcOyZ_UzmOgdQmSakhbZejOcqs5jBzgJ6mUt8R3u-_tm7M59Xl4Fz3Oh8M-r6_3bft3upb1R4H8vW9UQMlrS2lMvPp3dT7uVMLdI5X9y_xKuUUFbaywlSYNiGXIYU8oElhYJNZgnMUvyk-m7IcahwlZzIqPBHxCQz3vkIHlxnoMhSe6Hg5kQhiEoQf5Eh_baK4x8MkYtt4kjPu2JasS691WZC8lGw50WJ2qVDcE059vrY1zpNOPxufctVr2_mppQ_aDD317uFCeJYbPAJT1TwCq1H4CCMIOEvE1uvWZdhFGjkqm3bEwllKn2mDDlXLm8oUDDAx7pF-LD12nKVKgF8GsCre2jrlhw1GfEw57FhEGmEg2zA4qSDsMw4-EyAIcrIc-ueqv9mpy2J88_25eNod3bw7tft_6qSl09WTdP_N9Y8_X7bkiSo",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFpYWXpjelJEV0dGdGQwWTFUR0Y0UjJkbk1VbDJiMGg1UlZKcFNWQlFTalJQY2tWSVh6WmxTR05zTjFWbWRHbEhjRXBWUjJ4WGJVdHZPV3RKY2xocldtczVjRkZ6VEc5UFEwTm5Ublp2TkVKQ2RHUjNhRVZXYlZOTFVSSVhhRkozWkdFMlREWkxUMGN3TlU1dlVIRm1lV3cyUVdNYUlrRklUakJGTjBZMlltWjFWWEZsVjNaSmJHRlBPSE51WTI5VWJuWk9la3hVYkVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNobHlkWE4wSUhCeWIyZHlZVzF0YVc1bklIUjFkRzl5YVdGc0VBQjl4UndsUHciLCJxdWVzdGlvbiI6IklzIFJ1c3QgcHJvZ3JhbW1pbmcgZWFzeSB0byBsZWFybj8iLCJsayI6IkdpRnBjeUJ5ZFhOMElIQnliMmR5WVcxdGFXNW5JR1ZoYzNrZ2RHOGdiR1ZoY200IiwiYnMiOiJjMzJOUFF2Q01CUkZjWDJUaXg5RTBLY09EbkhRRElKVGhrNWRYWnlmTmJTQk5KV1hxUFRmYTRUZ0lzN25ubk9oaEZVWjhIUVBFV19jMVV4dGEzMk5oa0tQc1VObmlMMVdhN0cwQWZudkN2WXd6cWtMQlZ1UmN6MFdVbW8xRWFPc2Ywa2xKUlN3eUVxSTFqbGs0OHlEZkVUclVlM1VRU3NVOC16LW5zQVJadWVHNGlaZ1EzdzF2RTJuMlBHbnE1VVEwLWNiWjVwLUUwekY0ZUFGIiwiaWQiOiJmY19oUndkYTZMNktPRzA1Tm9QcWZ5bDZBY184In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFpYWXpjelJEV0dGdGQwWTFUR0Y0UjJkbk1VbDJiMGg1UlZKcFNWQlFTalJQY2tWSVh6WmxTR05zTjFWbWRHbEhjRXBWUjJ4WGJVdHZPV3RKY2xocldtczVjRkZ6VEc5UFEwTm5Ublp2TkVKQ2RHUjNhRVZXYlZOTFVSSVhhRkozWkdFMlREWkxUMGN3TlU1dlVIRm1lV3cyUVdNYUlrRklUakJGTjBZMlltWjFWWEZsVjNaSmJHRlBPSE51WTI5VWJuWk9la3hVYkVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNobHlkWE4wSUhCeWIyZHlZVzF0YVc1bklIUjFkRzl5YVdGc0VBQjl4UndsUHciLCJxdWVzdGlvbiI6IklzIFJ1c3QgcHJvZ3JhbW1pbmcgZWFzeSB0byBsZWFybj8iLCJsayI6IkdpRnBjeUJ5ZFhOMElIQnliMmR5WVcxdGFXNW5JR1ZoYzNrZ2RHOGdiR1ZoY200IiwiYnMiOiJjMzJOUFF2Q01CUkZjWDJUaXg5RTBLY09EbkhRRElKVGhrNWRYWnlmTmJTQk5KV1hxUFRmYTRUZ0lzN25ubk9oaEZVWjhIUVBFV19jMVV4dGEzMk5oa0tQc1VObmlMMVdhN0cwQWZudkN2WXd6cWtMQlZ1UmN6MFdVbW8xRWFPc2Ywa2xKUlN3eUVxSTFqbGs0OHlEZkVUclVlM1VRU3NVOC16LW5zQVJadWVHNGlaZ1EzdzF2RTJuMlBHbnE1VVEwLWNiWjVwLUUwekY0ZUFGIiwiaWQiOiJmY19oUndkYTZMNktPRzA1Tm9QcWZ5bDZBY184In0%3D"
+    },
+    {
+      "question": "Is Rust basically C++?",
+      "type": "ai_overview",
+      "page_token": "pAe5XHicHZBLboJAAEDTe7Rbl8JgocHENEU-SguG-YFuzDCDogxgCxZk2fQoXfUwPUBPU9PtW7y8vI8veaiK35skb9tTM1WUruvG-7rey2zM61JhzaXiCmdSpowXU-PBAI87PnOazprXnRUR6KylkOtCRDRunzPCtSszUk1QQkyHVbwPKmeIDqoO6VIPJpRiErSwlEGq-nOmblSkgohrEoSFq8Vl7hMHxFQ1GUlCxI5iyaSwBTEBTKQHqW9hFZzXyalLhtyCC1djpX7BjmlxzwFp0S9SkLNsDgwUmytemCFKrDPD7ssGQ3eF6UBJr8fVE3K1HAkN5mHRaUg1F4FNVymw-k0lm2vL0Tv4FnLuO4iFxyUMBK0HBkIcYn51yNcE0Elqux6xXT32QDXa8ffZZPR_bLbdle309Fbvv_lbxtpMbFn7U9zdfv4Bi3B87A",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=pAe5XHicHZBLboJAAEDTe7Rbl8JgocHENEU-SguG-YFuzDCDogxgCxZk2fQoXfUwPUBPU9PtW7y8vI8veaiK35skb9tTM1WUruvG-7rey2zM61JhzaXiCmdSpowXU-PBAI87PnOazprXnRUR6KylkOtCRDRunzPCtSszUk1QQkyHVbwPKmeIDqoO6VIPJpRiErSwlEGq-nOmblSkgohrEoSFq8Vl7hMHxFQ1GUlCxI5iyaSwBTEBTKQHqW9hFZzXyalLhtyCC1djpX7BjmlxzwFp0S9SkLNsDgwUmytemCFKrDPD7ssGQ3eF6UBJr8fVE3K1HAkN5mHRaUg1F4FNVymw-k0lm2vL0Tv4FnLuO4iFxyUMBK0HBkIcYn51yNcE0Elqux6xXT32QDXa8ffZZPR_bLbdle309Fbvv_lbxtpMbFn7U9zdfv4Bi3B87A",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFpYWXpjelJEV0dGdGQwWTFUR0Y0UjJkbk1VbDJiMGg1UlZKcFNWQlFTalJQY2tWSVh6WmxTR05zTjFWbWRHbEhjRXBWUjJ4WGJVdHZPV3RKY2xocldtczVjRkZ6VEc5UFEwTm5Ublp2TkVKQ2RHUjNhRVZXYlZOTFVSSVhhRkozWkdFMlREWkxUMGN3TlU1dlVIRm1lV3cyUVdNYUlrRklUakJGTjBZMlltWjFWWEZsVjNaSmJHRlBPSE51WTI5VWJuWk9la3hVYkVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNobHlkWE4wSUhCeWIyZHlZVzF0YVc1bklIUjFkRzl5YVdGc0VBQjl4UndsUHciLCJxdWVzdGlvbiI6IklzIFJ1c3QgYmFzaWNhbGx5IEMrKz8iLCJsayI6IkdoVnBjeUJ5ZFhOMElHSmhjMmxqWVd4c2VTQmpLeXMiLCJicyI6ImMzMk5QUXZDTUJSRmNYMlRpeDlFMEtjT0RuSFFESUpUaGs1ZFhaeWZOYlNCTkpXWHFQVGZhNFRnSXM3bm5uT2hoRlVaOEhRUEVXX2MxVXh0YTMyTmhrS1BzVU5uaUwxV2E3RzBBZm52Q3ZZd3pxa0xCVnVSY3owV1VtbzFFYU9zZjBrbEpSU3d5RXFJMWpsazQ4eURmRVRyVWUzVVFTc1U4LXotbnNBUlp1ZUc0aVpnUTN3MXZFMm4yUEducTVVUTAtY2JaNXAtRTB6RjRlQUYiLCJpZCI6ImZjX2hSd2RhNkw2S09HMDVOb1BxZnlsNkFjXzgifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFpYWXpjelJEV0dGdGQwWTFUR0Y0UjJkbk1VbDJiMGg1UlZKcFNWQlFTalJQY2tWSVh6WmxTR05zTjFWbWRHbEhjRXBWUjJ4WGJVdHZPV3RKY2xocldtczVjRkZ6VEc5UFEwTm5Ublp2TkVKQ2RHUjNhRVZXYlZOTFVSSVhhRkozWkdFMlREWkxUMGN3TlU1dlVIRm1lV3cyUVdNYUlrRklUakJGTjBZMlltWjFWWEZsVjNaSmJHRlBPSE51WTI5VWJuWk9la3hVYkVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNobHlkWE4wSUhCeWIyZHlZVzF0YVc1bklIUjFkRzl5YVdGc0VBQjl4UndsUHciLCJxdWVzdGlvbiI6IklzIFJ1c3QgYmFzaWNhbGx5IEMrKz8iLCJsayI6IkdoVnBjeUJ5ZFhOMElHSmhjMmxqWVd4c2VTQmpLeXMiLCJicyI6ImMzMk5QUXZDTUJSRmNYMlRpeDlFMEtjT0RuSFFESUpUaGs1ZFhaeWZOYlNCTkpXWHFQVGZhNFRnSXM3bm5uT2hoRlVaOEhRUEVXX2MxVXh0YTMyTmhrS1BzVU5uaUwxV2E3RzBBZm52Q3ZZd3pxa0xCVnVSY3owV1VtbzFFYU9zZjBrbEpSU3d5RXFJMWpsazQ4eURmRVRyVWUzVVFTc1U4LXotbnNBUlp1ZUc0aVpnUTN3MXZFMm4yUEducTVVUTAtY2JaNXAtRTB6RjRlQUYiLCJpZCI6ImZjX2hSd2RhNkw2S09HMDVOb1BxZnlsNkFjXzgifQ%3D%3D"
+    },
+    {
+      "question": "Is Rust still relevant in 2026?",
+      "type": "ai_overview",
+      "page_token": "rGm4THicHdBLjtowAABQ9R7tdpZDjBlakFDVNDZJ1CSTj-3Ym5HjGDLYJAHMZ1iOepSuepgeoKep1HeE9_7Lvvbm74dL59x4Wk4m1-v1cTsMW6sf1bCfyNNbryZKWttIZZbzz3PwdaNW6Bz53w-Rn5MCcdta3ouYAnvhME5LOD4ntkhoiGHpCVl5tzKrqSftl1lB6EEjwUuMIxbEtMEdYGwxrYEdS0BPgthdVQ-goPG8oBgq4J-VR9cS0gO_x_sfpCsVG6G2aSbrrVehMWTr00xMuRMwuukgB7o3T_TeRSlJs8qIuOntmITUNOs20Ja8td6IpXGIQ7-UPd5ltX8kQYsaRm-c4QP1XI-6diB9a3glktS45-L-DVT7Ra6YeGoC4fPb8JqTLksQgQXzIEGYFNM217sOpqbtdJiaiqZnGeaO2cWM5A8bdVnBh_-fq5fN3i3H47D9rY5aOt2-SPfHfPr48x-Q6IkP",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=rGm4THicHdBLjtowAABQ9R7tdpZDjBlakFDVNDZJ1CSTj-3Ym5HjGDLYJAHMZ1iOepSuepgeoKep1HeE9_7Lvvbm74dL59x4Wk4m1-v1cTsMW6sf1bCfyNNbryZKWttIZZbzz3PwdaNW6Bz53w-Rn5MCcdta3ouYAnvhME5LOD4ntkhoiGHpCVl5tzKrqSftl1lB6EEjwUuMIxbEtMEdYGwxrYEdS0BPgthdVQ-goPG8oBgq4J-VR9cS0gO_x_sfpCsVG6G2aSbrrVehMWTr00xMuRMwuukgB7o3T_TeRSlJs8qIuOntmITUNOs20Ja8td6IpXGIQ7-UPd5ltX8kQYsaRm-c4QP1XI-6diB9a3glktS45-L-DVT7Ra6YeGoC4fPb8JqTLksQgQXzIEGYFNM217sOpqbtdJiaiqZnGeaO2cWM5A8bdVnBh_-fq5fN3i3H47D9rY5aOt2-SPfHfPr48x-Q6IkP",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFpYWXpjelJEV0dGdGQwWTFUR0Y0UjJkbk1VbDJiMGg1UlZKcFNWQlFTalJQY2tWSVh6WmxTR05zTjFWbWRHbEhjRXBWUjJ4WGJVdHZPV3RKY2xocldtczVjRkZ6VEc5UFEwTm5Ublp2TkVKQ2RHUjNhRVZXYlZOTFVSSVhhRkozWkdFMlREWkxUMGN3TlU1dlVIRm1lV3cyUVdNYUlrRklUakJGTjBZMlltWjFWWEZsVjNaSmJHRlBPSE51WTI5VWJuWk9la3hVYkVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNobHlkWE4wSUhCeWIyZHlZVzF0YVc1bklIUjFkRzl5YVdGc0VBQjl4UndsUHciLCJxdWVzdGlvbiI6IklzIFJ1c3Qgc3RpbGwgcmVsZXZhbnQgaW4gMjAyNj8iLCJsayI6IkdoNXBjeUJ5ZFhOMElITjBhV3hzSUhKbGJHVjJZVzUwSUdsdUlESXdNalkiLCJicyI6ImMzMk5QUXZDTUJSRmNYMlRpeDlFMEtjT0RuSFFESUpUaGs1ZFhaeWZOYlNCTkpXWHFQVGZhNFRnSXM3bm5uT2hoRlVaOEhRUEVXX2MxVXh0YTMyTmhrS1BzVU5uaUwxV2E3RzBBZm52Q3ZZd3pxa0xCVnVSY3owV1VtbzFFYU9zZjBrbEpSU3d5RXFJMWpsazQ4eURmRVRyVWUzVVFTc1U4LXotbnNBUlp1ZUc0aVpnUTN3MXZFMm4yUEducTVVUTAtY2JaNXAtRTB6RjRlQUYiLCJpZCI6ImZjX2hSd2RhNkw2S09HMDVOb1BxZnlsNkFjXzgifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFpYWXpjelJEV0dGdGQwWTFUR0Y0UjJkbk1VbDJiMGg1UlZKcFNWQlFTalJQY2tWSVh6WmxTR05zTjFWbWRHbEhjRXBWUjJ4WGJVdHZPV3RKY2xocldtczVjRkZ6VEc5UFEwTm5Ublp2TkVKQ2RHUjNhRVZXYlZOTFVSSVhhRkozWkdFMlREWkxUMGN3TlU1dlVIRm1lV3cyUVdNYUlrRklUakJGTjBZMlltWjFWWEZsVjNaSmJHRlBPSE51WTI5VWJuWk9la3hVYkVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNobHlkWE4wSUhCeWIyZHlZVzF0YVc1bklIUjFkRzl5YVdGc0VBQjl4UndsUHciLCJxdWVzdGlvbiI6IklzIFJ1c3Qgc3RpbGwgcmVsZXZhbnQgaW4gMjAyNj8iLCJsayI6IkdoNXBjeUJ5ZFhOMElITjBhV3hzSUhKbGJHVjJZVzUwSUdsdUlESXdNalkiLCJicyI6ImMzMk5QUXZDTUJSRmNYMlRpeDlFMEtjT0RuSFFESUpUaGs1ZFhaeWZOYlNCTkpXWHFQVGZhNFRnSXM3bm5uT2hoRlVaOEhRUEVXX2MxVXh0YTMyTmhrS1BzVU5uaUwxV2E3RzBBZm52Q3ZZd3pxa0xCVnVSY3owV1VtbzFFYU9zZjBrbEpSU3d5RXFJMWpsazQ4eURmRVRyVWUzVVFTc1U4LXotbnNBUlp1ZUc0aVpnUTN3MXZFMm4yUEducTVVUTAtY2JaNXAtRTB6RjRlQUYiLCJpZCI6ImZjX2hSd2RhNkw2S09HMDVOb1BxZnlsNkFjXzgifQ%3D%3D"
+    },
+    {
+      "question": "What's harder, C++ or Rust?",
+      "type": "ai_overview",
+      "page_token": "BShI53icHdDNboIwAADg7D22q0ehgC6amCVIQYlU-WmBXgxtUZQCbhBBj8seZac9zB5gT7NlL_AdvvdPearLn4ek6LpLO1eUvu_Hx6Y5ynzMm0rJ2lvNFZ5JyTJezqfPU_By4AvY9uay6U0fBzCVQqYE6oGTdrlNCoHBDsXA3JACE0KuXknXUW2G4uxO8prEvALV1kLnOHLTUEMrps5uXjxABpGbR2JCa-KEzkCxLrwIEPnnJ7QSxhYbd5pQJ8TcSABFCSCRF3eWKOVVxLSmZGYyaw38cmi8KvA5tjtsC4wSMsVq8YoicqcSGllMN8zxQ1srQqEFBSp7LVRnK88iWwbMgdayRaV9dk6uGUKjDyLhbKHd4ErskFZAJi-UJc2dWfaQqunEB2IZE6KPDvy60Ef_Y4v9oerml7fm-MXf8qzLxT7rvsunx49f7U9-3Q",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=BShI53icHdDNboIwAADg7D22q0ehgC6amCVIQYlU-WmBXgxtUZQCbhBBj8seZac9zB5gT7NlL_AdvvdPearLn4ek6LpLO1eUvu_Hx6Y5ynzMm0rJ2lvNFZ5JyTJezqfPU_By4AvY9uay6U0fBzCVQqYE6oGTdrlNCoHBDsXA3JACE0KuXknXUW2G4uxO8prEvALV1kLnOHLTUEMrps5uXjxABpGbR2JCa-KEzkCxLrwIEPnnJ7QSxhYbd5pQJ8TcSABFCSCRF3eWKOVVxLSmZGYyaw38cmi8KvA5tjtsC4wSMsVq8YoicqcSGllMN8zxQ1srQqEFBSp7LVRnK88iWwbMgdayRaV9dk6uGUKjDyLhbKHd4ErskFZAJi-UJc2dWfaQqunEB2IZE6KPDvy60Ef_Y4v9oerml7fm-MXf8qzLxT7rvsunx49f7U9-3Q",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFpYWXpjelJEV0dGdGQwWTFUR0Y0UjJkbk1VbDJiMGg1UlZKcFNWQlFTalJQY2tWSVh6WmxTR05zTjFWbWRHbEhjRXBWUjJ4WGJVdHZPV3RKY2xocldtczVjRkZ6VEc5UFEwTm5Ublp2TkVKQ2RHUjNhRVZXYlZOTFVSSVhhRkozWkdFMlREWkxUMGN3TlU1dlVIRm1lV3cyUVdNYUlrRklUakJGTjBZMlltWjFWWEZsVjNaSmJHRlBPSE51WTI5VWJuWk9la3hVYkVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNobHlkWE4wSUhCeWIyZHlZVzF0YVc1bklIUjFkRzl5YVdGc0VBQjl4UndsUHciLCJxdWVzdGlvbiI6IldoYXQncyBoYXJkZXIsIEMrKyBvciBSdXN0PyIsImxrIjoiR2hoM2FHRjBjeUJvWVhKa1pYSWdZeXNySUc5eUlISjFjM1EiLCJicyI6ImMzMk5QUXZDTUJSRmNYMlRpeDlFMEtjT0RuSFFESUpUaGs1ZFhaeWZOYlNCTkpXWHFQVGZhNFRnSXM3bm5uT2hoRlVaOEhRUEVXX2MxVXh0YTMyTmhrS1BzVU5uaUwxV2E3RzBBZm52Q3ZZd3pxa0xCVnVSY3owV1VtbzFFYU9zZjBrbEpSU3d5RXFJMWpsazQ4eURmRVRyVWUzVVFTc1U4LXotbnNBUlp1ZUc0aVpnUTN3MXZFMm4yUEducTVVUTAtY2JaNXAtRTB6RjRlQUYiLCJpZCI6ImZjX2hSd2RhNkw2S09HMDVOb1BxZnlsNkFjXzgifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFpYWXpjelJEV0dGdGQwWTFUR0Y0UjJkbk1VbDJiMGg1UlZKcFNWQlFTalJQY2tWSVh6WmxTR05zTjFWbWRHbEhjRXBWUjJ4WGJVdHZPV3RKY2xocldtczVjRkZ6VEc5UFEwTm5Ublp2TkVKQ2RHUjNhRVZXYlZOTFVSSVhhRkozWkdFMlREWkxUMGN3TlU1dlVIRm1lV3cyUVdNYUlrRklUakJGTjBZMlltWjFWWEZsVjNaSmJHRlBPSE51WTI5VWJuWk9la3hVYkVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNobHlkWE4wSUhCeWIyZHlZVzF0YVc1bklIUjFkRzl5YVdGc0VBQjl4UndsUHciLCJxdWVzdGlvbiI6IldoYXQncyBoYXJkZXIsIEMrKyBvciBSdXN0PyIsImxrIjoiR2hoM2FHRjBjeUJvWVhKa1pYSWdZeXNySUc5eUlISjFjM1EiLCJicyI6ImMzMk5QUXZDTUJSRmNYMlRpeDlFMEtjT0RuSFFESUpUaGs1ZFhaeWZOYlNCTkpXWHFQVGZhNFRnSXM3bm5uT2hoRlVaOEhRUEVXX2MxVXh0YTMyTmhrS1BzVU5uaUwxV2E3RzBBZm52Q3ZZd3pxa0xCVnVSY3owV1VtbzFFYU9zZjBrbEpSU3d5RXFJMWpsazQ4eURmRVRyVWUzVVFTc1U4LXotbnNBUlp1ZUc0aVpnUTN3MXZFMm4yUEducTVVUTAtY2JaNXAtRTB6RjRlQUYiLCJpZCI6ImZjX2hSd2RhNkw2S09HMDVOb1BxZnlsNkFjXzgifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "If you are learning the Rust programming language, the best starting point is the official documentation, while Rustlings offers the fastest hands-on practice. (Note: If you meant the survival video game Rust, let me know!)",
+        "snippet_links": [
+          {
+            "text": "Rustlings",
+            "link": "https://rustlings.rust-lang.org/"
+          }
+        ],
+        "reference_indexes": [
+          0
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Top Official & Interactive Tutorials"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "The Rust Programming Language (\"The Book\"). Available on the official Learn Rust portal, this comprehensive guide teaches Rust from first principles while walking you through building real projects.",
+            "snippet_links": [
+              {
+                "text": "Learn Rust portal",
+                "link": "https://rust-lang.org/learn/"
+              }
+            ],
+            "reference_indexes": [
+              0
+            ]
+          },
+          {
+            "snippet": "Rustlings. Also featured on the Learn Rust portal, this tool guides you through setting up your local toolchain and fixing small, broken programs directly on your command line.",
+            "snippet_links": [
+              {
+                "text": "Rustlings",
+                "link": "https://rustlings.rust-lang.org/"
+              }
+            ],
+            "reference_indexes": [
+              0
+            ]
+          },
+          {
+            "snippet": "Rust By Example. Found in the Rust By Example documentation, this resource skips lengthy explanations in favor of runnable code snippets and short exercises.",
+            "snippet_links": [
+              {
+                "text": "Rust By Example",
+                "link": "https://doc.rust-lang.org/rust-by-example/"
+              },
+              {
+                "text": "Rust By Example documentation",
+                "link": "https://doc.rust-lang.org/rust-by-example/"
+              }
+            ],
+            "reference_indexes": [
+              0,
+              1
+            ]
+          },
+          {
+            "snippet": "Comprehensive Rust. Built by Google's Android team, the Comprehensive Rust course is a structured, multi-day curriculum covering everything from basic syntax to concurrency.",
+            "snippet_links": [
+              {
+                "text": "Comprehensive Rust",
+                "link": "https://google.github.io/comprehensive-rust/"
+              },
+              {
+                "text": "Comprehensive Rust course",
+                "link": "https://google.github.io/comprehensive-rust/"
+              }
+            ],
+            "reference_indexes": [
+              2
+            ]
+          },
+          {
+            "snippet": "W3Schools Rust Tutorial. If you want to test code immediately in your browser without installing anything, the W3Schools Rust Tutorial provides a step-by-step beginner guide with an interactive code editor.",
+            "snippet_links": [
+              {
+                "text": "W3Schools Rust Tutorial",
+                "link": "https://www.w3schools.com/rust/"
+              }
+            ],
+            "reference_indexes": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Deep Dives & Video Courses"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Ownership & Pointers. Several users on Reddit recommend Learn Rust With Entirely Too Many Linked Lists to master Rust's strict ownership and borrowing rules through data structures.",
+            "snippet_links": [
+              {
+                "text": "Reddit",
+                "link": "https://www.reddit.com/r/rust/comments/15b9rl5/rust_tutorial_that_actually_teaches_rust/"
+              }
+            ]
+          },
+          {
+            "snippet": "Microsoft Learn. The Beginner's Series to Rust is a 35-episode video series tailored for developers who already know another programming language.",
+            "snippet_links": [
+              {
+                "text": "Beginner's Series to Rust",
+                "link": "https://learn.microsoft.com/en-us/shows/beginners-series-to-rust/"
+              }
+            ],
+            "reference_indexes": [
+              4,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "For a complete walkthrough of installing Rust, setting up your editor, and writing your first programs, watch these beginner video courses:"
+      },
+      {
+        "type": "heading",
+        "snippet": "Quick Start: Your First Rust Program"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Install Rust. Run the installer from rustup.rs to get rustc (the compiler) and cargo (the package manager and build tool).",
+            "reference_indexes": [
+              5,
+              6
+            ]
+          },
+          {
+            "snippet": "Create a project. Open your terminal and run cargo new hello_rust, then move into the folder with cd hello_rust.",
+            "reference_indexes": [
+              5
+            ]
+          },
+          {
+            "snippet": "Run the code. Execute cargo run to compile and run the default src/main.rs file, which uses the println! macro to print \"Hello, world!\" to your screen.",
+            "reference_indexes": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "To help me point you to the best resources or write a custom starter guide, let me know:"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Whether you meant the programming language or the survival video game"
+          },
+          {
+            "snippet": "Your current programming experience (complete beginner or experienced in C++, Python, JS, etc.)"
+          },
+          {
+            "snippet": "Your preferred learning style (reading docs, interactive coding challenges, or building a specific project)"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Learn Rust",
+        "link": "https://rust-lang.org/learn/",
+        "snippet": "# Get started with Rust * Affectionately nicknamed “the book,” The Rust Programming Language will give you an overview of the language from first principles. You'l...",
+        "source": "Rust Programming Language",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://rust-lang.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlGus3aPQhnmjGN_Tj-MXVJNj2j_CLsTSFZ_b8LM4Xdv7ZI0Pn5LeRdriLU0n2hajzsz8jCJX9IYmhBBkOR6zGht55ep3ze9bU0DvC"
+      },
+      {
+        "index": 1,
+        "title": "Introduction - Rust By Example",
+        "link": "https://doc.rust-lang.org/rust-by-example/",
+        "snippet": "Now let's begin! * Hello World - Start with a traditional Hello World program. * Primitives - Learn about signed integers, unsigned integers and other primitives. ...",
+        "source": "Rust Documentation",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://doc.rust-lang.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 2,
+        "title": "Welcome to Comprehensive Rust",
+        "link": "https://google.github.io/comprehensive-rust/",
+        "snippet": "# Keyboard shortcuts * Welcome to Comprehensive Rust 🦀 Non-Goals Assumptions * 1. Running the Course ❱ 1.1. Course Structure 1.2. Keyboard Shortcuts 1.3. Translat...",
+        "source": "GitHub",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://google.github.io&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 3,
+        "title": "Rust Tutorial - W3Schools",
+        "link": "https://www.w3schools.com/rust/",
+        "snippet": "Learn Rust with our tutorial. Learn Rust Rust Safe and fast systems programming Become a Certified Rust Developer Master Rust and earn a credential that proves it.",
+        "source": "W3Schools",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.w3schools.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSN7PA0wCz_epJxQ7skUuu008h1mvUW6lWAn4waL8ucF4laso8dkQQJR5kCVOKvqtqAbpUYadcTEu45O08_1Qfl9XM-Vpb8ikscU7Mn"
+      },
+      {
+        "index": 4,
+        "title": "Rust Tutorial That ACTUALLY teaches Rust? - Reddit",
+        "link": "https://www.reddit.com/r/rust/comments/15b9rl5/rust_tutorial_that_actually_teaches_rust/",
+        "snippet": "Recommended Data Structure Tutorial: Commenters widely recommend the online guide 'Learn Rust With Entirely Too Many Linked Lists' (https://rust-unofficial.github.",
+        "source": "Reddit",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNvpIisnytG7gndju-YrBYW45viB3q-DXxJfwaOrWEKyescbAfPIMO-QYwT03hudRJL0oDhmBbxIp94K1Bg_REEGK3XltynAcSCZkM"
+      },
+      {
+        "index": 5,
+        "title": "Rust Course 2027 – Complete Rust Programming for Beginners",
+        "link": "https://www.youtube.com/watch?v=tS1PFlTmpuU",
+        "snippet": "The Rust programming language, known for speed and safety, can be challenging, but this guide provides hands-on solutions for common difficulties. Install Rust by ...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZ0wy_y76cwKw2RuEhHifxIy-MzLNdbL4WtQft3-4OKZwYpLlp505BuOFAxkdfP0qjkVOSxRpi9h5jKzi9B5asqX87GBiqvswHyrrh"
+      },
+      {
+        "index": 6,
+        "title": "Rust from Scratch (Beginner)",
+        "link": "https://www.youtube.com/watch?t=85&v=PWydVB42t00",
+        "snippet": "The Rust programming language is a general-purpose language that emphasizes performance, type safety, concurrency, and memory safety. It supports multiple programm...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6jDEcILWxuNmkQ0kWGmqVrmJuF8DlUjfm5hbWYHf0w9PAtkARscndLXSpGsFhGMl9rLSPKLPqg6lPc9b8RhYtxNJzdkL80lUoCZz6"
+      },
+      {
+        "index": 7,
+        "title": "Rust Tutorial #1 - Introduction To Rust Programming",
+        "link": "https://www.youtube.com/watch?t=505&v=T_KrYLW4jw8",
+        "snippet": "The video will now demonstrate how to write a first Rust program. Sublime Text is used as the code editor, although viewers can use any editor they prefer. To begi...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMgDCnIKZcXdoixtxIWgiLS7wLbG986P2LLEEJ_KghlzUrjj6YtZ2A6uM9UNfePnRhTRZmDLx7jOdpzHqJQBrlHGmPFP5aSYACSSCU"
+      },
+      {
+        "index": 8,
+        "title": "Beginner's Series to Rust | Microsoft Learn",
+        "link": "https://learn.microsoft.com/en-us/shows/beginners-series-to-rust/",
+        "snippet": "Series: Beginner's Series to Rust (Microsoft Learn, English, beginner level, 35 episodes, https://aka.ms/GetStartedWithRust) Overview: Teaches fundamentals of Rust...",
+        "source": "Microsoft Learn",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://learn.microsoft.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgs7U-J_zlENLEMq7i-fL1B1MpOwIZryQycymNS4xe9v-KXc-8LIxOfnzWx3aSh6ecx8q7WNtTLizvkGfnDMNHJ9zBYs2y5rUvrjrQ"
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Learn Rust",
+      "link": "https://rust-lang.org/learn/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://rust-lang.org/learn/&sa=U&ved=2ahUKEwji0Nqjz82YAxVhGlkFHSl-CX0QFnoECCIQAQ&usg=AOvVaw2Yn9Oy53bWZ1n_1cUf46rQ",
+      "displayed_link": "https://rust-lang.org › learn",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABMklEQVR4AX3SIWyDUBRG4SOr6-aaLMEjKnGVaDRyqaxE1KDRVYhZ7ByOBItCdRaPQD13ZggZabbjbj735-I_7TEsf-Bg0t6y4eDwgpNkAJDh5B6JAZ5PgJgdFhVQjGMUDc8SqD5-YQmXWR2fasjguuE3rNfaHehX9J3flZqDKtqzj9QZ-FLUS3KPbwAfeR4DTJ-3c6SiFx4BAVRPwIw150W0gbgXoH7UBVDYvcFDMRSgga1c9cB1EefLhscjAL0OR86T6ABBAdQKSBVoFQXKzxqgbeYZoC4AFlFTtgZZi19HGKxYW0cIEfR917bt16xd1_cnWFTUCUgPiWvpWw4MKxpKIjeMjbgGXdEs585tVB0LKvJk_ya7dIetnADgROjcoza-P7KkwUZfUGfnyVm38J9-AFWi3h6D0HjUAAAAAElFTkSuQmCC.png",
+      "snippet": "Affectionately nicknamed “the book,” The Rust Programming Language will give you an overview of the language from first principles.",
+      "snippet_highlighted_words": [
+        "Rust Programming"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Affectionately nicknamed “the book,” The Rust Programming Language will give you an overview of the language from first principles.",
+          "source_info_link": "https://rust-lang.org/learn/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABMklEQVR4AX3SIWyDUBRG4SOr6-aaLMEjKnGVaDRyqaxE1KDRVYhZ7ByOBItCdRaPQD13ZggZabbjbj735-I_7TEsf-Bg0t6y4eDwgpNkAJDh5B6JAZ5PgJgdFhVQjGMUDc8SqD5-YQmXWR2fasjguuE3rNfaHehX9J3flZqDKtqzj9QZ-FLUS3KPbwAfeR4DTJ-3c6SiFx4BAVRPwIw150W0gbgXoH7UBVDYvcFDMRSgga1c9cB1EefLhscjAL0OR86T6ABBAdQKSBVoFQXKzxqgbeYZoC4AFlFTtgZZi19HGKxYW0cIEfR917bt16xd1_cnWFTUCUgPiWvpWw4MKxpKIjeMjbgGXdEs585tVB0LKvJk_ya7dIetnADgROjcoza-P7KkwUZfUGfnyVm38J9-AFWi3h6D0HjUAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChxodHRwczovL3J1c3QtbGFuZy5vcmcvbGVhcm4vEgQaAggAGtgCEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAsgIIABAAGAAgACoLCgRydXN0FXZiuEAqEgoLcHJvZ3JhbW1pbmcVeoQcQCopCgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyHGh0dHBzOi8vcnVzdC1sYW5nLm9yZy9sZWFybi86LUxlYXJuIFJ1c3QgLSA8Yj5SdXN0IFByb2dyYW1taW5nPC9iPiBMYW5ndWFnZUKOAUFmZmVjdGlvbmF0ZWx5IG5pY2tuYW1lZCDigJx0aGUgYm9vayzigJ0gVGhlIDxiPlJ1c3QgUHJvZ3JhbW1pbmc8L2I-IExhbmd1YWdlIHdpbGwgZ2l2ZSB5b3UgYW4gb3ZlcnZpZXcgb2YgdGhlIGxhbmd1YWdlIGZyb20gZmlyc3QgcHJpbmNpcGxlcy4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChxodHRwczovL3J1c3QtbGFuZy5vcmcvbGVhcm4vEgQaAggAGtgCEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAsgIIABAAGAAgACoLCgRydXN0FXZiuEAqEgoLcHJvZ3JhbW1pbmcVeoQcQCopCgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyHGh0dHBzOi8vcnVzdC1sYW5nLm9yZy9sZWFybi86LUxlYXJuIFJ1c3QgLSA8Yj5SdXN0IFByb2dyYW1taW5nPC9iPiBMYW5ndWFnZUKOAUFmZmVjdGlvbmF0ZWx5IG5pY2tuYW1lZCDigJx0aGUgYm9vayzigJ0gVGhlIDxiPlJ1c3QgUHJvZ3JhbW1pbmc8L2I-IExhbmd1YWdlIHdpbGwgZ2l2ZSB5b3UgYW4gb3ZlcnZpZXcgb2YgdGhlIGxhbmd1YWdlIGZyb20gZmlyc3QgcHJpbmNpcGxlcy4iAhABSABYAGgA",
+      "source": "Rust Programming Language",
+      "read_more_link": "https://rust-lang.org/learn/#:~:text=Affectionately%20nicknamed%20%E2%80%9Cthe%20book%2C%E2%80%9D,the%20language%20from%20first%20principles."
+    },
+    {
+      "position": 2,
+      "title": "Rust Tutorial That ACTUALLY teaches Rust?",
+      "link": "https://www.reddit.com/r/rust/comments/15b9rl5/rust_tutorial_that_actually_teaches_rust/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.reddit.com/r/rust/comments/15b9rl5/rust_tutorial_that_actually_teaches_rust/&sa=U&ved=2ahUKEwji0Nqjz82YAxVhGlkFHSl-CX0QFnoECCYQAQ&usg=AOvVaw2VjI6ccJp6ir4VvPX-fnD3",
+      "displayed_link": "110+ comments",
+      "date": "3 years ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png",
+      "snippet": "If you are brand new I would recommend reading through The Rust Programming Language, perhaps complete the Rustlings exercises, then move on ...",
+      "snippet_highlighted_words": [
+        "Rust Programming"
+      ],
+      "sitelinks": {
+        "list": [
+          {
+            "title": "Best way to learn Rust?",
+            "link": "https://www.reddit.com/r/rust/comments/1nvrl36/best_way_to_learn_rust/",
+            "answer_count": 45,
+            "date": "Oct 2, 2025"
+          },
+          {
+            "title": "How to Learn Rust as Absolute beginner, from scratch?",
+            "link": "https://www.reddit.com/r/learnrust/comments/vpztrp/how_to_learn_rust_as_absolute_beginner_from/",
+            "answer_count": 27,
+            "date": "Jul 2, 2022"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "If you are brand new I would recommend reading through The Rust Programming Language, perhaps complete the Rustlings exercises, then move on ...",
+          "source_info_link": "https://www.reddit.com/r/rust/comments/15b9rl5/rust_tutorial_that_actually_teaches_rust/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ClhodHRwczovL3d3dy5yZWRkaXQuY29tL3IvcnVzdC9jb21tZW50cy8xNWI5cmw1L3J1c3RfdHV0b3JpYWxfdGhhdF9hY3R1YWxseV90ZWFjaGVzX3J1c3QvEgQaAggAGqwDEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIgDCAAQABgAIAAqCwoEcnVzdBU5LZhAKhIKC3Byb2dyYW1taW5nFdPgVz8qKQoIdHV0b3JpYWwVDC46QBoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMlhodHRwczovL3d3dy5yZWRkaXQuY29tL3IvcnVzdC9jb21tZW50cy8xNWI5cmw1L3J1c3RfdHV0b3JpYWxfdGhhdF9hY3R1YWxseV90ZWFjaGVzX3J1c3QvOjlSdXN0IDxiPlR1dG9yaWFsPC9iPiBUaGF0IEFDVFVBTExZIHRlYWNoZXMgUnVzdD8gLSBSZWRkaXRCnAFJZiB5b3UgYXJlIGJyYW5kIG5ldyBJIHdvdWxkIHJlY29tbWVuZCByZWFkaW5nIHRocm91Z2ggVGhlIDxiPlJ1c3QgUHJvZ3JhbW1pbmc8L2I-IExhbmd1YWdlLCBwZXJoYXBzIGNvbXBsZXRlIHRoZSBSdXN0bGluZ3MgZXhlcmNpc2VzLCB0aGVuIG1vdmUgb24mbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ClhodHRwczovL3d3dy5yZWRkaXQuY29tL3IvcnVzdC9jb21tZW50cy8xNWI5cmw1L3J1c3RfdHV0b3JpYWxfdGhhdF9hY3R1YWxseV90ZWFjaGVzX3J1c3QvEgQaAggAGqwDEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIgDCAAQABgAIAAqCwoEcnVzdBU5LZhAKhIKC3Byb2dyYW1taW5nFdPgVz8qKQoIdHV0b3JpYWwVDC46QBoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMlhodHRwczovL3d3dy5yZWRkaXQuY29tL3IvcnVzdC9jb21tZW50cy8xNWI5cmw1L3J1c3RfdHV0b3JpYWxfdGhhdF9hY3R1YWxseV90ZWFjaGVzX3J1c3QvOjlSdXN0IDxiPlR1dG9yaWFsPC9iPiBUaGF0IEFDVFVBTExZIHRlYWNoZXMgUnVzdD8gLSBSZWRkaXRCnAFJZiB5b3UgYXJlIGJyYW5kIG5ldyBJIHdvdWxkIHJlY29tbWVuZCByZWFkaW5nIHRocm91Z2ggVGhlIDxiPlJ1c3QgUHJvZ3JhbW1pbmc8L2I-IExhbmd1YWdlLCBwZXJoYXBzIGNvbXBsZXRlIHRoZSBSdXN0bGluZ3MgZXhlcmNpc2VzLCB0aGVuIG1vdmUgb24mbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "Reddit · r/rust",
+      "read_more_link": "https://www.reddit.com/r/rust/comments/15b9rl5/rust_tutorial_that_actually_teaches_rust/#:~:text=If%20you%20are%20brand%20new,of%20the%20more%20intermediate%20concepts."
+    },
+    {
+      "position": 3,
+      "title": "Learning Rust 🦀: 01- Intro and Setup",
+      "link": "https://dev.to/fadygrab/learning-rust-1-intro-and-setup-5a77",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://dev.to/fadygrab/learning-rust-1-intro-and-setup-5a77&sa=U&ved=2ahUKEwji0Nqjz82YAxVhGlkFHSl-CX0QFnoECDgQAQ&usg=AOvVaw1fbheY4W7-m6oaEYL1u43W",
+      "displayed_link": "https://dev.to › fadygrab",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAbCAMAAABY1h8eAAAAS1BMVEUAAAAAAAAAAAAAAAAGBgYAAAC6urr39_f19fXT09NKSkrj4-P___-wsLCdnZ1cXFzHx8cXFxdlZWV4eHgfHx-RkZGHh4empqYmJiaIq-h1AAAABnRSTlMl6f_T_v6d86gKAAAAp0lEQVR4AcXSRQKEMBAF0VCD9w9u97_ouKFbavsg7lzAToFzl3APw8CF7Oc4wugcjJM0zXJCS9NUeBWAqXxhpUd1o0e0MugkPpgTq28UA4QSDMq-WDKoeCGYGir1SzRfAKM8ifIlSgaUskkpS6zKHEAqFLM552v17Q_7xtTe_2yaNoT-juEP7xnla7vPTWZ8cPDeD0Dv74VA6evzrowjDI_w8N0evfgbpM4OMGs0DpUAAAAASUVORK5CYII.png",
+      "date": "Jun 3, 2023",
+      "snippet": "The Format and Audience of this Series: I will follow loosely the contents of \"The Rust Programming Language, 2nd Edition\" by Steve Klabnik and ...",
+      "snippet_highlighted_words": [
+        "Rust Programming"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The Format and Audience of this Series: I will follow loosely the contents of \"The Rust Programming Language, 2nd Edition\" by Steve Klabnik and ...",
+          "source_info_link": "https://dev.to/fadygrab/learning-rust-1-intro-and-setup-5a77",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAbCAMAAABY1h8eAAAAS1BMVEUAAAAAAAAAAAAAAAAGBgYAAAC6urr39_f19fXT09NKSkrj4-P___-wsLCdnZ1cXFzHx8cXFxdlZWV4eHgfHx-RkZGHh4empqYmJiaIq-h1AAAABnRSTlMl6f_T_v6d86gKAAAAp0lEQVR4AcXSRQKEMBAF0VCD9w9u97_ouKFbavsg7lzAToFzl3APw8CF7Oc4wugcjJM0zXJCS9NUeBWAqXxhpUd1o0e0MugkPpgTq28UA4QSDMq-WDKoeCGYGir1SzRfAKM8ifIlSgaUskkpS6zKHEAqFLM552v17Q_7xtTe_2yaNoT-juEP7xnla7vPTWZ8cPDeD0Dv74VA6evzrowjDI_w8N0evfgbpM4OMGs0DpUAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjxodHRwczovL2Rldi50by9mYWR5Z3JhYi9sZWFybmluZy1ydXN0LTEtaW50cm8tYW5kLXNldHVwLTVhNzcSBBoCCAAalwMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA8wIIABAAGAAgACoLCgRydXN0FdO4jUAqEgoLcHJvZ3JhbW1pbmcVH7wUPyopCgh0dXRvcmlhbBUhTCc9GgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyPGh0dHBzOi8vZGV2LnRvL2ZhZHlncmFiL2xlYXJuaW5nLXJ1c3QtMS1pbnRyby1hbmQtc2V0dXAtNWE3NzozTGVhcm5pbmcgUnVzdCA6IDAxLSBJbnRybyBhbmQgU2V0dXAgLSBERVYgQ29tbXVuaXR5QqkBVGhlIEZvcm1hdCBhbmQgQXVkaWVuY2Ugb2YgdGhpcyBTZXJpZXM6IEkgd2lsbCBmb2xsb3cgbG9vc2VseSB0aGUgY29udGVudHMgb2YgJnF1b3Q7VGhlIDxiPlJ1c3QgUHJvZ3JhbW1pbmc8L2I-IExhbmd1YWdlLCAybmQgRWRpdGlvbiZxdW90OyBieSBTdGV2ZSBLbGFibmlrIGFuZCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjxodHRwczovL2Rldi50by9mYWR5Z3JhYi9sZWFybmluZy1ydXN0LTEtaW50cm8tYW5kLXNldHVwLTVhNzcSBBoCCAAalwMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA8wIIABAAGAAgACoLCgRydXN0FdO4jUAqEgoLcHJvZ3JhbW1pbmcVH7wUPyopCgh0dXRvcmlhbBUhTCc9GgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyPGh0dHBzOi8vZGV2LnRvL2ZhZHlncmFiL2xlYXJuaW5nLXJ1c3QtMS1pbnRyby1hbmQtc2V0dXAtNWE3NzozTGVhcm5pbmcgUnVzdCA6IDAxLSBJbnRybyBhbmQgU2V0dXAgLSBERVYgQ29tbXVuaXR5QqkBVGhlIEZvcm1hdCBhbmQgQXVkaWVuY2Ugb2YgdGhpcyBTZXJpZXM6IEkgd2lsbCBmb2xsb3cgbG9vc2VseSB0aGUgY29udGVudHMgb2YgJnF1b3Q7VGhlIDxiPlJ1c3QgUHJvZ3JhbW1pbmc8L2I-IExhbmd1YWdlLCAybmQgRWRpdGlvbiZxdW90OyBieSBTdGV2ZSBLbGFibmlrIGFuZCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "DEV Community",
+      "read_more_link": "https://dev.to/fadygrab/learning-rust-1-intro-and-setup-5a77#:~:text=The%20Format%20and%20Audience%20of,great%20book%20by%20the%20way!)."
+    },
+    {
+      "position": 4,
+      "title": "Rust Programming Tutorial",
+      "link": "https://www.youtube.com/playlist?list=PLDbRgZ0OOEpUkWDGqp91ODn0dk7LPBAUL",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.youtube.com/playlist%3Flist%3DPLDbRgZ0OOEpUkWDGqp91ODn0dk7LPBAUL&sa=U&ved=2ahUKEwji0Nqjz82YAxVhGlkFHSl-CX0QFnoECEIQAQ&usg=AOvVaw2FRDwuOX5QR2O_OqtNW5tf",
+      "displayed_link": "25.2K+ followers",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "Learn Rust Programming in these videos! We will cover the fundamental concepts behind the Rust language, such as control flow statements, variables, ...",
+      "snippet_highlighted_words": [
+        "Rust Programming"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Learn Rust Programming in these videos! We will cover the fundamental concepts behind the Rust language, such as control flow statements, variables, ...",
+          "source_info_link": "https://www.youtube.com/playlist?list=PLDbRgZ0OOEpUkWDGqp91ODn0dk7LPBAUL",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkhodHRwczovL3d3dy55b3V0dWJlLmNvbS9wbGF5bGlzdD9saXN0PVBMRGJSZ1owT09FcFVrV0RHcXA5MU9EbjBkazdMUEJBVUwSBBoCCAAalwMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDxAggAEAAYACAAKgsKBHJ1c3QV6GnTQCoSCgtwcm9ncmFtbWluZxX0s5ZAKikKCHR1dG9yaWFsFX5HoEAaBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFsczJIaHR0cHM6Ly93d3cueW91dHViZS5jb20vcGxheWxpc3Q_bGlzdD1QTERiUmdaME9PRXBVa1dER3FwOTFPRG4wZGs3TFBCQVVMOio8Yj5SdXN0IFByb2dyYW1taW5nIFR1dG9yaWFsPC9iPiAtIFlvdVR1YmVCpAFMZWFybiA8Yj5SdXN0IFByb2dyYW1taW5nPC9iPiBpbiB0aGVzZSB2aWRlb3MhIFdlIHdpbGwgY292ZXIgdGhlIGZ1bmRhbWVudGFsIGNvbmNlcHRzIGJlaGluZCB0aGUgUnVzdCBsYW5ndWFnZSwgc3VjaCBhcyBjb250cm9sIGZsb3cgc3RhdGVtZW50cywgdmFyaWFibGVzLCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkhodHRwczovL3d3dy55b3V0dWJlLmNvbS9wbGF5bGlzdD9saXN0PVBMRGJSZ1owT09FcFVrV0RHcXA5MU9EbjBkazdMUEJBVUwSBBoCCAAalwMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDxAggAEAAYACAAKgsKBHJ1c3QV6GnTQCoSCgtwcm9ncmFtbWluZxX0s5ZAKikKCHR1dG9yaWFsFX5HoEAaBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFsczJIaHR0cHM6Ly93d3cueW91dHViZS5jb20vcGxheWxpc3Q_bGlzdD1QTERiUmdaME9PRXBVa1dER3FwOTFPRG4wZGs3TFBCQVVMOio8Yj5SdXN0IFByb2dyYW1taW5nIFR1dG9yaWFsPC9iPiAtIFlvdVR1YmVCpAFMZWFybiA8Yj5SdXN0IFByb2dyYW1taW5nPC9iPiBpbiB0aGVzZSB2aWRlb3MhIFdlIHdpbGwgY292ZXIgdGhlIGZ1bmRhbWVudGFsIGNvbmNlcHRzIGJlaGluZCB0aGUgUnVzdCBsYW5ndWFnZSwgc3VjaCBhcyBjb250cm9sIGZsb3cgc3RhdGVtZW50cywgdmFyaWFibGVzLCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "YouTube · Trevor Sullivan",
+      "read_more_link": "https://www.youtube.com/playlist?list=PLDbRgZ0OOEpUkWDGqp91ODn0dk7LPBAUL#:~:text=Play%20all"
+    },
+    {
+      "position": 5,
+      "title": "Tour of Rust - Let's go on an adventure!",
+      "link": "https://tourofrust.com/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://tourofrust.com/&sa=U&ved=2ahUKEwji0Nqjz82YAxVhGlkFHSl-CX0QFnoECDMQAQ&usg=AOvVaw1_8v7N0FRk234WZreCupkZ",
+      "displayed_link": "https://tourofrust.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAABHVBMVEX8-PD__fX___j59O_OycWzsaevr6G9urTg29f___mQi29dZACGewC1eAC9dQC5dwCseQB7bwBhaR2LhGtvcACLhwTZcwv_YgDsbACeegBnbDPs5-RtZjOEihGhgxX_ZAD8ZADLeAB_gACXhRZmaCePiWeAiQr_ZgCUhACYk4H___9vbSiagwn_dTTCfWXFRgDkoYiqOQDBawy5inbBhnBwWxTqwbUAAADmWgHhlXhZREbBSwemRQCjopS0Y0C2TwptLSZwU1AuAADPUAOPLQCGc3ChPgneUQJvc0QXAABaFwYkAAA4AAY7PgCyj4CYUQB5JwX_aADx8uyHa1-0Sxx0ZxJwfxmOcRSXQgx4UjKZlJF8OBOnalHCNACDfE8LEEXiAAABSklEQVR4AWKgA2AE0EEOCA7EUACdqbOsUyflr23btu9_iyKzxovzwn_nbyMSS6QymVyBfnukeHh8en55VarU0p9WrNHq9JhhMJrM3zSyWG0EUwbB9sevlpc7nEwJ4BfXl40it8eAgQnWYK9P9K5E_kAwFI4wG43dGhJ_NAtOkQgnU69pfyYLFOf8-QLQbKFYYreiMsa48lKt1RsA0GzV2zfZ6HQRe4wkQkjlOdLrQ6NOsoNhFihtdEbCjWMKZOLEtzo7JUDh5qAww-P7uSiGs2Wfx0Aom2eQQiUmYZfOW43FcmX78k_ASk8ACdFZQnHWWRspfqetXDveAjzvQAHIymo1vtj1er39ZZPdNnf-t392IAZ4H3DorAKeyuzQkQs7-eNpH2lzSOJzn--4S_LKaV9EwlYkEokQx_G8CDF4XjRHEp77H567bhACAPjnNdhfRsR-AAAAAElFTkSuQmCC.png",
+      "snippet": "Welcome to the Tour of Rust. This is meant to be a step by step guide through the features of the Rust programming language.",
+      "snippet_highlighted_words": [
+        "guide",
+        "Rust programming"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Welcome to the Tour of Rust. This is meant to be a step by step guide through the features of the Rust programming language.",
+          "source_info_link": "https://tourofrust.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAABHVBMVEX8-PD__fX___j59O_OycWzsaevr6G9urTg29f___mQi29dZACGewC1eAC9dQC5dwCseQB7bwBhaR2LhGtvcACLhwTZcwv_YgDsbACeegBnbDPs5-RtZjOEihGhgxX_ZAD8ZADLeAB_gACXhRZmaCePiWeAiQr_ZgCUhACYk4H___9vbSiagwn_dTTCfWXFRgDkoYiqOQDBawy5inbBhnBwWxTqwbUAAADmWgHhlXhZREbBSwemRQCjopS0Y0C2TwptLSZwU1AuAADPUAOPLQCGc3ChPgneUQJvc0QXAABaFwYkAAA4AAY7PgCyj4CYUQB5JwX_aADx8uyHa1-0Sxx0ZxJwfxmOcRSXQgx4UjKZlJF8OBOnalHCNACDfE8LEEXiAAABSklEQVR4AWKgA2AE0EEOCA7EUACdqbOsUyflr23btu9_iyKzxovzwn_nbyMSS6QymVyBfnukeHh8en55VarU0p9WrNHq9JhhMJrM3zSyWG0EUwbB9sevlpc7nEwJ4BfXl40it8eAgQnWYK9P9K5E_kAwFI4wG43dGhJ_NAtOkQgnU69pfyYLFOf8-QLQbKFYYreiMsa48lKt1RsA0GzV2zfZ6HQRe4wkQkjlOdLrQ6NOsoNhFihtdEbCjWMKZOLEtzo7JUDh5qAww-P7uSiGs2Wfx0Aom2eQQiUmYZfOW43FcmX78k_ASk8ACdFZQnHWWRspfqetXDveAjzvQAHIymo1vtj1er39ZZPdNnf-t392IAZ4H3DorAKeyuzQkQs7-eNpH2lzSOJzn--4S_LKaV9EwlYkEokQx_G8CDF4XjRHEp77H567bhACAPjnNdhfRsR-AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChdodHRwczovL3RvdXJvZnJ1c3QuY29tLxIEGgIIABrOAhICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKgCCAAQABgAIAAqCwoEcnVzdBW5-5lAKhIKC3Byb2dyYW1taW5nFfdDXz8qKQoIdHV0b3JpYWwVAAAAABoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMhdodHRwczovL3RvdXJvZnJ1c3QuY29tLzosVG91ciBvZiBSdXN0IC0gTGV0JiMzOTtzIGdvIG9uIGFuIGFkdmVudHVyZSFCigFXZWxjb21lIHRvIHRoZSBUb3VyIG9mIFJ1c3QuIFRoaXMgaXMgbWVhbnQgdG8gYmUgYSBzdGVwIGJ5IHN0ZXAgPGI-Z3VpZGU8L2I-IHRocm91Z2ggdGhlIGZlYXR1cmVzIG9mIHRoZSA8Yj5SdXN0IHByb2dyYW1taW5nPC9iPiBsYW5ndWFnZS4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChdodHRwczovL3RvdXJvZnJ1c3QuY29tLxIEGgIIABrOAhICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKgCCAAQABgAIAAqCwoEcnVzdBW5-5lAKhIKC3Byb2dyYW1taW5nFfdDXz8qKQoIdHV0b3JpYWwVAAAAABoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzMhdodHRwczovL3RvdXJvZnJ1c3QuY29tLzosVG91ciBvZiBSdXN0IC0gTGV0JiMzOTtzIGdvIG9uIGFuIGFkdmVudHVyZSFCigFXZWxjb21lIHRvIHRoZSBUb3VyIG9mIFJ1c3QuIFRoaXMgaXMgbWVhbnQgdG8gYmUgYSBzdGVwIGJ5IHN0ZXAgPGI-Z3VpZGU8L2I-IHRocm91Z2ggdGhlIGZlYXR1cmVzIG9mIHRoZSA8Yj5SdXN0IHByb2dyYW1taW5nPC9iPiBsYW5ndWFnZS4iAhABSABYAGgA",
+      "source": "Tour of Rust"
+    },
+    {
+      "position": 6,
+      "title": "The Rust Programming Language: What's Different About This ...",
+      "link": "https://rust-book.cs.brown.edu/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://rust-book.cs.brown.edu/&sa=U&ved=2ahUKEwji0Nqjz82YAxVhGlkFHSl-CX0QFnoECDcQAQ&usg=AOvVaw1wHD00-5M0mHvpyxQ6aSF-",
+      "displayed_link": "https://rust-book.cs.brown.edu",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAdCAAAAADu9TFbAAABO0lEQVR4AW3QEZDzUBRA4aN1XSv8UK7EfuxU4jPlSqhYi9eCpVglEirFpxCHYCgWfnAW7mTa3c1n986Zd2ceBsfssNv-dFVFw5a_io-gZ81H8I8V2Tu4E8YBqD3GdH8Hj9gcnCE3Lfk7OMemeSZIzTOmjRavCBIh5dLfplNMN93sIyhj8188jxsJvSMbVFuWC5hoOoLeuRAPhOFEujDGBS66p0O1YE3nDAlVwq6qqgsLtOEoakOo7brkgXDSnIeoBOYW8EVoTTCJ3gl7c2DultyOnZ_BIwGZ5-VPLKgU3RPmB2T2hFphUBwIB4fXZE1gtAcV8yUoy-uRxZeWlCodq24KvcqFVYMDqHJlTaYVhSoZK74m3dGpAq_5t6ROkFQp6FxTk6vKANem_eMGbQQ-WZcbgU7XLZtf2NeGb7AdbjbpC9kqAAAAAElFTkSuQmCC.png",
+      "snippet": "This book is an experimental fork of The Rust Programming Language created by researchers at the Cognitive Engineering Lab at Brown University. If you're ...",
+      "snippet_highlighted_words": [
+        "Rust Programming"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This book is an experimental fork of The Rust Programming Language created by researchers at the Cognitive Engineering Lab at Brown University. If you're ...",
+          "source_info_link": "https://rust-book.cs.brown.edu/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAdCAAAAADu9TFbAAABO0lEQVR4AW3QEZDzUBRA4aN1XSv8UK7EfuxU4jPlSqhYi9eCpVglEirFpxCHYCgWfnAW7mTa3c1n986Zd2ceBsfssNv-dFVFw5a_io-gZ81H8I8V2Tu4E8YBqD3GdH8Hj9gcnCE3Lfk7OMemeSZIzTOmjRavCBIh5dLfplNMN93sIyhj8188jxsJvSMbVFuWC5hoOoLeuRAPhOFEujDGBS66p0O1YE3nDAlVwq6qqgsLtOEoakOo7brkgXDSnIeoBOYW8EVoTTCJ3gl7c2DultyOnZ_BIwGZ5-VPLKgU3RPmB2T2hFphUBwIB4fXZE1gtAcV8yUoy-uRxZeWlCodq24KvcqFVYMDqHJlTaYVhSoZK74m3dGpAq_5t6ROkFQp6FxTk6vKANem_eMGbQQ-WZcbgU7XLZtf2NeGb7AdbjbpC9kqAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ch9odHRwczovL3J1c3QtYm9vay5jcy5icm93bi5lZHUvEgQaAggAGpYDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA8AIIABAAGAAgACoLCgRydXN0FfrMb0AqEgoLcHJvZ3JhbW1pbmcVRNw8QCopCgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyH2h0dHBzOi8vcnVzdC1ib29rLmNzLmJyb3duLmVkdS86SVRoZSA8Yj5SdXN0IFByb2dyYW1taW5nPC9iPiBMYW5ndWFnZTogV2hhdCYjMzk7cyBEaWZmZXJlbnQgQWJvdXQgVGhpcyAuLi5CrQFUaGlzIGJvb2sgaXMgYW4gZXhwZXJpbWVudGFsIGZvcmsgb2YgVGhlIDxiPlJ1c3QgUHJvZ3JhbW1pbmc8L2I-IExhbmd1YWdlIGNyZWF0ZWQgYnkgcmVzZWFyY2hlcnMgYXQgdGhlIENvZ25pdGl2ZSBFbmdpbmVlcmluZyBMYWIgYXQgQnJvd24gVW5pdmVyc2l0eS4gSWYgeW91JiMzOTtyZSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ch9odHRwczovL3J1c3QtYm9vay5jcy5icm93bi5lZHUvEgQaAggAGpYDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA8AIIABAAGAAgACoLCgRydXN0FfrMb0AqEgoLcHJvZ3JhbW1pbmcVRNw8QCopCgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyH2h0dHBzOi8vcnVzdC1ib29rLmNzLmJyb3duLmVkdS86SVRoZSA8Yj5SdXN0IFByb2dyYW1taW5nPC9iPiBMYW5ndWFnZTogV2hhdCYjMzk7cyBEaWZmZXJlbnQgQWJvdXQgVGhpcyAuLi5CrQFUaGlzIGJvb2sgaXMgYW4gZXhwZXJpbWVudGFsIGZvcmsgb2YgVGhlIDxiPlJ1c3QgUHJvZ3JhbW1pbmc8L2I-IExhbmd1YWdlIGNyZWF0ZWQgYnkgcmVzZWFyY2hlcnMgYXQgdGhlIENvZ25pdGl2ZSBFbmdpbmVlcmluZyBMYWIgYXQgQnJvd24gVW5pdmVyc2l0eS4gSWYgeW91JiMzOTtyZSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "Brown Rust Book",
+      "read_more_link": "https://rust-book.cs.brown.edu/#:~:text=This%20book%20is%20an%20experimental,from%20the%20original%20TRPL%20book."
+    },
+    {
+      "position": 7,
+      "title": "Rust Tutorial",
+      "link": "https://www.tutorialspoint.com/rust/index.htm",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.tutorialspoint.com/rust/index.htm&sa=U&ved=2ahUKEwji0Nqjz82YAxVhGlkFHSl-CX0QFnoECD0QAQ&usg=AOvVaw0Js7cIlIVJKuoJ1WSoR-uc",
+      "displayed_link": "https://www.tutorialspoint.com › rust",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAM1BMVEX____P6dDD5MSIyYpYtFtAqUS337nb79xkuWdwv3Pn9OhMrlB8xH-f1KHz-vOr2a2Uz5YQtVf0AAAA9klEQVR4AYXTUXKFIAwF0BshakDQ_a-2UMPcwmun5wtJzISgmEmDv2wh6rcYNnzaW5Tijtlx6sLS9HrWD3kD41P1K_hqhzt0OItU4FZ3AF1l_RtdUBcrn1-Cjud50CQlrBtpLmCj5Wj6CgC8g9IIuqdvp6hdBsT7AQbTyqMLCms5zWg2L4ywDAXyPpi_OBanmb1Jd98uNvoeCaxyKS0JCV1eEgJviWOigMI1b5YKZGnh0YkAeb7cc4pnAIHrbm2BXV0-pkkCS9zoyhR_fn5R4jeldFZ-k0xY4jy7rIO2CgxbHmM48u__VjINvrqtKQdWexT84wDRF_CPDm0EZ0BKAAAAAElFTkSuQmCC.png",
+      "snippet": "This tutorial adopts a simple and practical approach to describe the concepts of Rust programming. This Rust Tutorial is based on the Latest Rust 1.94.1 ...",
+      "snippet_highlighted_words": [
+        "tutorial",
+        "Rust programming",
+        "Tutorial"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This tutorial adopts a simple and practical approach to describe the concepts of Rust programming. This Rust Tutorial is based on the Latest Rust 1.94.1 ...",
+          "source_info_link": "https://www.tutorialspoint.com/rust/index.htm",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAM1BMVEX____P6dDD5MSIyYpYtFtAqUS337nb79xkuWdwv3Pn9OhMrlB8xH-f1KHz-vOr2a2Uz5YQtVf0AAAA9klEQVR4AYXTUXKFIAwF0BshakDQ_a-2UMPcwmun5wtJzISgmEmDv2wh6rcYNnzaW5Tijtlx6sLS9HrWD3kD41P1K_hqhzt0OItU4FZ3AF1l_RtdUBcrn1-Cjud50CQlrBtpLmCj5Wj6CgC8g9IIuqdvp6hdBsT7AQbTyqMLCms5zWg2L4ywDAXyPpi_OBanmb1Jd98uNvoeCaxyKS0JCV1eEgJviWOigMI1b5YKZGnh0YkAeb7cc4pnAIHrbm2BXV0-pkkCS9zoyhR_fn5R4jeldFZ-k0xY4jy7rIO2CgxbHmM48u__VjINvrqtKQdWexT84wDRF_CPDm0EZ0BKAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci1odHRwczovL3d3dy50dXRvcmlhbHNwb2ludC5jb20vcnVzdC9pbmRleC5odG0SBBoCCAAaiQMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDjAggAEAAYACAAKgsKBHJ1c3QVjBHhQCoSCgtwcm9ncmFtbWluZxUmTsw_KikKCHR1dG9yaWFsFX4nkUAaBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFsczItaHR0cHM6Ly93d3cudHV0b3JpYWxzcG9pbnQuY29tL3J1c3QvaW5kZXguaHRtOiVSdXN0IDxiPlR1dG9yaWFsPC9iPiAtIFR1dG9yaWFsc1BvaW50QrYBVGhpcyA8Yj50dXRvcmlhbDwvYj4gYWRvcHRzIGEgc2ltcGxlIGFuZCBwcmFjdGljYWwgYXBwcm9hY2ggdG8gZGVzY3JpYmUgdGhlIGNvbmNlcHRzIG9mIDxiPlJ1c3QgcHJvZ3JhbW1pbmc8L2I-LiBUaGlzIFJ1c3QgPGI-VHV0b3JpYWw8L2I-IGlzIGJhc2VkIG9uIHRoZSBMYXRlc3QgUnVzdCAxLjk0LjEmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci1odHRwczovL3d3dy50dXRvcmlhbHNwb2ludC5jb20vcnVzdC9pbmRleC5odG0SBBoCCAAaiQMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDjAggAEAAYACAAKgsKBHJ1c3QVjBHhQCoSCgtwcm9ncmFtbWluZxUmTsw_KikKCHR1dG9yaWFsFX4nkUAaBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFsczItaHR0cHM6Ly93d3cudHV0b3JpYWxzcG9pbnQuY29tL3J1c3QvaW5kZXguaHRtOiVSdXN0IDxiPlR1dG9yaWFsPC9iPiAtIFR1dG9yaWFsc1BvaW50QrYBVGhpcyA8Yj50dXRvcmlhbDwvYj4gYWRvcHRzIGEgc2ltcGxlIGFuZCBwcmFjdGljYWwgYXBwcm9hY2ggdG8gZGVzY3JpYmUgdGhlIGNvbmNlcHRzIG9mIDxiPlJ1c3QgcHJvZ3JhbW1pbmc8L2I-LiBUaGlzIFJ1c3QgPGI-VHV0b3JpYWw8L2I-IGlzIGJhc2VkIG9uIHRoZSBMYXRlc3QgUnVzdCAxLjk0LjEmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "TutorialsPoint",
+      "read_more_link": "https://www.tutorialspoint.com/rust/index.htm#:~:text=This%20tutorial%20adopts%20a%20simple,the%20Latest%20Rust%201.94.1%20version."
+    },
+    {
+      "position": 8,
+      "title": "How To Learn Rust in 2026 | The RustRover Blog",
+      "link": "https://blog.jetbrains.com/rust/2024/09/20/how-to-learn-rust/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://blog.jetbrains.com/rust/2024/09/20/how-to-learn-rust/&sa=U&ved=2ahUKEwji0Nqjz82YAxVhGlkFHSl-CX0QFnoECDQQAQ&usg=AOvVaw1oU349-Y8w5DugvLYNi8IV",
+      "displayed_link": "https://blog.jetbrains.com › RustRover",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAyVBMVEUAAABvAUCWAWCUAGiTAHGSAHqRAIKQAIuQAJWFAJPYAWX8AYX4AZP5AaL1Aa_zAb_yAc3wAdzvAer0Af_cAU39AWf1AXP0AYHtAbrsAcjpATX_Akz_AVn-AXaEAhBpARRlARhkAR5kASRjACliAC9iADVdADiKAVzoFxqSCRB2Fg3_KB6MFQ-fJRH_QB2dOhD_TB2MIg__WRydQhD_ZRyJKABdZGWenp5SUlKdSRD_cRxkcXSus7SeURD_fRu9URSDEgCTUg__jBsuyjvnAAAAqUlEQVR4AdWOsc4BURhEz-y_a390olIoRUTt9bXegFpBo-TawA4hbtz7Bk735WRmPn4KJceH8_suidCLknMuh5JO0FWDeVFEN6prd2wH_9vZ5lgf9r0mXJLaqda8mTjIfMuZYoVNtvlHxE-izK0Hfae1haJ1ozxZEGXtLFlKC4FWYDuQyI6uleAC2AfIklXoQznnftpBLm_VsW1b4y2QPrL0k7tdeMOv8gANjkgovcSivwAAAABJRU5ErkJggg.png",
+      "date": "Sep 20, 2024",
+      "snippet": "The Rust Programming Language is an official, regularly updated book for those learning Rust. It is known as The Book within the community. I ...",
+      "snippet_highlighted_words": [
+        "Rust Programming"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The Rust Programming Language is an official, regularly updated book for those learning Rust. It is known as The Book within the community. I ...",
+          "source_info_link": "https://blog.jetbrains.com/rust/2024/09/20/how-to-learn-rust/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAyVBMVEUAAABvAUCWAWCUAGiTAHGSAHqRAIKQAIuQAJWFAJPYAWX8AYX4AZP5AaL1Aa_zAb_yAc3wAdzvAer0Af_cAU39AWf1AXP0AYHtAbrsAcjpATX_Akz_AVn-AXaEAhBpARRlARhkAR5kASRjACliAC9iADVdADiKAVzoFxqSCRB2Fg3_KB6MFQ-fJRH_QB2dOhD_TB2MIg__WRydQhD_ZRyJKABdZGWenp5SUlKdSRD_cRxkcXSus7SeURD_fRu9URSDEgCTUg__jBsuyjvnAAAAqUlEQVR4AdWOsc4BURhEz-y_a390olIoRUTt9bXegFpBo-TawA4hbtz7Bk735WRmPn4KJceH8_suidCLknMuh5JO0FWDeVFEN6prd2wH_9vZ5lgf9r0mXJLaqda8mTjIfMuZYoVNtvlHxE-izK0Hfae1haJ1ozxZEGXtLFlKC4FWYDuQyI6uleAC2AfIklXoQznnftpBLm_VsW1b4y2QPrL0k7tdeMOv8gANjkgovcSivwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cj1odHRwczovL2Jsb2cuamV0YnJhaW5zLmNvbS9ydXN0LzIwMjQvMDkvMjAvaG93LXRvLWxlYXJuLXJ1c3QvEgQaAggAGokDEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA4wIIABAAGAAgACoLCgRydXN0FW-RoUAqEgoLcHJvZ3JhbW1pbmcVJmEMQCopCgh0dXRvcmlhbBVFsF4-GgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyPWh0dHBzOi8vYmxvZy5qZXRicmFpbnMuY29tL3J1c3QvMjAyNC8wOS8yMC9ob3ctdG8tbGVhcm4tcnVzdC86LkhvdyBUbyBMZWFybiBSdXN0IGluIDIwMjYgfCBUaGUgUnVzdFJvdmVyIEJsb2dCnQFUaGUgPGI-UnVzdCBQcm9ncmFtbWluZzwvYj4gTGFuZ3VhZ2UgaXMgYW4gb2ZmaWNpYWwsIHJlZ3VsYXJseSB1cGRhdGVkIGJvb2sgZm9yIHRob3NlIGxlYXJuaW5nIFJ1c3QuIEl0IGlzIGtub3duIGFzIFRoZSBCb29rIHdpdGhpbiB0aGUgY29tbXVuaXR5LiBJJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cj1odHRwczovL2Jsb2cuamV0YnJhaW5zLmNvbS9ydXN0LzIwMjQvMDkvMjAvaG93LXRvLWxlYXJuLXJ1c3QvEgQaAggAGokDEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA4wIIABAAGAAgACoLCgRydXN0FW-RoUAqEgoLcHJvZ3JhbW1pbmcVJmEMQCopCgh0dXRvcmlhbBVFsF4-GgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMyPWh0dHBzOi8vYmxvZy5qZXRicmFpbnMuY29tL3J1c3QvMjAyNC8wOS8yMC9ob3ctdG8tbGVhcm4tcnVzdC86LkhvdyBUbyBMZWFybiBSdXN0IGluIDIwMjYgfCBUaGUgUnVzdFJvdmVyIEJsb2dCnQFUaGUgPGI-UnVzdCBQcm9ncmFtbWluZzwvYj4gTGFuZ3VhZ2UgaXMgYW4gb2ZmaWNpYWwsIHJlZ3VsYXJseSB1cGRhdGVkIGJvb2sgZm9yIHRob3NlIGxlYXJuaW5nIFJ1c3QuIEl0IGlzIGtub3duIGFzIFRoZSBCb29rIHdpdGhpbiB0aGUgY29tbXVuaXR5LiBJJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "The JetBrains Blog",
+      "read_more_link": "https://blog.jetbrains.com/rust/2024/09/20/how-to-learn-rust/#:~:text=The%20Rust%20Programming%20Language%20is,as%20quizzes%2C%20visualizations%2C%20and%20exercises."
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Rust programming tutorial pdf",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDgI8vXPNh2bXB0gVt3WqpMAoPvlwg:1797069957680&q=Rust+programming+tutorial+pdf&sa=X&ved=2ahUKEwji0Nqjz82YAxVhGlkFHSl-CX0Q1QJ6BAgtEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Rust+programming+tutorial+pdf"
+    },
+    {
+      "block_position": 1,
+      "query": "Rust programming tutorial for beginners",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDgI8vXPNh2bXB0gVt3WqpMAoPvlwg:1797069957680&q=Rust+programming+tutorial+for+beginners&sa=X&ved=2ahUKEwji0Nqjz82YAxVhGlkFHSl-CX0Q1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Rust+programming+tutorial+for+beginners"
+    },
+    {
+      "block_position": 1,
+      "query": "Learn Rust programming",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDgI8vXPNh2bXB0gVt3WqpMAoPvlwg:1797069957680&q=Learn+Rust+programming&sa=X&ved=2ahUKEwji0Nqjz82YAxVhGlkFHSl-CX0Q1QJ6BAg_EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Learn+Rust+programming"
+    },
+    {
+      "block_position": 1,
+      "query": "The Rust Programming language",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDgI8vXPNh2bXB0gVt3WqpMAoPvlwg:1797069957680&q=The+Rust+Programming+language&sa=X&ved=2ahUKEwji0Nqjz82YAxVhGlkFHSl-CX0Q1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=The+Rust+Programming+language"
+    },
+    {
+      "block_position": 1,
+      "query": "Programming Rust book",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDgI8vXPNh2bXB0gVt3WqpMAoPvlwg:1797069957680&q=Programming+Rust+book&sa=X&ved=2ahUKEwji0Nqjz82YAxVhGlkFHSl-CX0Q1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Programming+Rust+book"
+    },
+    {
+      "block_position": 1,
+      "query": "Rust by example",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDgI8vXPNh2bXB0gVt3WqpMAoPvlwg:1797069957680&q=Rust+by+example&sa=X&ved=2ahUKEwji0Nqjz82YAxVhGlkFHSl-CX0Q1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Rust+by+example"
+    },
+    {
+      "block_position": 1,
+      "query": "The Rust Programming Language, 3rd Edition",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDgI8vXPNh2bXB0gVt3WqpMAoPvlwg:1797069957680&q=The+Rust+Programming+Language,+3rd+Edition&sa=X&ved=2ahUKEwji0Nqjz82YAxVhGlkFHSl-CX0Q1QJ6BAgyEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=The+Rust+Programming+Language%2C+3rd+Edition"
+    },
+    {
+      "block_position": 1,
+      "query": "Rust programming jobs",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDgI8vXPNh2bXB0gVt3WqpMAoPvlwg:1797069957680&q=Rust+programming+jobs&sa=X&ved=2ahUKEwji0Nqjz82YAxVhGlkFHSl-CX0Q1QJ6BAgwEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Rust+programming+jobs"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=%22Rust+programming%22+tutorial&sca_esv=41cc359b93103e37&hl=en&gl=us&sxsrf=AKL5yDgI8vXPNh2bXB0gVt3WqpMAoPvlwg:1797069957680&ei=hRwda6L6KOG05NoPqfyl6Ac&start=10&sa=N&sstk=AYl2yk8NEBACUsizP1oXr9D4s0HK8LroKEev8SplIYZDNAOdVooXk0JHWNQ7N4p9i05ll_CjRHbhlRi9t2BMecazBtoSNELwlhwjVw&ved=2ahUKEwji0Nqjz82YAxVhGlkFHSl-CX0Q8NMDegQIKhAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%22Rust+programming%22+tutorial&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%22Rust+programming%22+tutorial&start=10"
+  }
+}

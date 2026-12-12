@@ -1,0 +1,33 @@
+{
+  "id": "5ced01ca2dbb",
+  "title": "MCP tool pinning in C#: stop rug pulls before the tool call",
+  "subtitle": "MCP approvals bind to a tool name. Pin the full tool definition in .NET, open subscriptions/listen, and check fingerprints at call time.",
+  "author": "97a572f0075",
+  "publication_id": "*Self-Published*",
+  "published_at": "2026-12-10 18:01:02",
+  "last_modified_at": "2026-12-10 18:01:02",
+  "boosted_at": "",
+  "tags": [
+    "dotnet",
+    "csharp",
+    "model-context-protocol",
+    "ai-agent",
+    "cybersecurity"
+  ],
+  "topics": [
+    "programming"
+  ],
+  "claps": 0,
+  "voters": 0,
+  "word_count": 2733,
+  "responses_count": 0,
+  "reading_time": 10.863207547169813,
+  "url": "https://medium.com/@michaelmaurice410/mcp-tool-pinning-in-c-stop-rug-pulls-before-the-tool-call-5ced01ca2dbb",
+  "unique_slug": "mcp-tool-pinning-in-c-stop-rug-pulls-before-the-tool-call-5ced01ca2dbb",
+  "image_url": "https://miro.medium.com/1*k7F-C8HC1XUHr0mTrrSg0w.jpeg",
+  "lang": "en",
+  "is_series": false,
+  "is_locked": true,
+  "is_shortform": false,
+  "top_highlight": ""
+}

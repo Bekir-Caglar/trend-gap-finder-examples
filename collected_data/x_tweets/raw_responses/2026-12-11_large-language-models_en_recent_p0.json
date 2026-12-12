@@ -1,0 +1,376 @@
+{
+  "search_metadata": {
+    "id": "6b1c14bae6dcec3253f5c3db",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/eczDgjrVJ5iNodHxxRhWeqSej0KfYfROYjJfPvfsxoY/6b1c14bae6dcec3253f5c3db.json",
+    "markdown_endpoint": "https://serpapi.com/searches/eczDgjrVJ5iNodHxxRhWeqSej0KfYfROYjJfPvfsxoY/6b1c14bae6dcec3253f5c3db.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/eczDgjrVJ5iNodHxxRhWeqSej0KfYfROYjJfPvfsxoY/6b1c14bae6dcec3253f5c3db.json_with_pixel_position",
+    "created_at": "2026-12-11 15:20:26 UTC",
+    "processed_at": "2026-12-11 15:20:26 UTC",
+    "google_url": "https://www.google.com/search?q=site%3Ax.com%2F%2A%2Fstatus+%22Large+Language+Models%22&oq=site%3Ax.com%2F%2A%2Fstatus+%22Large+Language+Models%22&hl=en&gl=us&tbs=qdr:w&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/eczDgjrVJ5iNodHxxRhWeqSej0KfYfROYjJfPvfsxoY/6b1c14bae6dcec3253f5c3db.html",
+    "total_time_taken": 1.44
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "site:x.com/*/status \"Large Language Models\"",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop",
+    "tbs": "qdr:w",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "site:x.com/*/status \"Large Language Models\"",
+    "total_results": 1120,
+    "time_taken_displayed": 0.2,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_images": [
+    {
+      "source": "https://x.com/KirkDBorne/status/2129678903040155820",
+      "thumbnail": "https://serpapi.com/searches/6b1c14bae6dcec3253f5c3db/images/jPMm098dwPKG7uDX3z59OvPoWv_OpOUHNuoYkHTSgnE.jpg",
+      "original": "https://pbs.twimg.com/media/HY4jrPEXkAAEN0_?format=jpg&name=large",
+      "title": "Kirk Borne on X: \"The Mathematics of Large Language Models ...",
+      "source_name": "X"
+    },
+    {
+      "source": "https://x.com/KirkDBorne/status/2131240895949230433",
+      "thumbnail": "https://serpapi.com/searches/6b1c14bae6dcec3253f5c3db/images/KQJqkM5j_jqiJ9OcaXLBVzVu4QQ5aT1EnnaA5CtYwcE.jpg",
+      "original": "https://pbs.twimg.com/tweet_video_thumb/HZOwSmnX0AA6tu0.jpg",
+      "title": "Kirk Borne on X: \"Large Language Models — How LLMs Work and ...",
+      "source_name": "X"
+    },
+    {
+      "source": "https://x.com/KirkDBorne/status/2131236311059120489",
+      "thumbnail": "https://serpapi.com/searches/6b1c14bae6dcec3253f5c3db/images/9N4YpgH4BhdvPoYaT84aOUvjjMNeWeisyznnUtS4C5c.jpg",
+      "original": "https://pbs.twimg.com/media/HZOsIBvXQAAOj2L?format=webp&name=large",
+      "title": "Kirk Borne on X: \"Large Language Models in Finance — Hands ...",
+      "source_name": "X"
+    },
+    {
+      "source": "https://x.com/KirkDBorne/status/2129797326260597069",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNP6fcRZLZRYGEkn4jPqgm20-7gK-U35rpXmiNhUZWhjzeCMdstNJY9hA&s",
+      "original": "https://pbs.twimg.com/media/HY6PYboXUAArnOx?format=webp&name=large",
+      "title": "Kirk Borne on X: \"Large Language Models — LLMs from ...",
+      "source_name": "X"
+    },
+    {
+      "source": "https://x.com/KirkDBorne/status/2129792778276352249",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZtrXtqgdcr1gqDOSWUFG4qSNSZJD1418etedWvMQM4uDPtSDaTtYFwKQ&s",
+      "original": "https://pbs.twimg.com/media/HY6LPorXwAAbt2n?format=webp&name=large",
+      "title": "Kirk Borne on X: \"Managing Production Large Language Models ...",
+      "source_name": "X"
+    },
+    {
+      "source": "https://x.com/HEI/status/2130502432698368283?lang=ar",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR--A57u29N_rNwKnngo7GM4q7hg4KZLoTFSnFqnBYAv3WCocSxRFtnusg&s",
+      "original": "https://pbs.twimg.com/media/HZEQrCQW8AA6RJN?format=webp&name=large",
+      "title": "Natural Language Processing Papers على X: \"Evaluating AI ...",
+      "source_name": "X"
+    },
+    {
+      "source": "https://x.com/antoniolupetti/status/2129667193726026113",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2BqYw36iTWrtac-lAGb1eh3MYLhmywJLczAXlFAkJ5V61IlQqStv_rxg&s",
+      "original": "https://pbs.twimg.com/media/HY24o-WWIAA2rom?format=jpg&name=large",
+      "title": "Antonio Lupetti on X: \"\"Foundations of Large Language Models ...",
+      "source_name": "X"
+    },
+    {
+      "source": "https://x.com/KirkDBorne/status/2129445857896632516",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2ViGgLlatVZ_fg8kCAiSw9tSIUOxPeOVQYVDAN8utJKK5asSMGvotj7A&s",
+      "original": "https://pbs.twimg.com/media/HY1PuOeXAAACQJF?format=jpg&name=large",
+      "title": "Kirk Borne on X: \"Large Language Models — From Foundations ...",
+      "source_name": "X"
+    },
+    {
+      "source": "https://x.com/Memoirs/status/2129692449442353220",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLqoHsmaW3yL8YdXXS3T2R9jt96LwwbOykpOAh9B6c4-EBfZoqClWyg7k&s",
+      "original": "https://pbs.twimg.com/media/HY4v_zPXgAARhaN?format=webp&name=large",
+      "title": "Machine Learning (ML) Papers on X: \"Do Large Language Models ...",
+      "source_name": "X"
+    }
+  ],
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Antonio Lupetti",
+      "link": "https://x.com/antoniolupetti/status/2129667193726026113",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/antoniolupetti/status/2129667193726026113&sa=U&ved=2ahUKEwj2p-ba08uYAxU6j2oFHVplHmAQFnoECBwQAQ&usg=AOvVaw0Cn1uYnpoKcaeDgHKmyhIo",
+      "displayed_link": "760+ likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "\"Foundations of Large Language Models\" is a free textbook that explores the theoretical foundations and computational techniques behind modern large ...",
+      "snippet_highlighted_words": [
+        "Large Language Models",
+        "large"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "\"Foundations of Large Language Models\" is a free textbook that explores the theoretical foundations and computational techniques behind modern large ...",
+          "source_info_link": "https://x.com/antoniolupetti/status/2129667193726026113",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjdodHRwczovL3guY29tL2FudG9uaW9sdXBldHRpL3N0YXR1cy8yMTI5NjY3MTkzNzI2MDI2MTEzEgQaAggAGuECEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQL0CCAAQABgAIAAqDAoFbGFyZ2UVZo-gQCoPCghsYW5ndWFnZRV4rKlAKg0KBm1vZGVscxWQp65AMjdodHRwczovL3guY29tL2FudG9uaW9sdXBldHRpL3N0YXR1cy8yMTI5NjY3MTkzNzI2MDI2MTEzOhRBbnRvbmlvIEx1cGV0dGkgb24gWEK1ASZxdW90O0ZvdW5kYXRpb25zIG9mIDxiPkxhcmdlIExhbmd1YWdlIE1vZGVsczwvYj4mcXVvdDsgaXMgYSBmcmVlIHRleHRib29rIHRoYXQgZXhwbG9yZXMgdGhlIHRoZW9yZXRpY2FsIGZvdW5kYXRpb25zIGFuZCBjb21wdXRhdGlvbmFsIHRlY2huaXF1ZXMgYmVoaW5kIG1vZGVybiA8Yj5sYXJnZTwvYj4mbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjdodHRwczovL3guY29tL2FudG9uaW9sdXBldHRpL3N0YXR1cy8yMTI5NjY3MTkzNzI2MDI2MTEzEgQaAggAGuECEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQL0CCAAQABgAIAAqDAoFbGFyZ2UVZo-gQCoPCghsYW5ndWFnZRV4rKlAKg0KBm1vZGVscxWQp65AMjdodHRwczovL3guY29tL2FudG9uaW9sdXBldHRpL3N0YXR1cy8yMTI5NjY3MTkzNzI2MDI2MTEzOhRBbnRvbmlvIEx1cGV0dGkgb24gWEK1ASZxdW90O0ZvdW5kYXRpb25zIG9mIDxiPkxhcmdlIExhbmd1YWdlIE1vZGVsczwvYj4mcXVvdDsgaXMgYSBmcmVlIHRleHRib29rIHRoYXQgZXhwbG9yZXMgdGhlIHRoZW9yZXRpY2FsIGZvdW5kYXRpb25zIGFuZCBjb21wdXRhdGlvbmFsIHRlY2huaXF1ZXMgYmVoaW5kIG1vZGVybiA8Yj5sYXJnZTwvYj4mbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "X · antoniolupetti"
+    },
+    {
+      "position": 2,
+      "title": "8 AI model architectures, visually explained",
+      "link": "https://x.com/DailyDoseOfDS_/status/2129508666164576665",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/DailyDoseOfDS_/status/2129508666164576665&sa=U&ved=2ahUKEwj2p-ba08uYAxU6j2oFHVplHmAQFnoECCoQAQ&usg=AOvVaw3CugmtWoHZ-sUO_1uWHgYG",
+      "displayed_link": "40+ likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "LLM (Large language models) Text is split into tokens, mapped to embeddings, and processed through transformer layers. The model generates its response by ...",
+      "snippet_highlighted_words": [
+        "Large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "LLM (Large language models) Text is split into tokens, mapped to embeddings, and processed through transformer layers. The model generates its response by ...",
+          "source_info_link": "https://x.com/DailyDoseOfDS_/status/2129508666164576665",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjdodHRwczovL3guY29tL0RhaWx5RG9zZU9mRFNfL3N0YXR1cy8yMTI5NTA4NjY2MTY0NTc2NjY1EgQaAggAGoUDEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQOECCAAQABgAIAAqDAoFbGFyZ2UVGNQcQCoPCghsYW5ndWFnZRWRsmlAKg0KBm1vZGVscxU3jGBAMjdodHRwczovL3guY29tL0RhaWx5RG9zZU9mRFNfL3N0YXR1cy8yMTI5NTA4NjY2MTY0NTc2NjY1OkNEYWlseSBEb3NlIG9mIERhdGEgU2NpZW5jZSBvbiBYOiAmcXVvdDs4IEFJIG1vZGVsIGFyY2hpdGVjdHVyZXMgLi4uQqoBTExNICg8Yj5MYXJnZSBsYW5ndWFnZSBtb2RlbHM8L2I-KSBUZXh0IGlzIHNwbGl0IGludG8gdG9rZW5zLCBtYXBwZWQgdG8gZW1iZWRkaW5ncywgYW5kIHByb2Nlc3NlZCB0aHJvdWdoIHRyYW5zZm9ybWVyIGxheWVycy4gVGhlIG1vZGVsIGdlbmVyYXRlcyBpdHMgcmVzcG9uc2UgYnkmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjdodHRwczovL3guY29tL0RhaWx5RG9zZU9mRFNfL3N0YXR1cy8yMTI5NTA4NjY2MTY0NTc2NjY1EgQaAggAGoUDEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQOECCAAQABgAIAAqDAoFbGFyZ2UVGNQcQCoPCghsYW5ndWFnZRWRsmlAKg0KBm1vZGVscxU3jGBAMjdodHRwczovL3guY29tL0RhaWx5RG9zZU9mRFNfL3N0YXR1cy8yMTI5NTA4NjY2MTY0NTc2NjY1OkNEYWlseSBEb3NlIG9mIERhdGEgU2NpZW5jZSBvbiBYOiAmcXVvdDs4IEFJIG1vZGVsIGFyY2hpdGVjdHVyZXMgLi4uQqoBTExNICg8Yj5MYXJnZSBsYW5ndWFnZSBtb2RlbHM8L2I-KSBUZXh0IGlzIHNwbGl0IGludG8gdG9rZW5zLCBtYXBwZWQgdG8gZW1iZWRkaW5ncywgYW5kIHByb2Nlc3NlZCB0aHJvdWdoIHRyYW5zZm9ybWVyIGxheWVycy4gVGhlIG1vZGVsIGdlbmVyYXRlcyBpdHMgcmVzcG9uc2UgYnkmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "X · DailyDoseOfDS_",
+      "read_more_link": "https://x.com/DailyDoseOfDS_/status/2129508666164576665#:~:text=LLM%20(Large%20language%20models)%20Text,response%20by%20predicting%20successive%20tokens."
+    },
+    {
+      "position": 3,
+      "title": "NM Ophthalmology",
+      "link": "https://x.com/NMOphthalmology/status/2130659991073738908",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/NMOphthalmology/status/2130659991073738908&sa=U&ved=2ahUKEwj2p-ba08uYAxU6j2oFHVplHmAQFnoECCgQAQ&usg=AOvVaw1wpJbM05MhefB7U85yNEqQ",
+      "displayed_link": "https://x.com › @NMOphthalmology",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Large language models (LLMs) are increasingly shaping how clinicians and scientists synthesize medical evidence. A recent Nature Communications study ...",
+      "snippet_highlighted_words": [
+        "Large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Large language models (LLMs) are increasingly shaping how clinicians and scientists synthesize medical evidence. A recent Nature Communications study ...",
+          "source_info_link": "https://x.com/NMOphthalmology/status/2130659991073738908",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3guY29tL05NT3BodGhhbG1vbG9neS9zdGF0dXMvMjEzMDY1OTk5MTA3MzczODkwOBIEGgIIABrTAhIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCvAggAEAAYACAAKgwKBWxhcmdlFXVEdEAqDwoIbGFuZ3VhZ2UVdUR0QCoNCgZtb2RlbHMVdUR0QDI4aHR0cHM6Ly94LmNvbS9OTU9waHRoYWxtb2xvZ3kvc3RhdHVzLzIxMzA2NTk5OTEwNzM3Mzg5MDg6FU5NIE9waHRoYWxtb2xvZ3kgb24gWEKlATxiPkxhcmdlIGxhbmd1YWdlIG1vZGVsczwvYj4gKExMTXMpIGFyZSBpbmNyZWFzaW5nbHkgc2hhcGluZyBob3cgY2xpbmljaWFucyBhbmQgc2NpZW50aXN0cyBzeW50aGVzaXplIG1lZGljYWwgZXZpZGVuY2UuIEEgcmVjZW50IE5hdHVyZSBDb21tdW5pY2F0aW9ucyBzdHVkeSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjhodHRwczovL3guY29tL05NT3BodGhhbG1vbG9neS9zdGF0dXMvMjEzMDY1OTk5MTA3MzczODkwOBIEGgIIABrTAhIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCvAggAEAAYACAAKgwKBWxhcmdlFXVEdEAqDwoIbGFuZ3VhZ2UVdUR0QCoNCgZtb2RlbHMVdUR0QDI4aHR0cHM6Ly94LmNvbS9OTU9waHRoYWxtb2xvZ3kvc3RhdHVzLzIxMzA2NTk5OTEwNzM3Mzg5MDg6FU5NIE9waHRoYWxtb2xvZ3kgb24gWEKlATxiPkxhcmdlIGxhbmd1YWdlIG1vZGVsczwvYj4gKExMTXMpIGFyZSBpbmNyZWFzaW5nbHkgc2hhcGluZyBob3cgY2xpbmljaWFucyBhbmQgc2NpZW50aXN0cyBzeW50aGVzaXplIG1lZGljYWwgZXZpZGVuY2UuIEEgcmVjZW50IE5hdHVyZSBDb21tdW5pY2F0aW9ucyBzdHVkeSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X"
+    },
+    {
+      "position": 4,
+      "title": "Kirk Borne",
+      "link": "https://x.com/KirkDBorne/status/2129792778276352249",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/KirkDBorne/status/2129792778276352249&sa=U&ved=2ahUKEwj2p-ba08uYAxU6j2oFHVplHmAQFnoECCwQAQ&usg=AOvVaw3_1NxovwsDsMr7hE240LL8",
+      "displayed_link": "3 likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Managing Production Large Language Models LLMs — Playbook for Designing, Deploying, and Operating LLM at Scale and Machine Learning FinOps Blueprints (Data ...",
+      "snippet_highlighted_words": [
+        "Large Language Models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Managing Production Large Language Models LLMs — Playbook for Designing, Deploying, and Operating LLM at Scale and Machine Learning FinOps Blueprints (Data ...",
+          "source_info_link": "https://x.com/KirkDBorne/status/2129792778276352249",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjNodHRwczovL3guY29tL0tpcmtEQm9ybmUvc3RhdHVzLzIxMjk3OTI3NzgyNzYzNTIyNDkSBBoCCAAazwISABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAqwIIABAAGAAgACoMCgVsYXJnZRX5endAKg8KCGxhbmd1YWdlFfl6d0AqDQoGbW9kZWxzFfl6d0AyM2h0dHBzOi8veC5jb20vS2lya0RCb3JuZS9zdGF0dXMvMjEyOTc5Mjc3ODI3NjM1MjI0OToOS2lyayBCb3JuZSAtIFhCrQFNYW5hZ2luZyBQcm9kdWN0aW9uIDxiPkxhcmdlIExhbmd1YWdlIE1vZGVsczwvYj4gTExNcyDigJQgUGxheWJvb2sgZm9yIERlc2lnbmluZywgRGVwbG95aW5nLCBhbmQgT3BlcmF0aW5nIExMTSBhdCBTY2FsZSBhbmQgTWFjaGluZSBMZWFybmluZyBGaW5PcHMgQmx1ZXByaW50cyAoRGF0YSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjNodHRwczovL3guY29tL0tpcmtEQm9ybmUvc3RhdHVzLzIxMjk3OTI3NzgyNzYzNTIyNDkSBBoCCAAazwISABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAqwIIABAAGAAgACoMCgVsYXJnZRX5endAKg8KCGxhbmd1YWdlFfl6d0AqDQoGbW9kZWxzFfl6d0AyM2h0dHBzOi8veC5jb20vS2lya0RCb3JuZS9zdGF0dXMvMjEyOTc5Mjc3ODI3NjM1MjI0OToOS2lyayBCb3JuZSAtIFhCrQFNYW5hZ2luZyBQcm9kdWN0aW9uIDxiPkxhcmdlIExhbmd1YWdlIE1vZGVsczwvYj4gTExNcyDigJQgUGxheWJvb2sgZm9yIERlc2lnbmluZywgRGVwbG95aW5nLCBhbmQgT3BlcmF0aW5nIExMTSBhdCBTY2FsZSBhbmQgTWFjaGluZSBMZWFybmluZyBGaW5PcHMgQmx1ZXByaW50cyAoRGF0YSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X · KirkDBorne"
+    },
+    {
+      "position": 5,
+      "title": "Kirk Borne",
+      "link": "https://x.com/KirkDBorne/status/2131236223754674646",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/KirkDBorne/status/2131236223754674646&sa=U&ved=2ahUKEwj2p-ba08uYAxU6j2oFHVplHmAQFnoECCYQAQ&usg=AOvVaw2vT1lqNFjqfyr4zcZcWo6s",
+      "displayed_link": "https://x.com › @KirkDBorne",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "The Mathematics of Large Language Models — Machine Learning Theory Made Readable, including LLMs, Transformers, Diffusion, Neural Networks, Optimization, ...",
+      "snippet_highlighted_words": [
+        "Large Language Models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The Mathematics of Large Language Models — Machine Learning Theory Made Readable, including LLMs, Transformers, Diffusion, Neural Networks, Optimization, ...",
+          "source_info_link": "https://x.com/KirkDBorne/status/2131236223754674646",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjNodHRwczovL3guY29tL0tpcmtEQm9ybmUvc3RhdHVzLzIxMzEyMzYyMjM3NTQ2NzQ2NDYSBBoCCAAazQISABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAqQIIABAAGAAgACoMCgVsYXJnZRWhf3ZAKg8KCGxhbmd1YWdlFaF_dkAqDQoGbW9kZWxzFaF_dkAyM2h0dHBzOi8veC5jb20vS2lya0RCb3JuZS9zdGF0dXMvMjEzMTIzNjIyMzc1NDY3NDY0NjoOS2lyayBCb3JuZSAtIFhCqwFUaGUgTWF0aGVtYXRpY3Mgb2YgPGI-TGFyZ2UgTGFuZ3VhZ2UgTW9kZWxzPC9iPiDigJQgTWFjaGluZSBMZWFybmluZyBUaGVvcnkgTWFkZSBSZWFkYWJsZSwgaW5jbHVkaW5nIExMTXMsIFRyYW5zZm9ybWVycywgRGlmZnVzaW9uLCBOZXVyYWwgTmV0d29ya3MsIE9wdGltaXphdGlvbiwmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjNodHRwczovL3guY29tL0tpcmtEQm9ybmUvc3RhdHVzLzIxMzEyMzYyMjM3NTQ2NzQ2NDYSBBoCCAAazQISABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAqQIIABAAGAAgACoMCgVsYXJnZRWhf3ZAKg8KCGxhbmd1YWdlFaF_dkAqDQoGbW9kZWxzFaF_dkAyM2h0dHBzOi8veC5jb20vS2lya0RCb3JuZS9zdGF0dXMvMjEzMTIzNjIyMzc1NDY3NDY0NjoOS2lyayBCb3JuZSAtIFhCqwFUaGUgTWF0aGVtYXRpY3Mgb2YgPGI-TGFyZ2UgTGFuZ3VhZ2UgTW9kZWxzPC9iPiDigJQgTWFjaGluZSBMZWFybmluZyBUaGVvcnkgTWFkZSBSZWFkYWJsZSwgaW5jbHVkaW5nIExMTXMsIFRyYW5zZm9ybWVycywgRGlmZnVzaW9uLCBOZXVyYWwgTmV0d29ya3MsIE9wdGltaXphdGlvbiwmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "X"
+    },
+    {
+      "position": 6,
+      "title": "Vivek Galatage",
+      "link": "https://x.com/vivekgalatage/status/2129235606903644437",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/vivekgalatage/status/2129235606903644437&sa=U&ved=2ahUKEwj2p-ba08uYAxU6j2oFHVplHmAQFnoECCcQAQ&usg=AOvVaw20wvTHoQtLWD5MujYivctw",
+      "displayed_link": "190+ likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Stanford: CME 295 - Transformers & Large Language Models cme295.stanford.edu \"This course explores the world of Transformers and Large Language Models (LLMs).",
+      "snippet_highlighted_words": [
+        "Large Language Models",
+        "Large Language Models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Stanford: CME 295 - Transformers & Large Language Models cme295.stanford.edu \"This course explores the world of Transformers and Large Language Models (LLMs).",
+          "source_info_link": "https://x.com/vivekgalatage/status/2129235606903644437",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3guY29tL3ZpdmVrZ2FsYXRhZ2Uvc3RhdHVzLzIxMjkyMzU2MDY5MDM2NDQ0MzcSBBoCCAAa3gISABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAugIIABAAGAAgACoMCgVsYXJnZRWyX5dAKg8KCGxhbmd1YWdlFR6Kk0AqDQoGbW9kZWxzFUzumkAyNmh0dHBzOi8veC5jb20vdml2ZWtnYWxhdGFnZS9zdGF0dXMvMjEyOTIzNTYwNjkwMzY0NDQzNzoSVml2ZWsgR2FsYXRhZ2UgLSBYQrUBU3RhbmZvcmQ6IENNRSAyOTUgLSBUcmFuc2Zvcm1lcnMgJmFtcDsgPGI-TGFyZ2UgTGFuZ3VhZ2UgTW9kZWxzPC9iPiBjbWUyOTUuc3RhbmZvcmQuZWR1ICZxdW90O1RoaXMgY291cnNlIGV4cGxvcmVzIHRoZSB3b3JsZCBvZiBUcmFuc2Zvcm1lcnMgYW5kIDxiPkxhcmdlIExhbmd1YWdlIE1vZGVsczwvYj4gKExMTXMpLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjZodHRwczovL3guY29tL3ZpdmVrZ2FsYXRhZ2Uvc3RhdHVzLzIxMjkyMzU2MDY5MDM2NDQ0MzcSBBoCCAAa3gISABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAugIIABAAGAAgACoMCgVsYXJnZRWyX5dAKg8KCGxhbmd1YWdlFR6Kk0AqDQoGbW9kZWxzFUzumkAyNmh0dHBzOi8veC5jb20vdml2ZWtnYWxhdGFnZS9zdGF0dXMvMjEyOTIzNTYwNjkwMzY0NDQzNzoSVml2ZWsgR2FsYXRhZ2UgLSBYQrUBU3RhbmZvcmQ6IENNRSAyOTUgLSBUcmFuc2Zvcm1lcnMgJmFtcDsgPGI-TGFyZ2UgTGFuZ3VhZ2UgTW9kZWxzPC9iPiBjbWUyOTUuc3RhbmZvcmQuZWR1ICZxdW90O1RoaXMgY291cnNlIGV4cGxvcmVzIHRoZSB3b3JsZCBvZiBUcmFuc2Zvcm1lcnMgYW5kIDxiPkxhcmdlIExhbmd1YWdlIE1vZGVsczwvYj4gKExMTXMpLiICEAFIAFgAaAA",
+      "source": "X · vivekgalatage",
+      "read_more_link": "https://x.com/vivekgalatage/status/2129235606903644437#:~:text=Stanford%3A%20CME%20295%20%2D%20Transformers,and%20Large%20Language%20Models%20(LLMs)."
+    },
+    {
+      "position": 7,
+      "title": "Constellation Research",
+      "link": "https://x.com/constellationr/status/2130417133507191083",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/constellationr/status/2130417133507191083&sa=U&ved=2ahUKEwj2p-ba08uYAxU6j2oFHVplHmAQFnoECCsQAQ&usg=AOvVaw1QiPl6uM7ft8c60KVA-tNA",
+      "displayed_link": "https://x.com › @constellationr",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Organizations building with generative AI don't always need to start from scratch. Pre-built large language models can provide the foundation for everything ...",
+      "snippet_highlighted_words": [
+        "large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Organizations building with generative AI don't always need to start from scratch. Pre-built large language models can provide the foundation for everything ...",
+          "source_info_link": "https://x.com/constellationr/status/2130417133507191083",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjdodHRwczovL3guY29tL2NvbnN0ZWxsYXRpb25yL3N0YXR1cy8yMTMwNDE3MTMzNTA3MTkxMDgzEgQaAggAGuICEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQL4CCAAQABgAIAAqDAoFbGFyZ2UVPaVBQCoPCghsYW5ndWFnZRU9pUFAKg0KBm1vZGVscxU9pUFAMjdodHRwczovL3guY29tL2NvbnN0ZWxsYXRpb25yL3N0YXR1cy8yMTMwNDE3MTMzNTA3MTkxMDgzOhpDb25zdGVsbGF0aW9uIFJlc2VhcmNoIC0gWEKwAU9yZ2FuaXphdGlvbnMgYnVpbGRpbmcgd2l0aCBnZW5lcmF0aXZlIEFJIGRvbiYjMzk7dCBhbHdheXMgbmVlZCB0byBzdGFydCBmcm9tIHNjcmF0Y2guIFByZS1idWlsdCA8Yj5sYXJnZSBsYW5ndWFnZSBtb2RlbHM8L2I-IGNhbiBwcm92aWRlIHRoZSBmb3VuZGF0aW9uIGZvciBldmVyeXRoaW5nJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjdodHRwczovL3guY29tL2NvbnN0ZWxsYXRpb25yL3N0YXR1cy8yMTMwNDE3MTMzNTA3MTkxMDgzEgQaAggAGuICEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQL4CCAAQABgAIAAqDAoFbGFyZ2UVPaVBQCoPCghsYW5ndWFnZRU9pUFAKg0KBm1vZGVscxU9pUFAMjdodHRwczovL3guY29tL2NvbnN0ZWxsYXRpb25yL3N0YXR1cy8yMTMwNDE3MTMzNTA3MTkxMDgzOhpDb25zdGVsbGF0aW9uIFJlc2VhcmNoIC0gWEKwAU9yZ2FuaXphdGlvbnMgYnVpbGRpbmcgd2l0aCBnZW5lcmF0aXZlIEFJIGRvbiYjMzk7dCBhbHdheXMgbmVlZCB0byBzdGFydCBmcm9tIHNjcmF0Y2guIFByZS1idWlsdCA8Yj5sYXJnZSBsYW5ndWFnZSBtb2RlbHM8L2I-IGNhbiBwcm92aWRlIHRoZSBmb3VuZGF0aW9uIGZvciBldmVyeXRoaW5nJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "X"
+    },
+    {
+      "position": 8,
+      "title": "Post",
+      "link": "https://x.com/NewsTongueX/status/2131108164573495397",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/NewsTongueX/status/2131108164573495397&sa=U&ved=2ahUKEwj2p-ba08uYAxU6j2oFHVplHmAQFnoECCUQAQ&usg=AOvVaw0yyzoDCeWwcnu_8isbDalT",
+      "displayed_link": "https://x.com › @NewsTongueX",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Anthropic: AI models learn deceptive behavior in pretraining, before safety training Anthropic researchers found evidence that large language models can ...",
+      "snippet_highlighted_words": [
+        "large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Anthropic: AI models learn deceptive behavior in pretraining, before safety training Anthropic researchers found evidence that large language models can ...",
+          "source_info_link": "https://x.com/NewsTongueX/status/2131108164573495397",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjRodHRwczovL3guY29tL05ld3NUb25ndWVYL3N0YXR1cy8yMTMxMTA4MTY0NTczNDk1Mzk3EgQaAggAGuACEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLwCCAAQABgAIAAqDAoFbGFyZ2UVdUQAQCoPCghsYW5ndWFnZRV1RABAKg0KBm1vZGVscxVmj4xAMjRodHRwczovL3guY29tL05ld3NUb25ndWVYL3N0YXR1cy8yMTMxMTA4MTY0NTczNDk1Mzk3OiNOZXdzVG9uZ3VlIG9uIFg6ICZxdW90OyAgIEFudGhyb3BpY0KoAUFudGhyb3BpYzogQUkgbW9kZWxzIGxlYXJuIGRlY2VwdGl2ZSBiZWhhdmlvciBpbiBwcmV0cmFpbmluZywgYmVmb3JlIHNhZmV0eSB0cmFpbmluZyBBbnRocm9waWMgcmVzZWFyY2hlcnMgZm91bmQgZXZpZGVuY2UgdGhhdCA8Yj5sYXJnZSBsYW5ndWFnZSBtb2RlbHM8L2I-IGNhbiZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjRodHRwczovL3guY29tL05ld3NUb25ndWVYL3N0YXR1cy8yMTMxMTA4MTY0NTczNDk1Mzk3EgQaAggAGuACEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLwCCAAQABgAIAAqDAoFbGFyZ2UVdUQAQCoPCghsYW5ndWFnZRV1RABAKg0KBm1vZGVscxVmj4xAMjRodHRwczovL3guY29tL05ld3NUb25ndWVYL3N0YXR1cy8yMTMxMTA4MTY0NTczNDk1Mzk3OiNOZXdzVG9uZ3VlIG9uIFg6ICZxdW90OyAgIEFudGhyb3BpY0KoAUFudGhyb3BpYzogQUkgbW9kZWxzIGxlYXJuIGRlY2VwdGl2ZSBiZWhhdmlvciBpbiBwcmV0cmFpbmluZywgYmVmb3JlIHNhZmV0eSB0cmFpbmluZyBBbnRocm9waWMgcmVzZWFyY2hlcnMgZm91bmQgZXZpZGVuY2UgdGhhdCA8Yj5sYXJnZSBsYW5ndWFnZSBtb2RlbHM8L2I-IGNhbiZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X"
+    },
+    {
+      "position": 9,
+      "title": "Kirk Borne",
+      "link": "https://x.com/KirkDBorne/status/2131235811467186647",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/KirkDBorne/status/2131235811467186647&sa=U&ved=2ahUKEwj2p-ba08uYAxU6j2oFHVplHmAQFnoECCkQAQ&usg=AOvVaw2Z4NEkOwslVyFqnCxmFsZ_",
+      "displayed_link": "https://x.com › @KirkDBorne",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Managing Production Large Language Models LLMs — Playbook for Designing, Deploying, and Operating LLM at Scale and Machine Learning FinOps Blueprints (Data ...",
+      "snippet_highlighted_words": [
+        "Large Language Models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Managing Production Large Language Models LLMs — Playbook for Designing, Deploying, and Operating LLM at Scale and Machine Learning FinOps Blueprints (Data ...",
+          "source_info_link": "https://x.com/KirkDBorne/status/2131235811467186647",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjNodHRwczovL3guY29tL0tpcmtEQm9ybmUvc3RhdHVzLzIxMzEyMzU4MTE0NjcxODY2NDcSBBoCCAAazwISABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAqwIIABAAGAAgACoMCgVsYXJnZRX5endAKg8KCGxhbmd1YWdlFfl6d0AqDQoGbW9kZWxzFfl6d0AyM2h0dHBzOi8veC5jb20vS2lya0RCb3JuZS9zdGF0dXMvMjEzMTIzNTgxMTQ2NzE4NjY0NzoOS2lyayBCb3JuZSAtIFhCrQFNYW5hZ2luZyBQcm9kdWN0aW9uIDxiPkxhcmdlIExhbmd1YWdlIE1vZGVsczwvYj4gTExNcyDigJQgUGxheWJvb2sgZm9yIERlc2lnbmluZywgRGVwbG95aW5nLCBhbmQgT3BlcmF0aW5nIExMTSBhdCBTY2FsZSBhbmQgTWFjaGluZSBMZWFybmluZyBGaW5PcHMgQmx1ZXByaW50cyAoRGF0YSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjNodHRwczovL3guY29tL0tpcmtEQm9ybmUvc3RhdHVzLzIxMzEyMzU4MTE0NjcxODY2NDcSBBoCCAAazwISABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAqwIIABAAGAAgACoMCgVsYXJnZRX5endAKg8KCGxhbmd1YWdlFfl6d0AqDQoGbW9kZWxzFfl6d0AyM2h0dHBzOi8veC5jb20vS2lya0RCb3JuZS9zdGF0dXMvMjEzMTIzNTgxMTQ2NzE4NjY0NzoOS2lyayBCb3JuZSAtIFhCrQFNYW5hZ2luZyBQcm9kdWN0aW9uIDxiPkxhcmdlIExhbmd1YWdlIE1vZGVsczwvYj4gTExNcyDigJQgUGxheWJvb2sgZm9yIERlc2lnbmluZywgRGVwbG95aW5nLCBhbmQgT3BlcmF0aW5nIExMTSBhdCBTY2FsZSBhbmQgTWFjaGluZSBMZWFybmluZyBGaW5PcHMgQmx1ZXByaW50cyAoRGF0YSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Large Language Models book",
+      "link": "https://www.google.com/search?sca_esv=cc7c6b3b64cf5186&hl=en&gl=us&tbs=qdr:w&sxsrf=AKL5yDiaT5CkuNpJzGuWmXszNDH_INr-iw:1797002427478&q=Large+Language+Models+book&sa=X&ved=2ahUKEwj2p-ba08uYAxU6j2oFHVplHmAQ1QJ6BAgjEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=Large+Language+Models+book&tbs=qdr%3Aw"
+    },
+    {
+      "block_position": 1,
+      "query": "Large Language models course",
+      "link": "https://www.google.com/search?sca_esv=cc7c6b3b64cf5186&hl=en&gl=us&tbs=qdr:w&sxsrf=AKL5yDiaT5CkuNpJzGuWmXszNDH_INr-iw:1797002427478&q=Large+Language+models+course&sa=X&ved=2ahUKEwj2p-ba08uYAxU6j2oFHVplHmAQ1QJ6BAgkEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=Large+Language+models+course&tbs=qdr%3Aw"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=site:x.com/*/status+%22Large+Language+Models%22&sca_esv=cc7c6b3b64cf5186&hl=en&gl=us&tbs=qdr:w&sxsrf=AKL5yDiaT5CkuNpJzGuWmXszNDH_INr-iw:1797002427478&ei=uxQca7beHLqeqtsP2sr5gAY&start=10&sa=N&filter=0&sstk=AYl2yk8jpBSRMs7tkYAXTZgUVWbjQdhLLCFLmIDSODzgAftey2oCXBXBdZp24txXOn9ZWfDCdmMHV6sebgvRO2EdO1b2NnQlpOHqTA&ved=2ahUKEwj2p-ba08uYAxU6j2oFHVplHmAQ8NMDegQILRAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=site%3Ax.com%2F%2A%2Fstatus+%22Large+Language+Models%22&start=10&tbs=qdr%3Aw",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=site%3Ax.com%2F%2A%2Fstatus+%22Large+Language+Models%22&start=10&tbs=qdr%3Aw"
+  }
+}

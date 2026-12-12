@@ -1,0 +1,716 @@
+{
+  "search_metadata": {
+    "id": "6b1b177789c06d0bce1a25c9",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/1I3OSqW6YfxKpxhrl7n7w-Vu1rtPE9yJ-fg70z6Fp5A/6b1b177789c06d0bce1a25c9.json",
+    "markdown_endpoint": "https://serpapi.com/searches/1I3OSqW6YfxKpxhrl7n7w-Vu1rtPE9yJ-fg70z6Fp5A/6b1b177789c06d0bce1a25c9.md",
+    "created_at": "2026-12-10 21:19:51 UTC",
+    "processed_at": "2026-12-10 21:19:51 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=B%C3%BCy%C3%BCk+Dil+Modelleri+e%C4%9Fitimi&gl=tr&hl=tr",
+    "raw_html_file": "https://serpapi.com/searches/1I3OSqW6YfxKpxhrl7n7w-Vu1rtPE9yJ-fg70z6Fp5A/6b1b177789c06d0bce1a25c9.html",
+    "total_time_taken": 1.62
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Büyük Dil Modelleri eğitimi",
+    "gl": "tr",
+    "hl": "tr"
+  },
+  "search_information": {
+    "total_results": 1095093,
+    "video_results_state": "Results for exact spelling"
+  },
+  "playlist_results": [
+    {
+      "position_on_page": 1,
+      "title": "LLM (Large Language Models) Büyük Dil Modelleri",
+      "link": "https://www.youtube.com/playlist?list=PLh9ECzBB8tJMNOyR5qTmsJpAQEylrPMHF",
+      "channel": {
+        "name": "BilgisayarKavramlari",
+        "channel_id": "UCkkgrhDCJheXQNIFqUVw0_g",
+        "link": "https://www.youtube.com/@Sadievrenseker_BK"
+      },
+      "videos": [
+        {
+          "title": "LLM 4.1. Embedding Kavramına giriş, Word2Vec CBoW ve Skip-Gram",
+          "length": "14:53",
+          "link": "https://www.youtube.com/watch?v=j-H1Ilwup40&list=PLh9ECzBB8tJMNOyR5qTmsJpAQEylrPMHF"
+        },
+        {
+          "title": "LLM 4.2. Embedding Kavramının Uygulaması CBow ve Skip-Gram",
+          "length": "20:08",
+          "link": "https://www.youtube.com/watch?v=wU237KfvkjM&list=PLh9ECzBB8tJMNOyR5qTmsJpAQEylrPMHF"
+        }
+      ],
+      "video_count": 74,
+      "thumbnail": "https://i.ytimg.com/vi/j-H1Ilwup40/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBPGV0f3hr33hvOR0533uduwPXJyA"
+    },
+    {
+      "position_on_page": 2,
+      "title": "Büyük Dil Modelleri",
+      "link": "https://www.youtube.com/playlist?list=PLbGSVQQ-bNQkF1wiOOGRssM_g-dAXWo6l",
+      "channel": {
+        "name": "COSMOS AI Research Group",
+        "channel_id": "UC97Ig-jSaj5ODnzOvx7jVbQ",
+        "link": "https://www.youtube.com/@COSMOS_YTU"
+      },
+      "videos": [
+        {
+          "title": "Büyük Dil Modelleri 1: Giriş",
+          "length": "16:05",
+          "link": "https://www.youtube.com/watch?v=rbm96TyktK8&list=PLbGSVQQ-bNQkF1wiOOGRssM_g-dAXWo6l"
+        },
+        {
+          "title": "Büyük Dil Modelleri 2: Tokenizer Eğitimi ve Kullanımı",
+          "length": "11:21",
+          "link": "https://www.youtube.com/watch?v=Bbu4U_443oY&list=PLbGSVQQ-bNQkF1wiOOGRssM_g-dAXWo6l"
+        }
+      ],
+      "video_count": 6,
+      "thumbnail": "https://i.ytimg.com/vi/rbm96TyktK8/hq720.jpg?sqp=-oaymwExCNAFEJQDSFryq4qpAyMIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYJCA_KH8wDw==&rs=AOn4CLDr8jkKudp1UG-CKXQFoQjuu47NKg"
+    },
+    {
+      "position_on_page": 3,
+      "title": "Büyük Dil Modelleri (LLM)",
+      "link": "https://www.youtube.com/playlist?list=PL35BGsEP5vVLtZeZb6sdVhJDAb_-V5Vws",
+      "channel": {
+        "name": "Türkiye Yapay Zeka Akademisi",
+        "channel_id": "UCcQMMA9P5t4JtmfLjA7RXuw",
+        "link": "https://www.youtube.com/@T%C3%BCrkiyeYapayZekaAkademisi"
+      },
+      "videos": [
+        {
+          "title": "1 5 LLM Türleri",
+          "length": "7:53",
+          "link": "https://www.youtube.com/watch?v=uZwt4NZW5mI&list=PL35BGsEP5vVLtZeZb6sdVhJDAb_-V5Vws"
+        },
+        {
+          "title": "2 1 Büyük Dil Modellerinin Çalışma Mantığına Giriş",
+          "length": "2:00",
+          "link": "https://www.youtube.com/watch?v=ga2mQjV9usI&list=PL35BGsEP5vVLtZeZb6sdVhJDAb_-V5Vws"
+        }
+      ],
+      "video_count": 11,
+      "thumbnail": "https://i.ytimg.com/vi/uZwt4NZW5mI/hq720.jpg?sqp=-oaymwExCNAFEJQDSFryq4qpAyMIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYEyBTKH8wDw==&rs=AOn4CLBTD55pK5p5ytftlG4ErLrm4hZ4Hw"
+    },
+    {
+      "position_on_page": 6,
+      "title": "Sıfırdan LLM Geliştirme: Kendi Dil Modelini Oluştur",
+      "link": "https://www.youtube.com/playlist?list=PLrWGe5fM0LZ6Y_C4ka8s8RMA5UoN_CgHT",
+      "channel": {
+        "name": "M. Ali Bayram",
+        "channel_id": "UC6xZXR2zd76Jx13-3u39wQA",
+        "link": "https://www.youtube.com/@MehmetAliBayram"
+      },
+      "videos": [
+        {
+          "title": "Ders 0: Sıfırdan LLM Geliştirme Tanıtım Videosu",
+          "length": "13:19",
+          "link": "https://www.youtube.com/watch?v=fnxX-1J6Z24&list=PLrWGe5fM0LZ6Y_C4ka8s8RMA5UoN_CgHT"
+        },
+        {
+          "title": "Ders 1:  LLM ile İlgili Temel Terminoloji, Önemli Makaleler ve Siteler",
+          "length": "26:46",
+          "link": "https://www.youtube.com/watch?v=QXjcLO1LH0o&list=PLrWGe5fM0LZ6Y_C4ka8s8RMA5UoN_CgHT&pp=0gcJCSQF0aJEHMZM"
+        }
+      ],
+      "video_count": 44,
+      "thumbnail": "https://i.ytimg.com/vi/fnxX-1J6Z24/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDyhjoJDG40PuW0IcQu1TIDji57RA"
+    },
+    {
+      "position_on_page": 16,
+      "title": "Yapay Zeka, Makine Öğrenmesi ve Büyük Dil Modelleri (LLM)",
+      "link": "https://www.youtube.com/playlist?list=PLThxH1I57MNGOrklqIeT_kUxdfTKLLk8A",
+      "channel": {
+        "name": "Yapay Zeka Dersliği",
+        "channel_id": "UC-bMzulYfbta4d530S98aEw",
+        "link": "https://www.youtube.com/@yapayzekadersligi"
+      },
+      "videos": [
+        {
+          "title": "Büyük Dil Modelleri (LLM) Temelleri ve Eğitim Süreci -3-",
+          "length": "8:36",
+          "link": "https://www.youtube.com/watch?v=7_tpgEKhXPs&list=PLThxH1I57MNGOrklqIeT_kUxdfTKLLk8A"
+        },
+        {
+          "title": "Büyük Dil Modelleri (LLM) Temelleri ve Eğitim Süreci -2-",
+          "length": "10:57",
+          "link": "https://www.youtube.com/watch?v=uGkZNKz86so&list=PLThxH1I57MNGOrklqIeT_kUxdfTKLLk8A"
+        }
+      ],
+      "video_count": 11,
+      "thumbnail": "https://i.ytimg.com/vi/7_tpgEKhXPs/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDb6rXZyDd_0kgB3EKCffedUDZ5UA"
+    }
+  ],
+  "ads_results": [
+    {
+      "position_on_page": 4,
+      "title": "With T-Mix, pick what you want like an iPhone 18 Pro on us when you switch.",
+      "link": "https://www.youtube.com/watch?v=5p7qUOKgaOw",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=5p7qUOKgaOw",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CBDjHdxcba66IHaTwo8cP0L_TwQbCofLMiwG95MqSsRawkB8QASAAYMmm-YzkpKwTggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAeX3_O0BqAMEyAMKqgTPAk_Q-ir63M28aF_iCTE-BAhPMY_jLPQsjJsiQvO-vdt66MU9WJSpxvmM9yb5r9reMFbG_KtKiZ22Ke8yrin5IMOIf5lWBVyMfWCekrf41xa72_uqXSC3xW_55pVB9JiRrHU-lP6Gw8sMw4aT3jG25MBzpJiXHPM0-vUrmS3VJJOwYw0TZHi7407PKqJvNONtYdVo7JI7E-CX64sl8ASTsg8nQOwMtflrtk8U_kZyX10xfAxCEoUqFTNymaVk_MygwyFVcCI6skOkI92BJ5so9DR4DJ3KAdSlbV1I-FjA4_XQq_fOMPyLrCCqYlDt0WS-mjkLwT-jKL1a12TSHGKk1l5BthJQTgGmadrCIT-BlnMdpBCNvXWl5kPmLA4of8NeJ1eEzDfKSwJg3Ad7oDFQh03BorK_SoTDRizUQ1z5eS7R9zrTGz1xswKwv0zOrSgpiAXKxYLzVpIFCAgTeKf17JgCoAahAYAHg4iDkgKQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB_nTsQKoB8nasQKoB6ngsQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAfVzhuoB77ZsQKoB7_ZsQKoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxApIICzVwN3FVT0tnYU93qAgB0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWNCOy5biyZgDYAGaCTJodHRwczovL3d3dy50LW1vYmlsZS5jb20vb2ZmZXJzL2FwcGxlLWlwaG9uZS1kZWFsc7EJ8eH247AkZ1LICRfICY8ByAnCAcgJlwK6Cz4IAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBA4ACAYgCEboDCXZpY2JmemFjYdALEuALAaIMQmIcChpjb20udG1vYmlsZS5mYW1pbHljb250cm9sc2odChtjb20udG1vYmlsZS52dm0uYXBwbGljYXRpb254AIgBANIMAhAB2gwmCgsQkKmJ7_2H4NznARICAQMaDRjKxYLzViDzjMzazQVAAUoCEB-aDQESqg0CVVPIDQHSDZcHaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL04zNjcxLjI3OTM4MkRCTVQtTU9CSUxFVVM5NDEwNTk5L0IzNDg0NDAyMS40NjI3NDkxMjg7ZGNfdHJrX2FpZD02NTc5NDc4MzY7ZGNfdHJrX2NpZD0yNzA3MzkxMzQ7ZGNfZGJtX3Rva2VuPUFPamVMTkVBQUFBN0NqUUtEQWdBRlFBQUFBQWRBQUFBQUJJTUNBQVZBQUFBQUIwQUFBQUFJaFFJeXNXQzgxYW9BcWYxN0pnQ3NBS0x5OGpvQTBBN0VMTDd1UUdzY2pVV1ZMWWxxekNJWEc2dnk0Nm87ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNDS0xyalcteFVlUEQtTnpacF9nVkFJQU9MUl95Nmt4NHVSZU9semx3ZHM0aTYyeEJ2ZkFad251cFFVbkFGVFFraUhNMmFFdGZKZC1zZUFNQTtlcHM9QUhhczhjQ3ZrQlFFb2E0ZlRDMVBtTGVfWUhUelNSVGI2LUZQcDliUXNXczZEUU1VX2lrSGZfRU1QMGp5ZFZhdUM2OVpVdzNFTVRNT3V4dXNuc1g1TTRIUHR6cWJkc1lPRVNTUGhOclFyZ19sZS1iSVh5STtjaWQ9Q0FFU21RSGc5cW9Ca25oV0JUam01ZEY1YVhGS2pObldkY2h5dG04V3RDZUlTbVhZRzRabWYxNTFyQTVwZDZHWXlMV0pJUlpiWWtXblJ2Q3NtaGhBcy1YTXlOZTh6MTBHOTVPMTVzV2NHUDBTUXRBdllPVTJpYlJqcWNQMEIzaUlIc0oxOENPbDl4R3dIQ3VQb05VMGRJTUZ4ZVRwOXRHQ0hDbmhkTV8xXzZaSXdndER6Y1F1WFJ1ZDRlVnJvR2lYcFVWT2tKdWxtSGtuaEdxSUVmODtkY19wdWJpZD02P2h0dHBzOi8vd3d3LnQtbW9iaWxlLmNvbS9vZmZlcnMvYXBwbGUtaXBob25lLWRlYWxzP2NtcGlkPU1HUE9fT1ZfUF8yNlBQSTE4UEhEX1lUJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzMyNjY2MzM3MLATgov9JrgT____________AbAUA8AVgYCAQNAVAdgVAZgWAagWAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRd6SWk0WY2E87oXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMI7p_LluLJmAMVJPjoAh3Q3zRoEAEYASAAEgKa6fD_BwE&num=1&cid=CAASqgHkaHwebTM-k4_KcnG9ZxRoSOHQS7RX2zU0dxKD14n0QwNKyF_19HcBWx2-L5feFNY0DiYTGBcemB0tQu1asn3zRwLCYNKzbQHVvN6sX8FMt2jEuhGKVOSksGfwAC_gH1fQ2SiKRbStN2fohOANaux-al0CryEQGpN7VDX9nXYSRksn-mxDuaYnmP1ZjboNK_86RU4QdrT6nVyQ9zfqW_VnW5Q-T-EPHSh4SQ&ad_cpn=%5BCPN%5D&sig=AOD64_0Q9oRcDrQ0jtl7wP9E7h3yAce66w&ctype=110&video_id=5p7qUOKgaOw&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "T-Mobile",
+        "thumbnail": "https://yt3.ggpht.com/proxy/y5CVEE672SbgPWtOM_s1-5slHWmbfEnC1vU2XJ_s2fMbZMUnPa6Sw1Ra2YiNZSQ9aqF1Fl-z0HSu7AhHOSMVFLFrLzkKvZemd2pXLGu1tETtf3Xbii1Iyja1K4VWH-09gF5-R-FHLmG0NMUtNwAeNbb74-7C6PJy-Flv8IPPlp8VxWFUbVC3GtkI9HlyDONTCzSLE7mLs-Vecnxh0NmsWj808fyHhSlQlEhyU0dgyYXvI0f6L1-YhuTSLubR6zzZx5nEDvU=w68-h68-nd"
+      },
+      "description": "Get an iPhone 18 Pro on us with T-Mix, a better way to phone plan.",
+      "thumbnail": {
+        "static": "https://tpc.googlesyndication.com/simgad/11069175098108737172"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "HealthCare.gov | Enroll by Dec 15",
+      "link": "https://www.youtube.com/watch?v=-ZmibbErckM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=-ZmibbErckM",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CIUTrdxcba66IHaTwo8cP0L_TwQbtwsGviwGcmqGX7BawkB8QAiAAYMmm-YzkpKwTggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYnY9skDqAMEyAMKqgSvAk_Q-ir63M28aF_iCTE-BAhPMY_jLPQsjJsiQvO-vdt66MU9WJSpxvmM9yb5r9reMFbG_KtKiZ22Ke8yrin5IMOIf5lWBVyMfWCekrf41xa72_uqXSC3xW_55pVB9JiRrHU-lP6Gw8sMw4aT3jG25MBzpJiXHPM0-vUrmS3VJJOwYw0TZHi7407PKqJvNONtYdVo7JI7E-CX64sl8ASTsg8nQOwMtflrtk8U_kZyX10xfAxCEoUqFTNymaVk_MygwyFVcCI6skOkI92BJ5so9DR4DJ3KAdSlbV1I-FjA4_XQq_fOMPyLrCCqYkPM0WS-mjlx4Vz-EK9ZW60fdUer1Z5AJNEYTWGpQlm0sx5EURe-yRFdRM3-TaKzOgUxf1PFzSZZFw1G6ZRU0pZN80nOm4gFxf-X9FqSBQcIE3iAi8dhoAahAYAH_cqoYZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgH-dOxAqgHydqxAqgHqeCxAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECqAfCyLECkggLLVptaWJiRXJja02oCAHSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRY0I7LluLJmANgAZoJG2h0dHBzOi8vd3d3LmhlYWx0aGNhcmUuZ292L7EJ-U_KpMJ691nICRfICY8ByAnCAcgJlwK6Cz4IAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBboDCXZpY2JmemFjYdALEuALAdIMAhAB2gwlCgoQkK6j-6n48NJuEgIBAxoNGMX_l_RaIPmU-oL5BUABSgIQH5oNARKqDQJVU8gNAdIN4QVodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjIyODYwMS4xMjc3MzNHT09HTEUtWU9VVFVCRS9CMzcwMDQ0NzYuNDYwMjAyNjc2O2RjX3Rya19haWQ9NjU0NTczMjA4O2RjX3Rya19jaWQ9MjY2OTgzNzcxO2RjX2xhdD07ZGNfcmRpZD07dGFnX2Zvcl9jaGlsZF9kaXJlY3RlZF90cmVhdG1lbnQ9O3RmdWE9O2dkcHI9JHtHRFBSfTtnZHByX2NvbnNlbnQ9JHtHRFBSX0NPTlNFTlRfNzU1fTtsdGQ9O2RjX3Rkdj0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNBUmJIQXdqdWdFN3lVR1lLcUVydGttZ0pIRFZFV0hmeHY1VTBLMWFfU1NYUXZucWRTVUNlZG9POVVvaXkxNGhlTE8yWXRhOThPV2w5alBpUTtlcHM9QUhhczhjQWh1LThFZmVVdG1ndDJCd1QwMFRvXzFrV1dOTFFfemJEVGJsUWNUbmVJZUxVRkdrbzJ0d1BnLWQ2dFNQZmp1TjhiMGExZW9ueXdaS0FEMlJkNmxSYlBVc1NoamJFRUNIc0plamRWOVNCb0s4UTtjaWQ9Q0FFU21RSGc5cW9Ca25oV0JUam01ZEY1YVhGS2pObldkY2h5dG04V3RDZUlTbVhZRzRabWYxNTFyQTVwZDZHWXlMV0pJUlpiWWtXblJ2Q3NtaGhBcy1YTXlOZTh6MTBHOTVPMTVzV2NHUDBTUXRBdllPVTJpYlJqcWNQMEIzaUlIc0oxOENPbDl4R3dIQ3VQb05VMGRJTUZ4ZVRwOXRHQ0hDbmhkTV8xXzZaSXdndER6Y1F1WFJ1ZDRlVnJvR2lYcFVWT2tKdWxtSGtuaEdxSUVmODtkY19wdWJpZD02P2dhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yNDQwMjg1MzgyObgT____________AYgUArAUA8AVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRe8UBS086CP6LoXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMI7p_LluLJmAMVJPjoAh3Q3zRoEAEYAiAAEgKDbfD_BwE&num=2&cid=CAASqgHkaHwebTM-k4_KcnG9ZxRoSOHQS7RX2zU0dxKD14n0QwNKyF_19HcBWx2-L5feFNY0DiYTGBcemB0tQu1asn3zRwLCYNKzbQHVvN6sX8FMt2jEuhGKVOSksGfwAC_gH1fQ2SiKRbStN2fohOANaux-al0CryEQGpN7VDX9nXYSRksn-mxDuaYnmP1ZjboNK_86RU4QdrT6nVyQ9zfqW_VnW5Q-T-EPHSh4SQ&ad_cpn=%5BCPN%5D&sig=AOD64_1rSxg6aCU5nqHnGEHNTEVlpynA7w&ctype=110&video_id=-ZmibbErckM&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Healthcare.gov",
+        "thumbnail": "https://yt3.ggpht.com/proxy/Czd8duTNLPddehZPv3jnXfsh7vlyiK0HUmP5bDz7HmpmbZDbx8rxau0fD9m_FBu4wymXUgB8_N90evEiuZ8WLdLy2ooODoKYAkCTSk8Ot-WMnP-S70qelcMARZM8TSI4nE-GhVrYxfwjG46ZmjIfEC5oCNZGmr07vJEI202_82ZuDC-TsMRuQJMs0DLEHo8HxB2tvwvpZluXIcqus5z87nTe445tUj8rlcPvvD6J0jXlfP7cj6zCzCVfgpM6vnHj4-Xt-Hk=w68-h68-nd"
+      },
+      "description": "4 out of 5 customers can find a plan for $24 or less per month with financial help.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/-ZmibbErckM/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBX3deZ1m0W9E8h0sm7RzkOHrlI6g"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "Personalized & Scalable Engagement",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=Corlzdxcba66IHaTwo8cP0L_TwQb3v4fIiwGau-3O6xSwkB8QAyAAYMmm-YzkpKwTggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYWGnrgDqAMEyAMKqgSpAk_Q-ir63M28aF_iCTE-BAhPMY_jLPQsjJsiQvO-vdt66MU9WJSpxvmM9yb5r9reMFbG_KtKiZ22Ke8yrin5IMOIf5lWBVyMfWCekrf41xa72_uqXSC3xW_55pVB9JiRrHU-lP6Gw8sMw4aT3jG25MBzpJiXHPM0-vUrmS3VJJOwYw0TZHi7407PKqJvNONtYdVo7JI7E-CX64sl8ASTsg8nQOwMtflrtk8U_kZyX10xfAxCEoUqFTNymaVk_MygwyFVcCI6skOkI92BJ5so9DR4DJ3KAdSlbV1I-FjA4_XQq_fOMPyLrCCqYj3D0WSzmjl97GNG0EnSD_OQ2YIqfedXwgES1euCxpvrXJFelmHp77NplXYP55aXpref2cX99-GUwpXOBnnwxogFsM-S4VWSBQcIE3iN1NVIoAZugAe94tNHkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAf507ECqAfJ2rECqAep4LECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxAtIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjQjsuW4smYA2ABmgkuaHR0cHM6Ly9jdXN0b21lcnMudHdpbGlvLmNvbS9lbi11cy92aXNpb253b3Jrc7EJJj8cL56qAMHICQDICYoCmAsBugs-CAMQBRgEIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6Awl2aWNiZnphY2HQCxLSDAIQAdoMJQoKEODvmoyQlvjWcBICAQMaDRiwz5LhVSD8zImBswVAAUoCEB-aDQESqg0CVVPIDQHSDdQCaHR0cHM6Ly9jdXN0b21lcnMudHdpbGlvLmNvbS9lbi11cy92aXNpb253b3Jrcz91dG1fc291cmNlPWRlbWFuZGdlbiZ1dG1fbWVkaXVtPWNwYyZ1dG1fY2FtcGFpZ249Z19kZ19hYm1fbWt0Z3Byb21vX3NhX2F3X25hbWVyJnV0bV90ZXJtPWFibV9ta3RncHJvbW9fYXdfbGFsLWN1c3RvbWVybGlzdCZ1dG1fY29udGVudD1ta3RncHJvbW9fdmlzaW9ud29ya3MtY3VzdG9tZXJzdG9yeV91bmdhdGVkY29udGVudF9zdGF0aWMtZGcmY3FfcGxhYz15b3V0dWJlLmNvbSZjcV9uZXQ9eXRpZiZjcV9wb3M9JmNxX21lZD0mY3FfcGx0PWdwJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzAyMDc0MjU3NrgT____________AbAUA8AVgYCAQNAVAdgVAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRdhdFMk9jlCoroXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMI7p_LluLJmAMVJPjoAh3Q3zRoEAEYAyAAEgJHGfD_BwE&num=3&cid=CAASqgHkaHwebTM-k4_KcnG9ZxRoSOHQS7RX2zU0dxKD14n0QwNKyF_19HcBWx2-L5feFNY0DiYTGBcemB0tQu1asn3zRwLCYNKzbQHVvN6sX8FMt2jEuhGKVOSksGfwAC_gH1fQ2SiKRbStN2fohOANaux-al0CryEQGpN7VDX9nXYSRksn-mxDuaYnmP1ZjboNK_86RU4QdrT6nVyQ9zfqW_VnW5Q-T-EPHSh4SQ&sig=AOD64_1z4SloBrPeBIktMhURgd5gQO60YA&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Twilio",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/hatHe-jGanc3uvrNt7NjNOkeGykKukOF_jcZz8u16lHt2H4xF5xzy1JIDoCOgbQ6Fm3UlcoVgxjXhdFVHkf6jinUrtgvP3Y38Mg4qqnhLYrs2qRp9QyNJAuwLvrAurS1ow"
+      },
+      "description": "With Twilio, Visionworks streamlined patient outreach, improving engagement. Learn how.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/hatHe-jGanc3uvrNt7NjNOkeGykKukOF_jcZz8u16lHt2H4xF5xzy1JIDoCOgbQ6Fm3UlcoVgxjXhdFVHkf6jinUrtgvP3Y38Mg4qqnhLYrs2qRp9QyNJAuwLvrAurS1ow"
+      }
+    }
+  ],
+  "shorts_results": [
+    {
+      "position_on_page": 5,
+      "shorts": [
+        {
+          "title": "Dil modelleri nasıl eğitilir? | LLM 101 #6",
+          "link": "https://www.youtube.com/shorts/BC78QWA9C3I",
+          "thumbnail": "https://i.ytimg.com/vi/BC78QWA9C3I/frame0.jpg",
+          "video_id": "BC78QWA9C3I"
+        },
+        {
+          "title": "LLM (Büyük Dil Modeli) Nedir?",
+          "link": "https://www.youtube.com/shorts/eIyFiMnizbA",
+          "thumbnail": "https://i.ytimg.com/vi/eIyFiMnizbA/frame0.jpg",
+          "video_id": "eIyFiMnizbA"
+        },
+        {
+          "title": "Bilimde Yapay Zekâ 6 · Büyük dil modelleri",
+          "link": "https://www.youtube.com/shorts/8ZRwF9a3oFQ",
+          "thumbnail": "https://i.ytimg.com/vi/8ZRwF9a3oFQ/frame0.jpg",
+          "video_id": "8ZRwF9a3oFQ"
+        },
+        {
+          "title": "Yapay zeka nasıl çalışır ? Bölüm-3: Büyük dil modelleri nasıl çalışır ? #ai #yapayzeka #llm",
+          "link": "https://www.youtube.com/shorts/RMHtn2QTWXo",
+          "thumbnail": "https://i.ytimg.com/vi/RMHtn2QTWXo/frame0.jpg",
+          "video_id": "RMHtn2QTWXo"
+        },
+        {
+          "title": "Yapay Zeka ve Büyük Dil Modelleri: Çalışma Prensipleri | Yüce Zerey",
+          "link": "https://www.youtube.com/shorts/6R-elRmtygc",
+          "thumbnail": "https://i.ytimg.com/vi/6R-elRmtygc/frame0.jpg",
+          "video_id": "6R-elRmtygc"
+        }
+      ]
+    },
+    {
+      "position_on_page": 10,
+      "shorts": [
+        {
+          "title": "LLM Nasıl Yapılır: Büyük Dil Modeli Geliştirmenin Sırları",
+          "link": "https://www.youtube.com/shorts/EMe1nQsj7G0",
+          "thumbnail": "https://i.ytimg.com/vi/EMe1nQsj7G0/frame0.jpg",
+          "video_id": "EMe1nQsj7G0"
+        },
+        {
+          "title": "Büyük Dil Modelleri: Ölçekleme Sorunu ve Yeni Modeller | Yüce Zerey",
+          "link": "https://www.youtube.com/shorts/9urxXX0Ks7A",
+          "thumbnail": "https://i.ytimg.com/vi/9urxXX0Ks7A/frame0.jpg",
+          "video_id": "9urxXX0Ks7A"
+        },
+        {
+          "title": "Büyük dil modeli araştırmalarını herkese açan yeni bir açık kaynak platorm: Marin!",
+          "link": "https://www.youtube.com/shorts/Mqlku9cx8AA",
+          "thumbnail": "https://i.ytimg.com/vi/Mqlku9cx8AA/frame0.jpg",
+          "video_id": "Mqlku9cx8AA"
+        },
+        {
+          "title": "Dikkat mekanizmasının temelini anlattığımız Sıfırdan Dil Modeli serimizin 6. videosu YouTube'da",
+          "link": "https://www.youtube.com/shorts/6WGuv6JGeoA",
+          "thumbnail": "https://i.ytimg.com/vi/6WGuv6JGeoA/frame0.jpg",
+          "video_id": "6WGuv6JGeoA"
+        },
+        {
+          "title": "LLM (Büyük Dil Modeli) Nedir?",
+          "link": "https://www.youtube.com/shorts/_KlaVf677Cs",
+          "thumbnail": "https://i.ytimg.com/vi/_KlaVf677Cs/frame0.jpg",
+          "video_id": "_KlaVf677Cs"
+        },
+        {
+          "title": "Büyük Dil Modeli, yani LLM nedir?",
+          "link": "https://www.youtube.com/shorts/pGgBxNOrBYs",
+          "thumbnail": "https://i.ytimg.com/vi/pGgBxNOrBYs/frame0.jpg",
+          "video_id": "pGgBxNOrBYs"
+        },
+        {
+          "title": "2 Büyük Dil Modelleri ve Transformer Mimarisi Kısa",
+          "link": "https://www.youtube.com/shorts/LQfZVgujypw",
+          "thumbnail": "https://i.ytimg.com/vi/LQfZVgujypw/frame0.jpg",
+          "video_id": "LQfZVgujypw"
+        },
+        {
+          "title": "Dil Modeli Asla Deterministik Olmayacak!",
+          "link": "https://www.youtube.com/shorts/uIYqt8PxyxI",
+          "thumbnail": "https://i.ytimg.com/vi/uIYqt8PxyxI/frame0.jpg",
+          "video_id": "uIYqt8PxyxI"
+        },
+        {
+          "title": "Biz neden kendi dil modelimizi üretemiyoruz? | AI Gündem #1",
+          "link": "https://www.youtube.com/shorts/rYNKg3nZ8IA",
+          "thumbnail": "https://i.ytimg.com/vi/rYNKg3nZ8IA/frame0.jpg",
+          "video_id": "rYNKg3nZ8IA"
+        },
+        {
+          "title": "LLM, Düşünen Model ve Karar Modeli Arasındaki Fark",
+          "link": "https://www.youtube.com/shorts/BPwWjLPnYRs",
+          "thumbnail": "https://i.ytimg.com/vi/BPwWjLPnYRs/frame0.jpg",
+          "video_id": "BPwWjLPnYRs"
+        },
+        {
+          "title": "Bu videoda kendi eğittiğimiz 6 katmanlı Türkçe dil modelimiz Çırak'ı her katmanda durdurduk",
+          "link": "https://www.youtube.com/shorts/bVP1RJltiMs",
+          "thumbnail": "https://i.ytimg.com/vi/bVP1RJltiMs/frame0.jpg",
+          "video_id": "bVP1RJltiMs"
+        },
+        {
+          "title": "Yapay Zeka Dil Modelleri Nelerdir? #SLM #LLM #yapayzeka",
+          "link": "https://www.youtube.com/shorts/uGhF7Z7AEMk",
+          "thumbnail": "https://i.ytimg.com/vi/uGhF7Z7AEMk/frame0.jpg",
+          "video_id": "uGhF7Z7AEMk"
+        },
+        {
+          "title": "Yapay Zeka 2025: LLM ve Prompt Mühendisliğine Giriş",
+          "link": "https://www.youtube.com/shorts/bMN5nNLT19c",
+          "thumbnail": "https://i.ytimg.com/vi/bMN5nNLT19c/frame0.jpg",
+          "video_id": "bMN5nNLT19c"
+        },
+        {
+          "title": "OLMo 2 Nedir? Verisi ve Kodu da Açık Dil Modeli (26 Kasım 2024, Ai2)",
+          "link": "https://www.youtube.com/shorts/Q9PH16WYuac",
+          "thumbnail": "https://i.ytimg.com/vi/Q9PH16WYuac/frame0.jpg",
+          "video_id": "Q9PH16WYuac"
+        },
+        {
+          "title": "Büyük Dil Modelleri: Anlamayan Zekalar #Shorts",
+          "link": "https://www.youtube.com/shorts/IP7BAG0fFMg",
+          "thumbnail": "https://i.ytimg.com/vi/IP7BAG0fFMg/frame0.jpg",
+          "video_id": "IP7BAG0fFMg"
+        },
+        {
+          "title": "Zayıf Ajanlarla Güçlü LLM Optimizasyonu",
+          "link": "https://www.youtube.com/shorts/lAFStuMui0E",
+          "thumbnail": "https://i.ytimg.com/vi/lAFStuMui0E/frame0.jpg",
+          "video_id": "lAFStuMui0E"
+        },
+        {
+          "title": "AST mı metin diff’i mi — LLM değişiklikleri aldatıyor mu?",
+          "link": "https://www.youtube.com/shorts/3h6RH9RxMP8",
+          "thumbnail": "https://i.ytimg.com/vi/3h6RH9RxMP8/frame0.jpg",
+          "video_id": "3h6RH9RxMP8"
+        },
+        {
+          "title": "TÜBİTAK’ın Türkçe yapay zekâsı BİLGE 11 Aralık’ta açılıyor",
+          "link": "https://www.youtube.com/shorts/4aLFk3nyt7U",
+          "thumbnail": "https://i.ytimg.com/vi/4aLFk3nyt7U/frame0.jpg",
+          "video_id": "4aLFk3nyt7U"
+        },
+        {
+          "title": "minimind — Sıfırdan 64M parametreli LLM eğitimi — s",
+          "link": "https://www.youtube.com/shorts/PweXF9xJgVs",
+          "thumbnail": "https://i.ytimg.com/vi/PweXF9xJgVs/frame0.jpg",
+          "video_id": "PweXF9xJgVs"
+        },
+        {
+          "title": "This AI learns from 50,000 other AI models. Could it replace training?",
+          "link": "https://www.youtube.com/shorts/zWXRN-d-PKc",
+          "thumbnail": "https://i.ytimg.com/vi/zWXRN-d-PKc/frame0.jpg",
+          "video_id": "zWXRN-d-PKc"
+        }
+      ]
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 8,
+      "title": "LLM (Büyük Dil Modelleri) Nedir",
+      "link": "https://www.youtube.com/watch?v=C6itZAE1sa0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=C6itZAE1sa0",
+      "video_id": "C6itZAE1sa0",
+      "channel": {
+        "name": "Burak Dönmez",
+        "channel_id": "UCDN7KTJYHcF8c3pqviiPYLQ",
+        "link": "https://www.youtube.com/@OquzhanBurakDnmz",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mfx2xM9q6571oZwg8VsQVqDp_yh2pL2VbgQ_Z7m-nAMvg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "10 ay önce",
+      "views": 148,
+      "length": "6:50",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/C6itZAE1sa0/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARgPIGUoUDAP&rs=AOn4CLB1OjzhdyHX9eOoCLtO2w_XzMt_zQ"
+      }
+    },
+    {
+      "position_on_page": 9,
+      "title": "X'te Büyük Dil Modelleri: Eğitim ve Emeğin Dört Okulu",
+      "link": "https://www.youtube.com/watch?v=lf9IAYuhLDo",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=lf9IAYuhLDo",
+      "video_id": "lf9IAYuhLDo",
+      "channel": {
+        "name": "Health topic",
+        "channel_id": "UClEA42UoTnP7jyESM1uVjNg",
+        "link": "https://www.youtube.com/@healthtopicorg",
+        "thumbnail": "https://yt3.ggpht.com/0x4MbYDqZclb6tBWTi11an1MlkLZxCwSQNvGQ0058_951sPej63HeJ9GKnH3EY622F1JXkNp=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 48,
+      "length": "7:19",
+      "description": "Bu akademik rapor, Büyük Dil Modelleri (LLM) ve yapay zekânın (YZ) yükselişinin üniversite eğitimi, emek ve geleceğe dair ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/lf9IAYuhLDo/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARheIF4oXjAP&rs=AOn4CLD4JdQTf_GKBaYxU49tRC8yvLhETQ"
+      }
+    },
+    {
+      "position_on_page": 11,
+      "title": "Büyük Dil Modelleri: Yapay Zeka Nasıl Konuşur?",
+      "link": "https://www.youtube.com/watch?v=ZAXPOBzUWr8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=ZAXPOBzUWr8",
+      "video_id": "ZAXPOBzUWr8",
+      "channel": {
+        "name": "Alberto Knox",
+        "channel_id": "UCikCps1faInniSPu_j6-f6g",
+        "link": "https://www.youtube.com/@albertoknox36",
+        "thumbnail": "https://yt3.ggpht.com/fmjCCkcVJuoFe8gGo97H3wZPfypqNGjCuhl1puGf0a8bmzPZWfwIkJE8SdyKyqeA9G4E5DVx=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 yıl önce",
+      "views": 9825,
+      "length": "19:29",
+      "description": "ChatGPT ve arkasından gelmekte olan yüzlerce Büyük Dil Modeli hayatlarımızı kökünden değiştirmek üzereler. Peki bu Büyük Dil ...",
+      "extensions": [
+        "Genel bakış"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/ZAXPOBzUWr8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLACaE3VEkZBQCZE3kFajO0ggMRsbg",
+        "rich": "https://i.ytimg.com/an_webp/ZAXPOBzUWr8/mqdefault_6s.webp?du=3000&sqp=COmc7NgG&rs=AOn4CLD7dxICcB2V-n9XUcapKNbX6oqlYQ"
+      },
+      "chapters": [
+        {
+          "title": "Giriş",
+          "thumbnail": "https://i.ytimg.com/vi/ZAXPOBzUWr8/hqdefault_10866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLApHJcjUssam1tY6Hy1KkyaPA7JPw",
+          "time_start": 0
+        },
+        {
+          "title": "Büyük Dil Modeli Nedir?",
+          "thumbnail": "https://i.ytimg.com/vi/ZAXPOBzUWr8/hqdefault_48333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA_TVGx_H1p9vLLknoi_NlUCjW3Zw",
+          "time_start": 48
+        },
+        {
+          "title": "Büyük Dil Modelleri Nasıl Öğrenir?",
+          "thumbnail": "https://i.ytimg.com/vi/ZAXPOBzUWr8/hqdefault_234800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD0ilnmgVWgenAw-Qh5OXGXiYnR_Q",
+          "time_start": 233
+        },
+        {
+          "title": "Veri ile İnsan Konuşması Nasıl Taklit Edilir?",
+          "thumbnail": "https://i.ytimg.com/vi/ZAXPOBzUWr8/hqdefault_330766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBXCj-UEK-4gCjdeWP35aRDLufNEg",
+          "time_start": 330
+        },
+        {
+          "title": "Kelimeler, Gömükler ve Fonksiyonlar",
+          "thumbnail": "https://i.ytimg.com/vi/ZAXPOBzUWr8/hqdefault_679233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDT_GxacI2W0reRdBppyNvLsNJumw",
+          "time_start": 676
+        },
+        {
+          "title": "Büyük Dil Modelleri Nasıl Konuşur?",
+          "thumbnail": "https://i.ytimg.com/vi/ZAXPOBzUWr8/hqdefault_898200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCUNupjLXMu6w8TYwfxIpfqz32Whg",
+          "time_start": 897
+        },
+        {
+          "title": "Kapanış",
+          "thumbnail": "https://i.ytimg.com/vi/ZAXPOBzUWr8/hqdefault_1093266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC-e4C9jItmPS5wvF2srDJO92Uhog",
+          "time_start": 1089
+        }
+      ]
+    },
+    {
+      "position_on_page": 12,
+      "title": "Büyük Dil Modelleri (LLM) Temelleri ve Eğitim Süreci -3-",
+      "link": "https://www.youtube.com/watch?v=7_tpgEKhXPs",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=7_tpgEKhXPs",
+      "video_id": "7_tpgEKhXPs",
+      "channel": {
+        "name": "Yapay Zeka Dersliği",
+        "channel_id": "UC-bMzulYfbta4d530S98aEw",
+        "link": "https://www.youtube.com/@yapayzekadersligi",
+        "thumbnail": "https://yt3.ggpht.com/9vQUGE60MlhQ03bJSAMRHhPEmOg1eAlGoDsFxzhxCoJ7V2TW4AGvIjKk4GkPyhIC_nuGPc3L5g=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "6 ay önce",
+      "views": 560,
+      "length": "8:36",
+      "description": "Bu eğitim videosunda, Büyük Dil Modellerinin (LLM) çalışma özellikleri, paralelleştirme teknikleri, RAG (Arama Motoru Destekli ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/7_tpgEKhXPs/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCl_bSEyG-R_vndfgQiWWDgn9rPCQ"
+      }
+    },
+    {
+      "position_on_page": 14,
+      "title": "Büyük Dil Modelleri (LLM) Temelleri ve Eğitim Süreci -1-",
+      "link": "https://www.youtube.com/watch?v=JOl700uJFUs",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=JOl700uJFUs",
+      "video_id": "JOl700uJFUs",
+      "channel": {
+        "name": "Yapay Zeka Dersliği",
+        "channel_id": "UC-bMzulYfbta4d530S98aEw",
+        "link": "https://www.youtube.com/@yapayzekadersligi",
+        "thumbnail": "https://yt3.ggpht.com/9vQUGE60MlhQ03bJSAMRHhPEmOg1eAlGoDsFxzhxCoJ7V2TW4AGvIjKk4GkPyhIC_nuGPc3L5g=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "6 ay önce",
+      "views": 139,
+      "length": "9:20",
+      "description": "Bu. içerik, Büyük Dil Modellerinin (LLM) gelişim sürecini, eğitim metodolojilerini ve bu modellerin zamanla kazandığı ortaya çıkan ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/JOl700uJFUs/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCVYbHIEBHU-MT7XXJcVGZBfrpGEQ"
+      }
+    },
+    {
+      "position_on_page": 15,
+      "title": "Metin Usta - Eğitim Büyük Dil Modelleri Nasıl Eğitilir",
+      "link": "https://www.youtube.com/watch?v=e5el2_XxN1k",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=e5el2_XxN1k",
+      "video_id": "e5el2_XxN1k",
+      "channel": {
+        "name": "Türkiye Yapay Zeka İnisiyatifi",
+        "channel_id": "UCvWc9V4-0msZT6hGioesa-A",
+        "link": "https://www.youtube.com/@T%C3%BCrkiyeYapayZeka%C4%B0nisiyatifi",
+        "thumbnail": "https://yt3.ggpht.com/kPD94H3oWRO9VA-kpD7-etUohg-CyY8o2UZF_PdF1EL-AJSbnVW2ZnZP5iWa6dd6IfrRqoJ7lQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 yıl önce",
+      "views": 910,
+      "length": "46:45",
+      "description": "Metin Usta - Asistan AR-GE Mühendisi, Üretken Yapay Zeka Departmanı Yapı Kredi Teknoloji A.Ş. Eğitim: Büyük Dil Modelleri ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/e5el2_XxN1k/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhPIEMocjAP&rs=AOn4CLAI9wamveSKFI1Ckpb3_ZVTDQ39jA"
+      }
+    },
+    {
+      "position_on_page": 17,
+      "title": "🔍 LLM Nedir? Nasıl Çalışır? | LLM Tarihçesi, Eğitimi ve Tamamlama Mantığına Giriş",
+      "link": "https://www.youtube.com/watch?v=H7QtNvRNxwY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=H7QtNvRNxwY",
+      "video_id": "H7QtNvRNxwY",
+      "channel": {
+        "name": "Firat Tamur",
+        "channel_id": "UCTmtvNNUCmv1Mv4wdkLpX9A",
+        "link": "https://www.youtube.com/@0xfirattamur",
+        "thumbnail": "https://yt3.ggpht.com/ZwUxtc0O2_nYDe1nkLpdg3fLkliHSQqDfisg3sx8JoJx2TD6ZW547CFX1yGlcPkQiklP-Ekb=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 9592,
+      "length": "14:45",
+      "description": "Bu videoda, Large Language Model'lerin (LLM) nasıl çalıştığını temel düzeyde ama kapsamlı bir şekilde ele alıyoruz. 2018'den bu ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/H7QtNvRNxwY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCnqbAvK7w0XmjN2yMqSP24zoXzNQ",
+        "rich": "https://i.ytimg.com/an_webp/H7QtNvRNxwY/mqdefault_6s.webp?du=3000&sqp=COqe7NgG&rs=AOn4CLCyP5OqEWDgD9KjCkRh4w_fXm_K4w"
+      }
+    },
+    {
+      "position_on_page": 18,
+      "title": "Büyük Dil Modelleri (LLM) Temelleri ve Eğitim Süreci -2-",
+      "link": "https://www.youtube.com/watch?v=uGkZNKz86so",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=uGkZNKz86so",
+      "video_id": "uGkZNKz86so",
+      "channel": {
+        "name": "Yapay Zeka Dersliği",
+        "channel_id": "UC-bMzulYfbta4d530S98aEw",
+        "link": "https://www.youtube.com/@yapayzekadersligi",
+        "thumbnail": "https://yt3.ggpht.com/9vQUGE60MlhQ03bJSAMRHhPEmOg1eAlGoDsFxzhxCoJ7V2TW4AGvIjKk4GkPyhIC_nuGPc3L5g=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "6 ay önce",
+      "views": 57,
+      "length": "10:57",
+      "description": "Bu videoda, büyük dil modellerinin insan komutlarına ve doğruluğa nasıl uyumlu hale getirildiğini (RLHF, GRPO, RLVR ve Bilgi ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/uGkZNKz86so/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZhOlt9BZ4Fwgh4hLzEUY1zkky1g"
+      }
+    },
+    {
+      "position_on_page": 19,
+      "title": "Büyük Dil Modelleri 1: Giriş",
+      "link": "https://www.youtube.com/watch?v=rbm96TyktK8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=rbm96TyktK8",
+      "video_id": "rbm96TyktK8",
+      "channel": {
+        "name": "COSMOS AI Research Group",
+        "channel_id": "UC97Ig-jSaj5ODnzOvx7jVbQ",
+        "link": "https://www.youtube.com/@COSMOS_YTU",
+        "thumbnail": "https://yt3.ggpht.com/UZ2lj328neePur_9WF59QHMaULEjWh78P4Um-xBws-lg1wlstkA_mAVOXvSuB_QRbs84jM_Az7c=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 yıl önce",
+      "views": 2340,
+      "length": "16:05",
+      "description": "... verebilmesi için önce bir eğitim aşaması olması lazımdır ve bu büyük dil modelleri dediğimiz ise yine büyük verilerle eğitilir y bu ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/rbm96TyktK8/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARgkID8ofzAP&rs=AOn4CLCwSuHRcOrPB9Lidv2NpfzJzDABrw",
+        "rich": "https://i.ytimg.com/an_webp/rbm96TyktK8/mqdefault_6s.webp?du=3000&sqp=CIv169gG&rs=AOn4CLCiWDcU3JtkSGFN2cjFer3AB6gB6A"
+      }
+    },
+    {
+      "position_on_page": 20,
+      "title": "Büyük Dil Modelleri #005",
+      "link": "https://www.youtube.com/watch?v=POMyw9jdj34",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=POMyw9jdj34",
+      "video_id": "POMyw9jdj34",
+      "channel": {
+        "name": "Volkan Efe | Öğrenme, Gelişim ve Teknoloji",
+        "channel_id": "UCSNf-lo7VG_Lu1UUXxv13VA",
+        "link": "https://www.youtube.com/@thevolkanefe",
+        "thumbnail": "https://yt3.ggpht.com/f4o--R7FmYGCvuEqMN2sgLmq0seA2p-TYEsGrUPifjzhcunLYLX9YBDpvCNzs20-9wmFr80o=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 23,
+      "length": "6:39",
+      "description": "Büyük Dil Modelleri Büyük Dil Modelleri (LLM'ler) Nedir? Transformer Mimarisi ve Çalışma Prensipleri Bu derinlemesine Machine ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/POMyw9jdj34/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLABuIaWUK83UowsN7GNhB7fop19pw"
+      }
+    },
+    {
+      "position_on_page": 21,
+      "title": "LLM Nedir? Büyük Dil Modelleri Nasıl Oluşturulur? ChatGPT İle Açıklıyoruz!",
+      "link": "https://www.youtube.com/watch?v=bW7c8e2zFTM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=bW7c8e2zFTM",
+      "video_id": "bW7c8e2zFTM",
+      "channel": {
+        "name": "Yapay Zeka",
+        "channel_id": "UCpmbac5a1-hnbMmnBrEUqFg",
+        "link": "https://www.youtube.com/@YapayZeka-zn9kn",
+        "thumbnail": "https://yt3.ggpht.com/1eb9lfJdQr2_-27T_vqAC-7DP14hsQXrJbddF_yvVwHtcqnLO7hzOMiH74GusDJ59Ew-ckyp5k4=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 2204,
+      "length": "5:43",
+      "description": "LLM yani Büyük Dil Modelleri nedir ve nasıl oluşturulur? Bu videoda, yapay zekanın arkasındaki büyüleyici dünyayı sade bir dille ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/bW7c8e2zFTM/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARguIFYocjAP&rs=AOn4CLDlamIcPXy2zjEh0xpTpTk_GoAmkg",
+        "rich": "https://i.ytimg.com/an_webp/bW7c8e2zFTM/mqdefault_6s.webp?du=3000&sqp=CIKk7NgG&rs=AOn4CLCkOSotPQS4jf-TgtREoUcUZDA_-g"
+      }
+    },
+    {
+      "position_on_page": 22,
+      "title": "Büyük Dil Modellerinin Mimari ve Eğitim Süreci",
+      "link": "https://www.youtube.com/watch?v=VoWmh2QfgpM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=VoWmh2QfgpM",
+      "video_id": "VoWmh2QfgpM",
+      "channel": {
+        "name": "Kut ve Kod",
+        "channel_id": "UC0ExYp6ugaIPEytm8mPnRyA",
+        "link": "https://www.youtube.com/@KutveKod",
+        "thumbnail": "https://yt3.ggpht.com/YJ3brudfoHRAmuOSjEQE-mTeD5rV7HiE0Tes7dJ3qKn_V4UX_IWxjpQeDBfnwf8uiv7gcWhNRD8=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 hf. önce",
+      "views": 38,
+      "length": "19:39",
+      "description": "Bu kaynaklar, **büyük dil modellerinin** (LLM) temel çalışma mantığını, eğitim aşamalarını ve yetenek sınırlarını **Andrej ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/VoWmh2QfgpM/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhlIGUoZTAP&rs=AOn4CLDB3h2bME0q-XtbnaKSZiv9CUFRtA"
+      }
+    },
+    {
+      "position_on_page": 23,
+      "title": "Büyük Dil Modelleri İnterneti Bitirdi mi?",
+      "link": "https://www.youtube.com/watch?v=zzK8bxqPMCE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=zzK8bxqPMCE",
+      "video_id": "zzK8bxqPMCE",
+      "channel": {
+        "name": "Giray Komurcu",
+        "channel_id": "UChYBU_qovnPdpOg4vs4agMA",
+        "link": "https://www.youtube.com/@giraykomurcu",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lSI8K0J2zmQcAC8HeQADCZhEyEEpyAHLdmGXvzn8TbxTw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "11 ay önce",
+      "views": 188,
+      "length": "15:19",
+      "description": "Bu modeller gerçekten nasıl eğitiliyor? İnternetteki tüm metinler kullanıldı mı, yoksa hâlâ keşfedilmemiş bir bilgi okyanusu mu var?",
+      "extensions": [
+        "Altyazılar"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/zzK8bxqPMCE/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAYHqc5pkK-kCBgO0yMt6ifnfL_TQ"
+      }
+    },
+    {
+      "position_on_page": 24,
+      "title": "Yapay Zekâ Nedir ve Büyük Dil Modelleri Bu Haritanın Neresindedir?",
+      "link": "https://www.youtube.com/watch?v=ybYJUSfSKrY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=ybYJUSfSKrY",
+      "video_id": "ybYJUSfSKrY",
+      "channel": {
+        "name": "Düzgün Zeka",
+        "channel_id": "UC2IKchoRbQOPYJ8qQz2ne2w",
+        "link": "https://www.youtube.com/@D%C3%BCzg%C3%BCnZeka",
+        "thumbnail": "https://yt3.ggpht.com/AWe2Mc0SSsvS6WdVCmSVu7G4vv6KHB6DU-Bxz3P938xNGgjok7XIhmxzDenfjl8AMItaPyETkg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 ay önce",
+      "views": 228,
+      "length": "17:13",
+      "description": "Yapay zekâ yalnızca ChatGPT'den mi ibaret? Makine öğrenmesi, derin öğrenme, doğal dil işleme, Transformer ve büyük dil ...",
+      "extensions": [
+        "Altyazılar"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/ybYJUSfSKrY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBAnHs41sHhOkrKcuyPXKOly1Orrg"
+      }
+    },
+    {
+      "position_on_page": 25,
+      "title": "2 Büyük Dil Modelleri ve Transformer Mimarisi",
+      "link": "https://www.youtube.com/watch?v=B4bxSmKNJT8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=B4bxSmKNJT8",
+      "video_id": "B4bxSmKNJT8",
+      "channel": {
+        "name": "BioTRIZ Academy | Nature, TRIZ & Patent",
+        "channel_id": "UC5e9R_WHGbuXTDVOPfS39zA",
+        "link": "https://www.youtube.com/@Ey%C3%BCpAK%C3%87ET%C4%B0N",
+        "thumbnail": "https://yt3.ggpht.com/kfeWweSoh9_zQSbHrrZhac9Xvtoa1GwjcTxF-I_uoRPrM1xChLCkbXZKxBFVfvPK_38OQvuZnQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 hf. önce",
+      "views": 6,
+      "length": "6:42",
+      "description": "Bu video, Sistematik Yenilik Teorisi (TRIZ) ve Problem Çözme Algoritması serisinin bir parçasıdır. Algoritmik İnovasyon, Çelişki ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/B4bxSmKNJT8/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARh_IEooGjAP&rs=AOn4CLDe-4sZsesNOLY2ogimLOx4xvUTLQ"
+      }
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=B%C3%BCy%C3%BCk+Dil+Modelleri+e%C4%9Fitimi&gl=tr&hl=tr",
+    "next": "https://www.youtube.com/results?gl=tr&hl=tr&search_query=B%C3%BCy%C3%BCk%20Dil%20Modelleri%20e%C4%9Fitimi&sp=SBSCASJQTGg5RUN6QkI4dEpNTk95UjVxVG1zSnBBUUV5bHJQTUhGggEiUExiR1NWUVEtYk5Ra0Yxd2lPT0dSc3NNX2ctZEFYV282bIIBIlBMMzVCR3NFUDV2Vkx0WmVaYjZzZFZoSkRBYl8tVjVWd3OCASJQTHJXR2U1Zk0wTFo2WV9DNGthOHM4Uk1BNVVvTl9DZ0hUggELQzZpdFpBRTFzYTCCAQtsZjlJQVl1aExEb4IBC1pBWFBPQnpVV3I4ggELN190cGdFS2hYUHOCAQtKT2w3MDB1SkZVc4IBC2U1ZWwyX1h4TjFrggEiUExUaHhIMUk1N01OR09ya2xxSWVUX2tVeGRmVEtMTGs4QYIBC0g3UXROdlJOeHdZggELdUdrWk5Lejg2c2-CAQtyYm05NlR5a3RLOIIBC1BPTXl3OWpkajM0ggELYlc3YzhlMnpGVE2CAQtWb1dtaDJRZmdwTYIBC3p6SzhieHFQTUNFggELeWJZSlVTZlNLclmCAQtCNGJ4U21LTkpUOLIBBgoECBkQAuoBBAgCEBk%253D",
+    "next_page_token": "SBSCASJQTGg5RUN6QkI4dEpNTk95UjVxVG1zSnBBUUV5bHJQTUhGggEiUExiR1NWUVEtYk5Ra0Yxd2lPT0dSc3NNX2ctZEFYV282bIIBIlBMMzVCR3NFUDV2Vkx0WmVaYjZzZFZoSkRBYl8tVjVWd3OCASJQTHJXR2U1Zk0wTFo2WV9DNGthOHM4Uk1BNVVvTl9DZ0hUggELQzZpdFpBRTFzYTCCAQtsZjlJQVl1aExEb4IBC1pBWFBPQnpVV3I4ggELN190cGdFS2hYUHOCAQtKT2w3MDB1SkZVc4IBC2U1ZWwyX1h4TjFrggEiUExUaHhIMUk1N01OR09ya2xxSWVUX2tVeGRmVEtMTGs4QYIBC0g3UXROdlJOeHdZggELdUdrWk5Lejg2c2-CAQtyYm05NlR5a3RLOIIBC1BPTXl3OWpkajM0ggELYlc3YzhlMnpGVE2CAQtWb1dtaDJRZmdwTYIBC3p6SzhieHFQTUNFggELeWJZSlVTZlNLclmCAQtCNGJ4U21LTkpUOLIBBgoECBkQAuoBBAgCEBk%3D"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=B%C3%BCy%C3%BCk+Dil+Modelleri+e%C4%9Fitimi",
+    "next": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=B%C3%BCy%C3%BCk+Dil+Modelleri+e%C4%9Fitimi&sp=SBSCASJQTGg5RUN6QkI4dEpNTk95UjVxVG1zSnBBUUV5bHJQTUhGggEiUExiR1NWUVEtYk5Ra0Yxd2lPT0dSc3NNX2ctZEFYV282bIIBIlBMMzVCR3NFUDV2Vkx0WmVaYjZzZFZoSkRBYl8tVjVWd3OCASJQTHJXR2U1Zk0wTFo2WV9DNGthOHM4Uk1BNVVvTl9DZ0hUggELQzZpdFpBRTFzYTCCAQtsZjlJQVl1aExEb4IBC1pBWFBPQnpVV3I4ggELN190cGdFS2hYUHOCAQtKT2w3MDB1SkZVc4IBC2U1ZWwyX1h4TjFrggEiUExUaHhIMUk1N01OR09ya2xxSWVUX2tVeGRmVEtMTGs4QYIBC0g3UXROdlJOeHdZggELdUdrWk5Lejg2c2-CAQtyYm05NlR5a3RLOIIBC1BPTXl3OWpkajM0ggELYlc3YzhlMnpGVE2CAQtWb1dtaDJRZmdwTYIBC3p6SzhieHFQTUNFggELeWJZSlVTZlNLclmCAQtCNGJ4U21LTkpUOLIBBgoECBkQAuoBBAgCEBk%253D",
+    "next_page_token": "SBSCASJQTGg5RUN6QkI4dEpNTk95UjVxVG1zSnBBUUV5bHJQTUhGggEiUExiR1NWUVEtYk5Ra0Yxd2lPT0dSc3NNX2ctZEFYV282bIIBIlBMMzVCR3NFUDV2Vkx0WmVaYjZzZFZoSkRBYl8tVjVWd3OCASJQTHJXR2U1Zk0wTFo2WV9DNGthOHM4Uk1BNVVvTl9DZ0hUggELQzZpdFpBRTFzYTCCAQtsZjlJQVl1aExEb4IBC1pBWFBPQnpVV3I4ggELN190cGdFS2hYUHOCAQtKT2w3MDB1SkZVc4IBC2U1ZWwyX1h4TjFrggEiUExUaHhIMUk1N01OR09ya2xxSWVUX2tVeGRmVEtMTGs4QYIBC0g3UXROdlJOeHdZggELdUdrWk5Lejg2c2-CAQtyYm05NlR5a3RLOIIBC1BPTXl3OWpkajM0ggELYlc3YzhlMnpGVE2CAQtWb1dtaDJRZmdwTYIBC3p6SzhieHFQTUNFggELeWJZSlVTZlNLclmCAQtCNGJ4U21LTkpUOLIBBgoECBkQAuoBBAgCEBk%3D"
+  }
+}

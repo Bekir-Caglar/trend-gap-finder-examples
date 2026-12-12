@@ -1,0 +1,31 @@
+{
+  "id": "63485d6368b1",
+  "title": "Muse Ember 1.1 vs Qwen4–35B-A3B: How to Build a $0.08 Sub-Agent Router in Python",
+  "subtitle": "Why per-token prices mislead agent builders, how to run Qwen4 locally, and a tested Python harness that catches silent failures.",
+  "author": "186f22f41ed4",
+  "publication_id": "*Self-Published*",
+  "published_at": "2026-12-10 19:30:59",
+  "last_modified_at": "2026-12-10 19:30:59",
+  "boosted_at": "",
+  "tags": [
+    "artificial-intelligence",
+    "ai-agents",
+    "python",
+    "programming",
+    "large-language-models"
+  ],
+  "topics": [],
+  "claps": 0,
+  "voters": 0,
+  "word_count": 3015,
+  "responses_count": 0,
+  "reading_time": 12.077358490566038,
+  "url": "https://iamdgarcia.medium.com/muse-ember-1-1-vs-qwen4-35b-a3b-how-to-build-a-0-08-sub-agent-router-in-python-63485d6368b1",
+  "unique_slug": "muse-ember-1-1-vs-qwen4-35b-a3b-how-to-build-a-0-08-sub-agent-router-in-python-63485d6368b1",
+  "image_url": "https://miro.medium.com/1*8NHcxJ_AJzDyjxKJ5no4UQ.png",
+  "lang": "en",
+  "is_series": false,
+  "is_locked": true,
+  "is_shortform": false,
+  "top_highlight": ""
+}

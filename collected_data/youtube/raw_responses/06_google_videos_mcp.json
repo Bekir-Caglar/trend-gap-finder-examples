@@ -1,0 +1,810 @@
+{
+  "search_metadata": {
+    "id": "6b0dc0e1e52c053be835414c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/m9rNVbANCMBCyut7rSbBmb99lwueCvMyF3nC0S662jw/6b0dc0e1e52c053be835414c.json",
+    "markdown_endpoint": "https://serpapi.com/searches/m9rNVbANCMBCyut7rSbBmb99lwueCvMyF3nC0S662jw/6b0dc0e1e52c053be835414c.md",
+    "created_at": "2026-11-30 18:30:57 UTC",
+    "processed_at": "2026-11-30 18:30:57 UTC",
+    "google_videos_url": "https://www.google.com/search?q=Model+Context+Protocol+MCP+tutorial&hl=en&gl=us&udm=7",
+    "raw_html_file": "https://serpapi.com/searches/m9rNVbANCMBCyut7rSbBmb99lwueCvMyF3nC0S662jw/6b0dc0e1e52c053be835414c.html",
+    "total_time_taken": 3.36
+  },
+  "search_parameters": {
+    "engine": "google_videos",
+    "q": "Model Context Protocol MCP tutorial",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "video_results_state": "Results for exact spelling",
+    "query_displayed": "Model Context Protocol MCP tutorial",
+    "total_results": 60800,
+    "time_taken_displayed": 0.35
+  },
+  "video_results": [
+    {
+      "position": 1,
+      "title": "Model Context Protocol (MCP) Explained for Beginners",
+      "link": "https://www.youtube.com/watch?v=E2DEHOEbzks",
+      "displayed_link": "www.youtube.com › watch",
+      "thumbnail": "https://serpapi.com/searches/6b0dc0e1e52c053be835414c/images/1dslGInpVBy6lFQ0unJgd_TYUaXpRMIN9zALOJgFcrQ.jpg",
+      "snippet": "... Model Context Protocols (MCP), highlighting their role in agent-to-agent communication. Join us for a hands-on demo where we will guide you ...",
+      "duration": "24:10",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Introduction to AI Agents & MCPs",
+          "link": "https://www.google.com/goto?url=CAESawHEIkXXDFDKF-RG-0rCmSQrnxE5znxHvd-yZXsr8nf77mJBb1vV3Fx4ujxaQ8-qUMKYOlsNYGjJsokdZUYB0h_GqXSTwSBRWV9hxCfePCdzsEsU8YeNmU6bmRNyUL-jnamUeu6IJjfG4S_N&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "00:40",
+          "title": "ChatGPT Breakdown",
+          "link": "https://www.google.com/goto?url=CAESbAHEIkXXvB6fzxuVHGlIZyEuO8D_uqzq0aL4Tjzhhywf3S13_S6sQIwpR8U0F2zn4YPoo9_VU4TFYxG8rT97BpzzDjgOgIaGx4sqLw49n-UJJWVZi1o5buQStZfzSfgnJFutbdVb9qejjySUrQ&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "01:23",
+          "title": "Why LLMs Can't Take Action",
+          "link": "https://www.google.com/goto?url=CAESbAHEIkXXIhgNHP94kAy7nEg7f4yKiyElv2PPew2jLLkcgViDTnx5EnDwNeaAjpL8SXqnfeTxZyxVR2dT0Az2FYapL2R6eV-cx4ru5fMXI-TJpfMV0TnVTDUrPFzYCviwpbsLSfmVl5gPjM71JA&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "03:08",
+          "title": "What Are AI Agents? The Game-Changing Solution",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXpPrAsNgLRAr6yOSKEQRSVBtUC2i3lit0grOrd4NxJ0hcOaMXH7jJS7bWqkUZj3MRsaHQQbNKgyEXeDs-40fD8LrayQujZZY_IK0eI08tL9mL5OmcU7Vf-YunSoMoJJ7x2LtbPKnzGa8&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "03:48",
+          "title": "Real-world Agent Examples: IDEs, Cursor, GitHub Copilot",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXfFTijsNmrqVGvcSdN_n8Ok0nsMdwtmVP2WUqWHryzg7Qd6_4UxaU0pJcmxs0K3MYueG_-t5sfk7jVBsLuCkM4483bJg-qVcqExTn1TQgAssZ8jjDmbmjFMYe3TSx_LJ3e5gDuAQfQU8&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "04:55",
+          "title": "How to get started with AI Agents?",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXX5qiXVktJDwoNNUxudtJbB349xYHOJGWhW8gA7xKH6ibQz6Qr_CQDfem2gZjKaXJGi3DQu9EhrPvuiW_2G23bSPWddOvmbJj6DVbPn7ztn5v1h3SbbK5MVJ4UU2BCtn1aJmr3t4IGWyw&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "05:47",
+          "title": "Understanding APIs & Tools",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXZeYGdwM8MxN3fNz4EfGIZ3fuidOuESc3bA1MbidIL_JaLmFomp_40IEZPtE5ywe9AFYyYLA5uFFow11QrBWlD3WEZQ7I9_utVm5lqAsM0ON5wvjwGkG6D8CZFcgiMqpMDGxxdNYFxW4&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "09:47",
+          "title": "Model Context Protocols (MCPs): The Universal Solution",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXPsjo4FAccFB47hnUuFRueaxiAuVe6JaLvLCzwPI13ycgzemLPS5LfYRuH9wbghdRjItRudxvSsvbT8sJlkOEF3IQMdDLUESa82BtTdx6J9WbKwkn-c7GRpbUTn7KjZYuFAosnj6Ktl8&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "12:42",
+          "title": "A2A Protocol: The Next Level",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXicEepdzlLkWrUZ7iHovUGsVyVrShwJWCz4b71esYsZSLRPOslKK72GpsiPtPsC2I9cs3UbQ8LDV4mL-KNjkfJ23levme_G00cMKnP3Ea09F8XpPwmbCQiP7uqJrM7E_OXFjnAupgk1o&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "13:59",
+          "title": "Real-world Use Cases",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXX7pk0ajt0kBI4Y_W2jGIPIlOdiDx8lTMNEaV11nr8wewEvzlLitUrjvRVooUJMD1NFn-OL1gwrE8ksIji0FID_PsAsyg6vXJO2uov3aMTI-TJmhdheNVz2kdfes3J2MNDDWm-HoI2vH0&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "15:25",
+          "title": "Setting Up Your First MCP - Hands on Demo",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXX1OX2_Ekr06mKwGqyxmxLAIDb1wWO30Nh2PoebLBKSUhZu9pP89-KKqdXUqvUlimJlHDhuiW56VSBLaJo2Px30SaxR2BbJ27CsvB8EHvbOO2_U5fFjuJs1SUUCXpupWQ9Esk4uK-aVGk&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "19:08",
+          "title": "Lab Demo: Configuring Client with Flight MCP",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXt6UzJtTD4f1QT6JLWu-qSqYi653WqPYFNr5Kej1NVerMxQYlmc3lUYs7egV5LkXiUtUZNi3qwQ8-x1F271a_PGrP1uuNphD7jhaXM8-LuDJm9yQcgPlgmB3DFx89rawDf1PV-HqKQac6&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        }
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "date": "Jul 7, 2025"
+          },
+          "extensions": [
+            "YouTube",
+            "KodeKloud",
+            "Jul 7, 2025"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "... Model Context Protocols (MCP), highlighting their role in agent-to-agent communication. Join us for a hands-on demo where we will guide you ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in_WetLI-f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX-NtzX-CIQlfVbgS0lcP4jAVNt_UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB-Ucg_xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9-kmj3juBeDw2BkSxBCyBO-9s03HRLVCoAAAAAElFTkSuQmCC.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWDNoVk02d3ZrTzViYnp1X0FMQmlORnBBVUl5dEtuZFlMSk4yZjBTRVBPR0w1T0VnUzI2bEgtVTBEb2tDY0hRZEYtSEM3NGRDQWlXal9xMFpFczVCcUxyajN4UEtwdkFadFdtYkJQenVwVlNHOW4tMnl0TjZfLUpwU19xLVJfMEJ2MGljEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGrIGEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAjAYIABAAGAAgACpTCgVtb2RlbBVwIIxAGgRtb2RlGghtb2RlbGluZxoJbW9kZWxsaW5nGgZtb2RlbHMaDG1vZGVsY29udGV4dBoUbW9kZWxjb250ZXh0cHJvdG9jb2wqUQoHY29udGV4dBXOuXFAGgdjb250ZXN0Gghjb250ZXh0cxoKY29udGV4dHVhbBoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCo_Cghwcm90b2NvbBWF8G1AGglwcm90b2NvbHMaFG1vZGVsY29udGV4dHByb3RvY29sGg1pdjtwO3Byb3RvY29sKh8KA21jcBX6c8BAGghpdjtwO21jcBoJbWljcm9zb2Z0KmgKCHR1dG9yaWFsFWdXGj8aBWd1aWRlGgZsZXNzb24aBm1hbnVhbBoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoIdHJhaW5pbmcaDWRvY3VtZW50YXRpb24aBmNvdXJzZRoHeW91dHViZTKZAS9nb3RvP3VybD1DQUVTWndIRUlrWFgzaFZNNnd2a081YmJ6dV9BTEJpTkZwQVVJeXRLbmRZTEpOMmYwU0VQT0dMNU9FZ1MyNmxILVUwRG9rQ2NIUWRGLUhDNzRkQ0FpV2pfcTBaRXM1QnFMcmozeFBLcHZBWnRXbWJCUHp1cFZTRzluLTJ5dE42Xy1KcFNfcS1SXzBCdjBpYzpCPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gKDxiPk1DUDwvYj4pIEV4cGxhaW5lZCBmb3IgQmVnaW5uZXJzQq0BLi4uIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2xzPC9iPiAoPGI-TUNQPC9iPiksIGhpZ2hsaWdodGluZyB0aGVpciByb2xlIGluIGFnZW50LXRvLWFnZW50IGNvbW11bmljYXRpb24uIEpvaW4gdXMgZm9yIGEgaGFuZHMtb24gZGVtbyB3aGVyZSB3ZSB3aWxsIDxiPmd1aWRlPC9iPiB5b3UmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWDNoVk02d3ZrTzViYnp1X0FMQmlORnBBVUl5dEtuZFlMSk4yZjBTRVBPR0w1T0VnUzI2bEgtVTBEb2tDY0hRZEYtSEM3NGRDQWlXal9xMFpFczVCcUxyajN4UEtwdkFadFdtYkJQenVwVlNHOW4tMnl0TjZfLUpwU19xLVJfMEJ2MGljEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGrIGEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAjAYIABAAGAAgACpTCgVtb2RlbBVwIIxAGgRtb2RlGghtb2RlbGluZxoJbW9kZWxsaW5nGgZtb2RlbHMaDG1vZGVsY29udGV4dBoUbW9kZWxjb250ZXh0cHJvdG9jb2wqUQoHY29udGV4dBXOuXFAGgdjb250ZXN0Gghjb250ZXh0cxoKY29udGV4dHVhbBoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCo_Cghwcm90b2NvbBWF8G1AGglwcm90b2NvbHMaFG1vZGVsY29udGV4dHByb3RvY29sGg1pdjtwO3Byb3RvY29sKh8KA21jcBX6c8BAGghpdjtwO21jcBoJbWljcm9zb2Z0KmgKCHR1dG9yaWFsFWdXGj8aBWd1aWRlGgZsZXNzb24aBm1hbnVhbBoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoIdHJhaW5pbmcaDWRvY3VtZW50YXRpb24aBmNvdXJzZRoHeW91dHViZTKZAS9nb3RvP3VybD1DQUVTWndIRUlrWFgzaFZNNnd2a081YmJ6dV9BTEJpTkZwQVVJeXRLbmRZTEpOMmYwU0VQT0dMNU9FZ1MyNmxILVUwRG9rQ2NIUWRGLUhDNzRkQ0FpV2pfcTBaRXM1QnFMcmozeFBLcHZBWnRXbWJCUHp1cFZTRzluLTJ5dE42Xy1KcFNfcS1SXzBCdjBpYzpCPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gKDxiPk1DUDwvYj4pIEV4cGxhaW5lZCBmb3IgQmVnaW5uZXJzQq0BLi4uIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2xzPC9iPiAoPGI-TUNQPC9iPiksIGhpZ2hsaWdodGluZyB0aGVpciByb2xlIGluIGFnZW50LXRvLWFnZW50IGNvbW11bmljYXRpb24uIEpvaW4gdXMgZm9yIGEgaGFuZHMtb24gZGVtbyB3aGVyZSB3ZSB3aWxsIDxiPmd1aWRlPC9iPiB5b3UmbmJzcDsuLi4iAhABSABYAGgA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRcYam15a8XCIoc1NAG2i_8mu2G7SvFEuEv2g"
+    },
+    {
+      "position": 2,
+      "title": "Model Context Protocol (MCP) Explained in 20 Minutes",
+      "link": "https://www.google.com/goto?url=CAESbQHEIkXX2hENT__AvKcMvDTGwqTiQf3aZfV8vl9yzfvtwmLX9Zkh4L5bSmh1VyW-LDpJJ-wlrUdxsa8wtmPKGNQumUC_uN1f28tnZpPm6ljTVuuChTOqEMMoJ3pM8m838720PY1pXrnnCimjD-8&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA",
+      "displayed_link": "www.youtube.com › watch",
+      "thumbnail": "https://serpapi.com/searches/6b0dc0e1e52c053be835414c/images/9tNBvQtjxhTqGeRQzedUnT6eF2gvPXHQRsuwzv-yz2c.jpg",
+      "snippet": "... model-context-protocol-mcp-explained-ef5c33c5fe05?sk=58f5c33b68915a28fd2aaf7575564926 Code: https://github.com/ShawhinT/YouTube-Blog/tree ...",
+      "duration": "19:49",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Intro",
+          "link": "https://www.google.com/goto?url=CAEScQHEIkXXxSp2TQ3vCe1ClvF3SynRdKFQEBrIdnnGV8G0xKgLPC232ET-amP6InmcTZBPAmhiVi0CAWh5_Ef6hctbRSF8BwWYTR4EpaTiNjG1CflAgPXqWW0wY8yHKpMKn737qw36ZqFAgkNqZ0CUfx_U&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "00:19",
+          "title": "What is MCP?",
+          "link": "https://www.google.com/goto?url=CAEScgHEIkXX0yqDIxPFEeh5CFfltId4YHNbGQGi8dkNpJ_oTFXbQw9DBPlNO2ZsHA79l_Dv-ChLtknixZwe1uNjKtSFJRJlhiCgPFNS55eA2zAUy4PqOy_ILg_RfS2Zog9G5ioygpecvoUrpE_et-bXeIViaA&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "02:35",
+          "title": "How MCP works",
+          "link": "https://www.google.com/goto?url=CAEScwHEIkXX3hlrXE80lTaAIwn9_q3ORt0yGIfzvtjmXGTeCB_ZkxLsslMyUKkCWyoWSvGQr0W4qD4j69Wfp7nfuvQvsKyyzRgsowjfr1IMbagPqZVjWR10IzkXfmbNKC1tlMsjAFQbfhwNuXzM64-_fz8RnwQ&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "03:54",
+          "title": "MCP Client",
+          "link": "https://www.google.com/goto?url=CAEScwHEIkXXvKR_mOIxkD3BQsKETCJWtrDUCxPkX746ZkE5ApI2jPYZ1cSix5p3K5VmPq9mZ8QPOOqRFh4CH-OhP24T8Dnziofa-iAuudrlDv8m0rHyBWIuFgqDsQr8msL7eH1GTcD1HpQjQtcKbxCgJhewdms&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "05:43",
+          "title": "MCP Server",
+          "link": "https://www.google.com/goto?url=CAEScwHEIkXXQ93pRtlxc9fguVggtEGOVXOWSidMe7y9nf_yMvXwhgV6yjV7vRFqMm4pmNYaosCxDPPNzdfa7N3swIjvzwj6iWL8RVuvL_qBedyYa4amaWo6gkVaM8Pc_flMI3-I-g_UCklyE9ePOX3JcZpZLyE&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "08:00",
+          "title": "Example: MCP Server with Python",
+          "link": "https://www.google.com/goto?url=CAEScwHEIkXXW2MUePfks7BJamRO8d-2A8XKN4ymqyWM0dG7DffYn5Q6Cmz1-VlUhnmH2YnWQzaIQMLWr-lLpdxQAz1pqDyKAs8O9ZFLXHrALsr1tZBW2q1A9mUH8lKxdWk8AqfnPcyNniOr6BpQLkxSNL2yEM4&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "15:40",
+          "title": "Connecting to Claude Desktop",
+          "link": "https://www.google.com/goto?url=CAEScwHEIkXXyc_vXSBqq04oMAc0qBuicxklRfnvjS7zVGRJ9FNPobkJUFIGNsW6a1TBg7DRbzzxunwL0d-sZJfo3EsrNMdcgPlYoxYUbNFUaiOQSE_wKAjEAm7dW057tyW_Xu-KDXScz0ZaRQMHpaak6cjBjJA&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        }
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "date": "Apr 27, 2025"
+          },
+          "extensions": [
+            "YouTube",
+            "Shaw Talebi",
+            "Apr 27, 2025"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "... model-context-protocol-mcp-explained-ef5c33c5fe05?sk=58f5c33b68915a28fd2aaf7575564926 Code: https://github.com/ShawhinT/YouTube-Blog/tree ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in_WetLI-f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX-NtzX-CIQlfVbgS0lcP4jAVNt_UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB-Ucg_xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9-kmj3juBeDw2BkSxBCyBO-9s03HRLVCoAAAAAElFTkSuQmCC.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CqEBL2dvdG8_dXJsPUNBRVNiUUhFSWtYWDJoRU5UX19BdktjTXZEVEd3cVRpUWYzYVpmVjh2bDl5emZ2dHdtTFg5WmtoNEw1YlNtaDFWeVctTERwSkotd2xyVWR4c2E4d3RtUEtHTlF1bVVDX3VOMWYyOHRuWnBQbTZsalRWdXVDaFRPcUVNTW9KM3BNOG04Mzg3MjBQWTFwWHJubkNpbWpELTgSFgoQCgQIMEgCCgQISEgCCgIIPxoCCAAavwYSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCZBggAEAAYACAAKlMKBW1vZGVsFebli0AaBG1vZGUaCG1vZGVsaW5nGgltb2RlbGxpbmcaBm1vZGVscxoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCpRCgdjb250ZXh0FR6FikAaB2NvbnRlc3QaCGNvbnRleHRzGgpjb250ZXh0dWFsGgxtb2RlbGNvbnRleHQaFG1vZGVsY29udGV4dHByb3RvY29sKj8KCHByb3RvY29sFRCEiEAaCXByb3RvY29scxoUbW9kZWxjb250ZXh0cHJvdG9jb2waDWl2O3A7cHJvdG9jb2wqHwoDbWNwFWhW9EAaCGl2O3A7bWNwGgltaWNyb3NvZnQqaAoIdHV0b3JpYWwVAAAAABoFZ3VpZGUaBmxlc3NvbhoGbWFudWFsGgl0dXRvcmlhbHMaC3dhbGt0aHJvdWdoGgh0cmFpbmluZxoNZG9jdW1lbnRhdGlvbhoGY291cnNlGgd5b3V0dWJlMqEBL2dvdG8_dXJsPUNBRVNiUUhFSWtYWDJoRU5UX19BdktjTXZEVEd3cVRpUWYzYVpmVjh2bDl5emZ2dHdtTFg5WmtoNEw1YlNtaDFWeVctTERwSkotd2xyVWR4c2E4d3RtUEtHTlF1bVVDX3VOMWYyOHRuWnBQbTZsalRWdXVDaFRPcUVNTW9KM3BNOG04Mzg3MjBQWTFwWHJubkNpbWpELTg6QjxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-ICg8Yj5NQ1A8L2I-KSBFeHBsYWluZWQgaW4gMjAgTWludXRlc0KyAS4uLiA8Yj5tb2RlbDwvYj4tPGI-Y29udGV4dDwvYj4tPGI-cHJvdG9jb2w8L2I-LTxiPm1jcDwvYj4tZXhwbGFpbmVkLWVmNWMzM2M1ZmUwNT9zaz01OGY1YzMzYjY4OTE1YTI4ZmQyYWFmNzU3NTU2NDkyNiBDb2RlOiBodHRwczovL2dpdGh1Yi5jb20vU2hhd2hpblQvWW91VHViZS1CbG9nL3RyZWUmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CqEBL2dvdG8_dXJsPUNBRVNiUUhFSWtYWDJoRU5UX19BdktjTXZEVEd3cVRpUWYzYVpmVjh2bDl5emZ2dHdtTFg5WmtoNEw1YlNtaDFWeVctTERwSkotd2xyVWR4c2E4d3RtUEtHTlF1bVVDX3VOMWYyOHRuWnBQbTZsalRWdXVDaFRPcUVNTW9KM3BNOG04Mzg3MjBQWTFwWHJubkNpbWpELTgSFgoQCgQIMEgCCgQISEgCCgIIPxoCCAAavwYSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCZBggAEAAYACAAKlMKBW1vZGVsFebli0AaBG1vZGUaCG1vZGVsaW5nGgltb2RlbGxpbmcaBm1vZGVscxoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCpRCgdjb250ZXh0FR6FikAaB2NvbnRlc3QaCGNvbnRleHRzGgpjb250ZXh0dWFsGgxtb2RlbGNvbnRleHQaFG1vZGVsY29udGV4dHByb3RvY29sKj8KCHByb3RvY29sFRCEiEAaCXByb3RvY29scxoUbW9kZWxjb250ZXh0cHJvdG9jb2waDWl2O3A7cHJvdG9jb2wqHwoDbWNwFWhW9EAaCGl2O3A7bWNwGgltaWNyb3NvZnQqaAoIdHV0b3JpYWwVAAAAABoFZ3VpZGUaBmxlc3NvbhoGbWFudWFsGgl0dXRvcmlhbHMaC3dhbGt0aHJvdWdoGgh0cmFpbmluZxoNZG9jdW1lbnRhdGlvbhoGY291cnNlGgd5b3V0dWJlMqEBL2dvdG8_dXJsPUNBRVNiUUhFSWtYWDJoRU5UX19BdktjTXZEVEd3cVRpUWYzYVpmVjh2bDl5emZ2dHdtTFg5WmtoNEw1YlNtaDFWeVctTERwSkotd2xyVWR4c2E4d3RtUEtHTlF1bVVDX3VOMWYyOHRuWnBQbTZsalRWdXVDaFRPcUVNTW9KM3BNOG04Mzg3MjBQWTFwWHJubkNpbWpELTg6QjxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-ICg8Yj5NQ1A8L2I-KSBFeHBsYWluZWQgaW4gMjAgTWludXRlc0KyAS4uLiA8Yj5tb2RlbDwvYj4tPGI-Y29udGV4dDwvYj4tPGI-cHJvdG9jb2w8L2I-LTxiPm1jcDwvYj4tZXhwbGFpbmVkLWVmNWMzM2M1ZmUwNT9zaz01OGY1YzMzYjY4OTE1YTI4ZmQyYWFmNzU3NTU2NDkyNiBDb2RlOiBodHRwczovL2dpdGh1Yi5jb20vU2hhd2hpblQvWW91VHViZS1CbG9nL3RyZWUmbmJzcDsuLi4iAhABSABYAGgA"
+    },
+    {
+      "position": 3,
+      "title": "Get Started With The Model Context Protocol // 2-Minute Tutorial",
+      "link": "https://www.google.com/goto?url=CAESZwHEIkXXkRkqkA5DXswKPtlpOMkrUUAvdAIyonR0upDPwIIJrcZ7HTyvL5RUsiFAQ-puOVYMhf8xWTyO_wr7efcwCVcGXwoRVStAoM4MusFxwAnS787r0I-1ADghACRoePAuY5q9_ZI&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA",
+      "displayed_link": "www.youtube.com › watch",
+      "thumbnail": "https://serpapi.com/searches/6b0dc0e1e52c053be835414c/images/1960KtT3VPZZLb-rfASHddlYPNulOItlsJ01kTgbBTY.jpg",
+      "snippet": "Get The Code: https://www.aihero.dev/mcp-server-from-a-single-typescript-file A few months after release, Model Context Protocol is starting ...",
+      "duration": "2:24",
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "date": "Mar 7, 2025"
+          },
+          "extensions": [
+            "YouTube",
+            "Matt Pocock",
+            "Mar 7, 2025"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Get The Code: https://www.aihero.dev/mcp-server-from-a-single-typescript-file A few months after release, Model Context Protocol is starting ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in_WetLI-f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX-NtzX-CIQlfVbgS0lcP4jAVNt_UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB-Ucg_xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9-kmj3juBeDw2BkSxBCyBO-9s03HRLVCoAAAAAElFTkSuQmCC.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWGtSa3FrQTVEWHN3S1B0bHBPTWtyVVVBdmRBSXlvblIwdXBEUHdJSUpyY1o3SFR5dkw1UlVzaUZBUS1wdU9WWU1oZjh4V1R5T193cjdlZmN3Q1ZjR1h3b1JWU3RBb000TXVzRnh3QW5TNzg3cjBJLTFBRGdoQUNSb2VQQXVZNXE5X1pJEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGrQGEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAjgYIABAAGAAgACpTCgVtb2RlbBW24oBAGgRtb2RlGghtb2RlbGluZxoJbW9kZWxsaW5nGgZtb2RlbHMaDG1vZGVsY29udGV4dBoUbW9kZWxjb250ZXh0cHJvdG9jb2wqUQoHY29udGV4dBW24oBAGgdjb250ZXN0Gghjb250ZXh0cxoKY29udGV4dHVhbBoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCo_Cghwcm90b2NvbBW24oBAGglwcm90b2NvbHMaFG1vZGVsY29udGV4dHByb3RvY29sGg1pdjtwO3Byb3RvY29sKh8KA21jcBVZ3EtAGghpdjtwO21jcBoJbWljcm9zb2Z0KmgKCHR1dG9yaWFsFTs1NkAaBWd1aWRlGgZsZXNzb24aBm1hbnVhbBoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoIdHJhaW5pbmcaDWRvY3VtZW50YXRpb24aBmNvdXJzZRoHeW91dHViZTKZAS9nb3RvP3VybD1DQUVTWndIRUlrWFhrUmtxa0E1RFhzd0tQdGxwT01rclVVQXZkQUl5b25SMHVwRFB3SUlKcmNaN0hUeXZMNVJVc2lGQVEtcHVPVllNaGY4eFdUeU9fd3I3ZWZjd0NWY0dYd29SVlN0QW9NNE11c0Z4d0FuUzc4N3IwSS0xQURnaEFDUm9lUEF1WTVxOV9aSTpOR2V0IFN0YXJ0ZWQgV2l0aCBUaGUgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gLy8gMi1NaW51dGUgPGI-VHV0b3JpYWw8L2I-QqMBR2V0IFRoZSBDb2RlOiBodHRwczovL3d3dy5haWhlcm8uZGV2LzxiPm1jcDwvYj4tc2VydmVyLWZyb20tYS1zaW5nbGUtdHlwZXNjcmlwdC1maWxlIEEgZmV3IG1vbnRocyBhZnRlciByZWxlYXNlLCA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiBpcyBzdGFydGluZyZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWGtSa3FrQTVEWHN3S1B0bHBPTWtyVVVBdmRBSXlvblIwdXBEUHdJSUpyY1o3SFR5dkw1UlVzaUZBUS1wdU9WWU1oZjh4V1R5T193cjdlZmN3Q1ZjR1h3b1JWU3RBb000TXVzRnh3QW5TNzg3cjBJLTFBRGdoQUNSb2VQQXVZNXE5X1pJEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGrQGEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAjgYIABAAGAAgACpTCgVtb2RlbBW24oBAGgRtb2RlGghtb2RlbGluZxoJbW9kZWxsaW5nGgZtb2RlbHMaDG1vZGVsY29udGV4dBoUbW9kZWxjb250ZXh0cHJvdG9jb2wqUQoHY29udGV4dBW24oBAGgdjb250ZXN0Gghjb250ZXh0cxoKY29udGV4dHVhbBoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCo_Cghwcm90b2NvbBW24oBAGglwcm90b2NvbHMaFG1vZGVsY29udGV4dHByb3RvY29sGg1pdjtwO3Byb3RvY29sKh8KA21jcBVZ3EtAGghpdjtwO21jcBoJbWljcm9zb2Z0KmgKCHR1dG9yaWFsFTs1NkAaBWd1aWRlGgZsZXNzb24aBm1hbnVhbBoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoIdHJhaW5pbmcaDWRvY3VtZW50YXRpb24aBmNvdXJzZRoHeW91dHViZTKZAS9nb3RvP3VybD1DQUVTWndIRUlrWFhrUmtxa0E1RFhzd0tQdGxwT01rclVVQXZkQUl5b25SMHVwRFB3SUlKcmNaN0hUeXZMNVJVc2lGQVEtcHVPVllNaGY4eFdUeU9fd3I3ZWZjd0NWY0dYd29SVlN0QW9NNE11c0Z4d0FuUzc4N3IwSS0xQURnaEFDUm9lUEF1WTVxOV9aSTpOR2V0IFN0YXJ0ZWQgV2l0aCBUaGUgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gLy8gMi1NaW51dGUgPGI-VHV0b3JpYWw8L2I-QqMBR2V0IFRoZSBDb2RlOiBodHRwczovL3d3dy5haWhlcm8uZGV2LzxiPm1jcDwvYj4tc2VydmVyLWZyb20tYS1zaW5nbGUtdHlwZXNjcmlwdC1maWxlIEEgZmV3IG1vbnRocyBhZnRlciByZWxlYXNlLCA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiBpcyBzdGFydGluZyZuYnNwOy4uLiICEAFIAFgAaAA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQ-b_x0edJAm3MByHO1wvaWAVDopKT7WyrEjA"
+    },
+    {
+      "position": 4,
+      "title": "Full Course (Lessons 1-11) MCP for Beginners",
+      "link": "https://www.google.com/goto?url=CAESZwHEIkXXjRsbVx67v6s2b9DowQkeOjRdKUdWNLAg4T6nI-ua4AWIjyvzxN-nbtJ9wWzWY8oVkd8b9gEcbnu_FUT2gLLUUIE53qYmzxQfN8BR_PWc9li2c1IgU2lWYxfjvT7OP6etH7k&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA",
+      "displayed_link": "www.youtube.com › watch",
+      "thumbnail": "https://serpapi.com/searches/6b0dc0e1e52c053be835414c/images/1VmTzWMb3gWC41rYQzqpm1eFWxS1SuYEtMFNQHzIBOA.jpg",
+      "snippet": "https://aka.ms/MCP-for... Build AI Agents with Model Context Protocol (MCP)! · 00:00 Introduction · 00:03 Lesson 1: Introduction to Model Context ...",
+      "duration": "50:46",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Introduction",
+          "link": "https://www.google.com/goto?url=CAESawHEIkXXngfOukUok242utuVOwLQlEDaqr0Smp0spvQ9dCTB-ilFovb9_Vs8wmGJmA7gAhhO11e6d-JJ9QUBXhUCSlxR7FJWtFLq8Y4bG1QUSE1whRiVkq4N4NvZkiJ9MUdyhPB3L0-SLedn&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "00:03",
+          "title": "Lesson 1: Introduction to Model Context Protocol (MCP)",
+          "link": "https://www.google.com/goto?url=CAESawHEIkXXKEVvB2367ZR9KOOV-W69r3MUd01BvbCVJ-G3gHr8HfS46BlgAULRpyBicl89n6-9xQfrAcZ2uyuGxrAwAZrRqRSMQ_v5nT4qjYMNPufVKm8Uv5ZiNCx-gTdn69Xq2oR003HzW-KD&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "05:04",
+          "title": "Lesson 2: MCP core concepts",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXELbtSAnu5rVkkLpX4wosFN_aa3WGpQaoD4jSUpqPQgVbgjEne4DFLEwcy0nvCNBqyUBHNABXPbYlwA1f6fa9bZVn1fIllqQ6NnmH3qHzag5PnXb0MkHwdNEbRq3TwPKt1cb8EiP9W80&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "09:33",
+          "title": "Lesson 3: MCP security best practices",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXajfoVcbRCXHpmfbjnYonbwA-1IVu-JDb2E91Yk6wiU--UG_juU0qvzgk5T7HevIDLMgQBlWScsolhF326YKQTo7QD5yK5A-nFgRJj8H2B6H-FPOCGcM6tVVa8ahtqa39jz0N_lG17bU&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "15:07",
+          "title": "Lesson 4: Build your first MCP server",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXAOWbAmgolwwv1CSr1pwgqJdpbG_7_KSLGCBkeFBLc0w9JA9dAaG_vGT-8G45Pewwv_NWMSuc5tnbV2h3WV2poR4W1Gc_RWiOnIMH_IEOxM6xL4Izx1d6nPwxFtY_3oTcotuOy2qROjQ&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "18:27",
+          "title": "Lesson 5: How to build, test & deploy MCP apps with real tools and workflows",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXzBZLQA3wfapf2pLWYqwLkOC31SRwzOoQHIM5NYpfbn-mBOeaz3-qn4B0wuSCahoqBORIO2YARAR0R4njukm7RRccJhDp4jYsC-_ZuwAowEN0-pE65EOFPt59GptxlfEUJiI5AJ6Yzf-d&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "23:05",
+          "title": "Lesson 6: Advanced MCP: Secure, scalable, and multi-modal AI agents",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXEbiZPPAQMZ9oz9CmEa_KOZqNCcQQZ9YT3lzvUYCj_PKKGW225FuE7voXAqtmvG17D_LvEWkdPOEuO9TO_MbIUjrYiZLo2iNZGA9To--Oxw9fwxK-8rVQGMv6fu7pfKAQDkmztNhN8UAv&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "27:02",
+          "title": "Lesson 7: How to contribute to MCP: Tools, docs, code & more",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXYZqCjEHzZQkAnIYq7-bYFPaaRsdKt_6_gQzWgILfR0g7Wl661bKk99TPhILvvERIqApWR27OdJ4rx7CjU6uMn2BENVUckM_z4BWN2_CbbhwpQ5tTFpQSBHHJXurleFQ_CIvJ6i0kvKfk&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "32:09",
+          "title": "Lesson 8: Lessons from MCP early adopters",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXHUjlXfc9M0zEgwxgTqper4In_AqHr8aTQvLG8Pe0dERdjURaWmJSpc9YuNFWu0pQ0QdoHghGEWvnE7am3ttYdIpvCj8nA4IJblC0IxBkqTQE6qmiShN9dtlbMgjDraMj0hsRr1Nx1RjV&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "36:39",
+          "title": "Lesson 9: MCP development best practices",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXEodSyIcYmtvmHiYzkvrELCUtTxnjA1gh7kvbKDXs6x9fRkpyBy52e2i0GmC2bUPEh70UguXGoDKK5wI99wCczhs06KOiNAegGYcRi03xmWNK1O9iOKE9-XA-xdcAmlhUiP0ns7bk_WQA&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "41:55",
+          "title": "Lesson 10: MCP in action: Real-world case studies",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXodum9qSXXtWQ-0RCmTRi3nt2cJdZ83-SjCzztSqwr5q00VGpOtzCIsWRxXWym34DF5ADD2KugVDaGjlr_o6RmVzJCAwu7REgrS0jISzrkbEDfVWYpZsq1cXhNbhc9Gwh0OzRcWqnAyBC&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "46:51",
+          "title": "Lesson 11: Build AI agents in VS Code: 4 hands-on labs with MCP + AI Toolkit",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXjlwPqJVgvQRY-TOSNr9E9KOfvGnfVIMFzhh2V0G-5izELA9or6wkHzIiBnaKRBb8x4RrPGRKTb6dKZ_b9SafFj99ac5uCtcdRsxWnhpZf-kpmDApZz7EBm-g9-n4lYAHISBEzR6EteGh&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        }
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "date": "Jul 28, 2025"
+          },
+          "extensions": [
+            "YouTube",
+            "Microsoft Developer",
+            "Jul 28, 2025"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "https://aka.ms/MCP-for... Build AI Agents with Model Context Protocol (MCP)! · 00:00 Introduction · 00:03 Lesson 1: Introduction to Model Context ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in_WetLI-f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX-NtzX-CIQlfVbgS0lcP4jAVNt_UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB-Ucg_xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9-kmj3juBeDw2BkSxBCyBO-9s03HRLVCoAAAAAElFTkSuQmCC.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWGpSc2JWeDY3djZzMmI5RG93UWtlT2pSZEtVZFdOTEFnNFQ2bkktdWE0QVdJanl2enhOLW5idEo5d1d6V1k4b1ZrZDhiOWdFY2JudV9GVVQyZ0xMVVVJRTUzcVltenhRZk44QlJfUFdjOWxpMmMxSWdVMmxXWXhmanZUN09QNmV0SDdrEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGsQGEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAngYIABAAGAAgACpTCgVtb2RlbBV6yYRAGgRtb2RlGghtb2RlbGluZxoJbW9kZWxsaW5nGgZtb2RlbHMaDG1vZGVsY29udGV4dBoUbW9kZWxjb250ZXh0cHJvdG9jb2wqUQoHY29udGV4dBX1MTpAGgdjb250ZXN0Gghjb250ZXh0cxoKY29udGV4dHVhbBoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCo_Cghwcm90b2NvbBUo1z5AGglwcm90b2NvbHMaFG1vZGVsY29udGV4dHByb3RvY29sGg1pdjtwO3Byb3RvY29sKh8KA21jcBWOuulAGghpdjtwO21jcBoJbWljcm9zb2Z0KmgKCHR1dG9yaWFsFQAAAAAaBWd1aWRlGgZsZXNzb24aBm1hbnVhbBoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoIdHJhaW5pbmcaDWRvY3VtZW50YXRpb24aBmNvdXJzZRoHeW91dHViZTKZAS9nb3RvP3VybD1DQUVTWndIRUlrWFhqUnNiVng2N3Y2czJiOURvd1FrZU9qUmRLVWRXTkxBZzRUNm5JLXVhNEFXSWp5dnp4Ti1uYnRKOXdXeldZOG9Wa2Q4YjlnRWNibnVfRlVUMmdMTFVVSUU1M3FZbXp4UWZOOEJSX1BXYzlsaTJjMUlnVTJsV1l4Zmp2VDdPUDZldEg3azo9RnVsbCBDb3Vyc2UgKExlc3NvbnMgMS0xMSkgPGI-TUNQPC9iPiBmb3IgQmVnaW5uZXJzIC0gWW91VHViZULEAWh0dHBzOi8vYWthLm1zLzxiPk1DUDwvYj4tZm9yLi4uIEJ1aWxkIEFJIEFnZW50cyB3aXRoIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-ICg8Yj5NQ1A8L2I-KSEgJm1pZGRvdDsgMDA6MDAgSW50cm9kdWN0aW9uICZtaWRkb3Q7IDAwOjAzIDxiPkxlc3NvbjwvYj4gMTogSW50cm9kdWN0aW9uIHRvIE1vZGVsIENvbnRleHQmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWGpSc2JWeDY3djZzMmI5RG93UWtlT2pSZEtVZFdOTEFnNFQ2bkktdWE0QVdJanl2enhOLW5idEo5d1d6V1k4b1ZrZDhiOWdFY2JudV9GVVQyZ0xMVVVJRTUzcVltenhRZk44QlJfUFdjOWxpMmMxSWdVMmxXWXhmanZUN09QNmV0SDdrEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGsQGEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAngYIABAAGAAgACpTCgVtb2RlbBV6yYRAGgRtb2RlGghtb2RlbGluZxoJbW9kZWxsaW5nGgZtb2RlbHMaDG1vZGVsY29udGV4dBoUbW9kZWxjb250ZXh0cHJvdG9jb2wqUQoHY29udGV4dBX1MTpAGgdjb250ZXN0Gghjb250ZXh0cxoKY29udGV4dHVhbBoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCo_Cghwcm90b2NvbBUo1z5AGglwcm90b2NvbHMaFG1vZGVsY29udGV4dHByb3RvY29sGg1pdjtwO3Byb3RvY29sKh8KA21jcBWOuulAGghpdjtwO21jcBoJbWljcm9zb2Z0KmgKCHR1dG9yaWFsFQAAAAAaBWd1aWRlGgZsZXNzb24aBm1hbnVhbBoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoIdHJhaW5pbmcaDWRvY3VtZW50YXRpb24aBmNvdXJzZRoHeW91dHViZTKZAS9nb3RvP3VybD1DQUVTWndIRUlrWFhqUnNiVng2N3Y2czJiOURvd1FrZU9qUmRLVWRXTkxBZzRUNm5JLXVhNEFXSWp5dnp4Ti1uYnRKOXdXeldZOG9Wa2Q4YjlnRWNibnVfRlVUMmdMTFVVSUU1M3FZbXp4UWZOOEJSX1BXYzlsaTJjMUlnVTJsV1l4Zmp2VDdPUDZldEg3azo9RnVsbCBDb3Vyc2UgKExlc3NvbnMgMS0xMSkgPGI-TUNQPC9iPiBmb3IgQmVnaW5uZXJzIC0gWW91VHViZULEAWh0dHBzOi8vYWthLm1zLzxiPk1DUDwvYj4tZm9yLi4uIEJ1aWxkIEFJIEFnZW50cyB3aXRoIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-ICg8Yj5NQ1A8L2I-KSEgJm1pZGRvdDsgMDA6MDAgSW50cm9kdWN0aW9uICZtaWRkb3Q7IDAwOjAzIDxiPkxlc3NvbjwvYj4gMTogSW50cm9kdWN0aW9uIHRvIE1vZGVsIENvbnRleHQmbmJzcDsuLi4iAhABSABYAGgA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQJsfXAORS596N04vq2PIhLpiYucFKXBQr8VQ"
+    },
+    {
+      "position": 5,
+      "title": "Learn MCP in ONE Video | Model Context Protocol Crash ...",
+      "link": "https://www.google.com/goto?url=CAESZwHEIkXXMBisl3GBlvL-_KH_X_96BA0dxWDEdMtEPVInTM_Ix2pSx7oB3Y9J3rhwkDm7a4j0c8bu9pQlRWyunXU-NnUGQz37xjrC0mDPDvbz6uX9AsfRjDy1uA8eRVONmQK3u6kLnSU&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA",
+      "displayed_link": "www.youtube.com › watch",
+      "thumbnail": "https://serpapi.com/searches/6b0dc0e1e52c053be835414c/images/rlPTw4Bk3xDBpK8KNo2wFwfcHAZlYKzKt6JY-aV_3MA.jpg",
+      "snippet": "Learn MCP in ONE Video! This **Model Context Protocol Crash Course** will take you from beginner to a practical understanding of MCP and how ...",
+      "duration": "2:19:23",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Introduction",
+          "link": "https://www.google.com/goto?url=CAESawHEIkXXznm9-nvR-9Q4ehfRRvuFTZjmY8zxMLcf9iJa05EB5lnynUZk__ee9sVQDyDVRXTcK6UDhfPqZ_Id3lCXZxZUYm_oCoDhsMj1FiB79qCTg_aGOvFaF_jCCD68DgbaBQ7r335Lor5m&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "03:45",
+          "title": "What is MCP & why is it required for an AI Agent?",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXtpx4SxHArrAO8wX-tcKUiM3WCZIOnu3KRMGmd0uEDaHB3DTBeH5KHzSAUUMOPDfbwOIauCONi7nAz2QXQb0FUt_WI4X4LIHKQTftGEgefhIoPCJzlfH9R5OWw-pxNwWZ8YAz-imolKA&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "23:21",
+          "title": "MCP Components",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXBgEqoTZvy-ghoVUAPNd0bndd-xKvHdsMpM--7Xp3Ix3srZuQBtepA3hku7kHZoFmxcDt_FwGQN2cR6I9_M2aYM1GlxYpnwR8fs2BvfmONo3TYfzl1vJwvr5Z6CUMU1ZrsRF2EY95TFnU&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "38:22",
+          "title": "Types of MCP Servers",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXAn0yvctSmVNxSU9wbftechyl4Imy8bbdiuL_JEmEtv4prHW3zbH-5FjPWTfEuss6o7iNBAzMzBRC7gfY-ClU7aLBtvPD46_yMZj6f9MRKFSJjTrmmYmHc0K5WoNTx9XuTR9TIlFbCLcQ&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "47:32",
+          "title": "MCP Practical Implementation in Real World",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXpx9Ze2Lv4RjG1KIVeUGeJWyyIgSYwwVLPFa_se2Bq1wKPwmCeUqKfj5byCzjLaMrog9LcrzB7Q5Y8QcpHRl_gWhOJOdokepahOE5C0x5_9qDm4PsZ3jctAwWxdLWkjvu0Oxhb5naT42I&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        }
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "date": "Jul 14, 2026"
+          },
+          "extensions": [
+            "YouTube",
+            "DSwithBappy",
+            "Jul 14, 2026"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Learn MCP in ONE Video! This **Model Context Protocol Crash Course** will take you from beginner to a practical understanding of MCP and how ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in_WetLI-f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX-NtzX-CIQlfVbgS0lcP4jAVNt_UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB-Ucg_xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9-kmj3juBeDw2BkSxBCyBO-9s03HRLVCoAAAAAElFTkSuQmCC.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWE1CaXNsM0dCbHZMLV9LSF9YXzk2QkEwZHhXREVkTXRFUFZJblRNX0l4MnBTeDdvQjNZOUozcmh3a0RtN2E0ajBjOGJ1OXBRbFJXeXVuWFUtTm5VR1F6Mzd4anJDMG1EUER2Yno2dVg5QXNmUmpEeTF1QThlUlZPTm1RSzN1NmtMblNVEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGrgGEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAkgYIABAAGAAgACpTCgVtb2RlbBU3-s5AGgRtb2RlGghtb2RlbGluZxoJbW9kZWxsaW5nGgZtb2RlbHMaDG1vZGVsY29udGV4dBoUbW9kZWxjb250ZXh0cHJvdG9jb2wqUQoHY29udGV4dBUaybZAGgdjb250ZXN0Gghjb250ZXh0cxoKY29udGV4dHVhbBoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCo_Cghwcm90b2NvbBUO7r9AGglwcm90b2NvbHMaFG1vZGVsY29udGV4dHByb3RvY29sGg1pdjtwO3Byb3RvY29sKh8KA21jcBWotxVBGghpdjtwO21jcBoJbWljcm9zb2Z0KmgKCHR1dG9yaWFsFXgK0j4aBWd1aWRlGgZsZXNzb24aBm1hbnVhbBoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoIdHJhaW5pbmcaDWRvY3VtZW50YXRpb24aBmNvdXJzZRoHeW91dHViZTKZAS9nb3RvP3VybD1DQUVTWndIRUlrWFhNQmlzbDNHQmx2TC1fS0hfWF85NkJBMGR4V0RFZE10RVBWSW5UTV9JeDJwU3g3b0IzWTlKM3Jod2tEbTdhNGowYzhidTlwUWxSV3l1blhVLU5uVUdRejM3eGpyQzBtRFBEdmJ6NnVYOUFzZlJqRHkxdUE4ZVJWT05tUUszdTZrTG5TVTpLTGVhcm4gPGI-TUNQPC9iPiBpbiBPTkUgVmlkZW8gfCA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiAuLi4gLSBZb3VUdWJlQqoBTGVhcm4gPGI-TUNQPC9iPiBpbiBPTkUgVmlkZW8hIFRoaXMgKio8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiBDcmFzaCBDb3Vyc2UqKiB3aWxsIHRha2UgeW91IGZyb20gYmVnaW5uZXIgdG8gYSBwcmFjdGljYWwgdW5kZXJzdGFuZGluZyBvZiA8Yj5NQ1A8L2I-IGFuZCBob3cmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWE1CaXNsM0dCbHZMLV9LSF9YXzk2QkEwZHhXREVkTXRFUFZJblRNX0l4MnBTeDdvQjNZOUozcmh3a0RtN2E0ajBjOGJ1OXBRbFJXeXVuWFUtTm5VR1F6Mzd4anJDMG1EUER2Yno2dVg5QXNmUmpEeTF1QThlUlZPTm1RSzN1NmtMblNVEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGrgGEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAkgYIABAAGAAgACpTCgVtb2RlbBU3-s5AGgRtb2RlGghtb2RlbGluZxoJbW9kZWxsaW5nGgZtb2RlbHMaDG1vZGVsY29udGV4dBoUbW9kZWxjb250ZXh0cHJvdG9jb2wqUQoHY29udGV4dBUaybZAGgdjb250ZXN0Gghjb250ZXh0cxoKY29udGV4dHVhbBoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCo_Cghwcm90b2NvbBUO7r9AGglwcm90b2NvbHMaFG1vZGVsY29udGV4dHByb3RvY29sGg1pdjtwO3Byb3RvY29sKh8KA21jcBWotxVBGghpdjtwO21jcBoJbWljcm9zb2Z0KmgKCHR1dG9yaWFsFXgK0j4aBWd1aWRlGgZsZXNzb24aBm1hbnVhbBoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoIdHJhaW5pbmcaDWRvY3VtZW50YXRpb24aBmNvdXJzZRoHeW91dHViZTKZAS9nb3RvP3VybD1DQUVTWndIRUlrWFhNQmlzbDNHQmx2TC1fS0hfWF85NkJBMGR4V0RFZE10RVBWSW5UTV9JeDJwU3g3b0IzWTlKM3Jod2tEbTdhNGowYzhidTlwUWxSV3l1blhVLU5uVUdRejM3eGpyQzBtRFBEdmJ6NnVYOUFzZlJqRHkxdUE4ZVJWT05tUUszdTZrTG5TVTpLTGVhcm4gPGI-TUNQPC9iPiBpbiBPTkUgVmlkZW8gfCA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiAuLi4gLSBZb3VUdWJlQqoBTGVhcm4gPGI-TUNQPC9iPiBpbiBPTkUgVmlkZW8hIFRoaXMgKio8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiBDcmFzaCBDb3Vyc2UqKiB3aWxsIHRha2UgeW91IGZyb20gYmVnaW5uZXIgdG8gYSBwcmFjdGljYWwgdW5kZXJzdGFuZGluZyBvZiA8Yj5NQ1A8L2I-IGFuZCBob3cmbmJzcDsuLi4iAhABSABYAGgA"
+    },
+    {
+      "position": 6,
+      "title": "Getting Started with MCP (Model Context Protocol)",
+      "link": "https://www.google.com/goto?url=CAESZwHEIkXXCXSqVkn0KzK5zXOXxMGfTPyJPO1ZYNVVzQ-36JlJi0EGa3io7-zu51_SRKqrGaCkrFLiHBfcVLAd51mKfMjK4LwC3wCrFQb7YYAOyawAGWD1rrNchpiXW3kbgdLnmjqXLe0&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA",
+      "displayed_link": "www.youtube.com › watch",
+      "thumbnail": "https://serpapi.com/searches/6b0dc0e1e52c053be835414c/images/kC-rtPk0z-jG-TaKYDK_4XG-KjRle7Ky7MqkZZXECdQ.jpg",
+      "snippet": "Get 30% off everything on Dometrain: https://dometrain.com/courses/?ref=nick-chapsas&promo=youtube&coupon_code=SUMMER30 Subscribe to my ...",
+      "duration": "44:21",
+      "key_moments": [
+        {
+          "time": "01:22",
+          "title": "Mcp Servers",
+          "link": "https://www.google.com/goto?url=CAESbAHEIkXXU5Cubly0nGQC9YGZsmsX_t0p3LdMflx8nyZfKCs130Ad2G-wDM6V6mbqD8ObmOs78U_Mhuz8HD1DPlltV-wbio72gwJsuQaKs496gypJyS-lPfo-QAUGlsHPMxeFcA164fC2lqzCvQ&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "02:12",
+          "title": "What Mcp Servers Are",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXX2y8UXFX8y9gupVelhHEMqSgv6dyLyq4lCSszmq-hxIEU-3TpQFN0uoPqOO5u25Dd5rtT7ouwkMJbIauONxR_GzB46SKiZVyCgXnN_CQZragEoUo8vEFhj7Mr3dTdPYo7kY0WjY4dGvU&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "04:39",
+          "title": "Model Context Protocol Documentation",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXbJv9IxWpRomWr7e00bRsn2Oy4qNwAgxQq4HfYM8Lg2W3lMQ2BtMTbXTARqG2iJ7UuNKq6XgGfX1rPWJULMXnOt_fTKp4w27wU5IKLZdAycC9z7RTsyCayMy5doPdiwPcGkPhCrJVv_w&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "10:43",
+          "title": "Filter by Tags",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXd4uRHnCn55_OcQ8JAwjBlaJyCxftT7AIzLwYrKVMuuOBvMFKxrPscGYHWVW3n4LbbDfdLb7iV1HEbgpBxPOnGsDyyDr6p8zSca-Pcc_ZwSmUuW0V9e7iPAz9tpMRMK5NKQOjLdob0wk&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "14:52",
+          "title": "Docker Run",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXE4eIsGCvo7jy4694-Ag31O-SUYU7HL7KtXXmp_UnNQb3E0asGdTg1jksu71mv8On4SIWDeGUns8IWTrUOB1umpmwvg7Glfo6bP6XFS2Q3IN0uGiK-aLwPeVQEqlezbdaPhwWftYKO5U&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "15:49",
+          "title": "Configure Tools",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXZwpmp-9Kr_dON8ppEPguXlvGjrNUBdy5-sSMNV5hHztIfBnB6kWHXfKZwqs2irh2DxK7ER5rZpNrE00Upow57gwDOyviMpgOcp0N7htLKZVVR4KUa1NIO-0krfgQmU8QfmzkqKJnEoQ&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "26:31",
+          "title": "Sampling",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXqbTu9vsaMZeQ6KGDZYLultOh7wsfPnToBYP8pGx5QCdMbU62N44euDIrNNqjFnUFEbFkS3-_eu9LUNtmmdHCEpdDNWLqsNnCWAAncbg7luqALYFv6ee8BuWBohQ3zLNmmP5ji6_USOLA&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "34:17",
+          "title": "Mcp Resources",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXX4eOXQUk-IwjspGE6qroy084aGsMS7_rtNNObIfmrfqgAR21wwIfHH9eva2OmJYxlIax1SCgUk34rxKERqSIxTb_O3ODS8wTI0wl3h4pT3O9LVzpEGPFgu3uoQ-wEdk28qm8mQqYhZsEj&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "40:43",
+          "title": "Mcp Inspector",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXHuDYye0h5UiR15KSuVbi704M0CBPuz7HFusGGXX_6ScSQcYO7B7bPfxtovKl_bKWLkCjrAaMlyQbeDblai77I92diPSfdQfpz5A89NVGZ-BvlS2LLtqG6eWiLSJdJ7CjaK6pQ9dWmVCo&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        }
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "date": "Jul 23, 2025"
+          },
+          "extensions": [
+            "YouTube",
+            "Nick Chapsas",
+            "Jul 23, 2025"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Get 30% off everything on Dometrain: https://dometrain.com/courses/?ref=nick-chapsas&promo=youtube&coupon_code=SUMMER30 Subscribe to my ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in_WetLI-f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX-NtzX-CIQlfVbgS0lcP4jAVNt_UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB-Ucg_xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9-kmj3juBeDw2BkSxBCyBO-9s03HRLVCoAAAAAElFTkSuQmCC.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWENYU3FWa24wS3pLNXpYT1h4TUdmVFB5SlBPMVpZTlZWelEtMzZKbEppMEVHYTNpbzctenU1MV9TUktxckdhQ2tyRkxpSEJmY1ZMQWQ1MW1LZk1qSzRMd0Mzd0NyRlFiN1lZQU95YXdBR1dEMXJyTmNocGlYVzNrYmdkTG5tanFYTGUwEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGqQGEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA_gUIABAAGAAgACpTCgVtb2RlbBUbSbRAGgRtb2RlGghtb2RlbGluZxoJbW9kZWxsaW5nGgZtb2RlbHMaDG1vZGVsY29udGV4dBoUbW9kZWxjb250ZXh0cHJvdG9jb2wqUQoHY29udGV4dBXevZhAGgdjb250ZXN0Gghjb250ZXh0cxoKY29udGV4dHVhbBoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCo_Cghwcm90b2NvbBUYEYRAGglwcm90b2NvbHMaFG1vZGVsY29udGV4dHByb3RvY29sGg1pdjtwO3Byb3RvY29sKh8KA21jcBV5p-dAGghpdjtwO21jcBoJbWljcm9zb2Z0KmgKCHR1dG9yaWFsFWD-Kz8aBWd1aWRlGgZsZXNzb24aBm1hbnVhbBoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoIdHJhaW5pbmcaDWRvY3VtZW50YXRpb24aBmNvdXJzZRoHeW91dHViZTKZAS9nb3RvP3VybD1DQUVTWndIRUlrWFhDWFNxVmtuMEt6SzV6WE9YeE1HZlRQeUpQTzFaWU5WVnpRLTM2SmxKaTBFR2EzaW83LXp1NTFfU1JLcXJHYUNrckZMaUhCZmNWTEFkNTFtS2ZNaks0THdDM3dDckZRYjdZWUFPeWF3QUdXRDFyck5jaHBpWFcza2JnZExubWpxWExlMDpJR2V0dGluZyBTdGFydGVkIHdpdGggPGI-TUNQPC9iPiAoPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4pIC0gWW91VHViZUKYAUdldCAzMCUgb2ZmIGV2ZXJ5dGhpbmcgb24gRG9tZXRyYWluOiBodHRwczovL2RvbWV0cmFpbi5jb20vY291cnNlcy8_cmVmPW5pY2stY2hhcHNhcyZhbXA7cHJvbW89eW91dHViZSZhbXA7Y291cG9uX2NvZGU9U1VNTUVSMzAgU3Vic2NyaWJlIHRvIG15Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWENYU3FWa24wS3pLNXpYT1h4TUdmVFB5SlBPMVpZTlZWelEtMzZKbEppMEVHYTNpbzctenU1MV9TUktxckdhQ2tyRkxpSEJmY1ZMQWQ1MW1LZk1qSzRMd0Mzd0NyRlFiN1lZQU95YXdBR1dEMXJyTmNocGlYVzNrYmdkTG5tanFYTGUwEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGqQGEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA_gUIABAAGAAgACpTCgVtb2RlbBUbSbRAGgRtb2RlGghtb2RlbGluZxoJbW9kZWxsaW5nGgZtb2RlbHMaDG1vZGVsY29udGV4dBoUbW9kZWxjb250ZXh0cHJvdG9jb2wqUQoHY29udGV4dBXevZhAGgdjb250ZXN0Gghjb250ZXh0cxoKY29udGV4dHVhbBoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCo_Cghwcm90b2NvbBUYEYRAGglwcm90b2NvbHMaFG1vZGVsY29udGV4dHByb3RvY29sGg1pdjtwO3Byb3RvY29sKh8KA21jcBV5p-dAGghpdjtwO21jcBoJbWljcm9zb2Z0KmgKCHR1dG9yaWFsFWD-Kz8aBWd1aWRlGgZsZXNzb24aBm1hbnVhbBoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoIdHJhaW5pbmcaDWRvY3VtZW50YXRpb24aBmNvdXJzZRoHeW91dHViZTKZAS9nb3RvP3VybD1DQUVTWndIRUlrWFhDWFNxVmtuMEt6SzV6WE9YeE1HZlRQeUpQTzFaWU5WVnpRLTM2SmxKaTBFR2EzaW83LXp1NTFfU1JLcXJHYUNrckZMaUhCZmNWTEFkNTFtS2ZNaks0THdDM3dDckZRYjdZWUFPeWF3QUdXRDFyck5jaHBpWFcza2JnZExubWpxWExlMDpJR2V0dGluZyBTdGFydGVkIHdpdGggPGI-TUNQPC9iPiAoPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4pIC0gWW91VHViZUKYAUdldCAzMCUgb2ZmIGV2ZXJ5dGhpbmcgb24gRG9tZXRyYWluOiBodHRwczovL2RvbWV0cmFpbi5jb20vY291cnNlcy8_cmVmPW5pY2stY2hhcHNhcyZhbXA7cHJvbW89eW91dHViZSZhbXA7Y291cG9uX2NvZGU9U1VNTUVSMzAgU3Vic2NyaWJlIHRvIG15Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcR7ySL64ZTtPuKj6K37ZOnjzT1saQhy1-f0Ig"
+    },
+    {
+      "position": 7,
+      "title": "Model Context Protocol (MCP) Tutorial for Beginners",
+      "link": "https://www.google.com/goto?url=CAESZwHEIkXXRklHl0AEL0CWfQSA7HL3I33knFpHsft6RcqhsJzwIm3f-FrafCTBwm-6eHRMotakXeQHdWJsffT8Ww4wXVF3VhzyKJ4RnrzXCTcn8GdfXGL0ms8VBEQkrAGVDg5bU2aTWjE&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA",
+      "displayed_link": "www.youtube.com › watch",
+      "thumbnail": "https://serpapi.com/searches/6b0dc0e1e52c053be835414c/images/ebQhTANp0VLY7xosAJHZFmOJ8HjxTH0Uq5da4ESArJA.jpg",
+      "snippet": "Learn how to create an MCP server and client. Also learn the basics of how the Model Context Protocol (MCP) works.",
+      "duration": "16:59",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Introduction",
+          "link": "https://www.google.com/goto?url=CAESawHEIkXXUlyG2xaKN1utKbuj27XqR_ixCcqZOc8F5AWm6EvPkl7ImUbjB7IPzLYji2EeZ75uCGtl8gU2jL69PzdbndxnurglzVuMEpOvtvX038qCzdftXxdS_GN-RMlPihf7fDcgQvudYjM0&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "03:36",
+          "title": "Build an MCP Server and Client",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXHnWxBXoS-Xpi2H7tMQkzhxRhLVmtBYO6g_zaKNXOSA0sasKvdaL-Jl7LzZlYGChUvVzQbj2O0GsSWNiWyXf1HIV6ERT1vMnSQzGA3bg6LfcQrD9RfMSJwiRhQV4DL_QP0yu-8zqE-9k&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        }
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "date": "Sep 11, 2025"
+          },
+          "extensions": [
+            "YouTube",
+            "Native Notify",
+            "Sep 11, 2025"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Learn how to create an MCP server and client. Also learn the basics of how the Model Context Protocol (MCP) works.",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in_WetLI-f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX-NtzX-CIQlfVbgS0lcP4jAVNt_UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB-Ucg_xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9-kmj3juBeDw2BkSxBCyBO-9s03HRLVCoAAAAAElFTkSuQmCC.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWFJrbEhsMEFFTDBDV2ZRU0E3SEwzSTMza25GcEhzZnQ2UmNxaHNKendJbTNmLUZyYWZDVEJ3bS02ZUhSTW90YWtYZVFIZFdKc2ZmVDhXdzR3WFZGM1ZoenlLSjRSbnJ6WENUY244R2RmWEdMMG1zOFZCRVFrckFHVkRnNWJVMmFUV2pFEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGpwGEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA9gUIABAAGAAgACpTCgVtb2RlbBU8iLFAGgRtb2RlGghtb2RlbGluZxoJbW9kZWxsaW5nGgZtb2RlbHMaDG1vZGVsY29udGV4dBoUbW9kZWxjb250ZXh0cHJvdG9jb2wqUQoHY29udGV4dBVeRbxAGgdjb250ZXN0Gghjb250ZXh0cxoKY29udGV4dHVhbBoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCo_Cghwcm90b2NvbBWc7KZAGglwcm90b2NvbHMaFG1vZGVsY29udGV4dHByb3RvY29sGg1pdjtwO3Byb3RvY29sKh8KA21jcBWSlsNAGghpdjtwO21jcBoJbWljcm9zb2Z0KmgKCHR1dG9yaWFsFQJvbkAaBWd1aWRlGgZsZXNzb24aBm1hbnVhbBoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoIdHJhaW5pbmcaDWRvY3VtZW50YXRpb24aBmNvdXJzZRoHeW91dHViZTKZAS9nb3RvP3VybD1DQUVTWndIRUlrWFhSa2xIbDBBRUwwQ1dmUVNBN0hMM0kzM2tuRnBIc2Z0NlJjcWhzSnp3SW0zZi1GcmFmQ1RCd20tNmVIUk1vdGFrWGVRSGRXSnNmZlQ4V3c0d1hWRjNWaHp5S0o0Um5yelhDVGNuOEdkZlhHTDBtczhWQkVRa3JBR1ZEZzViVTJhVFdqRTpSPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gKDxiPk1DUDwvYj4pIDxiPlR1dG9yaWFsPC9iPiBmb3IgQmVnaW5uZXJzIC0gWW91VHViZUKHAUxlYXJuIGhvdyB0byBjcmVhdGUgYW4gPGI-TUNQPC9iPiBzZXJ2ZXIgYW5kIGNsaWVudC4gQWxzbyBsZWFybiB0aGUgYmFzaWNzIG9mIGhvdyB0aGUgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gKDxiPk1DUDwvYj4pIHdvcmtzLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWFJrbEhsMEFFTDBDV2ZRU0E3SEwzSTMza25GcEhzZnQ2UmNxaHNKendJbTNmLUZyYWZDVEJ3bS02ZUhSTW90YWtYZVFIZFdKc2ZmVDhXdzR3WFZGM1ZoenlLSjRSbnJ6WENUY244R2RmWEdMMG1zOFZCRVFrckFHVkRnNWJVMmFUV2pFEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGpwGEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA9gUIABAAGAAgACpTCgVtb2RlbBU8iLFAGgRtb2RlGghtb2RlbGluZxoJbW9kZWxsaW5nGgZtb2RlbHMaDG1vZGVsY29udGV4dBoUbW9kZWxjb250ZXh0cHJvdG9jb2wqUQoHY29udGV4dBVeRbxAGgdjb250ZXN0Gghjb250ZXh0cxoKY29udGV4dHVhbBoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCo_Cghwcm90b2NvbBWc7KZAGglwcm90b2NvbHMaFG1vZGVsY29udGV4dHByb3RvY29sGg1pdjtwO3Byb3RvY29sKh8KA21jcBWSlsNAGghpdjtwO21jcBoJbWljcm9zb2Z0KmgKCHR1dG9yaWFsFQJvbkAaBWd1aWRlGgZsZXNzb24aBm1hbnVhbBoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoIdHJhaW5pbmcaDWRvY3VtZW50YXRpb24aBmNvdXJzZRoHeW91dHViZTKZAS9nb3RvP3VybD1DQUVTWndIRUlrWFhSa2xIbDBBRUwwQ1dmUVNBN0hMM0kzM2tuRnBIc2Z0NlJjcWhzSnp3SW0zZi1GcmFmQ1RCd20tNmVIUk1vdGFrWGVRSGRXSnNmZlQ4V3c0d1hWRjNWaHp5S0o0Um5yelhDVGNuOEdkZlhHTDBtczhWQkVRa3JBR1ZEZzViVTJhVFdqRTpSPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gKDxiPk1DUDwvYj4pIDxiPlR1dG9yaWFsPC9iPiBmb3IgQmVnaW5uZXJzIC0gWW91VHViZUKHAUxlYXJuIGhvdyB0byBjcmVhdGUgYW4gPGI-TUNQPC9iPiBzZXJ2ZXIgYW5kIGNsaWVudC4gQWxzbyBsZWFybiB0aGUgYmFzaWNzIG9mIGhvdyB0aGUgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gKDxiPk1DUDwvYj4pIHdvcmtzLiICEAFIAFgAaAA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcT5sL33zmHPr-rtjT1Yo5GsFvmKMYhBr1FBNQ"
+    },
+    {
+      "position": 8,
+      "title": "Build Your First MCP Server and Client from Scratch (Free Labs)",
+      "link": "https://www.google.com/goto?url=CAESZwHEIkXXmtKNnj12x0VwwiCjc7jx1kNWg3zTZXES3SPgHkEWF1Cy6zmZNCmEx9_vl8oNGmMcfMa29fNZfB5Y_2UmdR2ypW_PlI1bV6ITHfKV9yY_JHMmOZO-_awzg5Lhcdqh0jdEPKA&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA",
+      "displayed_link": "www.youtube.com › watch",
+      "thumbnail": "https://serpapi.com/searches/6b0dc0e1e52c053be835414c/images/WVc9TLFth3No42YSbcv-Rpn637tlv319uRKe3YUr0ck.jpg",
+      "snippet": "The secret is Model Context Protocol (MCP)! In this hands-on MCP tutorial, we will show you exactly how to build your first MCP Server that ...",
+      "duration": "40:14",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Introduction to Model Context Protocol",
+          "link": "https://www.google.com/goto?url=CAESawHEIkXXysxlie77hmsuT-VDaYmqko1PKo-UaBjhhu3W_n-afeYt3l5kPZgJgpNqQXxWzzCOjHo0M1HfaVruJcMdkq7mVbxd0DqXU2R0JKDpDOrnhIRk7iAf-l71HqWCqpPqh3_YFDDoN7iG&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "00:42",
+          "title": "Why We Need MCPs",
+          "link": "https://www.google.com/goto?url=CAESbAHEIkXXAYsJ0wa5AnBWHWxYcwyak3jM4pZbm2BCEsPqZJ05iS-rsPBu27CQqJSbg14IQm5PEKPHLOgJrj_kwTjwuXi5lGVRVgdVC20m1l8aj0bKUiWtvqUDiSa-Qnl5pRgzYqeNvoVZumxPpA&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "02:10",
+          "title": "Understanding AI Agents",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXkn_HL1uYW8Fmy7ksfW_yM2O_KO6vaC89NjulNhE1jiBp3FmqFthW8FDb7S85vrBE_vaXSwyilAy4L0i478rxdqwqhc032yCLDRIxZKK78DfqaHjhX8eDwfWp8icLBzg2-SVY0Fn3ZNU&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "07:54",
+          "title": "MCP Architecture Explained",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXcXS0iJS4jCJrDEOxlvZJVKwAoFT-mGMhilzQkZoADoDmYmhmSw7yeeqMM4ko-nKfIsV4Sunbbt3TPOLzYuZSNtAhd3tqKZ_EDrl0MIBy4tyPLAO-lUaw4iSS2anGQPrN9xhODJTXk5g&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "08:37",
+          "title": "MCP Use Cases",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXX3hu_BLJ_XzMi-YoznCzlFrmLaCSqB_cG3qsw7MYX6uxSzB1arZZ_atbTryuV5HND0a-NuNjSXIkEdDLh5Y15u3-dfae_wWn3RhFbYqkW6kv01pSIpISl9qujtpLcJM1GcGU6V9bWGlU&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "10:30",
+          "title": "Lab Environment Setup",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXqfMaWOVGXH-R_Mze7HSSNscFlGA08FhxLVs_CN56pXD0h2v3-5xj3MrxD0iSmTHXWgOOldtOF6_Z_DQIUoRycyRk1yWyirTC_-00bCEXM8zaBFUd_07sYdlQhXmVsMZUspO5rA5cD8Y&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "13:12",
+          "title": "What is Model Context Protocol (MCP)? Components Breakdown",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXksHSLG1w5d-9ZRzYMon9mGzY-0acCKFi_RrmQrasHePSt86gPDFQhszbMuAbrsw0_RzGrrzpWpiNQgJtElK35ZmY52Q3aUzHgpljsvoSxvByLaYnFWi0f-wh0VS2jZ4aPdlMgxK-ah8&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "14:37",
+          "title": "MCP Architecture Explained",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXIW52GhtOJnLPN9ZbtuDU9JZNlv9vu6zfrSIf9njIp4AFGvIiiC5tvKLd03nMSRxTyRgQKh_pbTnEt4IEqeOTCIesh6A8lvJyYVjwzEC6wGQmAN7Nwibdt0kthb3hJ5lfqDn8p-u-kUc&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "17:53",
+          "title": "Protocol - JSON-RPC(2.0)",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXtl9D8SKiuv2mtx5sR0HqJaQuY-7S9xBaAiZ7-vSCaPICeYcoKBaDjtXShZlAcF56IgQcK30T7JmqEAgW9xtkFfMBab4XZqYxJdM8S0PgEcrbj0SCK30qiRB4a9TvrxAXG-mFUkITxala&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "19:50",
+          "title": "How to Use an Existing MCP Server? - Demo",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXtY4GpjmxnzkP9McFiEDH-Zf8fziXOyRAQf6Dug9UwkQaikT1KHv3AwBLjMYxPvAKVR2rm_f_E7qFWJiFugjb4PIFoIMVdTsgi3MRVH2FfBK-CU4pu-XWlFytqj1KoFzJpd8iHmLPHPMj&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "26:44",
+          "title": "Building an MCP Server - Demo",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXX73SfCM0Yk_ZD0hfQpRS434Dy9YzcXnivToBxscmrrWS97PX8l4JHi_FvH4_42waOc4pK1c22rkZRbF82c47xatByOLqWBvh7Bf7DylWtaSNjslTHrPGXSdhRrvTaQWEyxGGq4siwlf7b&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "35:52",
+          "title": "Building MCP Clients",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXX-sqO9hyJOZAk76TuGEthFkwuJQKMZbwFKuPTG4pcvGTSxyxlipsKvYpjRiauBQ8pezM4m262PfXglv0FJWXClBTXDjiZ-_ZTlGcBtrD1mqeYwHS5DjpZcMxvv9iHHVjowqhRRHqfbNy-&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        }
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "date": "Jul 21, 2025"
+          },
+          "extensions": [
+            "YouTube",
+            "KodeKloud",
+            "Jul 21, 2025"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "The secret is Model Context Protocol (MCP)! In this hands-on MCP tutorial, we will show you exactly how to build your first MCP Server that ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in_WetLI-f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX-NtzX-CIQlfVbgS0lcP4jAVNt_UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB-Ucg_xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9-kmj3juBeDw2BkSxBCyBO-9s03HRLVCoAAAAAElFTkSuQmCC.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWG10S05uajEyeDBWd3dpQ2pjN2p4MWtOV2czelRaWEVTM1NQZ0hrRVdGMUN5NnptWk5DbUV4OV92bDhvTkdtTWNmTWEyOWZOWmZCNVlfMlVtZFIyeXBXX1BsSTFiVjZJVEhmS1Y5eVlfSkhNbU9aTy1fYXd6ZzVMaGNkcWgwamRFUEtBEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGrkGEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAkwYIABAAGAAgACpTCgVtb2RlbBUjfyZAGgRtb2RlGghtb2RlbGluZxoJbW9kZWxsaW5nGgZtb2RlbHMaDG1vZGVsY29udGV4dBoUbW9kZWxjb250ZXh0cHJvdG9jb2wqUQoHY29udGV4dBXdkDtAGgdjb250ZXN0Gghjb250ZXh0cxoKY29udGV4dHVhbBoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCo_Cghwcm90b2NvbBUgUidAGglwcm90b2NvbHMaFG1vZGVsY29udGV4dHByb3RvY29sGg1pdjtwO3Byb3RvY29sKh8KA21jcBW-HfFAGghpdjtwO21jcBoJbWljcm9zb2Z0KmgKCHR1dG9yaWFsFa5bH0AaBWd1aWRlGgZsZXNzb24aBm1hbnVhbBoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoIdHJhaW5pbmcaDWRvY3VtZW50YXRpb24aBmNvdXJzZRoHeW91dHViZTKZAS9nb3RvP3VybD1DQUVTWndIRUlrWFhtdEtObmoxMngwVnd3aUNqYzdqeDFrTldnM3pUWlhFUzNTUGdIa0VXRjFDeTZ6bVpOQ21FeDlfdmw4b05HbU1jZk1hMjlmTlpmQjVZXzJVbWRSMnlwV19QbEkxYlY2SVRIZktWOXlZX0pITW1PWk8tX2F3emc1TGhjZHFoMGpkRVBLQTpGQnVpbGQgWW91ciBGaXJzdCA8Yj5NQ1A8L2I-IFNlcnZlciBhbmQgQ2xpZW50IGZyb20gU2NyYXRjaCAoRnJlZSBMYWJzKUKwAVRoZSBzZWNyZXQgaXMgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gKDxiPk1DUDwvYj4pISBJbiB0aGlzIGhhbmRzLW9uIDxiPk1DUCB0dXRvcmlhbDwvYj4sIHdlIHdpbGwgc2hvdyB5b3UgZXhhY3RseSBob3cgdG8gYnVpbGQgeW91ciBmaXJzdCA8Yj5NQ1A8L2I-IFNlcnZlciB0aGF0Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWG10S05uajEyeDBWd3dpQ2pjN2p4MWtOV2czelRaWEVTM1NQZ0hrRVdGMUN5NnptWk5DbUV4OV92bDhvTkdtTWNmTWEyOWZOWmZCNVlfMlVtZFIyeXBXX1BsSTFiVjZJVEhmS1Y5eVlfSkhNbU9aTy1fYXd6ZzVMaGNkcWgwamRFUEtBEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGrkGEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAkwYIABAAGAAgACpTCgVtb2RlbBUjfyZAGgRtb2RlGghtb2RlbGluZxoJbW9kZWxsaW5nGgZtb2RlbHMaDG1vZGVsY29udGV4dBoUbW9kZWxjb250ZXh0cHJvdG9jb2wqUQoHY29udGV4dBXdkDtAGgdjb250ZXN0Gghjb250ZXh0cxoKY29udGV4dHVhbBoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCo_Cghwcm90b2NvbBUgUidAGglwcm90b2NvbHMaFG1vZGVsY29udGV4dHByb3RvY29sGg1pdjtwO3Byb3RvY29sKh8KA21jcBW-HfFAGghpdjtwO21jcBoJbWljcm9zb2Z0KmgKCHR1dG9yaWFsFa5bH0AaBWd1aWRlGgZsZXNzb24aBm1hbnVhbBoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoIdHJhaW5pbmcaDWRvY3VtZW50YXRpb24aBmNvdXJzZRoHeW91dHViZTKZAS9nb3RvP3VybD1DQUVTWndIRUlrWFhtdEtObmoxMngwVnd3aUNqYzdqeDFrTldnM3pUWlhFUzNTUGdIa0VXRjFDeTZ6bVpOQ21FeDlfdmw4b05HbU1jZk1hMjlmTlpmQjVZXzJVbWRSMnlwV19QbEkxYlY2SVRIZktWOXlZX0pITW1PWk8tX2F3emc1TGhjZHFoMGpkRVBLQTpGQnVpbGQgWW91ciBGaXJzdCA8Yj5NQ1A8L2I-IFNlcnZlciBhbmQgQ2xpZW50IGZyb20gU2NyYXRjaCAoRnJlZSBMYWJzKUKwAVRoZSBzZWNyZXQgaXMgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gKDxiPk1DUDwvYj4pISBJbiB0aGlzIGhhbmRzLW9uIDxiPk1DUCB0dXRvcmlhbDwvYj4sIHdlIHdpbGwgc2hvdyB5b3UgZXhhY3RseSBob3cgdG8gYnVpbGQgeW91ciBmaXJzdCA8Yj5NQ1A8L2I-IFNlcnZlciB0aGF0Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTtZUL63eTNjSA89vzKcZnx_1CU-YD4GtQTpg"
+    },
+    {
+      "position": 9,
+      "title": "Model Context Protocol 101 For Beginners! (MCP)",
+      "link": "https://www.google.com/goto?url=CAESZwHEIkXXfV29KFqcN02PjOXfXS6RBjqwczbuSvXqBOnIFUXH0oZbiCQpYUejRIrFfLd8NoIi-gFumsdO58baXCO-QRGbGFm1UPMj5ttBEXSYL_CTUADJGANwDuvWA5ZPSsQ33ewwBSA&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA",
+      "displayed_link": "www.youtube.com › watch",
+      "thumbnail": "https://serpapi.com/searches/6b0dc0e1e52c053be835414c/images/qKeItG05cLtc5E_HruZ7R5zWGc6a2LB6j4l098soRy0.jpg",
+      "snippet": "Full courses + unlimited support: ...",
+      "duration": "17:43",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Intro",
+          "link": "https://www.google.com/goto?url=CAESawHEIkXXURH_oGtcNmw4xRcnWTU-Qh3pQBDtu_anp4f-Th8_KO-qePN7EuGGffFSb3FK3aowxfQGHvfe6zJYZJKoT1BGW6RuNzW6xot4ltyjWfQEkATEvnkGFcDLLKEwMtYLAFnOAv7sVkHB&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "00:47",
+          "title": "What is the MCP?",
+          "link": "https://www.google.com/goto?url=CAESbAHEIkXXvrT2eezcyiCpj9FZT7siCaHzRrrEbGppgr0itSXjNnrVacZ9X3tIWzNQTnU5QcDKBBmbcddj4yQg0LzbzF8DZ71f5zfa3fe8Uj8EPs5hZJXzgx-kSl4EA3RiuR8qWzsdqQ8zvAfTFA&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "01:58",
+          "title": "Large Language Models",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXjGbkxk8dECIF2UNNOhhSA41mgOoeT6mJ7SHkmfIPx2udrZTH7gNgkgSbg9TP2T17hKBfjGJa01NGRf_VQi3YAbA3CKtneeaVNoO9BUCppGSpalpzdPCe3GhTbVC3Y98lvb-_U-QIL5M&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "03:05",
+          "title": "Tools/Functions",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXsgV9OvO4unuLDSRpASAXYHQn6W96cOyhlhVpsxVGYFxTcp7CtgW5Nc-h4DjZm45aVVc7lGqjTo316szH2dcQCc0gzLNqvtYSnW8butU2KG6x4Y3CfI4lwLcT4EyBevFApKoO4y5h5TU&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "05:22",
+          "title": "LLM + MCP",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXBRVIDxZYsKGuGAtDQarAv1vSWVHSMTdhReyx3tCTfMZowM5MF5OJZAJC14b8Qls4DSodgvSTjWA5yms8fKNlCPktxNxAGTivc9uFuW_tEDcSVWoxlkIilhMQNnVvkOiDYGYUZEUhsco&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "07:15",
+          "title": "MCP Use-Case",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXX4bCdJ-BBD4ryUXNHFYopigOw5svZKth7m3tuSUA6dwkIohu1l4Pi69FXduoxC9RuZ5kBBL4aH6-WSc-DujfZUHbetsQGNkkn2IKdYpoaYG4UxtiEs1ZJk03r4bUbw09dxZhP7qH5lpE&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "10:15",
+          "title": "The Future Of The MCP",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXKrQjQl5ze6JDvOE2qqpSfoG-Sl2RZkhV67JKsomv12ztQMQXyK4TWEZtFBUbEeTShkFwLcF6KVX00CRLEAZ1hm2QBtzXl2VcOlAyPdmRts8u9FhjpBQZY40b2gOraEHgkJIQb-svAiU&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "12:05",
+          "title": "Pros Of The MCP",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXFsalnpSTdSI1VoZoqhai3iG86oquRIybeok371DoRubnqEho37_e7-z3l2_GPryfIRTVU1JZM5DJrOXyPjLe7W1EgDufTJcQyNR0UFBe-GXs5DbvKCKuGdYrIPQSX1XTF1REkecIbzQ&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "14:45",
+          "title": "Cons Of The MCP",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXXrEses3UaF9qh08G5n2lAmkdHFsyuOdHIYFwp0cLflLcfWkgNUFzqiUGDUmW3F3sQnEwGuMuqWhWqTRp9ExR-XrDvMIkkODcpapu7HrMBD8MPKh7qBCAA5ALZ455gexyP7_AL3NrGB0s&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "17:27",
+          "title": "Conclusion",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXY5GDZNfi-BIPk9__jsJcVD5PvKUILznl8igPzIpK-YCeaq7Ofu8oncKIEa099KNXjLy7wTbs58Cnn6oFXT7jTPnZkNypLfIh3hkjvCdNS6V68_n6tkvRQqHv3w5n4uKFw0Se28jiq-Ko&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        }
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "date": "Mar 26, 2025"
+          },
+          "extensions": [
+            "YouTube",
+            "Brendan Jowett",
+            "Mar 26, 2025"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Full courses + unlimited support: ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in_WetLI-f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX-NtzX-CIQlfVbgS0lcP4jAVNt_UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB-Ucg_xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9-kmj3juBeDw2BkSxBCyBO-9s03HRLVCoAAAAAElFTkSuQmCC.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWGZWMjlLRnFjTjAyUGpPWGZYUzZSQmpxd2N6YnVTdlhxQk9uSUZVWEgwb1piaUNRcFlVZWpSSXJGZkxkOE5vSWktZ0Z1bXNkTzU4YmFYQ08tUVJHYkdGbTFVUE1qNXR0QkVYU1lMX0NUVUFESkdBTndEdXZXQTVaUFNzUTMzZXd3QlNBEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGrMFEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAjQUIABAAGAAgACpTCgVtb2RlbBX2J7xAGgRtb2RlGghtb2RlbGluZxoJbW9kZWxsaW5nGgZtb2RlbHMaDG1vZGVsY29udGV4dBoUbW9kZWxjb250ZXh0cHJvdG9jb2wqUQoHY29udGV4dBUFPapAGgdjb250ZXN0Gghjb250ZXh0cxoKY29udGV4dHVhbBoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCo_Cghwcm90b2NvbBWXSaRAGglwcm90b2NvbHMaFG1vZGVsY29udGV4dHByb3RvY29sGg1pdjtwO3Byb3RvY29sKh8KA21jcBUjHNFAGghpdjtwO21jcBoJbWljcm9zb2Z0KmgKCHR1dG9yaWFsFQAAAAAaBWd1aWRlGgZsZXNzb24aBm1hbnVhbBoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoIdHJhaW5pbmcaDWRvY3VtZW50YXRpb24aBmNvdXJzZRoHeW91dHViZTKZAS9nb3RvP3VybD1DQUVTWndIRUlrWFhmVjI5S0ZxY04wMlBqT1hmWFM2UkJqcXdjemJ1U3ZYcUJPbklGVVhIMG9aYmlDUXBZVWVqUklyRmZMZDhOb0lpLWdGdW1zZE81OGJhWENPLVFSR2JHRm0xVVBNajV0dEJFWFNZTF9DVFVBREpHQU53RHV2V0E1WlBTc1EzM2V3d0JTQTpHPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gMTAxIEZvciBCZWdpbm5lcnMhICg8Yj5NQ1A8L2I-KSAtIFlvdVR1YmVCKkZ1bGwgY291cnNlcyArIHVubGltaXRlZCBzdXBwb3J0OiZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWGZWMjlLRnFjTjAyUGpPWGZYUzZSQmpxd2N6YnVTdlhxQk9uSUZVWEgwb1piaUNRcFlVZWpSSXJGZkxkOE5vSWktZ0Z1bXNkTzU4YmFYQ08tUVJHYkdGbTFVUE1qNXR0QkVYU1lMX0NUVUFESkdBTndEdXZXQTVaUFNzUTMzZXd3QlNBEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGrMFEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAjQUIABAAGAAgACpTCgVtb2RlbBX2J7xAGgRtb2RlGghtb2RlbGluZxoJbW9kZWxsaW5nGgZtb2RlbHMaDG1vZGVsY29udGV4dBoUbW9kZWxjb250ZXh0cHJvdG9jb2wqUQoHY29udGV4dBUFPapAGgdjb250ZXN0Gghjb250ZXh0cxoKY29udGV4dHVhbBoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCo_Cghwcm90b2NvbBWXSaRAGglwcm90b2NvbHMaFG1vZGVsY29udGV4dHByb3RvY29sGg1pdjtwO3Byb3RvY29sKh8KA21jcBUjHNFAGghpdjtwO21jcBoJbWljcm9zb2Z0KmgKCHR1dG9yaWFsFQAAAAAaBWd1aWRlGgZsZXNzb24aBm1hbnVhbBoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoIdHJhaW5pbmcaDWRvY3VtZW50YXRpb24aBmNvdXJzZRoHeW91dHViZTKZAS9nb3RvP3VybD1DQUVTWndIRUlrWFhmVjI5S0ZxY04wMlBqT1hmWFM2UkJqcXdjemJ1U3ZYcUJPbklGVVhIMG9aYmlDUXBZVWVqUklyRmZMZDhOb0lpLWdGdW1zZE81OGJhWENPLVFSR2JHRm0xVVBNajV0dEJFWFNZTF9DVFVBREpHQU53RHV2V0E1WlBTc1EzM2V3d0JTQTpHPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gMTAxIEZvciBCZWdpbm5lcnMhICg8Yj5NQ1A8L2I-KSAtIFlvdVR1YmVCKkZ1bGwgY291cnNlcyArIHVubGltaXRlZCBzdXBwb3J0OiZuYnNwOy4uLiICEAFIAFgAaAA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcR9xUkfxu_AB5v6_1HGGOq5S3KAMSG7K9Z81w"
+    },
+    {
+      "position": 10,
+      "title": "The Ultimate MCP Crash Course - Build From Scratch",
+      "link": "https://www.google.com/goto?url=CAESZwHEIkXXi0tAqOOFgWSQO4cBte1O_4Aeg1JRjCyOkElsfU2rypNxku5gf0Yh4jvzMzTt9k39BiAUq52ZxDPHiVGYi6fonHKIS2kCWA4wk97fNBqmjOMmK-cMokSFfEL1XiqJQy-Mhrw&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA",
+      "displayed_link": "www.youtube.com › watch",
+      "thumbnail": "https://serpapi.com/searches/6b0dc0e1e52c053be835414c/images/nPC5wNwMwSxtihTMUVMqBl6LLHxk-BFyOUD4zV6DrW8.jpg",
+      "snippet": "How Model Context Protocol (MCP) actually works. Google Cloud Tech ... MCP Tutorial: Build Your First MCP Server and Client from Scratch (Free ...",
+      "duration": "1:15:25",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Introduction",
+          "link": "https://www.google.com/goto?url=CAESawHEIkXXQAzcK_L7BCNx2eAtDks4_wklfnPF66smtF66aIBPp9prvJbQOJkpf-NUx_DXvQHUSBnv1hhIEhNoLwvD1__ElRRyAOZj3WS6rU6ooibX1sMuxZZWjOde_MapNicSjOp_ffV27tuB&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "01:29",
+          "title": "What is MCP",
+          "link": "https://www.google.com/goto?url=CAESbAHEIkXX12l-NmQb14w-FmR99CIDBACUEIt4RsGkY01NwlMNY4qCAikAnLYbJ_bCx8QlbmfXROs5-lWs96lI_mUSyg5RL4DGGWzvCwCTtAWdL1dzPi2gAmS9XoTsEkPEs_XYrYfNFiJmgTT-_Q&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "06:28",
+          "title": "Server - Setup",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXX_N3LBSv2FpGkOS4mProTuLbTSH7R7lOAIgEn3D66WrqfDjy68mV_nKkBWUTGtY-G6OhWHmrTDUQQPusaU4G5E_-_iaq8r3ug1HrWVcR6mpYkc-gtevBorE5eUGLkw_D9qqtnHAIan7A&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "13:13",
+          "title": "Server - Tools",
+          "link": "https://www.google.com/goto?url=CAESbQHEIkXX7kc3MM_b6ttX9TalWq6tIJGoYHcyGuxsU_FhPYxnPakar5p7aBzdds3OXz6K3WeX_QAxehEYMCKKMluXL66_JQntpxe5zxkUQ1-ecDMr_lGRL_1xcipaEJTZoRw-ji7qnXyvVEvW_Ps&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "27:24",
+          "title": "Server - Resources",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXX4J3NO6iF5T_b_lzPbyK_fzNEHI63rSNkTE62n77Veu7Ehs2gTTeZfHIHEzcTgkb5IldG8QM-jfmIj_v6X8h6T6GsI2qGgHhe-cSz5IxsRaV7JxnBprMoyCGX_wK55yBI2W4J11Brhrpy&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "32:08",
+          "title": "Server - Resource Templates",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXHfFjN82wA1iVeUD8q3Pd-uCbw2H2pDCCxF_VdwNS_R__-9vA3QkL41urkubj3CH3zhIGT5tuaCff60Fvgw6qvD9psmx5jkRmcU4X-lT1ys3FfMfN2HJc060pZdenbM3J1uQd59e7n5RY&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "35:43",
+          "title": "Server - Prompts",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXX_aOd5gtEK5YQIz2J1JZkoI1nY9jWhv_HyhbqxMTqYib_63DElRcQ2xjeo-V6rqoB_wvlNH2ClueIwdTOBMOr3N71E0vnVRgP3id7m51LxciGVoOOZC5g_yqvE3kgJJsflIgQSxstLAvV&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "38:47",
+          "title": "Server - Sampling",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXnAoDprXZRoLInZ87JnpBq8MIwxB51E67lXJZeLbBxhLFPXqNIEZWjqrTWU3t_utXkn_TakNhUfJqXYUCHO4RUVmaG-H-u9lnsUV6lkfsTEp5v0Q81tCP9b4Njd1IkSmhOXFv7dLfEw9h&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "46:46",
+          "title": "Client - Setup",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXBiAgJA0TuKzP1DJ0A1d21cKC5ICRi470tauovWMOagXcsLZ9dUBnuaep2yuRQLH3KVUT5YpmDc9-uZdwiDk_c-h2gR3pF-NvsAyM_GxSZQsTmzxXybXQi5DT5vxRX-_3QsRdqNT_G_61&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "51:48",
+          "title": "Client - Tools",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXZ0o153Th96VY4aqNIyYjm4vCsIGjz8y2QXnugCzgFRzncQJaFfNnMajvy561VI7qkXntRudQRFh-jt_PRI_G8GeUWll1MeE-PKeun4kj2Q4YtPccAfxPJOHQCGbP8QF08epzR--L0sDW&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "56:23",
+          "title": "Client - Resources",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXLWbkQ-ZMUGh4ssucv1sjhHyMoiEraIaHZjdwZlgKjdAIrsDeAZjz_Vy-pN3YX0R-ql0M8koFHQwoxYqULMxl_r29B9Felz4kBI6ujcwZvSnt7lKU3dSZPNBN4e7QkPt8cKKBguZ55CmH&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "01:01:25",
+          "title": "Client - Prompts",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXX8YwCS2P-4J79sihIBHv4qAE1zWwrG-S4GyjdueNCvOMz6pKmNBo0bm_NoRubNKRLRcHmldHOPjKWgc9Oj8U3fvqP7E_Luo80kpSmRwYj1gVc2hpbvHZ44S_gZZFKm8UYFxMk9bM1vDo_&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "01:06:53",
+          "title": "Client - Query AI",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXXkGkYAvwIdzuwwvDVIxnPjZZVyP_98BKVOs4Tj5eh9NSRn-uzVVtGXJ-f60lEqFRvZfyjH_rI9mvWmMzjvjcbHjL_OzT785qBQ8po42fxOUc5_SdFY_BgUMb1Ry5y7fSSVkThYVFV2ZSA&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        },
+        {
+          "time": "01:12:18",
+          "title": "Client - Sampling",
+          "link": "https://www.google.com/goto?url=CAESbgHEIkXX_AbszFIiJcT_GDNfsSVHUHq48AKqpLzTzZVrUflrVL9QjtDQPSURBu-YnBY87IP--Q5pp7x7tk2CNaXs6OnYMxSgAkBf5QcHCBtBlRN5n6rTIi9Gjz4RFNe1xnd8985ACX3-4IczjqJG&gsessionid=oHqldVIBXuXMJLzU-b2YTvtQwO15xn8-x3oCk82c045kct5dIQ1DCA"
+        }
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "date": "Jul 15, 2025"
+          },
+          "extensions": [
+            "YouTube",
+            "Web Dev Simplified",
+            "Jul 15, 2025"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "How Model Context Protocol (MCP) actually works. Google Cloud Tech ... MCP Tutorial: Build Your First MCP Server and Client from Scratch (Free ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in_WetLI-f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX-NtzX-CIQlfVbgS0lcP4jAVNt_UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB-Ucg_xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9-kmj3juBeDw2BkSxBCyBO-9s03HRLVCoAAAAAElFTkSuQmCC.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWGkwdEFxT09GZ1dTUU80Y0J0ZTFPXzRBZWcxSlJqQ3lPa0Vsc2ZVMnJ5cE54a3U1Z2YwWWg0anZ6TXpUdDlrMzlCaUFVcTUyWnhEUEhpVkdZaTZmb25IS0lTMmtDV0E0d2s5N2ZOQnFtak9NbUstY01va1NGZkVMMVhpcUpReS1NaHJ3EhYKEAoECDBIAgoECEhIAgoCCD8aAggAGq8GEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAiQYIABAAGAAgACpTCgVtb2RlbBXS7-U_GgRtb2RlGghtb2RlbGluZxoJbW9kZWxsaW5nGgZtb2RlbHMaDG1vZGVsY29udGV4dBoUbW9kZWxjb250ZXh0cHJvdG9jb2wqUQoHY29udGV4dBX-2QZAGgdjb250ZXN0Gghjb250ZXh0cxoKY29udGV4dHVhbBoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCo_Cghwcm90b2NvbBVnrxRAGglwcm90b2NvbHMaFG1vZGVsY29udGV4dHByb3RvY29sGg1pdjtwO3Byb3RvY29sKh8KA21jcBUqn79AGghpdjtwO21jcBoJbWljcm9zb2Z0KmgKCHR1dG9yaWFsFZWZjT4aBWd1aWRlGgZsZXNzb24aBm1hbnVhbBoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoIdHJhaW5pbmcaDWRvY3VtZW50YXRpb24aBmNvdXJzZRoHeW91dHViZTKZAS9nb3RvP3VybD1DQUVTWndIRUlrWFhpMHRBcU9PRmdXU1FPNGNCdGUxT180QWVnMUpSakN5T2tFbHNmVTJyeXBOeGt1NWdmMFloNGp2ek16VHQ5azM5QmlBVXE1Mlp4RFBIaVZHWWk2Zm9uSEtJUzJrQ1dBNHdrOTdmTkJxbWpPTW1LLWNNb2tTRmZFTDFYaXFKUXktTWhydzo5VGhlIFVsdGltYXRlIDxiPk1DUDwvYj4gQ3Jhc2ggQ291cnNlIC0gQnVpbGQgRnJvbSBTY3JhdGNoQrMBSG93IDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-ICg8Yj5NQ1A8L2I-KSBhY3R1YWxseSB3b3Jrcy4gR29vZ2xlIENsb3VkIFRlY2ggLi4uIDxiPk1DUCBUdXRvcmlhbDwvYj46IEJ1aWxkIFlvdXIgRmlyc3QgPGI-TUNQPC9iPiBTZXJ2ZXIgYW5kIENsaWVudCBmcm9tIFNjcmF0Y2ggKEZyZWUmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWGkwdEFxT09GZ1dTUU80Y0J0ZTFPXzRBZWcxSlJqQ3lPa0Vsc2ZVMnJ5cE54a3U1Z2YwWWg0anZ6TXpUdDlrMzlCaUFVcTUyWnhEUEhpVkdZaTZmb25IS0lTMmtDV0E0d2s5N2ZOQnFtak9NbUstY01va1NGZkVMMVhpcUpReS1NaHJ3EhYKEAoECDBIAgoECEhIAgoCCD8aAggAGq8GEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAiQYIABAAGAAgACpTCgVtb2RlbBXS7-U_GgRtb2RlGghtb2RlbGluZxoJbW9kZWxsaW5nGgZtb2RlbHMaDG1vZGVsY29udGV4dBoUbW9kZWxjb250ZXh0cHJvdG9jb2wqUQoHY29udGV4dBX-2QZAGgdjb250ZXN0Gghjb250ZXh0cxoKY29udGV4dHVhbBoMbW9kZWxjb250ZXh0GhRtb2RlbGNvbnRleHRwcm90b2NvbCo_Cghwcm90b2NvbBVnrxRAGglwcm90b2NvbHMaFG1vZGVsY29udGV4dHByb3RvY29sGg1pdjtwO3Byb3RvY29sKh8KA21jcBUqn79AGghpdjtwO21jcBoJbWljcm9zb2Z0KmgKCHR1dG9yaWFsFZWZjT4aBWd1aWRlGgZsZXNzb24aBm1hbnVhbBoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoIdHJhaW5pbmcaDWRvY3VtZW50YXRpb24aBmNvdXJzZRoHeW91dHViZTKZAS9nb3RvP3VybD1DQUVTWndIRUlrWFhpMHRBcU9PRmdXU1FPNGNCdGUxT180QWVnMUpSakN5T2tFbHNmVTJyeXBOeGt1NWdmMFloNGp2ek16VHQ5azM5QmlBVXE1Mlp4RFBIaVZHWWk2Zm9uSEtJUzJrQ1dBNHdrOTdmTkJxbWpPTW1LLWNNb2tTRmZFTDFYaXFKUXktTWhydzo5VGhlIFVsdGltYXRlIDxiPk1DUDwvYj4gQ3Jhc2ggQ291cnNlIC0gQnVpbGQgRnJvbSBTY3JhdGNoQrMBSG93IDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-ICg8Yj5NQ1A8L2I-KSBhY3R1YWxseSB3b3Jrcy4gR29vZ2xlIENsb3VkIFRlY2ggLi4uIDxiPk1DUCBUdXRvcmlhbDwvYj46IEJ1aWxkIFlvdXIgRmlyc3QgPGI-TUNQPC9iPiBTZXJ2ZXIgYW5kIENsaWVudCBmcm9tIFNjcmF0Y2ggKEZyZWUmbmJzcDsuLi4iAhABSABYAGgA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQLYJW59CA5HWrZtzIbssMNvGi7Ip1Azio-Jg"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "mcp tutorial youtube",
+      "link": "https://www.google.com/search?sca_esv=b385ad63739656f9&gl=us&hl=en&udm=7&sxsrf=AKL5yDiz8jTW4WeGUvWPEbS0fH5EJdZmOA:1796063459528&q=MCP+tutorial+youtube&sa=X&ved=2ahUKEwjp4P7jqbCYAxUNdzIDHSh8KuYQ1QJ6BAgdEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_videos&gl=us&google_domain=google.com&hl=en&q=MCP+tutorial+youtube"
+    },
+    {
+      "block_position": 1,
+      "query": "mcp server tutorial for beginners",
+      "link": "https://www.google.com/search?sca_esv=b385ad63739656f9&gl=us&hl=en&udm=7&sxsrf=AKL5yDiz8jTW4WeGUvWPEbS0fH5EJdZmOA:1796063459528&q=MCP+server+tutorial+for+beginners&sa=X&ved=2ahUKEwjp4P7jqbCYAxUNdzIDHSh8KuYQ1QJ6BAgfEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_videos&gl=us&google_domain=google.com&hl=en&q=MCP+server+tutorial+for+beginners"
+    },
+    {
+      "block_position": 1,
+      "query": "model context protocol mcp clearly explained why it matters",
+      "link": "https://www.google.com/search?sca_esv=b385ad63739656f9&gl=us&hl=en&udm=7&sxsrf=AKL5yDiz8jTW4WeGUvWPEbS0fH5EJdZmOA:1796063459528&q=Model+context+protocol+mcp+clearly+explained+why+it+matters&sa=X&ved=2ahUKEwjp4P7jqbCYAxUNdzIDHSh8KuYQ1QJ6BAghEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_videos&gl=us&google_domain=google.com&hl=en&q=Model+context+protocol+mcp+clearly+explained+why+it+matters"
+    },
+    {
+      "block_position": 1,
+      "query": "kodekloud mcp",
+      "link": "https://www.google.com/search?sca_esv=b385ad63739656f9&gl=us&hl=en&udm=7&sxsrf=AKL5yDiz8jTW4WeGUvWPEbS0fH5EJdZmOA:1796063459528&q=KodeKloud+MCP&sa=X&ved=2ahUKEwjp4P7jqbCYAxUNdzIDHSh8KuYQ1QJ6BAgjEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_videos&gl=us&google_domain=google.com&hl=en&q=KodeKloud+MCP"
+    },
+    {
+      "block_position": 1,
+      "query": "mcp in action",
+      "link": "https://www.google.com/search?sca_esv=b385ad63739656f9&gl=us&hl=en&udm=7&sxsrf=AKL5yDiz8jTW4WeGUvWPEbS0fH5EJdZmOA:1796063459528&q=MCP+in+action&sa=X&ved=2ahUKEwjp4P7jqbCYAxUNdzIDHSh8KuYQ1QJ6BAgkEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_videos&gl=us&google_domain=google.com&hl=en&q=MCP+in+action"
+    },
+    {
+      "block_position": 1,
+      "query": "mcp hands on",
+      "link": "https://www.google.com/search?sca_esv=b385ad63739656f9&gl=us&hl=en&udm=7&sxsrf=AKL5yDiz8jTW4WeGUvWPEbS0fH5EJdZmOA:1796063459528&q=Mcp+hands+on&sa=X&ved=2ahUKEwjp4P7jqbCYAxUNdzIDHSh8KuYQ1QJ6BAgiEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_videos&gl=us&google_domain=google.com&hl=en&q=Mcp+hands+on"
+    },
+    {
+      "block_position": 1,
+      "query": "github mcp tutorial",
+      "link": "https://www.google.com/search?sca_esv=b385ad63739656f9&gl=us&hl=en&udm=7&sxsrf=AKL5yDiz8jTW4WeGUvWPEbS0fH5EJdZmOA:1796063459528&q=GitHub+MCP+tutorial&sa=X&ved=2ahUKEwjp4P7jqbCYAxUNdzIDHSh8KuYQ1QJ6BAggEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_videos&gl=us&google_domain=google.com&hl=en&q=GitHub+MCP+tutorial"
+    },
+    {
+      "block_position": 1,
+      "query": "mcp demo",
+      "link": "https://www.google.com/search?sca_esv=b385ad63739656f9&gl=us&hl=en&udm=7&sxsrf=AKL5yDiz8jTW4WeGUvWPEbS0fH5EJdZmOA:1796063459528&q=MCP+demo&sa=X&ved=2ahUKEwjp4P7jqbCYAxUNdzIDHSh8KuYQ1QJ6BAgeEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_videos&gl=us&google_domain=google.com&hl=en&q=MCP+demo"
+    }
+  ]
+}

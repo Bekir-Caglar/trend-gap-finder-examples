@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "totalResults": 2,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Yusuf Akbaş",
+      "title": "Yazılım geliştirme için 90 derece dönebilen en iyi All in One PC modelleri",
+      "description": "Yazılımcılar için 90 derece dönebilen pivot ekranlı en iyi All in One PC modellerini bir araya getirdik. İşte öne çıkan dört All in One bilgisayarın özellikleri.",
+      "url": "https://www.donanimhaber.com/yazilim-gelistirme-icin-90-derece-donebilen-en-iyi-all-in-one-pc--213653",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213653/1200x675yazilim-gelistirme-icin-90-derece-donebilen-en-iyi-all-in-one-pc.jpg",
+      "publishedAt": "2026-12-04T13:56:11Z",
+      "content": "Yazılım geliştirme süreçlerinde kullanılan bilgisayarın işlemci ve bellek performansı kadar ekran özellikleri de çalışma verimliliğini etkiliyor. Özellikle uzun kod dosyaları, yazılım dokümantasyonla… [+14781 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "64 GB RAM'li en iyi laptoplar: Yapay zeka ve mühendislik için hangisi alınır?",
+      "description": "Yapay zeka geliştirmek ve mühendislik uygulamalarını çalıştırmak isteyenler buraya! Öne çıkan 64 GB RAM'li laptop seçeneklerini bir araya getirdik. İşte en iyi 64 GB RAM laptop önerileri.",
+      "url": "https://www.donanimhaber.com/yapay-zeka-ve-muhendislik-icin-64-gb-ram-li-en-iyi-laptoplar--213479",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213479/1200x675yapay-zeka-ve-muhendislik-icin-64-gb-ram-li-en-iyi-laptoplar.jpg",
+      "publishedAt": "2026-11-30T18:45:00Z",
+      "content": "Yüksek bellek kapasitesine sahip olmak yerel yapay zeka modelleri geliştirenlerden büyük veri kümeleriyle ve mühendislik yazılımlarıyla çalışanlara kadar geniş bir kesim için önem taşıyor. Bu nedenle… [+15241 chars]"
+    }
+  ]
+}

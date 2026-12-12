@@ -1,0 +1,1383 @@
+{
+  "search_metadata": {
+    "id": "6b1d1c9d5d4ad5329e147557",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/N3W_qZk_nk8PHcGxm8HDzavrXAho9lwYMRk3ZsAd0AQ/6b1d1c9d5d4ad5329e147557.json",
+    "markdown_endpoint": "https://serpapi.com/searches/N3W_qZk_nk8PHcGxm8HDzavrXAho9lwYMRk3ZsAd0AQ/6b1d1c9d5d4ad5329e147557.md",
+    "created_at": "2026-12-12 10:06:21 UTC",
+    "processed_at": "2026-12-12 10:06:21 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=Cybersecurity+vulnerability+tutorial&gl=us&hl=en",
+    "raw_html_file": "https://serpapi.com/searches/N3W_qZk_nk8PHcGxm8HDzavrXAho9lwYMRk3ZsAd0AQ/6b1d1c9d5d4ad5329e147557.html",
+    "total_time_taken": 1.6
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Cybersecurity vulnerability tutorial",
+    "gl": "us",
+    "hl": "en"
+  },
+  "search_information": {
+    "total_results": 4233810,
+    "video_results_state": "Results for exact spelling"
+  },
+  "ads_results": [
+    {
+      "position_on_page": 1,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cu0MmnRwda6GzNd6AsbQP0ee1iQfQyae6iwGQmufQ2xawkB8QASAAYMmGgIDEpJAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYKFjtYDqAMEyAMKqgSwAk_QOEywKRDVtm7m01awjhJsrIoKPcOAg41wq1CuReCmWGnM60DRI7O9-i25W2F_28Z-ocTdyLRPqfE5cVcCAVgCd1oAoSdff_94ZoodlpQ0uFUcOi4G4QvsP1VUsBpt89U-BaLtDNEu6H3vi5x6VGvXwoyMzKfKa-duYDaO2VjG0Sb0CeAv5abXw6Tw4dS9yRfaZQRLVEv-7U61p7yffbR2AiiJyRcZDeKPuvOCi6u-GdAwdgjq8sE2apFyyvchwWqCdXCIztF6_XmHJ0BUjqGhj0Brnzm3ABNotbQzJPGj2citdCX31V28XgZZ6Lo20UYBKuCPMFaAfub7e5iVbETQ1KnnVhskcFm5JWOqtYF2ciHgcYwkuU0RfBF0Pq1-d1AxOLKhOk9OniTyS6ZF4daIBajs_7RbkgUHCBN4lo_rKaAGboAH5vrxKZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB77ZsQKoB7_ZsQKoB7ehsQKoB9WpsQKoB-fasQKoB961sQLSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRY6Oafr8_NmANgAZoJYGh0dHBzOi8vd3d3LmVsYXN0aWMuY28vcmVzb3VyY2VzL3NlYXJjaC9lYm9vay9haS13b3JrZmxvd3MtYWktYWdlbnRzLWZyb20tYXV0b21hdGlvbi10by1hdXRvbm9tebEJzmXpcLYBvUvICQDICYoCmAsBugs6CAMQBRgEIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6AwV2aWNiZtALEtIMAhABmg0BEqoNAlVTyA0B0g27Amh0dHBzOi8vd3d3LmVsYXN0aWMuY28vcmVzb3VyY2VzL3NlYXJjaC9lYm9vay9haS13b3JrZmxvd3MtYWktYWdlbnRzLWZyb20tYXV0b21hdGlvbi10by1hdXRvbm9teT91dG1fY2FtcGFpZ249Ry1EZW1hbmRfR2VuLUFNRVItTkEtU2VhcmNoLUVOLVJldGFyZ2V0aW5nLVNMR19NUUwtWCZ1dG1fY29udGVudD1RdWljay1RdWVzdGlvbi1WaWV3ZXJzJnV0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09Y3BjJmRldmljZT1jJnV0bV90ZXJtPSZ1dG1faWQ9NzAxVnYwMDAwMGg5WllzSUFNJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yNDUzODc3MzAzMrgT____________AYgUArAUA8AVgYCAQNAVAdgVAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRfblJnlBcD5DLoXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMI4fWfr8_NmAMVXkCMAB3Rcy1xEAEYASAAEgJoCfD_BwE&num=1&cid=CAASqwHkaI5boLXmMgkiSRihNwNusIzWuFAURJGwrI7ZOFIzzIT-YNFSltzs5GZSL9wxzMiW8QIkmyu2fCAEbwbRPDzXlQrRYgMdwQegSX41Rt2bQly84jGrugEnhcDU-LVEWgcmKGiOmhX4YhKa5m7VZYR-PjGSnKUP5tntWedKmONGwtgFRieJm1Yh2ifEAYsbVUgjEsgX6CyJPCzql1H8iuLW_9WW8Tuwp2JNYdY&sig=AOD64_0HgnywnlPpVSCqlQGJ15vn4b7rmw&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      }
+    },
+    {
+      "position_on_page": 4,
+      "title": "New AI in Contracting Research",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cnxf0nRwda6GzNd6AsbQP0ee1iQet-byyiwGdqNHsrBWwkB8QAiAAYMmGgIDEpJAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAamVs8IDqAMEyAMKqgSwAk_QOEywKRDVtm7m01awjhJsrIoKPcOAg41wq1CuReCmWGnM60DRI7O9-i25W2F_28Z-ocTdyLRPqfE5cVcCAVgCd1oAoSdff_94ZoodlpQ0uFUcOi4G4QvsP1VUsBpt89U-BaLtDNEu6H3vi5x6VGvXwoyMzKfKa-duYDaO2VjG0Sb0CeAv5abXw6Tw4dS9yRfaZQRLVEv-7U61p7yffbR2AiiJyRcZDeKPuvOCi6u-GdAwdgjq8sE2apFyyvchwWqCdXCIztF6_XmHJ0BUjqGhj0Brnzm3ABNotbQzJPGj2citdCX31V28XgZZ6Lo20VxJKuCCMFb4f9-9Y5iVNV_tw6nnTgsvcFm5JWOqtYFOAxjeQIxju0kIfBF0Pq1-d1B2Ora4Ok9OniTyc9d83-eIBbXc1I0ykgUHCBN4z5TWPqAGboAHv-rMPZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB77ZsQKoB7_ZsQKoB7ehsQKoB9WpsQKoB-fasQKoB961sQLSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRY6Oafr8_NmANgAZoJSmh0dHBzOi8vd3d3LmljZXJ0aXMuY29tL3Jlc2VhcmNoL2FuYWx5c3QtcmVwb3J0cy9haS1jb250cmFjdGluZy13Y2MvaW50cm8vsQkZnKmKJ2Hm-MgJAMgJigK6CzoIAxAFGAQgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBboDBXZpY2Jm0AsS4AsBogwbahQKEmNvbS5pY2VydGlzLmV2ZW50c3gAiAEA0gwCEAGaDQESqg0CVVPIDQHSDfwFaHR0cHM6Ly9tb25pdG9yLmNsaWNrY2Vhc2UuY29tL3RyYWNrZXIvdHJhY2tlci5hc3B4P2lkPTFTZXRBRG50cG90ME9KJmFkcG9zPSZsb2NwaGlzaWNhbD05MDE1NjQ2JmxvY2ludGVyZXN0PTkwMTU2NDYmYWRncnA9MTQ4Nzc3MTA2NjAwJmt3PSZudz15dGlmJnVybD1odHRwczovL3d3dy5pY2VydGlzLmNvbS9yZXNlYXJjaC9hbmFseXN0LXJlcG9ydHMvYWktY29udHJhY3Rpbmctd2NjL2ludHJvLyUzRnV0bV9zb3VyY2UlM0Rnb29nbGUlMjZ1dG1fbWVkaXVtJTNEcGFpZC1kaXNwbGF5JTI2dXRtX2NhbXBhaWduJTNEMjAyNi0wMS0wNS1Xb3JsZENDLUFJLWluLUNvbnRyYWN0aW5nLVJlcG9ydC0yMDI2LVBhaWQtRGlzcGxheS1Hb29nbGUlMjZ1dG1fY29udGVudCUzRHBwYy1wYWlkLWRpc3BsYXktZ29vZ2xlLTAyMjYyNi1ub24tYnJhbmQtd2NjLWFpLXJlcG9ydC0yMDI2aWNpZCUzRDcwMVVmMDAwMDBxbTFGSElBWSUyNmljaWRfYWN0aW9uJTNEYWRkX3RvX2NhbXBhaWduJTI2aWNpZF9zdGF0dXMlM0RzdWJtaXR0ZWQlMjUyMGZvcm0lMjZjcmVhdGl2ZSUzRDc5ODQ3NzU5MjQ1NSUyNmtleXdvcmQlM0QlMjZtYXRjaHR5cGUlM0QlMjZuZXR3b3JrJTNEeXRpZiUyNmRldmljZSUzRGMlMjZpY2lkJTNENzAxVWYwMDAwMHFtMUZISUFZJTI2dXRtX3Rlcm0lM0QlMjZnYWRfc291cmNlJTNEMiUyNmdhZF9jYW1wYWlnbmlkJTNEMTM0NTA0MjM4NjEmY3BuPTEzNDUwNDIzODYxJmRldmljZT1jJmNjcHR1cmw9aWNlcnRpcy5jb20mcGw9eW91dHViZS5jb224E____________wGIFASwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakX1WYbmlK1xjq6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMI4fWfr8_NmAMVXkCMAB3Rcy1xEAEYAiAAEgKHbvD_BwE&num=2&cid=CAASqwHkaI5boLXmMgkiSRihNwNusIzWuFAURJGwrI7ZOFIzzIT-YNFSltzs5GZSL9wxzMiW8QIkmyu2fCAEbwbRPDzXlQrRYgMdwQegSX41Rt2bQly84jGrugEnhcDU-LVEWgcmKGiOmhX4YhKa5m7VZYR-PjGSnKUP5tntWedKmONGwtgFRieJm1Yh2ifEAYsbVUgjEsgX6CyJPCzql1H8iuLW_9WW8Tuwp2JNYdY&sig=AOD64_1C0Mz4eNvv-2dFay8000iXO7kzaQ&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Icertis",
+        "thumbnail": "https://lh5.googleusercontent.com/proxy/a6daeh8cDG-g-C00V6E1kL7dkPDlHTUnQaUXY8qQfGs-I-L_aJ5rw2Ry1uoWkCplOs2ZrBEh2lFrmUZWV133qOguYPZQeLlYHLYcOlCVPz390wgId03Ntni6VC6FrBgM2uqasSv7RzOa"
+      },
+      "description": "See how organizations are deploying generative AI for contracting to get more value.",
+      "thumbnail": {
+        "static": "https://lh5.googleusercontent.com/proxy/a6daeh8cDG-g-C00V6E1kL7dkPDlHTUnQaUXY8qQfGs-I-L_aJ5rw2Ry1uoWkCplOs2ZrBEh2lFrmUZWV133qOguYPZQeLlYHLYcOlCVPz390wgId03Ntni6VC6FrBgM2uqasSv7RzOa"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "Go from doc to deck in seconds.",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CNtpmnRwda6GzNd6AsbQP0ee1iQeg_obuigH4-Lr26xZkEAMgAGDJhoCAxKSQEIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAH6vZO1AqgDBMgDCqoEsQJP0DhMsCkQ1bZu5tNWsI4SbKyKCj3DgIONcKtQrkXgplhpzOtA0SOzvfotuVthf9vGfqHE3ci0T6nxOXFXAgFYAndaAKEnX3__eGaKHZaUNLhVHDouBuEL7D9VVLAabfPVPgWi7QzRLuh974ucelRr18KMjMynymvnbmA2jtlYxtEm9AngL-Wm18Ok8OHUvckX2mUES1RL_u1Otae8n320dgIoickXGQ3ij7rzgourvhnQMHYI6vLBNmqRcsr3IcFqgnVwiM7Rev15hydAVI6hoY9Aa585twATaLW0MyTxo9nIrXQl99VdvF4GWei6NtFzcSrghjBW0Xey93iYlVlB2B1lIs4VZ5-8aS_7Op2rnEkFt62S2bgMN44KVRWPfntE1Dnzh8hebJ4q5LmdYbYKDYgFzcudjVuSBQgIE3ijiuPgAaAGboAH7sHsygGQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAe-2bECqAe_2bECqAe3obECqAfVqbECqAfn2rECqAfetbEC0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWOjmn6_PzZgDYAGaCTRodHRwczovL3d3dy5hdGxhc3NpYW4uY29tL3NvZnR3YXJlL2NvbmZsdWVuY2Uvc2xpZGVzsQmwh2ba-7XLb8gJAMgJigKYCwG6CzoIAxAFGAQgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBboDBXZpY2Jm0AsSogxIYh4KHGNvbS5hdGxhc3NpYW4uY29uZmx1ZW5jZS5hcHBqIQofY29tLmF0bGFzc2lhbi5hbmRyb2lkLmppcmEuY29yZXgAiAEA0gwCEAGaDQESqg0CVVPIDQHSDdwCaHR0cHM6Ly93d3cuYXRsYXNzaWFuLmNvbS9zb2Z0d2FyZS9jb25mbHVlbmNlL3NsaWRlcz91dG1fc291cmNlPWdvb2dsZSZ1dG1fbWVkaXVtPXBhaWQtZGlzcGxheSZ1dG1fY2FtcGFpZ249UDpjb25mbHVlbmNlfE86cHBtfFY6ZGVtYW5kZ2VufEc6dXN8TDplbnxGOmF3YXJlfFQ6cHJvc3BlY3Rpbmd8WjpkZW1hbmRnZW58STppbWMtY29uZmx1ZW5jZS1zbGlkZXN8QTphbGxhfEQ6YWxsZCZ1dG1fY29udGVudD17YWRncm91cG5hbWV9X2ltYWdlLWNvcmUtYnJhbmQtZGVmYXVsdC1zbGlkZXMtbXVsdGktbmEtcG9saXNoZWQtbWFraW5nYWRlY2smZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0NDU1Mzc0Mjg1uBP___________8BsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF76Da0AfithruhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMI4fWfr8_NmAMVXkCMAB3Rcy1xEAEYAyAAEgIIAPD_BwE&num=3&cid=CAASqwHkaI5boLXmMgkiSRihNwNusIzWuFAURJGwrI7ZOFIzzIT-YNFSltzs5GZSL9wxzMiW8QIkmyu2fCAEbwbRPDzXlQrRYgMdwQegSX41Rt2bQly84jGrugEnhcDU-LVEWgcmKGiOmhX4YhKa5m7VZYR-PjGSnKUP5tntWedKmONGwtgFRieJm1Yh2ifEAYsbVUgjEsgX6CyJPCzql1H8iuLW_9WW8Tuwp2JNYdY&sig=AOD64_3K2vU0D9WPPMP8f_rEGvqs7y8WHA&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Atlassian",
+        "thumbnail": "https://lh4.googleusercontent.com/proxy/kugWmQFUd8cnQf2hPNsd5mOybooVhLeytsWQxLIiUz76xLvEAGHaZimFHL0HrfLrjsLKYZ5JYtHwymIvFHHMaoBDQlUMXL_uM-kWB9u4_0bXi_WKeSSTjQPB6dRYhHdVlIM"
+      },
+      "description": "Stop rebuilding your doc slide by slide. Let Rovo in Confluence create the deck for you.",
+      "thumbnail": {
+        "static": "https://lh4.googleusercontent.com/proxy/kugWmQFUd8cnQf2hPNsd5mOybooVhLeytsWQxLIiUz76xLvEAGHaZimFHL0HrfLrjsLKYZ5JYtHwymIvFHHMaoBDQlUMXL_uM-kWB9u4_0bXi_WKeSSTjQPB6dRYhHdVlIM"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "Offer Ends Soon",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CCafanRwda6GzNd6AsbQP0ee1iQfyj8O9iwGTo_b2rRawkB8QBCAAYMmGgIDEpJAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAfuq2NEDqQKmUlmXfVSnPqgDBMgDCqoEswJP0KKCeRAJfo_tTYKtx40Oe42MAw7Gi4GbfsNwuhjjuk9IyuJz1Ci8vu43uUFFdtfCd-vgwZW3U77QP3hmMy8wAEgHB7kla3bFdE-gKvyDCeFQHDoHEfYl6z9XVf4QbYfCJQWt8njJKqdh7YaaaWI5meTJw9Clx230cWYhp44Eq9M68AjgKOS618Ok8eFIjPbSrB1dRUwQ8_dZpPy9lT4NGCaF__dOFxW5gqDkk9CqtFqcLX5U7fvGMDmWZJT2J8hHkGhKi8KJS_0moSxRVJ-ntoVBYN07u0cLeKu7ND_8qMTd73QpqM5aoVAYsIvXLtGH7ujuSvpcl4mayND1ixrN3mDRwAsjDk6h8P_xog2Dt7BQn44RyQNlGJOiSTQId1lIzI5R6p-21aoI6qFqoPkn9kEIiAXZ4_iyW5IFBwgTeOWdtS-gBqQBgAft1KcukAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAtIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjo5p-vz82YA2ABmgkxaHR0cHM6Ly93d3cuYXV2aWsuY29tL2xwL3JyYy1kcmVhbS1uZXR3b3JrLXJvdXRlL7EJgYqA2KLXQWPICQCYCwG6CzoIAxAFGBYgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBboDBXZpY2Jm0AsS0gwCEAGaDQESqg0CVVPIDQHSDdkBaHR0cHM6Ly93d3cuYXV2aWsuY29tL2xwL3JyYy1kcmVhbS1uZXR3b3JrLXJvdXRlLz91dG1fc291cmNlPWdvb2dsZSZ1dG1fbWVkaXVtPWNwYyZ1dG1fY2FtcGFpZ249TC1QLUdPLVBNYXgtUlJDRHJlYW1OZXR3b3JrUm91dGVWMlEyRlkyNyZ1dG1fYXVkaWVuY2U9UG9wQ3VsdHVyZStEcmVhbSZ1dG1fbWV0YT0tJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yNDUzNDQ2MjkzN7AO_cb-nhm4E____________wGwFAPAFYGAgEDQFQHYFQHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXPdYSWXT5uui6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMI4fWfr8_NmAMVXkCMAB3Rcy1xEAEYBCAAEgLKTPD_BwE&num=4&cid=CAASqwHkaI5boLXmMgkiSRihNwNusIzWuFAURJGwrI7ZOFIzzIT-YNFSltzs5GZSL9wxzMiW8QIkmyu2fCAEbwbRPDzXlQrRYgMdwQegSX41Rt2bQly84jGrugEnhcDU-LVEWgcmKGiOmhX4YhKa5m7VZYR-PjGSnKUP5tntWedKmONGwtgFRieJm1Yh2ifEAYsbVUgjEsgX6CyJPCzql1H8iuLW_9WW8Tuwp2JNYdY&sig=AOD64_3jZgLHE4kWu4n6U9rNk_RxaOMJVA&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Auvik",
+        "thumbnail": "https://lh6.googleusercontent.com/proxy/PUJyhzVy9rE-X-NbdBbeQTOXu29UpfL7R9AagfiiahCjBlZaU3SskxSxJmOZIOZiTrUQxpfjmdiLwHU9daF2ViWn9waJBoSLAhUuXnT94Mx5OI4R7t4aX5qBjHdQk1MbVRI"
+      },
+      "description": "Offer Ends Soon. Deploy for Free Today to See if You Qualify for a Free Dream Router.",
+      "thumbnail": {
+        "static": "https://lh6.googleusercontent.com/proxy/PUJyhzVy9rE-X-NbdBbeQTOXu29UpfL7R9AagfiiahCjBlZaU3SskxSxJmOZIOZiTrUQxpfjmdiLwHU9daF2ViWn9waJBoSLAhUuXnT94Mx5OI4R7t4aX5qBjHdQk1MbVRI"
+      }
+    },
+    {
+      "position_on_page": 19,
+      "title": "Download the White Paper Now",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C9AXsnRwda6GzNd6AsbQP0ee1iQfFpJycigGck7335BawkB8QBSAAYMmGgIDEpJAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAaPEouwDqQJXkbfKcBiyPqgDBMgDCqoEsQJP0DhMsCkQ1bZu5tNWsI4SbKyKCj3DgIONcKtQrkXgplhpzOtA0SOzvfotuVthf9vGfqHE3ci0T6nxOXFXAgFYAndaAKEnX3__eGaKHZaUNLhVHDouBuEL7D9VVLAabfPVPgWi7QzRLuh974ucelRr18KMjMynymvnbmA2jtlYxtEm9AngL-Wm18Ok8OHUvckX2mUES1RL_u1Otae8n320dgIoickXGQ3ij7rzgourvhnQMHYI6vLBNmqRcsr3IcFqgnVwiM7Rev15hydAVI6hoY9Aa585twATaLW0MyTxo9nIrXQl99VdvF4GWei6NtFcWCrgjzBW9xiw_WSYlU9i6u-p58YrLg9ZuSVjqrSBDQEtx1aMYr4rdXoR0BaPfntE1Dn0pPJfbJ4q5Ln1CYR_LogF2KSt3FqSBQcIE3i1qdESoAZugAfFu90TkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAtIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjo5p-vz82YA2ABmglHaHR0cHM6Ly93d3cuc2lnbmF2aW8uY29tL2Rvd25sb2Fkcy93aGl0ZS1wYXBlcnMvcHJvY2Vzcy1tYXBwaW5nLWJhc2ljcy-xCZf_ywK_CNbayAkAyAmKApgLAboLOggDEAUYBCAIKAEwHEABSABYTmAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIGugMFdmljYmbQCxLSDAIQAZoNARKqDQJVU8gNAdINzwNodHRwczovL3d3dy5zaWduYXZpby5jb20vZG93bmxvYWRzL3doaXRlLXBhcGVycy9wcm9jZXNzLW1hcHBpbmctYmFzaWNzLz9zb3VyY2U9cHBjLWdvb2dsZWFkcyZjcm1fY29kZT1DUk0tWEcyNi1TSUctNDQ5MTI1JnV0bV90ZXJtPSZ1dG1fY2FtcGFpZ249QU1FUklDQVMtTkEtTUlEV0VTVF9CdXNpbmVzcy1Qcm9jZXNzLU1hbmFnZW1lbnRfUEVfRGVtR2VuX0VORyZ1dG1fc291cmNlPWdvb2dsZS1hZHMmdXRtX21lZGl1bT1wcGMmdXRtX2lkPTI0MzUyODcxMDAwJmhzYV92ZXI9MyZoc2FfZ3JwPTE5ODMwMzk1OTkwMiZoc2FfYWNjPTYzODkyOTU0MjcmaHNhX2FkPTgyODA0MjkxNjU1OSZoc2Ffc3JjPXl0aWYmaHNhX3RndD1hdWQtMjQxMDcwNzIyNjI4OCZoc2Ffa3c9JmhzYV9jYW09MjQzNTI4NzEwMDAmaHNhX210PSZoc2FfbmV0PWFkd29yZHMmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0MzUyODcxMDAwuBP___________8BsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF4i0kYuc3fROuhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMI4fWfr8_NmAMVXkCMAB3Rcy1xEAEYBSAAEgJIPPD_BwE&num=5&cid=CAASqwHkaI5boLXmMgkiSRihNwNusIzWuFAURJGwrI7ZOFIzzIT-YNFSltzs5GZSL9wxzMiW8QIkmyu2fCAEbwbRPDzXlQrRYgMdwQegSX41Rt2bQly84jGrugEnhcDU-LVEWgcmKGiOmhX4YhKa5m7VZYR-PjGSnKUP5tntWedKmONGwtgFRieJm1Yh2ifEAYsbVUgjEsgX6CyJPCzql1H8iuLW_9WW8Tuwp2JNYdY&sig=AOD64_0hCsnuDMT0fYV7RkGWi08xV4lCpw&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "SAP Signavio",
+        "thumbnail": "https://lh5.googleusercontent.com/proxy/pkhm3Sx3YUMsK15_GkxVa4RMUIzkQguBZI46JkRp0AD03l8POjuq3OzyHIM4i5w9x9A7RigDDOcaQJsr-5Y_-loouBSJSNdgwVlAjfdqbPz4OsucajPIuzrXE7QISv7eSZY"
+      },
+      "description": "Find out how to use Process Mapping in your organisation.",
+      "thumbnail": {
+        "static": "https://lh5.googleusercontent.com/proxy/pkhm3Sx3YUMsK15_GkxVa4RMUIzkQguBZI46JkRp0AD03l8POjuq3OzyHIM4i5w9x9A7RigDDOcaQJsr-5Y_-loouBSJSNdgwVlAjfdqbPz4OsucajPIuzrXE7QISv7eSZY"
+      }
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 2,
+      "title": "Vulnerability Scanning - CompTIA Security+ SY0-701 - 4.3",
+      "link": "https://www.youtube.com/watch?v=9B0mtWk_AM0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=9B0mtWk_AM0",
+      "video_id": "9B0mtWk_AM0",
+      "channel": {
+        "name": "Professor Messer",
+        "channel_id": "UCkefXKtInZ9PLsoGRtml2FQ",
+        "link": "https://www.youtube.com/@professormesser",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mhD2KiEaSniI1jQ5tmU6DuNY4NG9dTbOJF91gAlbdDRK8=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3y ago",
+      "views": 155248,
+      "length": "7:45",
+      "description": "Security+ Training Course Index: https://professormesser.link/701videos Professor Messer's Course Notes: ...",
+      "extensions": [
+        "4K",
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/9B0mtWk_AM0/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARh_IEooKTAPovOX_wMOCIj2uKsGGODqBCDgqAE=&rs=AOn4CLDo8QAu2uCXJTcTC3HGVxMP7YDxpw",
+        "rich": "https://i.ytimg.com/an_webp/9B0mtWk_AM0/mqdefault_6s.webp?du=3000&sqp=CI2I9NgG&rs=AOn4CLCSgRjNeMjwb3f8fZIAqOWVU54ByA"
+      }
+    },
+    {
+      "position_on_page": 3,
+      "title": "Everything you NEED to know as Cybersecurity Beginner",
+      "link": "https://www.youtube.com/watch?v=X-O1-l0gP5Q",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=X-O1-l0gP5Q",
+      "video_id": "X-O1-l0gP5Q",
+      "channel": {
+        "name": "Tech with Jono",
+        "channel_id": "UCciB0llbeGYFZTnP4N5whwA",
+        "link": "https://www.youtube.com/@TechwithJono",
+        "thumbnail": "https://yt3.ggpht.com/rzhFO9jPOP2wvbjtYW1nKY49FUU6zPS0O17W5koVrjt5Wbl76MXwJuShR-Bq1VOPcpPOdPxD=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 441756,
+      "length": "5:36",
+      "description": "Hey guys, in this short video we'll talk about everything you need to know as a BEGINNER in Cybersecurity. Important topics are ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/X-O1-l0gP5Q/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgirpeuzBhjg6gQg4KgB&rs=AOn4CLCcE3FfIEkzyAwq3YzZcakco2LpTQ",
+        "rich": "https://i.ytimg.com/an_webp/X-O1-l0gP5Q/mqdefault_6s.webp?du=3000&sqp=CLyN9NgG&rs=AOn4CLDSmyBvfzS_uIcRMtljfOx6s6GTtQ"
+      }
+    },
+    {
+      "position_on_page": 5,
+      "title": "Simple Penetration Testing Tutorial for Beginners!",
+      "link": "https://www.youtube.com/watch?v=B7tTQ272OHE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=B7tTQ272OHE",
+      "video_id": "B7tTQ272OHE",
+      "channel": {
+        "name": "Loi Liang Yang",
+        "channel_id": "UC1szFCBUWXY3ESff8dJjjzw",
+        "link": "https://www.youtube.com/@LoiLiangYang",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/sFOhLLMzdFFtQ7sXa7lddAJBOeCbPB5lRINfVnhd91d3k51YfrzUGkaDqvY4gS2zCiV5p-uY=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4y ago",
+      "views": 1023533,
+      "length": "15:25",
+      "description": "Membership // Want to learn all about cyber-security and become an ethical hacker? Join this channel now to gain access into ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/B7tTQ272OHE/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjRztWRBhjg6gQg4KgB&rs=AOn4CLB2erxlBthVCz937ZuQMXoBvP2n9g",
+        "rich": "https://i.ytimg.com/an_webp/B7tTQ272OHE/mqdefault_6s.webp?du=3000&sqp=CLut9NgG&rs=AOn4CLC4MmIL2gY-Ef_6Qiur6fWRbJs6LA"
+      }
+    },
+    {
+      "position_on_page": 6,
+      "title": "Nessus Vulnerability Scanner Tutorial (Cyber Security Tools)",
+      "link": "https://www.youtube.com/watch?v=x87gbgQD4eg",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=x87gbgQD4eg",
+      "video_id": "x87gbgQD4eg",
+      "channel": {
+        "name": "Jon Good",
+        "channel_id": "UCbbBt23LHt4WhjiWh67NJ3w",
+        "link": "https://www.youtube.com/@JonGoodCyber",
+        "thumbnail": "https://yt3.ggpht.com/lfi11kTZTNao0DHjSr9keCetoSTDXfD0a6rEaYucnOHBx9oEOUOlybcORI1H5_Zj7v_02p1r=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "6y ago",
+      "views": 321009,
+      "length": "13:06",
+      "description": "How do you detect vulnerabilities that exist in a network or on a system? Start your career today! ➡️ https://www.",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/x87gbgQD4eg/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgih4O34BRjg6gQg4KgB&rs=AOn4CLDSN7CGNiDr_Ys4PRUPujcpGXkVjg",
+        "rich": "https://i.ytimg.com/an_webp/x87gbgQD4eg/mqdefault_6s.webp?du=3000&sqp=CLiw9NgG&rs=AOn4CLDTHn9c6jPdUrsZm-VyDFBaaJa5yA"
+      },
+      "chapters": [
+        {
+          "title": "Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/x87gbgQD4eg/hqdefault_54966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDuiI5jQmfR5YOXWJPamTA1Yr-uSg",
+          "time_start": 0
+        },
+        {
+          "title": "CIS Top 20 Controls",
+          "thumbnail": "https://i.ytimg.com/vi/x87gbgQD4eg/hqdefault_91966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCdVvtf8HVhFOx2QKJJpSGcMyB23g",
+          "time_start": 85
+        },
+        {
+          "title": "Nessus Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/x87gbgQD4eg/hqdefault_156966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDGe0qVKMp2p2AyuzsoIFNClkiPUQ",
+          "time_start": 148
+        },
+        {
+          "title": "Nessus Installation",
+          "thumbnail": "https://i.ytimg.com/vi/x87gbgQD4eg/hqdefault_260233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDn5FP-Axq6mSX7F0_NS5ZoUFYkdQ",
+          "time_start": 231
+        },
+        {
+          "title": "Discovery Scan",
+          "thumbnail": "https://i.ytimg.com/vi/x87gbgQD4eg/hqdefault_483066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCzswEDOJNlTYsb0hlX_D55jVB85A",
+          "time_start": 483
+        },
+        {
+          "title": "Basic Nessus Scan",
+          "thumbnail": "https://i.ytimg.com/vi/x87gbgQD4eg/hqdefault_532233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC2LRBmBBEK5PNr00SCo0mO8FzP2Q",
+          "time_start": 511
+        },
+        {
+          "title": "Review Findings",
+          "thumbnail": "https://i.ytimg.com/vi/x87gbgQD4eg/hqdefault_582833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAsjkbjqvHQDqM3InMuomOrvBpTKA",
+          "time_start": 538
+        },
+        {
+          "title": "CVE Findings",
+          "thumbnail": "https://i.ytimg.com/vi/x87gbgQD4eg/hqdefault_706133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBtJ7tIFiQpYqUqPLK8BxvKt-pzOg",
+          "time_start": 649
+        },
+        {
+          "title": "Question of the Day",
+          "thumbnail": "https://i.ytimg.com/vi/x87gbgQD4eg/hqdefault_712833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCc5v2Ko3uHX37HrqDMFuuh78E3nA",
+          "time_start": 709
+        },
+        {
+          "title": "Final Comments",
+          "thumbnail": "https://i.ytimg.com/vi/x87gbgQD4eg/hqdefault_743133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAKHsl_YKUlU1J7Zsl7xpgAPIY08g",
+          "time_start": 723
+        }
+      ]
+    },
+    {
+      "position_on_page": 8,
+      "title": "CYBER SECURITY explained in 8 Minutes",
+      "link": "https://www.youtube.com/watch?v=zYLkdT731x8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=zYLkdT731x8",
+      "video_id": "zYLkdT731x8",
+      "channel": {
+        "name": "Mad Hat",
+        "channel_id": "UC7e_BXvNfjKFCgqR4LkUe9A",
+        "link": "https://www.youtube.com/@madhatistaken",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/PaFwNH8-LdZwLyR5YMzgoIY3r-_kS4a_Pkm6klUWF6j20FWTDbQURdPF_HequPWIwEyTZqlwI_k=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 365947,
+      "length": "8:09",
+      "description": "New to Cybersecurity? Check out the Google Cybersecurity Certificate: https://imp.i384100.net/GoogleCybersecurityCert Patreon ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/zYLkdT731x8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjpoZu8Bhjg6gQg4KgB&rs=AOn4CLDTF1IIepDFfZNblcq54UaCFlKrpw",
+        "rich": "https://i.ytimg.com/an_webp/zYLkdT731x8/mqdefault_6s.webp?du=3000&sqp=CLGy9NgG&rs=AOn4CLCkVefGGGkgcKSrJpNem3wWkHzZnw"
+      },
+      "chapters": [
+        {
+          "title": "The state of cyber security",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_16866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCyZGP7iIAucEUDhDSa_XGyQgKPjA",
+          "time_start": 0
+        },
+        {
+          "title": "Management and security tools",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_30866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLANs8vlqd3RLENDdLnpf1IQeX2IvQ",
+          "time_start": 22
+        },
+        {
+          "title": "History of network security",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_44866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQU_5v1Fwx96JSgcBWUnJKnRdTyw",
+          "time_start": 37
+        },
+        {
+          "title": "Encryption challenges",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_67900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCWK8ETDAZXFu79ZlLPUrwikJw2cQ",
+          "time_start": 61
+        },
+        {
+          "title": "Authentication struggles",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_99000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA9aTprsGyvQZdE357X2FV4_NRh6w",
+          "time_start": 78
+        },
+        {
+          "title": "Password management issues",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_103066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD2KlyWyzXEy6AgL-6_muiRlrP8Nw",
+          "time_start": 100
+        },
+        {
+          "title": "Access control failures",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_145866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBdgdGyOriN_f2UVaf5jybenpxrrw",
+          "time_start": 133
+        },
+        {
+          "title": "Networking and segmentation",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_166866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLATL2AHMbsoWAF37_7ADhJwtpOOlw",
+          "time_start": 147
+        },
+        {
+          "title": "Firewalls and security rules",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_177000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDh_rcoDyxDvUYhgsr6of114BbvqA",
+          "time_start": 172
+        },
+        {
+          "title": "Detection and prevention",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_206900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAkxVx8m4BnEjb-tqIiZleeUPhghA",
+          "time_start": 191
+        },
+        {
+          "title": "Endpoint and IoT security",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_221866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAnjKdEZ1fpl9rtpC3PoJ4Fv14a0w",
+          "time_start": 208
+        },
+        {
+          "title": "Malware and defense",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_238866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLClqzudQtcjOAmxjBogpjW3mBplIA",
+          "time_start": 226
+        },
+        {
+          "title": "Phishing and vulnerabilities",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_274866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBEzaJwZMe9FCsvQnyGhXcEW_U2VQ",
+          "time_start": 247
+        },
+        {
+          "title": "Incident response and scanning",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_304966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCXCXZVyn7-ZxNOzjV7sesBSqepCA",
+          "time_start": 275
+        },
+        {
+          "title": "Log analysis and management",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_337866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA0eLaN_oyS1U2Xj8O9zGXXtw21cw",
+          "time_start": 312
+        },
+        {
+          "title": "Documentation gaps",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_351866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDzL-BvHKZlcpE3iqVEtOWu4zxPcw",
+          "time_start": 338
+        },
+        {
+          "title": "Cyber security careers",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_368866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA-GBgwwIfKwL0BbNHtiPkL6qufQw",
+          "time_start": 352
+        },
+        {
+          "title": "The human factor",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_405900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCjsNT_L5iw1va0eEJWLTcDTh0xaA",
+          "time_start": 400
+        },
+        {
+          "title": "AI in cyber security",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_421866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCEnc3gqso8h-LWgDUZ1f4_Hpu5Wg",
+          "time_start": 411
+        },
+        {
+          "title": "Future threats and warfare",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_445133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLClzElNASCQ7i5ExGtN3WBASUXRBw",
+          "time_start": 435
+        },
+        {
+          "title": "Conclusion",
+          "thumbnail": "https://i.ytimg.com/vi/zYLkdT731x8/hqdefault_477166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDXfGmNyd2gQzEGZK4WpYmigKcrHQ",
+          "time_start": 466
+        }
+      ]
+    },
+    {
+      "position_on_page": 9,
+      "title": "Cyber Security Tools You must know #ai #coding #trending #programming #cybertools #computer #python",
+      "link": "https://www.youtube.com/watch?v=f02MVO8VjYg",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=f02MVO8VjYg",
+      "video_id": "f02MVO8VjYg",
+      "channel": {
+        "name": "CodewithPrashant ",
+        "channel_id": "UCigb9xf3iekhQiVh5XKW6Ww",
+        "link": "https://www.youtube.com/@CodeWith_Prashantt",
+        "thumbnail": "https://yt3.ggpht.com/oXOUgUM7ZAdkxjM_WeRziyAA5KoRtVpWlLfpsoFLrcscR7ePIdP9_eDfcKMKbR_1ECVQnxtgpA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 363085,
+      "length": "0:07",
+      "description": "15 Free Cybersecurity Tools You Must Know! Whether you're a beginner or pro in ethical hacking, penetration testing, ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/f02MVO8VjYg/hq720_2.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARh_IFcoEzAP&rs=AOn4CLAmSK9f_TxKU-FITJqIZHDi8NVrKQ"
+      }
+    },
+    {
+      "position_on_page": 10,
+      "title": "Cybersecurity and Vulnerability Management Strategy - WATCH BEFORE YOUR INTERVIEW",
+      "link": "https://www.youtube.com/watch?v=f4rI7qpaU4o",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=f4rI7qpaU4o",
+      "video_id": "f4rI7qpaU4o",
+      "channel": {
+        "name": "Josh Madakor",
+        "channel_id": "UC7L59ITupqEbdE_Wq47woVg",
+        "link": "https://www.youtube.com/@JoshMadakor",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/1fLCEEnziFY2a_Ifgw6odI0zG8qksfMtJKxN0bRiyLVCgx1-RVutg040o6R_PVNJN61G-323lw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3y ago",
+      "views": 47763,
+      "length": "19:58",
+      "description": "Josh's Hands-On Cybersecurity + Internships https://joshmadakor.tech/cyber --- Security+ Practice Questions Deck ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/f4rI7qpaU4o/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiWxJ6pBhjg6gQg4KgB&rs=AOn4CLArxFYqyVYF6cWuHUloky4nf3mnag",
+        "rich": "https://i.ytimg.com/an_webp/f4rI7qpaU4o/mqdefault_6s.webp?du=3000&sqp=CJSh9NgG&rs=AOn4CLC973F_DvQKvG9X993VHVlTgk7dkA"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to VM",
+          "thumbnail": "https://i.ytimg.com/vi/f4rI7qpaU4o/hqdefault_25200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBxSeymXwKiMkwrt7ySk_vYYg3rAQ",
+          "time_start": 0
+        },
+        {
+          "title": "Defining vulnerabilities",
+          "thumbnail": "https://i.ytimg.com/vi/f4rI7qpaU4o/hqdefault_118966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA5seV0VNFKNy8MbALeOkxLMXfDcg",
+          "time_start": 102
+        },
+        {
+          "title": "Goals and challenges",
+          "thumbnail": "https://i.ytimg.com/vi/f4rI7qpaU4o/hqdefault_183033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBIp_lpcu5zcZA3sGLMKrybtW70Ww",
+          "time_start": 182
+        },
+        {
+          "title": "The VM life cycle",
+          "thumbnail": "https://i.ytimg.com/vi/f4rI7qpaU4o/hqdefault_342866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCXuw0Wz8BTouykF_GFsSv1vqs9WQ",
+          "time_start": 331
+        },
+        {
+          "title": "Program planning",
+          "thumbnail": "https://i.ytimg.com/vi/f4rI7qpaU4o/hqdefault_417866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDPCszXaOpIJe7KBrkRJRjsEPSaVg",
+          "time_start": 396
+        },
+        {
+          "title": "Asset management",
+          "thumbnail": "https://i.ytimg.com/vi/f4rI7qpaU4o/hqdefault_490933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAffmYtRzdw26wdOvDo0J-YlF-M5w",
+          "time_start": 479
+        },
+        {
+          "title": "Procuring a platform",
+          "thumbnail": "https://i.ytimg.com/vi/f4rI7qpaU4o/hqdefault_570866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA8jjA8knyoBSOaJVL3VBIsbQamvA",
+          "time_start": 556
+        },
+        {
+          "title": "Stakeholder engagement",
+          "thumbnail": "https://i.ytimg.com/vi/f4rI7qpaU4o/hqdefault_661300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA-RLq8JRa-5hcUsjRHnwx1EjBmZA",
+          "time_start": 648
+        },
+        {
+          "title": "Team training",
+          "thumbnail": "https://i.ytimg.com/vi/f4rI7qpaU4o/hqdefault_835233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDCYWlblyEgi46r1-PCy9ULKVynVA",
+          "time_start": 807
+        },
+        {
+          "title": "Implementation and triage",
+          "thumbnail": "https://i.ytimg.com/vi/f4rI7qpaU4o/hqdefault_882033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCxmfj9tZgh_kckjk9cIXZN4uSCeg",
+          "time_start": 854
+        },
+        {
+          "title": "Remediation and maintenance",
+          "thumbnail": "https://i.ytimg.com/vi/f4rI7qpaU4o/hqdefault_1054333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCvudJpZgdUmFM5UNcZG-YyKNzTGw",
+          "time_start": 1035
+        },
+        {
+          "title": "Interview preparation",
+          "thumbnail": "https://i.ytimg.com/vi/f4rI7qpaU4o/hqdefault_1131866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDT4cJ-J_V9I0VvOtssqo2qtv4CTg",
+          "time_start": 1131
+        }
+      ]
+    },
+    {
+      "position_on_page": 11,
+      "title": "Nessus Tutorial for Beginners: Vulnerability Management (PUT THIS ON YOUR RESUME!)",
+      "link": "https://www.youtube.com/watch?v=lT6Px9zJM3s",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=lT6Px9zJM3s",
+      "video_id": "lT6Px9zJM3s",
+      "channel": {
+        "name": "Josh Madakor",
+        "channel_id": "UC7L59ITupqEbdE_Wq47woVg",
+        "link": "https://www.youtube.com/@JoshMadakor",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/1fLCEEnziFY2a_Ifgw6odI0zG8qksfMtJKxN0bRiyLVCgx1-RVutg040o6R_PVNJN61G-323lw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5y ago",
+      "views": 177862,
+      "length": "28:21",
+      "description": "NEW VERSION OF VIDEO: https://youtu.be/p0I8tr1MNVw Environment Access + Other Hands-On Labs + Cyber Internship ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/lT6Px9zJM3s/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj-y9yLBhjg6gQg4KgB&rs=AOn4CLDxD78K-pXf7_t9puz8sYGOdmG-rw",
+        "rich": "https://i.ytimg.com/an_webp/lT6Px9zJM3s/mqdefault_6s.webp?du=3000&sqp=COSO9NgG&rs=AOn4CLBhESuu-0jjvlhnBSdtpIKk8XEb5g"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_28166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDEZAwguprJhrIjbLjPacX0b5AXYw",
+          "time_start": 0
+        },
+        {
+          "title": "What is vulnerability management?",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_70966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCIwjWlsAyucCzoQofbKhMMM3ILFg",
+          "time_start": 55
+        },
+        {
+          "title": "Put this on your resume (example)",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_88166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB61EKz9uaTLQPTG3_zJrMqcUo3Cw",
+          "time_start": 75
+        },
+        {
+          "title": "Install VMWare Player",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_114833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBEAv0bLjQanJGPK70er9anCGYWBA",
+          "time_start": 90
+        },
+        {
+          "title": "Download Windows 10 ISO",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_123833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAUtf3nBIJAoOjtV_Hfor1NJ-2pIQ",
+          "time_start": 120
+        },
+        {
+          "title": "Download and Install Nessus Essentials",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_199933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA1S9Fka1Cz1bKgx5tXKJkiUKwEPA",
+          "time_start": 170
+        },
+        {
+          "title": "Setup Virtual Machine",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_330900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCNgTcll-MyfJzRFNBySwnHivfJ1w",
+          "time_start": 330
+        },
+        {
+          "title": "Ensure connectivity with VM",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_529766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAEMsMzjxODV2sU5YglP9QHq1hR7g",
+          "time_start": 510
+        },
+        {
+          "title": "Create a new scan in Nessus",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_616733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCKOoXy4I7BU9oXsoa-Av_rYfR3wg",
+          "time_start": 605
+        },
+        {
+          "title": "Inspecting the first scan (no credentials)",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_744266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBJFx7fCscSpY9Aa-6rrR-Jl-GOuA",
+          "time_start": 720
+        },
+        {
+          "title": "Configuring VM for credentialed scans",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_818233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAV5icT8zo8ChDIf3FGyguW_ZHhyA",
+          "time_start": 818
+        },
+        {
+          "title": "First scan with credentials",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_996200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAMfnVMZjO2JuUoz6eG-EYi-iLbZA",
+          "time_start": 980
+        },
+        {
+          "title": "Inspecting First scan with credentials results",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_1051100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDIuldqVkMflqALfc069JbwmrGK5Q",
+          "time_start": 1035
+        },
+        {
+          "title": "Installing a deprecated Firefox on our VM",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_1226100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA_dvrBEdqQDG6-Cy9lWJ1AHFUvbg",
+          "time_start": 1200
+        },
+        {
+          "title": "Inspect scan results after installing deprecated firefox",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_1311066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDy3PMUaS4nNdL0Dxzs4UxL9hhlFw",
+          "time_start": 1305
+        },
+        {
+          "title": "Remediating some vulnerabilities",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_1419000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAqhZTKVP9ozE6_YPKUe5Fte85YGA",
+          "time_start": 1390
+        },
+        {
+          "title": "Inspect scan results after remediating some vulnerabilities",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_1507033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAZQ8U5oOrZ39yv0kCjQspI-_Gluw",
+          "time_start": 1479
+        },
+        {
+          "title": "Other thoughts on enterprise vulnerability management",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_1584933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB-spFw4hXqJyubwLbz6jbfv7Ki_g",
+          "time_start": 1580
+        },
+        {
+          "title": "Outro",
+          "thumbnail": "https://i.ytimg.com/vi/lT6Px9zJM3s/hqdefault_1687100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCmL12yIN2V-xhqUwFWLvY1ye244g",
+          "time_start": 1667
+        }
+      ]
+    },
+    {
+      "position_on_page": 12,
+      "title": "How Hackers Scan Vulnerabilities of Any Website | Nikto - Kali Linux",
+      "link": "https://www.youtube.com/watch?v=VxOoSO-BRDw",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=VxOoSO-BRDw",
+      "video_id": "VxOoSO-BRDw",
+      "channel": {
+        "name": "HackHunt",
+        "channel_id": "UCQjcp7Kmj3zrL2kSnLlymGQ",
+        "link": "https://www.youtube.com/@HackHunt711",
+        "thumbnail": "https://yt3.ggpht.com/EMK9rRPV4pHrbYx1eHWfs_B_EkH64AJVsaoYzwkPcUuiM6s5ppiKQyFS3r-insSd6lNOs4HN8iY=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 113204,
+      "length": "3:27",
+      "description": "built an app? get users with viral reels https://mavya.app/?utm_source=youtube ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/VxOoSO-BRDw/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiKmNO_Bhjg6gQg4KgB&rs=AOn4CLAzH5yagigL1ErZPS9_-B_syZeGNw",
+        "rich": "https://i.ytimg.com/an_webp/VxOoSO-BRDw/mqdefault_6s.webp?du=3000&sqp=CJyR9NgG&rs=AOn4CLBi8Y9j6Nqrc58G_SvdUZ9zTrzJXw"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to Nikto",
+          "thumbnail": "https://i.ytimg.com/vi/VxOoSO-BRDw/hqdefault_18933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB8jAD32BAIJpHrhVN37UqG_eJhsg",
+          "time_start": 0
+        },
+        {
+          "title": "Setting up the target",
+          "thumbnail": "https://i.ytimg.com/vi/VxOoSO-BRDw/hqdefault_28000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBDg8qi7sik8ToPRlNcYnDgjNqPSQ",
+          "time_start": 20
+        },
+        {
+          "title": "Running the vulnerability scan",
+          "thumbnail": "https://i.ytimg.com/vi/VxOoSO-BRDw/hqdefault_38866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCmaSa9moZ1fbpUiJkf-rh39v1mpg",
+          "time_start": 36
+        },
+        {
+          "title": "Advanced scan options",
+          "thumbnail": "https://i.ytimg.com/vi/VxOoSO-BRDw/hqdefault_137900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAj8-w1v6rROi9O2ZT6de2Wp23fTA",
+          "time_start": 127
+        },
+        {
+          "title": "Conclusion and resources",
+          "thumbnail": "https://i.ytimg.com/vi/VxOoSO-BRDw/hqdefault_153000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBd6lmk3yX06yB7wVnWfsZmvfOC0Q",
+          "time_start": 152
+        }
+      ]
+    },
+    {
+      "position_on_page": 14,
+      "title": "Nmap Tutorial to find Network Vulnerabilities",
+      "link": "https://www.youtube.com/watch?v=4t4kBkMsDbQ",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=4t4kBkMsDbQ",
+      "video_id": "4t4kBkMsDbQ",
+      "channel": {
+        "name": "NetworkChuck",
+        "channel_id": "UC9x0AN7BWHpCDHSm9NiJFJQ",
+        "link": "https://www.youtube.com/@NetworkChuck",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_k01-_GpvVZW8w4ULtaQaa55ls8aMf2a5dXhIe56pjMvG0=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "6y ago",
+      "views": 3679077,
+      "length": "17:09",
+      "description": "Learn Nmap to find Network Vulnerabilities...take it to the next level with ITProTV (30% OFF): https://bit.ly/itprotvnetchuck or use ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/4t4kBkMsDbQ/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgidlJ74BRjg6gQg4KgB&rs=AOn4CLCIOgqSMs-aDqst3We8cynb_MuBaQ",
+        "rich": "https://i.ytimg.com/an_webp/4t4kBkMsDbQ/mqdefault_6s.webp?du=3000&sqp=CKCK9NgG&rs=AOn4CLDVtSsnCV75lOG74s10mDwmoKP7DA"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/4t4kBkMsDbQ/hqdefault_9900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAQSS9YwM7xodZz5KkbsyZ4cafekg",
+          "time_start": 0
+        },
+        {
+          "title": "Nmap port scanning",
+          "thumbnail": "https://i.ytimg.com/vi/4t4kBkMsDbQ/hqdefault_89166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC0cHZSmU5YvrYPFZhtLOYePVtySg",
+          "time_start": 73
+        },
+        {
+          "title": "how TCP scanning works",
+          "thumbnail": "https://i.ytimg.com/vi/4t4kBkMsDbQ/hqdefault_231900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCJ89duaso8AI_g6idLJM7Sre4QrQ",
+          "time_start": 216
+        },
+        {
+          "title": "Nmap STEALTH mode",
+          "thumbnail": "https://i.ytimg.com/vi/4t4kBkMsDbQ/hqdefault_326766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAY5aajo8ujWpO0mUkSDL8wtWbWtQ",
+          "time_start": 310
+        },
+        {
+          "title": "analyzing with wireshark",
+          "thumbnail": "https://i.ytimg.com/vi/4t4kBkMsDbQ/hqdefault_470833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAt0crxYx6gUKx9AAf6qiFUIiwlCQ",
+          "time_start": 444
+        },
+        {
+          "title": "Detect operating systems",
+          "thumbnail": "https://i.ytimg.com/vi/4t4kBkMsDbQ/hqdefault_540100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBKpjfZEMkQbAIAjiUPSn6WDF_5jw",
+          "time_start": 532
+        },
+        {
+          "title": "AGGRESSIVE mode",
+          "thumbnail": "https://i.ytimg.com/vi/4t4kBkMsDbQ/hqdefault_605300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLApbNBFb0pBO9g1Py-eJwmsbChMmQ",
+          "time_start": 594
+        },
+        {
+          "title": "use a DECOY",
+          "thumbnail": "https://i.ytimg.com/vi/4t4kBkMsDbQ/hqdefault_704800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDs4b2Vf9bAuRXp3glp0vdzyT6pJA",
+          "time_start": 698
+        },
+        {
+          "title": "use Nmap scripts",
+          "thumbnail": "https://i.ytimg.com/vi/4t4kBkMsDbQ/hqdefault_771166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDkYGJ7eAgBm9A6KOJFsevCYyD1dA",
+          "time_start": 771
+        }
+      ]
+    },
+    {
+      "position_on_page": 15,
+      "title": "How to Practice Vulnerability Scanning (Step-by-Step Guide)",
+      "link": "https://www.youtube.com/watch?v=9qirxbJzWS8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=9qirxbJzWS8",
+      "video_id": "9qirxbJzWS8",
+      "channel": {
+        "name": "Cyber Ryan | Cyber Security",
+        "channel_id": "UCgsHdn0SnYCd9s_iS5EH4Hg",
+        "link": "https://www.youtube.com/@cyberryan",
+        "thumbnail": "https://yt3.ggpht.com/oAgkJBZxiepT46oTlFQ10CV24fQcgDwyJC0CDawDyt-S3GpIzVz70ODBrGM27QPDLakruHx55Q=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 8494,
+      "length": "13:53",
+      "description": "Are you ready to enhance your cybersecurity skills? In this video, we'll guide you step-by-step on how to set up the powerful ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/9qirxbJzWS8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjfx428Bhjg6gQg4KgB&rs=AOn4CLA-jAik24VGMnGrUTADBZ_6ZqWDnA",
+        "rich": "https://i.ytimg.com/an_webp/9qirxbJzWS8/mqdefault_6s.webp?du=3000&sqp=CJ2s9NgG&rs=AOn4CLBhO210Mk3hfRD99P7X1P6y5hhU7Q"
+      },
+      "chapters": [
+        {
+          "title": "Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/9qirxbJzWS8/hqdefault_25000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCG3tal66j8n_PhmBKnzY9hH9bPig",
+          "time_start": 0
+        },
+        {
+          "title": "Installing Nessus on Linux",
+          "thumbnail": "https://i.ytimg.com/vi/9qirxbJzWS8/hqdefault_73866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA6uqQy1aRgCZ2L662axTzc4OOBhg",
+          "time_start": 48
+        },
+        {
+          "title": "Creating a Nessus Scan (Uncredentialed)",
+          "thumbnail": "https://i.ytimg.com/vi/9qirxbJzWS8/hqdefault_247833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2sdCC8r_sAGmAIlbElnMFIaa22Q",
+          "time_start": 241
+        },
+        {
+          "title": "Reviewing and analyzing scan results",
+          "thumbnail": "https://i.ytimg.com/vi/9qirxbJzWS8/hqdefault_499866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCdex-wjfBn8479IVksLYp_vU7ncQ",
+          "time_start": 498
+        },
+        {
+          "title": "Creating and Running a Credentialed Scan",
+          "thumbnail": "https://i.ytimg.com/vi/9qirxbJzWS8/hqdefault_655800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDw2EHu_In1eyVfvXhEziRjHyHZNg",
+          "time_start": 649
+        }
+      ]
+    },
+    {
+      "position_on_page": 16,
+      "title": "JavaScript Security Vulnerabilities Tutorial  – With Code Examples",
+      "link": "https://www.youtube.com/watch?v=ypNKKYUJE5o",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=ypNKKYUJE5o",
+      "video_id": "ypNKKYUJE5o",
+      "channel": {
+        "name": "freeCodeCamp.org",
+        "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+        "link": "https://www.youtube.com/@freecodecamp",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lGRc-05M2OoE1ejQdxeFhyP7OkJg9h4Y-7CK_5je3QqFI=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3y ago",
+      "views": 100007,
+      "length": "25:05",
+      "description": "Learn about 10 security vulnerabilities every JavaScript developer should know. First try to find the vulnerabilities in the different ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/ypNKKYUJE5o/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjm24-jBhjg6gQg4KgB&rs=AOn4CLCBzgFdSrA7h8pM7F6H5qC-h77DCA",
+        "rich": "https://i.ytimg.com/an_webp/ypNKKYUJE5o/mqdefault_6s.webp?du=3000&sqp=CLyY9NgG&rs=AOn4CLB92a4iSf5u-p_9iaZgmKO8YDE26A"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to security",
+          "thumbnail": "https://i.ytimg.com/vi/ypNKKYUJE5o/hqdefault_26033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDT-uUQOsqQODy3FL1oQJo_h5xcRQ",
+          "time_start": 0
+        },
+        {
+          "title": "Cross-site scripting",
+          "thumbnail": "https://i.ytimg.com/vi/ypNKKYUJE5o/hqdefault_106866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDHNXIM01fGqok90CxPaX1X40Sd7A",
+          "time_start": 77
+        },
+        {
+          "title": "Server-side request forgery",
+          "thumbnail": "https://i.ytimg.com/vi/ypNKKYUJE5o/hqdefault_331933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA7kvRdADCB8w6R24UqkqBSZbPaZA",
+          "time_start": 325
+        },
+        {
+          "title": "Timing attacks",
+          "thumbnail": "https://i.ytimg.com/vi/ypNKKYUJE5o/hqdefault_550866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAFf-57Jq9PQOJMv5gVFgVD4BqedQ",
+          "time_start": 536
+        },
+        {
+          "title": "Prototype pollution",
+          "thumbnail": "https://i.ytimg.com/vi/ypNKKYUJE5o/hqdefault_689200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3-eZ_mIZ7FDe4tNsPVDFYxDsrew",
+          "time_start": 673
+        },
+        {
+          "title": "NoSQL injection",
+          "thumbnail": "https://i.ytimg.com/vi/ypNKKYUJE5o/hqdefault_829266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBkf8wjBZSCSl-v75XcyCnfgn_CFg",
+          "time_start": 815
+        },
+        {
+          "title": "Regex denial of service",
+          "thumbnail": "https://i.ytimg.com/vi/ypNKKYUJE5o/hqdefault_962233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAFslzF_UhKF2W4d9O2K1trEgeieQ",
+          "time_start": 956
+        },
+        {
+          "title": "Docker misconfiguration",
+          "thumbnail": "https://i.ytimg.com/vi/ypNKKYUJE5o/hqdefault_1074166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCyd-KpmB0tuUG1yBLOV75vgusxYw",
+          "time_start": 1064
+        },
+        {
+          "title": "Hard-coded credentials",
+          "thumbnail": "https://i.ytimg.com/vi/ypNKKYUJE5o/hqdefault_1163966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBYihRwByYv6o5DLL7VuuJpNf0qsA",
+          "time_start": 1148
+        },
+        {
+          "title": "Mass assignment",
+          "thumbnail": "https://i.ytimg.com/vi/ypNKKYUJE5o/hqdefault_1240166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCsj-nrRi1bnPpKW4Z0QOVJzhKvAA",
+          "time_start": 1215
+        },
+        {
+          "title": "Host header injection",
+          "thumbnail": "https://i.ytimg.com/vi/ypNKKYUJE5o/hqdefault_1362866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCAOA-NssOJ5B-LpjlDPpegPxCb3w",
+          "time_start": 1356
+        }
+      ]
+    },
+    {
+      "position_on_page": 17,
+      "title": "vulnerability assessment tutorial for beginners",
+      "link": "https://www.youtube.com/watch?v=hIbkwnOteTc",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=hIbkwnOteTc",
+      "video_id": "hIbkwnOteTc",
+      "channel": {
+        "name": "Cyber Pioneers",
+        "channel_id": "UCNx1NDtGtW-5brnq-XZU7_w",
+        "link": "https://www.youtube.com/@cyberpioneers",
+        "thumbnail": "https://yt3.ggpht.com/rIaADY5HYsNcnrOCV55ql2pbQwjZjpN9mr5kj7I8FnI0x6xYIL4xnSv2-It2pLVVK-eNi2PmIQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5y ago",
+      "views": 43263,
+      "length": "9:01",
+      "description": "vulnerability assessment tutorial A Vulnerability Assessment is the process of defining, identifying, classifying, and prioritizing ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/hIbkwnOteTc/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiZgLuMBhjg6gQg4KgB&rs=AOn4CLBaWXXXvH6WTe_IicNFlRirCmBi7g",
+        "rich": "https://i.ytimg.com/an_webp/hIbkwnOteTc/mqdefault_6s.webp?du=3000&sqp=CPiI9NgG&rs=AOn4CLBrnyhhvEW2p1joEv05mYC-kk-EFA"
+      },
+      "chapters": [
+        {
+          "title": "Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/hIbkwnOteTc/hqdefault_0.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCI_PlLt_HLZ6NVGTUTa5A-qliUeA",
+          "time_start": 0
+        },
+        {
+          "title": "What is Vulnerability Assessment?",
+          "thumbnail": "https://i.ytimg.com/vi/hIbkwnOteTc/hqdefault_20866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCEL9jX1vT2dQfajfgDcnMA8JLY0w",
+          "time_start": 16
+        },
+        {
+          "title": "Types of Vulnerability Assessment",
+          "thumbnail": "https://i.ytimg.com/vi/hIbkwnOteTc/hqdefault_78833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCNNIQi33ve0egygfkv_bkEGQgb3w",
+          "time_start": 59
+        },
+        {
+          "title": "The Vulnerabilities Assessment Process",
+          "thumbnail": "https://i.ytimg.com/vi/hIbkwnOteTc/hqdefault_192800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBCwhwJS6NXd4T_6AS0BPdtpiJbpQ",
+          "time_start": 176
+        },
+        {
+          "title": "Vulnerabilities Assessment tools",
+          "thumbnail": "https://i.ytimg.com/vi/hIbkwnOteTc/hqdefault_352766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDc3Jfd1oBTHIATmLGaprThqRpbGw",
+          "time_start": 348
+        }
+      ]
+    },
+    {
+      "position_on_page": 18,
+      "title": "Hands-On Cybersecurity and Ethical Hacking – Full Course",
+      "link": "https://www.youtube.com/watch?v=ug8W0sFiVJo",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=ug8W0sFiVJo",
+      "video_id": "ug8W0sFiVJo",
+      "channel": {
+        "name": "freeCodeCamp.org",
+        "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+        "link": "https://www.youtube.com/@freecodecamp",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lGRc-05M2OoE1ejQdxeFhyP7OkJg9h4Y-7CK_5je3QqFI=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "10mo ago",
+      "views": 671742,
+      "length": "3:35:45",
+      "description": "Master the fundamentals of Cybersecurity and Ethical Hacking with this beginner-friendly, hands-on course using Kali Linux.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/ug8W0sFiVJo/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgim3rHMBhjg6gQg4KgB&rs=AOn4CLD-oAFH0_-ONY4rQyGSb78Fd5xsUA",
+        "rich": "https://i.ytimg.com/an_webp/ug8W0sFiVJo/mqdefault_6s.webp?du=3000&sqp=CMCU9NgG&rs=AOn4CLD1ZuotA-c5qi7fuvx10hZ-ednYMA"
+      },
+      "chapters": [
+        {
+          "title": "Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_3000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDgHFUjAjZnwXutB96GNrt1stmSOA",
+          "time_start": 0
+        },
+        {
+          "title": "What is Kali Linux",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_124933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAEmNz4T7aESLTBMZm3kDEopZNY4Q",
+          "time_start": 123
+        },
+        {
+          "title": "Basic Commands & Terminal Customization",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_217900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCCi_abbmMfKBU51KcmBIpP03L2sQ",
+          "time_start": 202
+        },
+        {
+          "title": "ls Command",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_425766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQkhf0kInm4xBlKoW7WpRU9Er0iQ",
+          "time_start": 424
+        },
+        {
+          "title": "cd Command",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_756233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCkAGjJw51OswNcBDeIhTBW6C7mkQ",
+          "time_start": 750
+        },
+        {
+          "title": "Nano Editor",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_943200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBUJpBCtnw1seBf2EmfQP5lWnZ8Vg",
+          "time_start": 919
+        },
+        {
+          "title": "cat Command",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_1216166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAaoohRh8pkJ4M-HcUaQIxvSWMXPA",
+          "time_start": 1214
+        },
+        {
+          "title": "Create Files Using cat",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_1434133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCzgSr5dl_X6CbOADgJ0G4-MjfRjQ",
+          "time_start": 1430
+        },
+        {
+          "title": "Create Directories",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_1743100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDYtwRzYMVE-ut1NXFrzRDu2EicZQ",
+          "time_start": 1736
+        },
+        {
+          "title": "grep Command",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_1900700.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBRcQenWQPf6yFFH4SMgztXIKz89A",
+          "time_start": 1871
+        },
+        {
+          "title": "wc Command",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_2220033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAgYSgBmRm9LSmCS8tEsMSvkMiOfg",
+          "time_start": 2214
+        },
+        {
+          "title": "Output Redirection",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_2382000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDQWiUZ3iRmXRroOZSSwJ0I5K2BGg",
+          "time_start": 2355
+        },
+        {
+          "title": "Piping",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_2763966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDMwPCLmWyouaZ0mgFkmYusPyBhEA",
+          "time_start": 2743
+        },
+        {
+          "title": "Copy Files",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_3154933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCwy3tm7_2_nK8k15rIWYXbhha3Yg",
+          "time_start": 3141
+        },
+        {
+          "title": "Remove Files & Directories",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_3536900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAYHUBgPhCXQvsqzxFTaLXA0hfZwg",
+          "time_start": 3531
+        },
+        {
+          "title": "Types of Users",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_3964866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDEvsK5b8dMv1P3o7zsIWEFiTudsw",
+          "time_start": 3940
+        },
+        {
+          "title": "Root User",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_4447833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAx6FXKdpKN3HjwVdpteM2bw_Zosw",
+          "time_start": 4425
+        },
+        {
+          "title": "sudo Command (Administrative Tasks)",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_4529800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC_LhJge2KJf4Yd4pzBJQVedTeVKA",
+          "time_start": 4506
+        },
+        {
+          "title": "ip addr Command",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_5141766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB_JSpIRi1pZ129qKvG7XJ0Ey81sw",
+          "time_start": 5117
+        },
+        {
+          "title": "Install Packages",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_5380266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA2YgFJp3gkzhJJ5Ja38qXfYAdAxQ",
+          "time_start": 5372
+        },
+        {
+          "title": "Remove Packages",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_5615233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBLgneEZB5q-JRHfheTi--d4ox5gw",
+          "time_start": 5615
+        },
+        {
+          "title": "Introduction to Nmap",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_5786666.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD7-wXk2KSZgH8N3FeZ3U6qW-smxw",
+          "time_start": 5757
+        },
+        {
+          "title": "Scan Ports",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_5822133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAoqPQKez4-rVWZBd7-p84pxQGU7Q",
+          "time_start": 5822
+        },
+        {
+          "title": "Wi-Fi Security: System Requirements & Wireless Card",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_6234200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCWw17MWJHcNhinMgs2UIq7MkhvBg",
+          "time_start": 6218
+        },
+        {
+          "title": "Introduction to Aircrack-ng",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_6572100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDjD1N5L7V78xbqaprGARrO5IC41w",
+          "time_start": 6570
+        },
+        {
+          "title": "Monitor Mode vs Managed Mode",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_6699133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDhZYrbDSaQzPp6ang_j4spHDUJ1g",
+          "time_start": 6675
+        },
+        {
+          "title": "Enable Monitor Mode",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_6804066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAtmOWiCh-PuW7f5orJTYyTnC29WQ",
+          "time_start": 6797
+        },
+        {
+          "title": "Scan Wi-Fi Networks & Capture Traffic",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_7105000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAVoCDz5CJAXykDMI5y7mYH0ClesA",
+          "time_start": 7103
+        },
+        {
+          "title": "Scan 5GHz Wi-Fi Networks (Theory)",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_7742933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB4l0ECPqhkkbElF0NnR67WjopbQw",
+          "time_start": 7716
+        },
+        {
+          "title": "Scan 5GHz Wi-Fi Networks (Practical)",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_7888900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCWSCyzOHyjm_GkmkvDYpVHDDZO1A",
+          "time_start": 7868
+        },
+        {
+          "title": "What is a 4-Way Handshake",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_8157966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCAmD1uKXlqWUyKtNYJH52pNqDVzw",
+          "time_start": 8136
+        },
+        {
+          "title": "Capture a 4-Way Handshake",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_8421833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBWVtONGYecq2qeHYz_jlm05nfYAg",
+          "time_start": 8402
+        },
+        {
+          "title": "What is a De-authentication Attack",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_8889800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAGBfZfslMnJAlXU-jB07-9QK5ppw",
+          "time_start": 8877
+        },
+        {
+          "title": "Capture 4-Way Handshake Using De-authentication Attack",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_9059766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDg9gSxzHYD59JP0qZVnMPVEGcWdQ",
+          "time_start": 9055
+        },
+        {
+          "title": "Wordlists & Dictionary Attacks",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_9609733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAxrYygRfCk3cO3AAxEJoaxvpccNA",
+          "time_start": 9580
+        },
+        {
+          "title": "Crack / Recover Wi-Fi Password",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_9956200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBd7dZ6xBquD4Jn74CJyecUdPY1eQ",
+          "time_start": 9940
+        },
+        {
+          "title": "Detect De-authentication Attacks /Threats",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_10427233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDq9TG8ExrGoaInnO2XAbWz_YXqEw",
+          "time_start": 10405
+        },
+        {
+          "title": "Wireshark Tutorial",
+          "thumbnail": "https://i.ytimg.com/vi/ug8W0sFiVJo/hqdefault_10891700.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC886WvOA99STPQ0TxAQUKESCIQeg",
+          "time_start": 10887
+        }
+      ]
+    },
+    {
+      "position_on_page": 20,
+      "title": "ALL of Web Hacking in 7 Minutes (No BS, No Fluff)",
+      "link": "https://www.youtube.com/watch?v=JbzbWDVDqFo",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=JbzbWDVDqFo",
+      "video_id": "JbzbWDVDqFo",
+      "channel": {
+        "name": "CyberFlow",
+        "channel_id": "UCUvkPEm38w6pq8w5QYgtPPw",
+        "link": "https://www.youtube.com/@cyberflow10",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/EZ2fKBli9nSGMH-PBHwDqC5oaA_UDsU-Q3gXFv-dkIw7wYolRSXaFs4IiHhKUt74F5rFOCy2pA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 77227,
+      "length": "6:32",
+      "description": "Join The Family:      ‍  https://cyberflow-academy.framer.website/ Check Out The Courses We Offer: ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/JbzbWDVDqFo/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj90OvJBhjg6gQg4KgB&rs=AOn4CLDfIkQ479HR9hIT5pG01Lb-iUPXPg",
+        "rich": "https://i.ytimg.com/an_webp/JbzbWDVDqFo/mqdefault_6s.webp?du=3000&sqp=CIL089gG&rs=AOn4CLB6D5mZB2f5drFtFgSXkZDq9MjM2Q"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/JbzbWDVDqFo/hqdefault_18866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAXFd3XCe80qWoWPeHIgH1qu-kF_w",
+          "time_start": 0
+        },
+        {
+          "title": "SQL Injection",
+          "thumbnail": "https://i.ytimg.com/vi/JbzbWDVDqFo/hqdefault_44333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC4-YI7SMPKjFtfWaGJyoMZ9nCXmw",
+          "time_start": 44
+        },
+        {
+          "title": "Cross-Site Scripting (XSS)",
+          "thumbnail": "https://i.ytimg.com/vi/JbzbWDVDqFo/hqdefault_125066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQO1ysubs0jC6nA6CIw028rydoow",
+          "time_start": 117
+        },
+        {
+          "title": "Authentication Flaws",
+          "thumbnail": "https://i.ytimg.com/vi/JbzbWDVDqFo/hqdefault_160800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCkR5yrPkMFnM6Trr2qelM63KRSyQ",
+          "time_start": 155
+        },
+        {
+          "title": "IDOR / Broken Access Control",
+          "thumbnail": "https://i.ytimg.com/vi/JbzbWDVDqFo/hqdefault_203800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCpLGJG-lBQ-sQv5Q3IpWDLpjplXg",
+          "time_start": 203
+        },
+        {
+          "title": "CSRF",
+          "thumbnail": "https://i.ytimg.com/vi/JbzbWDVDqFo/hqdefault_252233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBqegSbjmCgteGYVwNQr4pAODY6Dg",
+          "time_start": 246
+        },
+        {
+          "title": "File Upload Vulnerabilities",
+          "thumbnail": "https://i.ytimg.com/vi/JbzbWDVDqFo/hqdefault_294200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBRdrVBeXrrOHPRzndkDTaLbNvQ-w",
+          "time_start": 289
+        },
+        {
+          "title": "XXE",
+          "thumbnail": "https://i.ytimg.com/vi/JbzbWDVDqFo/hqdefault_334200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBrmDE_K2w2UDFgegGaD3HAwjtk5Q",
+          "time_start": 320
+        },
+        {
+          "title": "Outro",
+          "thumbnail": "https://i.ytimg.com/vi/JbzbWDVDqFo/hqdefault_341133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZZyIi3VGeTzTEfPgVNTtdx84qfw",
+          "time_start": 341
+        }
+      ]
+    },
+    {
+      "position_on_page": 21,
+      "title": "Analyzing Vulnerabilities - CompTIA Security+ SY0-701 - 4.3",
+      "link": "https://www.youtube.com/watch?v=eyVy1gKCuAU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=eyVy1gKCuAU",
+      "video_id": "eyVy1gKCuAU",
+      "channel": {
+        "name": "Professor Messer",
+        "channel_id": "UCkefXKtInZ9PLsoGRtml2FQ",
+        "link": "https://www.youtube.com/@professormesser",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mhD2KiEaSniI1jQ5tmU6DuNY4NG9dTbOJF91gAlbdDRK8=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3y ago",
+      "views": 146577,
+      "length": "10:29",
+      "description": "Security+ Training Course Index: https://professormesser.link/701videos Professor Messer's Course Notes: ...",
+      "extensions": [
+        "4K",
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/eyVy1gKCuAU/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhPIGAoZTAPovOX_wMOCI35uKsGGODqBCDgqAE=&rs=AOn4CLDQcEODWyX3Hj0qpts5aOV0zAsGBg"
+      }
+    },
+    {
+      "position_on_page": 22,
+      "title": "How To Make CYBERSECURITY Your ADDICTION 🔥",
+      "link": "https://www.youtube.com/watch?v=Gg1laGusABg",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=Gg1laGusABg",
+      "video_id": "Gg1laGusABg",
+      "channel": {
+        "name": "HackersArsenal ",
+        "channel_id": "UChH3vLF7j8PlgSTtOB9adJA",
+        "link": "https://www.youtube.com/@Hackersaresenal53",
+        "thumbnail": "https://yt3.ggpht.com/E5FTtMX3LdLAh9JaIEN3osMrDYED6BfXz2PBrbZcXcqH4-_RPAQorufkSrtLY6x1wssMQkNv=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 339308,
+      "length": "6:39",
+      "description": "Are you ready to stop scrolling and start dominating? Because here's the truth, bud: in the world of cybersecurity and hacking, ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/Gg1laGusABg/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiN6-7FBhjg6gQg4KgB&rs=AOn4CLAyLJCdfAge1zndjb7LdPLTEsuYgg",
+        "rich": "https://i.ytimg.com/an_webp/Gg1laGusABg/mqdefault_6s.webp?du=3000&sqp=CNCY9NgG&rs=AOn4CLCaEzP8Dt4Q7GDaL4lhNuInukfwhA"
+      },
+      "chapters": [
+        {
+          "title": "The reality of hacking",
+          "thumbnail": "https://i.ytimg.com/vi/Gg1laGusABg/hqdefault_14000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDi5XUi6Z0eMgaFh53xUanZF2PoEQ",
+          "time_start": 0
+        },
+        {
+          "title": "Learning hacking fundamentals",
+          "thumbnail": "https://i.ytimg.com/vi/Gg1laGusABg/hqdefault_46866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDFuWAqaEsTGbsXYUIpFN-RbtrlWg",
+          "time_start": 38
+        },
+        {
+          "title": "Tools are not magic",
+          "thumbnail": "https://i.ytimg.com/vi/Gg1laGusABg/hqdefault_84866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBoEA6xe2Re1I6zsTXyzWNr-Q6gag",
+          "time_start": 80
+        },
+        {
+          "title": "Building your own lab",
+          "thumbnail": "https://i.ytimg.com/vi/Gg1laGusABg/hqdefault_174933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBtuW6XRmtDend115_UN3PE0bmccQ",
+          "time_start": 145
+        },
+        {
+          "title": "The addicting grind",
+          "thumbnail": "https://i.ytimg.com/vi/Gg1laGusABg/hqdefault_191866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLARJ_mnLat8hE58VUFojjdugYexbg",
+          "time_start": 174
+        },
+        {
+          "title": "Embracing failure",
+          "thumbnail": "https://i.ytimg.com/vi/Gg1laGusABg/hqdefault_269866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAf5PtJ2omCG3qmjx_IRmxFIoSVMQ",
+          "time_start": 245
+        },
+        {
+          "title": "Mastery and obsession",
+          "thumbnail": "https://i.ytimg.com/vi/Gg1laGusABg/hqdefault_333033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCTDzUwtTVrwqGQcbElMWBT1ZTucg",
+          "time_start": 303
+        }
+      ]
+    },
+    {
+      "position_on_page": 23,
+      "title": "Complete Beginner OpenVAS Vulnerability Scanning Tutorial - Cyber Security // Kali Linux",
+      "link": "https://www.youtube.com/watch?v=LGh2SetiKaY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=LGh2SetiKaY",
+      "video_id": "LGh2SetiKaY",
+      "channel": {
+        "name": "GetCyber",
+        "channel_id": "UCeisa8AiPupxbysqW904DmQ",
+        "link": "https://www.youtube.com/@GetCyber",
+        "thumbnail": "https://yt3.ggpht.com/NfgRSzo7lSdgDQbxzuo99TkmUmqE1tMivRN8AAB8_DNOh9wmXfw-SnzesO77F_r5W3Qshpt6zw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4y ago",
+      "views": 177807,
+      "length": "18:39",
+      "description": "OpenVAS is more than a vulnerability Scanner! From scan automation and continuous GVMD, SCAP and CERT feed updates to ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/LGh2SetiKaY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiv1umtBhjg6gQg4KgB&rs=AOn4CLDG_nEfTMsKhyqhxq-ki5ovt1A6Iw",
+        "rich": "https://i.ytimg.com/an_webp/LGh2SetiKaY/mqdefault_6s.webp?du=3000&sqp=CKCK9NgG&rs=AOn4CLDSB9qFZL_bM_mrXDwolTX7e1xsNw"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/LGh2SetiKaY/hqdefault_7966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDQ_4od9cfL7vuwPY_5stNYAWUmEA",
+          "time_start": 0
+        },
+        {
+          "title": "Update Feed & Start",
+          "thumbnail": "https://i.ytimg.com/vi/LGh2SetiKaY/hqdefault_68933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLClDkO02vHyDCc4ZF0FjjmIWyCQBQ",
+          "time_start": 46
+        },
+        {
+          "title": "Dashboard Review",
+          "thumbnail": "https://i.ytimg.com/vi/LGh2SetiKaY/hqdefault_114100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCO_jqCnPcocpS-jMWTRPkRCH5QIA",
+          "time_start": 106
+        },
+        {
+          "title": "Port Lists",
+          "thumbnail": "https://i.ytimg.com/vi/LGh2SetiKaY/hqdefault_212766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA3Qhq7pqDtyPUH1euuison00iglA",
+          "time_start": 198
+        },
+        {
+          "title": "Vulnerability Tickets",
+          "thumbnail": "https://i.ytimg.com/vi/LGh2SetiKaY/hqdefault_362833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBNLHhQMuwRlMeFFnBhAab3A_yTlg",
+          "time_start": 361
+        },
+        {
+          "title": "Nmap IP Scanning",
+          "thumbnail": "https://i.ytimg.com/vi/LGh2SetiKaY/hqdefault_633766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDeuDVi25aYTaGXiqj-3QX1HO52YA",
+          "time_start": 633
+        },
+        {
+          "title": "Results and Reports",
+          "thumbnail": "https://i.ytimg.com/vi/LGh2SetiKaY/hqdefault_1007733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD-Q2r52oBwR3PHzfefi383WqjNtg",
+          "time_start": 1005
+        },
+        {
+          "title": "Conclusion",
+          "thumbnail": "https://i.ytimg.com/vi/LGh2SetiKaY/hqdefault_1089166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDXkhoEOLnKXEea1AjM4A2am2Xq6Q",
+          "time_start": 1088
+        }
+      ]
+    },
+    {
+      "position_on_page": 24,
+      "title": "FREE Cyber Security Training (Tenable Nessus Vulnerability Management)",
+      "link": "https://www.youtube.com/watch?v=fAOfU1Uxxro",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=fAOfU1Uxxro",
+      "video_id": "fAOfU1Uxxro",
+      "channel": {
+        "name": "UnixGuy | Cyber Security",
+        "channel_id": "UCthRsjtSd2ZTrfgjgnBXMPw",
+        "link": "https://www.youtube.com/@UnixGuy",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/M4WcSBlV6CWazqHLRnwkp6chRzWXeeFI8y9GqTpqkYLwR0DZl0W5WIlPgcjXlXw4Tip0gRE-ow=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 56124,
+      "length": "0:34",
+      "description": "Tenable Nessus is a vulnerability management tool that you can practice with for free! It's an excellent way to add cyber security ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/fAOfU1Uxxro/hq720_2.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhyIEkoRzAP&rs=AOn4CLC5iu7mfl-PI8nwgn0Y-dB-31qddA",
+        "rich": "https://i.ytimg.com/an_webp/fAOfU1Uxxro/mqdefault_6s.webp?du=3000&sqp=CISB9NgG&rs=AOn4CLCyir2q76M_PkS13XXY9RJGKR6oaA"
+      }
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 25,
+      "title": "Vulnerability Management in Telugu from Scratch | Cyber Security Telugu | Raju K",
+      "link": "https://www.youtube.com/playlist?list=PLu21HUfnIa5FqdvHVLlFO6MNxQZbGrOOt",
+      "channel": {
+        "name": "Cybersecurity Telugu",
+        "channel_id": "UCX5ROxzDUKPuGCk4p-KqFjA",
+        "link": "https://www.youtube.com/@CybersecurityTelugu"
+      },
+      "videos": [
+        {
+          "title": "Vulnerability Management Course in Telugu | Part 1 – Introduction",
+          "length": "8:17",
+          "link": "https://www.youtube.com/watch?v=SfjIJji_PoM&list=PLu21HUfnIa5FqdvHVLlFO6MNxQZbGrOOt"
+        },
+        {
+          "title": "What is Vulnerability Management? Explained in Telugu for Beginners",
+          "length": "4:01",
+          "link": "https://www.youtube.com/watch?v=Jwr5FlT1GOE&list=PLu21HUfnIa5FqdvHVLlFO6MNxQZbGrOOt&pp=0gcJCSQF0aJEHMZM"
+        }
+      ],
+      "video_count": 36,
+      "thumbnail": "https://i.ytimg.com/vi/SfjIJji_PoM/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBMYKCSnQSjRsOYUp_86rG5wRp4MA"
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=Cybersecurity+vulnerability+tutorial&gl=us&hl=en",
+    "next": "https://www.youtube.com/results?gl=us&hl=en&search_query=Cybersecurity%20vulnerability%20tutorial&sp=SBSCAQs5QjBtdFdrX0FNMIIBC1gtTzEtbDBnUDVRggELQjd0VFEyNzJPSEWCAQt4ODdnYmdRRDRlZ4IBC3pZTGtkVDczMXg4ggELZjAyTVZPOFZqWWeCAQtmNHJJN3FwYVU0b4IBC2xUNlB4OXpKTTNzggELVnhPb1NPLUJSRHeCAQs0dDRrQmtNc0RiUYIBCzlxaXJ4Ykp6V1M4ggELeXBOS0tZVUpFNW-CAQtoSWJrd25PdGVUY4IBC3VnOFcwc0ZpVkpvggELSmJ6YldEVkRxRm-CAQtleVZ5MWdLQ3VBVYIBC0dnMWxhR3VzQUJnggELTEdoMlNldGlLYVmCAQtmQU9mVTFVeHhyb4IBIlBMdTIxSFVmbklhNUZxZHZIVkxsRk82TU54UVpiR3JPT3SyAQYKBAgZEAI%253D",
+    "next_page_token": "SBSCAQs5QjBtdFdrX0FNMIIBC1gtTzEtbDBnUDVRggELQjd0VFEyNzJPSEWCAQt4ODdnYmdRRDRlZ4IBC3pZTGtkVDczMXg4ggELZjAyTVZPOFZqWWeCAQtmNHJJN3FwYVU0b4IBC2xUNlB4OXpKTTNzggELVnhPb1NPLUJSRHeCAQs0dDRrQmtNc0RiUYIBCzlxaXJ4Ykp6V1M4ggELeXBOS0tZVUpFNW-CAQtoSWJrd25PdGVUY4IBC3VnOFcwc0ZpVkpvggELSmJ6YldEVkRxRm-CAQtleVZ5MWdLQ3VBVYIBC0dnMWxhR3VzQUJnggELTEdoMlNldGlLYVmCAQtmQU9mVTFVeHhyb4IBIlBMdTIxSFVmbklhNUZxZHZIVkxsRk82TU54UVpiR3JPT3SyAQYKBAgZEAI%3D"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&gl=us&hl=en&search_query=Cybersecurity+vulnerability+tutorial",
+    "next": "https://serpapi.com/search.json?engine=youtube&gl=us&hl=en&search_query=Cybersecurity+vulnerability+tutorial&sp=SBSCAQs5QjBtdFdrX0FNMIIBC1gtTzEtbDBnUDVRggELQjd0VFEyNzJPSEWCAQt4ODdnYmdRRDRlZ4IBC3pZTGtkVDczMXg4ggELZjAyTVZPOFZqWWeCAQtmNHJJN3FwYVU0b4IBC2xUNlB4OXpKTTNzggELVnhPb1NPLUJSRHeCAQs0dDRrQmtNc0RiUYIBCzlxaXJ4Ykp6V1M4ggELeXBOS0tZVUpFNW-CAQtoSWJrd25PdGVUY4IBC3VnOFcwc0ZpVkpvggELSmJ6YldEVkRxRm-CAQtleVZ5MWdLQ3VBVYIBC0dnMWxhR3VzQUJnggELTEdoMlNldGlLYVmCAQtmQU9mVTFVeHhyb4IBIlBMdTIxSFVmbklhNUZxZHZIVkxsRk82TU54UVpiR3JPT3SyAQYKBAgZEAI%253D",
+    "next_page_token": "SBSCAQs5QjBtdFdrX0FNMIIBC1gtTzEtbDBnUDVRggELQjd0VFEyNzJPSEWCAQt4ODdnYmdRRDRlZ4IBC3pZTGtkVDczMXg4ggELZjAyTVZPOFZqWWeCAQtmNHJJN3FwYVU0b4IBC2xUNlB4OXpKTTNzggELVnhPb1NPLUJSRHeCAQs0dDRrQmtNc0RiUYIBCzlxaXJ4Ykp6V1M4ggELeXBOS0tZVUpFNW-CAQtoSWJrd25PdGVUY4IBC3VnOFcwc0ZpVkpvggELSmJ6YldEVkRxRm-CAQtleVZ5MWdLQ3VBVYIBC0dnMWxhR3VzQUJnggELTEdoMlNldGlLYVmCAQtmQU9mVTFVeHhyb4IBIlBMdTIxSFVmbklhNUZxZHZIVkxsRk82TU54UVpiR3JPT3SyAQYKBAgZEAI%3D"
+  }
+}

@@ -1,0 +1,786 @@
+{
+  "status": "ok",
+  "totalResults": 241,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Olga Bedrina",
+      "title": "TeamCity vs. GitHub Actions: Which CI/CD Tool Fits Your Team?",
+      "description": "GitHub Actions is the default CI/CD tool for many teams on GitHub, and for good reason: it’s already there, it takes minutes to set up, and there’s an action for almost everything. TeamCity is a dedicated CI/CD solution from JetBrains that runs in the cloud o…",
+      "url": "https://blog.jetbrains.com/teamcity/2026/12/teamcity-vs-github-actions/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/11/TC-social-BlogSocialShare-1280x720-19.png",
+      "publishedAt": "2026-12-11T09:00:30Z",
+      "content": "GitHub Actions is the default CI/CD tool for many teams on GitHub, and for good reason: it’s already there, it takes minutes to set up, and there’s an action for almost everything.\r\nTeamCity is a ded… [+27205 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nature.com"
+      },
+      "author": "Jin Jin Bingxuan Li Xiyao Wang Xiaochen Yang Yujue Li Ruofan Wang Chenglong Ye Juan Shu Zirui Fan Fei Xue Tian Ge Marylyn D. Ritchie Bogdan Pasaniuc Genevieve Wojcik Bingxin Zhao",
+      "title": "PennPRS: a centralized cloud computing platform for efficient polygenic risk score training",
+      "description": "PennPRS serves as a cloud-based platform for scalable online polygenic risk score model training using summary statistics.",
+      "url": "https://www.nature.com/articles/s41592-026-03330-4",
+      "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03330-4/MediaObjects/41592_2026_3330_Fig1_HTML.png",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "content": "PRS pseudo-training: summary data-based tuning and ensemble learning\r\nTo enable summary data-only PRS training without requiring a separate individual-level tuning dataset for parameter optimization,… [+26601 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Ty Borrell",
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "description": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock Ag…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/24/ML-21997-featured-image.png",
+      "publishedAt": "2026-12-10T22:29:27Z",
+      "content": "IT administrators who manage large Apple device fleets face a common challenge: the fleet data they depend on for compliance, configuration, and security is spread across APIs and management consoles… [+20846 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Charles Duyk",
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "description": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 Sonic through Amazon B…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22251-featured-image-1121x630.png",
+      "publishedAt": "2026-12-10T21:29:28Z",
+      "content": "Users judge a conversational voice agent in the first few seconds. If replies lag or arrive in choppy bursts, the conversation stops feeling natural, no matter how capable the model is. WebRTC suppor… [+16864 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Smartdatacollective.com"
+      },
+      "author": "Annie Qureshi",
+      "title": "Fixing a Data Pipeline Network Bottleneck Before Scaling Compute",
+      "description": "Before you buy more compute, check the link that keeps it waiting.",
+      "url": "https://www.smartdatacollective.com/data-pipeline-only-as-fast-network/",
+      "urlToImage": "https://www.smartdatacollective.com/wp-content/uploads/2026/12/data-pipeline-network-bottleneck-hero.webp",
+      "publishedAt": "2026-12-10T21:20:19Z",
+      "content": "The warehouse has room to ingest more data, but the overnight load is still running when analysts open their dashboards. The team can see idle workers. Whats less obvious is whether the source is slo… [+11730 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Aleksej Miloševič",
+      "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+      "description": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory before each turn, and t…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22126-featured-image-1121x630.png",
+      "publishedAt": "2026-12-10T20:12:17Z",
+      "content": "Databox helps business operators make faster, better-informed decisions with their data, regardless of their technical ability. More than 20,000 teams use their platform to bring data into one govern… [+11824 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Avik Mukherjee",
+      "title": "Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment",
+      "description": "Amazon Web Services (AWS) is architected to be a secure global cloud infrastructure on which to build, migrate, and manage applications and workloads. Built to the exacting standards of the most security conscious customers around the world, we continually in…",
+      "url": "https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/09/Request-flow-draft-social.jpg",
+      "publishedAt": "2026-12-10T18:30:33Z",
+      "content": "Amazon Web Services (AWS) is architected to be a secure global cloud infrastructure on which to build, migrate, and manage applications and workloads. Built to the exacting standards of the most secu… [+19567 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Hasan Mehdi",
+      "title": "Deploy Java apps from source to Elastic Beanstalk Cluster Mode",
+      "description": "AWS Elastic Beanstalk Cluster Mode takes over the operational work beneath your applications. In this post, we deploy a Java application to Cluster Mode from source code and turn on built-in logs, metrics, and traces in Amazon CloudWatch, with the application…",
+      "url": "https://aws.amazon.com/blogs/compute/deploy-java-apps-from-source-to-elastic-beanstalk-cluster-mode/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/1b6453892473a467d07372d45eb05abc2031647a/2026/11/23/ComputeBlog-2728-featured-image.png",
+      "publishedAt": "2026-12-10T18:08:47Z",
+      "content": "Small application teams spend a growing share of their week on work that sits beneath the application: scaling it, patching the runtime, maintaining the servers, and wiring up logs and metrics. Each … [+12072 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Gilbert V Lepadatu",
+      "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "description": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause …",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22446-featured-image-1121x630.png",
+      "publishedAt": "2026-12-10T17:02:23Z",
+      "content": "Building an AI agent is getting more streamlined. Governing one is not. Who approved this agent? What is it allowed to reach? Who can pause it, and who can stop it for good? And when the agent change… [+24986 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Sudipta Sarkar",
+      "title": "A decade of Amazon Redshift at Flutter UKI",
+      "description": "Flutter UKI has run Amazon Redshift for more than a decade. See how the team moved from a single DC1 cluster through RA3 and data sharing to Graviton RG and Amazon Redshift Serverless, benchmarking every major change against replayed production workloads and …",
+      "url": "https://aws.amazon.com/blogs/big-data/a-decade-of-amazon-redshift-at-flutter-uki/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/12/03/BDB-6330-featured-image.png",
+      "publishedAt": "2026-12-10T16:53:43Z",
+      "content": "This post is co-written with Sudipta Sarkar, Camelia Santoma, and Adrian Suciu from Flutter UKI.\r\nFlutter UKI is part of Flutter Entertainment, the worlds #1 online sports betting and gaming operator… [+28202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Logisticsviewpoints.com"
+      },
+      "author": "Jim Frazer",
+      "title": "The AI Supply Chain Is Becoming Systemically Fragile",
+      "description": "The convergence of computational concentration, financial interdependence, geopolitical competition and accelerating cryptographic research requires a fundamental reassessment of enterprise supply chain resilience.\nThe post The AI Supply Chain Is Becoming Sys…",
+      "url": "https://logisticsviewpoints.com/2026/12/10/the-ai-supply-chain-is-becoming-systemically-fragile/",
+      "urlToImage": "https://logisticsviewpoints.com/wp-content/uploads/2026/12/6f8f606e-be98-49bf-8e50-447cb9bddb59.jpg",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "content": "The convergence of computational concentration, financial interdependence, geopolitical competition and accelerating cryptographic research requires a fundamental reassessment of enterprise supply ch… [+11752 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Opendqv.com"
+      },
+      "author": "OpenDQV",
+      "title": "Show HN: OpenDQV Cloud for Data Quality Validation",
+      "description": "Built a SaaS for Data Quality Validation based upon my own OpenDQV MIT OSS. Architecture is built using Cloudflare abstracting over AWS, Azure, and GCP so customers can choose cloud and regions closest to them. AMA - Thanks Sunny\n\nComments URL: https://news.y…",
+      "url": "https://opendqv.com/",
+      "urlToImage": "https://opendqv.com/logo-dark.png",
+      "publishedAt": "2026-12-10T15:20:23Z",
+      "content": "Our approach\r\n Most data quality tools on your stack today inspect: they scan what\r\n already got in and report what they find, after the damage is\r\n travelling. Validation happens at the door, before… [+1713 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ubuntu.com"
+      },
+      "author": "Bikalpa Dhakal",
+      "title": "A journey to zero-trust security in Charmed Apache Spark with Istio",
+      "description": "Zero-trust security is essential for big data environments to safeguard sensitive datasets from unauthorized access and prevent lateral movement across distributed nodes. Applying zero-trust security to big data processing, however, presents some distinct cha…",
+      "url": "https://ubuntu.com/blog/zero-trust-security-in-charmed-apache-spark-with-istio",
+      "urlToImage": "https://ubuntu.com/wp-content/uploads/9058/charmed-apache-spark-blog-banner-scaled.jpg",
+      "publishedAt": "2026-12-10T09:49:45Z",
+      "content": "Zero-trust security is essential for big data environments to safeguard sensitive datasets from unauthorized access and prevent lateral movement across distributed nodes. Applying zero-trust security… [+11998 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Economictimes.com"
+      },
+      "author": "Spotlight Wire",
+      "title": "NuSummit launches cloud offerings for regulated industries, combining AWS expertise with AI-driven orchestration",
+      "description": "NuSummit has launched a new suite of cloud offerings for regulated industries, helping enterprises unify cloud modernization, security, governance, FinOps, and AI readiness through its AWS expertise and Cloud Orchestrate platform.",
+      "url": "https://m.economictimes.com/tech/technology/nusummit-launches-cloud-offerings-for-regulated-industries-combining-aws-expertise-with-ai-driven-orchestration/articleshow/136614447.cms",
+      "urlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-609082,resizemode-75,msid-136614447/tech/technology/nusummit-launches-cloud-offerings-for-regulated-industries-combining-aws-expertise-with-ai-driven-orchestration.jpg",
+      "publishedAt": "2026-12-10T07:20:58Z",
+      "content": "As enterprises accelerate digital transformation and AI adoption, many still face challenges with cloud costs, fragmented environments, governance, and regulatory compliance. While cloud adoption has… [+4614 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "TheLostSwede",
+      "title": "(PR) HP Launches New ElitePad and HP EliteBook X",
+      "description": "Today at HP Amplify Conference, HP Inc. announced new commercial innovations designed to create connected workplace experiences that help people work more effectively and organizations scale AI with confidence. As work increasingly spans locations, devices, a…",
+      "url": "https://www.techpowerup.com/355651/hp-launches-new-elitepad-and-hp-elitebook-x",
+      "urlToImage": "https://www.techpowerup.com/img/oA2svj8TuA4kF9R3.jpg",
+      "publishedAt": "2026-12-09T21:12:20Z",
+      "content": "Today at HP Amplify Conference, HP Inc. announced new commercial innovations designed to create connected workplace experiences that help people work more effectively and organizations scale AI with … [+9348 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "iTnews"
+      },
+      "author": "Versent",
+      "title": "Stop cutting cloud costs. Start redirecting them.",
+      "description": "Turning cloud cost savings into business value.",
+      "url": "https://www.itnews.com.au/feature/stop-cutting-cloud-costs-start-redirecting-them-630931",
+      "urlToImage": "https://i.nextmedia.com.au/Features/Finding_Graphics_(36).jpg",
+      "publishedAt": "2026-12-09T19:00:00Z",
+      "content": "69% of infrastructure leaders are investing in cloud cost optimisation. Is it delivering business value?\r\nFor many organisations, cloud has become fundamental to how they operate, innovate and serve … [+5396 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Zscaler.com"
+      },
+      "author": "Sudeep Singh Sr Manager",
+      "title": "China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack",
+      "description": "IntroductionIn November 2026, Zscaler ThreatLabz identified a campaign conducted by an unidentified Chinese-speaking threat actor. The threat actor utilized Cairn, an open source agentic offensive framework (AOF), along with the DeepSeek-Flash-Cyber AI model …",
+      "url": "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack",
+      "urlToImage": "https://www.zscaler.com/sites/default/files/images/blogs/cairn_blog_cover.jpg",
+      "publishedAt": "2026-12-09T18:05:58Z",
+      "content": "ThreatLabz analyzed the prompts used by the threat actor to guide the AI-assisted attacks and identified several repeatable operational playbooks. Based on our analysis, the threat actor extensively … [+6597 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Microsoft.com"
+      },
+      "author": "Maneesh Sah, Aung Oo",
+      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+      "description": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and …",
+      "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+      "urlToImage": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/AI-value-infrastructure-2.jpg",
+      "publishedAt": "2026-12-09T18:00:00Z",
+      "content": "A durable foundation for the workloads enterprises run today and the AI applications and agents they are building next.\r\nFor years, Azure Storage has been the file system of Azure, the worlds compute… [+12152 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisco.com"
+      },
+      "author": "Shail Talati",
+      "title": "Secure Connectivity: Cisco Secure Access and Amazon VPC SSE connect",
+      "description": "Amazon VPC SSE connect and Cisco Secure Access combine AWS global connectivity with Cisco security for distributed users, branches, applications, and clouds.",
+      "url": "https://blogs.cisco.com/security/cisco-secure-access-and-amazon-vpc-sse-connect",
+      "urlToImage": "https://blogs.cisco.com/gcs/ciscoblogs/1/2025/02/FY25_cisco_security_general_blog_hero_v4.jpg",
+      "publishedAt": "2026-12-09T17:00:06Z",
+      "content": "In todays hybrid world, the boundary between the corporate network and the cloud has vanished. For enterprises, this often means managing a fragmented mess of tunnels, appliances, and complex routing… [+6327 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Storagereview.com"
+      },
+      "author": "Tom Fenton",
+      "title": "AWS re:Invent 2026 Recap Part 2: Agent-Ready Aurora, EBS Adaptive Volumes, and CPU Inference on Xeon M9i",
+      "description": "AWS re:Invent 2026 drew more than 60,000 attendees to Las Vegas, and we covered the show in partnership with Intel. Its second half moved from the CEO keynote to the data, networking, and storage layers under AI agents. Part 1 of our recap covered VMware Clou…",
+      "url": "https://www.storagereview.com/news/aws-reinvent-2026-recap-part-2",
+      "urlToImage": "https://www.storagereview.com/wp-content/uploads/2026/12/Photo11-scaled.jpg",
+      "publishedAt": "2026-12-09T15:30:40Z",
+      "content": "AWS re:Invent 2026 drew more than 60,000 attendees to Las Vegas, and we covered the show in partnership with Intel. Its second half moved from the CEO keynote to the data, networking, and storage lay… [+17443 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Olga Bedrina",
+      "title": "Best Jenkins Alternatives in 2027: Self-Hosted, Cloud, and Free Options",
+      "description": "Jenkins is still everywhere. According to the State of Developer Ecosystem 2026, 37% of developers who use CI at work use it, almost level with GitHub Actions (38%), and it leads in companies with more than 1,000 employees. It’s also the tool teams most often…",
+      "url": "https://blog.jetbrains.com/teamcity/2026/12/best-jenkins-alternatives/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/12/best-jenkins-alternatives-social.png",
+      "publishedAt": "2026-12-09T13:25:56Z",
+      "content": "Jenkins is still everywhere. According to the State of Developer Ecosystem 2026, 37% of developers who use CI at work use it, almost level with GitHub Actions (38%), and it leads in companies with mo… [+33378 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "ExchangeWire"
+      },
+      "author": "Shirley Marschall",
+      "title": "Ad Tech Containers Are My Glühwein in the Sun",
+      "description": "Containers, gluhwein and ad tech? Shirley Marschall is feeling festive...\nThe post Ad Tech Containers Are My Glühwein in the Sun appeared first on ExchangeWire.com.",
+      "url": "https://www.exchangewire.com/blog/2026/12/09/ad-tech-containers-are-my-gluhwein-in-the-sun/",
+      "urlToImage": "https://cdn.exchangewire.com/wp-content/uploads/2026/12/GLUWWEIN.jpeg",
+      "publishedAt": "2026-12-09T11:00:00Z",
+      "content": "Gluhwein, christmas markets and constainerised ad tech? Shirley Marschall is feeling festive...\r\nI don't like Christmas markets. An open-air event in the coldest month of the year has struck me as a … [+5635 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blocks and Files"
+      },
+      "author": "Chris Mellor",
+      "title": "No more application data silos: Everpure outlines the secret to data management success",
+      "description": "Data stuck in application silos holds up everything. And it really holds up AI success.",
+      "url": "https://www.blocksandfiles.com/ai-ml/2026/12/08/sponsored-no-more-application-data-silos-everpure-outlines-the-secret-to-data-management-success/5314725",
+      "urlToImage": "https://image.theregister.com/5314732.webp?width=1200",
+      "publishedAt": "2026-12-09T09:00:00Z",
+      "content": "Agentic AI initiatives are most effective when agents operate on a unified, consistent, organization-wide, and secure view of data. Applications that only have their own private view of datas meaning… [+11185 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Fabian Güra",
+      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "description": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 …",
+      "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21902-featured-image.png",
+      "publishedAt": "2026-12-08T21:36:23Z",
+      "content": "This post was written with Fabian Güra and Jeff Hawke from Odyssey.\r\nInteractive applications such as robotics control and generative AI gaming demand real-time inference: In these scenarios, low lat… [+12179 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Suthan Phillips",
+      "title": "How Spokeo built real-time Apache Spark observability on Amazon EMR on EC2",
+      "description": "Learn how Spokeo rebuilt real-time Apache Spark observability on Amazon EMR on EC2 after Ganglia was removed from newer releases, using Apache Spark's GraphiteSink, Telegraf, a self-hosted Prometheus server, and Amazon Managed Grafana to persist and visualize…",
+      "url": "https://aws.amazon.com/blogs/big-data/how-spokeo-built-real-time-apache-spark-observability-on-amazon-emr-on-ec2/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/11/30/BDB-6240-featured-image.png",
+      "publishedAt": "2026-12-08T21:29:07Z",
+      "content": "Spokeo is a people search platform. It organizes more than 12 billion public records from thousands of data sources into reports on over 300 million people, covering contact information, social profi… [+16622 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Bill Screen",
+      "title": "How CentralSquare builds and tests software with AI-driven development",
+      "description": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, …",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-22253-featured-image.png",
+      "publishedAt": "2026-12-08T19:52:51Z",
+      "content": "When a support request reaches a CentralSquare Technologies developer, it often arrives as a screenshot, a truncated stack trace, or a work item with partial acceptance criteria. Before any code chan… [+10816 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Brent Rabowsky",
+      "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+      "description": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the g…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-22474-featured-image.png",
+      "publishedAt": "2026-12-08T19:17:05Z",
+      "content": "AI agents are most useful when they can act: run shell commands, write and run code, call APIs, and modify the systems they work on. The same abilities make them hard to trust. An agent that is wrong… [+18963 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pgedge.com"
+      },
+      "author": "Jimmy Angelakos",
+      "title": "Jimmy Angelakos: pgEdge ColdFront 1.0: a cold tier you can write to in Postgres (yes, really)",
+      "description": "I'm excited to announce release 1.0.0\r\n of ColdFront\r\n: transparent hot and cold data tiering for PostgreSQL.I started building ColdFront because I wanted to move cold data out of Postgres and into an open lakehouse format without taking on a sprawling stack …",
+      "url": "https://www.pgedge.com/blog/pgedge-coldfront-a-cold-tier-you-can-write-to-in-postgres",
+      "urlToImage": "https://a.storyblok.com/f/187930/1200x630/e31b85a4c9/social-image.png",
+      "publishedAt": "2026-12-08T09:53:58Z",
+      "content": "I'm excited to announce release 1.0.0\r\n of ColdFront\r\n: transparent hot and cold data tiering for PostgreSQL.\r\nI started building ColdFront because I wanted to move cold data out of Postgres and into… [+20581 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Antaranews.com"
+      },
+      "author": "PR Wire",
+      "title": "OceanBase International Revenue Doubles as Global Expansion Accelerates",
+      "description": "OceanBase today announced its 2026 business milestones at the AI Data Conference held in Beijing. The company sustained robust growth trajectory throughout ...",
+      "url": "https://en.antaranews.com/news/448275/oceanbase-international-revenue-doubles-as-global-expansion-accelerates",
+      "urlToImage": "https://cdn.antaranews.com/cache/1200x800/2026/12/08/evan-yang.jpg",
+      "publishedAt": "2026-12-08T04:42:04Z",
+      "content": "Beijing (ANTARA/PRNewswire)- OceanBase today announced its 2026 business milestones at the AI Data Conference held in Beijing. The company sustained robust growth trajectory throughout the year, achi… [+6850 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "John Gibson, Serena Cheung",
+      "title": "Accelerating hybrid cloud and AI innovation with Red Hat at AWS re:Invent 2026",
+      "description": "Enterprises are rapidly scaling AI workloads, modernizing applications, and expanding Kubernetes across hybrid cloud estates. Yet platform, security, and operations teams navigate familiar friction: inconsistent operating system (OS) baselines, vulnerability …",
+      "url": "https://www.redhat.com/en/blog/red-hat-aws-reinvent-2026-accelerating-hybrid-cloud-and-ai-innovation",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-virtualization-pattern-A.png",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "content": "Enterprises are rapidly scaling AI workloads, modernizing applications, and expanding Kubernetes across hybrid cloud estates. Yet platform, security, and operations teams navigate familiar friction: … [+7250 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Maneesh Sharma",
+      "title": "Simplify single sign-on to Amazon Redshift with trusted identity propagation for IAM federation",
+      "description": "Amazon Redshift now supports single sign-on through your existing IAM federation (Okta, Microsoft Entra ID, Ping) using trusted identity propagation. Turn it on once in IAM, and each user signs in as themselves, with per-user auditing, automatic user creation…",
+      "url": "https://aws.amazon.com/blogs/big-data/simplify-single-sign-on-to-amazon-redshift-with-trusted-identity-propagation-for-iam-federation/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/12/07/BDB-6389-featured-image.png",
+      "publishedAt": "2026-12-07T23:52:44Z",
+      "content": "Many organizations federate their workforce into AWS through a SAML 2.0 or OpenID Connect (OIDC) identity provider (IdP) such as Okta, Microsoft Entra ID, or Ping Identity. When those users connect t… [+29299 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Mahesh Kotha",
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "description": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes ea…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-20951-featured-image.png",
+      "publishedAt": "2026-12-07T17:08:31Z",
+      "content": "Enterprise teams spend hours each day searching through lengthy technical manuals, compliance documents, and image-heavy engineering reports. Consider a 200-page document full of technical diagrams. … [+18412 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Ranjit Kalidasan",
+      "title": "Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS",
+      "description": "AWS customers already have strong security tooling. Amazon GuardDuty watches for threats, AWS Security Hub centralizes findings and posture, AWS CloudTrail records API activity across your accounts, and Amazon CloudWatch tracks operational health. Together, t…",
+      "url": "https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/01/SecOps-on-AWS.jpg",
+      "publishedAt": "2026-12-07T17:08:17Z",
+      "content": "AWS customers already have strong security tooling. Amazon GuardDuty watches for threats, AWS Security Hub centralizes findings and posture, AWS CloudTrail records API activity across your accounts, … [+8280 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Pravinkumar Menghani",
+      "title": "Reduce Amazon EMR and Amazon MWAA debugging time with custom agent skills",
+      "description": "Learn how to build custom AWS DevOps Agent skills for Amazon EMR and Amazon MWAA. Encode your team's failure patterns as SKILL.md decision trees, deploy them to your Agent Space, and validate them with induced failures. At ZS Associates, a custom Amazon MWAA …",
+      "url": "https://aws.amazon.com/blogs/big-data/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/11/20/BDB-6033-featured-image.png",
+      "publishedAt": "2026-12-07T16:46:38Z",
+      "content": "When an Amazon EMR job fails or an Apache Airflow directed acyclic graph (DAG) on Amazon Managed Workflows for Apache Airflow (Amazon MWAA) stops running, your on-call engineer faces a familiar debug… [+33076 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Nivedha Balakrishnan",
+      "title": "How Commonwealth Bank of Australia built agentic data lineage",
+      "description": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and s…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/02/ML-21792-featured-image.png",
+      "publishedAt": "2026-12-07T16:45:13Z",
+      "content": "Data lineage in a large enterprise is rarely in one place. It sits in extract, transform, and load (ETL) code, scheduler configurations, query logs, and the experience of the engineers who built the … [+19338 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Sunny Kwok",
+      "title": "Build cross-Region disaster recovery for private Amazon MQ for RabbitMQ",
+      "description": "Set up cross-Region disaster recovery for private Amazon MQ for RabbitMQ brokers without public endpoints. This post walks through an active-passive architecture that uses Amazon MQ Private Networking, VPC Lattice, and AWS RAM with RabbitMQ federation and a m…",
+      "url": "https://aws.amazon.com/blogs/big-data/build-cross-region-disaster-recovery-for-private-amazon-mq-for-rabbitmq/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/11/23/BDB-5770-featured-image.png",
+      "publishedAt": "2026-12-07T16:38:09Z",
+      "content": "Setting up cross-Region disaster recovery (DR) for private Amazon MQ for RabbitMQ brokers raises a connectivity challenge: how do you replicate messages when neither broker has a public endpoint? Pri… [+18533 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Jyotsna Ganji",
+      "title": "Compare data sharing consumer configurations with Amazon Redshift Test Drive",
+      "description": "With Amazon Redshift data sharing, you can isolate a workload onto its own consumer warehouse, but sizing that consumer is guesswork. The new datashare mode in NodeConfigCompare, part of Amazon Redshift Test Drive, replays your real workload against multiple …",
+      "url": "https://aws.amazon.com/blogs/big-data/compare-data-sharing-consumer-configurations-with-amazon-redshift-test-drive/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/11/23/BDB-6209-featured-image.png",
+      "publishedAt": "2026-12-07T16:37:24Z",
+      "content": "When you use Amazon Redshift data sharing to isolate a workload onto its own consumer warehouse, a natural question follows: Did I size my consumer properly to handle the isolated workload?\r\nThe answ… [+17480 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Matt Price",
+      "title": "Keeping AWS Outposts and your stateful firewall on the same page",
+      "description": "An AWS Outposts deployment behind a single stateful firewall with dual local gateway uplinks can see long-lived sessions break when both uplinks are active, because return traffic becomes asymmetric. This post explains why and shows three supported ways to ke…",
+      "url": "https://aws.amazon.com/blogs/compute/keeping-aws-outposts-and-your-stateful-firewall-on-the-same-page/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/1b6453892473a467d07372d45eb05abc2031647a/2026/11/24/ComputeBlog-2715-featured-image.png",
+      "publishedAt": "2026-12-07T16:27:58Z",
+      "content": "In this post, we walk you through a stateful firewall and local gateway interaction that catches many AWS Outposts customers by surprise. The symptom is genuinely baffling the first time you see it, … [+10882 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Ismael Murillo",
+      "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+      "description": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post …",
+      "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/24/ML-22417-featured-image.png",
+      "publishedAt": "2026-12-07T16:25:10Z",
+      "content": "AWS Quick user groups are local communities where users learn together, share whats working, and help each other get more out of AWS Quick. Phoenix was one of the first cities to start an AWS Quick u… [+10595 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Monica Jain",
+      "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+      "description": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents into one AWS Quick conversation, using MCP …",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-22240-featured-image.png",
+      "publishedAt": "2026-12-07T16:24:34Z",
+      "content": "Most organizations hold the numbers they need in vetted dashboards and governed datasets. To get an answer, a user still has to know which dashboard holds it and how to read it. This post describes a… [+35088 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Anirban Dutta",
+      "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+      "description": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating q…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21467-featured-image.png",
+      "publishedAt": "2026-12-07T16:20:50Z",
+      "content": "At enterprise scale, running image summarization cost-effectively without regressing quality is one of the most consequential engineering decisions for a production AI team. The strategies in this po… [+19441 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Austin Blake",
+      "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+      "description": "CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data lake with citations, while content stays in…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21941-featured-image.png",
+      "publishedAt": "2026-12-07T16:20:15Z",
+      "content": "CNX Resources, a natural gas producer headquartered in Canonsburg, Pennsylvania, built governed enterprise AI on Amazon Bedrock with AWS Premier Tier Services Partner Pariveda. Its first workload, an… [+17097 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Shailesh Shivakumar",
+      "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+      "description": "Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the time-to-first-token, throughput, and cost savings on real-…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-21433-featured-image.png",
+      "publishedAt": "2026-12-07T16:19:03Z",
+      "content": "With prompt caching, an inference engine keeps the intermediate key/value (KV) state it computed for a prompt prefix and reuses it on later requests that begin the same way. A cache hit skips the pre… [+29497 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "John Carter",
+      "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+      "description": "Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file's existing permissions before results are r…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22313-featured-image.png",
+      "publishedAt": "2026-12-07T16:16:39Z",
+      "content": "Your teams want governed AI access to file data, but many generative AI apps cant reach the files you keep in platforms such as Nasuni. AI agents and large language models (LLMs) need that access to … [+15507 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Yugank Purohit",
+      "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
+      "description": "You built an agent CLI that works on a single item. This post shows how to run it unchanged across thousands of items by wrapping it in a container and running one container per work item on AWS Batch with AWS Fargate, using Amazon Bedrock for model access, w…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-21652-featured-image.png",
+      "publishedAt": "2026-12-07T16:07:56Z",
+      "content": "You built an agent CLI, and it works. Maybe it is a Claude Code plugin, a Kiro CLI configuration, or an agent you assembled on a framework such as Strands Agents. You tuned the prompts, defined the t… [+27113 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Erkin Ekici",
+      "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+      "description": "Fewer than half of enterprise AI pilots reach production. Telia Play took the opposite route: each team builds and owns the agent for its domain, behind a shared orchestration layer, with identity verified at every hop and a human on every write. The first ag…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/18/ML-21823-featured-image.png",
+      "publishedAt": "2026-12-07T16:04:49Z",
+      "content": "This post was co-written with Tomas Brimor, Technical Engineering Manager at Telia.\r\nFewer than half of enterprise AI proofs of concept make it to production: 46 percent, according to IDC research fo… [+19079 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Rajesh Babu Nuvvula",
+      "title": "How Capital One associates built agentic AI skills in the AWS AI League",
+      "description": "See how more than 330 Capital One associates built autonomous AI agents on production AWS services (Amazon Bedrock AgentCore, AWS Lambda, Amazon Bedrock Guardrails, and Amazon SageMaker AI) through the AWS AI League, a gamified, competition-based upskilling p…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/16/ML-22185-featured-image.png",
+      "publishedAt": "2026-12-07T16:00:44Z",
+      "content": "Generative AI skills are becoming a priority for engineering organizations, but reading about AI agents and building them are very different things. Capital One is a cloud-first financial-services co… [+17977 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Giri Reddy",
+      "title": "Building a scalable evaluation framework for intelligent document processing with Amazon Bedrock AgentCore",
+      "description": "Learn how NMDP and AWS built a serverless, agentic evaluation framework on Amazon Bedrock AgentCore that validates intelligent document processing (IDP) output against configurable, natural-language business rules, onboarding new document types without code c…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-20952-featured-image.png",
+      "publishedAt": "2026-12-07T15:58:22Z",
+      "content": "This post was co-written with Giri Reddy from NMDP.\r\nTo validate intelligent document processing (IDP) output at scale, you need an evaluation framework that checks extracted data before a downstream… [+24511 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "TelecomTV"
+      },
+      "author": "James Pearce",
+      "title": "Euro telcos tap Ericsson for cutting-edge tech",
+      "description": "The Swedish vendor is embedding itself at the heart of next-gen telco deployments in major European marketsTelefónica Germany has doubled down on Ericsson’s la…",
+      "url": "https://www.telecomtv.com/content/cloud-native/euro-telcos-tap-ericsson-for-cutting-edge-tech-56818/",
+      "urlToImage": "https://assets.telecomtv.com/assets/telecomtv/ericsson-source-ours-from-mwc25-20528.jpeg?w=1280",
+      "publishedAt": "2026-12-07T14:46:31Z",
+      "content": "As the pressure grows on Europe’s critical network operators, including telcos, to source their vital technology from suppliers that are native (or ‘sovereign’) to the region, Ericsson is embedding i… [+3619 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postquantum.com"
+      },
+      "author": "Marin Ivezic",
+      "title": "Data Centers in Space Don't Work",
+      "description": "Classical data centers in space defy thermodynamics. Quantum AI in orbit compounds the impossibility. A technical teardown.",
+      "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
+      "urlToImage": "https://postquantum.com/wp-content/uploads/2026/09/quantum-ai-data-center-space-1170x744.jpg",
+      "publishedAt": "2026-12-07T00:02:37Z",
+      "content": "I have wanted to write about data centers in space since a startup called Lumen Orbit raised its seed round on the strength of a white paper and a rendering. I thought the idea was nonsense then, and… [+66161 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Huggingface.co"
+      },
+      "author": "pr1001",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+      "url": "https://huggingface.co/blog/qwen4",
+      "urlToImage": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+      "publishedAt": "2026-12-06T05:47:02Z",
+      "content": ":last-child]:mb-0\"&gt;Reinforcement Learning of Qwen 4 for cyber defense with TRL&lt;/strong&gt;\",\"children\":[{\"id\":\"the-pipeline\",\"label\":\"The pipeline\",\"children\":[],\"isValid\":true,\"title\":\"The pip… [+24359 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Nilay Patel",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "description": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real …",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+      "publishedAt": "2026-12-05T14:09:12Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nA former self-driving exec thinks weve built robots the wrong way, and that AI trained on video can fix it.\r\nby\r\nNilay PatelClose\r\nPosts from this author will be… [+54394 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Brendan Paul",
+      "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
+      "description": "This week we introduced a capability to provide each workload, including each AI agent, a unique identity in AWS Identity and Access Management (IAM) with IAM agent and workload identity. You manage these identities centrally across your organization, and AWS…",
+      "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/01/ahmedalmaslamani-ai-generated-8857204_1920-1260x630.jpg",
+      "publishedAt": "2026-12-04T18:03:27Z",
+      "content": "This week we introduced a capability to provide each workload, including each AI agent, a unique identity in AWS Identity and Access Management (IAM)\r\n with IAM agent and workload identity. You manag… [+13448 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fangraphs.com"
+      },
+      "author": "David Appelman",
+      "title": "Job Posting: Chicago White Sox – Multiple Openings",
+      "description": "The Chicago White Sox are hiring.\nSource",
+      "url": "https://blogs.fangraphs.com/instagraphs/job-posting-chicago-white-sox-multiple-openings-2/",
+      "urlToImage": "https://blogs.fangraphs.com/wp-content/uploads/2022/02/Job-Posting-Board-.png",
+      "publishedAt": "2026-12-04T13:30:56Z",
+      "content": "Direct links to applications (please see job details below):\r\nResearch &amp; Development InternBiomechanics Data EngineerQuantitative Analyst, Research &amp; Development\r\nResearch &amp; Development I… [+13036 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoWorld"
+      },
+      "author": "Jwood",
+      "title": "Architecting cloud sovereignty",
+      "description": "Architecting cloud sovereigntyinfoworld.com",
+      "url": "https://www.infoworld.com/brandposts/architecting-cloud-sovereignty/",
+      "urlToImage": "https://www.infoworld.com/wp-content/uploads/2026/12/0-42408300-1796373061-shutterstock_2258922033_resize.jpg?quality=50&strip=all",
+      "publishedAt": "2026-12-04T11:04:36Z",
+      "content": "Evaluating sovereign cloud: A complete overview\r\nAn overview of AWS European Sovereign Cloud: architecture, sovereignty assurances, compliance, available services, and use cases for organizations see… [+38 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Mustafa Isik",
+      "title": "AWS European Sovereign Cloud: architecture, assurance, and compliance",
+      "description": "PARTNER CONTENT: How to evaluate sovereign cloud infrastructure beyond certifications",
+      "url": "https://www.theregister.com/paas-and-iaas/2026/12/04/partner-content-aws-european-sovereign-cloud-architecture-assurance-and-compliance/5312386",
+      "urlToImage": "https://image.theregister.com/5312388.webp?width=1200",
+      "publishedAt": "2026-12-04T09:00:00Z",
+      "content": "Hi, I'm Mustafa Isik, Chief Technologist, Sovereign Cloud, Amazon Web Services. I lead a team of technology and compliance specialists focused on digital sovereignty, working closely with customers, … [+29843 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Mustafa Isik",
+      "title": "AWS European Sovereign Cloud: architecture, assurance, and compliance",
+      "description": "PARTNER CONTENT: How to evaluate sovereign cloud infrastructure beyond certifications",
+      "url": "https://www.theregister.com/paas-and-iaas/2026/12/04/partner-content-partner-content-aws-european-sovereign-cloud-architecture-assurance-and-compliance/5312386",
+      "urlToImage": "https://image.theregister.com/5312388.webp?width=1200",
+      "publishedAt": "2026-12-04T09:00:00Z",
+      "content": "Hi, I'm Mustafa Isik, Chief Technologist, Sovereign Cloud, Amazon Web Services. I lead a team of technology and compliance specialists focused on digital sovereignty, working closely with customers, … [+29843 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Steef-Jan Wiggers",
+      "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+      "description": "Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions, a year after its Ignite 2025 preview. The release adds in-database AI functions and hybrid search, while a server…",
+      "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/",
+      "urlToImage": "https://res.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/en/headerimage/generatedHeaderImage-1795956570083.jpg",
+      "publishedAt": "2026-12-04T08:13:00Z",
+      "content": "Microsoft recently made Azure HorizonDB generally available, providing teams a managed PostgreSQL-compatible database that separates compute from storage and runs vector search, hybrid retrieval, and… [+5767 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Zeus Kerravala",
+      "title": "Three holes and a truck: What the PGA Tour’s AI playbook can teach enterprise IT",
+      "description": "Ahead of this week’s AWS re:Invent conference in Las Vegas, Amazon Web Services Inc. and the PGA Tour invited press and analysts to TPC Summerlin. We played three holes, each set up as a station showcasing a different part of what the two organizations have b…",
+      "url": "https://siliconangle.com/2026/12/03/three-holes-and-a-truck-what-the-pga-tours-ai-playbook-can-teach-enterprise-it/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/20261129_AWS_Media_108-scaled.jpg",
+      "publishedAt": "2026-12-04T03:35:03Z",
+      "content": "Ahead of this week’s AWS re:Invent conference in Las Vegas, Amazon Web Services Inc. and the PGA Tour invited press and analysts to TPC Summerlin. We played three holes, each set up as a station show… [+14013 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Redhat.com"
+      },
+      "author": "Bala Sista (Codvo.ai",
+      "title": "Prove it in the region, run it in the enclave: 4 questions for sovereign AI",
+      "description": "Since June 2026, Codvo has run AI agents on a Red Hat OpenShift Service on AWS (ROSA) cluster with the model served inside the cluster. In the first full run, a 324 KB aircraft lease went through all 11 agent stages, and every model call was answered by IBM G…",
+      "url": "https://www.redhat.com/en/blog/prove-it-region-run-it-enclave-4-questions-sovereign-ai",
+      "urlToImage": "https://www.redhat.com/rhdc/managed-files/blog-thumbnail-default1-blue.png",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "content": "Since June 2026, Codvo has run AI agents on a Red Hat OpenShift Service on AWS (ROSA) cluster with the model served inside the cluster. In the first full run, a 324 KB aircraft lease went through all… [+10304 chars]"
+    }
+  ]
+}

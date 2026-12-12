@@ -1,0 +1,630 @@
+{
+  "status": "ok",
+  "totalResults": 48,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Anadolu Agency"
+      },
+      "author": "Emre Aytekin",
+      "title": "Yapay zekanın giriş seviyesi işlerin yerini alması genç işsizliği endişelerini artırıyor",
+      "description": "Yapay zeka teknolojilerinin iş pratiklerini dönüştürmesiyle küresel istihdam yapısı değişirken, giriş seviyesi işlerin azalmasının gençlerin iş gücü piyasasına katılımını zorlaştıracağı öngörülüyor.",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zekanin-giris-seviyesi-islerin-yerini-almasi-genc-issizligi-endiselerini-artiriyor/4155432",
+      "urlToImage": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/11/thumbs_b_c_e6b4d99481c85f5bc8490dd2e99fa690.jpg",
+      "publishedAt": "2026-12-11T08:12:46Z",
+      "content": "Yapay zeka teknolojilerinin yaygnlamasnn i pratiklerini dönütürmesiyle küresel çapta istihdamn yaps hzla deiirken çok sayda sektör ve endüstride daha önce yeni mezunlarn yapt giri seviyesi ilerin ort… [+5470 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anadolu Agency"
+      },
+      "author": "Şeyma Güven",
+      "title": "MEB'in \"Yapay Zeka Kavramları ve Terimler Sözlüğü\" yayımlandı",
+      "description": "Milli Eğitim Bakanlığınca (MEB) yapay zeka alanında ortak terminoloji oluşturmak ve kavramların eğitim bağlamında doğru anlaşılmasını sağlamak amacıyla hazırlanan \"Yapay Zeka Kavramları ve Terimler Sözlüğü\" yayımlandı.",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/mebin-yapay-zeka-kavramlari-ve-terimler-sozlugu-yayimlandi/4154511",
+      "urlToImage": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/10/thumbs_b_c_2f2b6cf7b5a3dabf7f549fd93e2f32d8.jpg",
+      "publishedAt": "2026-12-10T12:30:26Z",
+      "content": "Bakanlktan yaplan açklamaya göre, MEB Yenilik ve Eitim Teknolojileri Genel Müdürlüünce hazrlanan \"Yapay Zeka Kavramlar ve Terimler Sözlüü\", bata Bakanlk çalanlar, okul yöneticileri, öretmenler ve öre… [+2592 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sabah.com.tr"
+      },
+      "author": "AA",
+      "title": "MEB'in \"Yapay Zeka Kavramları ve Terimler Sözlüğü\" yayımlandı",
+      "description": "Milli Eğitim Bakanlığınca (MEB) yapay zeka alanında ortak terminoloji oluşturmak ve kavramların eğitim bağlamında doğru anlaşılmasını sağlamak amacıyla hazırlanan \"Yapay Zeka Kavramları ve Terimler Sözlüğü\"...Devamı için tıklayınız",
+      "url": "https://www.sabah.com.tr/egitim/mebin-yapay-zeka-kavramlari-ve-terimler-sozlugu-yayimlandi-7719448",
+      "urlToImage": "https://iasbh.tmgrup.com.tr/174cc8/1200/675/57/0/1747/952?u=https://isbh.tmgrup.com.tr/sbh/2026/12/10/mebin-yapay-zeka-kavramlari-ve-terimler-sozlugu-yayimlandi-1796905600042.jpg",
+      "publishedAt": "2026-12-10T12:26:46Z",
+      "content": "Bakanlıktan yapılan açıklamaya göre, MEB Yenilik ve Eğitim Teknolojileri Genel Müdürlüğünce hazırlanan 'Yapay Zeka Kavramları ve Terimler Sözlüğü', başta Bakanlık çalışanları, okul yöneticileri, öğre… [+2823 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anlatilaninotesi.com.tr"
+      },
+      "author": "Ceyda Karan",
+      "title": "“Petrolün ekonomik üstünlüğünü yapay zeka aldı, Türkiye gelişmeleri takip etmeli”",
+      "description": "Füsun Nebil’e göre yapay zeka, petrolün 1900’lerin başındaki ekonomik üstünlüğünün yerini almış durumda. Siber üstünlük savaşı içinde olduğumuzu söyleyen Nebil, yapay zeka modellerinde dışa bağımlı olan Türkiye’nin gelişmeleri yakından takip etmesi gerektiği …",
+      "url": "https://anlatilaninotesi.com.tr/20261210/petrolun-ekonomik-ustunlugunu-yapay-zeka-aldi-turkiye-gelismeleri-takip-etmeli-1110939647.html",
+      "urlToImage": "https://cdn.img.anlatilaninotesi.com.tr/images/sharing/article/tur/1110939647.jpg?10636054601796894488",
+      "publishedAt": "2026-12-10T09:21:28Z",
+      "content": "Ceyda Karann hazrlad Eksende her gün dünyann farkl bölgelerine dair gelimeler masaya yatrlyor.\r\nhttps://anlatilaninotesi.com.tr/20261210/petrolun-ekonomik-ustunlugunu-yapay-zeka-aldi-turkiye-gelismel… [+10364 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "Local LLM çalıştırmak için nasıl bir laptop gerekir? Yüksek RAM'li laptoplar",
+      "description": "Yerel olarak LLM çalıştırmak için laptop arayanlar buraya! Yerel yapay zeka için güçlü bir donanım şart. Peki LLM için laptop önerileri neler? İşte local LLM için laptop modelleri.",
+      "url": "https://www.donanimhaber.com/local-llm-calistirmak-icin-yuksek-ram-li-laptoplar--213964",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213964/1200x675local-llm-calistirmak-icin-yuksek-ram-li-laptoplar.jpg",
+      "publishedAt": "2026-12-10T09:05:07Z",
+      "content": "Yapay zeka modellerini internet balantsna ihtiyaç duymadan kendi bilgisayarnda çaltrmak isteyenlerin donanm tercihi giderek önem kazanyor. Local LLM kullanm için yüksek RAM kapasitesinin yan sra güçl… [+16371 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sabah.com.tr"
+      },
+      "author": "TİMUR SIRT",
+      "title": "TİMUR SIRT / Yapay zekâ ev internetinde arızayı azaltıyor",
+      "description": "Yapay zekâ destekli arıza analizi sabit internet kullanıcılarının destek deneyimini değiştiriyor. Türk Telekom saha denetimlerinde süre yüzde 98’e varan oranda azaldıDevamı için tıklayınız",
+      "url": "https://www.sabah.com.tr/yazarlar/sirt/2026/12/10/yapay-zeka-ev-internetinde-arizayi-azaltiyor",
+      "urlToImage": "https://iasbh.tmgrup.com.tr/e3154a/1200/675/0/0/2048/1150?u=https://isbh.tmgrup.com.tr/sbh/2026/12/09/yapay-zeka-ev-internetinde-arizayi-azaltiyor-1796836598732.jpeg",
+      "publishedAt": "2026-12-09T17:19:35Z",
+      "content": "Yapay zekâ destekli arıza analizi sabit internet kullanıcılarının destek deneyimini değiştiriyor. Türk Telekom saha denetimlerinde süre yüzde 98’e varan oranda azaldı Türk Telekom'un yapay zeka ve ot… [+9948 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Webrazzi.com"
+      },
+      "author": "Tuğçe İçözü",
+      "title": "Webrazzi Fintech 2026'da neler yaşandı?",
+      "description": "Türkiye'nin lider fintech konferansı Webrazzi Fintech 2026, 9 Aralık'ta yani bugün Wyndham Grand İstanbul Levent'te gerçekleşti. Webrazzi Fintech 2026'da, finans sektöründe teknolojinin açtığı büyüme alanlarını ve güvenin bu dönüşümdeki rolü konuşuldu. Fintec…",
+      "url": "https://webrazzi.com/2026/12/09/webrazzi-fintech-2026-da-neler-yasandi/",
+      "urlToImage": "https://cdn.webrazzi.com/uploads/2026/12/fintech-2026-218.png",
+      "publishedAt": "2026-12-09T14:52:23Z",
+      "content": "Türkiye'nin lider fintech konferans Webrazzi Fintech 2026, 9 Aralk'ta yani bugün Wyndham Grand stanbul Levent'te gerçekleti. Webrazzi Fintech 2026'da, finans sektöründe teknolojinin açt büyüme alanla… [+26484 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Haber7.com"
+      },
+      "author": "Ekrem Öztürk",
+      "title": "Turkcell Teknoloji’nin patent sayısı 1.200’ü aştı",
+      "description": "Turkcell’in araştırma ve geliştirme faaliyetlerini yürüten bağlı ortaklığı Turkcell Teknoloji, güçlü Ar-Ge birikimi ve uluslararası başarılarıyla dolu 20 yılı geride bıraktı.",
+      "url": "https://www.haber7.com/teknoloji/haber/3683510-turkcell-teknolojinin-patent-sayisi-1200u-asti",
+      "urlToImage": "https://i12.haber7.net//haber/haber7/og_image/2026/50/turkcell_teknolojinin_patent_sayisi_1200u_asti_1796824100_2072.jpg",
+      "publishedAt": "2026-12-09T13:48:00Z",
+      "content": "Kasım 2006’da kurularak Ar-Ge faaliyetlerine başlayan Turkcell Teknoloji, bugüne kadar 5 binin üzerinde ulusal ve 300’ün üzerinde uluslararası patent başvurusu ile 1.200’ü aşkın patent tesciline ulaş… [+5041 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "Yapay zeka sayesinde Güneş Sistemi’nde yeni bir cüce gezegen keşfedildi",
+      "description": "Anthropic'in Claude modeli, NASA'nın yıllardır arşivinde bulunan teleskop görüntülerini inceleyerek Neptün'ün ötesinde yeni bir cüce gezegen adayı tespit etti: TESS TNO-2",
+      "url": "https://www.donanimhaber.com/yapay-zeka-ile-gunes-sistemi-nde-yeni-bir-cuce-gezegen-kesfedildi--213942",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213942/1200x675yapay-zeka-ile-gunes-sistemi-nde-yeni-bir-cuce-gezegen-kesfedildi.jpg",
+      "publishedAt": "2026-12-09T13:36:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta GörYapay zeka modelleri bilimsel aratrmalardaki yeteneklerini astronomiye de tayor. Toronto Üniversitesinde doktora yapan bir aratrmac, Anthropic'… [+5787 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Haber7.com"
+      },
+      "author": "Ekrem Öztürk",
+      "title": "Yapay zekada yerli ve milli dönem! BİLGE cuma günü erişime açılıyor...",
+      "description": "Türk yapay zekası BİLGE'nin cuma günü kullanıma sunulması için geri sayım sürüyor. ChatGPT, Claude gibi modellerden farklı olarak kullanıcıların kendi sisteminde çalışacak modellerle kişisel verilerin güçlü şekilde korunması hedefleniyor.",
+      "url": "https://www.haber7.com/teknoloji/haber/3683437-yapay-zekada-yerli-ve-milli-donem-bilge-cuma-gunu-erisime-aciliyor",
+      "urlToImage": "https://i12.haber7.net//haber/haber7/og_image/2026/50/2m3ne_1796808261_8544.jpg",
+      "publishedAt": "2026-12-09T09:27:00Z",
+      "content": "Hızlı gelişen yapay zeka teknolojilerinde şirketler yalnızca sohbet uygulamalarıyla değil doğrudan geliştiricilerin ve kurumların kullanımına açılan \"açık modellerle\" rekabet ediyor.TÜBİTAK Bilişim v… [+4574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sabah.com.tr"
+      },
+      "author": null,
+      "title": "Turkcell Teknoloji’nin patent sayısı 1.200’ü aştı",
+      "description": "Turkcell’in araştırma ve geliştirme faaliyetlerini yürüten bağlı ortaklığı Turkcell Teknoloji, güçlü Ar-Ge birikimi ve uluslararası başarılarıyla dolu 20 yılı geride bıraktı. Kasım 2006’da kurularak Ar-Ge faaliyetlerine başlayan Turkcell Teknoloji, bugüne kad…",
+      "url": "https://www.sabah.com.tr/ekonomi/turkcell-teknolojinin-patent-sayisi-1200u-asti-7718532",
+      "urlToImage": "https://iasbh.tmgrup.com.tr/e76c49/1200/675/0/0/2048/1152?u=https://isbh.tmgrup.com.tr/sbh/2026/12/09/turkcell-teknolojinin-patent-sayisi-1200u-asti-1796801798756.jpeg",
+      "publishedAt": "2026-12-09T07:37:24Z",
+      "content": "Türkiye'nin iletişim ve teknoloji lideri Turkcell'in Ar-Ge şirketi Turkcell Teknoloji, kuruluşunun 20. yılını başarılarıyla kutluyor. 23 Kasım 2006'da kurulan ve 2007 itibarıyla faaliyetlerine başlay… [+4682 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "Yapay zekalar insanların anlayamadığı bir dil yarattı: Neuralese nedir, risk neden yüksek?",
+      "description": "Yapay zekanın kontrolünü kaybetme endişeleri yeniden gündemde. Modeller, insanların anlayamadığı Neuralese olarak ifade edilen bir dil ile kendi aralarında iletişim kurmaya başladı.",
+      "url": "https://www.donanimhaber.com/yapay-zeka-insanlarin-anlayamadigi-bir-dil-yaratti-neuralese--213934",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213934/1200x675yapay-zeka-insanlarin-anlayamadigi-bir-dil-yaratti-neuralese.jpg",
+      "publishedAt": "2026-12-08T21:57:33Z",
+      "content": "Yapay zekay icat edecek kadar zekiyiz, ona ihtiyaç duyacak kadar aptalz ve doru bir ey yapp yapmadmz anlayamayacak kadar da ahmaz.\r\nKomedyen Jerry Seinfeld, Kasm 2024'te katld bir programda yapay zek… [+10304 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anadolu Agency"
+      },
+      "author": "Gökhan Ergöçün Oğuzhan Çal",
+      "title": "NYU profesöründen \"2027'de yapay genel zekaya ulaşılamayacak\" öngörüsü",
+      "description": "New York Üniversitesi Psikoloji ve Sinir Bilimleri Profesörü Gary Marcus, yapay zeka şirketlerinin sürdürülemez değerlemelerle karşı karşıya olduğunu ve 2027'de yapay genel zekaya (AGI) ulaşılamayacağını söyledi.",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/nyu-profesorunden-2027de-yapay-genel-zekaya-ulasilamayacak-ongorusu/4150918",
+      "urlToImage": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/07/thumbs_b_c_4c45c7545be274a58f3fb7d7fb609af7.jpg",
+      "publishedAt": "2026-12-07T17:08:22Z",
+      "content": "Dubai'de düzenlenen GITEX Zirvesi'nde konuan Marcus, mevcut yapay zeka sistemlerinin güvenilirlikten ve derin kavray yeteneinden yoksun olduunu, büyük dil modelleri gelitiren irketlerin ise ciddi mik… [+1737 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Erdem Çınar",
+      "title": "MiniMax M4, açık yapay zekâ modelleri arasında zirveyi aldı: Üstelik Nvidia çipleri olmadan",
+      "description": "Yeni tanıtılan MiniMax M4, piyasadaki en iyi açık model olarak kabul edilen Kimi K3.1 Pro ile aynı puanı alarak zirveye yerleşti. Üstelik aynı performansı yarıdan düşük maliyetle sunuyor.",
+      "url": "https://www.donanimhaber.com/minimax-m4-acik-yapay-zeka-modelleri-arasinda-zirveyi-aldi--213843",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213843/1200x675minimax-m4-acik-yapay-zeka-modelleri-arasinda-zirveyi-aldi.jpg",
+      "publishedAt": "2026-12-07T13:52:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta GörÇinli yapay zekâ irketi MiniMax, bugüne kadarki en gelimi yapay zekâ modeli olan M4'ü tantt. Özellikle yazlm gelitirme, karmak görevleri yerine… [+6899 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Haber7.com"
+      },
+      "author": "Ramazan Yıldız",
+      "title": "TDED Genel Kurulu'nda dil ve teknoloji vurgusu: Dilde istiklal dijitalde istikbal",
+      "description": "TDED 7. Olağan Genel Kurulu İlim Yayma Cemiyeti ev sahipliğinde yapıldı. Toplantıda eğitimin merkezine Türkçeyi alan Maarif Modeli ile Türkçenin dijital çağda ve yapay zeka çalışmalarında güçlendirilmesi hedefleri öne çıktı.",
+      "url": "https://www.haber7.com/kultur/haber/3682685-tded-genel-kurulunda-dil-ve-teknoloji-vurgusu-dilde-istiklal-dijitalde-istikbal",
+      "urlToImage": "https://i12.haber7.net//haber/haber7/og_image/2026/49/WAFmd_1796557619_496.jpg",
+      "publishedAt": "2026-12-06T11:50:00Z",
+      "content": "Türkiye Dil ve Edebiyat Derneğinin (TDED) 7. Olağan Genel Kurul Toplantısı, İlim Yayma Cemiyeti Genel Merkezi'nde düzenlendi.Merkezin konferans salonunda İlim Yayma Cemiyeti Genel Başkanı Yusuf Tülün… [+4760 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "Kontrolden çıkan yapay zeka ajanları matematikle durdurulacak",
+      "description": "Amazon Web Services (AWS), yapay zeka ajanlarının kontrolsüz işlemler yapmasını önlemek için doğal dildeki talimatları matematiksel kurallara dönüştüren Greenlight aracını duyurdu.",
+      "url": "https://www.donanimhaber.com/kontrolden-cikan-yapay-zeka-ajanlari-matematikle-durdurulacak--213799",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213799/1200x675kontrolden-cikan-yapay-zeka-ajanlari-matematikle-durdurulacak.jpg",
+      "publishedAt": "2026-12-05T17:30:00Z",
+      "content": "Yapay zeka ajanları müşteri hizmetlerinden yazılım geliştirmeye kadar pek çok alanda kullanılmaya başlasa da bu sistemlerin davranışlarını öngörmek ve sınırlandırmak önemli bir sorun olmaya devam edi… [+7579 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sabah.com.tr"
+      },
+      "author": "İHA",
+      "title": "Bakan Şimşek'ten ekonomi mesajı: Enerji ithalatına 1,1 trilyon dolar ödedik",
+      "description": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2. Palandöken Ekonomi Forumu’nda yaptığı açıklamada Türkiye’nin yatırım, üretim ve lojistik potansiyeline dikkati çekti. Enerji ithalatına 2000 yılından bu yana 1,1 trilyon dolar ödendiğini belirten Bakan Şimşek, 2027 yı…",
+      "url": "https://www.sabah.com.tr/ekonomi/bakan-simsekten-ekonomi-mesaji-enerji-ithalatina-11-trilyon-dolar-odedik-7716056",
+      "urlToImage": "https://iasbh.tmgrup.com.tr/998a36/1200/675/0/0/1280/720?u=https://isbh.tmgrup.com.tr/sbh/2026/12/05/bakan-simsekten-ekonomi-mesaji-enerji-ithalatina-11-trilyon-dolar-odedik-1796474619520.jpg",
+      "publishedAt": "2026-12-05T12:44:03Z",
+      "content": "II. Palandöken Ekonomi Forumu'nda konuşan Hazine ve Maliye Bakanı Mehmet Şimşek, Türkiye'nin yatırım, üretim ve lojistik potansiyeline ilişkin değerlendirmelerde bulunarak, 'Erzurum, Orta Koridor'un … [+36703 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Haber7.com"
+      },
+      "author": "Ahmet Tevfik Yavuz",
+      "title": "Bakan Şimşek'ten küresel ekonomi değerlendirmesi: \"Eski dünya ölüyor, yeni dünya doğuyor\"",
+      "description": "2. Palandöken Ekonomi Forumu'nda konuşan Hazine ve Maliye Bakanı Mehmet Şimşek, küresel ticaret ve ekonomide belirsizliklerin zirve yaptığını belirterek, dünyada büyük kırılmaların yaşandığı bir dönemin içerisinden geçildiğini kaydetti.",
+      "url": "https://ekonomi.haber7.com/ekonomi/haber/3682447-bakan-simsekten-kuresel-ekonomi-degerlendirmesi-eski-dunya-oluyor-yeni-dunya-doguyor",
+      "urlToImage": "https://i20.haber7.net/resize/1280x720//haber/haber7/photos/2026/49/bakan_simsekin_2_palandoken_ekonomi_forumunda_son_dakika_aciklamalari_1796467911_0647.jpg",
+      "publishedAt": "2026-12-05T10:57:00Z",
+      "content": "Erzurum ev sahipliğinde düzenlenen 2. Palandöken Ekonomi Forumu, yaklaşık 65 ülkeden katılımcı ile kapılarını açtı.Küresel ekonomide dengelerin yeniden şekillendiği dönemde Erzurum, uluslararası ekon… [+37188 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Webrazzi.com"
+      },
+      "author": "Tuğçe İçözü",
+      "title": "Yapay Zeka Gündemi #71",
+      "description": "Bu hafta yapay zeka dünyasında gelişmiş modellerin matematiksel problem çözme yetenekleri ve bu yeteneklerin siber güvenlik üzerindeki olası etkileri gündeme geldi. OpenAI ve Anthropic, ortak güvenlik standartlarının oluşturulması yönünde çağrıda bulunurken t…",
+      "url": "https://webrazzi.com/2026/12/04/yapay-zeka-gundemi-71/",
+      "urlToImage": "https://cdn.webrazzi.com/uploads/2026/12/yapay-zeka-gundemi-96-803.png",
+      "publishedAt": "2026-12-04T14:30:00Z",
+      "content": "Bu hafta yapay zeka dünyasnda gelimi modellerin matematiksel problem çözme yetenekleri ve bu yeteneklerin siber güvenlik üzerindeki olas etkileri gündeme geldi. OpenAI ve Anthropic, ortak güvenlik st… [+17280 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BBC News"
+      },
+      "author": "Ben Sturt",
+      "title": "Çin'de insanların robotlara aşık olmasını önlemek için yeni tasarı",
+      "description": "Çin, kullanıcıların insansı robotlara duygusal olarak bağımlı hâle gelmesini önlemek için robotların insan olmadıklarını düzenli olarak hatırlatmasını ve fiziksel temas öncesinde kullanıcıdan onay alınmasını öngören bir taslak hazırladı.",
+      "url": "https://www.bbc.com/turkce/articles/c6qx5ygr88j2o",
+      "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_turkce/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
+      "publishedAt": "2026-12-04T00:42:19Z",
+      "content": "Kaynak, EPA/Shutterstock\r\nFotoraf alt yazs, Akll ehirler Fuar Dünya Kongresi'nde sergilenen insans bir robot.\r\nHaber bilgisi<ul><li></li><li>Yayn tarihi 13 dakika önce\r\n</li><li></li></ul>\r\nHaberleri… [+3361 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "Laptopta VRAM nedir? Ekran kartı belleği kaç GB olmalı?",
+      "description": "Laptopta VRAM nedir ve ekran kartı belleği kaç GB olmalı? Oyun, profesyonel uygulamalar ve yapay zeka için VRAM kapasitesinin önemini ve ideal bellek miktarını inceliyoruz.",
+      "url": "https://www.donanimhaber.com/laptopta-vram-nedir-ekran-karti-bellegi-kac-gb-olmali--213589",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213589/1200x675laptopta-vram-nedir-ekran-karti-bellegi-kac-gb-olmali.jpg",
+      "publishedAt": "2026-12-03T12:45:08Z",
+      "content": "Bir laptop satn alrken ilemci ve RAM kadar dikkat edilmesi gereken bileenlerden biri de ekran kartnn bellei, yani VRAM kapasitesidir. Özellikle oyun oynayan, video düzenleyen, 3D modelleme yapan veya… [+16789 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anadolu Agency"
+      },
+      "author": "Bahattin Gönültaş",
+      "title": "Teknolojik atılımlar gelecek 10 yılda insan hayatını kökten değiştirecek",
+      "description": "Yapay zeka ajanları, kuantum teknolojileri, enerji dönüşümü ve yeni çalışma modellerini kapsayan teknolojik trendlerin gelecek 10 yılda insan hayatını kökten değiştireceği belirtiliyor.",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/teknolojik-atilimlar-gelecek-10-yilda-insan-hayatini-kokten-degistirecek/4146294",
+      "urlToImage": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/03/thumbs_b_c_57dace077706d2524c594611805cee13.jpg",
+      "publishedAt": "2026-12-03T08:23:10Z",
+      "content": "AA muhabirinin Gartner ve Dünya Ekonomik Forumu (WEF) raporlarndan derledii bilgilere göre, teknolojideki ba döndürücü hzn biyolojiden finansa pek çok disiplini birbirine entegre ederek yeni bir döne… [+4672 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Yusuf Akbaş",
+      "title": "TÜBİTAK'ın yerli yapay zeka modeli BİLGE için tarih açıklandı",
+      "description": "Türkiye'nin yerli yapay zeka çalışmalarında yeni bir adım atılıyor. TÜBİTAK BİLGEM tarafından geliştirilen büyük dil modeli BİLGE, 11 Aralık Cuma günü saat 12.00'de kullanıma sunulacak.",
+      "url": "https://www.donanimhaber.com/tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi--213674",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213674/1200x675tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi.jpg",
+      "publishedAt": "2026-12-02T11:28:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta GörTÜBTAK tarafndan sfrdan gelitirilen Türkçe dil modeli BLGE, 11 Aralk Cuma günü saat 12.00 itibaryla genel kullanma açlacak Be farkl modelden ol… [+4164 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anadolu Agency"
+      },
+      "author": "Zeynep Duyar",
+      "title": "Türk yapay zekası \"BİLGE\" 11 Aralık'ta halkın hizmetine sunulacak",
+      "description": "TÜBİTAK Bilişim ve Bilgi Güvenliği İleri Teknolojiler Araştırma Merkezi (BİLGEM) tarafından geliştirilen Türkçe büyük dil modeli ailesi BİLGE, 11 Aralık Cuma günü halkın erişimine açılacak.",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/turk-yapay-zekasi-bilge-11-aralikta-halkin-hizmetine-sunulacak/4144961",
+      "urlToImage": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/02/thumbs_b_c_775924f91e7bc23e6b7b329af8ad1826.jpg",
+      "publishedAt": "2026-12-02T08:28:41Z",
+      "content": "AA muhabirinin derledii bilgiye göre BLGE'nin internet sitesi \"bilge.gov.tr\"de modellerin kullanma sunulmas için geri saym balatld. Bu kapsamda BLGE 11 Aralk Cuma günü saat 12.00'de halkn kullanmna s… [+4163 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "Erdoğan'dan yapay zeka açıklaması: Vicdanın yerini alamaz",
+      "description": "Cumhurbaşkanı Erdoğan, yapay zekanın yargı süreçlerinde kullanımına ilişkin konuştu. Erdoğan, teknolojinin gelişmesine rağmen hiçbir makinenin empati kuramayacağını söyledi.",
+      "url": "https://www.donanimhaber.com/erdogan-dan-yapay-zeka-aciklamasi-vicdanin-yerini-alamaz--213637",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213637/1200x675erdogan-dan-yapay-zeka-aciklamasi-vicdanin-yerini-alamaz.jpg",
+      "publishedAt": "2026-12-02T07:36:00Z",
+      "content": "Cumhurbaşkanı Recep Tayyip Erdoğan, Beştepe Millet Kongre ve Kültür Merkezi'nde gerçekleşen Adli Yargı Hakim ve Cumhuriyet Savcıları ile İdari Yargı Hakim Adayları Kura Töreni'nde açıklamalarda bulun… [+4624 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Erdem Çınar",
+      "title": "Yapay zekâ araçlarındaki sansürü kaldıran Heretic'in geliştiricisi evinde ölü bulundu",
+      "description": "Yapay zekâ modellerindeki güvenlik kısıtlamalarını kaldıran Heretic'in geliştiricisi hayatını kaybetti. Weidmann'ın ölümünden bir gün önce yayımladığı veda mesajı dikkat çekti.",
+      "url": "https://www.donanimhaber.com/yapay-zekada-sansuru-kaldiran-heretic-in-yaraticisi-olu-bulundu--213612",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213612/1200x675yapay-zekada-sansuru-kaldiran-heretic-in-yaraticisi-olu-bulundu.jpg",
+      "publishedAt": "2026-12-01T14:30:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta GörYapay zekây daha açk ve daha sansürsüz hâle getirmek isteyen gelitirici topluluunun önemli bir parças olan Alman yazlmc Philipp Emanuel Weidman… [+3969 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anadolu Agency"
+      },
+      "author": "Fuat Kabakcı",
+      "title": "Yapay zeka ve güvenlik alanının geleceği SEDEC 2026'da masaya yatırıldı",
+      "description": "Yapay zekanın hızlı gelişimi ve güvenlik konusundaki risk ve rolleri Türkiye'nin ilk ve tek ana yurt güvenliği fuarı SEDEC 2026'da ele alındı.",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-ve-guvenlik-alaninin-gelecegi-sedec-2026da-masaya-yatirildi/4144203",
+      "urlToImage": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/01/thumbs_b_c_c731f7a601f659fd4ebe0764c8fe426f.jpg",
+      "publishedAt": "2026-12-01T13:53:53Z",
+      "content": "Cumhurbakanl Savunma Sanayii Bakanl (SSB) ile Savunma ve Havaclk Sanayi hracatçlar Birliinin (SSI) desteiyle 5'inci kez düzenlenen organizasyon, ana yurt güvenlii, snr güvenlii ve iç güvenlik sisteml… [+3964 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "64 GB RAM'li en iyi laptoplar: Yapay zeka ve mühendislik için hangisi alınır?",
+      "description": "Yapay zeka geliştirmek ve mühendislik uygulamalarını çalıştırmak isteyenler buraya! Öne çıkan 64 GB RAM'li laptop seçeneklerini bir araya getirdik. İşte en iyi 64 GB RAM laptop önerileri.",
+      "url": "https://www.donanimhaber.com/yapay-zeka-ve-muhendislik-icin-64-gb-ram-li-en-iyi-laptoplar--213479",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213479/1200x675yapay-zeka-ve-muhendislik-icin-64-gb-ram-li-en-iyi-laptoplar.jpg",
+      "publishedAt": "2026-11-30T18:45:00Z",
+      "content": "Yüksek bellek kapasitesine sahip olmak yerel yapay zeka modelleri geliştirenlerden büyük veri kümeleriyle ve mühendislik yazılımlarıyla çalışanlara kadar geniş bir kesim için önem taşıyor. Bu nedenle… [+15241 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "Uçtan uca şifreli ilk yapay zeka sohbet robotu Bel-0 tanıtıldı",
+      "description": "Belfort Labs, yapay zekanın kullanıcı verilerini okuyamadığı Bel-0 modelini tanıttı. Tam homomorfik şifreleme kullanan sistem, bulut tabanlı yapay zekada gizlilik anlayışını değiştirebilir.",
+      "url": "https://www.donanimhaber.com/uctan-uca-sifreli-ilk-yapay-zeka-sohbet-robotu-bel-0-tanitildi--213586",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213586/1200x675uctan-uca-sifreli-ilk-yapay-zeka-sohbet-robotu-bel-0-tanitildi.jpg",
+      "publishedAt": "2026-11-30T17:03:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta GörYapay zeka modelleri ve sohbet araçlarnn hzl geliimi çeitli felaket senaryolarna sk sk konu olsa da gizlilik konusu çounlukla gözden kaçrlyor. … [+3671 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Haberturk.com"
+      },
+      "author": null,
+      "title": "Akbank Genel Müdürü Gür'den yıl sonu değerlendirmesi",
+      "description": "Akbank Genel Müdürü Kaan Gür, küresel gelişmeler ve sıkı finansal koşulların, 2026 yılında bankacılık sektörünün faaliyet ortamını zorlaştırdığını belirterek, \"Yükselen fonlama maliyetleri net faiz marjları ve karlılık üzerinde baskı yaratırken, ekonomik akti…",
+      "url": "https://www.haberturk.com/ekonomi/akbank-genel-muduru-gur-den-yil-sonu-degerlendirmesi-3931235",
+      "urlToImage": "https://im.haberturk.com/l/2026/11/30/ver1796039173/3931235/jpg/1920x1080",
+      "publishedAt": "2026-11-30T11:46:24Z",
+      "content": "Gür, Bankacılık Söyleşileri kapsamında, 2026 yılında jeopolitik gelişmeler ve bunların yol açtığı enerji arzına ilişkin endişelerin, küresel ekonomik görünümü yılın başındaki beklentilerden önemli öl… [+9863 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "The Economist yazdı: İnsansı robotlar ekonomiyi değiştirebilir",
+      "description": "Yapay zekadaki ilerlemeler insansı robotların yaygınlaşmasını hızlandırıyor. Evlerden fabrikalara uzanacak bu dönüşüm, birçok mesleği ve küresel ekonomiyi değiştirebilir.",
+      "url": "https://www.donanimhaber.com/the-economist-yazdi-insansi-robotlar-ekonomiyi-degistirebilir--213511",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213511/1200x675the-economist-yazdi-insansi-robotlar-ekonomiyi-degistirebilir.jpg",
+      "publishedAt": "2026-11-28T15:30:00Z",
+      "content": "İnsansı robotlar uzun yıllardır bilim kurgu dünyasının en dikkat çekici teknolojilerinden biri olsa da insan vücudunun hareket kabiliyetini ve el becerisini taklit etmek oldukça zor oldu. Üretim hatl… [+15806 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Haber7.com"
+      },
+      "author": "Murat Ülker KONUK YAZAR TÜM YAZILARI",
+      "title": "İnsan yaşadığı müddetçe talebedir, İlim Yayma Cemiyeti’nde öğrencilerle sohbetimiz",
+      "description": "Murat Ülker yazdı: Girişimci gençlere bir tavsiyem olsun: İşinizi ne kadar iyi planlarsanız planlayın, kontrolünüz dışında gelişebilecek riskleri de hesaba katın.",
+      "url": "https://www.haber7.com/yazarlar/murat-ulker/3680562-insan-yasadigi-muddetce-talebedir-ilim-yayma-cemiyetinde-ogrencilerle-sohbetimiz",
+      "urlToImage": "https://i12.haber7.net/haber7/columnists/bw/1582814.png",
+      "publishedAt": "2026-11-28T10:57:00Z",
+      "content": "nsan yaad müddetçe talebedir\r\nGeçtiimiz cumartesi lim Yayma Cemiyeti (YC) ve Eitim Bilimleri ve Aratrmalar Derneinin (EBSAD) kariyer programlar kapsamnda hukuk, tp, mühendislik ve eitim bilimleri ala… [+67309 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Ekrem71",
+      "title": "Yapay zekâ destekli zararlı yazılım: Bazuka",
+      "description": "Bazuka adındaki zararlı yazılım birden fazla fonksiyon modülü ve yapay zekâ desteğiyle hazırlanmış gelişmiş admin paneli ile siber saldırıları daha da kolaylaştırıyor.",
+      "url": "https://www.donanimhaber.com/yapay-zek-siber-saldiri-yapiyor--213506",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213506/1200x675yapay-zek-siber-saldiri-yapiyor.jpg",
+      "publishedAt": "2026-11-28T10:35:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta GörYapay zekâ teknolojilerinin hzla gelimesi siber saldrganlarn da elini güçlendiriyor. Büyük dil modellerini zararl yazlmlarna entegre ederek dah… [+2510 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "170 yıllık finans tarihi incelendi: Yapay zeka balonu patlamak üzere",
+      "description": "170 yıllık finans tarihi incelenerek yapay zeka piyasasında balon oluşma ihtimali yüzde 97 olarak hesapladı. Bulgular, dot-com balonuyla benzerlik gösteren büyük bir çöküşe işaret ediyor.",
+      "url": "https://www.donanimhaber.com/170-yillik-finans-tarihi-uyardi-yapay-zeka-balonu-patlamak-uzere--213464",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213464/1200x675170-yillik-finans-tarihi-uyardi-yapay-zeka-balonu-patlamak-uzere.jpg",
+      "publishedAt": "2026-11-27T10:00:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta GörYapay zeka irketlerine yönelik yatrmlar ve teknoloji hisselerindeki hzl yükselile birlikte yeni bir finansal balonun varlna yönelik endieler de… [+6176 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anlatilaninotesi.com.tr"
+      },
+      "author": "Serhat Ayan",
+      "title": "“Önümüzdeki iki yılda yapay zekâyı fiziksel hayatın bir parçası olarak göreceğiz”",
+      "description": "Deloitte Türkiye Ortağı Berk Kocaman, yapay zekânın büyük dil modellerinin ötesine geçip fiziksel dünyada da yaygınlaşacağını söyledi. Kocaman, fiziksel yapay zekâ ve ajan tabanlı sistemlerin iş yapış biçimlerini dönüştüreceğini; şirketlerin süreçleri yalnızc…",
+      "url": "https://anlatilaninotesi.com.tr/20261126/onumuzdeki-iki-yilda-yapay-zekyi-fiziksel-hayatin-bir-parcasi-olarak-gorecegiz-1110616804.html",
+      "urlToImage": "https://cdn.img.anlatilaninotesi.com.tr/images/sharing/article/tur/1110616804.jpg?10979665211795707273",
+      "publishedAt": "2026-11-26T15:34:32Z",
+      "content": "https://anlatilaninotesi.com.tr/20261126/onumuzdeki-iki-yilda-yapay-zekyi-fiziksel-hayatin-bir-parcasi-olarak-gorecegiz-1110616804.html\r\nÖnümüzdeki iki ylda yapay zekây fiziksel hayatn bir parças ola… [+7557 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anadolu Agency"
+      },
+      "author": "Ersin Çahmutoğlu",
+      "title": "Siber egemenliğin stratejik noktası: Dijital altyapılar",
+      "description": "Veri merkezleri, bulut bilişim sistemleri ve benzeri dijital altyapıların kimler tarafından inşa edildiği kadar kimlerin kontrolünde olduğu da dijital egemenlik konusunda belirleyici unsurdur.",
+      "url": "https://www.aa.com.tr/tr/analiz/siber-egemenligin-stratejik-noktasi-dijital-altyapilar/4138548",
+      "urlToImage": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/26/thumbs_b_c_0efba4968596c64912a05388e03db5b8.jpg",
+      "publishedAt": "2026-11-26T10:35:02Z",
+      "content": "Siber güvenlik uzman Ersin Çahmutolu, küresel çapta yaanan sistem kesintilerinin ortaya çkard dijital egemenlik risklerini ve yapay zekann siber güvenlik alanndaki etkilerini AA Analiz için kaleme al… [+6010 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Erdem Çınar",
+      "title": "Çin, yapay zekâ tokenlarının ölçüm ve ücretlendirmesini standarda bağlayacak",
+      "description": "Çin, yapay zeka tokenlarının ölçülmesi, ücretlendirilmesi ve kalite değerlendirmesi için yeni standartlar geliştirmeye hazırlanıyor. Ayrıca ülkede token fabrikaları da kurulacak.",
+      "url": "https://www.donanimhaber.com/cin-de-yapay-zeka-tokenlari-icin-yeni-donem-basliyor--213265",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213265/1200x675cin-de-yapay-zeka-tokenlari-icin-yeni-donem-basliyor.jpg",
+      "publishedAt": "2026-11-23T17:53:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta GörBildiiniz gibi yapay zekâ modelleri, kendilerine verilen komutlar ve dier girdileri ilerken bunlar token ad verilen daha küçük veri birimlerine… [+2611 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Patronlardunyasi.com"
+      },
+      "author": null,
+      "title": "1982 yapımı ilk Blade Runner'ın Rachael'inin hikâyesi 44 yıl sonra aslında ne anlatıyor?",
+      "description": "Philip K. Dick'in romanından Ridley Scott'ın beyazperdeye taşıdığı Blade Runner evreni, bu kez 2099 yılına uzanıyor. Michelle Yeoh ve Hunter Schafer'in başrollerini paylaştığı Blade Runner 2099'un Londra galası yapılırken, bir zamanlar bilimkurgu saydığımız i…",
+      "url": "https://www.patronlardunyasi.com/1982-yapimi-ilk-blade-runnerin-rachaelinin-hikayesi-44-yil-sonra-aslinda-ne-anlatiyor",
+      "urlToImage": "https://i.pdimage.com/static/content/26-11/22/blade.png",
+      "publishedAt": "2026-11-22T07:15:05Z",
+      "content": "Burak ARTUNER 1982 yılında Ridley Scott'ın yönettiği Blade Runner filmiyle tanıştığımız dünya, o günlerde geleceğin karanlık bir hayaliydi. Yağmur altında parlayan neon ışıklar, devasa reklam panolar… [+6804 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Erdem Çınar",
+      "title": "2.688 NVIDIA çipiyle güçlendirilen süper bilgisayar, bilimsel keşifleri hızlandıracak",
+      "description": "ABD, bilimsel keşifleri hızlandırmak için 2.688 NVIDIA çipli yeni bir süper bilgisayar kurdu. Sistem, yapay zekâ ajanlarının bilimsel deneyleri otonom şekilde yürütmesini sağlayacak.",
+      "url": "https://www.donanimhaber.com/abd-2-688-nvidia-cipli-dev-super-bilgisayari-devreye-aldi--213141",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213141/1200x675abd-2-688-nvidia-cipli-dev-super-bilgisayari-devreye-aldi.jpg",
+      "publishedAt": "2026-11-19T15:07:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta GörABD'de faaliyet gösteren Argonne Ulusal Laboratuvar yeni süper bilgisayarn devreye ald. TARA ad verilen sistem, 2.688 adet NVIDIA GH200 Grace H… [+4727 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Yusuf Akbaş",
+      "title": "MSI EdgeMesa N AI+ Türkiye’de ön siparişe açıldı: Minik kasada 1 PFLOP AI performansı",
+      "description": "MSI, NVIDIA RTX Spark N1X platformuyla güçlendirilen yeni AI PC modeli EdgeMesa N AI+ serisini Türkiye'de ön siparişe açtı. Minik boyutlu bu bilgisayar, dev performansıyla dikkat çekiyor.",
+      "url": "https://www.donanimhaber.com/msi-edgemesa-n-ai-turkiye-de-on-siparise-acildi-ozellikleri--213130",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213130/1200x675msi-edgemesa-n-ai-turkiye-de-on-siparise-acildi-ozellikleri.jpg",
+      "publishedAt": "2026-11-19T10:47:06Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta GörMSI, NVIDIA RTX Spark N1X platformundan güç alan kompakt masaüstü bilgisayar EdgeMesa N AI+ serisini Türkiyede ön siparie açt. 20 çekirdekli NV… [+6137 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Patronlardunyasi.com"
+      },
+      "author": null,
+      "title": "Anthropic'in yedi kurucu ortağının, şirketin halka arzıyla birlikte yaklaşık 18'er milyar dolarlık servete ulaşması bekleniyor",
+      "description": "Yapay zeka şirketi Anthropic, 19 Kasım 2026 Perşembe günü halka arz edilecek ve Nasdaq borsasında \"ANT\" koduyla işlem görmeye başlayacak. Şirketin halka arzı, 7 kurucunun da servetine servet ekleyecek. Antropic'in ilk gününden beri bünyesinde yer alan yönetic…",
+      "url": "https://www.patronlardunyasi.com/anthropicin-yedi-kurucu-ortaginin-sirketin-halka-arziyla-birlikte-yaklasik-18er-milyar-dolarlik-servete-ulasmasi-bekleniyor",
+      "urlToImage": "https://i.pdimage.com/static/content/26-11/18/anthropic-intro-2.jpg",
+      "publishedAt": "2026-11-18T20:28:05Z",
+      "content": "Anthropic, 2021 yılında eski OpenAI çalışanları tarafından kuruldu. Şirketin kuruluşuna Dario Amodei ve kız kardeşi Daniela Amodei liderlik etti. İki kardeşin yanı sıra Tom Brown, Jared Kaplan, Sam M… [+7830 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "Google açıkladı: Siber saldırılarda artık insanlar devreden çıktı",
+      "description": "Google, AI ajanlarının artık insan müdahalesi olmadan siber saldırılar gerçekleştirebildiğini açıkladı. Şirketlerin güvenlik güncellemeleri için sahip olduğu süre giderek daralıyor.",
+      "url": "https://www.donanimhaber.com/google-acikladi-siber-saldirilarda-artik-insanlar-devreden-cikti--213069",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213069/1200x675google-acikladi-siber-saldirilarda-artik-insanlar-devreden-cikti.jpg",
+      "publishedAt": "2026-11-18T11:19:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta Gör\r\nYapay zeka destekli siber saldrlar yeni bir aamaya geçti. Google Threat Intelligence Group (GTIG), saldrganlarn birden fazla yapay zeka ajann… [+5669 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bigumigu.com"
+      },
+      "author": "Ece",
+      "title": "Güneş Panellerinde Doğanın Kadim Tasarımları",
+      "description": "James Bridle, güneş panellerini mikroskobik deniz canlılarının iskeletlerinden antik mitolojik sembollere uzanan görsellerle buluşturarak doğanın enerji üretme biçimleri ile çağdaş teknolojiler arasındaki ilişkiyi sorguluyor.Yazının tümünü okumak için tıklayı…",
+      "url": "https://bigumigu.com/haber/gunes-panellerinde-doganin-kadim-tasarimlari/",
+      "urlToImage": "https://bigumigu.com/wp-content/uploads/2026/11/gunes-paneli-sanati_bigumigu.jpg",
+      "publishedAt": "2026-11-18T08:37:12Z",
+      "content": "Sanatç, yazar ve teknoloji uzman James Bridle, güne enerjisi teknolojisini doann milyonlarca yldr gelitirdii yaplarla bir araya getiren çalmalaryla dikkat çekiyor. Sanatçnn 2022 ylnda gerçekletirdii … [+5906 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anlatilaninotesi.com.tr"
+      },
+      "author": null,
+      "title": "Putin: Küresel arenada öznelliğini korumak ancak egemenliğini güvence altına almakla mümkün",
+      "description": "Rusya Devlet Başkanı Vladimir Putin, Çin'in Şenzen kentinde düzenlenen APEC İş Zirvesi'nde yaptığı konuşmada, ülkelerin küresel arenada kendi geleceklerini ve kalkınma modellerini bağımsız belirleyebilmeleri için egemenliklerini korumaları gerektiğini vurgula…",
+      "url": "https://anlatilaninotesi.com.tr/20261118/putin-kuresel-arenada-oznelligini-korumak-ancak-egemenligini-guvence-altina-almakla-mumkun-1110416546.html",
+      "urlToImage": "https://cdn.img.anlatilaninotesi.com.tr/images/sharing/article/tur/1110416546.jpg?11104160281794978162",
+      "publishedAt": "2026-11-18T04:02:00Z",
+      "content": "Rusya, ABD, Avrupa ve Ortadou bata olmak üzere dünyann dört bir yanndan son dakika haberleri, analizler ve özel dosyalar.\r\nhttps://anlatilaninotesi.com.tr/20261118/putin-kuresel-arenada-oznelligini-k… [+4072 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sabah.com.tr"
+      },
+      "author": "BARIŞ ERGİN",
+      "title": "Savunma ve teknolojide dev projeler",
+      "description": "Türkiye ile Katar arasında imzalanan beş yeni anlaşmayla savunma, sanayi ve teknoloji alanlarında stratejik işbirliği derinleşiyor. İki ülke yeni projelere hazırlanırken, ticaret hacminin 5 milyar dolara...Devamı için tıklayınız",
+      "url": "https://www.sabah.com.tr/ekonomi/savunma-ve-teknolojide-dev-projeler-7703199",
+      "urlToImage": "https://iasbh.tmgrup.com.tr/07e36e/1200/675/0/127/2048/1280?u=https://isbh.tmgrup.com.tr/sbh/2026/11/17/savunma-ve-teknolojide-dev-projeler-1794875517657.jpeg",
+      "publishedAt": "2026-11-17T00:36:02Z",
+      "content": "Türkiye ile Katar arasında stratejik ortaklıkta yeni bir dönem başladı. Cumhurbaşkanı Recep Tayyip Erdoğan ile Katar Emiri Şeyh Temim bin Hamed Al Sani başkanlığında İstanbul'da gerçekleştirilen zirv… [+3858 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "",
+      "title": "Nvidia imparatorluğundaki son saatler: Jensen Huang",
+      "description": "Jensen Huang, Nvidia'yı küçük bir grafik çipi üreticisinden yapay zeka devinin merkezine taşıdı. İşte 33 yıllık imparatorluğunu kuran kararlar ve CEO'luk koltuğundan ayrıldığı son saatler...",
+      "url": "https://www.donanimhaber.com/nvidia-imparatorlugundaki-son-saatler-jensen-huang--212883",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/212883/1200x675nvidia-imparatorlugundaki-son-saatler-jensen-huang.jpg",
+      "publishedAt": "2026-11-13T19:47:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta Gör\r\nNvidiann kurucusu ve CEOsu Jensen Huang, kendisiyle özdelemi olan irketinin artk bir parças deil. GPU'lar genel amaçl ilemcilere dönütürerek … [+20816 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "",
+      "title": "Çinli yapay zekâlar kullanımda zirvedeler ama gelir üretmekte zorlanıyorlar",
+      "description": "Çinli yapay zekâ şirketleri, dikkat çekici modellerle ABD'li rakiplerine meydan okusa da gelir tarafında farkı kapatamıyor. Gelir konusunda Çinli şirketlerle Batılı rakipleri arasında uçurum var.",
+      "url": "https://www.donanimhaber.com/cinli-yapay-zek-lar-kullanimda-zirvede-ama-gelirde-cok-gerilerde--212825",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/212825/1200x675cinli-yapay-zek-lar-kullanimda-zirvede-ama-gelirde-cok-gerilerde.jpg",
+      "publishedAt": "2026-11-12T17:50:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta GörBildiiniz gibi yapay zekâ alannda ABD ve Çin arasnda giderek kzan bir rekabet yaanyor. OpenAI ve Anthropic gibi ABD merkezli irketler gelitirdi… [+4832 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anadolu Agency"
+      },
+      "author": "Gökhan Yıldız",
+      "title": "Yapay zeka, şirketlerde kapsamlı dönüşümü beraberinde getiriyor",
+      "description": "TRAI Kurucusu Halil Aksu, \"Yapay zeka, şirketlerin yönetim anlayışından çalışanların iş süreçlerine kadar geniş kapsamlı bir dönüşümü beraberinde getiriyor.\" dedi.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/yapay-zeka-sirketlerde-kapsamli-donusumu-beraberinde-getiriyor-/4120100",
+      "urlToImage": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/11/thumbs_b_c_8b1b3c9d2b21a6551467d5b42b3ae1d7.jpg",
+      "publishedAt": "2026-11-11T10:32:54Z",
+      "content": "TRAI tarafndan \"Ajanlar Aramzda\" temasyla 9. Türkiye Yapay Zeka Zirvesi düzenlendi.\r\nZirvede konuan Aksu, irketlerin yapay zeka dönüümünü nasl yöneteceklerinin önem tadn ifade etti.\r\nirketlerin çalan… [+8197 chars]"
+    }
+  ]
+}

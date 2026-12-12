@@ -1,0 +1,33 @@
+{
+  "search_metadata": {
+    "id": "6b1c14bd895c9cba13c735d2",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/NuoZHi4No2ufay3UV1C4hgVp8IEKWlWpQeuKdiMYlP8/6b1c14bd895c9cba13c735d2.json",
+    "markdown_endpoint": "https://serpapi.com/searches/NuoZHi4No2ufay3UV1C4hgVp8IEKWlWpQeuKdiMYlP8/6b1c14bd895c9cba13c735d2.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/NuoZHi4No2ufay3UV1C4hgVp8IEKWlWpQeuKdiMYlP8/6b1c14bd895c9cba13c735d2.json_with_pixel_position",
+    "created_at": "2026-12-11 15:20:29 UTC",
+    "processed_at": "2026-12-11 15:20:29 UTC",
+    "google_url": "https://www.google.com/search?q=site%3Ax.com%2F%2A%2Fstatus+%22Large+Language+Models%22+%28open+source+OR+release+OR+benchmark+OR+SDK+OR+architecture+OR+github%29&oq=site%3Ax.com%2F%2A%2Fstatus+%22Large+Language+Models%22+%28open+source+OR+release+OR+benchmark+OR+SDK+OR+architecture+OR+github%29&hl=en&gl=us&tbs=qdr:m&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/NuoZHi4No2ufay3UV1C4hgVp8IEKWlWpQeuKdiMYlP8/6b1c14bd895c9cba13c735d2.html",
+    "total_time_taken": 12.4
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "site:x.com/*/status \"Large Language Models\" (open source OR release OR benchmark OR SDK OR architecture OR github)",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop",
+    "tbs": "qdr:m",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "site:x.com/*/status \"Large Language Models\" (open source OR release OR benchmark OR SDK OR architecture OR github)",
+    "total_results": 0,
+    "time_taken_displayed": 0.28,
+    "organic_results_state": "Fully empty",
+    "showing_results_for": "site:x.com/*/status Large Language Models (open source OR release OR benchmark OR SDK OR architecture OR github)",
+    "spelling_fix": "site:x.com/*/status Large Language Models (open source OR release OR benchmark OR SDK OR architecture OR github)"
+  },
+  "error": "Google hasn't returned any results for this query."
+}

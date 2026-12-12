@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "totalResults": 10,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Javascriptweekly.com"
+      },
+      "author": null,
+      "title": "Why ESLint isn't being rewritten in Rust",
+      "description": "<table>\n <tr><td>\n \n <table><tr>\n<td>#​814 — December 8, 2026\r\n</td>\n<td>Read on the Web\r\n</td>\n</tr></table>\n\n<table><tr><td></td></tr></table>\n \n <table><tr><td>JavaScript Weekly\r\n</td></tr></table>\n<table><tr><td>\n \n</td></tr></table>\n\n<table><tr><td>\n \n W…",
+      "url": "https://javascriptweekly.com/issues/814",
+      "urlToImage": null,
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "content": "On the same open model, CodeAF solved more DeepSWE issues than Codex, Claude Code and OpenCode, at the lowest cost per fix of all ten.\r\nBuild, customize, and embed powerful interactive JavaScript rep… [+199 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Vercel.app"
+      },
+      "author": "hr48_deepak",
+      "title": "Show HN: Next.js 3D portfolio with idle WebGL and Accept: text/Markdown",
+      "description": "Built this with Next.js 16, TypeScript, and React Three Fiber. A few details I tried to get right:- Keeping Three.js off the critical path: Stage3D defers hero WebGL initialization until window.load + requestIdleCallback (or immediate pointer/touch interactio…",
+      "url": "https://deepak-chauhan-portfolio-flax.vercel.app/",
+      "urlToImage": "https://deepak-chauhan-portfolio-flax.vercel.app/og-image.png",
+      "publishedAt": "2026-12-05T20:43:29Z",
+      "content": "OPEN TO OPPORTUNITIES &amp; COLLABORATION\r\nFull stack developer &amp; software engineer.React, Next.js, MERN &amp; thoughtful details.\r\nPortfolio of Deepak Chauhan in Chandigarh, working atKindlebit … [+116 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Substack.com"
+      },
+      "author": "crephoto",
+      "title": "Friday Links #48: JavaScript Releases, AI and Dev Tools",
+      "description": "Friday Links #48: Fresh Updates from the Web Ecosystem",
+      "url": "https://jsdevspace.substack.com/p/friday-links-48-javascript-releases",
+      "urlToImage": "https://substackcdn.com/image/fetch/$s_!IMMG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F23ecbbbf-6414-45fe-b9b1-1e40ed051c82_800x614.png",
+      "publishedAt": "2026-12-05T05:47:01Z",
+      "content": "Its time for another Friday Links. The past two weeks have brought plenty of interesting updates, from major framework releases and performance improvements to new ways of working with AI coding agen… [+20422 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Codeberg.org"
+      },
+      "author": "UnchartedWorlds",
+      "title": "ethical-foss/ai-free-foss-alternatives: Alternatives to FOSS projects choosing to use and/or support LLMs/AI, as well as tips for requesting better policies or forking. - Codeberg.org",
+      "description": "Alternatives to FOSS projects choosing to use and/or support LLMs/AI, as well as tips for requesting better policies or forking.",
+      "url": "https://codeberg.org/ethical-foss/ai-free-foss-alternatives",
+      "urlToImage": "https://codeberg.org/ethical-foss/ai-free-foss-alternatives/-/summary-card",
+      "publishedAt": "2026-12-05T05:47:01Z",
+      "content": "Note\r\nThis repo will be in Vacation Mode from the morning of 20 October 2026 until the morning of 3 November 2026 for Halloween break. During this time, Pull Requests and Issues will be hidden, but a… [+82645 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Vedasdixit.com"
+      },
+      "author": null,
+      "title": "Show HN: Hand drawn train over real photo and light animation",
+      "description": "I recently made this website and tbh I'm not sure what to call this type of animation, It's a hand made train I made on my Ipad and animated it over my real empty station image. I'm not sure if this is a certain style of animation though I was really happy on…",
+      "url": "https://pixels.vedasdixit.com/about",
+      "urlToImage": "https://pixels.vedasdixit.com/previews/about.jpg",
+      "publishedAt": "2026-12-03T05:39:18Z",
+      "content": "Software engineer. I build the part of software that people actually touch.Making the internet feel a little more handmade.Work\r\nAlloc-8\r\nCyber Panda Consulting, London. Since July 2025.\r\nAlloc-8 hel… [+20462 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nextjs.org"
+      },
+      "author": "Tim Neutkens, Jamiboy Mohammad, Janka Uryga, Jan Kassens",
+      "title": "Native Languages in Next.js",
+      "description": "For the past decade, Next.js has been built around a clear and deliberate philosophy: one language, one runtime. Your UI, your server rendering, your API routes, and your proxy logic have all lived in TypeScript and JavaScript on Node.js. In Next.js 16.5, we'…",
+      "url": "https://nextjs.org/blog/native-languages-in-nextjs",
+      "urlToImage": "https://h8dxkfmaphn8o0p3.public.blob.vercel-storage.com/static/blog/native-languages-in-nextjs/twitter-card.png",
+      "publishedAt": "2026-12-02T21:32:52Z",
+      "content": "For the past decade, Next.js has been built around a clear and deliberate philosophy: one language, one runtime. Your UI, your server rendering, your API routes, and your proxy logic have all lived i… [+8140 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Humandex.ai"
+      },
+      "author": "sigitov",
+      "title": "Show HN: Do AIs get \"Who wants to be hired?\" authors wrong?",
+      "description": "Here hundreds of people post their resumes every month in the \"Who wants to be hired?\" thread (tomorrow, December 1, we expect a new post).Lately hiring has changed radically. Recruiters increasingly search for candidates directly through AI, not through Link…",
+      "url": "https://humandex.ai/hn",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T20:21:42Z",
+      "content": "For each poster with a real name in their résumé, site or post, ChatGPT, Gemini and Perplexity get one question: Who is [name], [role] in [city]?. Each answer is compared with what the person wrote a… [+47395 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Daniel Curtis",
+      "title": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs",
+      "description": "Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them. New projects enable cacheComponents and partialPrefetching. The release adds ensureStatic, navigation() and prefetch(), Tur…",
+      "url": "https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components/",
+      "urlToImage": "https://res.infoq.com/news/2026/11/nextjs-16-4-cache-components/en/headerimage/generatedHeaderImage-1795790930305.jpg",
+      "publishedAt": "2026-11-30T06:46:00Z",
+      "content": "Vercel released Next.js 16.4 on October 6, 2026 with a change of recommendation as much as a change of features. Cache Components, the opt-in caching model introduced in 16.0, are now the team's sugg… [+3622 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Daniel Curtis",
+      "title": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs",
+      "description": "Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them. New projects enable cacheComponents and partialPrefetching. The release adds ensureStatic, navigation() and prefetch(), Tur…",
+      "url": "https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components/",
+      "urlToImage": "https://res.infoq.com/news/2026/11/nextjs-16-4-cache-components/en/headerimage/generatedHeaderImage-1795790930305.jpg",
+      "publishedAt": "2026-11-30T06:46:00Z",
+      "content": "Vercel released Next.js 16.4 on October 6, 2026 with a change of recommendation as much as a change of features. Cache Components, the opt-in caching model introduced in 16.0, are now the team's sugg… [+3622 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Vercel.app"
+      },
+      "author": "Abdo2026",
+      "title": "Show HN: SecureVibe – Find and trace vulnerabilities before shipping",
+      "description": "Hello HN, just wanted to share my project that I've been working on the past months, where I noticed the issue that now we ship faster than setting up the requirements for the project.\nSo I thought of building secureVibe to find vulnerabilities in your codeba…",
+      "url": "https://securevibe-dev.vercel.app/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-15T14:31:46Z",
+      "content": "01\r\nAuthentication\r\nHardcoded creds, JWT issues, session flaws\r\n02\r\nAccess Control\r\nIDOR, mass assignment, CORS misconfig\r\n03\r\nInjection\r\nSQL, NoSQL, OS command, SSTI, XPath\r\n04\r\nXSS\r\nDOM-based, Reac… [+474 chars]"
+    }
+  ]
+}

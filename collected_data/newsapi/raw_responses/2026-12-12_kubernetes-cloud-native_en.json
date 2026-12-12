@@ -1,0 +1,526 @@
+{
+  "status": "ok",
+  "totalResults": 40,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Sudipta Sarkar",
+      "title": "A decade of Amazon Redshift at Flutter UKI",
+      "description": "Flutter UKI has run Amazon Redshift for more than a decade. See how the team moved from a single DC1 cluster through RA3 and data sharing to Graviton RG and Amazon Redshift Serverless, benchmarking every major change against replayed production workloads and …",
+      "url": "https://aws.amazon.com/blogs/big-data/a-decade-of-amazon-redshift-at-flutter-uki/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/12/03/BDB-6330-featured-image.png",
+      "publishedAt": "2026-12-10T16:53:43Z",
+      "content": "This post is co-written with Sudipta Sarkar, Camelia Santoma, and Adrian Suciu from Flutter UKI.\r\nFlutter UKI is part of Flutter Entertainment, the worlds #1 online sports betting and gaming operator… [+28202 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Mukul Karnik",
+      "title": "Building Observability and operations for humans and agents alike",
+      "description": "What we monitor, and how, has changed  For years, we built operations around two assumptions: software follows instructions, and people figure out what went wrong. Both assumptions are being challenged as systems get more complex and AI becomes part of them. …",
+      "url": "https://aws.amazon.com/blogs/mt/building-observability-and-operations-for-humans-and-agents-alike/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/972a67c48192728a34979d9a35164c1295401b71/2026/12/09/image-19-1260x615.png",
+      "publishedAt": "2026-12-09T17:40:39Z",
+      "content": "What we monitor, and how, has changed \r\nFor years, we built operations around two assumptions: software follows instructions, and people figure out what went wrong. Both assumptions are being challen… [+12091 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Storagereview.com"
+      },
+      "author": "Tom Fenton",
+      "title": "AWS re:Invent 2026 Recap Part 2: Agent-Ready Aurora, EBS Adaptive Volumes, and CPU Inference on Xeon M9i",
+      "description": "AWS re:Invent 2026 drew more than 60,000 attendees to Las Vegas, and we covered the show in partnership with Intel. Its second half moved from the CEO keynote to the data, networking, and storage layers under AI agents. Part 1 of our recap covered VMware Clou…",
+      "url": "https://www.storagereview.com/news/aws-reinvent-2026-recap-part-2",
+      "urlToImage": "https://www.storagereview.com/wp-content/uploads/2026/12/Photo11-scaled.jpg",
+      "publishedAt": "2026-12-09T15:30:40Z",
+      "content": "AWS re:Invent 2026 drew more than 60,000 attendees to Las Vegas, and we covered the show in partnership with Intel. Its second half moved from the CEO keynote to the data, networking, and storage lay… [+17443 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Olga Bedrina",
+      "title": "Best Jenkins Alternatives in 2027: Self-Hosted, Cloud, and Free Options",
+      "description": "Jenkins is still everywhere. According to the State of Developer Ecosystem 2026, 37% of developers who use CI at work use it, almost level with GitHub Actions (38%), and it leads in companies with more than 1,000 employees. It’s also the tool teams most often…",
+      "url": "https://blog.jetbrains.com/teamcity/2026/12/best-jenkins-alternatives/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/12/best-jenkins-alternatives-social.png",
+      "publishedAt": "2026-12-09T13:25:56Z",
+      "content": "Jenkins is still everywhere. According to the State of Developer Ecosystem 2026, 37% of developers who use CI at work use it, almost level with GitHub Actions (38%), and it leads in companies with mo… [+33378 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Lawrence Abrams",
+      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "description": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2024/10/08/patch_tuesday_microsoft.jpg",
+      "publishedAt": "2026-12-08T19:03:53Z",
+      "content": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attac… [+313585 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tenable.com"
+      },
+      "author": "Research Special Operations",
+      "title": "Microsoft’s December 2026 Patch Tuesday addresses 1323 CVEs (CVE-2026-145693)",
+      "description": "<ol><li>102Critical</li><li>1221Important</li><li>0Moderate</li><li>0Low</li></ol>Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, with four zero-days, including two that were exploited in the wild.Microsoft patched 1323 CVEs in its December …",
+      "url": "https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693",
+      "urlToImage": "https://www.tenable.com/sites/default/files/images/articles/december-2026-patch-tuesday.png",
+      "publishedAt": "2026-12-08T19:03:40Z",
+      "content": "<ol><li>102Critical</li><li>1221Important</li><li>0Moderate</li><li>0Low</li></ol>Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, withfourzero-days, including two that were exploite… [+18892 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Radarbg.com"
+      },
+      "author": "Radarbg",
+      "title": "Show HN: Pay-per-call B2B/dev APIs over HTTP 402 (x402), $0.001–$0.005/call",
+      "description": "Article URL: https://radarbg.com/x402\nComments URL: https://news.ycombinator.com/item?id=50800137\nPoints: 1\n# Comments: 0",
+      "url": "https://radarbg.com/x402",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T20:25:11Z",
+      "content": "No account, no API key, no subscription. AI agents pay per call in USDC on Base (eip155:8453) from $0.001/call via HTTP 402 Payment Required (x402 v2 + MPP). Charged only when results are returned.\r\n… [+94997 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Pravinkumar Menghani",
+      "title": "Reduce Amazon EMR and Amazon MWAA debugging time with custom agent skills",
+      "description": "Learn how to build custom AWS DevOps Agent skills for Amazon EMR and Amazon MWAA. Encode your team's failure patterns as SKILL.md decision trees, deploy them to your Agent Space, and validate them with induced failures. At ZS Associates, a custom Amazon MWAA …",
+      "url": "https://aws.amazon.com/blogs/big-data/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/11/20/BDB-6033-featured-image.png",
+      "publishedAt": "2026-12-07T16:46:38Z",
+      "content": "When an Amazon EMR job fails or an Apache Airflow directed acyclic graph (DAG) on Amazon Managed Workflows for Apache Airflow (Amazon MWAA) stops running, your on-call engineer faces a familiar debug… [+33076 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Economictimes.com"
+      },
+      "author": "Spotlight Wire",
+      "title": "An evening of innovation, insights, networking: Technophiles India hosts 8th edition of Sundowner with DevOps",
+      "description": "On November 20, 2026, Mumbai played host to the 8th Edition of Sundowner with DevOps, a premier gathering for technology enthusiasts. The event showcased leaders sharing insights on the latest advancements and challenges in the tech landscape, emphasizing the…",
+      "url": "https://m.economictimes.com/tech/technology/an-evening-of-innovation-insights-networking-technophiles-india-hosts-8th-edition-of-sundowner-with-devops/articleshow/136528377.cms",
+      "urlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-163792,resizemode-75,msid-136528377/tech/technology/an-evening-of-innovation-insights-networking-technophiles-india-hosts-8th-edition-of-sundowner-with-devops.jpg",
+      "publishedAt": "2026-12-07T12:10:46Z",
+      "content": "The technology landscape continues to evolve at a rapid pace, reshaping how organisations build, secure and scale their digital infrastructure. As businesses navigate emerging technologies and changi… [+7783 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisco.com"
+      },
+      "author": "William Nellis",
+      "title": "Vulnerability Management for the AI Era: How Cisco Live Protect Helps FSI Keep Critical Infrastructure Secure",
+      "description": "As AI accelerates vulnerability exploitation, financial institutions cannot wait for the next change window. Discover how Cisco Live Protect shields critical infrastructure in minutes with zero downtime or reboots.",
+      "url": "https://blogs.cisco.com/cisco-devnet/vulnerability-management-for-the-ai-era-how-cisco-live-protect-helps-fsi-keep-critical-infrastructure-secure",
+      "urlToImage": "https://blogs.cisco.com/gcs/ciscoblogs/1/2026/12/7c1536ecd2766d763ea49e0592b358dab849f1e9-3334x1875-1.png",
+      "publishedAt": "2026-12-02T14:00:43Z",
+      "content": "For more than 25 years, I have worked alongside financial institutions as they navigated architectural transitions, regulatory shifts, and the relentless pressure to keep mission-critical payment and… [+10529 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "AI DevOps Power Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nPractice Your Skills on 14 Real DevOps Projects\r\n\nGet lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible an…",
+      "url": "https://deals.androidauthority.com/sales/ai-devops-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp2.stackassets.com/f7ab24022f8028216bf9f5af00bd098fa0482cf3/store/78d393eefe3460de335705f331fdbb4cb063fe6deecca1f23d330f0a373b/sale_330639_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible and Terraform, plus 14 real-world projects to practice on. You start with Linux and the command line, th… [+2574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "AI DevOps Power Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nPractice Your Skills on 14 Real DevOps Projects\r\n\nGet lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible an…",
+      "url": "https://deals.geekdad.com/sales/ai-devops-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp2.stackassets.com/f7ab24022f8028216bf9f5af00bd098fa0482cf3/store/78d393eefe3460de335705f331fdbb4cb063fe6deecca1f23d330f0a373b/sale_330639_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible and Terraform, plus 14 real-world projects to practice on. You start with Linux and the command line, th… [+2574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "AI DevOps Power Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nPractice Your Skills on 14 Real DevOps Projects\r\n\nGet lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible an…",
+      "url": "https://deals.androidguys.com/sales/ai-devops-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp2.stackassets.com/f7ab24022f8028216bf9f5af00bd098fa0482cf3/store/78d393eefe3460de335705f331fdbb4cb063fe6deecca1f23d330f0a373b/sale_330639_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible and Terraform, plus 14 real-world projects to practice on. You start with Linux and the command line, th… [+2574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "AI DevOps Power Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nPractice Your Skills on 14 Real DevOps Projects\r\n\nGet lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible an…",
+      "url": "https://deals.slashdot.org/sales/ai-devops-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp2.stackassets.com/f7ab24022f8028216bf9f5af00bd098fa0482cf3/store/78d393eefe3460de335705f331fdbb4cb063fe6deecca1f23d330f0a373b/sale_330639_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible and Terraform, plus 14 real-world projects to practice on. You start with Linux and the command line, th… [+2574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "AI DevOps Power Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nPractice Your Skills on 14 Real DevOps Projects\r\n\nGet lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible an…",
+      "url": "https://deals.cultofmac.com/sales/ai-devops-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp2.stackassets.com/f7ab24022f8028216bf9f5af00bd098fa0482cf3/store/78d393eefe3460de335705f331fdbb4cb063fe6deecca1f23d330f0a373b/sale_330639_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible and Terraform, plus 14 real-world projects to practice on. You start with Linux and the command line, th… [+2574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "AI DevOps Power Skills Bundle for $19",
+      "description": "Expires December 09, 2126 07:59 PST\n\n\n\n\n Buy now and get 86% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nPractice Your Skills on 14 Real DevOps Projects\r\n\nGet lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible an…",
+      "url": "https://store.boingboing.net/sales/ai-devops-power-skills-bundle?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp2.stackassets.com/f7ab24022f8028216bf9f5af00bd098fa0482cf3/store/78d393eefe3460de335705f331fdbb4cb063fe6deecca1f23d330f0a373b/sale_330639_primary_image.jpg",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Get lifetime access to 9 DevOps courses that teach you Linux, Docker, Kubernetes, AWS, Ansible and Terraform, plus 14 real-world projects to practice on. You start with Linux and the command line, th… [+2574 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Rodolfo Brenes",
+      "title": "ICYMI: October 2026 @AWS Security",
+      "description": "Welcome to this month’s AWS Security news! Organizations need current information about AWS Security developments to maintain their cloud security. This monthly digest covers key AWS Security updates. Each month, we compile new announcements, features, and re…",
+      "url": "https://aws.amazon.com/blogs/security/icymi-october-2026-aws-security/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/05/05/aws_logo.jpg",
+      "publishedAt": "2026-11-25T23:04:26Z",
+      "content": "Welcome to this months AWS Security news! Organizations need current information about AWS Security developments to maintain their cloud security. This monthly digest covers key AWS Security updates.… [+17456 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pythonbytes.fm"
+      },
+      "author": "Michael Kennedy, Calvin Hendryx-Parker",
+      "title": "Python Bytes: #506 Raft, Rust, and release day",
+      "description": "Episode 506 of Python Bytes, hosted by Michael Kennedy and Calvin Hendryx-Parker.",
+      "url": "https://pythonbytes.fm/episodes/show/506/raft-rust-and-release-day",
+      "urlToImage": "https://cdn.pythonbytes.fm/episodes/youtube_image/8PUItSzSkBo?v=1",
+      "publishedAt": "2026-11-25T06:28:49Z",
+      "content": "Sponsored by LongLink: Open-source platform for building and running custom business applications with Python and FastAPIJoin us on YouTube at pythonbytes.fm/live to be part of the audience. Usually … [+36584 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pyimagesearch.com"
+      },
+      "author": "Vikram Singh",
+      "title": "Production-Ready Docker for MLOps: Docker Compose, GPUs, and Ollama",
+      "description": "Table of Contents Production-Ready Docker for MLOps: Docker Compose, GPUs, and Ollama Why Docker Matters for Production MLOps Configuring Our Development Environment Project Structure Multi-Stage Docker Builds for Smaller ML Inference Images Docker Compose fo…",
+      "url": "https://pyimagesearch.com/2026/11/23/production-ready-docker-for-mlops-docker-compose-gpus-and-ollama/",
+      "urlToImage": "https://pyimagesearch.com/wp-content/uploads/2026/11/production-ready-docker-mlops-docker-compose-gpus-ollama-featured.png",
+      "publishedAt": "2026-11-23T13:45:00Z",
+      "content": "In this lesson, we will learn advanced Docker techniques for MLOps. We will move beyond the basics of containers and Dockerfiles to explore how production-grade Machine Learning (ML) systems are buil… [+40408 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "C9h.org"
+      },
+      "author": "C.J. Collier",
+      "title": "C.J. Collier: Why Perl Lost the Cloud Era, and How Native gRPC, Protobuf, and GenAI SDKs Can Bring It Back",
+      "description": "Disclaimer: The opinions stated here are my own, not those of my employer.\n\n\n\nEvery so often, someone asks why Perl—once the undisputed duct tape of the Internet—faded from mainstream greenfield software development. Was there a single cultural flashpoint tha…",
+      "url": "https://wp.c9h.org/cj/2026/11/why-perl-lost-the-cloud-era-and-how-native-grpc-protobuf-and-genai-sdks-can-bring-it-back/",
+      "urlToImage": "https://wp.c9h.org/cj/wp-content/uploads/2026/11/perl-cloud-stack.png",
+      "publishedAt": "2026-11-23T07:58:48Z",
+      "content": "Disclaimer: The opinions stated here are my own, not those of my employer.\r\nEvery so often, someone asks why Perlonce the undisputed duct tape of the Internetfaded from mainstream greenfield software… [+15526 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kitploit.com"
+      },
+      "author": null,
+      "title": "jumpserver v5.2.0",
+      "description": "JumpServer is an open-source Privileged Access Management (PAM) platform that provides DevOps and IT teams with on-demand and secure access to SSH, RDP, Kubernetes, Database and RemoteApp endpoints through a web browser.",
+      "url": "https://kitploit.com/en/posts/jumpserver-d57a9e17f525ce9e",
+      "urlToImage": "https://assets.kitploit.com/production/public/tools/9035/0f9c64e97e720e22b1483be483fa6ea8438dee812c3d54b8b018a55155b9fff8.png",
+      "publishedAt": "2026-11-20T11:49:55Z",
+      "content": "An open-source PAM platform (Bastion Host)\r\n[![][license-shield]][license-link]\r\n[![][docs-shield]][docs-link]\r\n[![][deepwiki-shield]][deepwiki-link]\r\n[![][discord-shield]][discord-link]\r\n[![][docker… [+1561 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Snowops.net"
+      },
+      "author": "sagarchhabra02",
+      "title": "Show HN: Night Shift – A browser based incident response game",
+      "description": "I built Night Shift game to make learning kubernetes easier. In this game, you are a Devops Engineer working to support your project. You will get different kind of incidents which you need to solve. You will also connect with your colleagues and face situati…",
+      "url": "https://play.snowops.net/",
+      "urlToImage": "https://play.snowops.net/og.png",
+      "publishedAt": "2026-11-20T04:39:25Z",
+      "content": "Night Shift is a free browser game for anyone who wants to practise Kubernetes incident response without a production cluster. Each shift is a real outage recorded on a cluster: you read the kubectl … [+1649 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Dr Jens Kohl",
+      "title": "How the BMW Group governs hundreds of agents across thousands of developers",
+      "description": "When hundreds of agents serve thousands of developers, governance cannot be an afterthought. The BMW Group shares the practices and patterns its R&D teams use to build, govern, and operate AI agents at enterprise scale without sacrificing speed, quality, or c…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-the-bmw-group-governs-hundreds-of-agents-across-thousands-of-developers/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/16/ML-20698-featured-image-1.png",
+      "publishedAt": "2026-11-19T22:20:23Z",
+      "content": "When hundreds of agents serve thousands of developers, enterprise governance cant be an afterthought.\r\nAt the BMW Groups R&amp;D, more than 12,500 developers work on approximately 500 million lines o… [+24796 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Yuriy Prykhodko",
+      "title": "Add community skills and partner connectors to AWS DevOps Agent",
+      "description": "AWS DevOps Agent investigates incidents with more context when it knows how your team operates and can reach the tools where your telemetry lives. In Extending AWS DevOps Agent with Skills, Model Context Protocol (MCP) Servers, Custom Agents and Connectors, w…",
+      "url": "https://aws.amazon.com/blogs/mt/add-community-skills-and-partner-connectors-to-aws-devops-agent/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/972a67c48192728a34979d9a35164c1295401b71/2026/11/19/partner-skills.png",
+      "publishedAt": "2026-11-19T19:16:39Z",
+      "content": "AWS DevOps Agent investigates incidents with more context when it knows how your team operates and can reach the tools where your telemetry lives. In Extending AWS DevOps Agent with Skills, Model Con… [+17755 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Anirudh Chawla",
+      "title": "How Moonfrog scales analytics and lowers query cost with Amazon Redshift RG instances",
+      "description": "Moonfrog Labs migrated a 148 TB Amazon Redshift warehouse from RA3 to Graviton-based RG instances with a single elastic resize. See how the team sized capacity for growing analytics demand, verified warehouse and data lake access, and measured faster loads an…",
+      "url": "https://aws.amazon.com/blogs/big-data/how-moonfrog-scales-analytics-and-lowers-query-cost-with-amazon-redshift-rg-instances/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/11/18/BDB-6282-featured-image.png",
+      "publishedAt": "2026-11-19T19:07:32Z",
+      "content": "Moonfrog Labs uses Amazon Redshift to analyze mobile game telemetry. Each session, purchase, and player drop-off generates events that product and analytics teams use to understand game performance. … [+17849 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Kevin Fernandez",
+      "title": "How Veeva scaled big data with Amazon EMR on EKS",
+      "description": "Veeva Systems rebuilt its petabyte-scale analytics platform on Amazon EMR on EKS with Karpenter, cutting ETL runtimes by over 50% and eliminating idle cluster costs with elastic Spark compute that scales from 40 to 520+ nodes in minutes.",
+      "url": "https://aws.amazon.com/blogs/big-data/how-veeva-scaled-big-data-with-amazon-emr-on-eks/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/11/05/BDB-5785-featured-image.png",
+      "publishedAt": "2026-11-17T18:32:54Z",
+      "content": "With biopharma commercial teams facing increasingly complex big data challenges, Veeva used Amazon EMR on EKS to increase speed and efficiency in delivering performance data to biopharma customers, s… [+18940 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Lakshmi Kumkala",
+      "title": "Secure MCP integrations for AWS DevOps Agent with Amazon Bedrock AgentCore",
+      "description": "As you connect more Model Context Protocol (MCP) tools to AWS DevOps Agent, each one adds its own authentication, credential rotation, and audit overhead. This post shows how to extend AWS DevOps Agent with MCP tools securely using Amazon Bedrock AgentCore, s…",
+      "url": "https://aws.amazon.com/blogs/devops/secure-mcp-integrations-for-aws-devops-agent-with-amazon-bedrock-agentcore/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/7719a1c782a1ba91c031a682a0a2f8658209adbf/2026/11/16/DEVOPS-25294-featured-image.png",
+      "publishedAt": "2026-11-17T18:24:37Z",
+      "content": "When the agent cant reach data you need during an incident investigation, you extend it with new tools. You also manage the security and observability overhead of each tool you add. As you connect mo… [+21115 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Microsoft.com"
+      },
+      "author": "Rani Borkar Arun Kishan",
+      "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
+      "description": "Azure Cobalt 200 VMs bring improved performance and efficiency to cloud-native applications, databases, developer tools, and agentic AI workloads.\nThe post Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era appeared fir…",
+      "url": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
+      "urlToImage": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure_Cobalt200_Social-Preview.jpg",
+      "publishedAt": "2026-11-17T18:20:00Z",
+      "content": "Today at Microsoft Ignite 2026, we’re announcing the general availability of Azure Cobalt 200-based virtual machines (VMs). Cobalt 200 VMs deliver up to 50% better performance than Cobalt 100 and are… [+13706 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Microsoft.com"
+      },
+      "author": "Tina Schuchman",
+      "title": "Continuous improvement comes to Microsoft Foundry",
+      "description": "Discover how continuous improvement in Microsoft Foundry helps organizations evaluate, optimize, and improve agents over time while keeping teams in control.\nThe post Continuous improvement comes to Microsoft Foundry appeared first on Microsoft Azure Blog.",
+      "url": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
+      "urlToImage": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous-improvement-Azure-blog-hero-no-text-1920x1080-option-B-quieter-ribbon-RECOMMENDED-1.png",
+      "publishedAt": "2026-11-17T18:15:00Z",
+      "content": "New models ship every few weeks, and your customers ask questions no one planned for. The agents that learn from all of it pull ahead. Thats continuous improvement, and today at Microsoft Ignite were… [+11987 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Anamarija Pogorelec",
+      "title": "Cybersecurity jobs available right now: November 17, 2026",
+      "description": "Cybersecurity Architect Peraton | USA | On-site – View job details As a Cybersecurity Architect, you will integrate security into DevSecOps, implement and maintain security controls, and manage ATO packages in accordance with DoD, DAF and customer requirement…",
+      "url": "https://www.helpnetsecurity.com/2026/11/17/cybersecurity-jobs-available-right-now-november-17-2026/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2024/03/11140407/cybersecurity_jobs-3-1500.webp",
+      "publishedAt": "2026-11-17T05:00:33Z",
+      "content": "Cybersecurity Architect\r\nPeraton | USA | On-site – View job details\r\nAs a Cybersecurity Architect, you will integrate security into DevSecOps, implement and maintain security controls, and manage ATO… [+6761 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Matheus Arrais",
+      "title": "How Banco BMG moved from reactive to autonomous operations with AWS DevOps Agent",
+      "description": "Summary Banco BMG is a Brazilian financial institution with 96 years of history. Its digital platform runs across AWS, other cloud providers, and on-premises infrastructure. At that scale, logs, metrics, alerts, and deployments come in faster than engineers c…",
+      "url": "https://aws.amazon.com/blogs/mt/how-banco-bmg-moved-from-reactive-to-autonomous-operations-with-aws-devops-agent/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/972a67c48192728a34979d9a35164c1295401b71/2026/11/16/Slide1-2.png",
+      "publishedAt": "2026-11-17T00:09:22Z",
+      "content": "Summary\r\nBanco BMG is a Brazilian financial institution with 96 years of history. Its digital platform runs across AWS, other cloud providers, and on-premises infrastructure. At that scale, logs, met… [+18622 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pyimagesearch.com"
+      },
+      "author": "Vikram Singh",
+      "title": "Getting Started with Docker for Machine Learning and MLOps",
+      "description": "Table of Contents Getting Started with Docker for Machine Learning and MLOps Why Use Docker for MLOps? Reproducible Machine Learning Environments Configuring Your Development Environment Project Structure Docker Architecture Explained: Images, Containers, and…",
+      "url": "https://pyimagesearch.com/2026/11/16/getting-started-with-docker-for-machine-learning-and-mlops/",
+      "urlToImage": "https://pyimagesearch.com/wp-content/uploads/2026/11/getting-started-docker-machine-learning-mlops-featured.png",
+      "publishedAt": "2026-11-16T13:45:00Z",
+      "content": "In this lesson, we will learn how to use Docker for MLOps, starting with why Docker matters in machine learning (ML), then exploring Docker fundamentals and architecture, running basic Docker command… [+30460 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Itsfoss.com"
+      },
+      "author": "Abhishek Prakash",
+      "title": "Best Black Friday Deals for Linux Users in 2026",
+      "description": "Black Friday 2026 offers on cloud storage, VPNs, private email, Linux computers, courses, and homelab hardware. Time to splurge and save.",
+      "url": "https://itsfoss.com/news/black-friday-linux-2026/",
+      "urlToImage": "https://itsfoss.com/content/images/2026/11/black-friday-deals-linux-users.webp",
+      "publishedAt": "2026-11-16T13:18:00Z",
+      "content": "Thanksgiving is approaching faster than Bus, Trains and Automobiles. And so here is my list of deals for Linux users and open source enthusiasts. \r\nIf you've been waiting to buy cloud storage, take a… [+13989 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Arcentry.com"
+      },
+      "author": "WH, Wolfram Hempel",
+      "title": "Do Repeat Yourself",
+      "description": "Sometimes, repetition is good. Service Oriented Architectures give teams the freedom to work the way they work best.",
+      "url": "https://arcentry.com/blog/do-repeat-yourself/",
+      "urlToImage": "https://arcentry.com/blog/do-repeat-yourself/do-repeat-yourself.png",
+      "publishedAt": "2026-11-16T12:06:46Z",
+      "content": "You are Lisa. You work at Megabank. Your team builds the account management part of the website - transaction lists with filters and queries, charts for account levels, and statement exports in .csv … [+7883 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Docspring.com"
+      },
+      "author": "Nathan Broadbent",
+      "title": "Eight years of running DocSpring on Convox",
+      "description": "Convox is a Heroku-like PaaS in your own AWS account. We've been running DocSpring on it since 2018.",
+      "url": "https://docspring.com/blog/posts/eight-years-running-docspring-convox/",
+      "urlToImage": "https://docspring.com/blog/content/images/2026/11/eight-years-running-docspring-convox-banner-v4.webp",
+      "publishedAt": "2026-11-14T04:46:41Z",
+      "content": "I migrated DocSpring from Heroku to AWS in 2018. (It was still called FormAPI back then.) We were given some free AWS credits, and I wanted to use them without having to build a deployment platform m… [+12119 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Rohan Vashi",
+      "title": "Profile your Amazon CloudWatch Logs estate with an AWS DevOps Agent skill in sandbox, no infrastructure to deploy",
+      "description": "A zero-infrastructure  AWS DevOps Agent skill profiles your Amazon CloudWatch Logs estate and gives you one view of it. CloudWatch Logs already captures the signals you need to operate it well, including how each log group is classed, how long it is kept, who…",
+      "url": "https://aws.amazon.com/blogs/mt/profile-your-amazon-cloudwatch-logs-estate-with-an-aws-devops-agent-skill-in-sandbox-no-infrastructure-to-deploy/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/972a67c48192728a34979d9a35164c1295401b71/2026/11/12/Feature-Image-2.png",
+      "publishedAt": "2026-11-12T20:35:30Z",
+      "content": "A zero-infrastructure  AWS DevOps Agent skill profiles your Amazon CloudWatch Logs estate and gives you one view of it. CloudWatch Logs already captures the signals you need to operate it well, inclu… [+36035 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Sitaraman Vijay Krishna",
+      "title": "Building a self-service LLM gateway with Amazon Bedrock and LiteLLM",
+      "description": "Build a self-service LLM gateway with LiteLLM on AWS Fargate that puts Amazon Bedrock foundation models behind an OpenAI-compatible API. Developers get instant access through a single API key, while platform teams gain per-user cost controls, quota isolation,…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/building-a-self-service-llm-gateway-with-amazon-bedrock-and-litellm/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/02/ML-20816-featured-image.png",
+      "publishedAt": "2026-11-12T18:41:12Z",
+      "content": "Developers want AI coding assistants with minimal setup. With a large language model (LLM) gateway and LiteLLM, they can quickly access foundation models (FMs) available on Amazon Bedrock while you g… [+26819 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Itsfoss.com"
+      },
+      "author": "Pulkit Chandak",
+      "title": "Learn Linux and Cybersecurity Skills With Hands-on Interactive Labs",
+      "description": "LabEx is an AI-assisted educational platform that focuses on learning-by-doing by providing you hands-on labs, flashcards, quizzes, and playgrounds to practice in simulated environment.",
+      "url": "https://itsfoss.com/labex-review/",
+      "urlToImage": "https://itsfoss.com/content/images/2026/11/labex-1.webp",
+      "publishedAt": "2026-11-12T12:33:34Z",
+      "content": "Till a few years ago, learning Linux was mainly through ebooks and videos. Those methods are still valid, but things have evolved.\r\nInteractive learning makes it easier. Hands-on labs without setting… [+8361 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cloudnative-pg.io"
+      },
+      "author": null,
+      "title": "Floor Drees:",
+      "description": "We had a chance to talk to Mohsin Ejaz, Principal Customer Solutions Engineer at DBtune, an agentic AI database optimization service.",
+      "url": "https://cloudnative-pg.io/blog/interview-dbtune-mohsin-ejaz/",
+      "urlToImage": "https://cloudnative-pg.io/images/hero_image.png",
+      "publishedAt": "2026-11-12T00:00:00Z",
+      "content": "Mohsin Ejaz is a Principal Customer Solutions Engineer at DBtune, where he focuses on PostgreSQL\r\nperformance tuning across diverse infrastructurefrom on-prem to managed\r\nservices. A major part of hi… [+8264 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Customer Think"
+      },
+      "author": "News Editor",
+      "title": "DataAgent Releases Self-Service Lab for Building Autonomous SREs with K8sGPT",
+      "description": "New DataAgent Lab provides open-source detection pack and creates path from passive alerting to self-healing infrastructure",
+      "url": "https://customerthink.com/dataagent-releases-self-service-lab-for-building-autonomous-sres-with-k8sgpt/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-11T21:27:38Z",
+      "content": "New DataAgent Lab provides open-source detection pack and creates path from passive alerting to self-healing infrastructure \r\nTel Aviv, Israel (November 9, 2026) — DataAgent, the developer of a remed… [+3911 chars]"
+    }
+  ]
+}

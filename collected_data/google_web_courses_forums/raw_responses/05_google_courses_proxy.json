@@ -1,0 +1,350 @@
+{
+  "search_metadata": {
+    "id": "6b0dc0df002694f4466a748f",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/i-V34-LT5vxfrISoT_2hpVofbE-GXmy2_2D1xCdpMQ8/6b0dc0df002694f4466a748f.json",
+    "markdown_endpoint": "https://serpapi.com/searches/i-V34-LT5vxfrISoT_2hpVofbE-GXmy2_2D1xCdpMQ8/6b0dc0df002694f4466a748f.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/i-V34-LT5vxfrISoT_2hpVofbE-GXmy2_2D1xCdpMQ8/6b0dc0df002694f4466a748f.json_with_pixel_position",
+    "created_at": "2026-11-30 18:30:55 UTC",
+    "processed_at": "2026-11-30 18:30:55 UTC",
+    "google_url": "https://www.google.com/search?q=%28site%3Audemy.com+OR+site%3Acoursera.org%29+%22Model+Context+Protocol%22&oq=%28site%3Audemy.com+OR+site%3Acoursera.org%29+%22Model+Context+Protocol%22&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/i-V34-LT5vxfrISoT_2hpVofbE-GXmy2_2D1xCdpMQ8/6b0dc0df002694f4466a748f.html",
+    "total_time_taken": 0.85
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "(site:udemy.com OR site:coursera.org) \"Model Context Protocol\"",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "(site:udemy.com OR site:coursera.org) \"Model Context Protocol\"",
+    "total_results": 2470,
+    "time_taken_displayed": 0.26,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Introduction to Model Context Protocol",
+      "link": "https://www.coursera.org/learn/introduction-to-model-context-protocol",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.coursera.org/learn/introduction-to-model-context-protocol&usg=AOvVaw0H3otYCxyYIp4gNi3NOuUA",
+      "displayed_link": "https://www.coursera.org › ... › Software Development",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAASFBMVEVHcEwAVdEAVdIAVdIAVtIAVtIAVtEAVdIAVtIAVNIAVdEAVdIATtE8dNmSr-jA0vKpwO1cid7R3_b____p8ft5neMYYtUAVtL6HGzKAAAAGHRSTlMAPYbE5_-GYOn_H9f______________4aQDE9oAAABDklEQVR4AX2ThQKDQAxDD-kgcIr-_5-OpnMh8z0uVdxDVd20Im1zqdynul4ElKDv3tAwCgV9QWQcXhxxIzzIL9WDiUF4Cvx1owNo6X2IKaVc4OluzqOxMM2mZSUdmaexlcCU6aw59-rhyxORCtBrNgo3M8xrpHkSMKddLXzm9eIPxXkqnvXUroFWuBxs8moGX-BZNRrX6kfQg8WzO6yEsHV6nuksG4TCIeukE3mFRHxXetjK01ZFW6p9T4hsDR7kjavpy1LSZqUska7Y701Y7k2wLxtsMD1-tM-D7WPjgffGs0PdY2R4GVmxkZ0MWwZC5mTeFJFUnwvGF4Xq52pS4_C51A99LDW9L3Y77E_HK7GiGZc4uDZkAAAAAElFTkSuQmCC.png",
+      "snippet": "In this course, you'll discover how to build powerful AI applications using the Model Context Protocol, a revolutionary approach that eliminates tedious ...",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "In this course, you'll discover how to build powerful AI applications using the Model Context Protocol, a revolutionary approach that eliminates tedious ...",
+          "source_info_link": "https://www.coursera.org/learn/introduction-to-model-context-protocol",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAASFBMVEVHcEwAVdEAVdIAVdIAVtIAVtIAVtEAVdIAVtIAVNIAVdEAVdIATtE8dNmSr-jA0vKpwO1cid7R3_b____p8ft5neMYYtUAVtL6HGzKAAAAGHRSTlMAPYbE5_-GYOn_H9f______________4aQDE9oAAABDklEQVR4AX2ThQKDQAxDD-kgcIr-_5-OpnMh8z0uVdxDVd20Im1zqdynul4ElKDv3tAwCgV9QWQcXhxxIzzIL9WDiUF4Cvx1owNo6X2IKaVc4OluzqOxMM2mZSUdmaexlcCU6aw59-rhyxORCtBrNgo3M8xrpHkSMKddLXzm9eIPxXkqnvXUroFWuBxs8moGX-BZNRrX6kfQg8WzO6yEsHV6nuksG4TCIeukE3mFRHxXetjK01ZFW6p9T4hsDR7kjavpy1LSZqUska7Y701Y7k2wLxtsMD1-tM-D7WPjgffGs0PdY2R4GVmxkZ0MWwZC5mTeFJFUnwvGF4Xq52pS4_C51A99LDW9L3Y77E_HK7GiGZc4uDZkAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkVodHRwczovL3d3dy5jb3Vyc2VyYS5vcmcvbGVhcm4vaW50cm9kdWN0aW9uLXRvLW1vZGVsLWNvbnRleHQtcHJvdG9jb2wSBBoCCAAajQMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDnAggAEAAYACAAKgwKBW1vZGVsFcNToEAqDgoHY29udGV4dBXDU6BAKg8KCHByb3RvY29sFcNToEAyRWh0dHBzOi8vd3d3LmNvdXJzZXJhLm9yZy9sZWFybi9pbnRyb2R1Y3Rpb24tdG8tbW9kZWwtY29udGV4dC1wcm90b2NvbDo4SW50cm9kdWN0aW9uIHRvIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IHwgQ291cnNlcmFCrAFJbiB0aGlzIGNvdXJzZSwgeW91JiMzOTtsbCBkaXNjb3ZlciBob3cgdG8gYnVpbGQgcG93ZXJmdWwgQUkgYXBwbGljYXRpb25zIHVzaW5nIHRoZSA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiwgYSByZXZvbHV0aW9uYXJ5IGFwcHJvYWNoIHRoYXQgZWxpbWluYXRlcyB0ZWRpb3VzJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkVodHRwczovL3d3dy5jb3Vyc2VyYS5vcmcvbGVhcm4vaW50cm9kdWN0aW9uLXRvLW1vZGVsLWNvbnRleHQtcHJvdG9jb2wSBBoCCAAajQMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDnAggAEAAYACAAKgwKBW1vZGVsFcNToEAqDgoHY29udGV4dBXDU6BAKg8KCHByb3RvY29sFcNToEAyRWh0dHBzOi8vd3d3LmNvdXJzZXJhLm9yZy9sZWFybi9pbnRyb2R1Y3Rpb24tdG8tbW9kZWwtY29udGV4dC1wcm90b2NvbDo4SW50cm9kdWN0aW9uIHRvIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IHwgQ291cnNlcmFCrAFJbiB0aGlzIGNvdXJzZSwgeW91JiMzOTtsbCBkaXNjb3ZlciBob3cgdG8gYnVpbGQgcG93ZXJmdWwgQUkgYXBwbGljYXRpb25zIHVzaW5nIHRoZSA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiwgYSByZXZvbHV0aW9uYXJ5IGFwcHJvYWNoIHRoYXQgZWxpbWluYXRlcyB0ZWRpb3VzJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Coursera",
+      "read_more_link": "https://www.coursera.org/learn/introduction-to-model-context-protocol#:~:text=In%20this%20course%2C%20you'll%20discover,external%20services%20and%20data%20sources."
+    },
+    {
+      "position": 2,
+      "title": "Model Context Protocol (MCP) Mastery",
+      "link": "https://www.coursera.org/learn/model-context-protocol-mcp-mastery",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.coursera.org/learn/model-context-protocol-mcp-mastery&usg=AOvVaw3sjVYA0xkfe-zeN9Y8cffC",
+      "displayed_link": "https://www.coursera.org › ... › Machine Learning",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAASFBMVEVHcEwAVdEAVdIAVdIAVtIAVtIAVtEAVdIAVtIAVNIAVdEAVdIATtE8dNmSr-jA0vKpwO1cid7R3_b____p8ft5neMYYtUAVtL6HGzKAAAAGHRSTlMAPYbE5_-GYOn_H9f______________4aQDE9oAAABDklEQVR4AX2ThQKDQAxDD-kgcIr-_5-OpnMh8z0uVdxDVd20Im1zqdynul4ElKDv3tAwCgV9QWQcXhxxIzzIL9WDiUF4Cvx1owNo6X2IKaVc4OluzqOxMM2mZSUdmaexlcCU6aw59-rhyxORCtBrNgo3M8xrpHkSMKddLXzm9eIPxXkqnvXUroFWuBxs8moGX-BZNRrX6kfQg8WzO6yEsHV6nuksG4TCIeukE3mFRHxXetjK01ZFW6p9T4hsDR7kjavpy1LSZqUska7Y701Y7k2wLxtsMD1-tM-D7WPjgffGs0PdY2R4GVmxkZ0MWwZC5mTeFJFUnwvGF4Xq52pS4_C51A99LDW9L3Y77E_HK7GiGZc4uDZkAAAAAElFTkSuQmCC.png",
+      "snippet": "In this short, intensive course, you'll dive into the Model Context Protocol (MCP)—an open standard revolutionizing AI connectivity.",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "In this short, intensive course, you'll dive into the Model Context Protocol (MCP)—an open standard revolutionizing AI connectivity.",
+          "source_info_link": "https://www.coursera.org/learn/model-context-protocol-mcp-mastery",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAASFBMVEVHcEwAVdEAVdIAVdIAVtIAVtIAVtEAVdIAVtIAVNIAVdEAVdIATtE8dNmSr-jA0vKpwO1cid7R3_b____p8ft5neMYYtUAVtL6HGzKAAAAGHRSTlMAPYbE5_-GYOn_H9f______________4aQDE9oAAABDklEQVR4AX2ThQKDQAxDD-kgcIr-_5-OpnMh8z0uVdxDVd20Im1zqdynul4ElKDv3tAwCgV9QWQcXhxxIzzIL9WDiUF4Cvx1owNo6X2IKaVc4OluzqOxMM2mZSUdmaexlcCU6aw59-rhyxORCtBrNgo3M8xrpHkSMKddLXzm9eIPxXkqnvXUroFWuBxs8moGX-BZNRrX6kfQg8WzO6yEsHV6nuksG4TCIeukE3mFRHxXetjK01ZFW6p9T4hsDR7kjavpy1LSZqUska7Y701Y7k2wLxtsMD1-tM-D7WPjgffGs0PdY2R4GVmxkZ0MWwZC5mTeFJFUnwvGF4Xq52pS4_C51A99LDW9L3Y77E_HK7GiGZc4uDZkAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkFodHRwczovL3d3dy5jb3Vyc2VyYS5vcmcvbGVhcm4vbW9kZWwtY29udGV4dC1wcm90b2NvbC1tY3AtbWFzdGVyeRIEGgIIABrsAhICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQMYCCAAQABgAIAAqDAoFbW9kZWwVPwesQCoOCgdjb250ZXh0FQLqqUAqDwoIcHJvdG9jb2wVPwesQDJBaHR0cHM6Ly93d3cuY291cnNlcmEub3JnL2xlYXJuL21vZGVsLWNvbnRleHQtcHJvdG9jb2wtbWNwLW1hc3Rlcnk6NjxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApIE1hc3RlcnkgLSBDb3Vyc2VyYUKRAUluIHRoaXMgc2hvcnQsIGludGVuc2l2ZSBjb3Vyc2UsIHlvdSYjMzk7bGwgZGl2ZSBpbnRvIHRoZSA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiAoTUNQKeKAlGFuIG9wZW4gc3RhbmRhcmQgcmV2b2x1dGlvbml6aW5nIEFJIGNvbm5lY3Rpdml0eS4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkFodHRwczovL3d3dy5jb3Vyc2VyYS5vcmcvbGVhcm4vbW9kZWwtY29udGV4dC1wcm90b2NvbC1tY3AtbWFzdGVyeRIEGgIIABrsAhICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQMYCCAAQABgAIAAqDAoFbW9kZWwVPwesQCoOCgdjb250ZXh0FQLqqUAqDwoIcHJvdG9jb2wVPwesQDJBaHR0cHM6Ly93d3cuY291cnNlcmEub3JnL2xlYXJuL21vZGVsLWNvbnRleHQtcHJvdG9jb2wtbWNwLW1hc3Rlcnk6NjxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApIE1hc3RlcnkgLSBDb3Vyc2VyYUKRAUluIHRoaXMgc2hvcnQsIGludGVuc2l2ZSBjb3Vyc2UsIHlvdSYjMzk7bGwgZGl2ZSBpbnRvIHRoZSA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiAoTUNQKeKAlGFuIG9wZW4gc3RhbmRhcmQgcmV2b2x1dGlvbml6aW5nIEFJIGNvbm5lY3Rpdml0eS4iAhABSABYAGgA",
+      "source": "Coursera",
+      "read_more_link": "https://www.coursera.org/learn/model-context-protocol-mcp-mastery#:~:text=In%20this%20short%2C%20intensive%20course%2C,open%20standard%20revolutionizing%20AI%20connectivity."
+    },
+    {
+      "position": 3,
+      "title": "Transforming enterprise learning with Model Context ...",
+      "link": "https://business.udemy.com/blog/transforming-enterprise-learning-with-mcp/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://business.udemy.com/blog/transforming-enterprise-learning-with-mcp/&usg=AOvVaw1qKtTDcWKGpeAqe2ulgdAN",
+      "displayed_link": "https://business.udemy.com › blog › transforming-enterp...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAqFBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAwcAAAAAAAAAAAAAAAAAAAAAAAAAAAAmDDaQLtCnNOk7E1QRBhpuI56_Pf_KQP-CKblUGnuxOPmZMeDXRP9gHo9SG3UAAADgR_8AAABDQ0OFhYWBgYFpaWleXl6kpKT___8fHx_39_fj4-OMjIz9_f0XFxfR0dHBwcEAAAAAAAAnJyfDw8P5sPIpAAAANnRSTlMAJ050jHlWNAtqxf7_1IIb95k-____________________rf-_____________________YOOzaVYrAAABNUlEQVR4AX2SBbKEMBAFH27BWXeXrOv9T_YFpqZW09hIY0nwiKYbpmnZDj7ien4gKsIoxhtWQu2K1MUTWii4X5HYeEAXTMBXC0zG7byo1TlhIxZEo9lqt1udXBA2CSE9tNtrt_vFn9JskFF9qUdZd9BuDQMx6rUHHSqNSyGhBzQnnTwoXzToC0IDYAti1A0oqg95OABMhYIEiBOhIoMtlHgwOJ7NF0EZLOcrLpowOV5LuSmDrdxxMX0Q9vJwLIOTPD8IhlowYasFD1qgFDLAVwmJC1xUwpgmiwRZCbvD-XGy-D-WUs7LAZNyTaUpSq5VdpR_xm3z58kZCbT6NUpXkthT4fK6qGd3-cdpxYPE8GhtZrNbwP0HnOvbUqHnM2YiHhnHeCW2QkFcUw0fcS5WakZe5oLBLz0MNjwCSAbOAAAAAElFTkSuQmCC.png",
+      "snippet": "The Model Context Protocol (MCP), developed by Anthropic, is an open-source protocol that addresses these integration issues.",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The Model Context Protocol (MCP), developed by Anthropic, is an open-source protocol that addresses these integration issues.",
+          "source_info_link": "https://business.udemy.com/blog/transforming-enterprise-learning-with-mcp/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAqFBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAwcAAAAAAAAAAAAAAAAAAAAAAAAAAAAmDDaQLtCnNOk7E1QRBhpuI56_Pf_KQP-CKblUGnuxOPmZMeDXRP9gHo9SG3UAAADgR_8AAABDQ0OFhYWBgYFpaWleXl6kpKT___8fHx_39_fj4-OMjIz9_f0XFxfR0dHBwcEAAAAAAAAnJyfDw8P5sPIpAAAANnRSTlMAJ050jHlWNAtqxf7_1IIb95k-____________________rf-_____________________YOOzaVYrAAABNUlEQVR4AX2SBbKEMBAFH27BWXeXrOv9T_YFpqZW09hIY0nwiKYbpmnZDj7ien4gKsIoxhtWQu2K1MUTWii4X5HYeEAXTMBXC0zG7byo1TlhIxZEo9lqt1udXBA2CSE9tNtrt_vFn9JskFF9qUdZd9BuDQMx6rUHHSqNSyGhBzQnnTwoXzToC0IDYAti1A0oqg95OABMhYIEiBOhIoMtlHgwOJ7NF0EZLOcrLpowOV5LuSmDrdxxMX0Q9vJwLIOTPD8IhlowYasFD1qgFDLAVwmJC1xUwpgmiwRZCbvD-XGy-D-WUs7LAZNyTaUpSq5VdpR_xm3z58kZCbT6NUpXkthT4fK6qGd3-cdpxYPE8GhtZrNbwP0HnOvbUqHnM2YiHhnHeCW2QkFcUw0fcS5WakZe5oLBLz0MNjwCSAbOAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkpodHRwczovL2J1c2luZXNzLnVkZW15LmNvbS9ibG9nL3RyYW5zZm9ybWluZy1lbnRlcnByaXNlLWxlYXJuaW5nLXdpdGgtbWNwLxIEGgIIABr5AhICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQNMCCAAQABgAIAAqDAoFbW9kZWwVgJFvQCoOCgdjb250ZXh0FWqPdEAqDwoIcHJvdG9jb2wV_E19QDJKaHR0cHM6Ly9idXNpbmVzcy51ZGVteS5jb20vYmxvZy90cmFuc2Zvcm1pbmctZW50ZXJwcmlzZS1sZWFybmluZy13aXRoLW1jcC86R1RyYW5zZm9ybWluZyBlbnRlcnByaXNlIGxlYXJuaW5nIHdpdGggPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gLi4uQoQBVGhlIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApLCBkZXZlbG9wZWQgYnkgQW50aHJvcGljLCBpcyBhbiBvcGVuLXNvdXJjZSBwcm90b2NvbCB0aGF0IGFkZHJlc3NlcyB0aGVzZSBpbnRlZ3JhdGlvbiBpc3N1ZXMuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkpodHRwczovL2J1c2luZXNzLnVkZW15LmNvbS9ibG9nL3RyYW5zZm9ybWluZy1lbnRlcnByaXNlLWxlYXJuaW5nLXdpdGgtbWNwLxIEGgIIABr5AhICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQNMCCAAQABgAIAAqDAoFbW9kZWwVgJFvQCoOCgdjb250ZXh0FWqPdEAqDwoIcHJvdG9jb2wV_E19QDJKaHR0cHM6Ly9idXNpbmVzcy51ZGVteS5jb20vYmxvZy90cmFuc2Zvcm1pbmctZW50ZXJwcmlzZS1sZWFybmluZy13aXRoLW1jcC86R1RyYW5zZm9ybWluZyBlbnRlcnByaXNlIGxlYXJuaW5nIHdpdGggPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gLi4uQoQBVGhlIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApLCBkZXZlbG9wZWQgYnkgQW50aHJvcGljLCBpcyBhbiBvcGVuLXNvdXJjZSBwcm90b2NvbCB0aGF0IGFkZHJlc3NlcyB0aGVzZSBpbnRlZ3JhdGlvbiBpc3N1ZXMuIgIQAUgAWABoAA",
+      "source": "Udemy Business"
+    },
+    {
+      "position": 4,
+      "title": "Intro to MCP (Model Context Protocol)",
+      "link": "https://www.udemy.com/course/intro-to-mcp-model-content-protocol-claude/?srsltid=AY6E963I2itc6gmFKy7qgG7pZ1CyOJZQ95-vLkUPJTwzcB8gxad0Ha6M",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.udemy.com/course/intro-to-mcp-model-content-protocol-claude/?srsltid=AY6E963I2itc6gmFKy7qgG7pZ1CyOJZQ95-vLkUPJTwzcB8gxad0Ha6M&usg=AOvVaw1gK1EPF_dkX-BcEedNtWVU",
+      "displayed_link": "https://www.udemy.com › course › intro-to-mcp-model...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAA7UlEQVR4AWP4TwMwQIaOGvrl5d-tKZ9XeXx8feM3dQw9PuHrHOH3CzU_ABGQsaf8y8_P_8g39OWV3_PlQMYByQ2Rn3YVfYaYDiRv7_pJpqHX1v-AmAI34tm5XyscPgIFj3Z_JdPQK6u-QzVjind-HfZJ6ujRowUFBRUVFciCU6dOBQquWLGCTEOXLl3KAAbIgv7-_kCRhoYGMg0FOgfT0NDQUCobOmqop6cnxFDykxTEUCADInLv3j2ICDBhkJ_4GWAgLi4OmDzh3C9fvpBv6MuXL2VkZBhQwdWrV6mQTU-fPr0UDIDhMIzqqFFDAUfsdt6zPZyZAAAAAElFTkSuQmCC.png",
+      "snippet": "This comprehensive course teaches you Model Context Protocol (MCP) - the revolutionary standard that's changing how AI models connect to real-world systems.",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This comprehensive course teaches you Model Context Protocol (MCP) - the revolutionary standard that's changing how AI models connect to real-world systems.",
+          "source_info_link": "https://www.udemy.com/course/intro-to-mcp-model-content-protocol-claude/?srsltid=AY6E963I2itc6gmFKy7qgG7pZ1CyOJZQ95-vLkUPJTwzcB8gxad0Ha6M",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAA7UlEQVR4AWP4TwMwQIaOGvrl5d-tKZ9XeXx8feM3dQw9PuHrHOH3CzU_ABGQsaf8y8_P_8g39OWV3_PlQMYByQ2Rn3YVfYaYDiRv7_pJpqHX1v-AmAI34tm5XyscPgIFj3Z_JdPQK6u-QzVjind-HfZJ6ujRowUFBRUVFciCU6dOBQquWLGCTEOXLl3KAAbIgv7-_kCRhoYGMg0FOgfT0NDQUCobOmqop6cnxFDykxTEUCADInLv3j2ICDBhkJ_4GWAgLi4OmDzh3C9fvpBv6MuXL2VkZBhQwdWrV6mQTU-fPr0UDIDhMIzqqFFDAUfsdt6zPZyZAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CokBaHR0cHM6Ly93d3cudWRlbXkuY29tL2NvdXJzZS9pbnRyby10by1tY3AtbW9kZWwtY29udGVudC1wcm90b2NvbC1jbGF1ZGUvP3Nyc2x0aWQ9QVk2RTk2M0kyaXRjNmdtRkt5N3FnRzdwWjFDeU9KWlE5NS12TGtVUEpUd3pjQjhneGFkMEhhNk0SBBoCCAAalAMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWg0IARIJdWRlbXkuY29tcgB6AIJA4QIIABAAGAAgACoMCgVtb2RlbBVZHZ5AKg4KB2NvbnRleHQVVQ-LQCoPCghwcm90b2NvbBVby6FAMkhodHRwczovL3d3dy51ZGVteS5jb20vY291cnNlL2ludHJvLXRvLW1jcC1tb2RlbC1jb250ZW50LXByb3RvY29sLWNsYXVkZS86NEludHJvIHRvIE1DUCAoPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4pIC0gVWRlbXlCpwFUaGlzIGNvbXByZWhlbnNpdmUgY291cnNlIHRlYWNoZXMgeW91IDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApIC0gdGhlIHJldm9sdXRpb25hcnkgc3RhbmRhcmQgdGhhdCYjMzk7cyBjaGFuZ2luZyBob3cgQUkgbW9kZWxzIGNvbm5lY3QgdG8gcmVhbC13b3JsZCBzeXN0ZW1zLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CokBaHR0cHM6Ly93d3cudWRlbXkuY29tL2NvdXJzZS9pbnRyby10by1tY3AtbW9kZWwtY29udGVudC1wcm90b2NvbC1jbGF1ZGUvP3Nyc2x0aWQ9QVk2RTk2M0kyaXRjNmdtRkt5N3FnRzdwWjFDeU9KWlE5NS12TGtVUEpUd3pjQjhneGFkMEhhNk0SBBoCCAAalAMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWg0IARIJdWRlbXkuY29tcgB6AIJA4QIIABAAGAAgACoMCgVtb2RlbBVZHZ5AKg4KB2NvbnRleHQVVQ-LQCoPCghwcm90b2NvbBVby6FAMkhodHRwczovL3d3dy51ZGVteS5jb20vY291cnNlL2ludHJvLXRvLW1jcC1tb2RlbC1jb250ZW50LXByb3RvY29sLWNsYXVkZS86NEludHJvIHRvIE1DUCAoPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4pIC0gVWRlbXlCpwFUaGlzIGNvbXByZWhlbnNpdmUgY291cnNlIHRlYWNoZXMgeW91IDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApIC0gdGhlIHJldm9sdXRpb25hcnkgc3RhbmRhcmQgdGhhdCYjMzk7cyBjaGFuZ2luZyBob3cgQUkgbW9kZWxzIGNvbm5lY3QgdG8gcmVhbC13b3JsZCBzeXN0ZW1zLiICEAFIAFgAaAA",
+      "source": "Udemy",
+      "read_more_link": "https://www.udemy.com/course/intro-to-mcp-model-content-protocol-claude/?srsltid=AY6E963I2itc6gmFKy7qgG7pZ1CyOJZQ95-vLkUPJTwzcB8gxad0Ha6M#:~:text=This%20comprehensive%20course%20teaches%20you,models%20connect%20to%20real%2Dworld%20systems."
+    },
+    {
+      "position": 5,
+      "title": "Model Context Protocol for Leaders: Generative AI Agents",
+      "link": "https://www.coursera.org/learn/model-context-protocol-for-leaders",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.coursera.org/learn/model-context-protocol-for-leaders&usg=AOvVaw0-oMgK24hf_UPSFO642usV",
+      "displayed_link": "https://www.coursera.org › learn › model-context-proto...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAASFBMVEVHcEwAVdEAVdIAVdIAVtIAVtIAVtEAVdIAVtIAVNIAVdEAVdIATtE8dNmSr-jA0vKpwO1cid7R3_b____p8ft5neMYYtUAVtL6HGzKAAAAGHRSTlMAPYbE5_-GYOn_H9f______________4aQDE9oAAABDklEQVR4AX2ThQKDQAxDD-kgcIr-_5-OpnMh8z0uVdxDVd20Im1zqdynul4ElKDv3tAwCgV9QWQcXhxxIzzIL9WDiUF4Cvx1owNo6X2IKaVc4OluzqOxMM2mZSUdmaexlcCU6aw59-rhyxORCtBrNgo3M8xrpHkSMKddLXzm9eIPxXkqnvXUroFWuBxs8moGX-BZNRrX6kfQg8WzO6yEsHV6nuksG4TCIeukE3mFRHxXetjK01ZFW6p9T4hsDR7kjavpy1LSZqUska7Y701Y7k2wLxtsMD1-tM-D7WPjgffGs0PdY2R4GVmxkZ0MWwZC5mTeFJFUnwvGF4Xq52pS4_C51A99LDW9L3Y77E_HK7GiGZc4uDZkAAAAAElFTkSuQmCC.png",
+      "snippet": "You provide the goal; the AI handles the execution. This course teaches anyone—regardless of technical background—how Model Context Protocol actually works. We ...",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "You provide the goal; the AI handles the execution. This course teaches anyone—regardless of technical background—how Model Context Protocol actually works. We ...",
+          "source_info_link": "https://www.coursera.org/learn/model-context-protocol-for-leaders",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAASFBMVEVHcEwAVdEAVdIAVdIAVtIAVtIAVtEAVdIAVtIAVNIAVdEAVdIATtE8dNmSr-jA0vKpwO1cid7R3_b____p8ft5neMYYtUAVtL6HGzKAAAAGHRSTlMAPYbE5_-GYOn_H9f______________4aQDE9oAAABDklEQVR4AX2ThQKDQAxDD-kgcIr-_5-OpnMh8z0uVdxDVd20Im1zqdynul4ElKDv3tAwCgV9QWQcXhxxIzzIL9WDiUF4Cvx1owNo6X2IKaVc4OluzqOxMM2mZSUdmaexlcCU6aw59-rhyxORCtBrNgo3M8xrpHkSMKddLXzm9eIPxXkqnvXUroFWuBxs8moGX-BZNRrX6kfQg8WzO6yEsHV6nuksG4TCIeukE3mFRHxXetjK01ZFW6p9T4hsDR7kjavpy1LSZqUska7Y701Y7k2wLxtsMD1-tM-D7WPjgffGs0PdY2R4GVmxkZ0MWwZC5mTeFJFUnwvGF4Xq52pS4_C51A99LDW9L3Y77E_HK7GiGZc4uDZkAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkFodHRwczovL3d3dy5jb3Vyc2VyYS5vcmcvbGVhcm4vbW9kZWwtY29udGV4dC1wcm90b2NvbC1mb3ItbGVhZGVycxIEGgIIABqXAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQPECCAAQABgAIAAqDAoFbW9kZWwVvk-bQCoOCgdjb250ZXh0Fb5Pm0AqDwoIcHJvdG9jb2wV3eCcQDJBaHR0cHM6Ly93d3cuY291cnNlcmEub3JnL2xlYXJuL21vZGVsLWNvbnRleHQtcHJvdG9jb2wtZm9yLWxlYWRlcnM6PzxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IGZvciBMZWFkZXJzOiBHZW5lcmF0aXZlIEFJIEFnZW50c0KzAVlvdSBwcm92aWRlIHRoZSBnb2FsOyB0aGUgQUkgaGFuZGxlcyB0aGUgZXhlY3V0aW9uLiBUaGlzIGNvdXJzZSB0ZWFjaGVzIGFueW9uZeKAlHJlZ2FyZGxlc3Mgb2YgdGVjaG5pY2FsIGJhY2tncm91bmTigJRob3cgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gYWN0dWFsbHkgd29ya3MuIFdlJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkFodHRwczovL3d3dy5jb3Vyc2VyYS5vcmcvbGVhcm4vbW9kZWwtY29udGV4dC1wcm90b2NvbC1mb3ItbGVhZGVycxIEGgIIABqXAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQPECCAAQABgAIAAqDAoFbW9kZWwVvk-bQCoOCgdjb250ZXh0Fb5Pm0AqDwoIcHJvdG9jb2wV3eCcQDJBaHR0cHM6Ly93d3cuY291cnNlcmEub3JnL2xlYXJuL21vZGVsLWNvbnRleHQtcHJvdG9jb2wtZm9yLWxlYWRlcnM6PzxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IGZvciBMZWFkZXJzOiBHZW5lcmF0aXZlIEFJIEFnZW50c0KzAVlvdSBwcm92aWRlIHRoZSBnb2FsOyB0aGUgQUkgaGFuZGxlcyB0aGUgZXhlY3V0aW9uLiBUaGlzIGNvdXJzZSB0ZWFjaGVzIGFueW9uZeKAlHJlZ2FyZGxlc3Mgb2YgdGVjaG5pY2FsIGJhY2tncm91bmTigJRob3cgPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gYWN0dWFsbHkgd29ya3MuIFdlJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Coursera",
+      "read_more_link": "https://www.coursera.org/learn/model-context-protocol-for-leaders#:~:text=Show%20more"
+    },
+    {
+      "position": 6,
+      "title": "The Complete Model Context Protocol (MCP) Masterclass",
+      "link": "https://www.udemy.com/course/mcp-masterclass/?srsltid=AY6E962Qio5GhjNuBLJAFaV224eHt1jQRVkTbPmvCuD2lCnROrgc0va_",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.udemy.com/course/mcp-masterclass/?srsltid=AY6E962Qio5GhjNuBLJAFaV224eHt1jQRVkTbPmvCuD2lCnROrgc0va_&usg=AOvVaw3zy5disTErMKKHluX934HL",
+      "displayed_link": "https://www.udemy.com › course › mcp-masterclass",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAA7UlEQVR4AWP4TwMwQIaOGvrl5d-tKZ9XeXx8feM3dQw9PuHrHOH3CzU_ABGQsaf8y8_P_8g39OWV3_PlQMYByQ2Rn3YVfYaYDiRv7_pJpqHX1v-AmAI34tm5XyscPgIFj3Z_JdPQK6u-QzVjind-HfZJ6ujRowUFBRUVFciCU6dOBQquWLGCTEOXLl3KAAbIgv7-_kCRhoYGMg0FOgfT0NDQUCobOmqop6cnxFDykxTEUCADInLv3j2ICDBhkJ_4GWAgLi4OmDzh3C9fvpBv6MuXL2VkZBhQwdWrV6mQTU-fPr0UDIDhMIzqqFFDAUfsdt6zPZyZAAAAAElFTkSuQmCC.png",
+      "snippet": "Explore how the model context protocol lets large language models access external information through tools and prompts. Break down model, context, and protocol ...",
+      "snippet_highlighted_words": [
+        "model context protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Explore how the model context protocol lets large language models access external information through tools and prompts. Break down model, context, and protocol ...",
+          "source_info_link": "https://www.udemy.com/course/mcp-masterclass/?srsltid=AY6E962Qio5GhjNuBLJAFaV224eHt1jQRVkTbPmvCuD2lCnROrgc0va_",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAA7UlEQVR4AWP4TwMwQIaOGvrl5d-tKZ9XeXx8feM3dQw9PuHrHOH3CzU_ABGQsaf8y8_P_8g39OWV3_PlQMYByQ2Rn3YVfYaYDiRv7_pJpqHX1v-AmAI34tm5XyscPgIFj3Z_JdPQK6u-QzVjind-HfZJ6ujRowUFBRUVFciCU6dOBQquWLGCTEOXLl3KAAbIgv7-_kCRhoYGMg0FOgfT0NDQUCobOmqop6cnxFDykxTEUCADInLv3j2ICDBhkJ_4GWAgLi4OmDzh3C9fvpBv6MuXL2VkZBhQwdWrV6mQTU-fPr0UDIDhMIzqqFFDAUfsdt6zPZyZAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cm5odHRwczovL3d3dy51ZGVteS5jb20vY291cnNlL21jcC1tYXN0ZXJjbGFzcy8_c3JzbHRpZD1BWTZFOTYyUWlvNUdoak51QkxKQUZhVjIyNGVIdDFqUVJWa1RiUG12Q3VEMmxDblJPcmdjMHZhXxIEGgIIABqKAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaDQgBEgl1ZGVteS5jb21yAHoAgkDXAggAEAAYACAAKgwKBW1vZGVsFZB6gUAqDgoHY29udGV4dBVjUoJAKg8KCHByb3RvY29sFZk8g0AyLWh0dHBzOi8vd3d3LnVkZW15LmNvbS9jb3Vyc2UvbWNwLW1hc3RlcmNsYXNzLzo8VGhlIENvbXBsZXRlIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApIE1hc3RlcmNsYXNzQrABRXhwbG9yZSBob3cgdGhlIDxiPm1vZGVsIGNvbnRleHQgcHJvdG9jb2w8L2I-IGxldHMgbGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzIGFjY2VzcyBleHRlcm5hbCBpbmZvcm1hdGlvbiB0aHJvdWdoIHRvb2xzIGFuZCBwcm9tcHRzLiBCcmVhayBkb3duIG1vZGVsLCBjb250ZXh0LCBhbmQgcHJvdG9jb2wmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cm5odHRwczovL3d3dy51ZGVteS5jb20vY291cnNlL21jcC1tYXN0ZXJjbGFzcy8_c3JzbHRpZD1BWTZFOTYyUWlvNUdoak51QkxKQUZhVjIyNGVIdDFqUVJWa1RiUG12Q3VEMmxDblJPcmdjMHZhXxIEGgIIABqKAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaDQgBEgl1ZGVteS5jb21yAHoAgkDXAggAEAAYACAAKgwKBW1vZGVsFZB6gUAqDgoHY29udGV4dBVjUoJAKg8KCHByb3RvY29sFZk8g0AyLWh0dHBzOi8vd3d3LnVkZW15LmNvbS9jb3Vyc2UvbWNwLW1hc3RlcmNsYXNzLzo8VGhlIENvbXBsZXRlIDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApIE1hc3RlcmNsYXNzQrABRXhwbG9yZSBob3cgdGhlIDxiPm1vZGVsIGNvbnRleHQgcHJvdG9jb2w8L2I-IGxldHMgbGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzIGFjY2VzcyBleHRlcm5hbCBpbmZvcm1hdGlvbiB0aHJvdWdoIHRvb2xzIGFuZCBwcm9tcHRzLiBCcmVhayBkb3duIG1vZGVsLCBjb250ZXh0LCBhbmQgcHJvdG9jb2wmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "Udemy",
+      "read_more_link": "https://www.udemy.com/course/mcp-masterclass/?srsltid=AY6E962Qio5GhjNuBLJAFaV224eHt1jQRVkTbPmvCuD2lCnROrgc0va_#:~:text=MCP%20Deep%20Dive%20%2D%20Main"
+    },
+    {
+      "position": 7,
+      "title": "What Is MCP? Future of AI-Powered Enterprise Learning",
+      "link": "https://business.udemy.com/blog/what-is-mcp-ai-learning/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://business.udemy.com/blog/what-is-mcp-ai-learning/&usg=AOvVaw1mtgrQ6hNG3SJ3QIuYwHpa",
+      "displayed_link": "https://business.udemy.com › blog › what-is-mcp-ai-lear...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAqFBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAwcAAAAAAAAAAAAAAAAAAAAAAAAAAAAmDDaQLtCnNOk7E1QRBhpuI56_Pf_KQP-CKblUGnuxOPmZMeDXRP9gHo9SG3UAAADgR_8AAABDQ0OFhYWBgYFpaWleXl6kpKT___8fHx_39_fj4-OMjIz9_f0XFxfR0dHBwcEAAAAAAAAnJyfDw8P5sPIpAAAANnRSTlMAJ050jHlWNAtqxf7_1IIb95k-____________________rf-_____________________YOOzaVYrAAABNUlEQVR4AX2SBbKEMBAFH27BWXeXrOv9T_YFpqZW09hIY0nwiKYbpmnZDj7ien4gKsIoxhtWQu2K1MUTWii4X5HYeEAXTMBXC0zG7byo1TlhIxZEo9lqt1udXBA2CSE9tNtrt_vFn9JskFF9qUdZd9BuDQMx6rUHHSqNSyGhBzQnnTwoXzToC0IDYAti1A0oqg95OABMhYIEiBOhIoMtlHgwOJ7NF0EZLOcrLpowOV5LuSmDrdxxMX0Q9vJwLIOTPD8IhlowYasFD1qgFDLAVwmJC1xUwpgmiwRZCbvD-XGy-D-WUs7LAZNyTaUpSq5VdpR_xm3z58kZCbT6NUpXkthT4fK6qGd3-cdpxYPE8GhtZrNbwP0HnOvbUqHnM2YiHhnHeCW2QkFcUw0fcS5WakZe5oLBLz0MNjwCSAbOAAAAAElFTkSuQmCC.png",
+      "snippet": "The Model Context Protocol (MCP) is an open standard for AI systems to connect to and use external tools and data sources, enabling smarter, context-aware ...",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The Model Context Protocol (MCP) is an open standard for AI systems to connect to and use external tools and data sources, enabling smarter, context-aware ...",
+          "source_info_link": "https://business.udemy.com/blog/what-is-mcp-ai-learning/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAqFBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAwcAAAAAAAAAAAAAAAAAAAAAAAAAAAAmDDaQLtCnNOk7E1QRBhpuI56_Pf_KQP-CKblUGnuxOPmZMeDXRP9gHo9SG3UAAADgR_8AAABDQ0OFhYWBgYFpaWleXl6kpKT___8fHx_39_fj4-OMjIz9_f0XFxfR0dHBwcEAAAAAAAAnJyfDw8P5sPIpAAAANnRSTlMAJ050jHlWNAtqxf7_1IIb95k-____________________rf-_____________________YOOzaVYrAAABNUlEQVR4AX2SBbKEMBAFH27BWXeXrOv9T_YFpqZW09hIY0nwiKYbpmnZDj7ien4gKsIoxhtWQu2K1MUTWii4X5HYeEAXTMBXC0zG7byo1TlhIxZEo9lqt1udXBA2CSE9tNtrt_vFn9JskFF9qUdZd9BuDQMx6rUHHSqNSyGhBzQnnTwoXzToC0IDYAti1A0oqg95OABMhYIEiBOhIoMtlHgwOJ7NF0EZLOcrLpowOV5LuSmDrdxxMX0Q9vJwLIOTPD8IhlowYasFD1qgFDLAVwmJC1xUwpgmiwRZCbvD-XGy-D-WUs7LAZNyTaUpSq5VdpR_xm3z58kZCbT6NUpXkthT4fK6qGd3-cdpxYPE8GhtZrNbwP0HnOvbUqHnM2YiHhnHeCW2QkFcUw0fcS5WakZe5oLBLz0MNjwCSAbOAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL2J1c2luZXNzLnVkZW15LmNvbS9ibG9nL3doYXQtaXMtbWNwLWFpLWxlYXJuaW5nLxIEGgIIABr5AhIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDVAggAEAAYACAAKgwKBW1vZGVsFZGMjD8qDgoHY29udGV4dBWi_bM_Kg8KCHByb3RvY29sFckphT8yOGh0dHBzOi8vYnVzaW5lc3MudWRlbXkuY29tL2Jsb2cvd2hhdC1pcy1tY3AtYWktbGVhcm5pbmcvOjVXaGF0IElzIE1DUD8gRnV0dXJlIG9mIEFJLVBvd2VyZWQgRW50ZXJwcmlzZSBMZWFybmluZ0KqAVRoZSA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiAoTUNQKSBpcyBhbiBvcGVuIHN0YW5kYXJkIGZvciBBSSBzeXN0ZW1zIHRvIGNvbm5lY3QgdG8gYW5kIHVzZSBleHRlcm5hbCB0b29scyBhbmQgZGF0YSBzb3VyY2VzLCBlbmFibGluZyBzbWFydGVyLCBjb250ZXh0LWF3YXJlJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjhodHRwczovL2J1c2luZXNzLnVkZW15LmNvbS9ibG9nL3doYXQtaXMtbWNwLWFpLWxlYXJuaW5nLxIEGgIIABr5AhIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDVAggAEAAYACAAKgwKBW1vZGVsFZGMjD8qDgoHY29udGV4dBWi_bM_Kg8KCHByb3RvY29sFckphT8yOGh0dHBzOi8vYnVzaW5lc3MudWRlbXkuY29tL2Jsb2cvd2hhdC1pcy1tY3AtYWktbGVhcm5pbmcvOjVXaGF0IElzIE1DUD8gRnV0dXJlIG9mIEFJLVBvd2VyZWQgRW50ZXJwcmlzZSBMZWFybmluZ0KqAVRoZSA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiAoTUNQKSBpcyBhbiBvcGVuIHN0YW5kYXJkIGZvciBBSSBzeXN0ZW1zIHRvIGNvbm5lY3QgdG8gYW5kIHVzZSBleHRlcm5hbCB0b29scyBhbmQgZGF0YSBzb3VyY2VzLCBlbmFibGluZyBzbWFydGVyLCBjb250ZXh0LWF3YXJlJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Udemy Business",
+      "read_more_link": "https://business.udemy.com/blog/what-is-mcp-ai-learning/#:~:text=The%20Model%20Context%20Protocol%20(MCP),in%20the%20flow%20of%20work."
+    },
+    {
+      "position": 8,
+      "title": "Model Context Protocol (MCP) and A2A for Smarter AI Agents",
+      "link": "https://www.udemy.com/course/mcp-and-a2a-ai-agents/?srsltid=AY6E961A5hQy2WpM8HNIAfKBdvQ1ARJ2tmF7XOFzjmcjNDtpkSwzd8Py",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.udemy.com/course/mcp-and-a2a-ai-agents/?srsltid=AY6E961A5hQy2WpM8HNIAfKBdvQ1ARJ2tmF7XOFzjmcjNDtpkSwzd8Py&usg=AOvVaw2g19cEUWTNGvJF_l8ET9pg",
+      "displayed_link": "https://www.udemy.com › course",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAA7UlEQVR4AWP4TwMwQIaOGvrl5d-tKZ9XeXx8feM3dQw9PuHrHOH3CzU_ABGQsaf8y8_P_8g39OWV3_PlQMYByQ2Rn3YVfYaYDiRv7_pJpqHX1v-AmAI34tm5XyscPgIFj3Z_JdPQK6u-QzVjind-HfZJ6ujRowUFBRUVFciCU6dOBQquWLGCTEOXLl3KAAbIgv7-_kCRhoYGMg0FOgfT0NDQUCobOmqop6cnxFDykxTEUCADInLv3j2ICDBhkJ_4GWAgLi4OmDzh3C9fvpBv6MuXL2VkZBhQwdWrV6mQTU-fPr0UDIDhMIzqqFFDAUfsdt6zPZyZAAAAAElFTkSuQmCC.png",
+      "snippet": "Model Context Protocol (MCP) follows a specific architecture called host-client-server. This lecture is about the overal architecture and the role of Client.",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Model Context Protocol (MCP) follows a specific architecture called host-client-server. This lecture is about the overal architecture and the role of Client.",
+          "source_info_link": "https://www.udemy.com/course/mcp-and-a2a-ai-agents/?srsltid=AY6E961A5hQy2WpM8HNIAfKBdvQ1ARJ2tmF7XOFzjmcjNDtpkSwzd8Py",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAA7UlEQVR4AWP4TwMwQIaOGvrl5d-tKZ9XeXx8feM3dQw9PuHrHOH3CzU_ABGQsaf8y8_P_8g39OWV3_PlQMYByQ2Rn3YVfYaYDiRv7_pJpqHX1v-AmAI34tm5XyscPgIFj3Z_JdPQK6u-QzVjind-HfZJ6ujRowUFBRUVFciCU6dOBQquWLGCTEOXLl3KAAbIgv7-_kCRhoYGMg0FOgfT0NDQUCobOmqop6cnxFDykxTEUCADInLv3j2ICDBhkJ_4GWAgLi4OmDzh3C9fvpBv6MuXL2VkZBhQwdWrV6mQTU-fPr0UDIDhMIzqqFFDAUfsdt6zPZyZAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CnRodHRwczovL3d3dy51ZGVteS5jb20vY291cnNlL21jcC1hbmQtYTJhLWFpLWFnZW50cy8_c3JzbHRpZD1BWTZFOTYxQTVoUXkyV3BNOEhOSUFmS0JkdlExQVJKMnRtRjdYT0Z6am1jak5EdHBrU3d6ZDhQeRIEGgIIABqHAxIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWg0IARIJdWRlbXkuY29tcgB6AIJA1gIIABAAGAAgACoMCgVtb2RlbBXAzYRAKg4KB2NvbnRleHQVTxaKQCoPCghwcm90b2NvbBXwxo5AMjNodHRwczovL3d3dy51ZGVteS5jb20vY291cnNlL21jcC1hbmQtYTJhLWFpLWFnZW50cy86QTxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApIGFuZCBBMkEgZm9yIFNtYXJ0ZXIgQUkgQWdlbnRzQqQBPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gKE1DUCkgZm9sbG93cyBhIHNwZWNpZmljIGFyY2hpdGVjdHVyZSBjYWxsZWQgaG9zdC1jbGllbnQtc2VydmVyLiBUaGlzIGxlY3R1cmUgaXMgYWJvdXQgdGhlIG92ZXJhbCBhcmNoaXRlY3R1cmUgYW5kIHRoZSByb2xlIG9mIENsaWVudC4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CnRodHRwczovL3d3dy51ZGVteS5jb20vY291cnNlL21jcC1hbmQtYTJhLWFpLWFnZW50cy8_c3JzbHRpZD1BWTZFOTYxQTVoUXkyV3BNOEhOSUFmS0JkdlExQVJKMnRtRjdYT0Z6am1jak5EdHBrU3d6ZDhQeRIEGgIIABqHAxIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWg0IARIJdWRlbXkuY29tcgB6AIJA1gIIABAAGAAgACoMCgVtb2RlbBXAzYRAKg4KB2NvbnRleHQVTxaKQCoPCghwcm90b2NvbBXwxo5AMjNodHRwczovL3d3dy51ZGVteS5jb20vY291cnNlL21jcC1hbmQtYTJhLWFpLWFnZW50cy86QTxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApIGFuZCBBMkEgZm9yIFNtYXJ0ZXIgQUkgQWdlbnRzQqQBPGI-TW9kZWwgQ29udGV4dCBQcm90b2NvbDwvYj4gKE1DUCkgZm9sbG93cyBhIHNwZWNpZmljIGFyY2hpdGVjdHVyZSBjYWxsZWQgaG9zdC1jbGllbnQtc2VydmVyLiBUaGlzIGxlY3R1cmUgaXMgYWJvdXQgdGhlIG92ZXJhbCBhcmNoaXRlY3R1cmUgYW5kIHRoZSByb2xlIG9mIENsaWVudC4iAhABSABYAGgA",
+      "source": "Udemy",
+      "read_more_link": "https://www.udemy.com/course/mcp-and-a2a-ai-agents/?srsltid=AY6E961A5hQy2WpM8HNIAfKBdvQ1ARJ2tmF7XOFzjmcjNDtpkSwzd8Py#:~:text=Coding%20MCP%20Servers%20and%20Clients"
+    },
+    {
+      "position": 9,
+      "title": "Model Context Protocol – Fundamentals to Advanced Use",
+      "link": "https://www.coursera.org/learn/packt-model-context-protocol-unlocked-from-fundamentals-to-advanced-pmy6s",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.coursera.org/learn/packt-model-context-protocol-unlocked-from-fundamentals-to-advanced-pmy6s&usg=AOvVaw0-PL9LCcnhLQbPRVgy6okK",
+      "displayed_link": "https://www.coursera.org › ... › Software Development",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAASFBMVEVHcEwAVdEAVdIAVdIAVtIAVtIAVtEAVdIAVtIAVNIAVdEAVdIATtE8dNmSr-jA0vKpwO1cid7R3_b____p8ft5neMYYtUAVtL6HGzKAAAAGHRSTlMAPYbE5_-GYOn_H9f______________4aQDE9oAAABDklEQVR4AX2ThQKDQAxDD-kgcIr-_5-OpnMh8z0uVdxDVd20Im1zqdynul4ElKDv3tAwCgV9QWQcXhxxIzzIL9WDiUF4Cvx1owNo6X2IKaVc4OluzqOxMM2mZSUdmaexlcCU6aw59-rhyxORCtBrNgo3M8xrpHkSMKddLXzm9eIPxXkqnvXUroFWuBxs8moGX-BZNRrX6kfQg8WzO6yEsHV6nuksG4TCIeukE3mFRHxXetjK01ZFW6p9T4hsDR7kjavpy1LSZqUska7Y701Y7k2wLxtsMD1-tM-D7WPjgffGs0PdY2R4GVmxkZ0MWwZC5mTeFJFUnwvGF4Xq52pS4_C51A99LDW9L3Y77E_HK7GiGZc4uDZkAAAAAElFTkSuQmCC.png",
+      "snippet": "Model Context Protocol (MCP) is a framework that allows AI applications and large language models (LLMs) to connect with external tools, data sources, and ...",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Model Context Protocol (MCP) is a framework that allows AI applications and large language models (LLMs) to connect with external tools, data sources, and ...",
+          "source_info_link": "https://www.coursera.org/learn/packt-model-context-protocol-unlocked-from-fundamentals-to-advanced-pmy6s",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAASFBMVEVHcEwAVdEAVdIAVdIAVtIAVtIAVtEAVdIAVtIAVNIAVdEAVdIATtE8dNmSr-jA0vKpwO1cid7R3_b____p8ft5neMYYtUAVtL6HGzKAAAAGHRSTlMAPYbE5_-GYOn_H9f______________4aQDE9oAAABDklEQVR4AX2ThQKDQAxDD-kgcIr-_5-OpnMh8z0uVdxDVd20Im1zqdynul4ElKDv3tAwCgV9QWQcXhxxIzzIL9WDiUF4Cvx1owNo6X2IKaVc4OluzqOxMM2mZSUdmaexlcCU6aw59-rhyxORCtBrNgo3M8xrpHkSMKddLXzm9eIPxXkqnvXUroFWuBxs8moGX-BZNRrX6kfQg8WzO6yEsHV6nuksG4TCIeukE3mFRHxXetjK01ZFW6p9T4hsDR7kjavpy1LSZqUska7Y701Y7k2wLxtsMD1-tM-D7WPjgffGs0PdY2R4GVmxkZ0MWwZC5mTeFJFUnwvGF4Xq52pS4_C51A99LDW9L3Y77E_HK7GiGZc4uDZkAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmhodHRwczovL3d3dy5jb3Vyc2VyYS5vcmcvbGVhcm4vcGFja3QtbW9kZWwtY29udGV4dC1wcm90b2NvbC11bmxvY2tlZC1mcm9tLWZ1bmRhbWVudGFscy10by1hZHZhbmNlZC1wbXk2cxIEGgIIABqyAxIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCOAwgAEAAYACAAKgwKBW1vZGVsFaAtnkAqDgoHY29udGV4dBV8z55AKg8KCHByb3RvY29sFZ5toUAyaGh0dHBzOi8vd3d3LmNvdXJzZXJhLm9yZy9sZWFybi9wYWNrdC1tb2RlbC1jb250ZXh0LXByb3RvY29sLXVubG9ja2VkLWZyb20tZnVuZGFtZW50YWxzLXRvLWFkdmFuY2VkLXBteTZzOj48Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiDigJMgRnVuZGFtZW50YWxzIHRvIEFkdmFuY2VkIFVzZUKqATxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApIGlzIGEgZnJhbWV3b3JrIHRoYXQgYWxsb3dzIEFJIGFwcGxpY2F0aW9ucyBhbmQgbGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzIChMTE1zKSB0byBjb25uZWN0IHdpdGggZXh0ZXJuYWwgdG9vbHMsIGRhdGEgc291cmNlcywgYW5kJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmhodHRwczovL3d3dy5jb3Vyc2VyYS5vcmcvbGVhcm4vcGFja3QtbW9kZWwtY29udGV4dC1wcm90b2NvbC11bmxvY2tlZC1mcm9tLWZ1bmRhbWVudGFscy10by1hZHZhbmNlZC1wbXk2cxIEGgIIABqyAxIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCOAwgAEAAYACAAKgwKBW1vZGVsFaAtnkAqDgoHY29udGV4dBV8z55AKg8KCHByb3RvY29sFZ5toUAyaGh0dHBzOi8vd3d3LmNvdXJzZXJhLm9yZy9sZWFybi9wYWNrdC1tb2RlbC1jb250ZXh0LXByb3RvY29sLXVubG9ja2VkLWZyb20tZnVuZGFtZW50YWxzLXRvLWFkdmFuY2VkLXBteTZzOj48Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiDigJMgRnVuZGFtZW50YWxzIHRvIEFkdmFuY2VkIFVzZUKqATxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IChNQ1ApIGlzIGEgZnJhbWV3b3JrIHRoYXQgYWxsb3dzIEFJIGFwcGxpY2F0aW9ucyBhbmQgbGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzIChMTE1zKSB0byBjb25uZWN0IHdpdGggZXh0ZXJuYWwgdG9vbHMsIGRhdGEgc291cmNlcywgYW5kJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Coursera",
+      "read_more_link": "https://www.coursera.org/learn/packt-model-context-protocol-unlocked-from-fundamentals-to-advanced-pmy6s#:~:text=What%20is%20this%20course%20about%3F"
+    },
+    {
+      "position": 10,
+      "title": "OWASP MCP Top 10: Model Context Protocol AI Security Pro",
+      "link": "https://www.udemy.com/course/owasp-mcp-top-10-model-context-protocol-ai-security-pro/?srsltid=AY6E960uBPTxidjNqj-d00WhdvtMFzGcDWKxKAj4K9TFCygjRkPrZOkx",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.udemy.com/course/owasp-mcp-top-10-model-context-protocol-ai-security-pro/?srsltid=AY6E960uBPTxidjNqj-d00WhdvtMFzGcDWKxKAj4K9TFCygjRkPrZOkx&usg=AOvVaw2dWUzmJqDtomrHr93yfYdX",
+      "displayed_link": "https://www.udemy.com › course › owasp-mcp-top-10-...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAA7UlEQVR4AWP4TwMwQIaOGvrl5d-tKZ9XeXx8feM3dQw9PuHrHOH3CzU_ABGQsaf8y8_P_8g39OWV3_PlQMYByQ2Rn3YVfYaYDiRv7_pJpqHX1v-AmAI34tm5XyscPgIFj3Z_JdPQK6u-QzVjind-HfZJ6ujRowUFBRUVFciCU6dOBQquWLGCTEOXLl3KAAbIgv7-_kCRhoYGMg0FOgfT0NDQUCobOmqop6cnxFDykxTEUCADInLv3j2ICDBhkJ_4GWAgLi4OmDzh3C9fvpBv6MuXL2VkZBhQwdWrV6mQTU-fPr0UDIDhMIzqqFFDAUfsdt6zPZyZAAAAAElFTkSuQmCC.png",
+      "snippet": "Master the OWASP MCP Top 10 — find, exploit, and fix Model Context Protocol vulnerabilities before attackers do. Created byACHRAF ER-RAYA.",
+      "snippet_highlighted_words": [
+        "Model Context Protocol"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Master the OWASP MCP Top 10 — find, exploit, and fix Model Context Protocol vulnerabilities before attackers do. Created byACHRAF ER-RAYA.",
+          "source_info_link": "https://www.udemy.com/course/owasp-mcp-top-10-model-context-protocol-ai-security-pro/?srsltid=AY6E960uBPTxidjNqj-d00WhdvtMFzGcDWKxKAj4K9TFCygjRkPrZOkx",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAA7UlEQVR4AWP4TwMwQIaOGvrl5d-tKZ9XeXx8feM3dQw9PuHrHOH3CzU_ABGQsaf8y8_P_8g39OWV3_PlQMYByQ2Rn3YVfYaYDiRv7_pJpqHX1v-AmAI34tm5XyscPgIFj3Z_JdPQK6u-QzVjind-HfZJ6ujRowUFBRUVFciCU6dOBQquWLGCTEOXLl3KAAbIgv7-_kCRhoYGMg0FOgfT0NDQUCobOmqop6cnxFDykxTEUCADInLv3j2ICDBhkJ_4GWAgLi4OmDzh3C9fvpBv6MuXL2VkZBhQwdWrV6mQTU-fPr0UDIDhMIzqqFFDAUfsdt6zPZyZAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpYBaHR0cHM6Ly93d3cudWRlbXkuY29tL2NvdXJzZS9vd2FzcC1tY3AtdG9wLTEwLW1vZGVsLWNvbnRleHQtcHJvdG9jb2wtYWktc2VjdXJpdHktcHJvLz9zcnNsdGlkPUFZNkU5NjB1QlBUeGlkak5xai1kMDBXaGR2dE1GekdjRFdLeEtBajRLOVRGQ3lnalJrUHJaT2t4EgQaAggAGpYDEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaDQgBEgl1ZGVteS5jb21yAHoAgkDlAggAEAAYACAAKgwKBW1vZGVsFbjOlUAqDgoHY29udGV4dBXlpZFAKg8KCHByb3RvY29sFbSakEAyVWh0dHBzOi8vd3d3LnVkZW15LmNvbS9jb3Vyc2Uvb3dhc3AtbWNwLXRvcC0xMC1tb2RlbC1jb250ZXh0LXByb3RvY29sLWFpLXNlY3VyaXR5LXByby86P09XQVNQIE1DUCBUb3AgMTA6IDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IEFJIFNlY3VyaXR5IFByb0KTAU1hc3RlciB0aGUgT1dBU1AgTUNQIFRvcCAxMCDigJQgZmluZCwgZXhwbG9pdCwgYW5kIGZpeCA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiB2dWxuZXJhYmlsaXRpZXMgYmVmb3JlIGF0dGFja2VycyBkby4gQ3JlYXRlZCBieUFDSFJBRiBFUi1SQVlBLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpYBaHR0cHM6Ly93d3cudWRlbXkuY29tL2NvdXJzZS9vd2FzcC1tY3AtdG9wLTEwLW1vZGVsLWNvbnRleHQtcHJvdG9jb2wtYWktc2VjdXJpdHktcHJvLz9zcnNsdGlkPUFZNkU5NjB1QlBUeGlkak5xai1kMDBXaGR2dE1GekdjRFdLeEtBajRLOVRGQ3lnalJrUHJaT2t4EgQaAggAGpYDEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaDQgBEgl1ZGVteS5jb21yAHoAgkDlAggAEAAYACAAKgwKBW1vZGVsFbjOlUAqDgoHY29udGV4dBXlpZFAKg8KCHByb3RvY29sFbSakEAyVWh0dHBzOi8vd3d3LnVkZW15LmNvbS9jb3Vyc2Uvb3dhc3AtbWNwLXRvcC0xMC1tb2RlbC1jb250ZXh0LXByb3RvY29sLWFpLXNlY3VyaXR5LXByby86P09XQVNQIE1DUCBUb3AgMTA6IDxiPk1vZGVsIENvbnRleHQgUHJvdG9jb2w8L2I-IEFJIFNlY3VyaXR5IFByb0KTAU1hc3RlciB0aGUgT1dBU1AgTUNQIFRvcCAxMCDigJQgZmluZCwgZXhwbG9pdCwgYW5kIGZpeCA8Yj5Nb2RlbCBDb250ZXh0IFByb3RvY29sPC9iPiB2dWxuZXJhYmlsaXRpZXMgYmVmb3JlIGF0dGFja2VycyBkby4gQ3JlYXRlZCBieUFDSFJBRiBFUi1SQVlBLiICEAFIAFgAaAA",
+      "source": "Udemy",
+      "read_more_link": "https://www.udemy.com/course/owasp-mcp-top-10-model-context-protocol-ai-security-pro/?srsltid=AY6E960uBPTxidjNqj-d00WhdvtMFzGcDWKxKAj4K9TFCygjRkPrZOkx#:~:text=Master%20the%20OWASP%20MCP%20Top,Created%20byACHRAF%20ER%2DRAYA"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=(site:udemy.com+OR+site:coursera.org)+%22Model+Context+Protocol%22&sca_esv=b385ad63739656f9&gl=us&hl=en&sxsrf=AKL5yDhMu6SeB41LV0Q2x507B_anu4adLw:1796063456361&ei=4MANa_XPFYfVwN4P6LKiiAM&start=10&sa=N&sstk=AYl2yk-cLXFCwb3QDm-aH_jkokMgXv2pHGRQqUx4y_V8904nNZ3FEcOsxKcT8BTRrvxML6Ktob074xQQnYJ_YCyPwlgyaxHuNxzOGA&ved=2ahUKEwj1v73iqbCYAxWHKtAFHWiZCDEQ8NMDegQIQxAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=(site:udemy.com+OR+site:coursera.org)+%22Model+Context+Protocol%22&sca_esv=b385ad63739656f9&gl=us&hl=en&sxsrf=AKL5yDhMu6SeB41LV0Q2x507B_anu4adLw:1796063456361&ei=4MANa_XPFYfVwN4P6LKiiAM&start=10&sa=N&sstk=AYl2yk-cLXFCwb3QDm-aH_jkokMgXv2pHGRQqUx4y_V8904nNZ3FEcOsxKcT8BTRrvxML6Ktob074xQQnYJ_YCyPwlgyaxHuNxzOGA&ved=2ahUKEwj1v73iqbCYAxWHKtAFHWiZCDEQ8tMDegQIQxAE",
+      "3": "https://www.google.com/search?q=(site:udemy.com+OR+site:coursera.org)+%22Model+Context+Protocol%22&sca_esv=b385ad63739656f9&gl=us&hl=en&sxsrf=AKL5yDhMu6SeB41LV0Q2x507B_anu4adLw:1796063456361&ei=4MANa_XPFYfVwN4P6LKiiAM&start=20&sa=N&sstk=AYl2yk-cLXFCwb3QDm-aH_jkokMgXv2pHGRQqUx4y_V8904nNZ3FEcOsxKcT8BTRrvxML6Ktob074xQQnYJ_YCyPwlgyaxHuNxzOGA&ved=2ahUKEwj1v73iqbCYAxWHKtAFHWiZCDEQ8tMDegQIQxAG",
+      "4": "https://www.google.com/search?q=(site:udemy.com+OR+site:coursera.org)+%22Model+Context+Protocol%22&sca_esv=b385ad63739656f9&gl=us&hl=en&sxsrf=AKL5yDhMu6SeB41LV0Q2x507B_anu4adLw:1796063456361&ei=4MANa_XPFYfVwN4P6LKiiAM&start=30&sa=N&sstk=AYl2yk-cLXFCwb3QDm-aH_jkokMgXv2pHGRQqUx4y_V8904nNZ3FEcOsxKcT8BTRrvxML6Ktob074xQQnYJ_YCyPwlgyaxHuNxzOGA&ved=2ahUKEwj1v73iqbCYAxWHKtAFHWiZCDEQ8tMDegQIQxAI",
+      "5": "https://www.google.com/search?q=(site:udemy.com+OR+site:coursera.org)+%22Model+Context+Protocol%22&sca_esv=b385ad63739656f9&gl=us&hl=en&sxsrf=AKL5yDhMu6SeB41LV0Q2x507B_anu4adLw:1796063456361&ei=4MANa_XPFYfVwN4P6LKiiAM&start=40&sa=N&sstk=AYl2yk-cLXFCwb3QDm-aH_jkokMgXv2pHGRQqUx4y_V8904nNZ3FEcOsxKcT8BTRrvxML6Ktob074xQQnYJ_YCyPwlgyaxHuNxzOGA&ved=2ahUKEwj1v73iqbCYAxWHKtAFHWiZCDEQ8tMDegQIQxAK",
+      "6": "https://www.google.com/search?q=(site:udemy.com+OR+site:coursera.org)+%22Model+Context+Protocol%22&sca_esv=b385ad63739656f9&gl=us&hl=en&sxsrf=AKL5yDhMu6SeB41LV0Q2x507B_anu4adLw:1796063456361&ei=4MANa_XPFYfVwN4P6LKiiAM&start=50&sa=N&sstk=AYl2yk-cLXFCwb3QDm-aH_jkokMgXv2pHGRQqUx4y_V8904nNZ3FEcOsxKcT8BTRrvxML6Ktob074xQQnYJ_YCyPwlgyaxHuNxzOGA&ved=2ahUKEwj1v73iqbCYAxWHKtAFHWiZCDEQ8tMDegQIQxAM",
+      "7": "https://www.google.com/search?q=(site:udemy.com+OR+site:coursera.org)+%22Model+Context+Protocol%22&sca_esv=b385ad63739656f9&gl=us&hl=en&sxsrf=AKL5yDhMu6SeB41LV0Q2x507B_anu4adLw:1796063456361&ei=4MANa_XPFYfVwN4P6LKiiAM&start=60&sa=N&sstk=AYl2yk-cLXFCwb3QDm-aH_jkokMgXv2pHGRQqUx4y_V8904nNZ3FEcOsxKcT8BTRrvxML6Ktob074xQQnYJ_YCyPwlgyaxHuNxzOGA&ved=2ahUKEwj1v73iqbCYAxWHKtAFHWiZCDEQ8tMDegQIQxAO",
+      "8": "https://www.google.com/search?q=(site:udemy.com+OR+site:coursera.org)+%22Model+Context+Protocol%22&sca_esv=b385ad63739656f9&gl=us&hl=en&sxsrf=AKL5yDhMu6SeB41LV0Q2x507B_anu4adLw:1796063456361&ei=4MANa_XPFYfVwN4P6LKiiAM&start=70&sa=N&sstk=AYl2yk-cLXFCwb3QDm-aH_jkokMgXv2pHGRQqUx4y_V8904nNZ3FEcOsxKcT8BTRrvxML6Ktob074xQQnYJ_YCyPwlgyaxHuNxzOGA&ved=2ahUKEwj1v73iqbCYAxWHKtAFHWiZCDEQ8tMDegQIQxAQ",
+      "9": "https://www.google.com/search?q=(site:udemy.com+OR+site:coursera.org)+%22Model+Context+Protocol%22&sca_esv=b385ad63739656f9&gl=us&hl=en&sxsrf=AKL5yDhMu6SeB41LV0Q2x507B_anu4adLw:1796063456361&ei=4MANa_XPFYfVwN4P6LKiiAM&start=80&sa=N&sstk=AYl2yk-cLXFCwb3QDm-aH_jkokMgXv2pHGRQqUx4y_V8904nNZ3FEcOsxKcT8BTRrvxML6Ktob074xQQnYJ_YCyPwlgyaxHuNxzOGA&ved=2ahUKEwj1v73iqbCYAxWHKtAFHWiZCDEQ8tMDegQIQxAS",
+      "10": "https://www.google.com/search?q=(site:udemy.com+OR+site:coursera.org)+%22Model+Context+Protocol%22&sca_esv=b385ad63739656f9&gl=us&hl=en&sxsrf=AKL5yDhMu6SeB41LV0Q2x507B_anu4adLw:1796063456361&ei=4MANa_XPFYfVwN4P6LKiiAM&start=90&sa=N&sstk=AYl2yk-cLXFCwb3QDm-aH_jkokMgXv2pHGRQqUx4y_V8904nNZ3FEcOsxKcT8BTRrvxML6Ktob074xQQnYJ_YCyPwlgyaxHuNxzOGA&ved=2ahUKEwj1v73iqbCYAxWHKtAFHWiZCDEQ8tMDegQIQxAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%28site%3Audemy.com+OR+site%3Acoursera.org%29+%22Model+Context+Protocol%22&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%28site%3Audemy.com+OR+site%3Acoursera.org%29+%22Model+Context+Protocol%22&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%28site%3Audemy.com+OR+site%3Acoursera.org%29+%22Model+Context+Protocol%22&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%28site%3Audemy.com+OR+site%3Acoursera.org%29+%22Model+Context+Protocol%22&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%28site%3Audemy.com+OR+site%3Acoursera.org%29+%22Model+Context+Protocol%22&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%28site%3Audemy.com+OR+site%3Acoursera.org%29+%22Model+Context+Protocol%22&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%28site%3Audemy.com+OR+site%3Acoursera.org%29+%22Model+Context+Protocol%22&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%28site%3Audemy.com+OR+site%3Acoursera.org%29+%22Model+Context+Protocol%22&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%28site%3Audemy.com+OR+site%3Acoursera.org%29+%22Model+Context+Protocol%22&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%28site%3Audemy.com+OR+site%3Acoursera.org%29+%22Model+Context+Protocol%22&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%28site%3Audemy.com+OR+site%3Acoursera.org%29+%22Model+Context+Protocol%22&start=90"
+    }
+  }
+}

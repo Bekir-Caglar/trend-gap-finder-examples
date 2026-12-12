@@ -1,0 +1,116 @@
+{
+  "search_metadata": {
+    "id": "6b1d1c8e04ec9d0c2fc3a345",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/zkGdTAvTt0Wty01QNdt7nt8Z2BzjYUU_kubkBNmF9MI/6b1d1c8e04ec9d0c2fc3a345.json",
+    "markdown_endpoint": "https://serpapi.com/searches/zkGdTAvTt0Wty01QNdt7nt8Z2BzjYUU_kubkBNmF9MI/6b1d1c8e04ec9d0c2fc3a345.md",
+    "created_at": "2026-12-12 10:06:06 UTC",
+    "processed_at": "2026-12-12 10:06:06 UTC",
+    "google_autocomplete_url": "https://www.google.com/complete/search?q=Rust+programming&gl=us&hl=en&client=chrome&dpr=1",
+    "raw_html_file": "https://serpapi.com/searches/zkGdTAvTt0Wty01QNdt7nt8Z2BzjYUU_kubkBNmF9MI/6b1d1c8e04ec9d0c2fc3a345.html",
+    "prettify_html_file": "https://serpapi.com/searches/zkGdTAvTt0Wty01QNdt7nt8Z2BzjYUU_kubkBNmF9MI/6b1d1c8e04ec9d0c2fc3a345.prettify",
+    "total_time_taken": 0.32
+  },
+  "search_parameters": {
+    "engine": "google_autocomplete",
+    "q": "Rust programming",
+    "gl": "us",
+    "hl": "en"
+  },
+  "search_information": {
+    "autocomplete_results_state": "Showing completion results."
+  },
+  "suggestions": [
+    {
+      "value": "rust programming language",
+      "relevance": 1250,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language"
+    },
+    {
+      "value": "rust programming language book",
+      "relevance": 601,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language+book"
+    },
+    {
+      "value": "rust programming language examples",
+      "relevance": 600,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language+examples"
+    },
+    {
+      "value": "rust programming book",
+      "relevance": 561,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+book"
+    },
+    {
+      "value": "rust programming language tutorial",
+      "relevance": 560,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language+tutorial"
+    },
+    {
+      "value": "rust programming language what is it used for",
+      "relevance": 559,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language+what+is+it+used+for"
+    },
+    {
+      "value": "rust programming language pros and cons",
+      "relevance": 558,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language+pros+and+cons"
+    },
+    {
+      "value": "rust programming language pdf",
+      "relevance": 557,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language+pdf"
+    },
+    {
+      "value": "rust programming jobs",
+      "relevance": 556,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+jobs"
+    },
+    {
+      "value": "rust programming language release date",
+      "relevance": 555,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language+release+date"
+    },
+    {
+      "value": "rust programming examples",
+      "relevance": 554,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+examples"
+    },
+    {
+      "value": "rust programming language download",
+      "relevance": 553,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language+download"
+    },
+    {
+      "value": "rust programming memes",
+      "relevance": 552,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+memes"
+    },
+    {
+      "value": "rust programming language vs python",
+      "relevance": 551,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+language+vs+python"
+    },
+    {
+      "value": "rust programming certification",
+      "relevance": 550,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=rust+programming+certification"
+    }
+  ],
+  "verbatim_relevance": 1300
+}

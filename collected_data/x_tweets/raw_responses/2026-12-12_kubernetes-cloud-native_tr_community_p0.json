@@ -1,0 +1,32 @@
+{
+  "search_metadata": {
+    "id": "6b1d1d5a1bd4f017b4f727f6",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/RH3CgvHYFBhb8Ke8LvE4AADvf78z01QJAocJBwE7vSA/6b1d1d5a1bd4f017b4f727f6.json",
+    "markdown_endpoint": "https://serpapi.com/searches/RH3CgvHYFBhb8Ke8LvE4AADvf78z01QJAocJBwE7vSA/6b1d1d5a1bd4f017b4f727f6.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/RH3CgvHYFBhb8Ke8LvE4AADvf78z01QJAocJBwE7vSA/6b1d1d5a1bd4f017b4f727f6.json_with_pixel_position",
+    "created_at": "2026-12-12 10:09:30 UTC",
+    "processed_at": "2026-12-12 10:09:30 UTC",
+    "google_url": "https://www.google.com/search?q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Kubernetes+DevOps%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&oq=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Kubernetes+DevOps%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&hl=tr&gl=tr&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/RH3CgvHYFBhb8Ke8LvE4AADvf78z01QJAocJBwE7vSA/6b1d1d5a1bd4f017b4f727f6.html",
+    "total_time_taken": 5.3
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "(site:x.com OR site:twitter.com) inurl:status \"Kubernetes DevOps\" (yapay zeka OR yazılım OR geliştirici OR rehber)",
+    "google_domain": "google.com",
+    "hl": "tr",
+    "gl": "tr",
+    "device": "desktop",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "(site:x.com OR site:twitter.com) inurl:status \"Kubernetes DevOps\" (yapay zeka OR yazılım OR geliştirici OR rehber)",
+    "total_results": 0,
+    "time_taken_displayed": 0.21,
+    "organic_results_state": "Fully empty",
+    "showing_results_for": "(site:x.com OR site:twitter.com) inurl:status Kubernetes DevOps (yapay zeka OR yazılım OR geliştirici OR rehber)",
+    "spelling_fix": "(site:x.com OR site:twitter.com) inurl:status Kubernetes DevOps (yapay zeka OR yazılım OR geliştirici OR rehber)"
+  },
+  "error": "Google hasn't returned any results for this query."
+}

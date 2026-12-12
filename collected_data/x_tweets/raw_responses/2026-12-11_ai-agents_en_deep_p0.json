@@ -1,0 +1,31 @@
+{
+  "search_metadata": {
+    "id": "6b1c14396aded66ce9030151",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/OHR280N7dY9eSefm28HU1VJ2q0-dz-YDf0JP573B7V4/6b1c14396aded66ce9030151.json",
+    "markdown_endpoint": "https://serpapi.com/searches/OHR280N7dY9eSefm28HU1VJ2q0-dz-YDf0JP573B7V4/6b1c14396aded66ce9030151.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/OHR280N7dY9eSefm28HU1VJ2q0-dz-YDf0JP573B7V4/6b1c14396aded66ce9030151.json_with_pixel_position",
+    "created_at": "2026-12-11 15:18:17 UTC",
+    "processed_at": "2026-12-11 15:18:17 UTC",
+    "google_url": "https://www.google.com/search?q=site%3Ax.com%2F%2A%2Fstatus+%22AI+Agents%22+%28open+source+OR+release+OR+benchmark+OR+SDK+OR+architecture+OR+github%29&oq=site%3Ax.com%2F%2A%2Fstatus+%22AI+Agents%22+%28open+source+OR+release+OR+benchmark+OR+SDK+OR+architecture+OR+github%29&hl=en&gl=us&tbs=qdr:m&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/OHR280N7dY9eSefm28HU1VJ2q0-dz-YDf0JP573B7V4/6b1c14396aded66ce9030151.html",
+    "total_time_taken": 20.46
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "site:x.com/*/status \"AI Agents\" (open source OR release OR benchmark OR SDK OR architecture OR github)",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop",
+    "tbs": "qdr:m",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "site:x.com/*/status \"AI Agents\" (open source OR release OR benchmark OR SDK OR architecture OR github)",
+    "total_results": 0,
+    "time_taken_displayed": 0.12,
+    "organic_results_state": "Fully empty"
+  },
+  "error": "Google hasn't returned any results for this query."
+}

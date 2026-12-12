@@ -1,0 +1,905 @@
+{
+  "search_metadata": {
+    "id": "6b1b17791b6c6e6c1e3f1857",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/DHu4FkFQn_RPxqVgGX38jf7kuNvL9SxVmgh7p_o9cvs/6b1b17791b6c6e6c1e3f1857.json",
+    "markdown_endpoint": "https://serpapi.com/searches/DHu4FkFQn_RPxqVgGX38jf7kuNvL9SxVmgh7p_o9cvs/6b1b17791b6c6e6c1e3f1857.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/DHu4FkFQn_RPxqVgGX38jf7kuNvL9SxVmgh7p_o9cvs/6b1b17791b6c6e6c1e3f1857.json_with_pixel_position",
+    "created_at": "2026-12-10 21:19:53 UTC",
+    "processed_at": "2026-12-10 21:19:53 UTC",
+    "google_url": "https://www.google.com/search?q=%22Large+Language+Models%22+tutorial&oq=%22Large+Language+Models%22+tutorial&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/DHu4FkFQn_RPxqVgGX38jf7kuNvL9SxVmgh7p_o9cvs/6b1b17791b6c6e6c1e3f1857.html",
+    "total_time_taken": 0.9
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "\"Large Language Models\" tutorial",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "\"Large Language Models\" tutorial",
+    "total_results": 1100000,
+    "time_taken_displayed": 0.28,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "[1hr Talk] Intro to Large Language Models",
+      "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "thumbnail": "https://serpapi.com/searches/6b1b17791b6c6e6c1e3f1857/images/TbF1BdQIrvhpUj_Mbh_-zreTSyzLoIcxKh3MJwBB8i0.jpg",
+      "channel": "Andrej Karpathy",
+      "duration": "59:48",
+      "platform": "YouTube",
+      "date": "Nov 22, 2023",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Intro: Large Language Model (LLM) talk",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=0"
+        },
+        {
+          "time": "00:20",
+          "title": "LLM Inference",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=20"
+        },
+        {
+          "time": "04:17",
+          "title": "LLM Training",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=257"
+        },
+        {
+          "time": "08:58",
+          "title": "LLM dreams",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=538"
+        },
+        {
+          "time": "11:22",
+          "title": "How do they work?",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=682"
+        },
+        {
+          "time": "14:14",
+          "title": "Finetuning into an Assistant",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=854"
+        },
+        {
+          "time": "17:52",
+          "title": "Summary so far",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=1072"
+        },
+        {
+          "time": "21:05",
+          "title": "Appendix: Comparisons, Labeling docs, RLHF, Synthetic data, Leaderboard",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=1265"
+        },
+        {
+          "time": "25:43",
+          "title": "LLM Scaling Laws",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=1543"
+        },
+        {
+          "time": "27:43",
+          "title": "Tool Use (Browser, Calculator, Interpreter, DALL-E)",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=1663"
+        },
+        {
+          "time": "33:32",
+          "title": "Multimodality (Vision, Audio)",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=2012"
+        },
+        {
+          "time": "35:00",
+          "title": "Thinking, System 1/2",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=2100"
+        },
+        {
+          "time": "38:02",
+          "title": "Self-improvement, LLM AlphaGo",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=2282"
+        },
+        {
+          "time": "40:45",
+          "title": "LLM Customization, GPTs store",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=2445"
+        },
+        {
+          "time": "42:15",
+          "title": "LLM OS",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=2535"
+        },
+        {
+          "time": "45:43",
+          "title": "LLM Security Intro",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=2743"
+        },
+        {
+          "time": "46:14",
+          "title": "Jailbreaks",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=2774"
+        },
+        {
+          "time": "51:30",
+          "title": "Prompt Injection",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=3090"
+        },
+        {
+          "time": "56:23",
+          "title": "Data poisoning",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=3383"
+        },
+        {
+          "time": "58:37",
+          "title": "LLM Security conclusions",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=3517"
+        },
+        {
+          "time": "59:23",
+          "title": "Outro",
+          "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g&t=3563"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Introduction to Large Language Models (LLM's)",
+      "link": "https://www.youtube.com/watch?v=zf5FKTnl5_k",
+      "thumbnail": "https://serpapi.com/searches/6b1b17791b6c6e6c1e3f1857/images/6pKS8O0Rgw_-XYfivn-SNN7NKXYbfrB_es0FD_5s-aA.jpg",
+      "channel": "Zero To Mastery",
+      "duration": "28:32",
+      "platform": "YouTube",
+      "date": "May 6, 2024",
+      "key_moments": [
+        {
+          "time": "02:21",
+          "title": "Natural Language Processing",
+          "link": "https://www.youtube.com/watch?v=zf5FKTnl5_k&t=141"
+        },
+        {
+          "time": "04:42",
+          "title": "Large Language Models",
+          "link": "https://www.youtube.com/watch?v=zf5FKTnl5_k&t=282"
+        },
+        {
+          "time": "04:57",
+          "title": "Large Language Models Why Are They Large",
+          "link": "https://www.youtube.com/watch?v=zf5FKTnl5_k&t=297"
+        },
+        {
+          "time": "06:14",
+          "title": "Highlevel Overview",
+          "link": "https://www.youtube.com/watch?v=zf5FKTnl5_k&t=374"
+        },
+        {
+          "time": "06:38",
+          "title": "Difference between the Model and the Chatbot",
+          "link": "https://www.youtube.com/watch?v=zf5FKTnl5_k&t=398"
+        },
+        {
+          "time": "11:17",
+          "title": "Tokenizer",
+          "link": "https://www.youtube.com/watch?v=zf5FKTnl5_k&t=677"
+        },
+        {
+          "time": "18:25",
+          "title": "Probabilities",
+          "link": "https://www.youtube.com/watch?v=zf5FKTnl5_k&t=1105"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Large Language Models Explained! How LLMs Work for ...",
+      "link": "https://www.youtube.com/watch?v=RhPKBmeYNuI",
+      "thumbnail": "https://serpapi.com/searches/6b1b17791b6c6e6c1e3f1857/images/6wTqDlQOKGxG1sA8KEIfsRYjSRL3Mm54yvsewGivcrw.jpg",
+      "channel": "The Data and AI Guy",
+      "duration": "19:15",
+      "platform": "YouTube",
+      "date": "Feb 21, 2025",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRYjuA7CEwGkpTDqVHZqQNDIvTA3PuDKCVi4g",
+      "key_moments": [
+        {
+          "time": "00:09",
+          "title": "Large Language Models",
+          "link": "https://www.youtube.com/watch?v=RhPKBmeYNuI&t=9"
+        },
+        {
+          "time": "04:00",
+          "title": "Response Accuracy Scores",
+          "link": "https://www.youtube.com/watch?v=RhPKBmeYNuI&t=240"
+        },
+        {
+          "time": "05:22",
+          "title": "Code Generation",
+          "link": "https://www.youtube.com/watch?v=RhPKBmeYNuI&t=322"
+        },
+        {
+          "time": "07:16",
+          "title": "Transformer Architecture",
+          "link": "https://www.youtube.com/watch?v=RhPKBmeYNuI&t=436"
+        },
+        {
+          "time": "10:49",
+          "title": "History of Large Language Learning Models",
+          "link": "https://www.youtube.com/watch?v=RhPKBmeYNuI&t=649"
+        },
+        {
+          "time": "11:47",
+          "title": "Neural Networks",
+          "link": "https://www.youtube.com/watch?v=RhPKBmeYNuI&t=707"
+        },
+        {
+          "time": "13:44",
+          "title": "Predictions for the Future",
+          "link": "https://www.youtube.com/watch?v=RhPKBmeYNuI&t=824"
+        },
+        {
+          "time": "14:43",
+          "title": "Ai Expanding beyond Text",
+          "link": "https://www.youtube.com/watch?v=RhPKBmeYNuI&t=883"
+        },
+        {
+          "time": "15:54",
+          "title": "Key Players",
+          "link": "https://www.youtube.com/watch?v=RhPKBmeYNuI&t=954"
+        }
+      ]
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Is LLM difficult to learn?",
+      "type": "ai_overview",
+      "page_token": "YWGykHicHdBLboJAAADQ9BRddO9S5WdTE9MEYUBSNAzzATZmHBAMA0N10gGXPUtXPUwP0NM06TvC-_wSl779fcgapYbberHQWs9rKWtRzbnsFuw29XzBmRAnxtv16nllvJ75xr9pdyu1m2Do56IUNCMOuzcY0sEse9cpQUOLUNpsKQbsOwYJfEUwDE40maqw6fftGOREnPeWsJNpucRgPzKzeKfU8RCKdmUIridr6MqsVhw7gnggzIymjwGQaQfeGGmNRGAVU6kpbezUA9ucvnSpJVBm1RMOo0MBXJ0YzeqQRQTdcydtR5OL6A2CnQW9OAUmSXMzag4hSBASI_PcBBK3z1MDxT64B5fITX1bQ1QGyB9jDKSdo-KWLeGlQiIpQ0iLO9SQqhVEEM7O_GNjzf7HNsdzp9bDVdbf_FoxVZVHpn7ap8fpD-gQfoU",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=YWGykHicHdBLboJAAADQ9BRddO9S5WdTE9MEYUBSNAzzATZmHBAMA0N10gGXPUtXPUwP0NM06TvC-_wSl779fcgapYbberHQWs9rKWtRzbnsFuw29XzBmRAnxtv16nllvJ75xr9pdyu1m2Do56IUNCMOuzcY0sEse9cpQUOLUNpsKQbsOwYJfEUwDE40maqw6fftGOREnPeWsJNpucRgPzKzeKfU8RCKdmUIridr6MqsVhw7gnggzIymjwGQaQfeGGmNRGAVU6kpbezUA9ucvnSpJVBm1RMOo0MBXJ0YzeqQRQTdcydtR5OL6A2CnQW9OAUmSXMzag4hSBASI_PcBBK3z1MDxT64B5fITX1bQ1QGyB9jDKSdo-KWLeGlQiIpQ0iLO9SQqhVEEM7O_GNjzf7HNsdzp9bDVdbf_FoxVZVHpn7ap8fpD-gQfoU",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGRYVjZja1ZKUVVWNFRFcDFkMHczVTA0M1VXVlNUVWhuUmxWVmMwMW1kRkk1VEVWMmJYVnZhbFJzWlhsVk5sWnllR1ZtUld4NVIwRkdWSGx4YjBSRFVXMTJSRmxNWDNaNVQxbzVRMHh3YkRKbFNUZFRWakpJUkdOUVVSSVhaVkpqWW1FNGNWQk5PWEZvTUZCRlVHZGhMVk13UVhNYUlrRklUakJGTjBnM1YxTTBNRmhtYTBGRk56RmhkRzFLY3paWE5qZzJUM1ExVDJjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoNXNZWEpuWlNCc1lXNW5kV0ZuWlNCdGIyUmxiSE1nZEhWMGIzSnBZV3dRQUgxcnBDa18iLCJxdWVzdGlvbiI6IklzIExMTSBkaWZmaWN1bHQgdG8gbGVhcm4/IiwibGsiOiJHaGxwY3lCc2JHMGdaR2xtWm1samRXeDBJSFJ2SUd4bFlYSnUiLCJicyI6ImMtT3k1Skx5TEZidzhmRlZTTWxNUzh0TUxzMHBVU2pKVjhoSlRTektzemVTbHBMTUxGYkl5Y25GSXN0bHppVUoxSnFiZzFXbmxKUkVKZzVKa0VibnhEd0ZUd2dYcENnZlNGWXE1SmRETkNZREpUT3hTSExaY3NsNDVKY3JwT1FEOVJhWEpCYVZRQlJsNXFXRGZHQnZKQ3NsblFHUnowU1hCX3BCZ0JFQSIsImlkIjoiZmNfZVJjYmE4cVBNOXFoMFBFUGdhLVMwQXNfOCJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGRYVjZja1ZKUVVWNFRFcDFkMHczVTA0M1VXVlNUVWhuUmxWVmMwMW1kRkk1VEVWMmJYVnZhbFJzWlhsVk5sWnllR1ZtUld4NVIwRkdWSGx4YjBSRFVXMTJSRmxNWDNaNVQxbzVRMHh3YkRKbFNUZFRWakpJUkdOUVVSSVhaVkpqWW1FNGNWQk5PWEZvTUZCRlVHZGhMVk13UVhNYUlrRklUakJGTjBnM1YxTTBNRmhtYTBGRk56RmhkRzFLY3paWE5qZzJUM1ExVDJjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoNXNZWEpuWlNCc1lXNW5kV0ZuWlNCdGIyUmxiSE1nZEhWMGIzSnBZV3dRQUgxcnBDa18iLCJxdWVzdGlvbiI6IklzIExMTSBkaWZmaWN1bHQgdG8gbGVhcm4%2FIiwibGsiOiJHaGxwY3lCc2JHMGdaR2xtWm1samRXeDBJSFJ2SUd4bFlYSnUiLCJicyI6ImMtT3k1Skx5TEZidzhmRlZTTWxNUzh0TUxzMHBVU2pKVjhoSlRTektzemVTbHBMTUxGYkl5Y25GSXN0bHppVUoxSnFiZzFXbmxKUkVKZzVKa0VibnhEd0ZUd2dYcENnZlNGWXE1SmRETkNZREpUT3hTSExaY3NsNDVKY3JwT1FEOVJhWEpCYVZRQlJsNXFXRGZHQnZKQ3NsblFHUnowU1hCX3BCZ0JFQSIsImlkIjoiZmNfZVJjYmE4cVBNOXFoMFBFUGdhLVMwQXNfOCJ9"
+    },
+    {
+      "question": "Is ml difficult to learn?",
+      "type": "ai_overview",
+      "page_token": "Rwo2QnicHdBNboJAGADQ9BRddO9SQSuNJqYJykBp0Qwz8yGzMTCg6Aw_kVHEZc_SVQ_TA_Q0TfqO8D6_1LGSvw_bQuumnY9GXdcND3V9UPlQ1OUoaftKjESiVJoIObdeLPN1LxZO29nLurMxC51YZSqSJsGVf4FViCCabrDhb5hrvgtkL8kdTzFkVs4KCAzerCuIBWoijpAFZVZBqWkYZZyUszY62ZfcaVxsFDei7DZXCkDOAMvZVSifEqbXdJsV3ECrNCruAQs9Yb51kRtoMPRSRLxMt7gPZeMB83uYQMC9sE3GNyu4rydrySmmnKdMEDQGEo_9YuMhTKm6JSsbh2BXMTFp4KC7e_Rt4jx3Ic283DX3OZu1sWITUvKPxCtQiopTYPpnUoHcsGk12IvrYjL4H1vs9qWeN-f68C3OeaLzbJfoH_n02P8Bl85_yQ",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Rwo2QnicHdBNboJAGADQ9BRddO9SQSuNJqYJykBp0Qwz8yGzMTCg6Aw_kVHEZc_SVQ_TA_Q0TfqO8D6_1LGSvw_bQuumnY9GXdcND3V9UPlQ1OUoaftKjESiVJoIObdeLPN1LxZO29nLurMxC51YZSqSJsGVf4FViCCabrDhb5hrvgtkL8kdTzFkVs4KCAzerCuIBWoijpAFZVZBqWkYZZyUszY62ZfcaVxsFDei7DZXCkDOAMvZVSifEqbXdJsV3ECrNCruAQs9Yb51kRtoMPRSRLxMt7gPZeMB83uYQMC9sE3GNyu4rydrySmmnKdMEDQGEo_9YuMhTKm6JSsbh2BXMTFp4KC7e_Rt4jx3Ic283DX3OZu1sWITUvKPxCtQiopTYPpnUoHcsGk12IvrYjL4H1vs9qWeN-f68C3OeaLzbJfoH_n02P8Bl85_yQ",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGRYVjZja1ZKUVVWNFRFcDFkMHczVTA0M1VXVlNUVWhuUmxWVmMwMW1kRkk1VEVWMmJYVnZhbFJzWlhsVk5sWnllR1ZtUld4NVIwRkdWSGx4YjBSRFVXMTJSRmxNWDNaNVQxbzVRMHh3YkRKbFNUZFRWakpJUkdOUVVSSVhaVkpqWW1FNGNWQk5PWEZvTUZCRlVHZGhMVk13UVhNYUlrRklUakJGTjBnM1YxTTBNRmhtYTBGRk56RmhkRzFLY3paWE5qZzJUM1ExVDJjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoNXNZWEpuWlNCc1lXNW5kV0ZuWlNCdGIyUmxiSE1nZEhWMGIzSnBZV3dRQUgxcnBDa18iLCJxdWVzdGlvbiI6IklzIG1sIGRpZmZpY3VsdCB0byBsZWFybj8iLCJsayI6IkdoaHBjeUJ0YkNCa2FXWm1hV04xYkhRZ2RHOGdiR1ZoY200IiwiYnMiOiJjLU95NUpMeUxGYnc4ZkZWU01sTVM4dE1MczBwVVNqSlY4aEpUU3pLc3plU2xwTE1MRmJJeWNuRklzdGx6aVVKMUpxYmcxV25sSlJFSmc1SmtFYm54RHdGVHdnWHBDZ2ZTRllxNUpkRE5DWURKVE94U0hMWmNzbDQ1SmNycE9RRDlSYVhKQmFWUUJSbDVxV0RmR0J2SkNzbG5RR1J6MFNYQl9wQmdCRUEiLCJpZCI6ImZjX2VSY2JhOHFQTTlxaDBQRVBnYS1TMEFzXzgifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGRYVjZja1ZKUVVWNFRFcDFkMHczVTA0M1VXVlNUVWhuUmxWVmMwMW1kRkk1VEVWMmJYVnZhbFJzWlhsVk5sWnllR1ZtUld4NVIwRkdWSGx4YjBSRFVXMTJSRmxNWDNaNVQxbzVRMHh3YkRKbFNUZFRWakpJUkdOUVVSSVhaVkpqWW1FNGNWQk5PWEZvTUZCRlVHZGhMVk13UVhNYUlrRklUakJGTjBnM1YxTTBNRmhtYTBGRk56RmhkRzFLY3paWE5qZzJUM1ExVDJjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoNXNZWEpuWlNCc1lXNW5kV0ZuWlNCdGIyUmxiSE1nZEhWMGIzSnBZV3dRQUgxcnBDa18iLCJxdWVzdGlvbiI6IklzIG1sIGRpZmZpY3VsdCB0byBsZWFybj8iLCJsayI6IkdoaHBjeUJ0YkNCa2FXWm1hV04xYkhRZ2RHOGdiR1ZoY200IiwiYnMiOiJjLU95NUpMeUxGYnc4ZkZWU01sTVM4dE1MczBwVVNqSlY4aEpUU3pLc3plU2xwTE1MRmJJeWNuRklzdGx6aVVKMUpxYmcxV25sSlJFSmc1SmtFYm54RHdGVHdnWHBDZ2ZTRllxNUpkRE5DWURKVE94U0hMWmNzbDQ1SmNycE9RRDlSYVhKQmFWUUJSbDVxV0RmR0J2SkNzbG5RR1J6MFNYQl9wQmdCRUEiLCJpZCI6ImZjX2VSY2JhOHFQTTlxaDBQRVBnYS1TMEFzXzgifQ%3D%3D"
+    },
+    {
+      "question": "Can I learn ml on my own?",
+      "type": "ai_overview",
+      "page_token": "o7CR73icHdDNboIwAADg7Cl22N2jCqibJmYJQmUklLW05ediSquiLWCkGcpxz7LTHmYPsKdZsu8Rvs8vfWrU70NWGXPpVpNJ3_fjY9se9X4s2nrCu3sjJoJrXXKhVovnhfV6EGu_691N27uIYj_XUqeqirJpYUcBY2yqE1RfhpjBaxrAM3IuJJrCnCmsShqZIqhmvAlrZIF3QdymBAXEZziPt9TEqZznDax4JhHxlBHn3IgM3yILxmX2NlAgN2WjF4VedsTzB5oiK_YNQ_RlVjq4o4DapL6F2ZRtuFU40F5qrCpPstaWWhe4xldSVwidjwmwWZLbYRUHABGib9xzEWZukycWiXwwbE-hm_izHhMZMCc8SVBEcgBa0pmdbOWJKZNTCj2RAls2lTs6iI-1M_ofW-8OtVldru3xW1z33Ozljpsf9fR4_wNu439E",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=o7CR73icHdDNboIwAADg7Cl22N2jCqibJmYJQmUklLW05ediSquiLWCkGcpxz7LTHmYPsKdZsu8Rvs8vfWrU70NWGXPpVpNJ3_fjY9se9X4s2nrCu3sjJoJrXXKhVovnhfV6EGu_691N27uIYj_XUqeqirJpYUcBY2yqE1RfhpjBaxrAM3IuJJrCnCmsShqZIqhmvAlrZIF3QdymBAXEZziPt9TEqZznDax4JhHxlBHn3IgM3yILxmX2NlAgN2WjF4VedsTzB5oiK_YNQ_RlVjq4o4DapL6F2ZRtuFU40F5qrCpPstaWWhe4xldSVwidjwmwWZLbYRUHABGib9xzEWZukycWiXwwbE-hm_izHhMZMCc8SVBEcgBa0pmdbOWJKZNTCj2RAls2lTs6iI-1M_ofW-8OtVldru3xW1z33Ozljpsf9fR4_wNu439E",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGRYVjZja1ZKUVVWNFRFcDFkMHczVTA0M1VXVlNUVWhuUmxWVmMwMW1kRkk1VEVWMmJYVnZhbFJzWlhsVk5sWnllR1ZtUld4NVIwRkdWSGx4YjBSRFVXMTJSRmxNWDNaNVQxbzVRMHh3YkRKbFNUZFRWakpJUkdOUVVSSVhaVkpqWW1FNGNWQk5PWEZvTUZCRlVHZGhMVk13UVhNYUlrRklUakJGTjBnM1YxTTBNRmhtYTBGRk56RmhkRzFLY3paWE5qZzJUM1ExVDJjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoNXNZWEpuWlNCc1lXNW5kV0ZuWlNCdGIyUmxiSE1nZEhWMGIzSnBZV3dRQUgxcnBDa18iLCJxdWVzdGlvbiI6IkNhbiBJIGxlYXJuIG1sIG9uIG15IG93bj8iLCJsayI6IkdoaGpZVzRnYVNCc1pXRnliaUJ0YkNCdmJpQnRlU0J2ZDI0IiwiYnMiOiJjLU95NUpMeUxGYnc4ZkZWU01sTVM4dE1MczBwVVNqSlY4aEpUU3pLc3plU2xwTE1MRmJJeWNuRklzdGx6aVVKMUpxYmcxV25sSlJFSmc1SmtFYm54RHdGVHdnWHBDZ2ZTRllxNUpkRE5DWURKVE94U0hMWmNzbDQ1SmNycE9RRDlSYVhKQmFWUUJSbDVxV0RmR0J2SkNzbG5RR1J6MFNYQl9wQmdCRUEiLCJpZCI6ImZjX2VSY2JhOHFQTTlxaDBQRVBnYS1TMEFzXzgifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGRYVjZja1ZKUVVWNFRFcDFkMHczVTA0M1VXVlNUVWhuUmxWVmMwMW1kRkk1VEVWMmJYVnZhbFJzWlhsVk5sWnllR1ZtUld4NVIwRkdWSGx4YjBSRFVXMTJSRmxNWDNaNVQxbzVRMHh3YkRKbFNUZFRWakpJUkdOUVVSSVhaVkpqWW1FNGNWQk5PWEZvTUZCRlVHZGhMVk13UVhNYUlrRklUakJGTjBnM1YxTTBNRmhtYTBGRk56RmhkRzFLY3paWE5qZzJUM1ExVDJjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoNXNZWEpuWlNCc1lXNW5kV0ZuWlNCdGIyUmxiSE1nZEhWMGIzSnBZV3dRQUgxcnBDa18iLCJxdWVzdGlvbiI6IkNhbiBJIGxlYXJuIG1sIG9uIG15IG93bj8iLCJsayI6IkdoaGpZVzRnYVNCc1pXRnliaUJ0YkNCdmJpQnRlU0J2ZDI0IiwiYnMiOiJjLU95NUpMeUxGYnc4ZkZWU01sTVM4dE1MczBwVVNqSlY4aEpUU3pLc3plU2xwTE1MRmJJeWNuRklzdGx6aVVKMUpxYmcxV25sSlJFSmc1SmtFYm54RHdGVHdnWHBDZ2ZTRllxNUpkRE5DWURKVE94U0hMWmNzbDQ1SmNycE9RRDlSYVhKQmFWUUJSbDVxV0RmR0J2SkNzbG5RR1J6MFNYQl9wQmdCRUEiLCJpZCI6ImZjX2VSY2JhOHFQTTlxaDBQRVBnYS1TMEFzXzgifQ%3D%3D"
+    },
+    {
+      "question": "How do I start learning LLM?",
+      "type": "ai_overview",
+      "page_token": "16gdGXicHdDBboIwAADQ7Ct22N2jrlVcNDFL0BYl0gUoLXgxtUXrWgSFiHLct-y0j9kH7Gu27P5O7-PTHk_m5yHVTVPV08Ggbdv-oSwPNu_LshiI-n6SAyms3QlppuOXMXjdyxmqW3detm6YRCizynLGog23rTTZPexYt6M-lRin0rOjhCon42DJLF5nRd3sEuYFgHBlAM2NTaR3g8xrNIXISSFAjFcb-azPCleIF5OOpTYKinooIALJUI-DjiDC_HlufZ8gfVxze00MiGlKjFhoTD0SCOMf83fThZw5osDjyDhaJRVPoaaEBo5KVzGGLM6gr9-WOKTU3sTCDSPmnrIY0ADhzjv6boxGbUTVSsHJVXXuJsD4FgKX7f488RoilhLGz_gs2GbY28vrbNj7H5tt90UzrS7l4UtectHkaiuab_P0eP8FnUx-_w",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=16gdGXicHdDBboIwAADQ7Ct22N2jrlVcNDFL0BYl0gUoLXgxtUXrWgSFiHLct-y0j9kH7Gu27P5O7-PTHk_m5yHVTVPV08Ggbdv-oSwPNu_LshiI-n6SAyms3QlppuOXMXjdyxmqW3detm6YRCizynLGog23rTTZPexYt6M-lRin0rOjhCon42DJLF5nRd3sEuYFgHBlAM2NTaR3g8xrNIXISSFAjFcb-azPCleIF5OOpTYKinooIALJUI-DjiDC_HlufZ8gfVxze00MiGlKjFhoTD0SCOMf83fThZw5osDjyDhaJRVPoaaEBo5KVzGGLM6gr9-WOKTU3sTCDSPmnrIY0ADhzjv6boxGbUTVSsHJVXXuJsD4FgKX7f488RoilhLGz_gs2GbY28vrbNj7H5tt90UzrS7l4UtectHkaiuab_P0eP8FnUx-_w",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGRYVjZja1ZKUVVWNFRFcDFkMHczVTA0M1VXVlNUVWhuUmxWVmMwMW1kRkk1VEVWMmJYVnZhbFJzWlhsVk5sWnllR1ZtUld4NVIwRkdWSGx4YjBSRFVXMTJSRmxNWDNaNVQxbzVRMHh3YkRKbFNUZFRWakpJUkdOUVVSSVhaVkpqWW1FNGNWQk5PWEZvTUZCRlVHZGhMVk13UVhNYUlrRklUakJGTjBnM1YxTTBNRmhtYTBGRk56RmhkRzFLY3paWE5qZzJUM1ExVDJjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoNXNZWEpuWlNCc1lXNW5kV0ZuWlNCdGIyUmxiSE1nZEhWMGIzSnBZV3dRQUgxcnBDa18iLCJxdWVzdGlvbiI6IkhvdyBkbyBJIHN0YXJ0IGxlYXJuaW5nIExMTT8iLCJsayI6IkdodG9iM2NnWkc4Z2FTQnpkR0Z5ZENCc1pXRnlibWx1WnlCc2JHMCIsImJzIjoiYy1PeTVKTHlMRmJ3OGZGVlNNbE1TOHRNTHMwcFVTakpWOGhKVFN6S3N6ZVNscExNTEZiSXljbkZJc3RsemlVSjFKcWJnMVdubEpSRUpnNUprRWJueER3RlR3Z1hwQ2dmU0ZZcTVKZEROQ1lESlRPeFNITFpjc2w0NUpjcnBPUUQ5UmFYSkJhVlFCUmw1cVdEZkdCdkpDc2xuUUdSejBTWEJfcEJnQkVBIiwiaWQiOiJmY19lUmNiYThxUE05cWgwUEVQZ2EtUzBBc184In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGRYVjZja1ZKUVVWNFRFcDFkMHczVTA0M1VXVlNUVWhuUmxWVmMwMW1kRkk1VEVWMmJYVnZhbFJzWlhsVk5sWnllR1ZtUld4NVIwRkdWSGx4YjBSRFVXMTJSRmxNWDNaNVQxbzVRMHh3YkRKbFNUZFRWakpJUkdOUVVSSVhaVkpqWW1FNGNWQk5PWEZvTUZCRlVHZGhMVk13UVhNYUlrRklUakJGTjBnM1YxTTBNRmhtYTBGRk56RmhkRzFLY3paWE5qZzJUM1ExVDJjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoNXNZWEpuWlNCc1lXNW5kV0ZuWlNCdGIyUmxiSE1nZEhWMGIzSnBZV3dRQUgxcnBDa18iLCJxdWVzdGlvbiI6IkhvdyBkbyBJIHN0YXJ0IGxlYXJuaW5nIExMTT8iLCJsayI6IkdodG9iM2NnWkc4Z2FTQnpkR0Z5ZENCc1pXRnlibWx1WnlCc2JHMCIsImJzIjoiYy1PeTVKTHlMRmJ3OGZGVlNNbE1TOHRNTHMwcFVTakpWOGhKVFN6S3N6ZVNscExNTEZiSXljbkZJc3RsemlVSjFKcWJnMVdubEpSRUpnNUprRWJueER3RlR3Z1hwQ2dmU0ZZcTVKZEROQ1lESlRPeFNITFpjc2w0NUpjcnBPUUQ5UmFYSkJhVlFCUmw1cVdEZkdCdkpDc2xuUUdSejBTWEJfcEJnQkVBIiwiaWQiOiJmY19lUmNiYThxUE05cWgwUEVQZ2EtUzBBc184In0%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "A large language model (LLM) is a neural network trained on huge amounts of text to predict the next token in a sequence, which lets it write, summarize, translate, and answer questions. To learn how they work and build with them, [Highlight start] start with the core mechanics, move to hands-on courses, and practice adapting models to real tasks [Highlight end] .",
+        "snippet_highlighted_words": [
+          "[Highlight start] start with the core mechanics, move to hands-on courses, and practice adapting models to real tasks [Highlight end]"
+        ],
+        "reference_indexes": [
+          0,
+          2,
+          3,
+          8
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "1. How LLMs Work Under the Hood"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Tokens: Text is split into tokens (words, subwords, or characters) and mapped to numbers so the model can process them.",
+            "reference_indexes": [
+              0,
+              1,
+              7
+            ]
+          },
+          {
+            "snippet": "Transformers & Attention: Modern LLMs use the Transformer architecture and self-attention to weigh how words relate to one another across a sequence at once.",
+            "reference_indexes": [
+              0,
+              2,
+              8
+            ]
+          },
+          {
+            "snippet": "Pre-training & Post-training: Models first learn patterns and facts by predicting next tokens on massive text datasets (pre-training), then get tuned with supervised examples, preference alignment (like RLHF), or reinforcement learning to follow instructions or reason step by step.",
+            "reference_indexes": [
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "snippet": "Inference & Sampling: When you send a prompt, the model predicts probabilities for the next token one step at a time. Settings like temperature control how predictable or creative those choices are.",
+            "reference_indexes": [
+              1,
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. Step-by-Step Tutorials to Start"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Conceptual & Beginner Foundations: Check out Google's Machine Learning Crash Course for a clear breakdown of tokens, context, self-attention, fine-tuning, and distillation.",
+            "snippet_links": [
+              {
+                "text": "Google's Machine Learning Crash Course",
+                "link": "https://developers.google.com/machine-learning/crash-course/llm"
+              }
+            ],
+            "reference_indexes": [
+              0
+            ]
+          },
+          {
+            "snippet": "Full Curriculum & Code: GeeksforGeeks' Large Language Model Tutorial maps out deep learning basics, transformers, prompting, fine-tuning, RAG, and agents.",
+            "snippet_links": [
+              {
+                "text": "GeeksforGeeks' Large Language Model Tutorial",
+                "link": "https://www.geeksforgeeks.org/deep-learning/large-language-model-llm-tutorial/"
+              }
+            ],
+            "reference_indexes": [
+              8
+            ]
+          },
+          {
+            "snippet": "Hands-On Notebooks & Roadmaps: Explore mlabonne's LLM Course on GitHub for Colab notebooks and structured tracks covering fundamentals, model training/quantization, RAG, and deployment.",
+            "snippet_links": [
+              {
+                "text": "mlabonne's LLM Course on GitHub",
+                "link": "https://github.com/mlabonne/llm-course"
+              }
+            ],
+            "reference_indexes": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "3. Practical Ways to Build With LLMs"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Prompting: Start by giving clear instructions, context, and examples before changing any model weights.",
+            "reference_indexes": [
+              4,
+              5
+            ]
+          },
+          {
+            "snippet": "RAG (Retrieval-Augmented Generation): Connect a model to external documents or vector databases so it can pull fresh or private facts instead of relying only on memory.",
+            "reference_indexes": [
+              3,
+              8,
+              9
+            ]
+          },
+          {
+            "snippet": "Fine-Tuning: Adapt a model on domain-specific examples (using full fine-tuning or parameter-efficient methods like LoRA) when prompting and RAG aren't enough.",
+            "reference_indexes": [
+              6,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "These video tutorials walk through LLM fundamentals and hands-on training from scratch:"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Are you looking for beginner concepts, hands-on Python/Colab coding, or building apps with RAG and fine-tuning? Tell me your current coding experience and goal, and we can map out a concrete first project."
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Introduction to Large Language Models | Machine Learning",
+        "link": "https://developers.google.com/machine-learning/crash-course/llm",
+        "snippet": "# Introduction to Large Language Models | Machine Learning * What is a language model? N-gram language models * Context Recurrent neural networks * Exercise: Check...",
+        "source": "Google for Developers",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://developers.google.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 1,
+        "title": "Introduction to Large Language Models (LLM's)",
+        "link": "https://www.youtube.com/watch?t=619&v=zf5FKTnl5_k",
+        "snippet": "In this lesson, we will discuss tokens, which, at a basic level, can be thought of as words. However, the concept of a token is more nuanced, as LLMs like GPT unde...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3U0c4veQbyQxA4urSBIlDJFi8gNTk6nK9pDsoReuvun7sC_wfl6BmNypokQDSW5cds-yAqsKmYyeq7Z726roo7hpi9MtwDh9QITAa"
+      },
+      {
+        "index": 2,
+        "title": "LLM Fundamentals | Microsoft Learn",
+        "link": "https://learn.microsoft.com/en-us/agent-framework/journey/llm-fundamentals",
+        "snippet": "# large language models (LLMs) * Tip To see how text is tokenized, this is a useful online tokenizer provided by OpenAI. * Tip For intrigued readers, please refer ...",
+        "source": "Microsoft Learn",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://learn.microsoft.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 3,
+        "title": "GitHub - mlabonne/llm-course: Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks. · GitHub",
+        "link": "https://github.com/mlabonne/llm-course",
+        "snippet": "mlabonne/llm-course: Course to get into Large Language Models with roadmaps, Colab notebooks, and three parts: LLM Fundamentals (mathematics, Python, neural networ...",
+        "source": "GitHub",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://github.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMlK-voqlZF06Q-2yFMzOHW0AS7SXnbnzvhcGEtX_33dRFALnQ58bbNSsrpIrqglwflsjy12_YKJseADpcFHmi-mmJ9fziBqGAWuG4"
+      },
+      {
+        "index": 4,
+        "title": "What Are Large Language Models (LLMs)?",
+        "link": "https://www.ibm.com/think/topics/large-language-models",
+        "snippet": "# Using large language models Once trained, large language models work by responding to prompts by tokenizing the prompt, converting it into embeddings, and using ...",
+        "source": "IBM",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.ibm.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1ZU4wzs0HBdYaFrxIXXlxIe7V1YkBvCYFsskwlzjCAUU7IK7j2coOwKfk5Ua7nCXeoFA3JKcCKVtQHsszMGBQQTRwlWdbyIB2e2o9"
+      },
+      {
+        "index": 5,
+        "title": "Medium",
+        "link": "https://medium.com/data-science-at-microsoft/how-large-language-models-work-91c362f5b78f",
+        "snippet": "Large Language Models (LLMs): text-focused neural networks (above 1 billion neurons; ChatGPT at 176 billion neurons, GPT-4 over one trillion parameters) generating...",
+        "source": "Medium",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://medium.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ06lEuhbprU-VXz_TYayRYnRV_Q3QHtALth0mph2HGHKGeD9sf5pvjg_M4l76XpUKsu4IFR5I-1Y_8E-sDWyOmW1y1_m3sVILcI22d"
+      },
+      {
+        "index": 6,
+        "title": "Introduction to large language models",
+        "link": "https://www.youtube.com/watch?t=743&v=zizonToFXDs",
+        "snippet": "Tuning a model allows customization based on task examples. This involves adapting a model to new domains by training it on new data, such as legal or medical data...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShBhPxGWVYgYyQtqf-zF6HGLPeNuGZGVjiztDTvdxl12ay6RD2lriIiHdh7M0h7Rx7n-wKP0Z8I5YRI0i1r4arDkuPBWR0hvRMYNDs"
+      },
+      {
+        "index": 7,
+        "title": "Create a Large Language Model from Scratch with Python – Tutorial",
+        "link": "https://www.youtube.com/watch?t=739&v=UU1WVnMk4E8",
+        "snippet": "To begin building a biogram language model, a small dataset is needed. For this tutorial, the text of \"The Wizard of Oz\" will be downloaded from Project Gutenberg.",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRzX36pD6dI3phBhoywjkzek9qkwJUyS50--ZWxnGNU_pj27v3tRw5lMoZSiQsz2O6iE9XuOc6-bCLo3HOZTgZ3UXxwDg359kB0Wu3"
+      },
+      {
+        "index": 8,
+        "title": "Large Language Model (LLM) Tutorial - GeeksforGeeks",
+        "link": "https://www.geeksforgeeks.org/deep-learning/large-language-model-llm-tutorial/",
+        "snippet": "Large Language Models (LLMs): ML models trained on vast textual data for NLP tasks like text generation, sentiment analysis, summarisation. Core Curriculum: Founda...",
+        "source": "GeeksforGeeks",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.geeksforgeeks.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5C2yIRafl-1yRpi9DwoCcIIlj5L8xzILyDBGUa4juTy6uuqHvfgLRu1hytMlZyqkO-dAlgkU7JencuN5THGZk7ndpkhba2qSPPYnl"
+      },
+      {
+        "index": 9,
+        "title": "Large Language Models (LLMs) Tutorial - Nexla",
+        "link": "https://nexla.com/ai-infrastructure/llms/",
+        "snippet": "LLMs: A free multi-chapter in-depth tutorial | Nexla Multi-chapter guide Your Guide to Generative AI Infrastructure Large Language Models (LLMs) Tutorial Chapters ...",
+        "source": "Nexla",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://nexla.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbkAzbSmWve8rlbZwHUklOY7kuOmaVfdCdTG1b2mTw7UIpo9q7dJ0D6BNS7-XWsTHwCaS_i-SWHM6c3cH-xxV-yKzPZeY_IveriqTY"
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Introduction to Large Language Models | Machine Learning",
+      "link": "https://developers.google.com/machine-learning/crash-course/llm",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://developers.google.com/machine-learning/crash-course/llm&sa=U&ved=2ahUKEwiKsNuX4smYAxXaEDQIHYGXBLoQFnoECCEQAQ&usg=AOvVaw2sSGn86Dcgc9E_GC1uQeAz",
+      "displayed_link": "https://developers.google.com › crash-course › llm",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEVHcEz____________________6-_v____00MzqpJ3kjIHuuLTaSjPZQyjvvrnb3d7ifG_bUTvXOBbcWkbssKn8_Pz9_f3qkSr65cz1uSr1shr____51Y95oPKFp_Lp8Pf9_f74zHb2wEknc-w_fu7W4fsxdu5plvBLnVW61r6yx_bFrCo-mEeqzrDP48xEhdT4-PhurXRImk50prr09PW_2cKRvpX4-fk_1NRtAAAAOHRSTlMASZG_1P9bmf________8L________U______I_____-P___________________-p____bP__1K7ZPBUAAAEVSURBVHgBjZAFEoMwFAVrv0ZSd3fF9f436wuuM12cnSwktT-pN5qtVrNRL1ENimnkVJsytNOuQzk6Bdft9fu9bs4GTYlxBjgbpMtDEoz4OIBNeiQYJtERE6-n0wnno3TYb2Icn82J5r3AAeEWBJZszFeUZRFWV-sNm5VNZ4vrbr3ezAnsDz77I-63kCdcz-v1hQTXm8_1jvtThXxEMsqS4CnAyCAb_tBm_XpTyOdxexDoRFP5vl7yMXBzZPfBVAABRYb1x6pa-D9UE-gEDBNWNgxTNrXHgYCeWnhDfgETh2ylFr5mU1CWTSDLCglsiCRMc8c1DNchiqJpmyblUJ6n1RzNNEM91nN9WCvQ1r3TydPbtf_4AWLQIeTekR1qAAAAAElFTkSuQmCC.png",
+      "date": "Jan 9, 2026",
+      "snippet": "This course module provides an overview of language models and large language models (LLMs), covering concepts including tokens, n-grams, ...",
+      "snippet_highlighted_words": [
+        "large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This course module provides an overview of language models and large language models (LLMs), covering concepts including tokens, n-grams, ...",
+          "source_info_link": "https://developers.google.com/machine-learning/crash-course/llm",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEVHcEz____________________6-_v____00MzqpJ3kjIHuuLTaSjPZQyjvvrnb3d7ifG_bUTvXOBbcWkbssKn8_Pz9_f3qkSr65cz1uSr1shr____51Y95oPKFp_Lp8Pf9_f74zHb2wEknc-w_fu7W4fsxdu5plvBLnVW61r6yx_bFrCo-mEeqzrDP48xEhdT4-PhurXRImk50prr09PW_2cKRvpX4-fk_1NRtAAAAOHRSTlMASZG_1P9bmf________8L________U______I_____-P___________________-p____bP__1K7ZPBUAAAEVSURBVHgBjZAFEoMwFAVrv0ZSd3fF9f436wuuM12cnSwktT-pN5qtVrNRL1ENimnkVJsytNOuQzk6Bdft9fu9bs4GTYlxBjgbpMtDEoz4OIBNeiQYJtERE6-n0wnno3TYb2Icn82J5r3AAeEWBJZszFeUZRFWV-sNm5VNZ4vrbr3ezAnsDz77I-63kCdcz-v1hQTXm8_1jvtThXxEMsqS4CnAyCAb_tBm_XpTyOdxexDoRFP5vl7yMXBzZPfBVAABRYb1x6pa-D9UE-gEDBNWNgxTNrXHgYCeWnhDfgETh2ylFr5mU1CWTSDLCglsiCRMc8c1DNchiqJpmyblUJ6n1RzNNEM91nN9WCvQ1r3TydPbtf_4AWLQIeTekR1qAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cj9odHRwczovL2RldmVsb3BlcnMuZ29vZ2xlLmNvbS9tYWNoaW5lLWxlYXJuaW5nL2NyYXNoLWNvdXJzZS9sbG0SBBoCCAAa1QMSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCvAwgAEAAYACAAKgwKBWxhcmdlFdJNaUAqDwoIbGFuZ3VhZ2UV8GKHQCoNCgZtb2RlbHMVG6qGQCpZCgh0dXRvcmlhbBUAAAAAGgl0dXRvcmlhbHMaBWd1aWRlGgZsZXNzb24aC3dhbGt0aHJvdWdoGgVsZWFybhoHbGVzc29ucxoIdHJhaW5pbmcaB3lvdXR1YmUyP2h0dHBzOi8vZGV2ZWxvcGVycy5nb29nbGUuY29tL21hY2hpbmUtbGVhcm5pbmcvY3Jhc2gtY291cnNlL2xsbTo_SW50cm9kdWN0aW9uIHRvIDxiPkxhcmdlIExhbmd1YWdlIE1vZGVsczwvYj4gfCBNYWNoaW5lIExlYXJuaW5nQpkBVGhpcyBjb3Vyc2UgbW9kdWxlIHByb3ZpZGVzIGFuIG92ZXJ2aWV3IG9mIGxhbmd1YWdlIG1vZGVscyBhbmQgPGI-bGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPiAoTExNcyksIGNvdmVyaW5nIGNvbmNlcHRzIGluY2x1ZGluZyB0b2tlbnMsIG4tZ3JhbXMsJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cj9odHRwczovL2RldmVsb3BlcnMuZ29vZ2xlLmNvbS9tYWNoaW5lLWxlYXJuaW5nL2NyYXNoLWNvdXJzZS9sbG0SBBoCCAAa1QMSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCvAwgAEAAYACAAKgwKBWxhcmdlFdJNaUAqDwoIbGFuZ3VhZ2UV8GKHQCoNCgZtb2RlbHMVG6qGQCpZCgh0dXRvcmlhbBUAAAAAGgl0dXRvcmlhbHMaBWd1aWRlGgZsZXNzb24aC3dhbGt0aHJvdWdoGgVsZWFybhoHbGVzc29ucxoIdHJhaW5pbmcaB3lvdXR1YmUyP2h0dHBzOi8vZGV2ZWxvcGVycy5nb29nbGUuY29tL21hY2hpbmUtbGVhcm5pbmcvY3Jhc2gtY291cnNlL2xsbTo_SW50cm9kdWN0aW9uIHRvIDxiPkxhcmdlIExhbmd1YWdlIE1vZGVsczwvYj4gfCBNYWNoaW5lIExlYXJuaW5nQpkBVGhpcyBjb3Vyc2UgbW9kdWxlIHByb3ZpZGVzIGFuIG92ZXJ2aWV3IG9mIGxhbmd1YWdlIG1vZGVscyBhbmQgPGI-bGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPiAoTExNcyksIGNvdmVyaW5nIGNvbmNlcHRzIGluY2x1ZGluZyB0b2tlbnMsIG4tZ3JhbXMsJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Google for Developers"
+    },
+    {
+      "position": 2,
+      "title": "Large Language Model (LLM) Tutorial",
+      "link": "https://www.geeksforgeeks.org/deep-learning/large-language-model-llm-tutorial/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.geeksforgeeks.org/deep-learning/large-language-model-llm-tutorial/&sa=U&ved=2ahUKEwiKsNuX4smYAxXaEDQIHYGXBLoQFnoECCIQAQ&usg=AOvVaw335cmI91UNWjkCStszjHno",
+      "displayed_link": "https://www.geeksforgeeks.org › deep-learning › large-...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEwujUQvjUUujEUvjUUujUUujUUujUUvjUYvjUYvjUYujUUvjUUvjUYwi0MvjUYvjUaDgY7PAAAAEXRSTlMACRRIe7hrNKX_21qN6SD0zVxKFHYAAACqSURBVHgB3Y8FkgMgEASxlcGW_7_2sPPkAUmjXei4t8N7_0RCTETEclZkSZK7HhSbXJbUI43PaiejxHWgzVUFpqRh9R6V0levaD7C0pYS3C9kgAc0uIdUEIx_hRh4As9FQssHg-GHrEWF9kWYb9Z8pceBlYzR4o5bDZ1X2kUy6yvmQK5RmAzVBUKrRYoaTtCY10uGrTKOfEUKqQGg4rdwnpLZ_0zkfskr8gHhwgjM82lwXwAAAABJRU5ErkJggg.png",
+      "date": "Sep 24, 2026",
+      "snippet": "Covers the fundamental concepts needed to understand Large Language Models, including language models, foundation models, prompts and key LLM ...",
+      "snippet_highlighted_words": [
+        "Large Language Models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Covers the fundamental concepts needed to understand Large Language Models, including language models, foundation models, prompts and key LLM ...",
+          "source_info_link": "https://www.geeksforgeeks.org/deep-learning/large-language-model-llm-tutorial/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEwujUQvjUUujEUvjUUujUUujUUujUUvjUYvjUYvjUYujUUvjUUvjUYwi0MvjUYvjUaDgY7PAAAAEXRSTlMACRRIe7hrNKX_21qN6SD0zVxKFHYAAACqSURBVHgB3Y8FkgMgEASxlcGW_7_2sPPkAUmjXei4t8N7_0RCTETEclZkSZK7HhSbXJbUI43PaiejxHWgzVUFpqRh9R6V0levaD7C0pYS3C9kgAc0uIdUEIx_hRh4As9FQssHg-GHrEWF9kWYb9Z8pceBlYzR4o5bDZ1X2kUy6yvmQK5RmAzVBUKrRYoaTtCY10uGrTKOfEUKqQGg4rdwnpLZ_0zkfskr8gHhwgjM82lwXwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ck5odHRwczovL3d3dy5nZWVrc2ZvcmdlZWtzLm9yZy9kZWVwLWxlYXJuaW5nL2xhcmdlLWxhbmd1YWdlLW1vZGVsLWxsbS10dXRvcmlhbC8SBBoCCAAa4wMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkC9AwgAEAAYACAAKgwKBWxhcmdlFfLum0AqDwoIbGFuZ3VhZ2UV4Iy_QCoNCgZtb2RlbHMV-gBkQCpZCgh0dXRvcmlhbBXOsnpAGgl0dXRvcmlhbHMaBWd1aWRlGgZsZXNzb24aC3dhbGt0aHJvdWdoGgVsZWFybhoHbGVzc29ucxoIdHJhaW5pbmcaB3lvdXR1YmUyTmh0dHBzOi8vd3d3LmdlZWtzZm9yZ2Vla3Mub3JnL2RlZXAtbGVhcm5pbmcvbGFyZ2UtbGFuZ3VhZ2UtbW9kZWwtbGxtLXR1dG9yaWFsLzo6TGFyZ2UgTGFuZ3VhZ2UgTW9kZWwgKExMTSkgPGI-VHV0b3JpYWw8L2I-IC0gR2Vla3Nmb3JHZWVrc0KdAUNvdmVycyB0aGUgZnVuZGFtZW50YWwgY29uY2VwdHMgbmVlZGVkIHRvIHVuZGVyc3RhbmQgPGI-TGFyZ2UgTGFuZ3VhZ2UgTW9kZWxzPC9iPiwgaW5jbHVkaW5nIGxhbmd1YWdlIG1vZGVscywgZm91bmRhdGlvbiBtb2RlbHMsIHByb21wdHMgYW5kIGtleSBMTE0mbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ck5odHRwczovL3d3dy5nZWVrc2ZvcmdlZWtzLm9yZy9kZWVwLWxlYXJuaW5nL2xhcmdlLWxhbmd1YWdlLW1vZGVsLWxsbS10dXRvcmlhbC8SBBoCCAAa4wMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkC9AwgAEAAYACAAKgwKBWxhcmdlFfLum0AqDwoIbGFuZ3VhZ2UV4Iy_QCoNCgZtb2RlbHMV-gBkQCpZCgh0dXRvcmlhbBXOsnpAGgl0dXRvcmlhbHMaBWd1aWRlGgZsZXNzb24aC3dhbGt0aHJvdWdoGgVsZWFybhoHbGVzc29ucxoIdHJhaW5pbmcaB3lvdXR1YmUyTmh0dHBzOi8vd3d3LmdlZWtzZm9yZ2Vla3Mub3JnL2RlZXAtbGVhcm5pbmcvbGFyZ2UtbGFuZ3VhZ2UtbW9kZWwtbGxtLXR1dG9yaWFsLzo6TGFyZ2UgTGFuZ3VhZ2UgTW9kZWwgKExMTSkgPGI-VHV0b3JpYWw8L2I-IC0gR2Vla3Nmb3JHZWVrc0KdAUNvdmVycyB0aGUgZnVuZGFtZW50YWwgY29uY2VwdHMgbmVlZGVkIHRvIHVuZGVyc3RhbmQgPGI-TGFyZ2UgTGFuZ3VhZ2UgTW9kZWxzPC9iPiwgaW5jbHVkaW5nIGxhbmd1YWdlIG1vZGVscywgZm91bmRhdGlvbiBtb2RlbHMsIHByb21wdHMgYW5kIGtleSBMTE0mbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "GeeksforGeeks",
+      "read_more_link": "https://www.geeksforgeeks.org/deep-learning/large-language-model-llm-tutorial/#:~:text=Covers%20the%20fundamental%20concepts%20needed,prompts%20and%20key%20LLM%20parameters."
+    },
+    {
+      "position": 3,
+      "title": "Large Language Models Tutorial",
+      "link": "https://www.cs.jhu.edu/~kevinduh/a/llm-tutorial/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.cs.jhu.edu/~kevinduh/a/llm-tutorial/&sa=U&ved=2ahUKEwiKsNuX4smYAxXaEDQIHYGXBLoQFnoECDEQAQ&usg=AOvVaw3r7_AqQQQeX-dBxqpeFtA5",
+      "displayed_link": "https://www.cs.jhu.edu › ~kevinduh › llm-tutorial",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAilBMVEX____09vnW2uS2vM6OmbVhcZk7UoYALXIAAGUAAGEAAGKstsvq7fIAEGcwSYHN0t6cpbySnrkAKnHh5ewACGYAF2kAHWwAJG5sfaOjrcR3hafY3OYoQn0HMnadqcJMYI-Gka9od50AAFoAB2ZVZ5O-xNTEydd9iqoAAF9xgaUhPXsVN3hAV4sAGmoYt0MfAAABU0lEQVR4Aa3PRWKEQBBA0WqBxumC4I17krn_8cZdVsnfvtWHv0Uo45ouDNOyTEPoGrcpOZMjDNf1fEIcKtF3CKG66xpBeET6JUTE4S6MhXD9E7oiSbN7tPPkgoUrokypUmkydCrNK5UnowuGX0FNJSJv8rbNG44ofS1x6RFJ16uhyUa_CPcVE8uaQfVdCMeKw4uc20G3R0-CIycAOBukce9alhUlkWRWDnTxgFjDGdckKOeRzl4kqZlDYeh7rM_IoqDCys7kN4JTnXDBMzrmnNs52ivnACMvrD12FM4p1LIUsa0OuAyDAmLApWxOcEX-Mx_QaMEGkl-RtDz7XaucY0GmPTrlFMK1BtEepR1JFjXLHhcN7jLSjK3JRjKj8VNwOucemRVvEhHvcYaCOQ08pMVCXLBL4anv5ILUIs9IguSCFF5yfpITvq82JVs-IUi0G_iXdrEMG3fCJqlkAAAAAElFTkSuQmCC.png",
+      "date": "Jun 10, 2024",
+      "snippet": "Large Language Models Tutorial · 9:00-10:20 Tutorial on LLM Basics (slides pdf) · 10:40-12:00: Research showcase: invited talks that illustrate ...",
+      "snippet_highlighted_words": [
+        "Large Language Models Tutorial"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Large Language Models Tutorial · 9:00-10:20 Tutorial on LLM Basics (slides pdf) · 10:40-12:00: Research showcase: invited talks that illustrate ...",
+          "source_info_link": "https://www.cs.jhu.edu/~kevinduh/a/llm-tutorial/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAilBMVEX____09vnW2uS2vM6OmbVhcZk7UoYALXIAAGUAAGEAAGKstsvq7fIAEGcwSYHN0t6cpbySnrkAKnHh5ewACGYAF2kAHWwAJG5sfaOjrcR3hafY3OYoQn0HMnadqcJMYI-Gka9od50AAFoAB2ZVZ5O-xNTEydd9iqoAAF9xgaUhPXsVN3hAV4sAGmoYt0MfAAABU0lEQVR4Aa3PRWKEQBBA0WqBxumC4I17krn_8cZdVsnfvtWHv0Uo45ouDNOyTEPoGrcpOZMjDNf1fEIcKtF3CKG66xpBeET6JUTE4S6MhXD9E7oiSbN7tPPkgoUrokypUmkydCrNK5UnowuGX0FNJSJv8rbNG44ofS1x6RFJ16uhyUa_CPcVE8uaQfVdCMeKw4uc20G3R0-CIycAOBukce9alhUlkWRWDnTxgFjDGdckKOeRzl4kqZlDYeh7rM_IoqDCys7kN4JTnXDBMzrmnNs52ivnACMvrD12FM4p1LIUsa0OuAyDAmLApWxOcEX-Mx_QaMEGkl-RtDz7XaucY0GmPTrlFMK1BtEepR1JFjXLHhcN7jLSjK3JRjKj8VNwOucemRVvEhHvcYaCOQ08pMVCXLBL4anv5ILUIs9IguSCFF5yfpITvq82JVs-IUi0G_iXdrEMG3fCJqlkAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjBodHRwczovL3d3dy5jcy5qaHUuZWR1L35rZXZpbmR1aC9hL2xsbS10dXRvcmlhbC8SBBoCCAAavgMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAmgMIABAAGAAgACoMCgVsYXJnZRV015xAKg8KCGxhbmd1YWdlFXTXnEAqDQoGbW9kZWxzFXTXnEAqWQoIdHV0b3JpYWwVNyW6QBoJdHV0b3JpYWxzGgVndWlkZRoGbGVzc29uGgt3YWxrdGhyb3VnaBoFbGVhcm4aB2xlc3NvbnMaCHRyYWluaW5nGgd5b3V0dWJlMjBodHRwczovL3d3dy5jcy5qaHUuZWR1L35rZXZpbmR1aC9hL2xsbS10dXRvcmlhbC86JTxiPkxhcmdlIExhbmd1YWdlIE1vZGVscyBUdXRvcmlhbDwvYj5CrQE8Yj5MYXJnZSBMYW5ndWFnZSBNb2RlbHMgVHV0b3JpYWw8L2I-ICZtaWRkb3Q7IDk6MDAtMTA6MjAgVHV0b3JpYWwgb24gTExNIEJhc2ljcyAoc2xpZGVzIHBkZikgJm1pZGRvdDsgMTA6NDAtMTI6MDA6IFJlc2VhcmNoIHNob3djYXNlOiBpbnZpdGVkIHRhbGtzIHRoYXQgaWxsdXN0cmF0ZSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjBodHRwczovL3d3dy5jcy5qaHUuZWR1L35rZXZpbmR1aC9hL2xsbS10dXRvcmlhbC8SBBoCCAAavgMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAmgMIABAAGAAgACoMCgVsYXJnZRV015xAKg8KCGxhbmd1YWdlFXTXnEAqDQoGbW9kZWxzFXTXnEAqWQoIdHV0b3JpYWwVNyW6QBoJdHV0b3JpYWxzGgVndWlkZRoGbGVzc29uGgt3YWxrdGhyb3VnaBoFbGVhcm4aB2xlc3NvbnMaCHRyYWluaW5nGgd5b3V0dWJlMjBodHRwczovL3d3dy5jcy5qaHUuZWR1L35rZXZpbmR1aC9hL2xsbS10dXRvcmlhbC86JTxiPkxhcmdlIExhbmd1YWdlIE1vZGVscyBUdXRvcmlhbDwvYj5CrQE8Yj5MYXJnZSBMYW5ndWFnZSBNb2RlbHMgVHV0b3JpYWw8L2I-ICZtaWRkb3Q7IDk6MDAtMTA6MjAgVHV0b3JpYWwgb24gTExNIEJhc2ljcyAoc2xpZGVzIHBkZikgJm1pZGRvdDsgMTA6NDAtMTI6MDA6IFJlc2VhcmNoIHNob3djYXNlOiBpbnZpdGVkIHRhbGtzIHRoYXQgaWxsdXN0cmF0ZSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "Johns Hopkins University",
+      "read_more_link": "https://www.cs.jhu.edu/~kevinduh/a/llm-tutorial/#:~:text=Large%20Language%20Models%20Tutorial&text=9%3A00%2D10%3A20%20Tutorial%20on%20LLM%20Basics,(slides%20pdf)&text=10%3A40%2D12%3A00%3A%20Research%20showcase%3A%20invited%20talks,research%20areas%20related%20to%20LLMs"
+    },
+    {
+      "position": 4,
+      "title": "mlabonne/llm-course: Course to get into Large Language ...",
+      "link": "https://github.com/mlabonne/llm-course",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://github.com/mlabonne/llm-course&sa=U&ved=2ahUKEwiKsNuX4smYAxXaEDQIHYGXBLoQFnoECDYQAQ&usg=AOvVaw2yhnaApMl0kib0Wz0roa7E",
+      "displayed_link": "https://github.com › mlabonne › llm-course",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png",
+      "snippet": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks. - mlabonne/llm-course.",
+      "snippet_highlighted_words": [
+        "Large Language Models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks. - mlabonne/llm-course.",
+          "source_info_link": "https://github.com/mlabonne/llm-course",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAb1BMVEX____4-Pi3ubtvcnZNUVU-Q0cpLjLr6-x3en0sMTYkKS59gIORk5aUl5n8_Pzw8PFTV1tbX2Pc3d5DSEzn5-g3PECLjpFKTlKFh4qxs7XCxMUuMze_wcLh4uPV1tZzd3o_Q0jOz9CmqKpjZ2qfoaTxAyfNAAABPUlEQVR4AW3TBYKDMBQE0AltAgzuzur9z7ibH5oKfWjc4UEFl6s2Rl8vgcJZGMX04iTEM5UaPomzHA-KkidVAa_WfKNpffMd32oKCHUlWfb27Q19ZSMVrNHGTMDckMtQLqSegdXGpvi3Sf93W9UudRby2WzsEgL4oMvwoqY1AsrQNfFipbXkCGh1BV6oT1pfRwvfOJlo9ZA5NAonStbmB1pawBuDTAgkX4MzV_eC2H3e0C7lk1aBEzd-7SpigJOZVoXx-J5UxzADil-8-KZYoRaK5y2WZxSdgm0j-dakzkIc2kzT6W3IcFnDTzdt4sKbWMqkpNl229IMsfMmg6UaMsJXmv4qCMXDoI4mO5oADwyFDnGoO3KI0jSHQ6E3eJum5TP4Y-EVyUOGXHZjgWd7ZEwOJzZRjbPQt7mF8P4AzsYZpmkFLF4AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiZodHRwczovL2dpdGh1Yi5jb20vbWxhYm9ubmUvbGxtLWNvdXJzZRIEGgIIABqUAxICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQO4CCAAQABgAIAAqDAoFbGFyZ2UVRChFQCoPCghsYW5ndWFnZRWVqEhAKg0KBm1vZGVscxWldFhAKlkKCHR1dG9yaWFsFRhhnz4aCXR1dG9yaWFscxoFZ3VpZGUaBmxlc3NvbhoLd2Fsa3Rocm91Z2gaBWxlYXJuGgdsZXNzb25zGgh0cmFpbmluZxoHeW91dHViZTImaHR0cHM6Ly9naXRodWIuY29tL21sYWJvbm5lL2xsbS1jb3Vyc2U6QW1sYWJvbm5lL2xsbS1jb3Vyc2U6IENvdXJzZSB0byBnZXQgaW50byA8Yj5MYXJnZTwvYj4gLi4uIC0gR2l0SHViQnBDb3Vyc2UgdG8gZ2V0IGludG8gPGI-TGFyZ2UgTGFuZ3VhZ2UgTW9kZWxzPC9iPiAoTExNcykgd2l0aCByb2FkbWFwcyBhbmQgQ29sYWIgbm90ZWJvb2tzLiAtIG1sYWJvbm5lL2xsbS1jb3Vyc2UuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiZodHRwczovL2dpdGh1Yi5jb20vbWxhYm9ubmUvbGxtLWNvdXJzZRIEGgIIABqUAxICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQO4CCAAQABgAIAAqDAoFbGFyZ2UVRChFQCoPCghsYW5ndWFnZRWVqEhAKg0KBm1vZGVscxWldFhAKlkKCHR1dG9yaWFsFRhhnz4aCXR1dG9yaWFscxoFZ3VpZGUaBmxlc3NvbhoLd2Fsa3Rocm91Z2gaBWxlYXJuGgdsZXNzb25zGgh0cmFpbmluZxoHeW91dHViZTImaHR0cHM6Ly9naXRodWIuY29tL21sYWJvbm5lL2xsbS1jb3Vyc2U6QW1sYWJvbm5lL2xsbS1jb3Vyc2U6IENvdXJzZSB0byBnZXQgaW50byA8Yj5MYXJnZTwvYj4gLi4uIC0gR2l0SHViQnBDb3Vyc2UgdG8gZ2V0IGludG8gPGI-TGFyZ2UgTGFuZ3VhZ2UgTW9kZWxzPC9iPiAoTExNcykgd2l0aCByb2FkbWFwcyBhbmQgQ29sYWIgbm90ZWJvb2tzLiAtIG1sYWJvbm5lL2xsbS1jb3Vyc2UuIgIQAUgAWABoAA",
+      "source": "GitHub"
+    },
+    {
+      "position": 5,
+      "title": "What Are Large Language Models (LLMs)?",
+      "link": "https://www.ibm.com/think/topics/large-language-models",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.ibm.com/think/topics/large-language-models&sa=U&ved=2ahUKEwiKsNuX4smYAxXaEDQIHYGXBLoQFnoECC8QAQ&usg=AOvVaw2PyUy1P_j8kGBWYq7BFaoS",
+      "displayed_link": "https://www.ibm.com › think › topics › large-language-...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAKlBMVEWHjZZHcEyHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZb1o-AuAAAADnRSTlP-AAoZ6YuxMkJgxZx00nACI7QAAAEASURBVCiRjZLrdsQgCISHizeM7_-6BbRNN92zp_yICZ_BYRD0IfAvOIHKRFyB-YQTdcKIDLP-0AMZlahABIWogl___AgnZtlly3yWTSEmRGJb2KMVccS81zd9jgWs8d6ECp1TQ9kDer0rhIbkK6vfUJaw2s6YMi-5oSi44Zw20Bgq37ABAa1mGDp5om3YoTWgnghY4-nQmZSA3YW4lB6wSO5pUf_AjA1DR8NSpnfQB7X2aBOWkVEOjPHr8nVpSj7RKZMubcAuc1e8T8nwPt0tu5Yjf4Ezku1ejpxOMkzYThrSFcG2kV-m4ocO5rG9-TOypqFGb_Z6qXsp_ff3xxv_BVLvB4QqKcy9AAAAAElFTkSuQmCC.png",
+      "date": "Oct 6, 2021",
+      "snippet": "Large language models are AI systems capable of understanding and generating human language by processing vast amounts of text data.",
+      "snippet_highlighted_words": [
+        "Large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Large language models are AI systems capable of understanding and generating human language by processing vast amounts of text data.",
+          "source_info_link": "https://www.ibm.com/think/topics/large-language-models",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAKlBMVEWHjZZHcEyHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZaHjZb1o-AuAAAADnRSTlP-AAoZ6YuxMkJgxZx00nACI7QAAAEASURBVCiRjZLrdsQgCISHizeM7_-6BbRNN92zp_yICZ_BYRD0IfAvOIHKRFyB-YQTdcKIDLP-0AMZlahABIWogl___AgnZtlly3yWTSEmRGJb2KMVccS81zd9jgWs8d6ECp1TQ9kDer0rhIbkK6vfUJaw2s6YMi-5oSi44Zw20Bgq37ABAa1mGDp5om3YoTWgnghY4-nQmZSA3YW4lB6wSO5pUf_AjA1DR8NSpnfQB7X2aBOWkVEOjPHr8nVpSj7RKZMubcAuc1e8T8nwPt0tu5Yjf4Ezku1ejpxOMkzYThrSFcG2kV-m4ocO5rG9-TOypqFGb_Z6qXsp_ff3xxv_BVLvB4QqKcy9AAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3d3dy5pYm0uY29tL3RoaW5rL3RvcGljcy9sYXJnZS1sYW5ndWFnZS1tb2RlbHMSBBoCCAAasgMSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCMAwgAEAAYACAAKgwKBWxhcmdlFSh2i0AqDwoIbGFuZ3VhZ2UVIsOQQCoNCgZtb2RlbHMVZkiXQCpZCgh0dXRvcmlhbBUAAAAAGgl0dXRvcmlhbHMaBWd1aWRlGgZsZXNzb24aC3dhbGt0aHJvdWdoGgVsZWFybhoHbGVzc29ucxoIdHJhaW5pbmcaB3lvdXR1YmUyNmh0dHBzOi8vd3d3LmlibS5jb20vdGhpbmsvdG9waWNzL2xhcmdlLWxhbmd1YWdlLW1vZGVsczozV2hhdCBBcmUgPGI-TGFyZ2UgTGFuZ3VhZ2UgTW9kZWxzPC9iPiAoTExNcyk_IC0gSUJNQosBPGI-TGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPiBhcmUgQUkgc3lzdGVtcyBjYXBhYmxlIG9mIHVuZGVyc3RhbmRpbmcgYW5kIGdlbmVyYXRpbmcgaHVtYW4gbGFuZ3VhZ2UgYnkgcHJvY2Vzc2luZyB2YXN0IGFtb3VudHMgb2YgdGV4dCBkYXRhLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjZodHRwczovL3d3dy5pYm0uY29tL3RoaW5rL3RvcGljcy9sYXJnZS1sYW5ndWFnZS1tb2RlbHMSBBoCCAAasgMSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCMAwgAEAAYACAAKgwKBWxhcmdlFSh2i0AqDwoIbGFuZ3VhZ2UVIsOQQCoNCgZtb2RlbHMVZkiXQCpZCgh0dXRvcmlhbBUAAAAAGgl0dXRvcmlhbHMaBWd1aWRlGgZsZXNzb24aC3dhbGt0aHJvdWdoGgVsZWFybhoHbGVzc29ucxoIdHJhaW5pbmcaB3lvdXR1YmUyNmh0dHBzOi8vd3d3LmlibS5jb20vdGhpbmsvdG9waWNzL2xhcmdlLWxhbmd1YWdlLW1vZGVsczozV2hhdCBBcmUgPGI-TGFyZ2UgTGFuZ3VhZ2UgTW9kZWxzPC9iPiAoTExNcyk_IC0gSUJNQosBPGI-TGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPiBhcmUgQUkgc3lzdGVtcyBjYXBhYmxlIG9mIHVuZGVyc3RhbmRpbmcgYW5kIGdlbmVyYXRpbmcgaHVtYW4gbGFuZ3VhZ2UgYnkgcHJvY2Vzc2luZyB2YXN0IGFtb3VudHMgb2YgdGV4dCBkYXRhLiICEAFIAFgAaAA",
+      "source": "IBM"
+    },
+    {
+      "position": 6,
+      "title": "Introduction",
+      "link": "https://huggingface.co/learn/llm-course/en/chapter1/1",
+      "displayed_link": "https://huggingface.co › learn › llm-course › chapter1",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlfHjELM3RN3B2ZlJyU1MNdwiZI5mNnh3_0JYN2O8jNaB670RD0aweug&s",
+      "favicon": "https://serpapi.com/searches/6b1b17791b6c6e6c1e3f1857/images/IQY8auIEHYN3lH1-NjP5owMki15FJ4PmGgBqdE3HAd8.png",
+      "snippet": "This course will teach you about large language models (LLMs) and natural language processing (NLP) using libraries from the Hugging Face ecosystem ...",
+      "duration": "4:33",
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "date": "Jun 14, 2021"
+          },
+          "extensions": [
+            "Hugging Face",
+            "Hugging Face",
+            "Jun 14, 2021"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "This course will teach you about large language models (LLMs) and natural language processing (NLP) using libraries from the Hugging Face ecosystem ...",
+          "icon": "https://serpapi.com/searches/6b1b17791b6c6e6c1e3f1857/images/IQY8auIEHYN3lH1-NjP5oxk3fTbTD2tKpsFJFwOenv08cfzLUVArR5zy10DfBOEy.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjVodHRwczovL2h1Z2dpbmdmYWNlLmNvL2xlYXJuL2xsbS1jb3Vyc2UvZW4vY2hhcHRlcjEvMRIWChAKBAgwSAIKBAhISAIKAgg_GgIIABoWEgAaACIAKgAyADoAQgBKAFoAcgB6ACICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjVodHRwczovL2h1Z2dpbmdmYWNlLmNvL2xlYXJuL2xsbS1jb3Vyc2UvZW4vY2hhcHRlcjEvMRIWChAKBAgwSAIKBAhISAIKAgg_GgIIABoWEgAaACIAKgAyADoAQgBKAFoAcgB6ACICEAFIAFgAaAA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcT6T77OAbHz19debV_5OQGYLnq4YoFNXeGq-w",
+      "source": "Hugging Face"
+    },
+    {
+      "position": 7,
+      "title": "Create a Large Language Model from Scratch with Python",
+      "link": "https://www.youtube.com/watch?v=UU1WVnMk4E8",
+      "displayed_link": "1.6M+ views",
+      "date": "3 years ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlFPDbpiWknKSB9rOG65FKc9pvqhcW6q5wnivsPCyePjKRwFZikOsK6Q&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "This course goes into the data handling, math, and transformers behind large language models ... Train Your Own LLM – Tutorial. freeCodeCamp ...",
+      "duration": "5:43:41",
+      "key_moments": [
+        {
+          "time": "00:20",
+          "title": "Welcome To Intro to Language Modeling",
+          "link": "https://www.youtube.com/watch?v=UU1WVnMk4E8&t=20"
+        },
+        {
+          "time": "06:52",
+          "title": "Download Build Tools",
+          "link": "https://www.youtube.com/watch?v=UU1WVnMk4E8&t=412"
+        },
+        {
+          "time": "19:47",
+          "title": "Tokenizers",
+          "link": "https://www.youtube.com/watch?v=UU1WVnMk4E8&t=1187"
+        },
+        {
+          "time": "55:24",
+          "title": "Transpose Function",
+          "link": "https://www.youtube.com/watch?v=UU1WVnMk4E8&t=3324"
+        },
+        {
+          "time": "01:08:05",
+          "title": "Embeddings",
+          "link": "https://www.youtube.com/watch?v=UU1WVnMk4E8&t=4085"
+        },
+        {
+          "time": "01:14:26",
+          "title": "Matrix Multiplication",
+          "link": "https://www.youtube.com/watch?v=UU1WVnMk4E8&t=4466"
+        },
+        {
+          "time": "01:35:50",
+          "title": "Initialize Our Neural Net",
+          "link": "https://www.youtube.com/watch?v=UU1WVnMk4E8&t=5750"
+        },
+        {
+          "time": "01:41:03",
+          "title": "Learning Rate",
+          "link": "https://www.youtube.com/watch?v=UU1WVnMk4E8&t=6063"
+        },
+        {
+          "time": "01:59:31",
+          "title": "Generate Tokens",
+          "link": "https://www.youtube.com/watch?v=UU1WVnMk4E8&t=7171"
+        },
+        {
+          "time": "02:07:43",
+          "title": "Training Loop",
+          "link": "https://www.youtube.com/watch?v=UU1WVnMk4E8&t=7663"
+        }
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This course goes into the data handling, math, and transformers behind large language models ... Train Your Own LLM – Tutorial. freeCodeCamp ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PVVVMVdWbk1rNEU4EhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PVVVMVdWbk1rNEU4EhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcScQhmFzFGUNDmYqn-OBlvl4IUwSJESnC_P7g",
+      "source": "YouTube · freeCodeCamp.org"
+    },
+    {
+      "position": 8,
+      "title": "LLM Fundamentals",
+      "link": "https://learn.microsoft.com/en-us/agent-framework/journey/llm-fundamentals",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://learn.microsoft.com/en-us/agent-framework/journey/llm-fundamentals&sa=U&ved=2ahUKEwiKsNuX4smYAxXaEDQIHYGXBLoQFnoECDsQAQ&usg=AOvVaw1_GM5nSgmUQm2g_3etG-oD",
+      "displayed_link": "https://learn.microsoft.com › agent-framework › journey",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAABnRSTlMAAAAAAABupgeRAAAAWklEQVR4AWP4FKBEJPrip8wABrV7GOp3EYtGhgWjFoxaMGrBqAXf_OSIRD995CEWVO9hqN1FLBoOYNlnotF3iI7_O4lHQOVL3hONPo9agB2NWjBqwagFoxYAAB2zMZ7bQW2tAAAAAElFTkSuQmCC.png",
+      "date": "Aug 25, 2026",
+      "snippet": "Understand how large language models work, their capabilities, limitations, and why they form the foundation of AI agents.",
+      "snippet_highlighted_words": [
+        "large language models"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "What is an LLM?",
+            "link": "https://learn.microsoft.com/en-us/agent-framework/journey/llm-fundamentals#what-is-an-llm"
+          },
+          {
+            "title": "Key concepts for developers",
+            "link": "https://learn.microsoft.com/en-us/agent-framework/journey/llm-fundamentals#key-concepts-for-developers"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Understand how large language models work, their capabilities, limitations, and why they form the foundation of AI agents.",
+          "source_info_link": "https://learn.microsoft.com/en-us/agent-framework/journey/llm-fundamentals",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAABnRSTlMAAAAAAABupgeRAAAAWklEQVR4AWP4FKBEJPrip8wABrV7GOp3EYtGhgWjFoxaMGrBqAXf_OSIRD995CEWVO9hqN1FLBoOYNlnotF3iI7_O4lHQOVL3hONPo9agB2NWjBqwagFoxYAAB2zMZ7bQW2tAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkpodHRwczovL2xlYXJuLm1pY3Jvc29mdC5jb20vZW4tdXMvYWdlbnQtZnJhbWV3b3JrL2pvdXJuZXkvbGxtLWZ1bmRhbWVudGFscxIEGgIIABqrAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIUDCAAQABgAIAAqDAoFbGFyZ2UVxMaSPyoPCghsYW5ndWFnZRUSzqA_Kg0KBm1vZGVscxVFkL0_KlkKCHR1dG9yaWFsFQAAAAAaCXR1dG9yaWFscxoFZ3VpZGUaBmxlc3NvbhoLd2Fsa3Rocm91Z2gaBWxlYXJuGgdsZXNzb25zGgh0cmFpbmluZxoHeW91dHViZTJKaHR0cHM6Ly9sZWFybi5taWNyb3NvZnQuY29tL2VuLXVzL2FnZW50LWZyYW1ld29yay9qb3VybmV5L2xsbS1mdW5kYW1lbnRhbHM6IkxMTSBGdW5kYW1lbnRhbHMgfCBNaWNyb3NvZnQgTGVhcm5CgQFVbmRlcnN0YW5kIGhvdyA8Yj5sYXJnZSBsYW5ndWFnZSBtb2RlbHM8L2I-IHdvcmssIHRoZWlyIGNhcGFiaWxpdGllcywgbGltaXRhdGlvbnMsIGFuZCB3aHkgdGhleSBmb3JtIHRoZSBmb3VuZGF0aW9uIG9mIEFJIGFnZW50cy4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkpodHRwczovL2xlYXJuLm1pY3Jvc29mdC5jb20vZW4tdXMvYWdlbnQtZnJhbWV3b3JrL2pvdXJuZXkvbGxtLWZ1bmRhbWVudGFscxIEGgIIABqrAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIUDCAAQABgAIAAqDAoFbGFyZ2UVxMaSPyoPCghsYW5ndWFnZRUSzqA_Kg0KBm1vZGVscxVFkL0_KlkKCHR1dG9yaWFsFQAAAAAaCXR1dG9yaWFscxoFZ3VpZGUaBmxlc3NvbhoLd2Fsa3Rocm91Z2gaBWxlYXJuGgdsZXNzb25zGgh0cmFpbmluZxoHeW91dHViZTJKaHR0cHM6Ly9sZWFybi5taWNyb3NvZnQuY29tL2VuLXVzL2FnZW50LWZyYW1ld29yay9qb3VybmV5L2xsbS1mdW5kYW1lbnRhbHM6IkxMTSBGdW5kYW1lbnRhbHMgfCBNaWNyb3NvZnQgTGVhcm5CgQFVbmRlcnN0YW5kIGhvdyA8Yj5sYXJnZSBsYW5ndWFnZSBtb2RlbHM8L2I-IHdvcmssIHRoZWlyIGNhcGFiaWxpdGllcywgbGltaXRhdGlvbnMsIGFuZCB3aHkgdGhleSBmb3JtIHRoZSBmb3VuZGF0aW9uIG9mIEFJIGFnZW50cy4iAhABSABYAGgA",
+      "source": "Microsoft Learn"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Large Language Models course: free",
+      "link": "https://www.google.com/search?sca_esv=4209ef7912207ba1&gl=us&hl=en&sxsrf=AKL5yDiJgH8ahEL0__eyWBq-ec77PkBKqQ:1796937593845&q=Large+Language+Models+course:+free&sa=X&ved=2ahUKEwiKsNuX4smYAxXaEDQIHYGXBLoQ1QJ6BAgyEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Large+Language+Models+course%3A+free"
+    },
+    {
+      "block_position": 1,
+      "query": "Large language models Tutorial PDF",
+      "link": "https://www.google.com/search?sca_esv=4209ef7912207ba1&gl=us&hl=en&sxsrf=AKL5yDiJgH8ahEL0__eyWBq-ec77PkBKqQ:1796937593845&q=Large+language+models+Tutorial+PDF&sa=X&ved=2ahUKEwiKsNuX4smYAxXaEDQIHYGXBLoQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Large+language+models+Tutorial+PDF"
+    },
+    {
+      "block_position": 1,
+      "query": "Large language models examples",
+      "link": "https://www.google.com/search?sca_esv=4209ef7912207ba1&gl=us&hl=en&sxsrf=AKL5yDiJgH8ahEL0__eyWBq-ec77PkBKqQ:1796937593845&q=Large+language+models+examples&sa=X&ved=2ahUKEwiKsNuX4smYAxXaEDQIHYGXBLoQ1QJ6BAhIEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Large+language+models+examples"
+    },
+    {
+      "block_position": 1,
+      "query": "LLM tutorial W3Schools",
+      "link": "https://www.google.com/search?sca_esv=4209ef7912207ba1&gl=us&hl=en&sxsrf=AKL5yDiJgH8ahEL0__eyWBq-ec77PkBKqQ:1796937593845&q=LLM+tutorial+W3Schools&sa=X&ved=2ahUKEwiKsNuX4smYAxXaEDQIHYGXBLoQ1QJ6BAhGEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=LLM+tutorial+W3Schools"
+    },
+    {
+      "block_position": 1,
+      "query": "List of large language models",
+      "link": "https://www.google.com/search?sca_esv=4209ef7912207ba1&gl=us&hl=en&sxsrf=AKL5yDiJgH8ahEL0__eyWBq-ec77PkBKqQ:1796937593845&q=List+of+large+language+models&sa=X&ved=2ahUKEwiKsNuX4smYAxXaEDQIHYGXBLoQ1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=List+of+large+language+models"
+    },
+    {
+      "block_position": 1,
+      "query": "LLM Tutorial PDF",
+      "link": "https://www.google.com/search?sca_esv=4209ef7912207ba1&gl=us&hl=en&sxsrf=AKL5yDiJgH8ahEL0__eyWBq-ec77PkBKqQ:1796937593845&q=LLM+Tutorial+PDF&sa=X&ved=2ahUKEwiKsNuX4smYAxXaEDQIHYGXBLoQ1QJ6BAhAEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=LLM+Tutorial+PDF"
+    },
+    {
+      "block_position": 1,
+      "query": "Large language model AI",
+      "link": "https://www.google.com/search?sca_esv=4209ef7912207ba1&gl=us&hl=en&sxsrf=AKL5yDiJgH8ahEL0__eyWBq-ec77PkBKqQ:1796937593845&q=Large+language+model+AI&sa=X&ved=2ahUKEwiKsNuX4smYAxXaEDQIHYGXBLoQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Large+language+model+AI"
+    },
+    {
+      "block_position": 1,
+      "query": "Large language models Stanford",
+      "link": "https://www.google.com/search?sca_esv=4209ef7912207ba1&gl=us&hl=en&sxsrf=AKL5yDiJgH8ahEL0__eyWBq-ec77PkBKqQ:1796937593845&q=Large+language+models+Stanford&sa=X&ved=2ahUKEwiKsNuX4smYAxXaEDQIHYGXBLoQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Large+language+models+Stanford"
+    }
+  ],
+  "scholarly_articles": {
+    "title": "Scholarly articles for \"Large Language Models\" tutorial",
+    "link": "https://scholar.google.com/scholar?q=%22Large+Language+Models%22+tutorial&hl=en&as_sdt=0&as_vis=1&oi=scholart",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar&hl=en&q=https%3A%2F%2Fscholar.google.com%2Fscholar%3Fq%3D%2522Large%2BLanguage%2BModels%2522%2Btutorial%26hl%3Den%26as_sdt%3D0%26as_vis%3D1%26oi%3Dscholart",
+    "articles": [
+      {
+        "title": "A tutorial on open-source large language models for …",
+        "link": "https://link.springer.com/article/10.3758/s13428-024-02455-8",
+        "highlighted_words": [
+          "tutorial",
+          "large language models"
+        ],
+        "author": "‎Hussain"
+      },
+      {
+        "title": "Tutorial on large language models for recommendation",
+        "link": "https://dl.acm.org/doi/pdf/10.1145/3604915.3609494",
+        "highlighted_words": [
+          "Tutorial",
+          "large language models"
+        ],
+        "author": "‎Hua"
+      },
+      {
+        "title": "… language models in radiology: a review and tutorial for …",
+        "link": "https://pubs.rsna.org/doi/pdf/10.1148/radiol.241073",
+        "highlighted_words": [
+          "language models",
+          "tutorial"
+        ],
+        "author": "‎Savage"
+      }
+    ]
+  },
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=%22Large+Language+Models%22+tutorial&sca_esv=4209ef7912207ba1&gl=us&hl=en&sxsrf=AKL5yDiJgH8ahEL0__eyWBq-ec77PkBKqQ:1796937593845&ei=eRcba8qPM9qh0PEPga-S0As&start=10&sa=N&sstk=AYl2yk9RX-SufHoElRjRN5SzTzZoqco4wEHdDWsW46m8L-l00SyXzBlq7s-SjsXR83ufnUH8LHi1AypBYGIeIAnj6bOAnveUUUrdwA&ved=2ahUKEwiKsNuX4smYAxXaEDQIHYGXBLoQ8NMDegQIKRAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%22Large+Language+Models%22+tutorial&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%22Large+Language+Models%22+tutorial&start=10"
+  }
+}

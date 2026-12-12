@@ -1,0 +1,98 @@
+{
+  "search_metadata": {
+    "id": "6b1d1cb38ffee1832f511620",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/ntO8xFpKRyXyw60IY1pyGvEvwMtFy83RT2fOfyWw6qE/6b1d1cb38ffee1832f511620.json",
+    "markdown_endpoint": "https://serpapi.com/searches/ntO8xFpKRyXyw60IY1pyGvEvwMtFy83RT2fOfyWw6qE/6b1d1cb38ffee1832f511620.md",
+    "created_at": "2026-12-12 10:06:43 UTC",
+    "processed_at": "2026-12-12 10:06:43 UTC",
+    "google_autocomplete_url": "https://www.google.com/complete/search?q=React+Next.js+TypeScript&gl=us&hl=en&client=chrome&dpr=1",
+    "raw_html_file": "https://serpapi.com/searches/ntO8xFpKRyXyw60IY1pyGvEvwMtFy83RT2fOfyWw6qE/6b1d1cb38ffee1832f511620.html",
+    "prettify_html_file": "https://serpapi.com/searches/ntO8xFpKRyXyw60IY1pyGvEvwMtFy83RT2fOfyWw6qE/6b1d1cb38ffee1832f511620.prettify",
+    "total_time_taken": 0.78
+  },
+  "search_parameters": {
+    "engine": "google_autocomplete",
+    "q": "React Next.js TypeScript",
+    "gl": "us",
+    "hl": "en"
+  },
+  "search_information": {
+    "autocomplete_results_state": "Showing completion results."
+  },
+  "suggestions": [
+    {
+      "value": "react next js typescript tutorial",
+      "relevance": 601,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=react+next+js+typescript+tutorial"
+    },
+    {
+      "value": "react next js typescript tailwind css",
+      "relevance": 600,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=react+next+js+typescript+tailwind+css"
+    },
+    {
+      "value": "react next js typescript project",
+      "relevance": 559,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=react+next+js+typescript+project"
+    },
+    {
+      "value": "complete react next js & typescript projects",
+      "relevance": 558,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=complete+react+next+js+%26+typescript+projects"
+    },
+    {
+      "value": "react vs next js vs typescript",
+      "relevance": 557,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=react+vs+next+js+vs+typescript"
+    },
+    {
+      "value": "create react app next js typescript",
+      "relevance": 556,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=create+react+app+next+js+typescript"
+    },
+    {
+      "value": "next js 16 react 19 typescript",
+      "relevance": 555,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=next+js+16+react+19+typescript"
+    },
+    {
+      "value": "next js 15 react 19 typescript",
+      "relevance": 554,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=next+js+15+react+19+typescript"
+    },
+    {
+      "value": "next js react typescript tailwind",
+      "relevance": 553,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=next+js+react+typescript+tailwind"
+    },
+    {
+      "value": "typescript と react next js",
+      "relevance": 552,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=typescript+%E3%81%A8+react+next+js"
+    },
+    {
+      "value": "typescript と react/next.js でつくる実践 web アプリケーション",
+      "relevance": 551,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=typescript+%E3%81%A8+react%2Fnext.js+%E3%81%A7%E3%81%A4%E3%81%8F%E3%82%8B%E5%AE%9F%E8%B7%B5+web+%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+    },
+    {
+      "value": "typescript と react/next.js で作る実践 web アプリケーション開発",
+      "relevance": 550,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=typescript+%E3%81%A8+react%2Fnext.js+%E3%81%A7%E4%BD%9C%E3%82%8B%E5%AE%9F%E8%B7%B5+web+%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E9%96%8B%E7%99%BA"
+    }
+  ],
+  "verbatim_relevance": 1300
+}

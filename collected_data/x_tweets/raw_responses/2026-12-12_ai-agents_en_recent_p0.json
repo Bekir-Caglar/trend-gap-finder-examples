@@ -1,0 +1,31 @@
+{
+  "search_metadata": {
+    "id": "6b1d0dca1318113fce23f8ef",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/wbR5jRk9Idt7bwNbV4RhYZEJOw34or_vtJr3Uto1E-c/6b1d0dca1318113fce23f8ef.json",
+    "markdown_endpoint": "https://serpapi.com/searches/wbR5jRk9Idt7bwNbV4RhYZEJOw34or_vtJr3Uto1E-c/6b1d0dca1318113fce23f8ef.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/wbR5jRk9Idt7bwNbV4RhYZEJOw34or_vtJr3Uto1E-c/6b1d0dca1318113fce23f8ef.json_with_pixel_position",
+    "created_at": "2026-12-12 09:03:06 UTC",
+    "processed_at": "2026-12-12 09:03:06 UTC",
+    "google_url": "https://www.google.com/search?q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22AI+Agents%22&oq=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22AI+Agents%22&hl=en&gl=us&tbs=qdr:m&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/wbR5jRk9Idt7bwNbV4RhYZEJOw34or_vtJr3Uto1E-c/6b1d0dca1318113fce23f8ef.html",
+    "total_time_taken": 18.16
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "(site:x.com OR site:twitter.com) inurl:status \"AI Agents\"",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop",
+    "tbs": "qdr:m",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "(site:x.com OR site:twitter.com) inurl:status \"AI Agents\"",
+    "total_results": 0,
+    "time_taken_displayed": 0.2,
+    "organic_results_state": "Fully empty"
+  },
+  "error": "Google hasn't returned any results for this query."
+}

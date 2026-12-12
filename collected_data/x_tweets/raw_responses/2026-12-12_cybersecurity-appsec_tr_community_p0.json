@@ -1,0 +1,30 @@
+{
+  "search_metadata": {
+    "id": "6b1d1d771736b72459a9f68a",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/nN1Axt-EcjdQTFtUR9o7Z66YJzM7nS20LYDJ3BrCWcE/6b1d1d771736b72459a9f68a.json",
+    "markdown_endpoint": "https://serpapi.com/searches/nN1Axt-EcjdQTFtUR9o7Z66YJzM7nS20LYDJ3BrCWcE/6b1d1d771736b72459a9f68a.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/nN1Axt-EcjdQTFtUR9o7Z66YJzM7nS20LYDJ3BrCWcE/6b1d1d771736b72459a9f68a.json_with_pixel_position",
+    "created_at": "2026-12-12 10:09:59 UTC",
+    "processed_at": "2026-12-12 10:09:59 UTC",
+    "google_url": "https://www.google.com/search?q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Siber+g%C3%BCvenlik+zafiyet%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&oq=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Siber+g%C3%BCvenlik+zafiyet%22+%28yapay+zeka+OR+yaz%C4%B1l%C4%B1m+OR+geli%C5%9Ftirici+OR+rehber%29&hl=tr&gl=tr&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/nN1Axt-EcjdQTFtUR9o7Z66YJzM7nS20LYDJ3BrCWcE/6b1d1d771736b72459a9f68a.html",
+    "total_time_taken": 2.01
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "(site:x.com OR site:twitter.com) inurl:status \"Siber güvenlik zafiyet\" (yapay zeka OR yazılım OR geliştirici OR rehber)",
+    "google_domain": "google.com",
+    "hl": "tr",
+    "gl": "tr",
+    "device": "desktop",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "(site:x.com OR site:twitter.com) inurl:status \"Siber güvenlik zafiyet\" (yapay zeka OR yazılım OR geliştirici OR rehber)",
+    "total_results": 0,
+    "time_taken_displayed": 0.18,
+    "organic_results_state": "Fully empty"
+  },
+  "error": "Google hasn't returned any results for this query."
+}

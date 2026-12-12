@@ -1,0 +1,1043 @@
+{
+  "search_metadata": {
+    "id": "6b1d1ccddea400611be46b10",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/MN8P6w2Wn7u7xHr_CJrc_CgfFw9dVfjQZedMSHa2RHs/6b1d1ccddea400611be46b10.json",
+    "markdown_endpoint": "https://serpapi.com/searches/MN8P6w2Wn7u7xHr_CJrc_CgfFw9dVfjQZedMSHa2RHs/6b1d1ccddea400611be46b10.md",
+    "created_at": "2026-12-12 10:07:09 UTC",
+    "processed_at": "2026-12-12 10:07:09 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=Veri+m%C3%BChendisli%C4%9Fi+e%C4%9Fitimi&gl=tr&hl=tr",
+    "raw_html_file": "https://serpapi.com/searches/MN8P6w2Wn7u7xHr_CJrc_CgfFw9dVfjQZedMSHa2RHs/6b1d1ccddea400611be46b10.html",
+    "total_time_taken": 2.48
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Veri mühendisliği eğitimi",
+    "gl": "tr",
+    "hl": "tr"
+  },
+  "search_information": {
+    "total_results": 501319,
+    "video_results_state": "Results for exact spelling"
+  },
+  "ads_results": [
+    {
+      "position_on_page": 1,
+      "title": "Align your entire portfolio to strategic goals. Get total visibility over all work",
+      "link": "https://www.youtube.com/watch?v=FCdYftcZgZo",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=FCdYftcZgZo",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C-QJ_zhwda62WArDxy_sP-e6QiAvO5ZuwigGD--LHxRawkB8QASAAYMnGqYvApNgPggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAZuBib0DqAMEyAMKqgSuAk_Qt1WYKUHgTnYFBZTC1v9x_aGXUFM562kkULVW4ZWN4Ibc4POcDW7YdXRq1fFYElCR35FzmURBPLbKJOsGF0_rOetrl4VbhCHZbpjYVgltzANRXxYK2WuI9FkWiq7PKiM3g0wrsY_bbjS7BeYL6RiISjqcCs_S_ZKDs_aAB02pJJtekew56qdw9GoAVKo820Phq1uxJqEHHVEAWvNH872yCu7GKbpWoMsRVIdxBGbplAu0ZVggRqGcxBuCrqo_qACQDeNnu3hmIWWQoe6p4c-2f6C0MR1HJ76sFxl4pd9UT7BAF8ATcYg30TmbT9p8CdZyUeCwgWnyJqt7_3ItS0nBYLWafl7Q_SYgOvmdt9b3uU1WC8tM1TXW4eUKQRZvBG9b0Xs308luBE8Ac9PdiAWtqfzcU5IFBwgTeM_CnnKgBqEBgAeIyoBykAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgH1c4bqAe-2bECqAe_2bECqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQKoB8LIsQKSCAtGQ2RZZnRjWmdab6gIAdIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFiwiZvGz82YA2ABmgkiaHR0cHM6Ly9tb25kYXkuY29tL2dwL2FpLXdvcmtzcGFjZbEJgRtRXcXizfDICRfICY8ByAnCAboLPggDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIGugMJdmlhdGx6YWFh0AsS4AsBogwvYhMKEWNvbS5tb25kYXkubW9uZGF5ahMKEWNvbS5tb25kYXkubW9uZGF5eACIAQDSDAIQAdoMJgoLEICx5cDW-ZS3vgESAgEDGg0Yran83FMggPby7a0FQAFKAhAfmg0BEqoNAlVTyA0B0g3GB2h0dHBzOi8vYWQuZG91YmxlY2xpY2submV0L2RkbS90cmFja2Nsay9ONzI4OTA5LjEyNzczM0dPT0dMRS1ZT1VUVUJFL0IzNDgwMDM3MC40NTgzNjAyOTc7ZGNfdHJrX2FpZD02MzA0NzAxNzg7ZGNfdHJrX2NpZD0yNDc0Njk4NTI7ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07Z2Rwcj0ke0dEUFJ9O2dkcHJfY29uc2VudD0ke0dEUFJfQ09OU0VOVF83NTV9O2x0ZD07ZGNfdGR2PTE7ZGNfdHJhbnNwYXJlbnQ9MTs7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0NOMG13c1lVVkhrWi1XX1lEZlotWHV0aGFJSEk0SzVlN2UzRmNqbGdBaGZZakFBenF1djEyUzNxWEs1VUJJZGJxajg1N2hpOGE4b1JIalB3O2Vwcz1BSGFzOGNDUlJtSUl5RTNtWExHMEhjQ1hLLWZ6YTF3SjJJcUxGVi05djhhQ1FjS25zdXdVUXRkRWE5WE5vbzFnckNkSzhGNmhIMzUzNU5LaDlZWFA3bG9nZVdlRTBaYkRDeGJpN1k0d0RGM1RXYlBHdmxRO2NpZD1DQUVTbWdIZzlxb0JrbmhXQlRqbTVkRjVhWEZLak5uV2RjaHl0bThXdENlSVNtWFlHNFptZjE1MXJBNXBkNkdZeUxXSklSWmJibnFqQnVCaEFfaUVXOXUwY18zVHdHNGI0ZWo3YWVJM0l0QnVxbUV5RzcwR2JUUHV2c1RfR3Q0WFM0Sl9LWWVuQkp4WjRpdVBvOVUxZElORDMtVHA5cFhlT1Y2N0xfU1dHclZIMzM4VUU3bVkxMFNEMzRBdE01ZHh4dFY5N1VpdkViUDd0b3BqMmZWUTtkY19wdWJpZD02P2h0dHBzOi8vbW9uZGF5LmNvbS9ncC9haS13b3Jrc3BhY2U_dXRtX21lZGl1bT1jcGMmdXRtX3NvdXJjZT1hZHdvcmRzeW91dHViZSZ1dG1fY2FtcGFpZ249dXMtZW4tcHJtLXdvcmtfbWdtdC1kZXNrdG9wLXRvcGljcy1kZyZ1dG1fYWRncm91cD1CdXNpbmVzc1Byb2R1Y3Rpdml0eVNvZnR3YXJlX1QtTXVsdGlBZHMmdXRtX2Jhbm5lcj1QRF9UaGlzTW9tZW50X1Nob3J0JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMjQ3NTExNzc0MbgT____________AYgUA7AUA8AVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRdG7vXzSZtt5boXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIrbWbxs_NmAMVsPhyCR15NwSxEAEYASAAEgKLHfD_BwE&num=1&cid=CAASqwHkaPIRtw456pIlWKiJcNssKf_DKG8jr7L-3to9p0gEfnajBW7Va5AkBdTSl-j34-ZkPNkMq-pANo9wWhgiz4QBCgTOfnZneWoa9Av2eY2rAPVuJmt0OdvgYgivjcRUWy5nnAvKcUq5Hh2C5Q4Nf2LfTKcZIQoxKsLIoXDi2mmPzzO4mnuLMjkCxg8YhZJI3SnfBkx0dlPx1qxXHSGJvnsI9HgkVhbj8y7H4mc&ad_cpn=%5BCPN%5D&sig=AOD64_1tI_3JY_WURU_YSmEYc7AqvDQXow&ctype=110&video_id=FCdYftcZgZo&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "monday.com",
+        "thumbnail": "https://yt3.ggpht.com/proxy/MitpYASoXb5zpT1UtIe5jk8OZOKujt0QgDyMDMZ7nJvaQi00r9BDw3mnZ6hmS-6KWtWo_uI_Rh_FELpCmhmja3ikSSpTTwiAvT5CVdC_it5YvVolWjMdu4hTzWK9HIzSeJ7oXYPW4l8P3g5GfYC1fFt2QRHmtKYn2_9Y2h7N5yMCMcu0hSu0ngKfW9QBiJtvkpgA55LCq0Bxr1e3BffN3Bp_MDumxWsJYPnVpT5-CYS3i0hLVAI0hDV5AVoizwwTmaCjy2M=w68-h68-nd"
+      },
+      "description": "Get the visibility you need to connect strategy to execution. Manage your work in 1 place",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/FCdYftcZgZo/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiK_vLVBhjg6gQg4KgB&rs=AOn4CLB7yAKAP8lgoSasJj9q6LUFHv0lDw"
+      }
+    },
+    {
+      "position_on_page": 4,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CrZcdzhwda62WArDxy_sP-e6QiAvQyae6iwGQmufQ2xawkB8QAiAAYMnGqYvApNgPggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYKFjtYDqAMEyAMKqgSoAk_Qt1WYKUHgTnYFBZTC1v9x_aGXUFM562kkULVW4ZWN4Ibc4POcDW7YdXRq1fFYElCR35FzmURBPLbKJOsGF0_rOetrl4VbhCHZbpjYVgltzANRXxYK2WuI9FkWiq7PKiM3g0wrsY_bbjS7BeYL6RiISjqcCs_S_ZKDs_aAB02pJJtekew56qdw9GoAVKo820Phq1uxJqEHHVEAWvNH872yCu7GKbpWoMsRVIdxBGbplAu0ZVggRqGcxBuCrqo_qACQDeNnu3hmIWWQoe6p4c-2f6C0MR1HJ76sFxl4pd9UT7BAF8ATcYhSyjmbTtp8HKtMIeCwgTC_U_B7_wtjQTbBYLWAfesoHnbfheM5g6u0O3nZrkzJ5hFQF33x2S5Vo8PwTKLXLl16iAWo7P-0W5IFBwgTeJaP6ymgBm6AB-b68SmQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAe-2bECqAe_2bECqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWLCJm8bPzZgDYAGaCWBodHRwczovL3d3dy5lbGFzdGljLmNvL3Jlc291cmNlcy9zZWFyY2gvZWJvb2svYWktd29ya2Zsb3dzLWFpLWFnZW50cy1mcm9tLWF1dG9tYXRpb24tdG8tYXV0b25vbXmxCc5l6XC2Ab1LyAkAyAmKApgLAboLPggDEAUYBCAIKAEwHEABSABYTmAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIFugMJdmlhdGx6YWFh0AsS0gwCEAHaDCUKChCQzMaj0YHxoGUSAgEDGg0YqOz_tFsghdHMp_EFQAFKAhAfmg0BEqoNAlVTyA0B0g27Amh0dHBzOi8vd3d3LmVsYXN0aWMuY28vcmVzb3VyY2VzL3NlYXJjaC9lYm9vay9haS13b3JrZmxvd3MtYWktYWdlbnRzLWZyb20tYXV0b21hdGlvbi10by1hdXRvbm9teT91dG1fY2FtcGFpZ249Ry1EZW1hbmRfR2VuLUFNRVItTkEtU2VhcmNoLUVOLVJldGFyZ2V0aW5nLVNMR19NUUwtWCZ1dG1fY29udGVudD1RdWljay1RdWVzdGlvbi1WaWV3ZXJzJnV0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09Y3BjJmRldmljZT1jJnV0bV90ZXJtPSZ1dG1faWQ9NzAxVnYwMDAwMGg5WllzSUFNJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yNDUzODc3MzAzMrgT____________AYgUArAUA8AVgYCAQNAVAdgVAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRfblJnlBcD5DLoXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIrbWbxs_NmAMVsPhyCR15NwSxEAEYAiAAEgL5kfD_BwE&num=2&cid=CAASqwHkaPIRtw456pIlWKiJcNssKf_DKG8jr7L-3to9p0gEfnajBW7Va5AkBdTSl-j34-ZkPNkMq-pANo9wWhgiz4QBCgTOfnZneWoa9Av2eY2rAPVuJmt0OdvgYgivjcRUWy5nnAvKcUq5Hh2C5Q4Nf2LfTKcZIQoxKsLIoXDi2mmPzzO4mnuLMjkCxg8YhZJI3SnfBkx0dlPx1qxXHSGJvnsI9HgkVhbj8y7H4mc&sig=AOD64_33RrAKqTbr7f26Z7IatOhP5fIhbQ&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "Copilot can help take on complex work in less time.",
+      "link": "https://www.youtube.com/watch?v=TACqDmz2zpI",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=TACqDmz2zpI",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C0hzHzhwda62WArDxy_sP-e6QiAuv96jNiwGCh97vwRZkEAMgAGDJxqmLwKTYD4IBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAHp6qL9Q6gDBMgDCqoEzAJP0LdVmClB4E52BQWUwtb_cf2hl1BTOetpJFC1VuGVjeCG3ODznA1u2HV0atXxWBJQkd-Rc5lEQTy2yiTrBhdP6znra5eFW4Qh2W6Y2FYJbcwDUV8WCtlriPRZFoquzyojN4NMK7GP2240uwXmC-kYiEo6nArP0v2Sg7P2gAdNqSSbXpHsOeqncPRqAFSqPNtD4atbsSahBx1RAFrzR_O9sgruxim6VqDLEVSHcQRm6ZQLtGVYIEahnMQbgq6qP6gAkA3jZ7t4ZiFlkKHuqeHPtn-gtDEdRye-rBcZeKXfVE-wQBfAE3GICuk5m0fafC78OSH-ooKtcrHRtudxBesRWWlXHLhOx36j5xFr7HAnn6NHeaa7tHQfc-pz3cyoR6NvFtHeIdNsxuJA_Zzvzrp_5Bk5PNAilVeU1KFuIVyiqZ6rLK8l7Yw9ojuvBogFk_nU51qSBQgIE3jPh-eCH6AGoQGAB-mi89wekAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgH1c4bqAe-2bECqAe_2bECqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQKSCAtUQUNxRG16MnpwSagIAdIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFiwiZvGz82YA2ABmgk4aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS9lbi11cy9jb3BpbG90L3dvcmsvaW5kaXZpZHVhbHOxCVSaursTTWVQyAkXyAmPAcgJwgHICZcCugs-CAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgLYAQOAAgGIAgW6Awl2aWF0bHphYWHQCxLgCwGiDEViIgogY29tLm1pY3Jvc29mdC5henVyZWF1dGhlbnRpY2F0b3JqGgoYY29tLm1pY3Jvc29mdC5hcHBtYW5hZ2VyeACIAQDSDAIQAdoMJQoKEPCn3MnQ1YCQKxICAQMaDRiT-dTnWiDW6eei5QVAAUoCEB-aDQESqg0CVVPIDQHSDcoHaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL041NzI2MDguNDEwMTAzNllPVVRVQkVWSUFEVjM2MEFVL0IzNjk5NDkxOC40NjA3MDU2MzM7ZGNfdHJrX2FpZD02NTU2NDQ1NzM7ZGNfdHJrX2NpZD0yNjg4NTQ4NzY7ZGNfZGJtX3Rva2VuPUFPamVMTkVBQUFBOENqUUtEQWdBRlFBQUFBQWRBQUFBQUJJTUNBQVZBQUFBQUIwQUFBQUFJaFFJa19uVTUxcW9Bcy1INTRJZnNBS3BzUDdyQTBBN0VLSEFfN0lkZ1dDQVVYaVNDRjQzUkc1UElzTTJDUT09O2RjX2xhdD07ZGNfcmRpZD07dGFnX2Zvcl9jaGlsZF9kaXJlY3RlZF90cmVhdG1lbnQ9O3RmdWE9O2x0ZD07ZGNfdGR2PTE7O2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0N1R1lBTHV4WXpXNjgxUlBHY293ZzhQQk05NnR6X3NaRC1Sa2tZTTNfd0k2UTl5SDFlQ3ZoX0tvMGtOTVpMTG93WExoQ3FENWdWZ1hjVlpnO2Vwcz1BSGFzOGNBam9BeHhsZ3NYRGpHcFRTNGdTZmVLS0FnRGNZNHNLdXhmaHozR2dmX2hZTDhYRUlqU2VfQjRvU01iWlFCa05hRm1pVFd1Q3V4WVBicko2aDFlMHpIOGh2eHA1UFNuR2lzcDVMcmhfREdLcWlnO2NpZD1DQUVTbWdIZzlxb0JrbmhXQlRqbTVkRjVhWEZLak5uV2RjaHl0bThXdENlSVNtWFlHNFptZjE1MXJBNXBkNkdZeUxXSklSWmJibnFqQnVCaEFfaUVXOXUwY18zVHdHNGI0ZWo3YWVJM0l0QnVxbUV5RzcwR2JUUHV2c1RfR3Q0WFM0Sl9LWWVuQkp4WjRpdVBvOVUxZElORDMtVHA5cFhlT1Y2N0xfU1dHclZIMzM4VUU3bVkxMFNEMzRBdE01ZHh4dFY5N1VpdkViUDd0b3BqMmZWUTtkY19wdWJpZD02P2h0dHBzOi8vd3d3Lm1pY3Jvc29mdC5jb20vZW4tdXMvY29waWxvdC93b3JrL2luZGl2aWR1YWxzP09DSUQ9QUlEY21tbDVhcmpvem5fT0xBXzM2OTk0OTE4XzQ2MDcwNTYzM18yNjg4NTQ4NzYmc2l0ZUlEPTEwNjU3OTU1JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yNDM3NjU4OTQ1ObATsov9JrgT____________AYgUAbAUA8AVgYCAQNAVAdgVAZgWAagWAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqReEBiHR0xxMXroXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIrbWbxs_NmAMVsPhyCR15NwSxEAEYAyAAEgLL_vD_BwE&num=3&cid=CAASqwHkaPIRtw456pIlWKiJcNssKf_DKG8jr7L-3to9p0gEfnajBW7Va5AkBdTSl-j34-ZkPNkMq-pANo9wWhgiz4QBCgTOfnZneWoa9Av2eY2rAPVuJmt0OdvgYgivjcRUWy5nnAvKcUq5Hh2C5Q4Nf2LfTKcZIQoxKsLIoXDi2mmPzzO4mnuLMjkCxg8YhZJI3SnfBkx0dlPx1qxXHSGJvnsI9HgkVhbj8y7H4mc&ad_cpn=%5BCPN%5D&sig=AOD64_1Q0ydWffVrgvJV6wlH9N6OifahOw&ctype=110&video_id=TACqDmz2zpI&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Microsoft Copilot",
+        "thumbnail": "https://yt3.ggpht.com/proxy/QZsKF8uymkSSgcIQLIQR24pXjFAAm9dvPTDfUaFKTKVhufA2nyuKNgKVJ73VlYIcXjZEP9v4jeIWvI_odsUd2vLGbwu2LBXFzREk6wueOsaeosEuFlEckTDTqpmm9hHvSVQiZIKMrYJzz_HqIvZPEstVdqmRJvG1lrA307PP6MnUFR6Utes5ybs3BElWa4CfsoUiaChSBwkQDXJf0MefcdVXul4Z5ziGzUlo9MDI4y5V8ofhmMJC2VZqMKUUHkKMYci6=w68-h68-nd"
+      },
+      "description": "Intelligence Built for Work",
+      "thumbnail": {
+        "static": "https://tpc.googlesyndication.com/simgad/16640424065469916674"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "Go from doc to deck in seconds.",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CzXv3zhwda62WArDxy_sP-e6QiAug_obuigH4-Lr26xZkEAQgAGDJxqmLwKTYD4IBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAH6vZO1AqgDBMgDCqoEqQJP0LdVmClB4E52BQWUwtb_cf2hl1BTOetpJFC1VuGVjeCG3ODznA1u2HV0atXxWBJQkd-Rc5lEQTy2yiTrBhdP6znra5eFW4Qh2W6Y2FYJbcwDUV8WCtlriPRZFoquzyojN4NMK7GP2240uwXmC-kYiEo6nArP0v2Sg7P2gAdNqSSbXpHsOeqncPRqAFSqPNtD4atbsSahBx1RAFrzR_O9sgruxim6VqDLEVSHcQRm6ZQLtGVYIEahnMQbgq6qP6gAkA3jZ7t4ZiFlkKHuqeHPtn-gtDEdRye-rBcZeKXfVE-wQBfAE3GIAug5m0fafE2iGC3jsIEFuls5tzp6I1_ZJLC_GO3DAvRN-9I_J36q9R2Lwo9n6-YdRPJ8sP_cRIHD_lpQ7AoKpgKIBc3LnY1bkgUICBN4o4rj4AGgBm6AB-7B7MoBkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxAtIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFiwiZvGz82YA2ABmgk0aHR0cHM6Ly93d3cuYXRsYXNzaWFuLmNvbS9zb2Z0d2FyZS9jb25mbHVlbmNlL3NsaWRlc7EJsIdm2vu1y2_ICQDICYoCmAsBugs-CAMQBRgEIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6Awl2aWF0bHphYWHQCxKiDEhiHgocY29tLmF0bGFzc2lhbi5jb25mbHVlbmNlLmFwcGohCh9jb20uYXRsYXNzaWFuLmFuZHJvaWQuamlyYS5jb3JleACIAQDSDAIQAdoMJgoLENDeo6rhpL-sqwESAgEDGg0YzcudjVsgq_qvre8FQAFKAhAfmg0BEqoNAlVTyA0B0g3cAmh0dHBzOi8vd3d3LmF0bGFzc2lhbi5jb20vc29mdHdhcmUvY29uZmx1ZW5jZS9zbGlkZXM_dXRtX3NvdXJjZT1nb29nbGUmdXRtX21lZGl1bT1wYWlkLWRpc3BsYXkmdXRtX2NhbXBhaWduPVA6Y29uZmx1ZW5jZXxPOnBwbXxWOmRlbWFuZGdlbnxHOnVzfEw6ZW58Rjphd2FyZXxUOnByb3NwZWN0aW5nfFo6ZGVtYW5kZ2VufEk6aW1jLWNvbmZsdWVuY2Utc2xpZGVzfEE6YWxsYXxEOmFsbGQmdXRtX2NvbnRlbnQ9e2FkZ3JvdXBuYW1lfV9pbWFnZS1jb3JlLWJyYW5kLWRlZmF1bHQtc2xpZGVzLW11bHRpLW5hLXBvbGlzaGVkLW1ha2luZ2FkZWNrJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yNDQ1NTM3NDI4NbgT____________AbAUA8AVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRe-g2tAH4rYa7oXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIrbWbxs_NmAMVsPhyCR15NwSxEAEYBCAAEgLR3_D_BwE&num=4&cid=CAASqwHkaPIRtw456pIlWKiJcNssKf_DKG8jr7L-3to9p0gEfnajBW7Va5AkBdTSl-j34-ZkPNkMq-pANo9wWhgiz4QBCgTOfnZneWoa9Av2eY2rAPVuJmt0OdvgYgivjcRUWy5nnAvKcUq5Hh2C5Q4Nf2LfTKcZIQoxKsLIoXDi2mmPzzO4mnuLMjkCxg8YhZJI3SnfBkx0dlPx1qxXHSGJvnsI9HgkVhbj8y7H4mc&sig=AOD64_1mlBdMvdaSmERw9R2PF8ln1DYt0A&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Atlassian",
+        "thumbnail": "https://lh4.googleusercontent.com/proxy/kugWmQFUd8cnQf2hPNsd5mOybooVhLeytsWQxLIiUz76xLvEAGHaZimFHL0HrfLrjsLKYZ5JYtHwymIvFHHMaoBDQlUMXL_uM-kWB9u4_0bXi_WKeSSTjQPB6dRYhHdVlIM"
+      },
+      "description": "Stop rebuilding your doc slide by slide. Let Rovo in Confluence create the deck for you.",
+      "thumbnail": {
+        "static": "https://lh4.googleusercontent.com/proxy/kugWmQFUd8cnQf2hPNsd5mOybooVhLeytsWQxLIiUz76xLvEAGHaZimFHL0HrfLrjsLKYZ5JYtHwymIvFHHMaoBDQlUMXL_uM-kWB9u4_0bXi_WKeSSTjQPB6dRYhHdVlIM"
+      }
+    },
+    {
+      "position_on_page": 19,
+      "title": "Effortlessly create high-quality videos from text or images with our advanced models",
+      "link": "https://www.youtube.com/watch?v=K5wH297944g",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=K5wH297944g",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CXDtAzhwda62WArDxy_sP-e6QiAv12dXBiwGo3J3G-BRkEAUgAGDJxqmLwKTYD4IBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGu7_bPAqgDBKoEsAJP0LdVmClB4E52BQWUwtb_cf2hl1BTOetpJFC1VuGVjeCG3ODznA1u2HV0atXxWBJQkd-Rc5lEQTy2yiTrBhdP6znra5eFW4Qh2W6Y2FYJbcwDUV8WCtlriPRZFoquzyojN4NMK7GP2240uwXmC-kYiEo6nArP0v2Sg7P2gAdNqSSbXpHsOeqncPRqAFSqPNtD4atbsSahBx1RAFrzR_O9sgruxim6VqDLEVSHcQRm6ZQLtGVYIEahnMQbgq6qP6gAkA3jZ7t4ZiFlkKHuqeHPtn-gtDEdRye-rBcZeKXfVE-wQBfAE3GIef9Bm0fSfM-WkG48jU6G0L5AB17CLKYA_0wXJa_BIny19mBrO1QRlR3lbpNuOH7W6d7vA2Mad6_bJOrgiufrYBzl0UXzDDlLiAXn__KbV5IFDAgSMIjH9_e9-4HOK5IFCAgTeJmxqbABoAZVgAe6kImwAZAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHlQioB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxApIIC0s1d0gyOTc5NDRnqAgB0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWLCJm8bPzZgDYAGaCSVodHRwczovL2Fpc3R1ZGlvLmdvb2dsZS5jb20vZG9jcy9vbW5psQk-FvY-gOF4csgJF8gJjwHICZAByAnCAZgLAboLPggDEAUYFiAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIJugMJdmlhdGx6YWFh0AsSogwlah4KHGNvbS5nb29nbGUuYW5kcm9pZC5hcHBzLmJhcmR4AIgBANIMAhAB2gwlCgoQ4LGUso-T3v0fEgIBAxoNGOf_8ptXIKO3woXTBUABSgIQH5oNARKqDQJVU8gNAdINtwFodHRwczovL2Fpc3R1ZGlvLmdvb2dsZS5jb20vZG9jcy9vbW5pP3V0bV9zb3VyY2U9UE1BWCZ1dG1fbWVkaXVtPWRpc3BsYXkmdXRtX2NhbXBhaWduPUNsb3VkLVNTLURSLUFJUy1GWTI2LWdsb2JhbC1wbWF4LTE3MTM1NzgmdXRtX2NvbnRlbnQ9cG1heCZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM0MTIzOTE5MTGwDsjA5uQYuBP___________8BiBQDsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwG6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIrbWbxs_NmAMVsPhyCR15NwSxEAEYBSAAEgJZV_D_BwE&num=5&cid=CAASqwHkaPIRtw456pIlWKiJcNssKf_DKG8jr7L-3to9p0gEfnajBW7Va5AkBdTSl-j34-ZkPNkMq-pANo9wWhgiz4QBCgTOfnZneWoa9Av2eY2rAPVuJmt0OdvgYgivjcRUWy5nnAvKcUq5Hh2C5Q4Nf2LfTKcZIQoxKsLIoXDi2mmPzzO4mnuLMjkCxg8YhZJI3SnfBkx0dlPx1qxXHSGJvnsI9HgkVhbj8y7H4mc&ad_cpn=%5BCPN%5D&sig=AOD64_1NjKN-NZBu3xG0kcbuZBHovQZBhw&ctype=110&video_id=K5wH297944g&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D",
+      "channel": {
+        "name": "Google AI Studio",
+        "thumbnail": "https://yt3.ggpht.com/proxy/4BEsticMScpvghItFrfg-I96_BFSr6ehju4ZPKDvF1orJBDZ0pObi9sVKJ7J1L7a6sC9IYoBX6dQ_X3viNRVaRcBifPxWgZMkYffpKjEKgr9HKvEx5RoXZkh3JeFNql_2qIj7mCBXXFjrdGn330HYUiLVTgn1HvA95dPtab7hPamusMvh1Cjuel-sgkM0RyagVZXXDb85OJffdz5yb_vkA7UMR4i6uD9W1zt4lkmGqQHfavDn5YCCtblXZZyKWo7loxRfj4=w68-h68-nd"
+      },
+      "description": "Create stunning, high-fidelity videos with audio for your apps and workflows.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/K5wH297944g/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiDtPzQBhjg6gQg4KgB&rs=AOn4CLAGxmwnW7FfQjNLAcRR9KFUpQYBgg"
+      }
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 2,
+      "title": "Veri Mühendisi Ne İş Yapar? Ne Kadar Kazanır?",
+      "link": "https://www.youtube.com/watch?v=-uN9hQopOkY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=-uN9hQopOkY",
+      "video_id": "-uN9hQopOkY",
+      "channel": {
+        "name": "Verinin Mutfağı",
+        "channel_id": "UC6rmKwzCf-PZh93ylgd1Q5w",
+        "link": "https://www.youtube.com/@VerininMutfa%C4%9F%C4%B1",
+        "thumbnail": "https://yt3.ggpht.com/kB81f_Yqs72gwiZWEJ3UIaHrkGvg2RwdDMXCauLbtm7SgnbmGvgE0o49GCXLJWF4WS-bL-vu=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 4984,
+      "length": "10:02",
+      "description": "Her hafta yepyeni videolarla karşındayız! Abone olmayı ve bildirimleri açmayı unutma! Instagram: ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/-uN9hQopOkY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiOxf7ABhjg6gQg4KgB&rs=AOn4CLBlDPjfX6CQlrTBTkWKnYE6XZ_o2A",
+        "rich": "https://i.ytimg.com/an_webp/-uN9hQopOkY/mqdefault_6s.webp?du=3000&sqp=CNSG9NgG&rs=AOn4CLCe4ru2jmJLQvoFtqNJreTO_oYuIA"
+      },
+      "chapters": [
+        {
+          "title": "Giriş",
+          "thumbnail": "https://i.ytimg.com/vi/-uN9hQopOkY/hqdefault_7000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC2lLJ8z0yifuLZEeMbbprJKHLu_g",
+          "time_start": 0
+        },
+        {
+          "title": "Veri mühendisi nedir?",
+          "thumbnail": "https://i.ytimg.com/vi/-uN9hQopOkY/hqdefault_32066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBoRM72m921aYmZl2XTP1RyHJvuFg",
+          "time_start": 15
+        },
+        {
+          "title": "Ne iş yapar?",
+          "thumbnail": "https://i.ytimg.com/vi/-uN9hQopOkY/hqdefault_96000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCPfoBW6LbT9Gcs4p_qMX26IZGOGA",
+          "time_start": 96
+        },
+        {
+          "title": "Nasıl veri mühendisi olunur?",
+          "thumbnail": "https://i.ytimg.com/vi/-uN9hQopOkY/hqdefault_196833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB10ZNM-3hCuBSQI7MdFArY0uAR3g",
+          "time_start": 194
+        },
+        {
+          "title": "Ne kadar kazanır?",
+          "thumbnail": "https://i.ytimg.com/vi/-uN9hQopOkY/hqdefault_423000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB7Kvy0uNgvKTeyDGAnWbr5kH2doA",
+          "time_start": 421
+        },
+        {
+          "title": "Geleceği nasıl?",
+          "thumbnail": "https://i.ytimg.com/vi/-uN9hQopOkY/hqdefault_517166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBrMDsUiQLe8tnDmxW7hBeElwSepw",
+          "time_start": 489
+        },
+        {
+          "title": "Son olarak",
+          "thumbnail": "https://i.ytimg.com/vi/-uN9hQopOkY/hqdefault_591700.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCoWEtKVVvml6S4O2LW3SGl0HtF0Q",
+          "time_start": 577
+        }
+      ]
+    },
+    {
+      "position_on_page": 3,
+      "title": "NASIL VERI MUHENDISI OLDUM? CALISTIGIM KAYNAKLAR VE FAZLASI!!",
+      "link": "https://www.youtube.com/watch?v=dS-KkTMcmVA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=dS-KkTMcmVA",
+      "video_id": "dS-KkTMcmVA",
+      "channel": {
+        "name": "Selman Ay",
+        "channel_id": "UCEUvMpdIvEl_sjoWNw8l4hg",
+        "link": "https://www.youtube.com/@SelmanAy",
+        "thumbnail": "https://yt3.ggpht.com/yhe_oLdrWCoZeul5DJNpy_R1ee3dk9bFz1CJjcvYjxVwCb5EVl8M2FlJTXo49Q2x3XDYgLizqA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 yıl önce",
+      "views": 21026,
+      "length": "16:38",
+      "description": "evet arkadaslar, bugun bana cok fazla sorulan sorulardan bir tanesini yanitlamaya calistim, bu videoyu sadece bir ornek olarak ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/dS-KkTMcmVA/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiZtOW3Bhjg6gQg4KgB&rs=AOn4CLCuQ77n1OjYWlSlzEJ_s1PRGlRjXQ",
+        "rich": "https://i.ytimg.com/an_webp/dS-KkTMcmVA/mqdefault_6s.webp?du=3000&sqp=CICZ9NgG&rs=AOn4CLC86ZPV2JlUHBXQ6bML5NJZh30x8Q"
+      }
+    },
+    {
+      "position_on_page": 5,
+      "title": "Akdeniz Üniversitesi Yapay Zeka ve Veri Mühendisliği | Bölüm Tanıtımı & Detaylar",
+      "link": "https://www.youtube.com/watch?v=f3jucr8-jEg",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=f3jucr8-jEg",
+      "video_id": "f3jucr8-jEg",
+      "channel": {
+        "name": " Akdeniz Üniversitesi Bilgisayar Mühendisliği",
+        "channel_id": "UC2tRCG5JzzjpAQIzGRRIN_Q",
+        "link": "https://www.youtube.com/@akdenizcse",
+        "thumbnail": "https://yt3.ggpht.com/gWaIwIMHynQ1WtJMDDZTgyZFHuHNdNWFKzeClKzAZxyvlKbYc6FlJqJyZISR7V6ilHDg6H5EQpk=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4 ay önce",
+      "views": 1523,
+      "length": "3:20",
+      "description": "Akdeniz Üniversitesi Yapay Zeka ve Veri Mühendisliği Bölümü tanıtım videosuna hoş geldiniz! Geleceğin teknolojilerine yön ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/f3jucr8-jEg/hqdefault.jpg?sqp=-oaymwE2COADEI4CSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhhIGUoPTAPovOX_wMOCJ-q_9IGGODqBCDgqAE=&rs=AOn4CLBVNTNKgNEccLfVrt4pbhJS9sWAew",
+        "rich": "https://i.ytimg.com/an_webp/f3jucr8-jEg/mqdefault_6s.webp?du=3000&sqp=CMCd9NgG&rs=AOn4CLBCGdEbro5_ibwTon-A2NQhau_zUQ"
+      }
+    },
+    {
+      "position_on_page": 6,
+      "title": "Yapay Zeka&Veri Mühendisliği Okumak | Sayısal 35K Sıralamayla Akdeniz Üni’de 1. Yılım",
+      "link": "https://www.youtube.com/watch?v=SX84aWzqn1M",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=SX84aWzqn1M",
+      "video_id": "SX84aWzqn1M",
+      "channel": {
+        "name": "sabi",
+        "channel_id": "UCFabdQvbvpLuKlVIGjDhCBg",
+        "link": "https://www.youtube.com/@heyiamsabi",
+        "thumbnail": "https://yt3.ggpht.com/GKYtRYrIzSur3gsgA2g96_D7BufGRmZvkcrG3AeL_FrwP2ICYl5vbARk4s88dEH06MjwSFogow=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 7491,
+      "length": "8:22",
+      "description": "Herkese merhaba! Ben Sabi, Akdeniz Üniversitesi'nde Yapay Zeka ve Veri Müh. 1. sınıf öğrencisiyim. Bu videoda neden bu ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/SX84aWzqn1M/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj5v4rDBhjg6gQg4KgB&rs=AOn4CLBqFq-URWDjDqFLuM00DMBy-nRggQ",
+        "rich": "https://i.ytimg.com/an_webp/SX84aWzqn1M/mqdefault_6s.webp?du=3000&sqp=CPX489gG&rs=AOn4CLBs4a2Jb6jzcb3iJ8Z6WvoqHKIxZw"
+      }
+    },
+    {
+      "position_on_page": 8,
+      "title": "YTÜ Yapay Zeka ve Veri Mühendisliği | Kariyer, iş imkanları, çalışma alanları, dersler ve dahası",
+      "link": "https://www.youtube.com/watch?v=da09jB8Z2ac",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=da09jB8Z2ac",
+      "video_id": "da09jB8Z2ac",
+      "channel": {
+        "name": "Yıldız Teknik Üniversitesi",
+        "channel_id": "UC2qKn25cUwpgBK6O1tGPjkA",
+        "link": "https://www.youtube.com/@yildizedu1911",
+        "thumbnail": "https://yt3.ggpht.com/ZUkryNjG5200NAI7fJe2XzzLITSvXpepepbTj05K9-N0kRlxjcD0M5DssQyl-_SbnqQcHZNpdg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4 ay önce",
+      "views": 2478,
+      "length": "4:39",
+      "description": "YTÜ Yapay Zeka ve Veri Mühendisliği nasıl bir bölüm? Yapay Zeka ve Veri Mühendisliği dersleri nelerdir, mezunları ne iş yapar ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/da09jB8Z2ac/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiRr6jTBhjg6gQg4KgB&rs=AOn4CLAnojFnXW9JRX9tezxOET7pnkFEMg",
+        "rich": "https://i.ytimg.com/an_webp/da09jB8Z2ac/mqdefault_6s.webp?du=3000&sqp=CKy39NgG&rs=AOn4CLDD5OVySPS8PwLdyBXDHjsP04bdxw"
+      }
+    },
+    {
+      "position_on_page": 9,
+      "title": "arıTercih #15 | İTÜ YAPAY ZEKA VE VERİ MÜHENDİSLİĞİ | İTÜ'lülere sorduk",
+      "link": "https://www.youtube.com/watch?v=1Db0KeOf3Ys",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=1Db0KeOf3Ys",
+      "video_id": "1Db0KeOf3Ys",
+      "channel": {
+        "name": "arı24",
+        "channel_id": "UC3HF4OSVB-XlF2i-bbFFOsw",
+        "link": "https://www.youtube.com/@ari24sosyal",
+        "thumbnail": "https://yt3.ggpht.com/2MdiMvQWZSHLVBD4Ov1pYyFfIbkvxDQ7qj5ul28BvpJg-1wUJ8EO6kKu4YIVOyU696MIv7w3yg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 yıl önce",
+      "views": 13039,
+      "length": "7:08",
+      "description": "İTÜ'nün her bölümünü tanıttığımız yeni serimiz arıTercih'in on beşinci bölümüyle sizleyiz! Sorduğumuz 12 soru ile bölümlerini ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/1Db0KeOf3Ys/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjo0Yu1Bhjg6gQg4KgB&rs=AOn4CLCkqijWmpW5z3lMnyKGp18sTr_OkA",
+        "rich": "https://i.ytimg.com/an_webp/1Db0KeOf3Ys/mqdefault_6s.webp?du=3000&sqp=CKyZ9NgG&rs=AOn4CLBEMQoHWsFm9HroiIgPSuS5VRnE_Q"
+      }
+    },
+    {
+      "position_on_page": 11,
+      "title": "Veri Alanına Nasıl Girebilirim? Okulunu Okumak Şart mı?",
+      "link": "https://www.youtube.com/watch?v=AsU-PiwVMRU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=AsU-PiwVMRU",
+      "video_id": "AsU-PiwVMRU",
+      "channel": {
+        "name": "Verinin Mutfağı",
+        "channel_id": "UC6rmKwzCf-PZh93ylgd1Q5w",
+        "link": "https://www.youtube.com/@VerininMutfa%C4%9F%C4%B1",
+        "thumbnail": "https://yt3.ggpht.com/kB81f_Yqs72gwiZWEJ3UIaHrkGvg2RwdDMXCauLbtm7SgnbmGvgE0o49GCXLJWF4WS-bL-vu=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 71890,
+      "length": "7:17",
+      "description": "Her hafta yepyeni videolarla karşındayız! Abone olmayı ve bildirimleri açmayı unutma! 00:00 Giriş 00:16 Bölümünü okumak ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/AsU-PiwVMRU/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiBiu7DBhjg6gQg4KgB&rs=AOn4CLAgOOg_oVyYkqRP-IhRz1lNEHSPSA",
+        "rich": "https://i.ytimg.com/an_webp/AsU-PiwVMRU/mqdefault_6s.webp?du=3000&sqp=CKyA9NgG&rs=AOn4CLDsHKUUmI9sAoAowaQMphbvFsljYQ"
+      },
+      "chapters": [
+        {
+          "title": "Giriş",
+          "thumbnail": "https://i.ytimg.com/vi/AsU-PiwVMRU/hqdefault_1000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCoINLzE6diYR52RX0jr9vCbt9Yrg",
+          "time_start": 0
+        },
+        {
+          "title": "Bölümünü okumak şart mı?",
+          "thumbnail": "https://i.ytimg.com/vi/AsU-PiwVMRU/hqdefault_20333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDojRGP9f2K-9UEqvGxMDaqg_sDxA",
+          "time_start": 16
+        },
+        {
+          "title": "İşin %70'i",
+          "thumbnail": "https://i.ytimg.com/vi/AsU-PiwVMRU/hqdefault_53033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCGQvnwSpMW_OaU0q4RLzL8XJO4zQ",
+          "time_start": 35
+        },
+        {
+          "title": "İşe alım yaparken",
+          "thumbnail": "https://i.ytimg.com/vi/AsU-PiwVMRU/hqdefault_99166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAbaBEY2RtcuKoLkIY5ZbnUw-znhw",
+          "time_start": 74
+        },
+        {
+          "title": "Teknik gereksinimler",
+          "thumbnail": "https://i.ytimg.com/vi/AsU-PiwVMRU/hqdefault_217933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAee4Th4hPk6ny1RAm0P8K7Z-nPmA",
+          "time_start": 193
+        },
+        {
+          "title": "Gerçek hayat problemleri",
+          "thumbnail": "https://i.ytimg.com/vi/AsU-PiwVMRU/hqdefault_297900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAeKAXO5xCVKpW-ubLTJItdRCMbEw",
+          "time_start": 290
+        },
+        {
+          "title": "Tavsiyeler",
+          "thumbnail": "https://i.ytimg.com/vi/AsU-PiwVMRU/hqdefault_372766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBZR5mkV9Sd8G4F2eDe8RPkCnA60w",
+          "time_start": 343
+        },
+        {
+          "title": "Son olarak",
+          "thumbnail": "https://i.ytimg.com/vi/AsU-PiwVMRU/hqdefault_421933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBh4VskVFH-5IAAwZgjRuoNEOVJyw",
+          "time_start": 415
+        }
+      ]
+    },
+    {
+      "position_on_page": 12,
+      "title": "Veri Bilimci Nasıl Olunur? Ne Kadar Para Kazanır?",
+      "link": "https://www.youtube.com/watch?v=RzuCy56W4gU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=RzuCy56W4gU",
+      "video_id": "RzuCy56W4gU",
+      "channel": {
+        "name": "Verinin Mutfağı",
+        "channel_id": "UC6rmKwzCf-PZh93ylgd1Q5w",
+        "link": "https://www.youtube.com/@VerininMutfa%C4%9F%C4%B1",
+        "thumbnail": "https://yt3.ggpht.com/kB81f_Yqs72gwiZWEJ3UIaHrkGvg2RwdDMXCauLbtm7SgnbmGvgE0o49GCXLJWF4WS-bL-vu=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 11719,
+      "length": "9:32",
+      "description": "Her hafta yepyeni videolarla karşındayız! Abone olmayı ve bildirimleri açmayı unutma! 00:00 Giriş 00:14 Veri bilimci kimdir?",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/RzuCy56W4gU/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjP98TDBhjg6gQg4KgB&rs=AOn4CLAeh2_hPoPBQjyvlHZ0ipM3GnkE9g",
+        "rich": "https://i.ytimg.com/an_webp/RzuCy56W4gU/mqdefault_6s.webp?du=3000&sqp=CImO9NgG&rs=AOn4CLAhZMjDzi_VZ2AB1hpoHMlBzHjzIg"
+      },
+      "chapters": [
+        {
+          "title": "Giriş",
+          "thumbnail": "https://i.ytimg.com/vi/RzuCy56W4gU/hqdefault_1200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCaeSUJuYHyQcY3x1fWjJ3PaaaUmw",
+          "time_start": 0
+        },
+        {
+          "title": "Veri bilimci kimdir?",
+          "thumbnail": "https://i.ytimg.com/vi/RzuCy56W4gU/hqdefault_36933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDdh-ePMrtQ_D3f8rwfrB2H3pmmKA",
+          "time_start": 14
+        },
+        {
+          "title": "İçgörü nedir?",
+          "thumbnail": "https://i.ytimg.com/vi/RzuCy56W4gU/hqdefault_43266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDTSO7YtGBHtpvqeMWZ6DXoe4JyIQ",
+          "time_start": 39
+        },
+        {
+          "title": "Bilmeniz gerekenler",
+          "thumbnail": "https://i.ytimg.com/vi/RzuCy56W4gU/hqdefault_182000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBtE0aJ4QVRmql0JsCwIphyZTW4Mg",
+          "time_start": 168
+        },
+        {
+          "title": "İstatistik",
+          "thumbnail": "https://i.ytimg.com/vi/RzuCy56W4gU/hqdefault_187033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAheL__KuL7cCnUDur2sQyaUZY0fg",
+          "time_start": 183
+        },
+        {
+          "title": "Programlama",
+          "thumbnail": "https://i.ytimg.com/vi/RzuCy56W4gU/hqdefault_221766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLADLbbVzdugVI-DkNppmO2w3SjGCQ",
+          "time_start": 210
+        },
+        {
+          "title": "Veritabanı",
+          "thumbnail": "https://i.ytimg.com/vi/RzuCy56W4gU/hqdefault_286266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBRLnsC4qB0RqobdWKvwWA7SK0aLA",
+          "time_start": 258
+        },
+        {
+          "title": "Makina öğrenimi",
+          "thumbnail": "https://i.ytimg.com/vi/RzuCy56W4gU/hqdefault_303133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCoL8EPOkQihYqYE_cqwga0HjsuiQ",
+          "time_start": 288
+        },
+        {
+          "title": "Veri görselleştirme",
+          "thumbnail": "https://i.ytimg.com/vi/RzuCy56W4gU/hqdefault_351233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD5ixLmpuL_B3rylhBRJtNXfQ_hhg",
+          "time_start": 328
+        },
+        {
+          "title": "Analitik düşünme",
+          "thumbnail": "https://i.ytimg.com/vi/RzuCy56W4gU/hqdefault_370833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAVnIOYU-Rxbwq1O_oPTjwgXjn4rw",
+          "time_start": 368
+        },
+        {
+          "title": "Domain knowledge",
+          "thumbnail": "https://i.ytimg.com/vi/RzuCy56W4gU/hqdefault_402766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDf6l-TNztf5JGBJsn56osYcrAdQA",
+          "time_start": 379
+        },
+        {
+          "title": "Ne kadar para kazanılıyor?",
+          "thumbnail": "https://i.ytimg.com/vi/RzuCy56W4gU/hqdefault_407033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBSrq0J8HTYMezTb9mAxCLNqOGHqA",
+          "time_start": 405
+        },
+        {
+          "title": "Sonuç olarak",
+          "thumbnail": "https://i.ytimg.com/vi/RzuCy56W4gU/hqdefault_518866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAQW74V9DUU7itFFgDq_ygRDrGldw",
+          "time_start": 511
+        }
+      ]
+    },
+    {
+      "position_on_page": 14,
+      "title": "Bu Bölümün Geleceği Ne? | Yapay Zeka & Veri Mühendisliği İş ve Maaş Analizi (2025)",
+      "link": "https://www.youtube.com/watch?v=bcC5AnzbAzk",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=bcC5AnzbAzk",
+      "video_id": "bcC5AnzbAzk",
+      "channel": {
+        "name": "sabi",
+        "channel_id": "UCFabdQvbvpLuKlVIGjDhCBg",
+        "link": "https://www.youtube.com/@heyiamsabi",
+        "thumbnail": "https://yt3.ggpht.com/GKYtRYrIzSur3gsgA2g96_D7BufGRmZvkcrG3AeL_FrwP2ICYl5vbARk4s88dEH06MjwSFogow=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 11643,
+      "length": "8:07",
+      "description": "Akdeniz Üniversitesi'nde Yapay Zeka ve Veri Mühendisliği okuyan biri olarak bu videoda en çok merak edilen soruya cevap ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/bcC5AnzbAzk/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjeorXDBhjg6gQg4KgB&rs=AOn4CLCEqlk36XejVet7VaSR1VOumrggtw",
+        "rich": "https://i.ytimg.com/an_webp/bcC5AnzbAzk/mqdefault_6s.webp?du=3000&sqp=CNeK9NgG&rs=AOn4CLBO9TeMRxArH1IiSGSpSL4GbK2UkA"
+      }
+    },
+    {
+      "position_on_page": 16,
+      "title": "İTÜ YAPAY ZEKA VE VERİ MÜHENDİSLİĞİ TANITIM VLOG | Bölüm Tanıtımları #8",
+      "link": "https://www.youtube.com/watch?v=q0Q5ADogUrY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=q0Q5ADogUrY",
+      "video_id": "q0Q5ADogUrY",
+      "channel": {
+        "name": "İTÜ Girişimcilik Kulübü",
+        "channel_id": "UCmcFvafo2Nv2TqgptvdTmvw",
+        "link": "https://www.youtube.com/@itugirisim",
+        "thumbnail": "https://yt3.ggpht.com/yr-hAq5I1Q6zK8TTFGmdPM0myQaY-YW3FFI6-67u38Pn60nP9VE3Jm9k6AnLnK4qpGDH6nv3eA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 6043,
+      "length": "10:32",
+      "description": "Bu bölümde İTÜ'nün en yeni ve en gelecek odaklı mühendisliklerinden birini keşfediyoruz: Yapay Zekâ ve Veri Mühendisliği!",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/q0Q5ADogUrY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjr6sPEBhjg6gQg4KgB&rs=AOn4CLAOugYfo6AtkVVC19PNtlHKeBCXsg",
+        "rich": "https://i.ytimg.com/an_webp/q0Q5ADogUrY/mqdefault_6s.webp?du=3000&sqp=CPq29NgG&rs=AOn4CLAr8XSBfy4DjjV0DUNhVSX0G4JLuw"
+      }
+    },
+    {
+      "position_on_page": 17,
+      "title": "DATA ENGINEER (VERI MUHENDISI) NEDIR, NASIL OLUNUR VE FAZLASI !!!",
+      "link": "https://www.youtube.com/watch?v=y2aitAw0SNg",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=y2aitAw0SNg",
+      "video_id": "y2aitAw0SNg",
+      "channel": {
+        "name": "Selman Ay",
+        "channel_id": "UCEUvMpdIvEl_sjoWNw8l4hg",
+        "link": "https://www.youtube.com/@SelmanAy",
+        "thumbnail": "https://yt3.ggpht.com/yhe_oLdrWCoZeul5DJNpy_R1ee3dk9bFz1CJjcvYjxVwCb5EVl8M2FlJTXo49Q2x3XDYgLizqA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4 yıl önce",
+      "views": 10261,
+      "length": "13:38",
+      "description": "data engineering hakkinda size bilgi vermeye calistim, asagida videoda bahsettigim kaynaklari bulabilirsiniz. bu ve benzer ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/y2aitAw0SNg/hqdefault.jpg?sqp=-oaymwE2COADEI4CSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_giAAtAFigIMCAAQARhyIEIoUzAP&rs=AOn4CLBepEQNID1HJjMM1Fvxf81f4tPG1Q",
+        "rich": "https://i.ytimg.com/an_webp/y2aitAw0SNg/mqdefault_6s.webp?du=3000&sqp=CKj689gG&rs=AOn4CLBx49wYDi_qhpWfAshU04sVMLjDpg"
+      }
+    },
+    {
+      "position_on_page": 22,
+      "title": "Veri Dünyasında 3 Ana Yol — Hangisi Sana Uygun? (2026)",
+      "link": "https://www.youtube.com/watch?v=AYAQx2AZcPk",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=AYAQx2AZcPk",
+      "video_id": "AYAQx2AZcPk",
+      "channel": {
+        "name": "Sema - Axonode AI",
+        "channel_id": "UCSHgg60fAE4PHDaJvDnHNKA",
+        "link": "https://www.youtube.com/@axonodeai",
+        "thumbnail": "https://yt3.ggpht.com/knwGzrNOYx9rsrXztZCYYw8yyKdEX22PX3PJruRidpwetoxsaoTUHzNMU94o6MPqqW7RZh0QCQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "6 ay önce",
+      "views": 2054,
+      "length": "12:48",
+      "description": "Veri dünyasına girmek istiyorsun ama \"data analyst mı olsam, data engineer mı, data scientist mı?\" sorusunda takıldın. Bu video ...",
+      "extensions": [
+        "4K",
+        "Altyazılar"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/AYAQx2AZcPk/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgij9MrQBhjg6gQg4KgB&rs=AOn4CLBFoS0odPDsECzyjlrzhT1UP0Y1uQ",
+        "rich": "https://i.ytimg.com/an_webp/AYAQx2AZcPk/mqdefault_6s.webp?du=3000&sqp=CKL289gG&rs=AOn4CLCKeE0tds-NPU9llQpdUMmO-FxhdA"
+      },
+      "chapters": [
+        {
+          "title": "Yanlış sorudan başlamak — bu hatayı yapma",
+          "thumbnail": "https://i.ytimg.com/vi/AYAQx2AZcPk/hqdefault_1200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBbgfsONtaQvieGqd27hqqt6px4uA",
+          "time_start": 0
+        },
+        {
+          "title": "Veri dünyasında büyük harita",
+          "thumbnail": "https://i.ytimg.com/vi/AYAQx2AZcPk/hqdefault_84966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCNSzHxqVvixIgdVmHX6_dHvu-Yyw",
+          "time_start": 57
+        },
+        {
+          "title": "Aile 1 — Veri Analisti: Sayıları okuyup anlam çıkaran",
+          "thumbnail": "https://i.ytimg.com/vi/AYAQx2AZcPk/hqdefault_144266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBNzHpu13Iy-w3hhxOHM5MwZBq0WQ",
+          "time_start": 138
+        },
+        {
+          "title": "Aile 2 — Veri Mühendisi: Altyapıyı kuran, görünmez kahraman",
+          "thumbnail": "https://i.ytimg.com/vi/AYAQx2AZcPk/hqdefault_283033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLADYYOVN_gz8efzyTiYO82nb2Kjtw",
+          "time_start": 277
+        },
+        {
+          "title": "Aile 3 — Veri Bilimci ve AI: Geleceği tahmin eden",
+          "thumbnail": "https://i.ytimg.com/vi/AYAQx2AZcPk/hqdefault_436100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCijCOBWsnziR0wKnZRcKnjzsdEAA",
+          "time_start": 430
+        },
+        {
+          "title": "Hızlıca Özet",
+          "thumbnail": "https://i.ytimg.com/vi/AYAQx2AZcPk/hqdefault_636700.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD6NIIqWhac9jqQYp4Q29YMn7PqQQ",
+          "time_start": 620
+        },
+        {
+          "title": "Hangisi sana uygun? — 3 soruluk karar çerçevesi",
+          "thumbnail": "https://i.ytimg.com/vi/AYAQx2AZcPk/hqdefault_695800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB1uyjNxnO5JsnPIF9mBpkwHuvt8A",
+          "time_start": 674
+        }
+      ]
+    },
+    {
+      "position_on_page": 25,
+      "title": "Data Scientist Olmamanız için 3 Neden | Neden Olmamalısın? | Ezgi Kengeş - Behçet Yalın Özkara",
+      "link": "https://www.youtube.com/watch?v=0C3mifogEQA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=0C3mifogEQA",
+      "video_id": "0C3mifogEQA",
+      "channel": {
+        "name": "Deniz Akademi",
+        "channel_id": "UC3gCVBUKoSIJ1rUdJOqaPkA",
+        "link": "https://www.youtube.com/@DenizBankDenizAkademi",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/hImfrknsg9zezKmMckWQInciITJxbXRggUTdz9sEwjf_OEbE3yOUyFc3kukvR7L5AS6-ItMA2Cg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4 yıl önce",
+      "views": 129488,
+      "length": "18:11",
+      "description": "AkademikLink kanalından tanıdığımız Doç. Dr. #BehçetYalınÖzkara ile mesleklerin bilinmeyen yönlerini konuştuğumuz serimiz ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/0C3mifogEQA/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgio8eOhBhjg6gQg4KgB&rs=AOn4CLBvuw5Vte5Jxe3uuw8bdafNNgyV-g",
+        "rich": "https://i.ytimg.com/an_webp/0C3mifogEQA/mqdefault_6s.webp?du=3000&sqp=CICi9NgG&rs=AOn4CLDiRh4QuEyeUbAiqD4pgTVrvCrRbQ"
+      }
+    },
+    {
+      "position_on_page": 26,
+      "title": "Hocalarımızın Gözünden Yapay Zeka ve Veri Mühendisliği",
+      "link": "https://www.youtube.com/watch?v=neOzwai1DX8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=neOzwai1DX8",
+      "video_id": "neOzwai1DX8",
+      "channel": {
+        "name": "YTÜ Yapay Zeka ve Veri Mühendisliği",
+        "channel_id": "UC6URrwBTmjC7HFOb63JlpBw",
+        "link": "https://www.youtube.com/@ai_yildiz",
+        "thumbnail": "https://yt3.ggpht.com/k0hcaJlI6gQfyQZ1dBaDll-y3SyK0bpxXwKwutTeRY9X9Nvvla6POTIz2t3NpSt-aBpXKlwPOA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4 ay önce",
+      "views": 327,
+      "length": "9:02",
+      "description": "Yıldız Teknik Üniversitesi Yapay Zeka ve Veri Mühendisliği Bölümü akademik kadrosu; bölümün vizyonunu, eğitim altyapısını ve ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/neOzwai1DX8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjlkZ7TBhjg6gQg4KgB&rs=AOn4CLASWKtAxwLg_Qt49HZZilgLhURJkA",
+        "rich": "https://i.ytimg.com/an_webp/neOzwai1DX8/mqdefault_6s.webp?du=3000&sqp=CO2i9NgG&rs=AOn4CLDeOdoTQqvbeogUh-L5JLE7PYoasg"
+      }
+    },
+    {
+      "position_on_page": 27,
+      "title": "Yapay Zeka ve Big Data Veri Mühendisliği Eğitimi | Üçüncü Binyıl Akademi",
+      "link": "https://www.youtube.com/watch?v=Szeqm3PakqE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=Szeqm3PakqE",
+      "video_id": "Szeqm3PakqE",
+      "channel": {
+        "name": "Üçüncü Binyıl Akademi",
+        "channel_id": "UC4tBCMfJbRmx85X8B4xhyrg",
+        "link": "https://www.youtube.com/@UcuncuBinylAkademi",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_kwN-Nt22nNTri_ZwVgUqjRxXfhcHUuZgx1-pVCBENinvE=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "7 ay önce",
+      "views": 84,
+      "length": "2:53",
+      "description": "Çağımız yapay zeka ve büyük veri (Big Data) çağı! Veriyi sadece izleyen değil, onu yapay zekâ ile işleyip stratejiye dönüştüren ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/Szeqm3PakqE/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi948jPBhjg6gQg4KgB&rs=AOn4CLBn3HhVLldcrjwmYbf8N6bba5xyEg",
+        "rich": "https://i.ytimg.com/an_webp/Szeqm3PakqE/mqdefault_6s.webp?du=3000&sqp=CIiM9NgG&rs=AOn4CLACcoK2BCrAFMun7YR_s09lJ-hArw"
+      }
+    },
+    {
+      "position_on_page": 28,
+      "title": "Yapay Zeka ve Big Data Veri Mühendisliği Eğitimi | Mühendis Fabrikası",
+      "link": "https://www.youtube.com/watch?v=ciRNQNeTGGU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=ciRNQNeTGGU",
+      "video_id": "ciRNQNeTGGU",
+      "channel": {
+        "name": "Mühendis Fabrikası",
+        "channel_id": "UClihp6jFTUQd10AhslJAJ_g",
+        "link": "https://www.youtube.com/@muhendisfabrikasi",
+        "thumbnail": "https://yt3.ggpht.com/CmrQrT3Yx0xjU2yD81s-2a1XMioI_ooDG8g1nW5u43C4g-vAMpS7sseYjLCbHnMA857uZxqFZxA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "7 ay önce",
+      "views": 105,
+      "length": "2:53",
+      "description": "Çağımız yapay zeka ve büyük veri (Big Data) çağı! Veriyi sadece izleyen değil, onu yapay zekâ ile işleyip stratejiye dönüştüren ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/ciRNQNeTGGU/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiF48jPBhjg6gQg4KgB&rs=AOn4CLD9Pb2pLM6HvtfFnlYLKLPcQH1xQQ",
+        "rich": "https://i.ytimg.com/an_webp/ciRNQNeTGGU/mqdefault_6s.webp?du=3000&sqp=CIu59NgG&rs=AOn4CLBE3G2ARw8jRbjO3DvwX9YuUEQTKA"
+      }
+    },
+    {
+      "position_on_page": 29,
+      "title": "Eğer Sıfırdan Veri Bilimine Başlasaydım!!",
+      "link": "https://www.youtube.com/watch?v=UHgLw-aQyr8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=UHgLw-aQyr8",
+      "video_id": "UHgLw-aQyr8",
+      "channel": {
+        "name": "CodeWithBOD",
+        "channel_id": "UCsGwZ3006CuJWcA5J3UPVWw",
+        "link": "https://www.youtube.com/@codewithbod",
+        "thumbnail": "https://yt3.ggpht.com/Jhz22q5fj1AxbZGFJsZMIsXa3Qqx6zqCP2nZG9aUwRKKOwJ3XZfZoNoXHFtPIAG_Ye5ax8NgRVA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 yıl önce",
+      "views": 41915,
+      "length": "16:23",
+      "description": "Herkese Merhaba, Bu videoda sizlere nasıl adım adım veri bilimine giriş yapabilirsiniz bunu açıkladım. Bu videoda temel konulara ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/UHgLw-aQyr8/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhlIEUoRjAP&rs=AOn4CLDbVJKC-VqQYdaRO5hIOLqzZAfAAw",
+        "rich": "https://i.ytimg.com/an_webp/UHgLw-aQyr8/mqdefault_6s.webp?du=3000&sqp=CPGy9NgG&rs=AOn4CLALSFEU3Zmvhi52HVlgy4NVQCHFYA"
+      }
+    }
+  ],
+  "shorts_results": [
+    {
+      "position_on_page": 10,
+      "shorts": [
+        {
+          "title": "Yapay Zeka ve Veri Mühendisliği Bölümü Açıldı! | Doç. Dr. Taner Arsan Anlatıyor",
+          "link": "https://www.youtube.com/shorts/rFy5AEjw4Og",
+          "thumbnail": "https://i.ytimg.com/vi/rFy5AEjw4Og/frame0.jpg",
+          "views_original": "1,4 B görüntüleme",
+          "views": 1400,
+          "video_id": "rFy5AEjw4Og"
+        },
+        {
+          "title": "İstanbul Teknik Üniversitesi Yapay Zeka ve Veri Mühendisliği Nasıl? 🤖",
+          "link": "https://www.youtube.com/shorts/HgxeOvYOgNI",
+          "thumbnail": "https://i.ytimg.com/vi/HgxeOvYOgNI/frame0.jpg",
+          "views_original": "102 görüntüleme",
+          "views": 102,
+          "video_id": "HgxeOvYOgNI"
+        },
+        {
+          "title": "Yapay Zeka Mühendisliği Eğitimi Bölüm 1 Urun Veri Model",
+          "link": "https://www.youtube.com/shorts/e-n1R2jUJyM",
+          "thumbnail": "https://i.ytimg.com/vi/e-n1R2jUJyM/frame0.jpg",
+          "views_original": "131 görüntüleme",
+          "views": 131,
+          "video_id": "e-n1R2jUJyM"
+        },
+        {
+          "title": "Yapay Zeka ve Veri Mühendisliği Tanıtım #yapayzeka#akdenizüniversitesi #antalya #technology",
+          "link": "https://www.youtube.com/shorts/hnlDd5nPVLU",
+          "thumbnail": "https://i.ytimg.com/vi/hnlDd5nPVLU/frame0.jpg",
+          "views_original": "3,9 B görüntüleme",
+          "views": 3900,
+          "video_id": "hnlDd5nPVLU"
+        },
+        {
+          "title": "Veri Bilimi Eğitimi: Nereden ve Nasıl Başlamalı?",
+          "link": "https://www.youtube.com/shorts/O1Qr9U5uDqo",
+          "thumbnail": "https://i.ytimg.com/vi/O1Qr9U5uDqo/frame0.jpg",
+          "views_original": "540 görüntüleme",
+          "views": 540,
+          "video_id": "O1Qr9U5uDqo"
+        }
+      ]
+    },
+    {
+      "position_on_page": 15,
+      "shorts": [
+        {
+          "title": "VERİ MÜHENDİSİ OLMAK için YOL HARİTASI 🔥 Veri Bilimi Dersleri",
+          "link": "https://www.youtube.com/shorts/5pJ180jlK0Y",
+          "thumbnail": "https://i.ytimg.com/vi/5pJ180jlK0Y/frame0.jpg",
+          "views_original": "10 B görüntüleme",
+          "views": 10000,
+          "video_id": "5pJ180jlK0Y"
+        },
+        {
+          "title": "Yapay Zeka Ve Veri Mühendisliği öğrencilerine sorduk! #ankaraüniversitesi #ai #data #yapayzeka",
+          "link": "https://www.youtube.com/shorts/Jm71MxhI1xU",
+          "thumbnail": "https://i.ytimg.com/vi/Jm71MxhI1xU/frame0.jpg",
+          "views_original": "21 B görüntüleme",
+          "views": 21000,
+          "video_id": "Jm71MxhI1xU"
+        },
+        {
+          "title": "YAPAY ZEKA MÜHENDİSLİĞİ",
+          "link": "https://www.youtube.com/shorts/hc7ZA9sqb3c",
+          "thumbnail": "https://i.ytimg.com/vi/hc7ZA9sqb3c/frame0.jpg",
+          "views_original": "10 B görüntüleme",
+          "views": 10000,
+          "video_id": "hc7ZA9sqb3c"
+        },
+        {
+          "title": "Data Engineering nedir  Farkları nelerdir 1",
+          "link": "https://www.youtube.com/shorts/wC3UB_k3TVo",
+          "thumbnail": "https://i.ytimg.com/vi/wC3UB_k3TVo/frame0.jpg",
+          "views_original": "961 görüntüleme",
+          "views": 961,
+          "video_id": "wC3UB_k3TVo"
+        },
+        {
+          "title": "Nasıl Veri Mühendisi Olunur? 🤷‍♀️",
+          "link": "https://www.youtube.com/shorts/Iyl8Qhk40aM",
+          "thumbnail": "https://i.ytimg.com/vi/Iyl8Qhk40aM/frame0.jpg",
+          "views_original": "2,3 B görüntüleme",
+          "views": 2300,
+          "video_id": "Iyl8Qhk40aM"
+        },
+        {
+          "title": "Veri Mühendisliği (Data Engineering) hakkındaki canlı yayından bir kesit",
+          "link": "https://www.youtube.com/shorts/1W71LIotV9g",
+          "thumbnail": "https://i.ytimg.com/vi/1W71LIotV9g/frame0.jpg",
+          "views_original": "6 B görüntüleme",
+          "views": 6000,
+          "video_id": "1W71LIotV9g"
+        },
+        {
+          "title": "Yapay Zeka Mühendisliği Eğitimi Bölüm 1 Urun Veri Model #chatgpt #yapayzeka #yapayzekaeğitimi",
+          "link": "https://www.youtube.com/shorts/H1IeqlduiJk",
+          "thumbnail": "https://i.ytimg.com/vi/H1IeqlduiJk/frame0.jpg",
+          "views_original": "104 görüntüleme",
+          "views": 104,
+          "video_id": "H1IeqlduiJk"
+        },
+        {
+          "title": "Iris Model Veri Bilimi Okulu MLops Bootcamp #mlops #mlengineering #machinelearning",
+          "link": "https://www.youtube.com/shorts/q48rJtEtLcA",
+          "thumbnail": "https://i.ytimg.com/vi/q48rJtEtLcA/frame0.jpg",
+          "views_original": "425 görüntüleme",
+          "views": 425,
+          "video_id": "q48rJtEtLcA"
+        },
+        {
+          "title": "Yapay Zeka ve Veri Mühendisliği İngilizce - Erasmus Olanakları #yks2024 #antalya #tercih #üniversite",
+          "link": "https://www.youtube.com/shorts/TuwmSREj_l8",
+          "thumbnail": "https://i.ytimg.com/vi/TuwmSREj_l8/frame0.jpg",
+          "views_original": "865 görüntüleme",
+          "views": 865,
+          "video_id": "TuwmSREj_l8"
+        },
+        {
+          "title": "Türkiye'de Data Engineer: Diploma Şart mı? #shorts #dataengineer #datamühendisliği #kariyer  #ai",
+          "link": "https://www.youtube.com/shorts/KSWWwB2H-ug",
+          "thumbnail": "https://i.ytimg.com/vi/KSWWwB2H-ug/frame0.jpg",
+          "views_original": "198 görüntüleme",
+          "views": 198,
+          "video_id": "KSWWwB2H-ug"
+        },
+        {
+          "title": "GitHub Trend Depoları: DataTalksClub/data-engineering-zoomcamp 🇹🇷",
+          "link": "https://www.youtube.com/shorts/SCQmzwYGHgs",
+          "thumbnail": "https://i.ytimg.com/vi/SCQmzwYGHgs/frame0.jpg",
+          "views_original": "7 görüntüleme",
+          "views": 7,
+          "video_id": "SCQmzwYGHgs"
+        },
+        {
+          "title": "Çalışırken veri bilimi öğrenmek: bir hafta böyle geçer",
+          "link": "https://www.youtube.com/shorts/FURXeUvN5rg",
+          "thumbnail": "https://i.ytimg.com/vi/FURXeUvN5rg/frame0.jpg",
+          "views_original": "92 görüntüleme",
+          "views": 92,
+          "video_id": "FURXeUvN5rg"
+        },
+        {
+          "title": "Veri Bilimci Ne İş Yapar? | Neden Olmamalısın - Ezgi Kengeş #veribilimi #datascience #genç #shorts",
+          "link": "https://www.youtube.com/shorts/aqBbuESbxL8",
+          "thumbnail": "https://i.ytimg.com/vi/aqBbuESbxL8/frame0.jpg",
+          "views_original": "46 B görüntüleme",
+          "views": 46000,
+          "video_id": "aqBbuESbxL8"
+        },
+        {
+          "title": "Neden Yapay Zeka ve Veri Mühendisliği",
+          "link": "https://www.youtube.com/shorts/LmKayn_suFs",
+          "thumbnail": "https://i.ytimg.com/vi/LmKayn_suFs/frame0.jpg",
+          "views_original": "20 B görüntüleme",
+          "views": 20000,
+          "video_id": "LmKayn_suFs"
+        },
+        {
+          "title": "veri yapıları #1",
+          "link": "https://www.youtube.com/shorts/ZOlz7h6jqQM",
+          "thumbnail": "https://i.ytimg.com/vi/ZOlz7h6jqQM/frame0.jpg",
+          "views_original": "Görüntüleme yok",
+          "views": 0,
+          "video_id": "ZOlz7h6jqQM"
+        },
+        {
+          "title": "Bir Veri Bilimcinin Sahip Olması Gereken 5 Önemli Yetkinlik 📊",
+          "link": "https://www.youtube.com/shorts/nzJVGLZ-jqs",
+          "thumbnail": "https://i.ytimg.com/vi/nzJVGLZ-jqs/frame0.jpg",
+          "views_original": "22 B görüntüleme",
+          "views": 22000,
+          "video_id": "nzJVGLZ-jqs"
+        },
+        {
+          "title": "Dijital Bir Dalış Büyük Veri (Big Data) #fragman1 #part1 #marcyist",
+          "link": "https://www.youtube.com/shorts/mo8_yKhN8jg",
+          "thumbnail": "https://i.ytimg.com/vi/mo8_yKhN8jg/frame0.jpg",
+          "views_original": "17 görüntüleme",
+          "views": 17,
+          "video_id": "mo8_yKhN8jg"
+        },
+        {
+          "title": "Nasıl Veri Analizi Öğrenirim? | #data #analiz #keşfet #shorts #verianalizi",
+          "link": "https://www.youtube.com/shorts/BSe_46IApKo",
+          "thumbnail": "https://i.ytimg.com/vi/BSe_46IApKo/frame0.jpg",
+          "views_original": "21 B görüntüleme",
+          "views": 21000,
+          "video_id": "BSe_46IApKo"
+        },
+        {
+          "title": "Çok beklediğiniz maaş videosu geldi",
+          "link": "https://www.youtube.com/shorts/Wv-MxxGHLu0",
+          "thumbnail": "https://i.ytimg.com/vi/Wv-MxxGHLu0/frame0.jpg",
+          "views_original": "477 B görüntüleme",
+          "views": 477000,
+          "video_id": "Wv-MxxGHLu0"
+        },
+        {
+          "title": "Asıl Nedeni Nasıl Bulmak 🧐 #veribilimi",
+          "link": "https://www.youtube.com/shorts/UzhWlYMNkQw",
+          "thumbnail": "https://i.ytimg.com/vi/UzhWlYMNkQw/frame0.jpg",
+          "views_original": "1,1 B görüntüleme",
+          "views": 1100,
+          "video_id": "UzhWlYMNkQw"
+        }
+      ]
+    },
+    {
+      "position_on_page": 20,
+      "shorts": [
+        {
+          "title": "Veri Mühendisliği (Data Engineering) hakkındaki canlı yayından bir kesit",
+          "link": "https://www.youtube.com/shorts/1W71LIotV9g",
+          "thumbnail": "https://i.ytimg.com/vi/1W71LIotV9g/frame0.jpg",
+          "views_original": "6 B görüntüleme",
+          "views": 6000,
+          "video_id": "1W71LIotV9g"
+        },
+        {
+          "title": "Veri bilimi veya yapay zeka mühendisliği okumalı msın?Yorumlarda tartışalım #yapayzeka #datascience",
+          "link": "https://www.youtube.com/shorts/fhGYKnv-7KU",
+          "thumbnail": "https://i.ytimg.com/vi/fhGYKnv-7KU/frame0.jpg",
+          "views_original": "1,1 B görüntüleme",
+          "views": 1100,
+          "video_id": "fhGYKnv-7KU"
+        },
+        {
+          "title": "Mühendislik mi? İstatistik mi?",
+          "link": "https://www.youtube.com/shorts/APBuuBcySwM",
+          "thumbnail": "https://i.ytimg.com/vi/APBuuBcySwM/frame0.jpg",
+          "views_original": "26 B görüntüleme",
+          "views": 26000,
+          "video_id": "APBuuBcySwM"
+        },
+        {
+          "title": "Yapay Zeka ve Veri Mühendisliği İngilizce - Erasmus Olanakları #yks2024 #antalya #tercih #üniversite",
+          "link": "https://www.youtube.com/shorts/TuwmSREj_l8",
+          "thumbnail": "https://i.ytimg.com/vi/TuwmSREj_l8/frame0.jpg",
+          "views_original": "865 görüntüleme",
+          "views": 865,
+          "video_id": "TuwmSREj_l8"
+        },
+        {
+          "title": "Yapay Zeka Mühendisliği Eğitimi Bölüm 1 Urun Veri Model #chatgpt #yapayzeka #yapayzekaeğitimi",
+          "link": "https://www.youtube.com/shorts/H1IeqlduiJk",
+          "thumbnail": "https://i.ytimg.com/vi/H1IeqlduiJk/frame0.jpg",
+          "views_original": "104 görüntüleme",
+          "views": 104,
+          "video_id": "H1IeqlduiJk"
+        }
+      ]
+    },
+    {
+      "position_on_page": 21,
+      "shorts": [
+        {
+          "title": "Veri Bilimci Ne İş Yapar? | Neden Olmamalısın - Ezgi Kengeş #veribilimi #datascience #genç #shorts",
+          "link": "https://www.youtube.com/shorts/aqBbuESbxL8",
+          "thumbnail": "https://i.ytimg.com/vi/aqBbuESbxL8/frame0.jpg",
+          "views_original": "46 B görüntüleme",
+          "views": 46000,
+          "video_id": "aqBbuESbxL8"
+        },
+        {
+          "title": "Neden Yapay Zeka ve Veri Mühendisliği",
+          "link": "https://www.youtube.com/shorts/LmKayn_suFs",
+          "thumbnail": "https://i.ytimg.com/vi/LmKayn_suFs/frame0.jpg",
+          "views_original": "20 B görüntüleme",
+          "views": 20000,
+          "video_id": "LmKayn_suFs"
+        },
+        {
+          "title": "Data Engineering nedir  Farkları nelerdir 1",
+          "link": "https://www.youtube.com/shorts/wC3UB_k3TVo",
+          "thumbnail": "https://i.ytimg.com/vi/wC3UB_k3TVo/frame0.jpg",
+          "views_original": "961 görüntüleme",
+          "views": 961,
+          "video_id": "wC3UB_k3TVo"
+        },
+        {
+          "title": "Neden \"Elektrik-Elektronik Mühendisliği\"?",
+          "link": "https://www.youtube.com/shorts/idbrfmr-INs",
+          "thumbnail": "https://i.ytimg.com/vi/idbrfmr-INs/frame0.jpg",
+          "views_original": "1,1 B görüntüleme",
+          "views": 1100,
+          "video_id": "idbrfmr-INs"
+        },
+        {
+          "title": "Uluslararası Bir Üniversitede Mühendislik ve Doğa Bilimleri Öğrenimi",
+          "link": "https://www.youtube.com/shorts/PuGebMUybO8",
+          "thumbnail": "https://i.ytimg.com/vi/PuGebMUybO8/frame0.jpg",
+          "views_original": "164 görüntüleme",
+          "views": 164,
+          "video_id": "PuGebMUybO8"
+        }
+      ]
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 18,
+      "title": "Veri Tabanı Temelleri Eğitim Serisi",
+      "link": "https://www.youtube.com/playlist?list=PLh9ECzBB8tJOS7WQKdeUaAa5fmPLYAouD",
+      "channel": {
+        "name": "BilgisayarKavramlari",
+        "channel_id": "UCkkgrhDCJheXQNIFqUVw0_g",
+        "link": "https://www.youtube.com/@Sadievrenseker_BK"
+      },
+      "videos": [
+        {
+          "title": "Veri Tabanı Yönetim Sistemleri - 1 (DBMS Giriş) (DBMS Eğitim Serisi 1)",
+          "length": "23:09",
+          "link": "https://www.youtube.com/watch?v=pHKZw5EyTi4&list=PLh9ECzBB8tJOS7WQKdeUaAa5fmPLYAouD"
+        },
+        {
+          "title": "İlişkisel Cebir (Relational Algebra) (Veri Tabanı Eğitim Serisi 2)",
+          "length": "31:33",
+          "link": "https://www.youtube.com/watch?v=VjOkDO17hso&list=PLh9ECzBB8tJOS7WQKdeUaAa5fmPLYAouD"
+        }
+      ],
+      "video_count": 20,
+      "thumbnail": "https://i.ytimg.com/vi/pHKZw5EyTi4/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAi9MsE3L1pgc2HCfMKaz471Rcn-w"
+    },
+    {
+      "position_on_page": 23,
+      "title": "Veri Madenciliği Dersleri",
+      "link": "https://www.youtube.com/playlist?list=PLNVCj-z_HS4YpUuNJ-XbPrfeThCF-ROeb",
+      "channel": {
+        "name": "Caner Erden",
+        "channel_id": "UC77U1ys1vXTW6uT32ShRL2A",
+        "link": "https://www.youtube.com/@CanerErden"
+      },
+      "videos": [
+        {
+          "title": "1- Veri Madenciliği Derse Giriş ve Temel Kavramlar",
+          "length": "54:11",
+          "link": "https://www.youtube.com/watch?v=niXG2zCXj00&list=PLNVCj-z_HS4YpUuNJ-XbPrfeThCF-ROeb"
+        },
+        {
+          "title": "2- Veri Hazırlama ve Veri Önişleme",
+          "length": "59:34",
+          "link": "https://www.youtube.com/watch?v=sgucVpgKpCQ&list=PLNVCj-z_HS4YpUuNJ-XbPrfeThCF-ROeb"
+        }
+      ],
+      "video_count": 33,
+      "thumbnail": "https://i.ytimg.com/vi/niXG2zCXj00/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBgq3Yp3fl81f49cq0GxrYOefKhTg"
+    }
+  ],
+  "channel_results": [
+    {
+      "position_on_page": 24,
+      "title": "İTÜ Yapay Zeka ve Veri Mühendisliği",
+      "channel_id": "UCF3amDci2wmSOd79IBUKnRA",
+      "link": "https://www.youtube.com/@ituyapayzekaveverimuhendis172",
+      "handle": "@ituyapayzekaveverimuhendis172",
+      "subscribers": 922,
+      "thumbnail": "https://yt3.googleusercontent.com/ytc/AIdro_n-oMA7QR_fW6PqSnAGvHG6vzaUM39GJd4vdMtqAC36oA=s88-c-k-c0x00ffffff-no-rj-mo"
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=Veri+m%C3%BChendisli%C4%9Fi+e%C4%9Fitimi&gl=tr&hl=tr",
+    "next": "https://www.youtube.com/results?gl=tr&hl=tr&search_query=Veri%20m%C3%BChendisli%C4%9Fi%20e%C4%9Fitimi&sp=SBSCAQstdU45aFFvcE9rWYIBC2RTLUtrVE1jbVZBggELZjNqdWNyOC1qRWeCAQtTWDg0YVd6cW4xTYIBC2RhMDlqQjhaMmFjggELMURiMEtlT2YzWXOCAQtBc1UtUGl3Vk1SVYIBC1J6dUN5NTZXNGdVggELYmNDNUFuemJBemuCAQtxMFE1QURvZ1VyWYIBC3kyYWl0QXcwU05nggEiUExoOUVDekJCOHRKT1M3V1FLZGVVYUFhNWZtUExZQW91RIIBC0FZQVF4MkFaY1BrggEiUExOVkNqLXpfSFM0WXBVdU5KLVhiUHJmZVRoQ0YtUk9lYoIBGFVDRjNhbURjaTJ3bVNPZDc5SUJVS25SQYIBCzBDM21pZm9nRVFBggELbmVPendhaTFEWDiCAQtTemVxbTNQYWtxRYIBC2NpUk5RTmVUR0dVggELVUhnTHctYVF5cjiyAQYKBAgdEALqAQQIAhAZ",
+    "next_page_token": "SBSCAQstdU45aFFvcE9rWYIBC2RTLUtrVE1jbVZBggELZjNqdWNyOC1qRWeCAQtTWDg0YVd6cW4xTYIBC2RhMDlqQjhaMmFjggELMURiMEtlT2YzWXOCAQtBc1UtUGl3Vk1SVYIBC1J6dUN5NTZXNGdVggELYmNDNUFuemJBemuCAQtxMFE1QURvZ1VyWYIBC3kyYWl0QXcwU05nggEiUExoOUVDekJCOHRKT1M3V1FLZGVVYUFhNWZtUExZQW91RIIBC0FZQVF4MkFaY1BrggEiUExOVkNqLXpfSFM0WXBVdU5KLVhiUHJmZVRoQ0YtUk9lYoIBGFVDRjNhbURjaTJ3bVNPZDc5SUJVS25SQYIBCzBDM21pZm9nRVFBggELbmVPendhaTFEWDiCAQtTemVxbTNQYWtxRYIBC2NpUk5RTmVUR0dVggELVUhnTHctYVF5cjiyAQYKBAgdEALqAQQIAhAZ"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=Veri+m%C3%BChendisli%C4%9Fi+e%C4%9Fitimi",
+    "next": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=Veri+m%C3%BChendisli%C4%9Fi+e%C4%9Fitimi&sp=SBSCAQstdU45aFFvcE9rWYIBC2RTLUtrVE1jbVZBggELZjNqdWNyOC1qRWeCAQtTWDg0YVd6cW4xTYIBC2RhMDlqQjhaMmFjggELMURiMEtlT2YzWXOCAQtBc1UtUGl3Vk1SVYIBC1J6dUN5NTZXNGdVggELYmNDNUFuemJBemuCAQtxMFE1QURvZ1VyWYIBC3kyYWl0QXcwU05nggEiUExoOUVDekJCOHRKT1M3V1FLZGVVYUFhNWZtUExZQW91RIIBC0FZQVF4MkFaY1BrggEiUExOVkNqLXpfSFM0WXBVdU5KLVhiUHJmZVRoQ0YtUk9lYoIBGFVDRjNhbURjaTJ3bVNPZDc5SUJVS25SQYIBCzBDM21pZm9nRVFBggELbmVPendhaTFEWDiCAQtTemVxbTNQYWtxRYIBC2NpUk5RTmVUR0dVggELVUhnTHctYVF5cjiyAQYKBAgdEALqAQQIAhAZ",
+    "next_page_token": "SBSCAQstdU45aFFvcE9rWYIBC2RTLUtrVE1jbVZBggELZjNqdWNyOC1qRWeCAQtTWDg0YVd6cW4xTYIBC2RhMDlqQjhaMmFjggELMURiMEtlT2YzWXOCAQtBc1UtUGl3Vk1SVYIBC1J6dUN5NTZXNGdVggELYmNDNUFuemJBemuCAQtxMFE1QURvZ1VyWYIBC3kyYWl0QXcwU05nggEiUExoOUVDekJCOHRKT1M3V1FLZGVVYUFhNWZtUExZQW91RIIBC0FZQVF4MkFaY1BrggEiUExOVkNqLXpfSFM0WXBVdU5KLVhiUHJmZVRoQ0YtUk9lYoIBGFVDRjNhbURjaTJ3bVNPZDc5SUJVS25SQYIBCzBDM21pZm9nRVFBggELbmVPendhaTFEWDiCAQtTemVxbTNQYWtxRYIBC2NpUk5RTmVUR0dVggELVUhnTHctYVF5cjiyAQYKBAgdEALqAQQIAhAZ"
+  }
+}

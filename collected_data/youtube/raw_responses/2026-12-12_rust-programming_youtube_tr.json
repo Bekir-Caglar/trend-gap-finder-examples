@@ -1,0 +1,1996 @@
+{
+  "search_metadata": {
+    "id": "6b1d1c8278727e76d81d3b9f",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/Ft8j1sKFzEVJ_dQZI2Agaw32ggUxmnnISEb7xkWWNYY/6b1d1c8278727e76d81d3b9f.json",
+    "markdown_endpoint": "https://serpapi.com/searches/Ft8j1sKFzEVJ_dQZI2Agaw32ggUxmnnISEb7xkWWNYY/6b1d1c8278727e76d81d3b9f.md",
+    "created_at": "2026-12-12 10:05:54 UTC",
+    "processed_at": "2026-12-12 10:05:54 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=Rust+programlama+e%C4%9Fitimi&gl=tr&hl=tr",
+    "raw_html_file": "https://serpapi.com/searches/Ft8j1sKFzEVJ_dQZI2Agaw32ggUxmnnISEb7xkWWNYY/6b1d1c8278727e76d81d3b9f.html",
+    "total_time_taken": 1.95
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Rust programlama eğitimi",
+    "gl": "tr",
+    "hl": "tr"
+  },
+  "search_information": {
+    "total_results": 35446,
+    "video_results_state": "Results for exact spelling"
+  },
+  "ads_results": [
+    {
+      "position_on_page": 1,
+      "title": "Online Coding Classes (Ages 7-18)",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CrBFIghwda9rMOL-ty_sPsde04QHuqs_giQHNjp7DkRawkB8QASAAYMn-t4qkpJwRggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAZbAsbgDqAMEyAMKqgSlAk_Q4HZ0EjE1BENCnXk3VpSeD6SHPgY3RyEIccy4vyQ3QOpThVDLbD6qlkiXN51g7cNsGROnUGFZ1cgAZAqXOOSyoDMZQo9PuqQdNvNONk2USdbAj0PnO2MzY8P1ZlAkNXS9RgjqgKG1atxiMXC7K_yyFbgVCtY7dM4GwddtcyFJppKXxmu0W6zH56FGj77z2ya9p9jx_H21GmnkudhWIRbOgSDfeRT2sLSLR44bLCRvhzbCnjA1GCCC-qyCvtXE2b8YvqWa9ga86SK_rWSFGoeUs6-PJQs_lfm9Soh8mGX1dotz9mVjs9Loq3NIb7xrpvF0o6bzd3yUPI-k1zbJF2s3-90HnvlZFO7XaOOtvH2Q-OKPcfXRp5BSlp0AcJrAXSnAR8AFiAX3t9mwWpIFBwgTeNqcsEigBm6AB9K_zkeQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAe-2bECqAe_2bECqAe3obECqAfVqbECqAfn2rECqAfetbEC0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWKjksqLPzZgDYAGaCR1odHRwczovL3d3dy5jb2Rld2l6YXJkc2hxLmNvbbEJY3S1UNI2WzzICQDICYoCmAsBugs-CAMQBRgEIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6Awl2aWF0bHphYWHQCxLSDAIQAZoNARKqDQJVU8gNAdIN7QJodHRwczovL3d3dy5jb2Rld2l6YXJkc2hxLmNvbT91dG1fc291cmNlPWdvb2dsZSZ1dG1fbWVkaXVtPWNwYyZ1dG1fY2FtcGFpZ249ZGVtYW5kX2dlbiZ1dG1fY29udGVudD1wcm9zcGVjdGluZ184MjUzMTU5NDc0MDcmdXRtX3Rlcm09JnV0bV9jYW1wYWlnbj0mdXRtX3NvdXJjZT1hZHdvcmRzJnV0bV9tZWRpdW09cHBjJmhzYV9hY2M9MTUzNjc0MjE5OCZoc2FfY2FtPTI0MjYxMzE5NjcxJmhzYV9ncnA9MTk5MDMzOTUxODYzJmhzYV9hZD04MjUzMTU5NDc0MDcmaHNhX3NyYz15dGlmJmhzYV90Z3Q9JmhzYV9rdz0maHNhX210PSZoc2FfbmV0PWFkd29yZHMmaHNhX3Zlcj0zJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yNDI2MTMxOTY3MbgT____________AbAUA8AVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRdOeKM8qapDuLoXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMI2pWzos_NmAMVv9ZyCR2xKy0cEAEYASAAEgLP0PD_BwE&num=1&cid=CAASqwHkaIvkGomkMdUS6GihcSLHpweiWGqGbuw62B999ms4yxoFRgvPDz9UXhYVvG2RE4brrbny0Now-IdNMtki2PrguGNXtPaHib1K5NcRu3oZ8GhQIx3DJFfUwl1xZwbfk4H2gxZy1WJ-aKZ7GooV4YIhEvd3VNREhrvvV12yETrQar7MS4y6pre83dz6vTXB83IBorMuM77hTExsKuAAIKIbaTWAbmrnecprVo4&sig=AOD64_1NA7G1tP-hDa3dBncs-5CibmqYkQ&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "CodeWizardsHQ",
+        "thumbnail": "https://lh4.googleusercontent.com/proxy/3bSJmMLu3W2y-xmlQZlLYBsGWSw9M2iQ5VoCKaA6P4TS4-GazfrFSQH5L6eGZxhvtCcZ27pREPRrfnL74g9k_7EGKE9rm2paJrEj-IVuge-7nMXSnEmDF4A4ZeiwRsOAAiU"
+      },
+      "description": "Master Python and AI with our online coding classes for kids and teens",
+      "thumbnail": {
+        "static": "https://lh4.googleusercontent.com/proxy/3bSJmMLu3W2y-xmlQZlLYBsGWSw9M2iQ5VoCKaA6P4TS4-GazfrFSQH5L6eGZxhvtCcZ27pREPRrfnL74g9k_7EGKE9rm2paJrEj-IVuge-7nMXSnEmDF4A4ZeiwRsOAAiU"
+      }
+    },
+    {
+      "position_on_page": 4,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CrtAWghwda9rMOL-ty_sPsde04QHQyae6iwGQmufQ2xawkB8QAiAAYMn-t4qkpJwRggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYKFjtYDqAMEyAMKqgSmAk_Q4HZ0EjE1BENCnXk3VpSeD6SHPgY3RyEIccy4vyQ3QOpThVDLbD6qlkiXN51g7cNsGROnUGFZ1cgAZAqXOOSyoDMZQo9PuqQdNvNONk2USdbAj0PnO2MzY8P1ZlAkNXS9RgjqgKG1atxiMXC7K_yyFbgVCtY7dM4GwddtcyFJppKXxmu0W6zH56FGj77z2ya9p9jx_H21GmnkudhWIRbOgSDfeRT2sLSLR44bLCRvhzbCnjA1GCCC-qyCvtXE2b8YvqWa9ga86SK_rWSFGoeUs6-PJQs_lfm9Soh8mGX1dotz9mUfIhAqob6CveNo1GWVRXr5SN9w-Y0r4i4vx2Gva_UtNpg7T0jNj8SxhNaMjcmtcfnFF-ZIyzcWUprOS9bwI_6iz4gFqOz_tFuSBQcIE3iWj-spoAZugAfm-vEpkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAtIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFio5LKiz82YA2ABmglgaHR0cHM6Ly93d3cuZWxhc3RpYy5jby9yZXNvdXJjZXMvc2VhcmNoL2Vib29rL2FpLXdvcmtmbG93cy1haS1hZ2VudHMtZnJvbS1hdXRvbWF0aW9uLXRvLWF1dG9ub215sQnOZelwtgG9S8gJAMgJigKYCwG6Cz4IAxAFGAQgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBboDCXZpYXRsemFhYdALEtIMAhABmg0BEqoNAlVTyA0B0g27Amh0dHBzOi8vd3d3LmVsYXN0aWMuY28vcmVzb3VyY2VzL3NlYXJjaC9lYm9vay9haS13b3JrZmxvd3MtYWktYWdlbnRzLWZyb20tYXV0b21hdGlvbi10by1hdXRvbm9teT91dG1fY2FtcGFpZ249Ry1EZW1hbmRfR2VuLUFNRVItTkEtU2VhcmNoLUVOLVJldGFyZ2V0aW5nLVNMR19NUUwtWCZ1dG1fY29udGVudD1RdWljay1RdWVzdGlvbi1WaWV3ZXJzJnV0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09Y3BjJmRldmljZT1jJnV0bV90ZXJtPSZ1dG1faWQ9NzAxVnYwMDAwMGg5WllzSUFNJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yNDUzODc3MzAzMrgT____________AYgUArAUA8AVgYCAQNAVAdgVAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRfblJnlBcD5DLoXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMI2pWzos_NmAMVv9ZyCR2xKy0cEAEYAiAAEgIh7PD_BwE&num=2&cid=CAASqwHkaIvkGomkMdUS6GihcSLHpweiWGqGbuw62B999ms4yxoFRgvPDz9UXhYVvG2RE4brrbny0Now-IdNMtki2PrguGNXtPaHib1K5NcRu3oZ8GhQIx3DJFfUwl1xZwbfk4H2gxZy1WJ-aKZ7GooV4YIhEvd3VNREhrvvV12yETrQar7MS4y6pre83dz6vTXB83IBorMuM77hTExsKuAAIKIbaTWAbmrnecprVo4&sig=AOD64_3q8YIS7o99rQjfl4LOxuaPpuY1iA&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/k5Ps7xblyoTpRNbxtpx47Yju135KLezlI6ZfHbLXZgpB0aw2O-VujX0wymbHp1zX59utYN4Y4tuoN7tQ-T_c3xQfVqje1-FR8osOUcGvaK36eTYGFBkuvHUOdvnwUqJbN6U"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/k5Ps7xblyoTpRNbxtpx47Yju135KLezlI6ZfHbLXZgpB0aw2O-VujX0wymbHp1zX59utYN4Y4tuoN7tQ-T_c3xQfVqje1-FR8osOUcGvaK36eTYGFBkuvHUOdvnwUqJbN6U"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "Unlock your free Microsoft Copilot trial offer and experience all the benefits for 30 days",
+      "link": "https://www.youtube.com/watch?v=941ZCLQRbWg",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=941ZCLQRbWg",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=Ckfw7ghwda9rMOL-ty_sPsde04QGv96jNiwGSh82MyhZkEAMgAGDJ_reKpKScEYIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAHp6qL9Q6gDBMgDCqoEyQJP0OB2dBIxNQRDQp15N1aUng-khz4GN0chCHHMuL8kN0DqU4VQy2w-qpZIlzedYO3DbBkTp1BhWdXIAGQKlzjksqAzGUKPT7qkHTbzTjZNlEnWwI9D5ztjM2PD9WZQJDV0vUYI6oChtWrcYjFwuyv8shW4FQrWO3TOBsHXbXMhSaaSl8ZrtFusx-ehRo--89smvafY8fx9tRpp5LnYViEWzoEg33kU9rC0i0eOGywkb4c2wp4wNRgggvqsgr7VxNm_GL6lmvYGvOkiv61khRqHlLOvjyULP5X5vUqIfJhl9XaLc_ZlJKDS6K9zSFKeNr7OZqB3Lc48WSSGD9IRUR6Jqz546LxlPLLHzoAP239EMKQV8uP78g-vJb0dEnA2JsBYLuGmkCso1hbEkT_1e2SA-xOKt1K2AFp3zineqIL9XeM3RFNENqSBcIgFk_nU51qSBQgIE3jPh-eCH6AGoQGAB-mi89wekAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgH1c4bqAe-2bECqAe_2bECqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKSCAs5NDFaQ0xRUmJXZ6gIAdIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFio5LKiz82YA2ABmgk4aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS9lbi11cy9jb3BpbG90L3dvcmsvaW5kaXZpZHVhbHOxCUoed77Q4crayAkXyAmPAcgJwgHICZcCugs-CAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgLYAQOAAgGIAgW6Awl2aWF0bHphYWHQCxLgCwGiDEViIgogY29tLm1pY3Jvc29mdC5henVyZWF1dGhlbnRpY2F0b3JqGgoYY29tLm1pY3Jvc29mdC5hcHBtYW5hZ2VyeACIAQDSDAIQAZoNARKqDQJVU8gNAdINygdodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjU3MjYwOC40MTAxMDM2WU9VVFVCRVZJQURWMzYwQVUvQjM2OTk0OTE4LjQ2MzE3NjI4NDtkY190cmtfYWlkPTY1NzY3NDg1ODtkY190cmtfY2lkPTI3MDc0Mjc1MjtkY19kYm1fdG9rZW49QU9qZUxORUFBQUE4Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUlrX25VNTFxb0FzLUg1NElmc0FLcHNQN3JBMEE3RUtIQV83SWRkbE5pNFFNa1hoTnlWbWh3TTg4QlFRPT07ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTs7ZGNfdHJhbnNwYXJlbnQ9MTtkY19ydWk9MTtkY19lcHM9QUhhczhjQ0JnX3RwRndOb2M2dUdpZzgwQTNwMHY5QWk1dE96OTF5NHViLWE5RUpmVlhFNDJJNi0wZUJUVFFDaVdCTTBhems1NmstT1UxUXVVVWg3V3c7ZXBzPUFIYXM4Y0RaVmJ6eV90YjJaYWlqaGEzLTR2MVpWX1M2Y2MtSU43cS1UbEh6MUtsem9IbFlmQUdNeGl5cWdjT2lXcEhkaGM3UUhhX09RSXhzTmxOZERwR2c0S0E4eUNhNW5KcDdXSUNQTnA3Zl9wb2NaM0E7Y2lkPUNBRVNtZ0hnOXFvQmtuaFdCVGptNWRGNWFYRktqTm5XZGNoeXRtOFd0Q2VJU21YWUc0Wm1mMTUxckE1cGQ2R1l5TFdKSVJaYlRCZ1d5RHNSZnJpd0xtUEhjUndGM2FVYkhyN0Rfc09ldlFlckFzTUVDSm9lbDg5NV83NzkwTnRsbWNQYkxublh0SW9XaEN1UG85VTFkSU5EMy1UcDlwWGVPVjY3TF9TV0dyVkgzMzhVRTdtWXN1am45c0NGUGw3VGI1cy1YLWxKNWhZa2NJdndvczFfO2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS9lbi11cy9jb3BpbG90L3dvcmsvaW5kaXZpZHVhbHM_T0NJRD1BSURjbW1sNWFyam96bl9PTEFfMzY5OTQ5MThfNDYzMTc2Mjg0XzI3MDc0Mjc1MiZzaXRlSUQ9MTA2NTc5NTUmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0Mzc2NTg5NDU5sBOyi_0muBP___________8BsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF4QGIdHTHExeuhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMI2pWzos_NmAMVv9ZyCR2xKy0cEAEYAyAAEgIp3fD_BwE&num=3&cid=CAASqwHkaIvkGomkMdUS6GihcSLHpweiWGqGbuw62B999ms4yxoFRgvPDz9UXhYVvG2RE4brrbny0Now-IdNMtki2PrguGNXtPaHib1K5NcRu3oZ8GhQIx3DJFfUwl1xZwbfk4H2gxZy1WJ-aKZ7GooV4YIhEvd3VNREhrvvV12yETrQar7MS4y6pre83dz6vTXB83IBorMuM77hTExsKuAAIKIbaTWAbmrnecprVo4&ad_cpn=%5BCPN%5D&sig=AOD64_3wgMIkmEu2NE6FwqSMw30q-Swb-g&ctype=110&video_id=941ZCLQRbWg&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Microsoft Copilot",
+        "thumbnail": "https://yt3.ggpht.com/proxy/QZsKF8uymkSSgcIQLIQR24pXjFAAm9dvPTDfUaFKTKVhufA2nyuKNgKVJ73VlYIcXjZEP9v4jeIWvI_odsUd2vLGbwu2LBXFzREk6wueOsaeosEuFlEckTDTqpmm9hHvSVQiZIKMrYJzz_HqIvZPEstVdqmRJvG1lrA307PP6MnUFR6Utes5ybs3BElWa4CfsoUiaChSBwkQDXJf0MefcdVXul4Z5ziGzUlo9MDI4y5V8ofhmMJC2VZqMKUUHkKMYci6=w68-h68-nd"
+      },
+      "description": "Microsoft Copilot first month free",
+      "thumbnail": {
+        "static": "https://tpc.googlesyndication.com/simgad/6338445072681601529"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "Print Recipe",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CTzmgghwda9rMOL-ty_sPsde04QH8rtHEiwGZ4Lim6hNkEAQgAGDJ_reKpKScEYIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAH30be_KqgDBMgDCqoEugJP0Bv3fjIxpwRrQk8BEXyHrBimnRwIFWIyJirx6pkOJHL9UZ9yxU4WrK95hQ6IYfzbaEYm9XZLSuffAn4qrT2dpPIVN1WsTaaJGjn4V3lm2kjF14t55wFgI3fF5D5dexNujXcGxcqo6nfNcD1ltxeoxl3nCBvEN2HCE8HTVzNQSbiSkcVvtFmzxvm-RpE8wmZQxaeB_71xrhp_9PXeFy-jomVWlnlN-PG4kEeYC2AiLol23dQxJQchnbGs2KzCxsODAZSxnepJl6EDvvVg3AWSibWwgikKP9P9UrAll5h89Zvg8mxmSLAeKqG3gr3cC9hwj0V6ljXZizFIL1k5oSCxpfNlBQtyWBggE605mczuK5HAYfx4XDszVTmNInCW1td9unI3FNWD7CbhMuExWU2YV-EXz-sVlW5D34gFiaXI1lKSBQgIE3j58u3SBaAGpAGAB_eJiJ8FkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAtIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFio5LKiz82YA2ABmgkfaHR0cHM6Ly9hcHAuc2hpZnQuY29tL3JlY2lwZXMvMbEJDZxfCQgdfq3ICQCYCwG6Cz4IAxAFGBYgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCCboDCXZpYXRsemFhYdALEtIMAhABmg0BEqoNAlVTyA0B0g2hAWh0dHBzOi8vYXBwLnNoaWZ0LmNvbS9yZWNpcGVzLzE_dXRtX3NvdXJjZT1vaC1wbWF4JnV0bV9tZWRpdW09JnV0bV9jYW1wYWlnbj0yMjE5MzIzODQxNSZ1dG1fdGVybT15b3V0dWJlLmNvbSZ1dG1fY29udGVudD0mZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIyMTkzMjQ2ODU3sA7xpsWzGLgT____________AbAUA8AVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRfXS0_BeQBNlboXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMI2pWzos_NmAMVv9ZyCR2xKy0cEAEYBCAAEgJKYfD_BwE&num=4&cid=CAASqwHkaIvkGomkMdUS6GihcSLHpweiWGqGbuw62B999ms4yxoFRgvPDz9UXhYVvG2RE4brrbny0Now-IdNMtki2PrguGNXtPaHib1K5NcRu3oZ8GhQIx3DJFfUwl1xZwbfk4H2gxZy1WJ-aKZ7GooV4YIhEvd3VNREhrvvV12yETrQar7MS4y6pre83dz6vTXB83IBorMuM77hTExsKuAAIKIbaTWAbmrnecprVo4&sig=AOD64_3kkzStxCGtwas1kp4eR2vcgmVoPA&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Shift",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/sSU3ZYnB1bKvKqmdtWetOYOm5DBykZmD_At4h0YJszOjEjnFDpZAtL4OqL__8uJotLu_EunJWO57T1tXYqw4IZHsRdGCg7O-_VxaArhIRrb5VDvPfe8On4DTSlUlNOXCMXU"
+      },
+      "description": "Recipes in Shift",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/sSU3ZYnB1bKvKqmdtWetOYOm5DBykZmD_At4h0YJszOjEjnFDpZAtL4OqL__8uJotLu_EunJWO57T1tXYqw4IZHsRdGCg7O-_VxaArhIRrb5VDvPfe8On4DTSlUlNOXCMXU"
+      }
+    },
+    {
+      "position_on_page": 19,
+      "title": "Skip the multi-agent framework and build any workflow for your work with Sidekick",
+      "link": "https://www.youtube.com/watch?v=Gwt-CKo0MP8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=Gwt-CKo0MP8",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CK9krghwda9rMOL-ty_sPsde04QHnsNbWigHtscnhoRawkB8QBSAAYMn-t4qkpJwRggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAZuBib0DqAMEyAMKqgSrAk_Q4HZ0EjE1BENCnXk3VpSeD6SHPgY3RyEIccy4vyQ3QOpThVDLbD6qlkiXN51g7cNsGROnUGFZ1cgAZAqXOOSyoDMZQo9PuqQdNvNONk2USdbAj0PnO2MzY8P1ZlAkNXS9RgjqgKG1atxiMXC7K_yyFbgVCtY7dM4GwddtcyFJppKXxmu0W6zH56FGj77z2ya9p9jx_H21GmnkudhWIRbOgSDfeRT2sLSLR44bLCRvhzbCnjA1GCCC-qyCvtXE2b8YvqWa9ga86SK_rWSFGoeUs6-PJQs_lfm9Soh8mGX1dotz9mUKsdLopnNIdbR9ztB0o7OtWUaUPFSPkTbJF2st-GWyP-D7mdxzRv6zZU5qUg4yQtFXBDnyMKM6om0A-P044QM4zScr-fiCiAXZlpfAV5IFBwgTeM_CnnKgBqEBgAeIyoBykAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgH1c4bqAe-2bECqAe_2bECqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB8LIsQKSCAtHd3QtQ0tvME1QOKgIAdIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFio5LKiz82YA2ABmgkiaHR0cHM6Ly9tb25kYXkuY29tL2dwL2FpLXdvcmtzcGFjZbEJgRtRXcXizfDICRfICY8ByAnCAboLPggDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIGugMJdmlhdGx6YWFh0AsS4AsBogwvYhMKEWNvbS5tb25kYXkubW9uZGF5ahMKEWNvbS5tb25kYXkubW9uZGF5eACIAQDSDAIQAZoNARKqDQJVU8gNAdINpQdodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjcyODkwOS4xMjc3MzNHT09HTEUtWU9VVFVCRS9CMzQ4MDgwNjguNDYwMDExMjQ0O2RjX3Rya19haWQ9NjMwNDc3MDU0O2RjX3Rya19jaWQ9MjQ3NDk3NDE1O2RjX2xhdD07ZGNfcmRpZD07dGFnX2Zvcl9jaGlsZF9kaXJlY3RlZF90cmVhdG1lbnQ9O3RmdWE9O2dkcHI9JHtHRFBSfTtnZHByX2NvbnNlbnQ9JHtHRFBSX0NPTlNFTlRfNzU1fTtsdGQ9O2RjX3Rkdj0xO2RjX3RyYW5zcGFyZW50PTE7O2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNDNU9DUWJKbnVLZGdTUS1Sczc4UUNRekt0ZHRyTW9HLW5xUXU4Xy1WWE0zQ0w1Z0t3ZXBMODRaaFItcHpTV3RfT2xsUUxVMnhiUlhLY3JBUTtlcHM9QUhhczhjQkMzRXpmOWtrWFdTRlZVRDRmN1VOeTc4RXZzM3JfUTV5c2NMYjh2N1ZRSXZsa1RkZHdVZ0ZWM2hYNkVDeW00a0pEYXJXY0FJajlTX3VaczdUajVxYm9JbXl2ZEJyV2t2MURhMkhiR3gwa0R2ZztjaWQ9Q0FFU21nSGc5cW9Ca25oV0JUam01ZEY1YVhGS2pObldkY2h5dG04V3RDZUlTbVhZRzRabWYxNTFyQTVwZDZHWXlMV0pJUlpiVEJnV3lEc1Jmcml3TG1QSGNSd0YzYVViSHI3RF9zT2V2UWVyQXNNRUNKb2VsODk1Xzc3OTBOdGxtY1BiTG5uWHRJb1doQ3VQbzlVMWRJTkQzLVRwOXBYZU9WNjdMX1NXR3JWSDMzOFVFN21Zc3VqbjlzQ0ZQbDdUYjVzLVgtbEo1aFlrY0l2d29zMV87ZGNfcHViaWQ9Nj9odHRwczovL21vbmRheS5jb20vZ3AvYWktd29ya3NwYWNlP3V0bV9tZWRpdW09Y3BjJnV0bV9zb3VyY2U9YWR3b3Jkc3lvdXR1YmUmdXRtX2NhbXBhaWduPXVzLWVuLXBybS13b3JrX21nbXQtZGVza3RvcC1sb29rYWxpa2UyLWRnJnV0bV9hZGdyb3VwPVBheWVyc19MJnV0bV9iYW5uZXI9QVRfWW91RG9udF92MyZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM0ODg0ODIxMze4E____________wGIFAKwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXRu7180mbbeW6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMI2pWzos_NmAMVv9ZyCR2xKy0cEAEYBSAAEgI40_D_BwE&num=5&cid=CAASqwHkaIvkGomkMdUS6GihcSLHpweiWGqGbuw62B999ms4yxoFRgvPDz9UXhYVvG2RE4brrbny0Now-IdNMtki2PrguGNXtPaHib1K5NcRu3oZ8GhQIx3DJFfUwl1xZwbfk4H2gxZy1WJ-aKZ7GooV4YIhEvd3VNREhrvvV12yETrQar7MS4y6pre83dz6vTXB83IBorMuM77hTExsKuAAIKIbaTWAbmrnecprVo4&ad_cpn=%5BCPN%5D&sig=AOD64_0A-AuFymkfhF5ad2PxqJpme-JQDQ&ctype=110&video_id=Gwt-CKo0MP8&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "monday.com",
+        "thumbnail": "https://yt3.ggpht.com/proxy/MitpYASoXb5zpT1UtIe5jk8OZOKujt0QgDyMDMZ7nJvaQi00r9BDw3mnZ6hmS-6KWtWo_uI_Rh_FELpCmhmja3ikSSpTTwiAvT5CVdC_it5YvVolWjMdu4hTzWK9HIzSeJ7oXYPW4l8P3g5GfYC1fFt2QRHmtKYn2_9Y2h7N5yMCMcu0hSu0ngKfW9QBiJtvkpgA55LCq0Bxr1e3BffN3Bp_MDumxWsJYPnVpT5-CYS3i0hLVAI0hDV5AVoizwwTmaCjy2M=w68-h68-nd"
+      },
+      "description": "Run any kind of work with full flexibility and control in one AI workspace.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/Gwt-CKo0MP8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjy3t3WBhjg6gQg4KgB&rs=AOn4CLA-hxJtIDgnkQPH7J5NCJyLHdnnOw"
+      }
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 2,
+      "title": "2 Dakikada Rust | Rust Programlama Dili Nedir, Ne İşe Yarar, Nasıl Çalışır?",
+      "link": "https://www.youtube.com/watch?v=ldfAF8Vrauk",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=ldfAF8Vrauk",
+      "video_id": "ldfAF8Vrauk",
+      "channel": {
+        "name": "ByteBloodz",
+        "channel_id": "UCHsdeBONKD7R60-5jDR-4PA",
+        "link": "https://www.youtube.com/@ByteBloodz",
+        "thumbnail": "https://yt3.ggpht.com/bk13JvyelIDn48oJFdk6yxhi3pI6FFlBuAU4k1zqM035-dSnHCYqQvPKKF_RsyLxkjTX20ZoCQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 14487,
+      "length": "3:22",
+      "description": "Performans, tip güvenliği ve eşzamanlılık (concurrency) konularında mükemmel performans sunan Rust Programlama dilini ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/ldfAF8Vrauk/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgizwdHCBhjg6gQg4KgB&rs=AOn4CLDRCTEh_3svrpqvaxp0GjVYEvpduw",
+        "rich": "https://i.ytimg.com/an_webp/ldfAF8Vrauk/mqdefault_6s.webp?du=3000&sqp=CNSW9NgG&rs=AOn4CLD1XeuRKiUyuhu3PbHGKEXFDxBXpQ"
+      },
+      "chapters": [
+        {
+          "title": "Rust Programlama Dili Nedir",
+          "thumbnail": "https://i.ytimg.com/vi/ldfAF8Vrauk/hqdefault_5900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCo69ZY9IJTl2tX3Myfr8G0kQ8Hkg",
+          "time_start": 0
+        },
+        {
+          "title": "Rust Programlama Dili Tarihçesi",
+          "thumbnail": "https://i.ytimg.com/vi/ldfAF8Vrauk/hqdefault_43000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDIfh9NXl6wfmbpFqdABOCH-xA_XQ",
+          "time_start": 25
+        },
+        {
+          "title": "Rust Programlama Dili Temel Özellikleri",
+          "thumbnail": "https://i.ytimg.com/vi/ldfAF8Vrauk/hqdefault_75866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC8FBSfIiStQB_9ACywLg52z_BcCA",
+          "time_start": 56
+        },
+        {
+          "title": "Rust Programlama Dili Nasıl Çalışır",
+          "thumbnail": "https://i.ytimg.com/vi/ldfAF8Vrauk/hqdefault_122300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDDLJcIh0SZfiSIUiSsC5BZHXfB7A",
+          "time_start": 122
+        },
+        {
+          "title": "İlk Rust Programlama Dili Projesi",
+          "thumbnail": "https://i.ytimg.com/vi/ldfAF8Vrauk/hqdefault_200800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA-fZBalR5bPRNkPEX6oMvXKBipmA",
+          "time_start": 176
+        }
+      ]
+    },
+    {
+      "position_on_page": 5,
+      "title": "Rust Öğreniyoruz #1 - 10 Dakikada İlk Projeni Yaz! (10.000 Aboneye Özel)",
+      "link": "https://www.youtube.com/watch?v=3bhuwcnQkA0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=3bhuwcnQkA0",
+      "video_id": "3bhuwcnQkA0",
+      "channel": {
+        "name": "Hüseyin BABAL",
+        "channel_id": "UCJCuRftuTRXrdsLGhgS1Cnw",
+        "link": "https://www.youtube.com/@H%C3%BCseyinBABAL",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lR1MWzoyUXhxarVNkCP86uGjtvMSvqJzLFY3UbqrVvjBQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "11 ay önce",
+      "views": 7509,
+      "length": "8:43",
+      "description": "10.000 aboneye özel Rust serisi başlıyor! Bu videoda Rust programlama diline hızlı bir giriş yapıyoruz. Kurulumdan ilk projeye, 10 ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/3bhuwcnQkA0/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjpusHKBhjg6gQg4KgB&rs=AOn4CLAXwUmknMiywzqXw9crO91wp7K3qA",
+        "rich": "https://i.ytimg.com/an_webp/3bhuwcnQkA0/mqdefault_6s.webp?du=3000&sqp=CNKx9NgG&rs=AOn4CLAnjZMd7Mh_kCgLQZvzTQVeUm2zWg"
+      },
+      "chapters": [
+        {
+          "title": "Giriş",
+          "thumbnail": "https://i.ytimg.com/vi/3bhuwcnQkA0/hqdefault.jpg",
+          "time_start": 0
+        },
+        {
+          "title": "Rust Nedir?",
+          "thumbnail": "https://i.ytimg.com/vi/3bhuwcnQkA0/hqdefault.jpg",
+          "time_start": 26
+        },
+        {
+          "title": "Kurulum",
+          "thumbnail": "https://i.ytimg.com/vi/3bhuwcnQkA0/hqdefault.jpg",
+          "time_start": 72
+        },
+        {
+          "title": "Guessing Game Projesi",
+          "thumbnail": "https://i.ytimg.com/vi/3bhuwcnQkA0/hqdefault.jpg",
+          "time_start": 173
+        },
+        {
+          "title": "Özet ve Kapanış",
+          "thumbnail": "https://i.ytimg.com/vi/3bhuwcnQkA0/hqdefault.jpg",
+          "time_start": 493
+        }
+      ]
+    },
+    {
+      "position_on_page": 15,
+      "title": "Rust for Dummies in 12 Minutes",
+      "link": "https://www.youtube.com/watch?v=0y6RKiIk6cs",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=0y6RKiIk6cs",
+      "video_id": "0y6RKiIk6cs",
+      "channel": {
+        "name": "Let's Get Rusty",
+        "channel_id": "UCSp-OaMpsO8K0KkOqyBl7_w",
+        "link": "https://www.youtube.com/@letsgetrusty",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nhsb1R9TQk_lpPs8bV8s2Pk5xoTCQEUn6i4C-Wtrt9Dw=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 615424,
+      "length": "12:30",
+      "description": "Join our Rust Live Accelerator waitlist (free Rust Job-Ready Roadmap inside): https://letsgetrusty.com/join Let's Get Rusty is the ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/0y6RKiIk6cs/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjXoZbBBhjg6gQg4KgB&rs=AOn4CLA3TlNN_bU44El4ey63DJo_iyVT4A",
+        "rich": "https://i.ytimg.com/an_webp/0y6RKiIk6cs/mqdefault_6s.webp?du=3000&sqp=CM6f9NgG&rs=AOn4CLDvNUfWGQzypjSl_5khsC2h2bGGNg"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/0y6RKiIk6cs/hqdefault_9166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAv_NyyDdckasS2YRmdeCS0WtaxYw",
+          "time_start": 0
+        },
+        {
+          "title": "Part I: Why Rust Code Doesn't Break",
+          "thumbnail": "https://i.ytimg.com/vi/0y6RKiIk6cs/hqdefault_62833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD3VnVlAdeNMp-1qTfaeZGfkesOiQ",
+          "time_start": 57
+        },
+        {
+          "title": "Part II: The Genius of Rust's Type System",
+          "thumbnail": "https://i.ytimg.com/vi/0y6RKiIk6cs/hqdefault_463800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDWmacVhuHCMZ1wQaLc2i_hjEBqpA",
+          "time_start": 441
+        }
+      ]
+    },
+    {
+      "position_on_page": 16,
+      "title": "Rust Programming Full Course  | Learn ⚙️ in 2024 | #rustprogramming #rust",
+      "link": "https://www.youtube.com/watch?v=rQ_J9WH6CGk",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=rQ_J9WH6CGk",
+      "video_id": "rQ_J9WH6CGk",
+      "channel": {
+        "name": "BekBrace",
+        "channel_id": "UC7EVSn5inapL20oPSwAwEUg",
+        "link": "https://www.youtube.com/@BekBrace",
+        "thumbnail": "https://yt3.ggpht.com/g_n0sfO7XoHflZSeqdszjV22zu7XFfpsEF_1XbB_sV1I6_Jd0Y03g5KHveBxDegOZOq81TzNgMY=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 yıl önce",
+      "views": 736663,
+      "length": "3:05:04",
+      "description": "Duration: 3 hours and 5 minutes Instructor: Amir Bekhit Support My Channel Through Patreon: ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi017-xBhjg6gQg4KgB&rs=AOn4CLAvu7wqzOruCTtZdDe38h6Wqux-kw",
+        "rich": "https://i.ytimg.com/an_webp/rQ_J9WH6CGk/mqdefault_6s.webp?du=3000&sqp=CKyP9NgG&rs=AOn4CLBzLLtysJ-b-bpb18MLjh57VVFzEA"
+      },
+      "chapters": [
+        {
+          "title": "Chapter 0 Introduction to Rust",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_22866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBZ4dXnSQOYtb6KffzdSxIyDPKDGA",
+          "time_start": 0
+        },
+        {
+          "title": "Chapter 0 Install Rust",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_488833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC1tZgOJpY5qshOEXsJL1kpodkKkg",
+          "time_start": 485
+        },
+        {
+          "title": "Chapter 0 Write first Rust program",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_567800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA-fHQrb-Oh2_odOrx4xfPvpbRKHQ",
+          "time_start": 566
+        },
+        {
+          "title": "Chapter 0 Cargo package manager",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_768766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCUyuBXdJtWzy6vdS9rzdmuWT_qZw",
+          "time_start": 756
+        },
+        {
+          "title": "Chapter 1 Primitive Data Types",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_982733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCrkjHhDEyRnY57PrJL4ci0tvxa4w",
+          "time_start": 953
+        },
+        {
+          "title": "Chapter 2 Compound Data Types",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_1533833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDstNf9OBhpST2rKpPfK0x2lo46NA",
+          "time_start": 1512
+        },
+        {
+          "title": "Chapter 3 Functions",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_2818266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAcwqpBhyAgtwFB95KJ1KFiKnQfyw",
+          "time_start": 2800
+        },
+        {
+          "title": "Chapter 4 Ownership",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_4014133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBB2HyR7MWkFYqnkqlbRi949leFxg",
+          "time_start": 3987
+        },
+        {
+          "title": "Chapter 5 Borrowing, and References",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_4540100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDKh8LMN5kz5zk2-xyI9-BV1qFwyw",
+          "time_start": 4522
+        },
+        {
+          "title": "Chapter 6 Variables and Mutability",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_5260066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLARSvqaY2bEvIvCiXysaYX8_8hNuA",
+          "time_start": 5236
+        },
+        {
+          "title": "Chapter 7 Constants",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_5471100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB6t55JUsJnlURXJmu4iGbbjSXT0w",
+          "time_start": 5465
+        },
+        {
+          "title": "Chapter 8 Shadowing",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_5904066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCkK8fqe-FNQZ7Q9jITfYqujeaCDg",
+          "time_start": 5880
+        },
+        {
+          "title": "Chapter 9 Comments",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_6435033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB-RIu3CD_IjBSEwSEFVdFYtY9iag",
+          "time_start": 6409
+        },
+        {
+          "title": "Chapter 10 Introduction to Control Flow",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_6596933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCEtADKosj6lNeWTzr5p6Nf8xjq0Q",
+          "time_start": 6573
+        },
+        {
+          "title": "Chapter 11 Looping Mechanisms",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_7135933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCTCMgCbaZw5f2ddZwRMCctfPzoug",
+          "time_start": 7109
+        },
+        {
+          "title": "Chapter 12 Defining Structs",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_7778966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAzphwJ7oL6LvQLMnbrdat2tXyH4g",
+          "time_start": 7765
+        },
+        {
+          "title": "Chapter 13 Introduction to Enums",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_8495833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB_zeIml66SWW2OsXOVRjLuiDoCxw",
+          "time_start": 8473
+        },
+        {
+          "title": "Chapter 14 Error Handling Techniques",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_9188866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC3T3yTq98iZrPMmLPdgc69iG2saw",
+          "time_start": 9187
+        },
+        {
+          "title": "Chapter 15 Collection Types",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_9691766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB1bR0bxISlKFMCevFhu4OTEddW8Q",
+          "time_start": 9685
+        },
+        {
+          "title": "a) vectors",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_9734800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCrRDhZZl5DcalUbXN7w_r1MSHG0Q",
+          "time_start": 9730
+        },
+        {
+          "title": "b) UTF-8 strings",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_10429766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBBWY3NdXeM0tw_OGChpKBBW-TvLw",
+          "time_start": 10400
+        },
+        {
+          "title": "c) and hash maps",
+          "thumbnail": "https://i.ytimg.com/vi/rQ_J9WH6CGk/hqdefault_10897300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBzAjF1QPGYmYVponrYas4JAiPMyQ",
+          "time_start": 10892
+        }
+      ]
+    },
+    {
+      "position_on_page": 17,
+      "title": "Rust Programlama Dersleri 37 - for döngüsü",
+      "link": "https://www.youtube.com/watch?v=gXfexsRIZ9A",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=gXfexsRIZ9A",
+      "video_id": "gXfexsRIZ9A",
+      "channel": {
+        "name": "Eydi Gözeneli",
+        "channel_id": "UCcdZHyvvsaEzMMznNs3thow",
+        "link": "https://www.youtube.com/@eydigozeneli",
+        "thumbnail": "https://yt3.ggpht.com/vj_z8xn-0eewPamyxwcJD8hKtYVQ52E_4EZqITTriY4-zNC0cAwY5AMW1i6NmVrRCyWv4UNq=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4 yıl önce",
+      "views": 999,
+      "length": "2:38",
+      "description": "Selamlar dostlar, Rust Programlama hakkında Türkçe bir içerik serisine başladım. Uzun bir süredir özellikle Blockchain gibi ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/gXfexsRIZ9A/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgif6pqbBhjg6gQg4KgB&rs=AOn4CLB5TYLL0xFO4fAsYkEMy6Hs54KAtw",
+        "rich": "https://i.ytimg.com/an_webp/gXfexsRIZ9A/mqdefault_6s.webp?du=3000&sqp=CNCV9NgG&rs=AOn4CLB5-gbHMukixFFZ4TZyt4Kq7DMvSg"
+      },
+      "chapters": [
+        {
+          "title": "Girizgâh",
+          "thumbnail": "https://i.ytimg.com/vi/gXfexsRIZ9A/hqdefault_10866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCWOb-dCflUxOauV1fNlj1sl0qTug",
+          "time_start": 0
+        },
+        {
+          "title": "for hakkında genel bilgi",
+          "thumbnail": "https://i.ytimg.com/vi/gXfexsRIZ9A/hqdefault_33866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDY0-VQK1ZOeuMKxgXV69EIFCOdCw",
+          "time_start": 15
+        }
+      ]
+    },
+    {
+      "position_on_page": 20,
+      "title": "Learn Rust Programming - Complete Course 🦀",
+      "link": "https://www.youtube.com/watch?v=BpPEoZW5IiY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=BpPEoZW5IiY",
+      "video_id": "BpPEoZW5IiY",
+      "channel": {
+        "name": "freeCodeCamp.org",
+        "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+        "link": "https://www.youtube.com/@freecodecamp",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lGRc-05M2OoE1ejQdxeFhyP7OkJg9h4Y-7CK_5je3QqFI=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3 yıl önce",
+      "views": 1369197,
+      "length": "13:59:10",
+      "description": "In this comprehensive Rust course for beginners, you will learn about the core concepts of the language and underlying ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/BpPEoZW5IiY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi7yIOkBhjg6gQg4KgB&rs=AOn4CLB4HPCzGXANPldYmvc6gY8U4YC6tw",
+        "rich": "https://i.ytimg.com/an_webp/BpPEoZW5IiY/mqdefault_6s.webp?du=3000&sqp=CKaq9NgG&rs=AOn4CLAJ5zIPzz4C4Afwg3b2Bed70hlJMQ"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to Rust",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 0
+        },
+        {
+          "title": "First steps and variables",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 80
+        },
+        {
+          "title": "Variable binding and scope",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 377
+        },
+        {
+          "title": "Basic data types",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 1628
+        },
+        {
+          "title": "Boolean and bitwise ops",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 3662
+        },
+        {
+          "title": "Characters and unit type",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 4189
+        },
+        {
+          "title": "Statements vs expressions",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 4674
+        },
+        {
+          "title": "Functions",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 5090
+        },
+        {
+          "title": "Ownership concept",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 5573
+        },
+        {
+          "title": "Borrowing and references",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 7233
+        },
+        {
+          "title": "Compound types",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 8644
+        },
+        {
+          "title": "String methods",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 10143
+        },
+        {
+          "title": "String slices and indexing",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 10652
+        },
+        {
+          "title": "Arrays and slices",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 11376
+        },
+        {
+          "title": "Vector data structure",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 11951
+        },
+        {
+          "title": "Tuple structures",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 12692
+        },
+        {
+          "title": "Structs",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 13202
+        },
+        {
+          "title": "Methods and impl blocks",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 13836
+        },
+        {
+          "title": "Enums",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 14066
+        },
+        {
+          "title": "Pattern matching",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 14570
+        },
+        {
+          "title": "Option enum",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 15067
+        },
+        {
+          "title": "Flow control",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 15554
+        },
+        {
+          "title": "Looping structures",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 15694
+        },
+        {
+          "title": "Advanced loop control",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 16206
+        },
+        {
+          "title": "Pattern matching advanced",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 16671
+        },
+        {
+          "title": "Result enum and errors",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 17292
+        },
+        {
+          "title": "Error handling",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 17904
+        },
+        {
+          "title": "Type aliases",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 18284
+        },
+        {
+          "title": "Panic and debugging",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 18604
+        },
+        {
+          "title": "Traits",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 19033
+        },
+        {
+          "title": "Advanced traits",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 19409
+        },
+        {
+          "title": "Generics",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 19910
+        },
+        {
+          "title": "Trait objects and dispatch",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 20455
+        },
+        {
+          "title": "Box pointer",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 20835
+        },
+        {
+          "title": "Advanced trait objects",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 21081
+        },
+        {
+          "title": "Operator overloading",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 21305
+        },
+        {
+          "title": "Advanced trait bounds",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 21464
+        },
+        {
+          "title": "Associated types",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 21670
+        },
+        {
+          "title": "Derivable traits",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 22000
+        },
+        {
+          "title": "Manually implementing debug",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 22442
+        },
+        {
+          "title": "Display trait",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 22695
+        },
+        {
+          "title": "Type conversion",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 23075
+        },
+        {
+          "title": "Advanced conversions",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 23351
+        },
+        {
+          "title": "Implementing From trait",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 23689
+        },
+        {
+          "title": "Error handling with From",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 23907
+        },
+        {
+          "title": "Iterator methods",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 24225
+        },
+        {
+          "title": "Vector methods",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 24651
+        },
+        {
+          "title": "Closures",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 25105
+        },
+        {
+          "title": "Closure types",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 25776
+        },
+        {
+          "title": "Closures as parameters",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 26034
+        },
+        {
+          "title": "Returning closures",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 26365
+        },
+        {
+          "title": "More on dispatch",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 26732
+        },
+        {
+          "title": "Type aliases",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 27150
+        },
+        {
+          "title": "Lifetimes",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 27488
+        },
+        {
+          "title": "Lifetime elision",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 27814
+        },
+        {
+          "title": "Static lifetime",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 28243
+        },
+        {
+          "title": "Rust package manager",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 28549
+        },
+        {
+          "title": "Modules",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 28760
+        },
+        {
+          "title": "Modules and files",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 29080
+        },
+        {
+          "title": "Vector collection",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 29285
+        },
+        {
+          "title": "Hash maps",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 29552
+        },
+        {
+          "title": "Hashmap keys",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 29929
+        },
+        {
+          "title": "Hashmap capacity",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 30258
+        },
+        {
+          "title": "Distinct types in vectors",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 30549
+        },
+        {
+          "title": "Iterators",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 30873
+        },
+        {
+          "title": "Advanced iterators",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 31252
+        },
+        {
+          "title": "Custom iterators",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 31758
+        },
+        {
+          "title": "Iterator consumption",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 32064
+        },
+        {
+          "title": "Iterator adapters",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 32549
+        },
+        {
+          "title": "Type conversion (From)",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 32808
+        },
+        {
+          "title": "Type conversion (Into)",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 33140
+        },
+        {
+          "title": "TryFrom conversions",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 33502
+        },
+        {
+          "title": "From trait for errors",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 33902
+        },
+        {
+          "title": "Formatting trades",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 34185
+        },
+        {
+          "title": "Printing macros",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 34658
+        },
+        {
+          "title": "String parsing",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 34912
+        },
+        {
+          "title": "Result handling",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 35305
+        },
+        {
+          "title": "Question mark operator",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 35749
+        },
+        {
+          "title": "Error propagation",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 36000
+        },
+        {
+          "title": "Result in main",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 36340
+        },
+        {
+          "title": "Map combinator",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 36622
+        },
+        {
+          "title": "Pattern matching errors",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 37171
+        },
+        {
+          "title": "Type aliases",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 37600
+        },
+        {
+          "title": "Panic detailed",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 37703
+        },
+        {
+          "title": "Unwinding vs abort",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 37937
+        },
+        {
+          "title": "Crates and packages",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 38248
+        },
+        {
+          "title": "Module structure",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 38600
+        },
+        {
+          "title": "Accessing modules",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 39322
+        },
+        {
+          "title": "File separation",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 39714
+        },
+        {
+          "title": "Printing types",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 40108
+        },
+        {
+          "title": "Manual debug trait",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 40535
+        },
+        {
+          "title": "Display trait implementation",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 40995
+        },
+        {
+          "title": "Iterating over data",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 41434
+        },
+        {
+          "title": "Iterator trait",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 41920
+        },
+        {
+          "title": "IntoIter and Iter",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 42363
+        },
+        {
+          "title": "Custom iterators",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 42777
+        },
+        {
+          "title": "Consuming adapters",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 43336
+        },
+        {
+          "title": "Collect method",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 43534
+        },
+        {
+          "title": "Iterator adapters",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 43813
+        },
+        {
+          "title": "Course summary",
+          "thumbnail": "https://i.ytimg.com/vi_webp/BpPEoZW5IiY/hqdefault.webp",
+          "time_start": 44109
+        }
+      ]
+    },
+    {
+      "position_on_page": 21,
+      "title": "TypeScript Rust'a Taşındı... Artık Go'dan 3 Kat Daha Hızlı",
+      "link": "https://www.youtube.com/watch?v=_KOR4eIIBcs",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=_KOR4eIIBcs",
+      "video_id": "_KOR4eIIBcs",
+      "channel": {
+        "name": "HQ NET",
+        "channel_id": "UCbXTlaQByPlMBcRmpDdEAMg",
+        "link": "https://www.youtube.com/@hq_net",
+        "thumbnail": "https://yt3.ggpht.com/resdaaDARJWb_nzq_otTi659sx2dGNQM9fkJ-sN_c82z06r2kAD5XS0BJWx1Gy1Je2HrmH0Rn8c=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 ay önce",
+      "views": 63484,
+      "length": "5:40",
+      "description": "Rust ile yapay zeka yardımıyla yazılmış, TypeScript ile tamamen uyumlu yeni bir compiler yayınlandı. Artık Go ile yazılandan ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/_KOR4eIIBcs/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjPjYPYBhjg6gQg4KgB&rs=AOn4CLCynahm4SeQaewX5ByLVOWmMRZaNQ",
+        "rich": "https://i.ytimg.com/an_webp/_KOR4eIIBcs/mqdefault_6s.webp?du=3000&sqp=CPu09NgG&rs=AOn4CLD11LevxT_5uDkiqLk1TFFlmUJ8OA"
+      },
+      "chapters": [
+        {
+          "title": "Giriş",
+          "thumbnail": "https://i.ytimg.com/vi/_KOR4eIIBcs/hqdefault_28866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBbT6RxKZaKlxF-VRXiuGhwURCj3A",
+          "time_start": 0
+        },
+        {
+          "title": "TypeScript derleyicisi ne yapar?",
+          "thumbnail": "https://i.ytimg.com/vi/_KOR4eIIBcs/hqdefault_75833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDvLePpN-7gvS-GTr2zm-0JQkcq3Q",
+          "time_start": 46
+        },
+        {
+          "title": "JS vs Go vs Rust benchmark",
+          "thumbnail": "https://i.ytimg.com/vi/_KOR4eIIBcs/hqdefault_108933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAWSLBqkJPT5D1TVNX6dTwx5dsWsA",
+          "time_start": 97
+        },
+        {
+          "title": "Üç haftada nasıl yazıldı?",
+          "thumbnail": "https://i.ytimg.com/vi/_KOR4eIIBcs/hqdefault_199866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBqaXiIDPSQ3VfRDu1YdsFP9HLa5g",
+          "time_start": 183
+        },
+        {
+          "title": "Neden Rust ile yazıldı?",
+          "thumbnail": "https://i.ytimg.com/vi/_KOR4eIIBcs/hqdefault_278866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDksCmB7k2YHMEFEIxeV8nqlqaURw",
+          "time_start": 262
+        },
+        {
+          "title": "ts-rs için sırada ne var?",
+          "thumbnail": "https://i.ytimg.com/vi/_KOR4eIIBcs/hqdefault_314833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAxU7LPWZVuDXGHCTGbb8lNRyKIDw",
+          "time_start": 309
+        }
+      ]
+    },
+    {
+      "position_on_page": 22,
+      "title": "Rust Course 2027 – Complete Rust Programming for Beginners",
+      "link": "https://www.youtube.com/watch?v=tS1PFlTmpuU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=tS1PFlTmpuU",
+      "video_id": "tS1PFlTmpuU",
+      "channel": {
+        "name": "Codynn",
+        "channel_id": "UCLAWA-K38H0Lx1rjSegMcLg",
+        "link": "https://www.youtube.com/@codynn",
+        "thumbnail": "https://yt3.ggpht.com/5ggZ-_ljIhQ6PUct1jGrhVq380OcLuYPvCZ9HErlxeIeNP0q9GsKFEEZKBitZY4TES6SB3RV2g=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4 ay önce",
+      "views": 108285,
+      "length": "1:17:30",
+      "description": "Rust course for beginners: learn ownership, borrowing, structs, enums, error handling and traits. Join our channel: ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/tS1PFlTmpuU/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjLnuPSBhjg6gQg4KgB&rs=AOn4CLAEA5SlKXWj9JVn6KIfJaH-AawZJg",
+        "rich": "https://i.ytimg.com/an_webp/tS1PFlTmpuU/mqdefault_6s.webp?du=3000&sqp=CIad9NgG&rs=AOn4CLDxlJ3z5hO94ViXFtP4BFSupI1u6Q"
+      },
+      "chapters": [
+        {
+          "title": "What You'll Learn in Rust",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_19000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCqLrInkBuJ1ByXldLsc2H_o4QzBQ",
+          "time_start": 0
+        },
+        {
+          "title": "Setting Up Rust",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_27000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC9VKEwzhgiphJnNzuPPOOH18dHzw",
+          "time_start": 19
+        },
+        {
+          "title": "Cargo and Hello World",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_204866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD8FePEPLZon34yr3iATx8fxMJ8Gg",
+          "time_start": 194
+        },
+        {
+          "title": "Variables and Mutability",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_443333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB2-QFzaNrBn4hPWbRycJe02g5_BA",
+          "time_start": 443
+        },
+        {
+          "title": "Data Types",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_834766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLButz20TRVEzPwMvfCwXQ86SkmQPw",
+          "time_start": 825
+        },
+        {
+          "title": "Functions",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_1265800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAjd9ur4pp42aOt3qSHl7LQiWGDKg",
+          "time_start": 1249
+        },
+        {
+          "title": "Control Flow",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_1507200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD6XJB2MaP2j_fkIy96W6gODsFWEA",
+          "time_start": 1487
+        },
+        {
+          "title": "Ownership",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_1908166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBCxPzKp1ouNxNsCMHUVlX4q8lkXg",
+          "time_start": 1889
+        },
+        {
+          "title": "Borrowing and References",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_2053766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDiDZZpoIcuWJJm74HmEZrVsO7W0w",
+          "time_start": 2039
+        },
+        {
+          "title": "Structs",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_2564166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCW-FTQ2p5Inv9rglxXXL1PATzAKg",
+          "time_start": 2550
+        },
+        {
+          "title": "Enums and Pattern Matching",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_2886566.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDOPFWDSHN5nvnLKIQ8m6tlpBrltg",
+          "time_start": 2857
+        },
+        {
+          "title": "Option, Result and Error Handling",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_3408166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD9c_M89nsCgfGIPDEjVXOdvkWp1w",
+          "time_start": 3399
+        },
+        {
+          "title": "Collections: Vec, String and HashMap",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_3792000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBpQzQts-FLia8wjmlAGznaTtwQzg",
+          "time_start": 3762
+        },
+        {
+          "title": "Traits and Generics",
+          "thumbnail": "https://i.ytimg.com/vi/tS1PFlTmpuU/hqdefault_4119966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBDvm-XJ1JkCvJMBOgmwmGH-E-5yQ",
+          "time_start": 4112
+        }
+      ]
+    },
+    {
+      "position_on_page": 24,
+      "title": "Herkes Yapay Zeka İçin Neden Rust'a Geçiyor?",
+      "link": "https://www.youtube.com/watch?v=8UPIcHDcZ3M",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=8UPIcHDcZ3M",
+      "video_id": "8UPIcHDcZ3M",
+      "channel": {
+        "name": "HQ NET",
+        "channel_id": "UCbXTlaQByPlMBcRmpDdEAMg",
+        "link": "https://www.youtube.com/@hq_net",
+        "thumbnail": "https://yt3.ggpht.com/resdaaDARJWb_nzq_otTi659sx2dGNQM9fkJ-sN_c82z06r2kAD5XS0BJWx1Gy1Je2HrmH0Rn8c=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 ay önce",
+      "views": 272533,
+      "length": "6:31",
+      "description": "Copilot, Codex, Bun hepsi Rust ile yeniden yazıldı. Daha birçok yapay zeka aracı Rust diline geçti. Peki AI için neden Rust dili ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/8UPIcHDcZ3M/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj9lIrXBhjg6gQg4KgB&rs=AOn4CLBk4eh3Lgiqf7RkXwnYJki-8GaYYA",
+        "rich": "https://i.ytimg.com/an_webp/8UPIcHDcZ3M/mqdefault_6s.webp?du=3000&sqp=CNei9NgG&rs=AOn4CLD-966PtEsc8qe6IfLtUI3GQe4N-w"
+      },
+      "chapters": [
+        {
+          "title": "\"Rust\" ve Yapay Zekada Python",
+          "thumbnail": "https://i.ytimg.com/vi/8UPIcHDcZ3M/hqdefault_26966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLChJKrA5OxV3LmeIQzsA9CyrGBVPQ",
+          "time_start": 0
+        },
+        {
+          "title": "Rust Nasıl Ortaya Çıktı?",
+          "thumbnail": "https://i.ytimg.com/vi/8UPIcHDcZ3M/hqdefault_42866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAXgvn1gwndau7CojMXbj5J3XEGpg",
+          "time_start": 39
+        },
+        {
+          "title": "Bellek Sorunları Neden Çökmelere Yol Açar?",
+          "thumbnail": "https://i.ytimg.com/vi/8UPIcHDcZ3M/hqdefault_109900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBV1hlVpTXB253oHgvKnGXXzXODag",
+          "time_start": 80
+        },
+        {
+          "title": "Çöp Toplayıcı (Garbage Collector) Problemi",
+          "thumbnail": "https://i.ytimg.com/vi/8UPIcHDcZ3M/hqdefault_136833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAQeMlqNkEbmJnoFd6FB5YNbsTYDg",
+          "time_start": 116
+        },
+        {
+          "title": "Rust Belleği Nasıl Yönetiyor?",
+          "thumbnail": "https://i.ytimg.com/vi/8UPIcHDcZ3M/hqdefault_166800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCrf9Z28vaC-OFMTPf5PKXs_n0VhA",
+          "time_start": 163
+        },
+        {
+          "title": "Copilot Yanıt Süresi Nasıl 292 ms'ye Düştü?",
+          "thumbnail": "https://i.ytimg.com/vi/8UPIcHDcZ3M/hqdefault_217800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCStC8NK1d9DAfK3QH6szLMH8d2uQ",
+          "time_start": 188
+        },
+        {
+          "title": "Geliştiriciler Rust'ı Neden Çok Seviyor?",
+          "thumbnail": "https://i.ytimg.com/vi/8UPIcHDcZ3M/hqdefault_253833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC0rA16jz4fK3rNU2zWwKD6xKQs1A",
+          "time_start": 233
+        },
+        {
+          "title": "Rust ve Yapay Zeka Ajanları",
+          "thumbnail": "https://i.ytimg.com/vi/8UPIcHDcZ3M/hqdefault_284700.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAnlQnFHIoWT7nAJNWAMf7OJfrSlg",
+          "time_start": 260
+        },
+        {
+          "title": "Python Aslında Rust Üzerinde mi Çalışıyor?",
+          "thumbnail": "https://i.ytimg.com/vi/8UPIcHDcZ3M/hqdefault_313200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCNM9HB0YmdESDur5WedWoYv9NNSQ",
+          "time_start": 289
+        },
+        {
+          "title": "GPU Üzerinde Rust ve Kapanış",
+          "thumbnail": "https://i.ytimg.com/vi/8UPIcHDcZ3M/hqdefault_328166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBqggOwsJ4gccpzcYLIGiQ0PcSxFA",
+          "time_start": 326
+        }
+      ]
+    },
+    {
+      "position_on_page": 25,
+      "title": "Rust Programming Course for Beginners - Tutorial",
+      "link": "https://www.youtube.com/watch?v=MsocPEZBd-M",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=MsocPEZBd-M",
+      "video_id": "MsocPEZBd-M",
+      "channel": {
+        "name": "freeCodeCamp.org",
+        "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+        "link": "https://www.youtube.com/@freecodecamp",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lGRc-05M2OoE1ejQdxeFhyP7OkJg9h4Y-7CK_5je3QqFI=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5 yıl önce",
+      "views": 372186,
+      "length": "1:25:37",
+      "description": "Learn the Rust programming language in this course for beginners. ✏️ Shaun Hamilton created this course. Rust Template ...",
+      "extensions": [
+        "Altyazılar"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/MsocPEZBd-M/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgif7JiNBhjg6gQg4KgB&rs=AOn4CLDrtwSeFyP1gUV6QcVgs8SaehCvNg",
+        "rich": "https://i.ytimg.com/an_webp/MsocPEZBd-M/mqdefault_6s.webp?du=3000&sqp=CIGB9NgG&rs=AOn4CLDAu4RhLq4vQZhdlkw4yTI9g2a74Q"
+      },
+      "chapters": [
+        {
+          "title": "Course Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_29066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCxwhg0hDHUXiahHQ1-tuh4D54cIA",
+          "time_start": 0
+        },
+        {
+          "title": "Rust Overview",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_87300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAEOA_32jzdBe7SLIB7OoResTNDOQ",
+          "time_start": 76
+        },
+        {
+          "title": "Initialising the CLI Calculator",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_120233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAy6KoyYoPllX1WzS_BBdHIavk-lw",
+          "time_start": 120
+        },
+        {
+          "title": "Handling Environment Arguments",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_265266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCKpIcwAC0km3RC5mm2ZLenuEXMsQ",
+          "time_start": 265
+        },
+        {
+          "title": "Understanding the nth Method",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_554833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDueyHYLbrPsaEsRypQ93rSLc9ixQ",
+          "time_start": 540
+        },
+        {
+          "title": "Parsing Strings into Floats",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_972200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBH2fsHAnjksl7lfGTJTNt4o60Sbw",
+          "time_start": 960
+        },
+        {
+          "title": "Declaring a Function",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1106166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBALGFBQ6bhYlh96TJ0ePi-J949OA",
+          "time_start": 1085
+        },
+        {
+          "title": "If Statements",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1138266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA_Qyz11F0f1eTlhFEO3fl73UqfXA",
+          "time_start": 1110
+        },
+        {
+          "title": "Implicit Returns",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1284166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC6IVi0aoo13d7u-Aol38deuUv6MQ",
+          "time_start": 1280
+        },
+        {
+          "title": "Parsing String into Char",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1360100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBGfzQQNX7rRV5zPMUDoOfceY4KKQ",
+          "time_start": 1345
+        },
+        {
+          "title": "Formatting Output",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1402166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAIXw3cJk-7VMZFZMQYuRR-YCVO3w",
+          "time_start": 1400
+        },
+        {
+          "title": "Match Control Flow",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1543033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBXKpPeyhTIS6vBfwVHoe6rRM8LOw",
+          "time_start": 1520
+        },
+        {
+          "title": "Panicking!",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1649000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAq9slJ53IQO-Q6-n2nPlX5p9PWKw",
+          "time_start": 1625
+        },
+        {
+          "title": "Building a Release",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1714000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBjLJu8bcYKk5cKvj0OMIfKDuU7zQ",
+          "time_start": 1710
+        },
+        {
+          "title": "Initialising the Image Combiner",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1798933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBmx57r2pwcwuN4OCwEyBY34XxdFA",
+          "time_start": 1770
+        },
+        {
+          "title": "Creating Args Module",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1800033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCQtk8rNQQ6WE_cWwFr2suFkkWkjQ",
+          "time_start": 1800
+        },
+        {
+          "title": "Structs",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1894033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLChuHFVi5zCryimuauAcl_vrBhxdg",
+          "time_start": 1868
+        },
+        {
+          "title": "Declaring the New Module",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_1950000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBrsvMDZutTrB-n66NaFhoUUQB8EA",
+          "time_start": 1950
+        },
+        {
+          "title": "Private vs Public",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2000966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCCpaDvthCM6emHNSGQPz87ntK6wQ",
+          "time_start": 2000
+        },
+        {
+          "title": "Implementing the New Function",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2097800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC5tyUvtCoVu48M9jwfrsKZBXyTJA",
+          "time_start": 2070
+        },
+        {
+          "title": "Deriving the Debug Trait",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2226766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBqlSBi-pSvAKXZiItZLsEdfi32QA",
+          "time_start": 2200
+        },
+        {
+          "title": "Using get_nth_arg in Struct",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2289833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDjvn0iFqj1YpZ9qeNUBeWZJ_6XQQ",
+          "time_start": 2260
+        },
+        {
+          "title": "External Crates",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2347200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAxeYA3nTwVLcHY8bfZW9NV4O4lkA",
+          "time_start": 2337
+        },
+        {
+          "title": "Decoding Images",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2419266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBZ0HI0afQ6RtL0pgEnXYP7tDK3GA",
+          "time_start": 2392
+        },
+        {
+          "title": "Destructuring Tuples",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2600133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAHChAPGcaKTmJxrL8XrgG5NScxGQ",
+          "time_start": 2595
+        },
+        {
+          "title": "Importing Missing Types",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2644100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCjZ-FBjHEke1ufd4gaQZtM3eRD2A",
+          "time_start": 2636
+        },
+        {
+          "title": "Handling Format Errors with Result",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2696200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC9P7MikdWIjWmnVh0ZRkkHBsGDJA",
+          "time_start": 2675
+        },
+        {
+          "title": "Enums",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2776066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAuqh2e_qwIjBrAYg0dfmhxm_6G8w",
+          "time_start": 2760
+        },
+        {
+          "title": "Resizing Images",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_2840033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAv9RlRY-qf0W7mO00h4pa27d7A_g",
+          "time_start": 2840
+        },
+        {
+          "title": "FloatingImage Struct",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_3303966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB6ZF8ZlTtZtnvMfeikw--3epDXlQ",
+          "time_start": 3300
+        },
+        {
+          "title": "Buffers with Vecs",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_3395966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBC0_E5rpw5fE3HxifZpcH0xxaFJg",
+          "time_start": 3395
+        },
+        {
+          "title": "TryInto Conversions",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_3521900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD71h2xeCSGwmumAo3nOigMblAOSw",
+          "time_start": 3495
+        },
+        {
+          "title": "Deriving Debug for Enums",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_3635000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDvEgUjD-RW62C3vGraOkT_NugBqQ",
+          "time_start": 3605
+        },
+        {
+          "title": "Running the Code with Images",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_3665866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCd2uB7dNxLUKTYPUa5uRV3Ass1sw",
+          "time_start": 3640
+        },
+        {
+          "title": "Combining the Image Pixels",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_3756933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD8Pam8pNhVvu3WLu8KFbMgzTEU-w",
+          "time_start": 3745
+        },
+        {
+          "title": "Understanding Borrows and References",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_4287833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBPFGIvPDQ8qAMn2j0DFpBNLVBXPQ",
+          "time_start": 4280
+        },
+        {
+          "title": "Creating Methods",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_4337733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA0_zOjlCbn4MJjmiwtJ2ocrvQ7rA",
+          "time_start": 4335
+        },
+        {
+          "title": "Error Propagation",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_4525800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC9imhujgL-bgI5EEdRUhSgRkuy3A",
+          "time_start": 4520
+        },
+        {
+          "title": "Saving the New Image",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_4569266.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCed-pM8pcaT43KjYIuthE-fK9A7w",
+          "time_start": 4553
+        },
+        {
+          "title": "Using the Image Combiner",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_4651233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDyRvyICLJU6uJIQ7DRjVWn1a-TSw",
+          "time_start": 4650
+        },
+        {
+          "title": "Better Error Handling",
+          "thumbnail": "https://i.ytimg.com/vi/MsocPEZBd-M/hqdefault_4714100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAODfsyQbqUdHUNThLmatXp3r_vGQ",
+          "time_start": 4700
+        }
+      ]
+    },
+    {
+      "position_on_page": 27,
+      "title": "Rust Programlama Diline Derinlemesine Bakış (Podcast)",
+      "link": "https://www.youtube.com/watch?v=701rSgVpsn4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=701rSgVpsn4",
+      "video_id": "701rSgVpsn4",
+      "channel": {
+        "name": "S0L!D",
+        "channel_id": "UCcCALdovQ71KMtGLngghmLw",
+        "link": "https://www.youtube.com/@solidcodes",
+        "thumbnail": "https://yt3.ggpht.com/dlH8Ktk1m00xfYcxvFJ4s9Jx1MR9KIAEpiILHy1aXhKu-xWhFTkoObyRhk2kZrxnCq9rehOCPA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 691,
+      "length": "6:20",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/701rSgVpsn4/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhiIGUoSjAP&rs=AOn4CLCaXJSUuUTGGdMqeFkHi1Q98AQQSg"
+      }
+    },
+    {
+      "position_on_page": 28,
+      "title": "Herkes Yapay Zeka İçin Rust’a Geçiyor. Siz Hemen Geçmeyin.",
+      "link": "https://www.youtube.com/watch?v=1uSFp3sylm4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=1uSFp3sylm4",
+      "video_id": "1uSFp3sylm4",
+      "channel": {
+        "name": "Avenox",
+        "channel_id": "UCHnYG8F-N7mhzFrJ22iEdJg",
+        "link": "https://www.youtube.com/@Avenoxai",
+        "thumbnail": "https://yt3.ggpht.com/AAQPQgj7jLn5hjeea-gzYEwiFulXnhRVdBfABKyoHN0S4xCLdnQvWMuo5w8Fb0NOxNU7Lixg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 ay önce",
+      "views": 47362,
+      "length": "7:34",
+      "description": "Yapay zeka için herkes Rust'a geçiyor: Bun, GitHub Copilot ve Anthropic kodlarını Rust'a taşıyor. Peki siz de geçmeli misiniz?",
+      "extensions": [
+        "Altyazılar"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/1uSFp3sylm4/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiuntPXBhjg6gQg4KgB&rs=AOn4CLCwsMYXRYiEAKOVokceC17Z3Nm5yA",
+        "rich": "https://i.ytimg.com/an_webp/1uSFp3sylm4/mqdefault_6s.webp?du=3000&sqp=CPyh9NgG&rs=AOn4CLDlJ11j51HUUT4P7RCUeE5moazkQQ"
+      },
+      "chapters": [
+        {
+          "title": "Herkes Rust'a mı geçiyor?",
+          "thumbnail": "https://i.ytimg.com/vi/1uSFp3sylm4/hqdefault_2000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAdI6IvUHvynQx8eDc3KLgm03SSPw",
+          "time_start": 0
+        },
+        {
+          "title": "Rust neden bu kadar seviliyor?",
+          "thumbnail": "https://i.ytimg.com/vi/1uSFp3sylm4/hqdefault_57833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBOXlaHrnQFHfWIQzutuZsUcL644w",
+          "time_start": 48
+        },
+        {
+          "title": "Neden şimdi? Derleyici agent'ın hakemi ve benim Solana anım",
+          "thumbnail": "https://i.ytimg.com/vi/1uSFp3sylm4/hqdefault_90800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCvDKdPUZSjdBf4yFF9y5layFDqGA",
+          "time_start": 79
+        },
+        {
+          "title": "Geri bildirim döngüsü: 3'te 2'den %13'e",
+          "thumbnail": "https://i.ytimg.com/vi/1uSFp3sylm4/hqdefault_166833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAxJXhFU4vn-AFtwHqDkFN4Rnesug",
+          "time_start": 153
+        },
+        {
+          "title": "Baştan yazmak artık ucuz: Bun ve Anthropic",
+          "thumbnail": "https://i.ytimg.com/vi/1uSFp3sylm4/hqdefault_234733.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCb_BkD4m8yQpIePlaiLZKzJoaXFg",
+          "time_start": 206
+        },
+        {
+          "title": "Neden abartmamalı? Bun'da HTTP +%4,8, AWS'de 75.000 ajan",
+          "thumbnail": "https://i.ytimg.com/vi/1uSFp3sylm4/hqdefault_250833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBbTXGdwCacldFicy6U3eb5SSPbXw",
+          "time_start": 239
+        },
+        {
+          "title": "Darboğaz dilde değil: TypeScript neden Go'yu seçti?",
+          "thumbnail": "https://i.ytimg.com/vi/1uSFp3sylm4/hqdefault_289166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD9IQbM8jzy3GZcdYwxm5gSN9tlYg",
+          "time_start": 282
+        },
+        {
+          "title": "Kimsenin okumadığı kod ve viral Rust vitrini",
+          "thumbnail": "https://i.ytimg.com/vi/1uSFp3sylm4/hqdefault_349133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD2S8GgsmOMGU5paVgUpTqL5I4X3Q",
+          "time_start": 332
+        },
+        {
+          "title": "Ne zaman geçmeli? Önce ölçün",
+          "thumbnail": "https://i.ytimg.com/vi/1uSFp3sylm4/hqdefault_390100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAgi5-_QkS_uHL8Tc3D8rSprGcQ_w",
+          "time_start": 370
+        }
+      ]
+    },
+    {
+      "position_on_page": 29,
+      "title": "Rust in 100 Seconds",
+      "link": "https://www.youtube.com/watch?v=5C_HPTJg5ek",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=5C_HPTJg5ek",
+      "video_id": "5C_HPTJg5ek",
+      "channel": {
+        "name": "Fireship",
+        "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+        "link": "https://www.youtube.com/@Fireship",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/3fPNbkf_xPyCleq77ZhcxyeorY97NtMHVNUbaAON_RBDH9ydL4hJkjxC8x_4mpuopkB8oI7Ct6Y=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5 yıl önce",
+      "views": 2745905,
+      "length": "2:29",
+      "description": "Rust is a memory-safe compiled programming language for building high-performance systems. It has the simplicity of high-level ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/5C_HPTJg5ek/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgipzZaLBhjg6gQg4KgB&rs=AOn4CLCOK6kTOSpZKtS5OLG423qjIHKbvQ",
+        "rich": "https://i.ytimg.com/an_webp/5C_HPTJg5ek/mqdefault_6s.webp?du=3000&sqp=CIzy89gG&rs=AOn4CLDrykypxM189-p-OIbn_lLSVO5GMg"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to Rust",
+          "thumbnail": "https://i.ytimg.com/vi/5C_HPTJg5ek/hqdefault_5933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCMZ8HzXHkbhqVKPtfG4BydZPgRjg",
+          "time_start": 0
+        },
+        {
+          "title": "Memory management concepts",
+          "thumbnail": "https://i.ytimg.com/vi/5C_HPTJg5ek/hqdefault_41933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAjf1_hGaYrvLEY9C3JhFPfABjVXQ",
+          "time_start": 30
+        },
+        {
+          "title": "Getting started with Cargo",
+          "thumbnail": "https://i.ytimg.com/vi/5C_HPTJg5ek/hqdefault_93933.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDHmQ27JPKe2rkHIxfltjySsnV_yA",
+          "time_start": 88
+        },
+        {
+          "title": "Standard library and build",
+          "thumbnail": "https://i.ytimg.com/vi/5C_HPTJg5ek/hqdefault_147000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDenIHXKoSwKQgDbevJVTz-JT4IBw",
+          "time_start": 121
+        }
+      ]
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 3,
+      "title": "Birlikte Rust Öğrenelim",
+      "link": "https://www.youtube.com/playlist?list=PLY-17mI_rla4zcAQtUsolk6G5bfbQAdYZ",
+      "channel": {
+        "name": "Burak Selim Senyurt",
+        "channel_id": "UCLcoIIMHtqMzGXpeJnfo6TQ",
+        "link": "https://www.youtube.com/@burakselimsenyurt"
+      },
+      "videos": [
+        {
+          "title": "Birlikte Rust Öğrenelim - 00 - Hello World ve Temel Veri Türleri",
+          "length": "41:49",
+          "link": "https://www.youtube.com/watch?v=Wbari5BrGjU&list=PLY-17mI_rla4zcAQtUsolk6G5bfbQAdYZ&pp=0gcJCSQF0aJEHMZM"
+        },
+        {
+          "title": "Birlikte Rust Öğrenelim - 01 - Vektör Veri Yapısı",
+          "length": "20:58",
+          "link": "https://www.youtube.com/watch?v=-ir62dFtAGY&list=PLY-17mI_rla4zcAQtUsolk6G5bfbQAdYZ"
+        }
+      ],
+      "video_count": 30,
+      "thumbnail": "https://i.ytimg.com/vi/Wbari5BrGjU/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLClOHFq0qQIVoHO_BfYI1ftpoS4mQ"
+    },
+    {
+      "position_on_page": 6,
+      "title": "Rust Eğitimi (Sıfırdan İleri Seviye) | 2026 Güncel",
+      "link": "https://www.youtube.com/playlist?list=PLZ4fVE5NzYHcGmLCY8QDZzidRA_t3yNWd",
+      "channel": {
+        "name": "Kod Akademi - Java & C++ & Python & JavaFX & Rust",
+        "channel_id": "UC-v9bEF_NTr5SkL3esMUjpw",
+        "link": "https://www.youtube.com/@KodAkademi-i6n"
+      },
+      "videos": [
+        {
+          "title": "Rust Kurulumu ve RustRover Kurulumu - İlk Proje (2026)",
+          "length": "5:45",
+          "link": "https://www.youtube.com/watch?v=ZS42mafnsGU&list=PLZ4fVE5NzYHcGmLCY8QDZzidRA_t3yNWd&pp=0gcJCSQF0aJEHMZM"
+        },
+        {
+          "title": "Rust Programlama - Değişkenler, Immutable & Mutable, println! Kullanımı",
+          "length": "7:43",
+          "link": "https://www.youtube.com/watch?v=dq4gZDNM_Sg&list=PLZ4fVE5NzYHcGmLCY8QDZzidRA_t3yNWd"
+        }
+      ],
+      "video_count": 9,
+      "thumbnail": "https://i.ytimg.com/vi/ZS42mafnsGU/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA2AARPGLgCxp0CHF7WYRGgQ5Rk7A"
+    },
+    {
+      "position_on_page": 8,
+      "title": "Rust Programlama Dili",
+      "link": "https://www.youtube.com/playlist?list=PLY-17mI_rla6GsC51G5qz0FTBz_uCrY6S",
+      "channel": {
+        "name": "Burak Selim Senyurt",
+        "channel_id": "UCLcoIIMHtqMzGXpeJnfo6TQ",
+        "link": "https://www.youtube.com/@burakselimsenyurt"
+      },
+      "videos": [
+        {
+          "title": "Rust Programlama Dili için \"Hello World\" - [Deneysel]",
+          "length": "1:02:38",
+          "link": "https://www.youtube.com/watch?v=qbiAfQFNrUk&list=PLY-17mI_rla6GsC51G5qz0FTBz_uCrY6S&pp=0gcJCSQF0aJEHMZM"
+        },
+        {
+          "title": "Rust ile Oyun Programlama",
+          "length": "25:55",
+          "link": "https://www.youtube.com/watch?v=SzRhwliRXIU&list=PLY-17mI_rla6GsC51G5qz0FTBz_uCrY6S"
+        }
+      ],
+      "video_count": 13,
+      "thumbnail": "https://i.ytimg.com/vi/qbiAfQFNrUk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC-SC0BZZwWrfvN7ayCcLi5qp37LQ"
+    },
+    {
+      "position_on_page": 9,
+      "title": "Rust Programlama Dili Dersleri",
+      "link": "https://www.youtube.com/playlist?list=PLgvWD2scL860_6ppZQS6i86vQuX_5wV2-",
+      "channel": {
+        "name": "Eydi Gözeneli",
+        "channel_id": "UCcdZHyvvsaEzMMznNs3thow",
+        "link": "https://www.youtube.com/@eydigozeneli"
+      },
+      "videos": [
+        {
+          "title": "Rust-Lang Türkiye Topluluğu Tanıtımı",
+          "length": "12:11",
+          "link": "https://www.youtube.com/watch?v=yQgax2NipHY&list=PLgvWD2scL860_6ppZQS6i86vQuX_5wV2-"
+        },
+        {
+          "title": "Rust Programlama Dersleri 0 - rust ortam kurulumu | windows & linux & macos",
+          "length": "10:14",
+          "link": "https://www.youtube.com/watch?v=Mb4yoxxRODI&list=PLgvWD2scL860_6ppZQS6i86vQuX_5wV2-"
+        }
+      ],
+      "video_count": 72,
+      "thumbnail": "https://i.ytimg.com/vi/yQgax2NipHY/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDhVGjbZCZto1zuftnX7IYn9gZL-g"
+    },
+    {
+      "position_on_page": 10,
+      "title": "Rust Programlama Dili Dersleri",
+      "link": "https://www.youtube.com/playlist?list=PLKcZzS5KRROJ-Ts1Yf02O_5k4s37R8IUy",
+      "channel": {
+        "name": "Mehmet E",
+        "channel_id": "UCdXsV4TfCNmLvDbURH94yEw",
+        "link": "https://www.youtube.com/@mehmete13"
+      },
+      "videos": [
+        {
+          "title": "Rust Programlama Dili - BTreeMap",
+          "length": "1:10:58",
+          "link": "https://www.youtube.com/watch?v=hNwQ_o7-e6c&list=PLKcZzS5KRROJ-Ts1Yf02O_5k4s37R8IUy&pp=0gcJCSQF0aJEHMZM"
+        },
+        {
+          "title": "Rust Programlama Dili - LazyLock,  OnceLock",
+          "length": "57:15",
+          "link": "https://www.youtube.com/watch?v=VgTW12IwvtM&list=PLKcZzS5KRROJ-Ts1Yf02O_5k4s37R8IUy&pp=0gcJCSQF0aJEHMZM"
+        }
+      ],
+      "video_count": 39,
+      "thumbnail": "https://i.ytimg.com/vi/hNwQ_o7-e6c/hq720.jpg?sqp=-oaymwExCNAFEJQDSFryq4qpAyMIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYZSBlKGUwDw==&rs=AOn4CLAwYzDZyaifb7J_Vq97B_udC95zqA"
+    },
+    {
+      "position_on_page": 23,
+      "title": "Rust Programming Tutorial 🦀",
+      "link": "https://www.youtube.com/playlist?list=PLDbRgZ0OOEpUkWDGqp91ODn0dk7LPBAUL",
+      "channel": {
+        "name": "Trevor Sullivan",
+        "channel_id": "UCGpJOTbsdZH_sBxihz6p_wg",
+        "link": "https://www.youtube.com/@TrevorSullivan"
+      },
+      "videos": [
+        {
+          "title": "Install the Rust Toolchain on an Ubuntu Linux Server 🦀",
+          "length": "30:11",
+          "link": "https://www.youtube.com/watch?v=lTjGt17bQ3k&list=PLDbRgZ0OOEpUkWDGqp91ODn0dk7LPBAUL"
+        },
+        {
+          "title": "Beginner's Guide to Rust Data Types and Variables 🦀",
+          "length": "26:12",
+          "link": "https://www.youtube.com/watch?v=MJrBLTHJPCo&list=PLDbRgZ0OOEpUkWDGqp91ODn0dk7LPBAUL"
+        }
+      ],
+      "video_count": 40,
+      "thumbnail": "https://i.ytimg.com/vi/lTjGt17bQ3k/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDO0ZG8hdWNufS-_U80eUeBdk_I1g"
+    },
+    {
+      "position_on_page": 26,
+      "title": "Rust Crash Course Tutorial for Beginners",
+      "link": "https://www.youtube.com/playlist?list=PLPoSdR46FgI412aItyJhj2bF66cudB6Qs",
+      "channel": {
+        "name": "Francesco Ciulla",
+        "channel_id": "UCBRxDSTfr2aJVODDh4WG_7g",
+        "link": "https://www.youtube.com/@francescociulla"
+      },
+      "videos": [
+        {
+          "title": "Rust Installation, Hello World, Hello Cargo -  Full Crash Rust Tutorial for Beginners",
+          "length": "17:14",
+          "link": "https://www.youtube.com/watch?v=R33h77nrMqc&list=PLPoSdR46FgI412aItyJhj2bF66cudB6Qs&pp=0gcJCSQF0aJEHMZM"
+        },
+        {
+          "title": "Variables, Shadowing, Constants in Rust -  Full Crash Rust Tutorial for Beginners",
+          "length": "8:53",
+          "link": "https://www.youtube.com/watch?v=6Ag0MZUlvBE&list=PLPoSdR46FgI412aItyJhj2bF66cudB6Qs"
+        }
+      ],
+      "video_count": 54,
+      "thumbnail": "https://i.ytimg.com/vi/R33h77nrMqc/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBFoxcCQbjlLSJY9ZPrRLYC_zmpfg"
+    }
+  ],
+  "shorts_results": [
+    {
+      "position_on_page": 11,
+      "shorts": [
+        {
+          "title": "\"Rust Programlama Dili Eğitimi\" BTK Akademi'de Ücretsiz",
+          "link": "https://www.youtube.com/shorts/9oZue0gygy4",
+          "thumbnail": "https://i.ytimg.com/vi/9oZue0gygy4/frame0.jpg",
+          "views_original": "4,2 B görüntüleme",
+          "views": 4200,
+          "video_id": "9oZue0gygy4"
+        },
+        {
+          "title": "Install Rust & Run Your First Program in 3 Minutes",
+          "link": "https://www.youtube.com/shorts/QMjLbGmtHJI",
+          "thumbnail": "https://i.ytimg.com/vi/QMjLbGmtHJI/frame0.jpg",
+          "views_original": "116 görüntüleme",
+          "views": 116,
+          "video_id": "QMjLbGmtHJI"
+        },
+        {
+          "title": "Hız ve Güvenlik Bir Arada: Rust Programlama Dili Nedir?",
+          "link": "https://www.youtube.com/shorts/1wD_t_HrOXQ",
+          "thumbnail": "https://i.ytimg.com/vi/1wD_t_HrOXQ/frame0.jpg",
+          "views_original": "2,4 B görüntüleme",
+          "views": 2400,
+          "video_id": "1wD_t_HrOXQ"
+        },
+        {
+          "title": "Rust #25: Type Inference | Rust Code Bytes",
+          "link": "https://www.youtube.com/shorts/uEo7Lj9x92E",
+          "thumbnail": "https://i.ytimg.com/vi/uEo7Lj9x92E/frame0.jpg",
+          "views_original": "81 görüntüleme",
+          "views": 81,
+          "video_id": "uEo7Lj9x92E"
+        },
+        {
+          "title": "Rust: AI ve Python katmanlarında nasıl kullanılıyor?",
+          "link": "https://www.youtube.com/shorts/ACqdhl2dhZM",
+          "thumbnail": "https://i.ytimg.com/vi/ACqdhl2dhZM/frame0.jpg",
+          "views_original": "1 B görüntüleme",
+          "views": 1000,
+          "video_id": "ACqdhl2dhZM"
+        }
+      ]
+    },
+    {
+      "position_on_page": 12,
+      "shorts": [
+        {
+          "title": "Rust Programlama Dili Nedir? #rust #rustprogramming #programlama #yazılım #yazılımcı #kodlama",
+          "link": "https://www.youtube.com/shorts/eb44YFNpj6Y",
+          "thumbnail": "https://i.ytimg.com/vi/eb44YFNpj6Y/frame0.jpg",
+          "views_original": "2,8 B görüntüleme",
+          "views": 2800,
+          "video_id": "eb44YFNpj6Y"
+        },
+        {
+          "title": "Rust Programlama Dili Nasıl Ortaya Çıktı? #rust #programlama #yazılım #yazılımcı #kodlama",
+          "link": "https://www.youtube.com/shorts/MLHQPnvslXQ",
+          "thumbnail": "https://i.ytimg.com/vi/MLHQPnvslXQ/frame0.jpg",
+          "views_original": "2,7 B görüntüleme",
+          "views": 2700,
+          "video_id": "MLHQPnvslXQ"
+        },
+        {
+          "title": "Rust kurulumu ve bat (cat yerine) #rust #rust-lang #bat #cargo",
+          "link": "https://www.youtube.com/shorts/CBG-7ZzD6uQ",
+          "thumbnail": "https://i.ytimg.com/vi/CBG-7ZzD6uQ/frame0.jpg",
+          "views_original": "905 görüntüleme",
+          "views": 905,
+          "video_id": "CBG-7ZzD6uQ"
+        },
+        {
+          "title": "Rust Programlama Dili İlk Projemiz #rust #programlama #yazılım #yazılımcı #kodlama",
+          "link": "https://www.youtube.com/shorts/eBfscs1T39I",
+          "thumbnail": "https://i.ytimg.com/vi/eBfscs1T39I/frame0.jpg",
+          "views_original": "682 görüntüleme",
+          "views": 682,
+          "video_id": "eBfscs1T39I"
+        },
+        {
+          "title": "Rust Programlama Temel Özellikleri #rust #rustprogramming #programlama #yazılım #yazılımcı #kodlama",
+          "link": "https://www.youtube.com/shorts/Xo8EHjaDKdM",
+          "thumbnail": "https://i.ytimg.com/vi/Xo8EHjaDKdM/frame0.jpg",
+          "views_original": "871 görüntüleme",
+          "views": 871,
+          "video_id": "Xo8EHjaDKdM"
+        }
+      ]
+    },
+    {
+      "position_on_page": 14,
+      "shorts": [
+        {
+          "title": "Rust ama 60 Saniyede #rust #rustlang  #programming #coding",
+          "link": "https://www.youtube.com/shorts/f2tqo5F0aMA",
+          "thumbnail": "https://i.ytimg.com/vi/f2tqo5F0aMA/frame0.jpg",
+          "views_original": "61 B görüntüleme",
+          "views": 61000,
+          "video_id": "f2tqo5F0aMA"
+        },
+        {
+          "title": "Web dev'e girmeyin, C, C++, Rust öğrenin #embedded",
+          "link": "https://www.youtube.com/shorts/SrxjW5J5fm0",
+          "thumbnail": "https://i.ytimg.com/vi/SrxjW5J5fm0/frame0.jpg",
+          "views_original": "37 B görüntüleme",
+          "views": 37000,
+          "video_id": "SrxjW5J5fm0"
+        },
+        {
+          "title": "Rust Anything ile neler yapabilirsin?",
+          "link": "https://www.youtube.com/shorts/kvE57-W-3t0",
+          "thumbnail": "https://i.ytimg.com/vi/kvE57-W-3t0/frame0.jpg",
+          "views_original": "5,6 B görüntüleme",
+          "views": 5600,
+          "video_id": "kvE57-W-3t0"
+        },
+        {
+          "title": "Yazılım dünyasında yıllardır süren o büyük tartışma nihayet bitti mi?",
+          "link": "https://www.youtube.com/shorts/TuRAQVcI_As",
+          "thumbnail": "https://i.ytimg.com/vi/TuRAQVcI_As/frame0.jpg",
+          "views_original": "529 görüntüleme",
+          "views": 529,
+          "video_id": "TuRAQVcI_As"
+        },
+        {
+          "title": "Rust: AI ve Python katmanlarında nasıl kullanılıyor?",
+          "link": "https://www.youtube.com/shorts/ACqdhl2dhZM",
+          "thumbnail": "https://i.ytimg.com/vi/ACqdhl2dhZM/frame0.jpg",
+          "views_original": "1 B görüntüleme",
+          "views": 1000,
+          "video_id": "ACqdhl2dhZM"
+        }
+      ]
+    },
+    {
+      "position_on_page": 18,
+      "shorts": [
+        {
+          "title": "Rust in 60s: Install Rust + Run Your First Program (EP 1)",
+          "link": "https://www.youtube.com/shorts/v-bO_05rX5Q",
+          "thumbnail": "https://i.ytimg.com/vi/v-bO_05rX5Q/frame0.jpg",
+          "views_original": "233 görüntüleme",
+          "views": 233,
+          "video_id": "v-bO_05rX5Q"
+        },
+        {
+          "title": "Rust Programlama Dili Nasıl Çalışır? #rust #programlama #yazılım #yazılımcı #kodlama",
+          "link": "https://www.youtube.com/shorts/X_T5HLNvRXo",
+          "thumbnail": "https://i.ytimg.com/vi/X_T5HLNvRXo/frame0.jpg",
+          "views_original": "2,6 B görüntüleme",
+          "views": 2600,
+          "video_id": "X_T5HLNvRXo"
+        },
+        {
+          "title": "Rust Syntax: Basic Types & File Structure for Solana",
+          "link": "https://www.youtube.com/shorts/2zqtGzx8paU",
+          "thumbnail": "https://i.ytimg.com/vi/2zqtGzx8paU/frame0.jpg",
+          "views_original": "42 görüntüleme",
+          "views": 42,
+          "video_id": "2zqtGzx8paU"
+        },
+        {
+          "title": "Rust #11: Floats, Bools & Chars | Rust Code Bytes",
+          "link": "https://www.youtube.com/shorts/uKkJ8nW3Uuw",
+          "thumbnail": "https://i.ytimg.com/vi/uKkJ8nW3Uuw/frame0.jpg",
+          "views_original": "184 görüntüleme",
+          "views": 184,
+          "video_id": "uKkJ8nW3Uuw"
+        },
+        {
+          "title": "Rust's Core Concepts in 3 Minutes #shorts #rust #rustlang #programming #coding #learntocode",
+          "link": "https://www.youtube.com/shorts/G9fKjsZDIR8",
+          "thumbnail": "https://i.ytimg.com/vi/G9fKjsZDIR8/frame0.jpg",
+          "views_original": "280 görüntüleme",
+          "views": 280,
+          "video_id": "G9fKjsZDIR8"
+        },
+        {
+          "title": "how to build your first kernel in rust",
+          "link": "https://www.youtube.com/shorts/qZx_HQiYVVs",
+          "thumbnail": "https://i.ytimg.com/vi/qZx_HQiYVVs/frame0.jpg",
+          "views_original": "1 B görüntüleme",
+          "views": 1000,
+          "video_id": "qZx_HQiYVVs"
+        },
+        {
+          "title": "Learn Rust Programming from Basics | if-else | #rustprogramming #shorts #rustlang @CodeasByteS",
+          "link": "https://www.youtube.com/shorts/CKI-aC0Pqh8",
+          "thumbnail": "https://i.ytimg.com/vi/CKI-aC0Pqh8/frame0.jpg",
+          "views_original": "130 görüntüleme",
+          "views": 130,
+          "video_id": "CKI-aC0Pqh8"
+        },
+        {
+          "title": "Rust in 30 Days: A Beginner's Learning Journey",
+          "link": "https://www.youtube.com/shorts/VThkh7yKGpU",
+          "thumbnail": "https://i.ytimg.com/vi/VThkh7yKGpU/frame0.jpg",
+          "views_original": "802 görüntüleme",
+          "views": 802,
+          "video_id": "VThkh7yKGpU"
+        },
+        {
+          "title": "Rust kurulumu ve bat (cat yerine) #rust #rust-lang #bat #cargo",
+          "link": "https://www.youtube.com/shorts/CBG-7ZzD6uQ",
+          "thumbnail": "https://i.ytimg.com/vi/CBG-7ZzD6uQ/frame0.jpg",
+          "views_original": "905 görüntüleme",
+          "views": 905,
+          "video_id": "CBG-7ZzD6uQ"
+        },
+        {
+          "title": "One Function to Rust: 5 Seconds → 42 Milliseconds",
+          "link": "https://www.youtube.com/shorts/82B-DKSKQ58",
+          "thumbnail": "https://i.ytimg.com/vi/82B-DKSKQ58/frame0.jpg",
+          "views_original": "69 görüntüleme",
+          "views": 69,
+          "video_id": "82B-DKSKQ58"
+        },
+        {
+          "title": "277 Lines of Rust: free Is Only a Comment | Rust vs C #2 #shorts",
+          "link": "https://www.youtube.com/shorts/kVZLGPqPZHQ",
+          "thumbnail": "https://i.ytimg.com/vi/kVZLGPqPZHQ/frame0.jpg",
+          "views_original": "65 görüntüleme",
+          "views": 65,
+          "video_id": "kVZLGPqPZHQ"
+        },
+        {
+          "title": "Rust let vs mut vs Shadowing in Under a Minute 🦀 #rust #programming #rustprogramming",
+          "link": "https://www.youtube.com/shorts/rkXiFaYWA84",
+          "thumbnail": "https://i.ytimg.com/vi/rkXiFaYWA84/frame0.jpg",
+          "views_original": "6 görüntüleme",
+          "views": 6,
+          "video_id": "rkXiFaYWA84"
+        },
+        {
+          "title": "Let's learning RUST programming in 2024.",
+          "link": "https://www.youtube.com/shorts/hHWcME1LAtI",
+          "thumbnail": "https://i.ytimg.com/vi/hHWcME1LAtI/frame0.jpg",
+          "views_original": "640 görüntüleme",
+          "views": 640,
+          "video_id": "hHWcME1LAtI"
+        },
+        {
+          "title": "Build a Free Local AI Coder in Rust (100% Offline)",
+          "link": "https://www.youtube.com/shorts/r1nreLtoK3c",
+          "thumbnail": "https://i.ytimg.com/vi/r1nreLtoK3c/frame0.jpg",
+          "views_original": "303 görüntüleme",
+          "views": 303,
+          "video_id": "r1nreLtoK3c"
+        },
+        {
+          "title": "Laravel Rust vs Go Readability (And AI Agents Writing Rust) #laravel #rust",
+          "link": "https://www.youtube.com/shorts/rDhwCuI-ebM",
+          "thumbnail": "https://i.ytimg.com/vi/rDhwCuI-ebM/frame0.jpg",
+          "views_original": "1 görüntüleme",
+          "views": 1,
+          "video_id": "rDhwCuI-ebM"
+        },
+        {
+          "title": "Python vs Rust in 60 Seconds: Speed vs Productivity #Python #Rust #Programming #SoftwareEngineering",
+          "link": "https://www.youtube.com/shorts/VnKB3Ch2h8o",
+          "thumbnail": "https://i.ytimg.com/vi/VnKB3Ch2h8o/frame0.jpg",
+          "views_original": "152 görüntüleme",
+          "views": 152,
+          "video_id": "VnKB3Ch2h8o"
+        },
+        {
+          "title": "rust module | modules 'part 4' | CodeLearning",
+          "link": "https://www.youtube.com/shorts/B2241rLILMA",
+          "thumbnail": "https://i.ytimg.com/vi/B2241rLILMA/frame0.jpg",
+          "views_original": "7 görüntüleme",
+          "views": 7,
+          "video_id": "B2241rLILMA"
+        },
+        {
+          "title": "Why Rust Dominates C++ & Python in 2026 #rust #coding #codeplus #programming #axum",
+          "link": "https://www.youtube.com/shorts/97YV7tbZ1Kw",
+          "thumbnail": "https://i.ytimg.com/vi/97YV7tbZ1Kw/frame0.jpg",
+          "views_original": "85 görüntüleme",
+          "views": 85,
+          "video_id": "97YV7tbZ1Kw"
+        },
+        {
+          "title": "Learn Rust with one Easy Trick",
+          "link": "https://www.youtube.com/shorts/-if38ssDN7c",
+          "thumbnail": "https://i.ytimg.com/vi/-if38ssDN7c/frame0.jpg",
+          "views_original": "413 B görüntüleme",
+          "views": 413000,
+          "video_id": "-if38ssDN7c"
+        },
+        {
+          "title": "Why Is Rust So Popular in AI? Rust Programming Explained",
+          "link": "https://www.youtube.com/shorts/FIwS7G8arJs",
+          "thumbnail": "https://i.ytimg.com/vi/FIwS7G8arJs/frame0.jpg",
+          "views_original": "5,3 B görüntüleme",
+          "views": 5300,
+          "video_id": "FIwS7G8arJs"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=Rust+programlama+e%C4%9Fitimi&gl=tr&hl=tr",
+    "next": "https://www.youtube.com/results?gl=tr&hl=tr&search_query=Rust%20programlama%20e%C4%9Fitimi&sp=SBSCAQtsZGZBRjhWcmF1a4IBIlBMWS0xN21JX3JsYTR6Y0FRdFVzb2xrNkc1YmZiUUFkWVqCAQszYmh1d2NuUWtBMIIBIlBMWjRmVkU1TnpZSGNHbUxDWThRRFp6aWRSQV90M3lOV2SCASJQTFktMTdtSV9ybGE2R3NDNTFHNXF6MEZUQnpfdUNyWTZTggEiUExndldEMnNjTDg2MF82cHBaUVM2aTg2dlF1WF81d1YyLYIBIlBMS2NaelM1S1JST0otVHMxWWYwMk9fNWs0czM3UjhJVXmCAQsweTZSS2lJazZjc4IBC3JRX0o5V0g2Q0drggELZ1hmZXhzUklaOUGCAQtCcFBFb1pXNUlpWYIBC19LT1I0ZUlJQmNzggELdFMxUEZsVG1wdVWCASJQTERiUmdaME9PRXBVa1dER3FwOTFPRG4wZGs3TFBCQVVMggELOFVQSWNIRGNaM02CAQtNc29jUEVaQmQtTYIBIlBMUG9TZFI0NkZnSTQxMmFJdHlKaGoyYkY2NmN1ZEI2UXOCAQs3MDFyU2dWcHNuNIIBCzF1U0ZwM3N5bG00ggELNUNfSFBUSmc1ZWuyAQYKBAgdEALqAQQIAhAZ",
+    "next_page_token": "SBSCAQtsZGZBRjhWcmF1a4IBIlBMWS0xN21JX3JsYTR6Y0FRdFVzb2xrNkc1YmZiUUFkWVqCAQszYmh1d2NuUWtBMIIBIlBMWjRmVkU1TnpZSGNHbUxDWThRRFp6aWRSQV90M3lOV2SCASJQTFktMTdtSV9ybGE2R3NDNTFHNXF6MEZUQnpfdUNyWTZTggEiUExndldEMnNjTDg2MF82cHBaUVM2aTg2dlF1WF81d1YyLYIBIlBMS2NaelM1S1JST0otVHMxWWYwMk9fNWs0czM3UjhJVXmCAQsweTZSS2lJazZjc4IBC3JRX0o5V0g2Q0drggELZ1hmZXhzUklaOUGCAQtCcFBFb1pXNUlpWYIBC19LT1I0ZUlJQmNzggELdFMxUEZsVG1wdVWCASJQTERiUmdaME9PRXBVa1dER3FwOTFPRG4wZGs3TFBCQVVMggELOFVQSWNIRGNaM02CAQtNc29jUEVaQmQtTYIBIlBMUG9TZFI0NkZnSTQxMmFJdHlKaGoyYkY2NmN1ZEI2UXOCAQs3MDFyU2dWcHNuNIIBCzF1U0ZwM3N5bG00ggELNUNfSFBUSmc1ZWuyAQYKBAgdEALqAQQIAhAZ"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=Rust+programlama+e%C4%9Fitimi",
+    "next": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=Rust+programlama+e%C4%9Fitimi&sp=SBSCAQtsZGZBRjhWcmF1a4IBIlBMWS0xN21JX3JsYTR6Y0FRdFVzb2xrNkc1YmZiUUFkWVqCAQszYmh1d2NuUWtBMIIBIlBMWjRmVkU1TnpZSGNHbUxDWThRRFp6aWRSQV90M3lOV2SCASJQTFktMTdtSV9ybGE2R3NDNTFHNXF6MEZUQnpfdUNyWTZTggEiUExndldEMnNjTDg2MF82cHBaUVM2aTg2dlF1WF81d1YyLYIBIlBMS2NaelM1S1JST0otVHMxWWYwMk9fNWs0czM3UjhJVXmCAQsweTZSS2lJazZjc4IBC3JRX0o5V0g2Q0drggELZ1hmZXhzUklaOUGCAQtCcFBFb1pXNUlpWYIBC19LT1I0ZUlJQmNzggELdFMxUEZsVG1wdVWCASJQTERiUmdaME9PRXBVa1dER3FwOTFPRG4wZGs3TFBCQVVMggELOFVQSWNIRGNaM02CAQtNc29jUEVaQmQtTYIBIlBMUG9TZFI0NkZnSTQxMmFJdHlKaGoyYkY2NmN1ZEI2UXOCAQs3MDFyU2dWcHNuNIIBCzF1U0ZwM3N5bG00ggELNUNfSFBUSmc1ZWuyAQYKBAgdEALqAQQIAhAZ",
+    "next_page_token": "SBSCAQtsZGZBRjhWcmF1a4IBIlBMWS0xN21JX3JsYTR6Y0FRdFVzb2xrNkc1YmZiUUFkWVqCAQszYmh1d2NuUWtBMIIBIlBMWjRmVkU1TnpZSGNHbUxDWThRRFp6aWRSQV90M3lOV2SCASJQTFktMTdtSV9ybGE2R3NDNTFHNXF6MEZUQnpfdUNyWTZTggEiUExndldEMnNjTDg2MF82cHBaUVM2aTg2dlF1WF81d1YyLYIBIlBMS2NaelM1S1JST0otVHMxWWYwMk9fNWs0czM3UjhJVXmCAQsweTZSS2lJazZjc4IBC3JRX0o5V0g2Q0drggELZ1hmZXhzUklaOUGCAQtCcFBFb1pXNUlpWYIBC19LT1I0ZUlJQmNzggELdFMxUEZsVG1wdVWCASJQTERiUmdaME9PRXBVa1dER3FwOTFPRG4wZGs3TFBCQVVMggELOFVQSWNIRGNaM02CAQtNc29jUEVaQmQtTYIBIlBMUG9TZFI0NkZnSTQxMmFJdHlKaGoyYkY2NmN1ZEI2UXOCAQs3MDFyU2dWcHNuNIIBCzF1U0ZwM3N5bG00ggELNUNfSFBUSmc1ZWuyAQYKBAgdEALqAQQIAhAZ"
+  }
+}

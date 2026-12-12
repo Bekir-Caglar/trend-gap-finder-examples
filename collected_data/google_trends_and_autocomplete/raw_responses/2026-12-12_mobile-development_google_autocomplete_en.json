@@ -1,0 +1,86 @@
+{
+  "search_metadata": {
+    "id": "6b1d1cc99346957a4c5df1d1",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/R80UErSNj182mvJtzGES4U2kl-XWi7Ij7P7q7XZ53jw/6b1d1cc99346957a4c5df1d1.json",
+    "markdown_endpoint": "https://serpapi.com/searches/R80UErSNj182mvJtzGES4U2kl-XWi7Ij7P7q7XZ53jw/6b1d1cc99346957a4c5df1d1.md",
+    "created_at": "2026-12-12 10:07:05 UTC",
+    "processed_at": "2026-12-12 10:07:05 UTC",
+    "google_autocomplete_url": "https://www.google.com/complete/search?q=Flutter+React+Native+Swift&gl=us&hl=en&client=chrome&dpr=1",
+    "raw_html_file": "https://serpapi.com/searches/R80UErSNj182mvJtzGES4U2kl-XWi7Ij7P7q7XZ53jw/6b1d1cc99346957a4c5df1d1.html",
+    "prettify_html_file": "https://serpapi.com/searches/R80UErSNj182mvJtzGES4U2kl-XWi7Ij7P7q7XZ53jw/6b1d1cc99346957a4c5df1d1.prettify",
+    "total_time_taken": 0.32
+  },
+  "search_parameters": {
+    "engine": "google_autocomplete",
+    "q": "Flutter React Native Swift",
+    "gl": "us",
+    "hl": "en"
+  },
+  "search_information": {
+    "autocomplete_results_state": "Showing completion results."
+  },
+  "suggestions": [
+    {
+      "value": "flutter react native swift kotlin",
+      "relevance": 601,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=flutter+react+native+swift+kotlin"
+    },
+    {
+      "value": "flutter vs react native vs swift",
+      "relevance": 600,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=flutter+vs+react+native+vs+swift"
+    },
+    {
+      "value": "flutter vs react native vs swift vs kotlin",
+      "relevance": 557,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=flutter+vs+react+native+vs+swift+vs+kotlin"
+    },
+    {
+      "value": "react native vs flutter vs swift reddit",
+      "relevance": 556,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=react+native+vs+flutter+vs+swift+reddit"
+    },
+    {
+      "value": "flutter vs native swift",
+      "relevance": 555,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=flutter+vs+native+swift"
+    },
+    {
+      "value": "flutter or react native which is better",
+      "relevance": 554,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=flutter+or+react+native+which+is+better"
+    },
+    {
+      "value": "flutter vs swift for ios",
+      "relevance": 553,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=flutter+vs+swift+for+ios"
+    },
+    {
+      "value": "flutter react native reddit",
+      "relevance": 552,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=flutter+react+native+reddit"
+    },
+    {
+      "value": "flutter react native 2023",
+      "relevance": 551,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=flutter+react+native+2023"
+    },
+    {
+      "value": "flutter vs react native vs swiftui",
+      "relevance": 550,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=flutter+vs+react+native+vs+swiftui"
+    }
+  ],
+  "verbatim_relevance": 1300
+}

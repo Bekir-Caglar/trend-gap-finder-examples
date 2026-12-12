@@ -1,0 +1,14 @@
+{
+  "information": {
+    "realTimeArticles": {
+      "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+    }
+  },
+  "articlesRemovedFromResponse": {
+    "historicalArticles": {
+      "message": "2 articles were left out because the Free plan covers the last 30 days only. Paid plans include historical data since 2020: https://gnews.io/pricing"
+    }
+  },
+  "totalArticles": 2,
+  "articles": []
+}

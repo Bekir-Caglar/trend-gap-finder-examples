@@ -1,0 +1,32 @@
+{
+  "search_metadata": {
+    "id": "6b1d0eb3cf5e48323b0f1151",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/PyI-uo4i8Xx3txrfnvvxGrYAW6nA982iGR5vMfDF4P4/6b1d0eb3cf5e48323b0f1151.json",
+    "markdown_endpoint": "https://serpapi.com/searches/PyI-uo4i8Xx3txrfnvvxGrYAW6nA982iGR5vMfDF4P4/6b1d0eb3cf5e48323b0f1151.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/PyI-uo4i8Xx3txrfnvvxGrYAW6nA982iGR5vMfDF4P4/6b1d0eb3cf5e48323b0f1151.json_with_pixel_position",
+    "created_at": "2026-12-12 09:06:59 UTC",
+    "processed_at": "2026-12-12 09:06:59 UTC",
+    "google_url": "https://www.google.com/search?q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Large+Language+Models%22+%28issue+OR+bug+OR+tutorial+OR+latency%29&oq=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Large+Language+Models%22+%28issue+OR+bug+OR+tutorial+OR+latency%29&hl=en&gl=us&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/PyI-uo4i8Xx3txrfnvvxGrYAW6nA982iGR5vMfDF4P4/6b1d0eb3cf5e48323b0f1151.html",
+    "total_time_taken": 2.74
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "(site:x.com OR site:twitter.com) inurl:status \"Large Language Models\" (issue OR bug OR tutorial OR latency)",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "(site:x.com OR site:twitter.com) inurl:status \"Large Language Models\" (issue OR bug OR tutorial OR latency)",
+    "total_results": 0,
+    "time_taken_displayed": 0.38,
+    "organic_results_state": "Fully empty",
+    "showing_results_for": "(site:x.com OR site:twitter.com) inurl:status Large Language Models (issue OR bug OR tutorial OR latency)",
+    "spelling_fix": "(site:x.com OR site:twitter.com) inurl:status Large Language Models (issue OR bug OR tutorial OR latency)"
+  },
+  "error": "Google hasn't returned any results for this query."
+}

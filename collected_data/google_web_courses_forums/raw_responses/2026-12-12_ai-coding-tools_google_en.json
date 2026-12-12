@@ -1,0 +1,855 @@
+{
+  "search_metadata": {
+    "id": "6b1d0dc44db6f0e88a7fbdb1",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/HNJNlNE3Yizv2PB5eozy3-vYXhTrqEkuZN_BUyRdTKw/6b1d0dc44db6f0e88a7fbdb1.json",
+    "markdown_endpoint": "https://serpapi.com/searches/HNJNlNE3Yizv2PB5eozy3-vYXhTrqEkuZN_BUyRdTKw/6b1d0dc44db6f0e88a7fbdb1.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/HNJNlNE3Yizv2PB5eozy3-vYXhTrqEkuZN_BUyRdTKw/6b1d0dc44db6f0e88a7fbdb1.json_with_pixel_position",
+    "created_at": "2026-12-12 09:03:00 UTC",
+    "processed_at": "2026-12-12 09:03:00 UTC",
+    "google_url": "https://www.google.com/search?q=%22Claude+Code%22+tutorial&oq=%22Claude+Code%22+tutorial&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/HNJNlNE3Yizv2PB5eozy3-vYXhTrqEkuZN_BUyRdTKw/6b1d0dc44db6f0e88a7fbdb1.html",
+    "total_time_taken": 0.48
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "\"Claude Code\" tutorial",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "\"Claude Code\" tutorial",
+    "total_results": 9060000,
+    "time_taken_displayed": 0.25,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+    {
+      "position": 1,
+      "title": "Claude Code for Beginners: Full Tutorial",
+      "link": "https://www.youtube.com/watch?v=M4AEsP5EX4Y",
+      "thumbnail": "https://serpapi.com/searches/6b1d0dc44db6f0e88a7fbdb1/images/1sLzb5CX9P-XRq3q7QwcvSxL4N1nmzXsF8R_6RyZ81s.jpg",
+      "channel": "Luke Barousse",
+      "duration": "40:49",
+      "platform": "YouTube",
+      "date": "2 days ago",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSo_xxhBPceG99xKpu4wXd2YNJ3hswwnzOU9w"
+    },
+    {
+      "position": 2,
+      "title": "Claude Code Tutorial for Beginners (Build a Website)",
+      "link": "https://www.youtube.com/watch?v=orWqp7D_asg",
+      "thumbnail": "https://serpapi.com/searches/6b1d0dc44db6f0e88a7fbdb1/images/wnY5PeMI16nXZhFgShhA31upU59_UuZfN0wBkqPIhis.jpg",
+      "channel": "Kevin Stratvert",
+      "duration": "10:00",
+      "platform": "YouTube",
+      "date": "2 days ago",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSus23aACH8uGbSXazK-6afdfxwDM75bU4U0A"
+    },
+    {
+      "position": 3,
+      "title": "Claude Code - Full Tutorial for Beginners",
+      "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg",
+      "thumbnail": "https://serpapi.com/searches/6b1d0dc44db6f0e88a7fbdb1/images/vSVnRoA4Q_Eb1sJtgDuJZSn26VUWgDo888pWDdUBFPs.jpg",
+      "channel": "Tech With Tim",
+      "duration": "35:49",
+      "platform": "YouTube",
+      "date": "Feb 27, 2026",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQpmnA50RBMiCSXxuW5u1BJUkYMnTJ3KmfaXw",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Overview",
+          "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg&t=0"
+        },
+        {
+          "time": "00:21",
+          "title": "What is Claude Code?",
+          "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg&t=21"
+        },
+        {
+          "time": "01:10",
+          "title": "Claude Code Setup",
+          "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg&t=70"
+        },
+        {
+          "time": "04:01",
+          "title": "Desktop App",
+          "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg&t=241"
+        },
+        {
+          "time": "06:14",
+          "title": "Other Dependencies",
+          "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg&t=374"
+        },
+        {
+          "time": "10:13",
+          "title": "Working in a Code Editor",
+          "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg&t=613"
+        },
+        {
+          "time": "14:24",
+          "title": "Basic Usage",
+          "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg&t=864"
+        },
+        {
+          "time": "16:47",
+          "title": "Commands",
+          "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg&t=1007"
+        },
+        {
+          "time": "18:13",
+          "title": "Modes & Shortcuts",
+          "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg&t=1093"
+        },
+        {
+          "time": "20:27",
+          "title": "Planning Prompt",
+          "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg&t=1227"
+        },
+        {
+          "time": "25:00",
+          "title": "Model Selection",
+          "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg&t=1500"
+        },
+        {
+          "time": "27:09",
+          "title": "Git & Version Control",
+          "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg&t=1629"
+        },
+        {
+          "time": "29:11",
+          "title": "Claude.MD & Memory",
+          "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg&t=1751"
+        },
+        {
+          "time": "31:40",
+          "title": "Tasks",
+          "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg&t=1900"
+        },
+        {
+          "time": "33:42",
+          "title": "Other Features",
+          "link": "https://www.youtube.com/watch?v=ntDIxaeo3Wg&t=2022"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Claude Code Tutorial - Build Apps 10x Faster with AI",
+      "link": "https://www.youtube.com/watch?v=IuyVVtr1uhY",
+      "thumbnail": "https://serpapi.com/searches/6b1d0dc44db6f0e88a7fbdb1/images/4lPuc0B0cOMdBHdKrKjS8C0wxUK39zfG1HLsuw-0DY0.jpg",
+      "channel": "Programming with Mosh",
+      "duration": "58:11",
+      "platform": "YouTube",
+      "date": "Mar 24, 2026",
+      "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQzvQC_CJy1KkS9JUAh9jBjTEWmu-Q9xdrrJQ",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Welcome",
+          "link": "https://www.youtube.com/watch?v=IuyVVtr1uhY&t=0"
+        },
+        {
+          "time": "02:09",
+          "title": "Prerequisites",
+          "link": "https://www.youtube.com/watch?v=IuyVVtr1uhY&t=129"
+        },
+        {
+          "time": "03:55",
+          "title": "Course Structure",
+          "link": "https://www.youtube.com/watch?v=IuyVVtr1uhY&t=235"
+        },
+        {
+          "time": "06:40",
+          "title": "Source Code",
+          "link": "https://www.youtube.com/watch?v=IuyVVtr1uhY&t=400"
+        },
+        {
+          "time": "07:24",
+          "title": "How to Take This Course",
+          "link": "https://www.youtube.com/watch?v=IuyVVtr1uhY&t=444"
+        },
+        {
+          "time": "09:32",
+          "title": "Getting Started with Claude Code",
+          "link": "https://www.youtube.com/watch?v=IuyVVtr1uhY&t=572"
+        },
+        {
+          "time": "10:43",
+          "title": "What is Claude Code?",
+          "link": "https://www.youtube.com/watch?v=IuyVVtr1uhY&t=643"
+        },
+        {
+          "time": "15:23",
+          "title": "Installing Claude Code",
+          "link": "https://www.youtube.com/watch?v=IuyVVtr1uhY&t=923"
+        },
+        {
+          "time": "18:25",
+          "title": "Using Claude Code",
+          "link": "https://www.youtube.com/watch?v=IuyVVtr1uhY&t=1105"
+        },
+        {
+          "time": "22:34",
+          "title": "Running the App",
+          "link": "https://www.youtube.com/watch?v=IuyVVtr1uhY&t=1354"
+        },
+        {
+          "time": "26:03",
+          "title": "Creating Project Memory",
+          "link": "https://www.youtube.com/watch?v=IuyVVtr1uhY&t=1563"
+        },
+        {
+          "time": "31:07",
+          "title": "Effective Prompting",
+          "link": "https://www.youtube.com/watch?v=IuyVVtr1uhY&t=1867"
+        },
+        {
+          "time": "41:18",
+          "title": "Using the Plan Mode",
+          "link": "https://www.youtube.com/watch?v=IuyVVtr1uhY&t=2478"
+        },
+        {
+          "time": "47:46",
+          "title": "Managing the Context",
+          "link": "https://www.youtube.com/watch?v=IuyVVtr1uhY&t=2866"
+        },
+        {
+          "time": "51:57",
+          "title": "Tracking Cost and Usage",
+          "link": "https://www.youtube.com/watch?v=IuyVVtr1uhY&t=3117"
+        },
+        {
+          "time": "53:29",
+          "title": "Model Context Protocol",
+          "link": "https://www.youtube.com/watch?v=IuyVVtr1uhY&t=3209"
+        }
+      ]
+    }
+  ],
+  "related_questions": [
+    {
+      "question": "Is the Claude code easy to learn?",
+      "type": "ai_overview",
+      "page_token": "P3rVdnicHdBNcoIwAEDh6QF6hG5dKgSx1RmnUxRQKnEISdBsHBJQlAj-pI2y7Fm66jm67gF6mjrdv2_zPj7ltip_7xaFUofzoNPRWrc3db2ReVvU-056vlaiI1IpeSrKQe-xZz6vxdA9a2dUayciyF3KTCa0_5a7U0CtlyvDnoY0axIvBMh4Uiw2msSndbyHNC49JsZTlVAZsBKFEEg4WxxIBuQxMi6aSDSCE6iiBa0iw9NLKo9kH1z4znnlgNosYYTtggS7pp2CvjXDtOINBCRBBR_DZez2GZfTm69V5skox6UdYW_Ot2bDcQE4YAQT6M5oGXtWgUIfFVAWtx726I7OuekciC-7OfECfxs4sdvVCGcTJKe2uJp2nNg6pMIWGGmyyzSNzZobRZOaqGqtxfvQav0fG67WezU4nOrNlzjlqcqzVap-yof77z8qJX9h",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=P3rVdnicHdBNcoIwAEDh6QF6hG5dKgSx1RmnUxRQKnEISdBsHBJQlAj-pI2y7Fm66jm67gF6mjrdv2_zPj7ltip_7xaFUofzoNPRWrc3db2ReVvU-056vlaiI1IpeSrKQe-xZz6vxdA9a2dUayciyF3KTCa0_5a7U0CtlyvDnoY0axIvBMh4Uiw2msSndbyHNC49JsZTlVAZsBKFEEg4WxxIBuQxMi6aSDSCE6iiBa0iw9NLKo9kH1z4znnlgNosYYTtggS7pp2CvjXDtOINBCRBBR_DZez2GZfTm69V5skox6UdYW_Ot2bDcQE4YAQT6M5oGXtWgUIfFVAWtx726I7OuekciC-7OfECfxs4sdvVCGcTJKe2uJp2nNg6pMIWGGmyyzSNzZobRZOaqGqtxfvQav0fG67WezU4nOrNlzjlqcqzVap-yof77z8qJX9h",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWmNsbDRXa0U0WTNGTExTMVZhVXhNTldsT1ZHTlFVSGxZUjIxdFQyODVkRFJKY0hoemVucDNWbE50UzBWek4xRnNlRE53Y1RGNFVYRmtZbVpNTlVwS1ZtaE5kMGR3ZUMxV2VETlRkRTFmY25sMWFGQTBiR3RKWjIwMVFSSVhlRkV3WkdFMldHMUJjM3BXTlU1dlVHbFFhWGg1UVVrYUlrRklUakJGTjBWVlV6Rk9Na0l5VVVwcWRUTlVXR2Q0Y1U5Qk1VUmZOekZGVTFFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoUmpiR0YxWkdVZ1kyOWtaU0IwZFhSdmNtbGhiQkFBZlNzbUlqOCIsInF1ZXN0aW9uIjoiSXMgdGhlIENsYXVkZSBjb2RlIGVhc3kgdG8gbGVhcm4/IiwibGsiOiJHaHhwY3lCamJHRjFaR1VnWTI5a1pTQmxZWE41SUhSdklHeGxZWEp1IiwiYnMiOiJjMzJQT3c3Q01CQkVSYnNWdFlYQzhtbUF6aGR3NFFiRUFSQ2xpVTFpeWNsS19pamk5amlLRUNFQ21xM2V6cHNCQ2F0VHdGZ2JsRTRsYmJDa2ZJd0tENHlFemlqZkNsNndoUTFZX2dMZ0N2dExyU0xhSWVsbVFzU1lJbm1ySE43SnY3SmxmaFg4d0hiZFgzb2tnak5zanRUMXFoUS1PX2FrVGsxalRSQjh5OWIxR3l1X1l5QmhtY2VPeW1CRnBBY25hZHRXZ2lNckpsTW55SHoyQkEiLCJpZCI6ImZjX3hRMGRhNlhtQXN6VjVOb1BpUGl4eUFJXzUifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWmNsbDRXa0U0WTNGTExTMVZhVXhNTldsT1ZHTlFVSGxZUjIxdFQyODVkRFJKY0hoemVucDNWbE50UzBWek4xRnNlRE53Y1RGNFVYRmtZbVpNTlVwS1ZtaE5kMGR3ZUMxV2VETlRkRTFmY25sMWFGQTBiR3RKWjIwMVFSSVhlRkV3WkdFMldHMUJjM3BXTlU1dlVHbFFhWGg1UVVrYUlrRklUakJGTjBWVlV6Rk9Na0l5VVVwcWRUTlVXR2Q0Y1U5Qk1VUmZOekZGVTFFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoUmpiR0YxWkdVZ1kyOWtaU0IwZFhSdmNtbGhiQkFBZlNzbUlqOCIsInF1ZXN0aW9uIjoiSXMgdGhlIENsYXVkZSBjb2RlIGVhc3kgdG8gbGVhcm4%2FIiwibGsiOiJHaHhwY3lCamJHRjFaR1VnWTI5a1pTQmxZWE41SUhSdklHeGxZWEp1IiwiYnMiOiJjMzJQT3c3Q01CQkVSYnNWdFlYQzhtbUF6aGR3NFFiRUFSQ2xpVTFpeWNsS19pamk5amlLRUNFQ21xM2V6cHNCQ2F0VHdGZ2JsRTRsYmJDa2ZJd0tENHlFemlqZkNsNndoUTFZX2dMZ0N2dExyU0xhSWVsbVFzU1lJbm1ySE43SnY3SmxmaFg4d0hiZFgzb2tnak5zanRUMXFoUS1PX2FrVGsxalRSQjh5OWIxR3l1X1l5QmhtY2VPeW1CRnBBY25hZHRXZ2lNckpsTW55SHoyQkEiLCJpZCI6ImZjX3hRMGRhNlhtQXN6VjVOb1BpUGl4eUFJXzUifQ%3D%3D"
+    },
+    {
+      "question": "What is the best tutorial for Claude Code?",
+      "type": "ai_overview",
+      "page_token": "kootXnicHdBLbqMwAABQzQF6hNl22cQlyaiRopHc2oRqIMLYxmZTGZvEKcaQlnxg2bPMas7RdQ_Q03TU_Vu9t79u7-vPHyfb993rcjI5n883u7bduepGt81EvQ5eT7RyrlS6Xi5-LcDvrV6hYwTvDxFMGUHSGSddsk-93ZaiW1PPT3TkzzScC93EQ3ob3XLufCLai5narqwvA_FRn7oiyRw_cGwG4xOuAxwQcPffPYbxc7FggtRihEfKEqHCeVw2uNa4u8-CQlXMIcn5n01oNhnrDjQgoQ5NIgXElM07hh5JifGCj3DMPQGUtVM5LdaslhcCiniDyDSj5KRDi42IZ2YAMwMSWDoj8gcYIGtmjMJa0kKWDI-Vk4A2d6nisKvWDmak3afMbmLEggwV85gSrwEbmXBYARsluZ3x3B7zB0NLhIs0vd7q0yq4_v5cPW2bftm9tLt_-qVSfWWeVP9R_7x6_wLRv4oe",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=kootXnicHdBLbqMwAABQzQF6hNl22cQlyaiRopHc2oRqIMLYxmZTGZvEKcaQlnxg2bPMas7RdQ_Q03TU_Vu9t79u7-vPHyfb993rcjI5n883u7bduepGt81EvQ5eT7RyrlS6Xi5-LcDvrV6hYwTvDxFMGUHSGSddsk-93ZaiW1PPT3TkzzScC93EQ3ob3XLufCLai5narqwvA_FRn7oiyRw_cGwG4xOuAxwQcPffPYbxc7FggtRihEfKEqHCeVw2uNa4u8-CQlXMIcn5n01oNhnrDjQgoQ5NIgXElM07hh5JifGCj3DMPQGUtVM5LdaslhcCiniDyDSj5KRDi42IZ2YAMwMSWDoj8gcYIGtmjMJa0kKWDI-Vk4A2d6nisKvWDmak3afMbmLEggwV85gSrwEbmXBYARsluZ3x3B7zB0NLhIs0vd7q0yq4_v5cPW2bftm9tLt_-qVSfWWeVP9R_7x6_wLRv4oe",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWmNsbDRXa0U0WTNGTExTMVZhVXhNTldsT1ZHTlFVSGxZUjIxdFQyODVkRFJKY0hoemVucDNWbE50UzBWek4xRnNlRE53Y1RGNFVYRmtZbVpNTlVwS1ZtaE5kMGR3ZUMxV2VETlRkRTFmY25sMWFGQTBiR3RKWjIwMVFSSVhlRkV3WkdFMldHMUJjM3BXTlU1dlVHbFFhWGg1UVVrYUlrRklUakJGTjBWVlV6Rk9Na0l5VVVwcWRUTlVXR2Q0Y1U5Qk1VUmZOekZGVTFFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoUmpiR0YxWkdVZ1kyOWtaU0IwZFhSdmNtbGhiQkFBZlNzbUlqOCIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgYmVzdCB0dXRvcmlhbCBmb3IgQ2xhdWRlIENvZGU/IiwibGsiOiJHaWwzYUdGMElHbHpJSFJvWlNCaVpYTjBJSFIxZEc5eWFXRnNJR1p2Y2lCamJHRjFaR1VnWTI5a1pRIiwiYnMiOiJjMzJQT3c3Q01CQkVSYnNWdFlYQzhtbUF6aGR3NFFiRUFSQ2xpVTFpeWNsS19pamk5amlLRUNFQ21xM2V6cHNCQ2F0VHdGZ2JsRTRsYmJDa2ZJd0tENHlFemlqZkNsNndoUTFZX2dMZ0N2dExyU0xhSWVsbVFzU1lJbm1ySE43SnY3SmxmaFg4d0hiZFgzb2tnak5zanRUMXFoUS1PX2FrVGsxalRSQjh5OWIxR3l1X1l5QmhtY2VPeW1CRnBBY25hZHRXZ2lNckpsTW55SHoyQkEiLCJpZCI6ImZjX3hRMGRhNlhtQXN6VjVOb1BpUGl4eUFJXzUifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWmNsbDRXa0U0WTNGTExTMVZhVXhNTldsT1ZHTlFVSGxZUjIxdFQyODVkRFJKY0hoemVucDNWbE50UzBWek4xRnNlRE53Y1RGNFVYRmtZbVpNTlVwS1ZtaE5kMGR3ZUMxV2VETlRkRTFmY25sMWFGQTBiR3RKWjIwMVFSSVhlRkV3WkdFMldHMUJjM3BXTlU1dlVHbFFhWGg1UVVrYUlrRklUakJGTjBWVlV6Rk9Na0l5VVVwcWRUTlVXR2Q0Y1U5Qk1VUmZOekZGVTFFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoUmpiR0YxWkdVZ1kyOWtaU0IwZFhSdmNtbGhiQkFBZlNzbUlqOCIsInF1ZXN0aW9uIjoiV2hhdCBpcyB0aGUgYmVzdCB0dXRvcmlhbCBmb3IgQ2xhdWRlIENvZGU%2FIiwibGsiOiJHaWwzYUdGMElHbHpJSFJvWlNCaVpYTjBJSFIxZEc5eWFXRnNJR1p2Y2lCamJHRjFaR1VnWTI5a1pRIiwiYnMiOiJjMzJQT3c3Q01CQkVSYnNWdFlYQzhtbUF6aGR3NFFiRUFSQ2xpVTFpeWNsS19pamk5amlLRUNFQ21xM2V6cHNCQ2F0VHdGZ2JsRTRsYmJDa2ZJd0tENHlFemlqZkNsNndoUTFZX2dMZ0N2dExyU0xhSWVsbVFzU1lJbm1ySE43SnY3SmxmaFg4d0hiZFgzb2tnak5zanRUMXFoUS1PX2FrVGsxalRSQjh5OWIxR3l1X1l5QmhtY2VPeW1CRnBBY25hZHRXZ2lNckpsTW55SHoyQkEiLCJpZCI6ImZjX3hRMGRhNlhtQXN6VjVOb1BpUGl4eUFJXzUifQ%3D%3D"
+    },
+    {
+      "question": "How to use Claude code for dummies?",
+      "type": "ai_overview",
+      "page_token": "pUMRvnicHdBNbtpAGIBh9QA9QrdZBszYtEFCVSeMTRA18njmm9ibyHwz2NjjH8DFjZc9S1c5R9Y9QE9T1O2zevX--m2PTfX3w7Xo--6ymEyGYbjP2za35h7bepJdXhucYGbtPsNqMf88d74ecMl-PNHH0xONJGeJ1VYpHLRPPSCJK5yc8JK7sKLXZ0JFHOjO1JbuSy1Cmx5ip3uUq_T8POtStF88ubbRftpnN5_qui_lim8TeFBbUbSmDv046GYGNp3y_RLXlQvB5XUXeKudghOO30gmgYkSLLCcoNKpCPhNoAybopJqmGkmvdThrZh63Pg0jUYdoiquCLZBsgG0NER7Kxb-SVYwcgYNK7QrBa0SkSZ76Y_GJo6oH6IMaGfWlsa8PUay2H1nkvA6HZDpKASYy-BntQuGAYR0QYZkq_g2HjdHGd0d8Lokd_9_Ll8Odb_ozm3-hmeT9Ua_ZP2f6tPH93-ZVYpR",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=pUMRvnicHdBNbtpAGIBh9QA9QrdZBszYtEFCVSeMTRA18njmm9ibyHwz2NjjH8DFjZc9S1c5R9Y9QE9T1O2zevX--m2PTfX3w7Xo--6ymEyGYbjP2za35h7bepJdXhucYGbtPsNqMf88d74ecMl-PNHH0xONJGeJ1VYpHLRPPSCJK5yc8JK7sKLXZ0JFHOjO1JbuSy1Cmx5ip3uUq_T8POtStF88ubbRftpnN5_qui_lim8TeFBbUbSmDv046GYGNp3y_RLXlQvB5XUXeKudghOO30gmgYkSLLCcoNKpCPhNoAybopJqmGkmvdThrZh63Pg0jUYdoiquCLZBsgG0NER7Kxb-SVYwcgYNK7QrBa0SkSZ76Y_GJo6oH6IMaGfWlsa8PUay2H1nkvA6HZDpKASYy-BntQuGAYR0QYZkq_g2HjdHGd0d8Lokd_9_Ll8Odb_ozm3-hmeT9Ua_ZP2f6tPH93-ZVYpR",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWmNsbDRXa0U0WTNGTExTMVZhVXhNTldsT1ZHTlFVSGxZUjIxdFQyODVkRFJKY0hoemVucDNWbE50UzBWek4xRnNlRE53Y1RGNFVYRmtZbVpNTlVwS1ZtaE5kMGR3ZUMxV2VETlRkRTFmY25sMWFGQTBiR3RKWjIwMVFSSVhlRkV3WkdFMldHMUJjM3BXTlU1dlVHbFFhWGg1UVVrYUlrRklUakJGTjBWVlV6Rk9Na0l5VVVwcWRUTlVXR2Q0Y1U5Qk1VUmZOekZGVTFFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoUmpiR0YxWkdVZ1kyOWtaU0IwZFhSdmNtbGhiQkFBZlNzbUlqOCIsInF1ZXN0aW9uIjoiSG93IHRvIHVzZSBDbGF1ZGUgY29kZSBmb3IgZHVtbWllcz8iLCJsayI6ImM1TlN5c2d2VnlqSlZ5Z3RUbFZJemtrc1RRRlMtVUFpTGI5SUlhVTBOemN6dFJnQSIsImJzIjoiYzMyUE93N0NNQkJFUmJzVnRZWEM4bW1BemhkdzRRYkVBUkNsaVUxaXljbEtfaWppOWppS0VDRUNtcTNlenBzQkNhdFR3RmdibEU0bGJiQ2tmSXdLRDR5RXppamZDbDZ3aFExWV9nTGdDdnRMclNMYUllbG1Rc1NZSW5tckhON0p2N0psZmhYOHdIYmRYM29rZ2pOc2p0VDFxaFEtT19ha1RrMWpUUkI4eTliMUd5dV9ZeUJobWNlT3ltQkZwQWNuYWR0V2dpTXJKbE1ueUh6MkJBIiwiaWQiOiJmY194UTBkYTZYbUFzelY1Tm9QaVBpeHlBSV81In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWmNsbDRXa0U0WTNGTExTMVZhVXhNTldsT1ZHTlFVSGxZUjIxdFQyODVkRFJKY0hoemVucDNWbE50UzBWek4xRnNlRE53Y1RGNFVYRmtZbVpNTlVwS1ZtaE5kMGR3ZUMxV2VETlRkRTFmY25sMWFGQTBiR3RKWjIwMVFSSVhlRkV3WkdFMldHMUJjM3BXTlU1dlVHbFFhWGg1UVVrYUlrRklUakJGTjBWVlV6Rk9Na0l5VVVwcWRUTlVXR2Q0Y1U5Qk1VUmZOekZGVTFFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoUmpiR0YxWkdVZ1kyOWtaU0IwZFhSdmNtbGhiQkFBZlNzbUlqOCIsInF1ZXN0aW9uIjoiSG93IHRvIHVzZSBDbGF1ZGUgY29kZSBmb3IgZHVtbWllcz8iLCJsayI6ImM1TlN5c2d2VnlqSlZ5Z3RUbFZJemtrc1RRRlMtVUFpTGI5SUlhVTBOemN6dFJnQSIsImJzIjoiYzMyUE93N0NNQkJFUmJzVnRZWEM4bW1BemhkdzRRYkVBUkNsaVUxaXljbEtfaWppOWppS0VDRUNtcTNlenBzQkNhdFR3RmdibEU0bGJiQ2tmSXdLRDR5RXppamZDbDZ3aFExWV9nTGdDdnRMclNMYUllbG1Rc1NZSW5tckhON0p2N0psZmhYOHdIYmRYM29rZ2pOc2p0VDFxaFEtT19ha1RrMWpUUkI4eTliMUd5dV9ZeUJobWNlT3ltQkZwQWNuYWR0V2dpTXJKbE1ueUh6MkJBIiwiaWQiOiJmY194UTBkYTZYbUFzelY1Tm9QaVBpeHlBSV81In0%3D"
+    },
+    {
+      "question": "Is Claude Code good for coding?",
+      "type": "ai_overview",
+      "page_token": "f8nDg3icHdBLcpswGADg6QFyhG6zjI0hafGMpxPVPEIKjbB-ydImA0I2jn4eTYixWfYsXfUcWecAPU07vcC3-H7-wkNr_3w41sPQvyxns3Ecr_Zdt0dzpbtmVrycWz3TBWJZaLu8-XTjfNnpVfB6R77-uCMU8kBihRL9mE-o0rWaQOCTbOVE3f2YL6pIWzrKJ3Wt3DpjcDqW88zTLYypkAOLwsSIRJnIv5dz50Fv1ajDMBEtxqn1KQ_xG8QK0gY8FWZ9MUmPCyTUZg85-mnWIC3jnuhFvwYbFhtbOyVmidr2nLqpaxokG468YvIEQbbIIs-VeHsSwWfPtPy8gWHNJ3UEB2PNyVyKZKG2CQnqygNGrGRKlhBOBqXDGp8WnPQm_mfm3YFC_T0NwM2hnkrgB4N4L1i-ZVHl5i22mt061dqemOjParzc6ePKvfz_uXrcNcOyf-72v_WzKQZTPRbDu_148fYXdiKLEw",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=f8nDg3icHdBLcpswGADg6QFyhG6zjI0hafGMpxPVPEIKjbB-ydImA0I2jn4eTYixWfYsXfUcWecAPU07vcC3-H7-wkNr_3w41sPQvyxns3Ecr_Zdt0dzpbtmVrycWz3TBWJZaLu8-XTjfNnpVfB6R77-uCMU8kBihRL9mE-o0rWaQOCTbOVE3f2YL6pIWzrKJ3Wt3DpjcDqW88zTLYypkAOLwsSIRJnIv5dz50Fv1ajDMBEtxqn1KQ_xG8QK0gY8FWZ9MUmPCyTUZg85-mnWIC3jnuhFvwYbFhtbOyVmidr2nLqpaxokG468YvIEQbbIIs-VeHsSwWfPtPy8gWHNJ3UEB2PNyVyKZKG2CQnqygNGrGRKlhBOBqXDGp8WnPQm_mfm3YFC_T0NwM2hnkrgB4N4L1i-ZVHl5i22mt061dqemOjParzc6ePKvfz_uXrcNcOyf-72v_WzKQZTPRbDu_148fYXdiKLEw",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWmNsbDRXa0U0WTNGTExTMVZhVXhNTldsT1ZHTlFVSGxZUjIxdFQyODVkRFJKY0hoemVucDNWbE50UzBWek4xRnNlRE53Y1RGNFVYRmtZbVpNTlVwS1ZtaE5kMGR3ZUMxV2VETlRkRTFmY25sMWFGQTBiR3RKWjIwMVFSSVhlRkV3WkdFMldHMUJjM3BXTlU1dlVHbFFhWGg1UVVrYUlrRklUakJGTjBWVlV6Rk9Na0l5VVVwcWRUTlVXR2Q0Y1U5Qk1VUmZOekZGVTFFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoUmpiR0YxWkdVZ1kyOWtaU0IwZFhSdmNtbGhiQkFBZlNzbUlqOCIsInF1ZXN0aW9uIjoiSXMgQ2xhdWRlIENvZGUgZ29vZCBmb3IgY29kaW5nPyIsImxrIjoiYzVPU3l5eFdTTTVKTEUxSlZVak9CeExwLWZrcENtbjVSU0JlWmw0NkFBIiwiYnMiOiJjMzJQT3c3Q01CQkVSYnNWdFlYQzhtbUF6aGR3NFFiRUFSQ2xpVTFpeWNsS19pamk5amlLRUNFQ21xM2V6cHNCQ2F0VHdGZ2JsRTRsYmJDa2ZJd0tENHlFemlqZkNsNndoUTFZX2dMZ0N2dExyU0xhSWVsbVFzU1lJbm1ySE43SnY3SmxmaFg4d0hiZFgzb2tnak5zanRUMXFoUS1PX2FrVGsxalRSQjh5OWIxR3l1X1l5QmhtY2VPeW1CRnBBY25hZHRXZ2lNckpsTW55SHoyQkEiLCJpZCI6ImZjX3hRMGRhNlhtQXN6VjVOb1BpUGl4eUFJXzUifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWmNsbDRXa0U0WTNGTExTMVZhVXhNTldsT1ZHTlFVSGxZUjIxdFQyODVkRFJKY0hoemVucDNWbE50UzBWek4xRnNlRE53Y1RGNFVYRmtZbVpNTlVwS1ZtaE5kMGR3ZUMxV2VETlRkRTFmY25sMWFGQTBiR3RKWjIwMVFSSVhlRkV3WkdFMldHMUJjM3BXTlU1dlVHbFFhWGg1UVVrYUlrRklUakJGTjBWVlV6Rk9Na0l5VVVwcWRUTlVXR2Q0Y1U5Qk1VUmZOekZGVTFFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoUmpiR0YxWkdVZ1kyOWtaU0IwZFhSdmNtbGhiQkFBZlNzbUlqOCIsInF1ZXN0aW9uIjoiSXMgQ2xhdWRlIENvZGUgZ29vZCBmb3IgY29kaW5nPyIsImxrIjoiYzVPU3l5eFdTTTVKTEUxSlZVak9CeExwLWZrcENtbjVSU0JlWmw0NkFBIiwiYnMiOiJjMzJQT3c3Q01CQkVSYnNWdFlYQzhtbUF6aGR3NFFiRUFSQ2xpVTFpeWNsS19pamk5amlLRUNFQ21xM2V6cHNCQ2F0VHdGZ2JsRTRsYmJDa2ZJd0tENHlFemlqZkNsNndoUTFZX2dMZ0N2dExyU0xhSWVsbVFzU1lJbm1ySE43SnY3SmxmaFg4d0hiZFgzb2tnak5zanRUMXFoUS1PX2FrVGsxalRSQjh5OWIxR3l1X1l5QmhtY2VPeW1CRnBBY25hZHRXZ2lNckpsTW55SHoyQkEiLCJpZCI6ImZjX3hRMGRhNlhtQXN6VjVOb1BpUGl4eUFJXzUifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "To start using Claude Code, get an active paid plan (such as Claude Pro at $20/month or Claude Max) or Anthropic API credits, create a dedicated project folder on your computer, and launch Claude Code in that folder via your terminal (claude), the Claude Desktop app, or your IDE.",
+        "snippet_inline_code": [
+          "claude"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "1. Set Up Your Workspace"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Get access: Sign in with an account that has a paid Claude subscription or API credits."
+          },
+          {
+            "snippet": "Create a clean folder: Make a new folder for your project so Claude stays focused on relevant files."
+          },
+          {
+            "snippet": "Open and trust the workspace: Navigate to the folder in your terminal and run claude (or open the Claude Code tab in the Desktop app/IDE), then approve workspace access when prompted.",
+            "reference_indexes": [
+              0,
+              1,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "2. Plan Before You Build"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Start in Plan Mode: Describe what you want to build or fix in plain language. Using Plan Mode—or asking Claude to ask clarifying questions first—helps map out changes before files are edited."
+          },
+          {
+            "snippet": "Review and adjust: Check the proposed plan, ask for explanations on unfamiliar parts, and request tweaks before letting it build.",
+            "reference_indexes": [
+              0,
+              1,
+              2,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "3. Build, Test, and Iterate"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Approve edits and run commands: Claude can search files, write or edit code, run terminal commands, and test builds in a loop."
+          },
+          {
+            "snippet": "Make small follow-up changes: Iterate one feature or bug fix at a time rather than asking for massive rewrites all at once."
+          },
+          {
+            "snippet": "Watch context and slash commands: Type / to see available slash commands. Use /powerup for built-in interactive lessons, and compact or start a fresh session when your context window fills up.",
+            "reference_indexes": [
+              0,
+              3,
+              5,
+              8,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Helpful Guides & Courses"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "For written and video lessons on Claude Code skills and remote control, check out Claude Academy Tutorials.",
+            "snippet_links": [
+              {
+                "text": "Claude Academy Tutorials",
+                "link": "https://academy.claude.com/tutorials"
+              }
+            ]
+          },
+          {
+            "snippet": "For a beginner-friendly walkthrough on starting up and building in the terminal, see A Beginner's Guide to Claude Code.",
+            "snippet_links": [
+              {
+                "text": "A Beginner's Guide to Claude Code",
+                "link": "https://edatweets.substack.com/p/a-beginners-guide-to-claude-code"
+              }
+            ]
+          },
+          {
+            "snippet": "For a structured video series covering prompting, CLAUDE.md files, slash commands, and GitHub workflows, check out the Claude Code Tutorial.",
+            "snippet_links": [
+              {
+                "text": "Claude Code Tutorial",
+                "link": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9g4YJeBqChhFJwKQ9TRiivY"
+              }
+            ],
+            "reference_indexes": [
+              4,
+              7,
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Watch these video walkthroughs to see Claude Code's built-in tools, slash commands, and planning workflow in action:"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Tell me about:"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Your coding experience (beginner, experienced dev, non-technical)"
+          },
+          {
+            "snippet": "What you want to build (website, app, script, bug fix, etc.)"
+          },
+          {
+            "snippet": "Where you plan to run it (terminal, desktop app, or IDE)"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "I can tailor a step-by-step starter prompt and workflow for your setup."
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Full Claude Code Tutorial for Non-Technical Beginners in 2026 (step- ...",
+        "link": "https://www.youtube.com/watch?v=bqJzIWAEn40",
+        "snippet": "Claude Code is an agentic coding tool that manages entire development workflows using natural language, allowing users to create websites, games, mobile apps, and ...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-IAWcexU3dhMKJNCPJVFYY99lNy-lUs7FmJ9aFTO3QtbzJdqCvrYaEiTSxAveTgHd0fkJgZFRqynSJRZod4sbF285nWf3MBfsacCV"
+      },
+      {
+        "index": 1,
+        "title": "Claude Code Tutorial for Beginners – Build & Monetize Anything Without ...",
+        "link": "https://www.youtube.com/watch?t=190&v=AYQiDc0BV4o",
+        "snippet": "To get started, download and install the Claude Desktop app, then sign in and open the Claude Code tab. For individual users, Claude Code is included with Claude P...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ_WL4i3yi0cqjqD3Wah9788gm56S_ch8TIy77RlINNprAfasvHhlsODgRgXYpUafSnWXnz_EeA0eGHw4KHVm0RVf38x4Wiu2bP_au"
+      },
+      {
+        "index": 2,
+        "title": "Claude Code Tutorial for Beginners (Build a Website)",
+        "link": "https://www.youtube.com/watch?v=orWqp7D_asg",
+        "snippet": "else not to Claude. second end your prompt with the phrase \"Ask me anything you need.\" Claude will just ask you about the rest you'll get some questions that look ...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4F6fNAO7hAzobxNXMYA1N86xHDHJlxAXwf7ninpmSza9Qb7xK47S-uQ1adk2xHTZOwgg97Le1lmJxo-ZkrOnkFXVeqAdPMMeXviAB"
+      },
+      {
+        "index": 3,
+        "title": "Claude Code for Beginners: Full Tutorial",
+        "link": "https://www.youtube.com/watch?v=M4AEsP5EX4Y",
+        "snippet": "let's dive more into built-in tools within these you can do something like search and this finds any relevant files and text you could also manipulate files by rea...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKnTi5KEhsaYNJn8Qj9iz8O-onZON1u43i-yYVPLG52MtfhLsQGBB5p5kGgIbgHNBp53HBN15aSkUaE4RV1GTh05SvNPJsZeKlCrqe"
+      },
+      {
+        "index": 4,
+        "title": "Tutorials · Claude Academy",
+        "link": "https://academy.claude.com/tutorials",
+        "snippet": "# Tutorials Build your skills with written guides and video lessons, from quick tasks to complex workflows and best practices. # Claude * Getting started with Clau...",
+        "source": "academy.claude.com",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://academy.claude.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtr1vUR6w1A0bZv3lAbfr9iko9Vpfq4zFLXJQvRx5A26IrtDXqpHwzIrtGwoaxq2JRlHUILCeq6gMFq2WZlFIcz6AP4zxexuX-Wb3_"
+      },
+      {
+        "index": 5,
+        "title": "How to Use Claude Code (Complete Beginner's Guide)",
+        "link": "https://www.youtube.com/watch?v=ZMCwOIqCli8",
+        "snippet": "you'll be using these front slash commands all the time the first slash command I recommend you use as a beginner is the slash powerup command so just enter front/",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2idvScX4AZCJJwIQ_E9meb8D9Wkb0cIGjdNaBSkgVaxxweagoHL3yGtATjCnZ8608qAhLDNC0QLpmOwXmhKtxQ8-xUVVNXLGYCPiX"
+      },
+      {
+        "index": 6,
+        "title": "FULL Claude Code Tutorial For Beginners in 2026! (Become a PRO)",
+        "link": "https://www.youtube.com/watch?t=312&v=X_zVY3-mbM8",
+        "snippet": "Claude Code functions by working out of local folders on your machine, which act as project environments. Create a new folder (e.g., \"CC playground\") to serve as y...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtVBcCiR-g8UVLjrBVM0aPr4f8ndQJbS1rtUdGPzJl9k2GsjbGyEIXMQ-fhMqmuph8Y_U-qsp4EEcm9DSIr5e16YUa7TsJlTNmYRgk"
+      },
+      {
+        "index": 7,
+        "title": "A Beginner's Guide to Claude Code (No Coding Required)",
+        "link": "https://edatweets.substack.com/p/a-beginners-guide-to-claude-code",
+        "snippet": "# A step-by-step guide to building your first app with Claude Code Eda Akturk Jan 26, 2026 Listen 12 4 It's a snowy weekend in NYC (and half the East Coast, appare...",
+        "source": "Substack",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://edatweets.substack.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_H6VUosFrKr6ZIoXXfhB-R5NxFMOK38I_nLmmCWISvPgXMtywJSY46SQXwvVnku9Xqqlwvcz0TwYzoJBoluW3l_EDSEYmhIEzvBcc"
+      },
+      {
+        "index": 8,
+        "title": "The Claude Code Handbook: A Professional Introduction to Building with AI-Assisted Development",
+        "link": "https://www.freecodecamp.org/news/claude-code-handbook/",
+        "snippet": "# The Claude Code Handbook: A Professional Introduction to Building with AI-Assisted Development Vahe Aslanyan \"I have never enjoyed coding as much as I do today",
+        "source": "freeCodeCamp",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.freecodecamp.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS__t5OFQShdmEpr9d1gu2dC9wRHZUAfeios_xr4Bj8v-3fbNqoIADaPKzglAIU8c326xiXetxjaSJV4ZGxWewwz2pzWwcErPXWwdxE"
+      },
+      {
+        "index": 9,
+        "title": "FULL Claude Code Course for Beginners in 2026! (Become a PRO!)",
+        "link": "https://www.youtube.com/watch?v=FaF__CALVzE",
+        "snippet": "Claude Code facilitates file creation, project modifications, and error correction directly on a computer. The application requires a paid plan (Pro or higher) and...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTszMybeTa1PYrk_LAnIjo5fsP7TiU_mf78uBEgdQpPO6sIAxY1wn8vL3xdOSD6xrAvLEaLJUIiR0_0zTnM_AgG60fHrFJlMhAcorXa"
+      },
+      {
+        "index": 10,
+        "title": "Claude Code Tutorial For Beginners: Build Your First App",
+        "link": "https://www.youtube.com/watch?v=ZnRdZbeSs24",
+        "snippet": "Claude Code simplifies app and website creation by allowing users to build and modify projects using plain English prompts, eliminating the need for coding knowled...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXBo1s-tcw0U6MUVCRukmWlSCCNad1GTRZRKhplnLkqekDjbzaONbxsR7y5NRHpryKqbdceRyYp1SsrGqbGhoeR3FPGDr99MtW0PdF"
+      },
+      {
+        "index": 11,
+        "title": "Claude Code Tutorial // Minimal ♡",
+        "link": "https://www.youtube.com/watch?v=q8XybdZf5cI",
+        "snippet": "so make sure to do that. and yes let's trust this folder cool we have Claude. code now I'm going to teach you some of the basic commands. so if you type slash you ...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLyOcacBPZWBgs8hfdl8reLXWmG6jh58rCmhpILXybUbHUaaXV5iRs2_fALcwjmQFrRPwfk5FKzrS1SO3gnSincSXq7o-GvIPJmU2u"
+      },
+      {
+        "index": 12,
+        "title": "Claude Code Tutorial - YouTube",
+        "link": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9g4YJeBqChhFJwKQ9TRiivY",
+        "snippet": "Claude Code Tutorial: Net Ninja course (2 hours) on using Claude Code in your development workflow. Topics: prompting, CLAUDE.md files & /init, context, tools & pe...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSo4_3eVp2-mhb2RYZZnq8ghw6z2jF6SfOC5u-TVnSkoYRSO_XlB2CRAtL0erJdkpSiuJl3UAoqzYWS6XX8dbfxlBwLb8dwTiC28mWB"
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Tutorials - Claude Academy",
+      "link": "https://academy.claude.com/tutorials",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://academy.claude.com/tutorials&sa=U&ved=2ahUKEwjl3O-awc2YAxXMKlkFHQh8DCkQFnoECCIQAQ&usg=AOvVaw1V3oz6wHOfotf1h4m2aXPb",
+      "displayed_link": "https://academy.claude.com › tutorials",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJFBMVEVHcEzad1jZd1fbd1jZd1fZd1fZd1fZd1fZd1fZd1fad1fZd1fbrWicAAAADHRSTlMAEToF0P6vViLrdZYsQhntAAABJUlEQVR4AU3OA2-DYRSG4Wd1G8xbPNu2V4XTmW3bwWyjDGYGtf7dPkx3eL08YPKLApCJn0TNAZCO_jKvbRYh7X-7ZEOoAYJVngK6xl41kswssiOFro7MOI1M2cwyqQNHbZtLvSFkYBlLVQqyvliH6J6lVNmWONTq-qQOcJ3o2j86fD6q4SlcJG2bUtcWCSH_kYuY2mXr7j7OBUqGzbU6usKeSTXx9kxs-scAlNSaiMccvvNbZFhbq5qI5Jhi0hGND-qoldWxcuKWyCxLdtu4scyL5ibSWSHLBGS-pkTXeovSzQ-poHtFR0n9S4NrgKVsDksa0WVYk7Rpkx_SNBt6KdBZY-855rYjrhIvrX4BHOPu8dKLsAbwhWdiyMq-8dvLLP5XCL4vsXRUiqvTPF0AAAAASUVORK5CYII.png",
+      "snippet": "What are skills? · Creating your first skill · Configuration and multi-file skills · Sharing skills · Troubleshooting skills · Using Claude Code Remote Control.",
+      "snippet_highlighted_words": [
+        "Claude Code"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "What are skills? · Creating your first skill · Configuration and multi-file skills · Sharing skills · Troubleshooting skills · Using Claude Code Remote Control.",
+          "source_info_link": "https://academy.claude.com/tutorials",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJFBMVEVHcEzad1jZd1fbd1jZd1fZd1fZd1fZd1fZd1fZd1fad1fZd1fbrWicAAAADHRSTlMAEToF0P6vViLrdZYsQhntAAABJUlEQVR4AU3OA2-DYRSG4Wd1G8xbPNu2V4XTmW3bwWyjDGYGtf7dPkx3eL08YPKLApCJn0TNAZCO_jKvbRYh7X-7ZEOoAYJVngK6xl41kswssiOFro7MOI1M2cwyqQNHbZtLvSFkYBlLVQqyvliH6J6lVNmWONTq-qQOcJ3o2j86fD6q4SlcJG2bUtcWCSH_kYuY2mXr7j7OBUqGzbU6usKeSTXx9kxs-scAlNSaiMccvvNbZFhbq5qI5Jhi0hGND-qoldWxcuKWyCxLdtu4scyL5ibSWSHLBGS-pkTXeovSzQ-poHtFR0n9S4NrgKVsDksa0WVYk7Rpkx_SNBt6KdBZY-855rYjrhIvrX4BHOPu8dKLsAbwhWdiyMq-8dvLLP5XCL4vsXRUiqvTPF0AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiRodHRwczovL2FjYWRlbXkuY2xhdWRlLmNvbS90dXRvcmlhbHMSBBoCCAAa_AISAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDWAggAEAAYACAAKg0KBmNsYXVkZRU0CtxAKgsKBGNvZGUVbTV4PyoaCgh0dXRvcmlhbBUAAAAAGgl0dXRvcmlhbHMyJGh0dHBzOi8vYWNhZGVteS5jbGF1ZGUuY29tL3R1dG9yaWFsczohPGI-VHV0b3JpYWxzPC9iPiAtIENsYXVkZSBBY2FkZW15QsoBV2hhdCBhcmUgc2tpbGxzPyAmbWlkZG90OyBDcmVhdGluZyB5b3VyIGZpcnN0IHNraWxsICZtaWRkb3Q7IENvbmZpZ3VyYXRpb24gYW5kIG11bHRpLWZpbGUgc2tpbGxzICZtaWRkb3Q7IFNoYXJpbmcgc2tpbGxzICZtaWRkb3Q7IFRyb3VibGVzaG9vdGluZyBza2lsbHMgJm1pZGRvdDsgVXNpbmcgPGI-Q2xhdWRlIENvZGU8L2I-IFJlbW90ZSBDb250cm9sLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiRodHRwczovL2FjYWRlbXkuY2xhdWRlLmNvbS90dXRvcmlhbHMSBBoCCAAa_AISAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDWAggAEAAYACAAKg0KBmNsYXVkZRU0CtxAKgsKBGNvZGUVbTV4PyoaCgh0dXRvcmlhbBUAAAAAGgl0dXRvcmlhbHMyJGh0dHBzOi8vYWNhZGVteS5jbGF1ZGUuY29tL3R1dG9yaWFsczohPGI-VHV0b3JpYWxzPC9iPiAtIENsYXVkZSBBY2FkZW15QsoBV2hhdCBhcmUgc2tpbGxzPyAmbWlkZG90OyBDcmVhdGluZyB5b3VyIGZpcnN0IHNraWxsICZtaWRkb3Q7IENvbmZpZ3VyYXRpb24gYW5kIG11bHRpLWZpbGUgc2tpbGxzICZtaWRkb3Q7IFNoYXJpbmcgc2tpbGxzICZtaWRkb3Q7IFRyb3VibGVzaG9vdGluZyBza2lsbHMgJm1pZGRvdDsgVXNpbmcgPGI-Q2xhdWRlIENvZGU8L2I-IFJlbW90ZSBDb250cm9sLiICEAFIAFgAaAA",
+      "source": "claude.com",
+      "read_more_link": "https://academy.claude.com/tutorials#:~:text=What%20are%20skills%3F&text=Creating%20your%20first%20skill&text=Configuration%20and%20multi%2Dfile%20skills&text=Sharing%20skills&text=Troubleshooting%20skills&text=Using%20Claude%20Code%20Remote%20Control"
+    },
+    {
+      "position": 2,
+      "title": "Claude Code in Action",
+      "link": "https://anthropic.skilljar.com/claude-code-in-action",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://anthropic.skilljar.com/claude-code-in-action&sa=U&ved=2ahUKEwjl3O-awc2YAxXMKlkFHQh8DCkQFnoECCMQAQ&usg=AOvVaw1uqoGrCAfaFkq9cnjPuJuX",
+      "displayed_link": "https://anthropic.skilljar.com › claude-code-in-action",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJFBMVEVHcEzad1jZd1fbd1jZd1fZd1fZd1fZd1fZd1fZd1fad1fZd1fbrWicAAAADHRSTlMAEToF0P6vViLrdZYsQhntAAABJUlEQVR4AU3OA2-DYRSG4Wd1G8xbPNu2V4XTmW3bwWyjDGYGtf7dPkx3eL08YPKLApCJn0TNAZCO_jKvbRYh7X-7ZEOoAYJVngK6xl41kswssiOFro7MOI1M2cwyqQNHbZtLvSFkYBlLVQqyvliH6J6lVNmWONTq-qQOcJ3o2j86fD6q4SlcJG2bUtcWCSH_kYuY2mXr7j7OBUqGzbU6usKeSTXx9kxs-scAlNSaiMccvvNbZFhbq5qI5Jhi0hGND-qoldWxcuKWyCxLdtu4scyL5ibSWSHLBGS-pkTXeovSzQ-poHtFR0n9S4NrgKVsDksa0WVYk7Rpkx_SNBt6KdBZY-855rYjrhIvrX4BHOPu8dKLsAbwhWdiyMq-8dvLLP5XCL4vsXRUiqvTPF0AAAAASUVORK5CYII.png",
+      "snippet": "Claude Code in Action teaches you to run Claude past the quick task and trust the result. You will scope and steer long sessions, write instructions Claude ...",
+      "snippet_highlighted_words": [
+        "Claude Code"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Claude Code in Action teaches you to run Claude past the quick task and trust the result. You will scope and steer long sessions, write instructions Claude ...",
+          "source_info_link": "https://anthropic.skilljar.com/claude-code-in-action",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJFBMVEVHcEzad1jZd1fbd1jZd1fZd1fZd1fZd1fZd1fZd1fad1fZd1fbrWicAAAADHRSTlMAEToF0P6vViLrdZYsQhntAAABJUlEQVR4AU3OA2-DYRSG4Wd1G8xbPNu2V4XTmW3bwWyjDGYGtf7dPkx3eL08YPKLApCJn0TNAZCO_jKvbRYh7X-7ZEOoAYJVngK6xl41kswssiOFro7MOI1M2cwyqQNHbZtLvSFkYBlLVQqyvliH6J6lVNmWONTq-qQOcJ3o2j86fD6q4SlcJG2bUtcWCSH_kYuY2mXr7j7OBUqGzbU6usKeSTXx9kxs-scAlNSaiMccvvNbZFhbq5qI5Jhi0hGND-qoldWxcuKWyCxLdtu4scyL5ibSWSHLBGS-pkTXeovSzQ-poHtFR0n9S4NrgKVsDksa0WVYk7Rpkx_SNBt6KdBZY-855rYjrhIvrX4BHOPu8dKLsAbwhWdiyMq-8dvLLP5XCL4vsXRUiqvTPF0AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjRodHRwczovL2FudGhyb3BpYy5za2lsbGphci5jb20vY2xhdWRlLWNvZGUtaW4tYWN0aW9uEgQaAggAGv0CEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA1wIIABAAGAAgACoNCgZjbGF1ZGUVPDihQCoLCgRjb2RlFcAZjkAqGgoIdHV0b3JpYWwVAAAAABoJdHV0b3JpYWxzMjRodHRwczovL2FudGhyb3BpYy5za2lsbGphci5jb20vY2xhdWRlLWNvZGUtaW4tYWN0aW9uOjE8Yj5DbGF1ZGUgQ29kZTwvYj4gaW4gQWN0aW9uIC0gQW50aHJvcGljIFNraWxsamFyQqsBPGI-Q2xhdWRlIENvZGU8L2I-IGluIEFjdGlvbiB0ZWFjaGVzIHlvdSB0byBydW4gQ2xhdWRlIHBhc3QgdGhlIHF1aWNrIHRhc2sgYW5kIHRydXN0IHRoZSByZXN1bHQuIFlvdSB3aWxsIHNjb3BlIGFuZCBzdGVlciBsb25nIHNlc3Npb25zLCB3cml0ZSBpbnN0cnVjdGlvbnMgQ2xhdWRlJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjRodHRwczovL2FudGhyb3BpYy5za2lsbGphci5jb20vY2xhdWRlLWNvZGUtaW4tYWN0aW9uEgQaAggAGv0CEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA1wIIABAAGAAgACoNCgZjbGF1ZGUVPDihQCoLCgRjb2RlFcAZjkAqGgoIdHV0b3JpYWwVAAAAABoJdHV0b3JpYWxzMjRodHRwczovL2FudGhyb3BpYy5za2lsbGphci5jb20vY2xhdWRlLWNvZGUtaW4tYWN0aW9uOjE8Yj5DbGF1ZGUgQ29kZTwvYj4gaW4gQWN0aW9uIC0gQW50aHJvcGljIFNraWxsamFyQqsBPGI-Q2xhdWRlIENvZGU8L2I-IGluIEFjdGlvbiB0ZWFjaGVzIHlvdSB0byBydW4gQ2xhdWRlIHBhc3QgdGhlIHF1aWNrIHRhc2sgYW5kIHRydXN0IHRoZSByZXN1bHQuIFlvdSB3aWxsIHNjb3BlIGFuZCBzdGVlciBsb25nIHNlc3Npb25zLCB3cml0ZSBpbnN0cnVjdGlvbnMgQ2xhdWRlJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Skilljar",
+      "read_more_link": "https://anthropic.skilljar.com/claude-code-in-action#:~:text=Claude%20Code%20in%20Action%20teaches,long%20sessions%2C%20write%20instructions%20Claude"
+    },
+    {
+      "position": 3,
+      "title": "Getting Started with Claude Code: A Researcher's Setup Guide",
+      "link": "https://paulgp.substack.com/p/getting-started-with-claude-code",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://paulgp.substack.com/p/getting-started-with-claude-code&sa=U&ved=2ahUKEwjl3O-awc2YAxXMKlkFHQh8DCkQFnoECC4QAQ&usg=AOvVaw2DdY_sj8jeKovFhExLWm_B",
+      "displayed_link": "230+ likes",
+      "date": "8 months ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEX_WAD_VwD_WQD_VgD_VQD_VAD_UwD_TgD_TAD_TQD_SwD_UQD_azn_n4P_UgD_lnj_____UAD_TwD_Xij_fF3_WBX_SgD_ckr_uKj_QwD_KgD_SQD_hWb_9O__7uj_inD_RQD_RAD_RwD_QQD9zcP_PwD_QgD_RgD8gWj9hW7_QAC5EgIpAAABgUlEQVR4ASSJgQ3AQAgCwcPuP3KJj4GcIHmsqUoP5pqeVfItOpsmc2ilO64kih4woq4Su8YBsc33OqQjBG-S3WVNIc9q8yU_F2OCg0AMQlESHZaiKKjoWPf7H1LMYqrvpyX5j4BIxMKtXk1EnD47UA4Xk67WAyuz8oZQnxryZjuwYZt0aQbqYe662w_s9IMpuJWzsMNANajuBB7h4fl7NsM9SIGodOTxNHBsREERICxCTPN5YJaolCSpcL9cb1-ul6xKGgO3xszzfTtwf0g5Echkynz-ymfLSoPeW_Z8_MkqC3hlf_csRjkIBCEM5dsbsKMRpgIr9z-gxY02QCiPrr1wwcfjgpjrbcki-8FXxOsLc-_Ns-xdrBx4HmrHOTDWtlUlRmgWz4mpVzHMpE2mpMy8DOf7UKf30uN5b1NzN0l3ZUdw2ki5l_MpVVy_ciJPGF8oeoW7pEIzkVBkKweS3sFPFQDdHEMbkZ2qDY3mlyCim8URhBhD0qCXoAaM-ur__gFn5T0pqVVSYwAAAABJRU5ErkJggg.png",
+      "snippet": "Getting Started with Claude Code: A Researcher's Setup Guide · What is Claude Code? · Installation · What is a context window and how does it work?",
+      "snippet_highlighted_words": [
+        "Claude Code",
+        "Claude Code"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Getting Started with Claude Code: A Researcher's Setup Guide · What is Claude Code? · Installation · What is a context window and how does it work?",
+          "source_info_link": "https://paulgp.substack.com/p/getting-started-with-claude-code",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEX_WAD_VwD_WQD_VgD_VQD_VAD_UwD_TgD_TAD_TQD_SwD_UQD_azn_n4P_UgD_lnj_____UAD_TwD_Xij_fF3_WBX_SgD_ckr_uKj_QwD_KgD_SQD_hWb_9O__7uj_inD_RQD_RAD_RwD_QQD9zcP_PwD_QgD_RgD8gWj9hW7_QAC5EgIpAAABgUlEQVR4ASSJgQ3AQAgCwcPuP3KJj4GcIHmsqUoP5pqeVfItOpsmc2ilO64kih4woq4Su8YBsc33OqQjBG-S3WVNIc9q8yU_F2OCg0AMQlESHZaiKKjoWPf7H1LMYqrvpyX5j4BIxMKtXk1EnD47UA4Xk67WAyuz8oZQnxryZjuwYZt0aQbqYe662w_s9IMpuJWzsMNANajuBB7h4fl7NsM9SIGodOTxNHBsREERICxCTPN5YJaolCSpcL9cb1-ul6xKGgO3xszzfTtwf0g5Echkynz-ymfLSoPeW_Z8_MkqC3hlf_csRjkIBCEM5dsbsKMRpgIr9z-gxY02QCiPrr1wwcfjgpjrbcki-8FXxOsLc-_Ns-xdrBx4HmrHOTDWtlUlRmgWz4mpVzHMpE2mpMy8DOf7UKf30uN5b1NzN0l3ZUdw2ki5l_MpVVy_ciJPGF8oeoW7pEIzkVBkKweS3sFPFQDdHEMbkZ2qDY3mlyCim8URhBhD0qCXoAaM-ur__gFn5T0pqVVSYwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cj5odHRwczovL3BhdWxncC5zdWJzdGFjay5jb20vcC9nZXR0aW5nLXN0YXJ0ZWQtd2l0aC1jbGF1ZGUtY29kZRIEGgIIABqsAxICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIYDCAAQABgAIAAqDQoGY2xhdWRlFYHxeUAqCwoEY29kZRWCrHhAKhoKCHR1dG9yaWFsFQAAAAAaCXR1dG9yaWFsczI-aHR0cHM6Ly9wYXVsZ3Auc3Vic3RhY2suY29tL3AvZ2V0dGluZy1zdGFydGVkLXdpdGgtY2xhdWRlLWNvZGU6R0dldHRpbmcgU3RhcnRlZCB3aXRoIDxiPkNsYXVkZSBDb2RlPC9iPjogQSBSZXNlYXJjaGVyJiMzOTtzIFNldHVwIEd1aWRlQroBR2V0dGluZyBTdGFydGVkIHdpdGggPGI-Q2xhdWRlIENvZGU8L2I-OiBBIFJlc2VhcmNoZXImIzM5O3MgU2V0dXAgR3VpZGUgJm1pZGRvdDsgV2hhdCBpcyA8Yj5DbGF1ZGUgQ29kZTwvYj4_ICZtaWRkb3Q7IEluc3RhbGxhdGlvbiAmbWlkZG90OyBXaGF0IGlzIGEgY29udGV4dCB3aW5kb3cgYW5kIGhvdyBkb2VzIGl0IHdvcms_IgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cj5odHRwczovL3BhdWxncC5zdWJzdGFjay5jb20vcC9nZXR0aW5nLXN0YXJ0ZWQtd2l0aC1jbGF1ZGUtY29kZRIEGgIIABqsAxICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIYDCAAQABgAIAAqDQoGY2xhdWRlFYHxeUAqCwoEY29kZRWCrHhAKhoKCHR1dG9yaWFsFQAAAAAaCXR1dG9yaWFsczI-aHR0cHM6Ly9wYXVsZ3Auc3Vic3RhY2suY29tL3AvZ2V0dGluZy1zdGFydGVkLXdpdGgtY2xhdWRlLWNvZGU6R0dldHRpbmcgU3RhcnRlZCB3aXRoIDxiPkNsYXVkZSBDb2RlPC9iPjogQSBSZXNlYXJjaGVyJiMzOTtzIFNldHVwIEd1aWRlQroBR2V0dGluZyBTdGFydGVkIHdpdGggPGI-Q2xhdWRlIENvZGU8L2I-OiBBIFJlc2VhcmNoZXImIzM5O3MgU2V0dXAgR3VpZGUgJm1pZGRvdDsgV2hhdCBpcyA8Yj5DbGF1ZGUgQ29kZTwvYj4_ICZtaWRkb3Q7IEluc3RhbGxhdGlvbiAmbWlkZG90OyBXaGF0IGlzIGEgY29udGV4dCB3aW5kb3cgYW5kIGhvdyBkb2VzIGl0IHdvcms_IgIQAUgAWABoAA",
+      "source": "Substack · A Causal Affair",
+      "read_more_link": "https://paulgp.substack.com/p/getting-started-with-claude-code#:~:text=Getting%20Started%20with%20Claude%20Code%3A,A%20Researcher's%20Setup%20Guide&text=What%20is%20Claude%20Code%3F&text=Installation&text=What%20is%20a%20context%20window,and%20how%20does%20it%20work%3F"
+    },
+    {
+      "position": 4,
+      "title": "Claude Code Tutorial",
+      "link": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9g4YJeBqChhFJwKQ9TRiivY",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.youtube.com/playlist%3Flist%3DPL4cUxeGkcC9g4YJeBqChhFJwKQ9TRiivY&sa=U&ved=2ahUKEwjl3O-awc2YAxXMKlkFHQh8DCkQFnoECC0QAQ&usg=AOvVaw1OmGNLrcEwbt2e27hvbxdz",
+      "displayed_link": "1.9M+ followers",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "Learn how to use Claude Code in your development workflow. Learn about prompting, CLAUDE.md files, context, MCP servers, subagents and more. ...more",
+      "snippet_highlighted_words": [
+        "Claude Code"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Learn how to use Claude Code in your development workflow. Learn about prompting, CLAUDE.md files, context, MCP servers, subagents and more. ...",
+          "source_info_link": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9g4YJeBqChhFJwKQ9TRiivY",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkhodHRwczovL3d3dy55b3V0dWJlLmNvbS9wbGF5bGlzdD9saXN0PVBMNGNVeGVHa2NDOWc0WUplQnFDaGhGSndLUTlUUmlpdlkSBBoCCAAa9QISAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDPAggAEAAYACAAKg0KBmNsYXVkZRVJ385AKgsKBGNvZGUVfu7IQCoaCgh0dXRvcmlhbBXXpL9AGgl0dXRvcmlhbHMySGh0dHBzOi8vd3d3LnlvdXR1YmUuY29tL3BsYXlsaXN0P2xpc3Q9UEw0Y1V4ZUdrY0M5ZzRZSmVCcUNoaEZKd0tROVRSaWl2WTolPGI-Q2xhdWRlIENvZGUgVHV0b3JpYWw8L2I-IC0gWW91VHViZUKbAUxlYXJuIGhvdyB0byB1c2UgPGI-Q2xhdWRlIENvZGU8L2I-IGluIHlvdXIgZGV2ZWxvcG1lbnQgd29ya2Zsb3cuIExlYXJuIGFib3V0IHByb21wdGluZywgQ0xBVURFLm1kIGZpbGVzLCBjb250ZXh0LCBNQ1Agc2VydmVycywgc3ViYWdlbnRzIGFuZCBtb3JlLiAuLi5tb3JlIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkhodHRwczovL3d3dy55b3V0dWJlLmNvbS9wbGF5bGlzdD9saXN0PVBMNGNVeGVHa2NDOWc0WUplQnFDaGhGSndLUTlUUmlpdlkSBBoCCAAa9QISAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDPAggAEAAYACAAKg0KBmNsYXVkZRVJ385AKgsKBGNvZGUVfu7IQCoaCgh0dXRvcmlhbBXXpL9AGgl0dXRvcmlhbHMySGh0dHBzOi8vd3d3LnlvdXR1YmUuY29tL3BsYXlsaXN0P2xpc3Q9UEw0Y1V4ZUdrY0M5ZzRZSmVCcUNoaEZKd0tROVRSaWl2WTolPGI-Q2xhdWRlIENvZGUgVHV0b3JpYWw8L2I-IC0gWW91VHViZUKbAUxlYXJuIGhvdyB0byB1c2UgPGI-Q2xhdWRlIENvZGU8L2I-IGluIHlvdXIgZGV2ZWxvcG1lbnQgd29ya2Zsb3cuIExlYXJuIGFib3V0IHByb21wdGluZywgQ0xBVURFLm1kIGZpbGVzLCBjb250ZXh0LCBNQ1Agc2VydmVycywgc3ViYWdlbnRzIGFuZCBtb3JlLiAuLi5tb3JlIgIQAUgAWABoAA",
+      "source": "YouTube · Net Ninja",
+      "read_more_link": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9g4YJeBqChhFJwKQ9TRiivY#:~:text=Play%20all"
+    },
+    {
+      "position": 5,
+      "title": "FULL Claude Code Course for Beginners in 2026! (Become a ...",
+      "link": "https://www.youtube.com/watch?v=FaF__CALVzE",
+      "displayed_link": "68.9K+ views",
+      "date": "2 weeks ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLXw5lWwe2HKM3GMa8ZW5uQ1ja0IBpAsFe58M16hI83SmxHewvVKkxOA&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "Claude AI Full Course 2026 | Claude Tutorial for Beginners | Claude Code, Cowork & Artifacts. Great Learning•99K views · 27:35. Go to channel ...",
+      "duration": "1:21:50",
+      "key_moments": [
+        {
+          "time": "00:00",
+          "title": "Claude Code basics: setup and first steps",
+          "link": "https://www.youtube.com/watch?v=FaF__CALVzE&t=0"
+        },
+        {
+          "time": "19:11",
+          "title": "Building your first AI agent from scratch",
+          "link": "https://www.youtube.com/watch?v=FaF__CALVzE&t=1151"
+        },
+        {
+          "time": "40:25",
+          "title": "Leveling up from beginner to advanced workflows",
+          "link": "https://www.youtube.com/watch?v=FaF__CALVzE&t=2425"
+        },
+        {
+          "time": "01:05:34",
+          "title": "Recreating paid apps instead of subscribing",
+          "link": "https://www.youtube.com/watch?v=FaF__CALVzE&t=3934"
+        }
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Claude AI Full Course 2026 | Claude Tutorial for Beginners | Claude Code, Cowork & Artifacts. Great Learning•99K views · 27:35. Go to channel ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUZhRl9fQ0FMVnpFEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUZhRl9fQ0FMVnpFEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTda1puGHvizlyL2Co42D47ONDtzz2Uwojm-w",
+      "source": "YouTube · AI Master"
+    },
+    {
+      "position": 6,
+      "title": "Claude Code 101",
+      "link": "https://academy.claude.com/courses/claude-code-101",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://academy.claude.com/courses/claude-code-101&sa=U&ved=2ahUKEwjl3O-awc2YAxXMKlkFHQh8DCkQFnoECDcQAQ&usg=AOvVaw1OYePYcvNWTJy2WgCZC8AK",
+      "displayed_link": "https://academy.claude.com › Courses",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJFBMVEVHcEzad1jZd1fbd1jZd1fZd1fZd1fZd1fZd1fZd1fad1fZd1fbrWicAAAADHRSTlMAEToF0P6vViLrdZYsQhntAAABJUlEQVR4AU3OA2-DYRSG4Wd1G8xbPNu2V4XTmW3bwWyjDGYGtf7dPkx3eL08YPKLApCJn0TNAZCO_jKvbRYh7X-7ZEOoAYJVngK6xl41kswssiOFro7MOI1M2cwyqQNHbZtLvSFkYBlLVQqyvliH6J6lVNmWONTq-qQOcJ3o2j86fD6q4SlcJG2bUtcWCSH_kYuY2mXr7j7OBUqGzbU6usKeSTXx9kxs-scAlNSaiMccvvNbZFhbq5qI5Jhi0hGND-qoldWxcuKWyCxLdtu4scyL5ibSWSHLBGS-pkTXeovSzQ-poHtFR0n9S4NrgKVsDksa0WVYk7Rpkx_SNBt6KdBZY-855rYjrhIvrX4BHOPu8dKLsAbwhWdiyMq-8dvLLP5XCL4vsXRUiqvTPF0AAAAASUVORK5CYII.png",
+      "snippet": "Explain what an AI coding agent is and how Claude Code differs from chat-based AI tools · Understand how the agentic loop, context window, tools, and permissions ...",
+      "snippet_highlighted_words": [
+        "Claude Code"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Explain what an AI coding agent is and how Claude Code differs from chat-based AI tools · Understand how the agentic loop, context window, tools, and permissions ...",
+          "source_info_link": "https://academy.claude.com/courses/claude-code-101",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAJFBMVEVHcEzad1jZd1fbd1jZd1fZd1fZd1fZd1fZd1fZd1fad1fZd1fbrWicAAAADHRSTlMAEToF0P6vViLrdZYsQhntAAABJUlEQVR4AU3OA2-DYRSG4Wd1G8xbPNu2V4XTmW3bwWyjDGYGtf7dPkx3eL08YPKLApCJn0TNAZCO_jKvbRYh7X-7ZEOoAYJVngK6xl41kswssiOFro7MOI1M2cwyqQNHbZtLvSFkYBlLVQqyvliH6J6lVNmWONTq-qQOcJ3o2j86fD6q4SlcJG2bUtcWCSH_kYuY2mXr7j7OBUqGzbU6usKeSTXx9kxs-scAlNSaiMccvvNbZFhbq5qI5Jhi0hGND-qoldWxcuKWyCxLdtu4scyL5ibSWSHLBGS-pkTXeovSzQ-poHtFR0n9S4NrgKVsDksa0WVYk7Rpkx_SNBt6KdBZY-855rYjrhIvrX4BHOPu8dKLsAbwhWdiyMq-8dvLLP5XCL4vsXRUiqvTPF0AAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjJodHRwczovL2FjYWRlbXkuY2xhdWRlLmNvbS9jb3Vyc2VzL2NsYXVkZS1jb2RlLTEwMRIEGgIIABrtAhICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQMcCCAAQABgAIAAqDQoGY2xhdWRlFRWJxEAqCwoEY29kZRU9opVAKhoKCHR1dG9yaWFsFQAAAAAaCXR1dG9yaWFsczIyaHR0cHM6Ly9hY2FkZW15LmNsYXVkZS5jb20vY291cnNlcy9jbGF1ZGUtY29kZS0xMDE6FjxiPkNsYXVkZSBDb2RlPC9iPiAxMDFCuAFFeHBsYWluIHdoYXQgYW4gQUkgY29kaW5nIGFnZW50IGlzIGFuZCBob3cgPGI-Q2xhdWRlIENvZGU8L2I-IGRpZmZlcnMgZnJvbSBjaGF0LWJhc2VkIEFJIHRvb2xzICZtaWRkb3Q7IFVuZGVyc3RhbmQgaG93IHRoZSBhZ2VudGljIGxvb3AsIGNvbnRleHQgd2luZG93LCB0b29scywgYW5kIHBlcm1pc3Npb25zJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjJodHRwczovL2FjYWRlbXkuY2xhdWRlLmNvbS9jb3Vyc2VzL2NsYXVkZS1jb2RlLTEwMRIEGgIIABrtAhICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQMcCCAAQABgAIAAqDQoGY2xhdWRlFRWJxEAqCwoEY29kZRU9opVAKhoKCHR1dG9yaWFsFQAAAAAaCXR1dG9yaWFsczIyaHR0cHM6Ly9hY2FkZW15LmNsYXVkZS5jb20vY291cnNlcy9jbGF1ZGUtY29kZS0xMDE6FjxiPkNsYXVkZSBDb2RlPC9iPiAxMDFCuAFFeHBsYWluIHdoYXQgYW4gQUkgY29kaW5nIGFnZW50IGlzIGFuZCBob3cgPGI-Q2xhdWRlIENvZGU8L2I-IGRpZmZlcnMgZnJvbSBjaGF0LWJhc2VkIEFJIHRvb2xzICZtaWRkb3Q7IFVuZGVyc3RhbmQgaG93IHRoZSBhZ2VudGljIGxvb3AsIGNvbnRleHQgd2luZG93LCB0b29scywgYW5kIHBlcm1pc3Npb25zJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "claude.com",
+      "read_more_link": "https://academy.claude.com/courses/claude-code-101#:~:text=%EE%80%AAExplain%20what%20an%20AI%20coding,differs%20from%20chat%2Dbased%20AI%20tools&text=%EE%80%AAUnderstand%20how%20the%20agentic%20loop%2C,tools%2C%20and%20permissions%20work%20together"
+    },
+    {
+      "position": 7,
+      "title": "Claude Code Tutorial (Free Course) | No Coding Required ...",
+      "link": "https://ccforeveryone.com/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://ccforeveryone.com/&sa=U&ved=2ahUKEwjl3O-awc2YAxXMKlkFHQh8DCkQFnoECDIQAQ&usg=AOvVaw1W55lvvZePNgn0hPKFoUQA",
+      "displayed_link": "https://ccforeveryone.com",
+      "favicon": "https://serpapi.com/searches/6b1d0dc44db6f0e88a7fbdb1/images/eATILM3E-twsY6TbwQj_iL5C9aXp3O_ob_40csjbE8M.png",
+      "snippet": "Learn Claude Code IN Claude Code! This free course teaches you AI by actually doing it - no videos, no docs, no coding experience required. Just real work ...",
+      "snippet_highlighted_words": [
+        "Claude Code",
+        "Claude Code"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Learn Claude Code IN Claude Code! This free course teaches you AI by actually doing it - no videos, no docs, no coding experience required. Just real work ...",
+          "source_info_link": "https://ccforeveryone.com/",
+          "icon": "https://serpapi.com/searches/6b1d0dc44db6f0e88a7fbdb1/images/eATILM3E-twsY6TbwQj_iLZJbm1wmTaDBCynlIChr9g_1cpws0Vc8BemGiYBH_8_.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChpodHRwczovL2NjZm9yZXZlcnlvbmUuY29tLxIEGgIIABr6AhICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQNQCCAAQABgAIAAqDQoGY2xhdWRlFeqQyUAqCwoEY29kZRU4N7tAKhoKCHR1dG9yaWFsFUPYaUAaCXR1dG9yaWFsczIaaHR0cHM6Ly9jY2ZvcmV2ZXJ5b25lLmNvbS86QjxiPkNsYXVkZSBDb2RlIFR1dG9yaWFsPC9iPiAoRnJlZSBDb3Vyc2UpIHwgTm8gQ29kaW5nIFJlcXVpcmVkIC4uLkKxAUxlYXJuIDxiPkNsYXVkZSBDb2RlPC9iPiBJTiA8Yj5DbGF1ZGUgQ29kZTwvYj4hIFRoaXMgZnJlZSBjb3Vyc2UgdGVhY2hlcyB5b3UgQUkgYnkgYWN0dWFsbHkgZG9pbmcgaXQgLSBubyB2aWRlb3MsIG5vIGRvY3MsIG5vIGNvZGluZyBleHBlcmllbmNlIHJlcXVpcmVkLiBKdXN0IHJlYWwgd29yayZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChpodHRwczovL2NjZm9yZXZlcnlvbmUuY29tLxIEGgIIABr6AhICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQNQCCAAQABgAIAAqDQoGY2xhdWRlFeqQyUAqCwoEY29kZRU4N7tAKhoKCHR1dG9yaWFsFUPYaUAaCXR1dG9yaWFsczIaaHR0cHM6Ly9jY2ZvcmV2ZXJ5b25lLmNvbS86QjxiPkNsYXVkZSBDb2RlIFR1dG9yaWFsPC9iPiAoRnJlZSBDb3Vyc2UpIHwgTm8gQ29kaW5nIFJlcXVpcmVkIC4uLkKxAUxlYXJuIDxiPkNsYXVkZSBDb2RlPC9iPiBJTiA8Yj5DbGF1ZGUgQ29kZTwvYj4hIFRoaXMgZnJlZSBjb3Vyc2UgdGVhY2hlcyB5b3UgQUkgYnkgYWN0dWFsbHkgZG9pbmcgaXQgLSBubyB2aWRlb3MsIG5vIGRvY3MsIG5vIGNvZGluZyBleHBlcmllbmNlIHJlcXVpcmVkLiBKdXN0IHJlYWwgd29yayZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "Claude Code for Everyone",
+      "read_more_link": "https://ccforeveryone.com/#:~:text=Learn%20Claude%20Code%20IN%20Claude,work%20inside%20Claude%20Code%20itself."
+    },
+    {
+      "position": 8,
+      "title": "Claude Code Tutorial for Beginners: Setup, CLAUDE.md, ...",
+      "link": "https://codewithmukesh.com/blog/claude-code-for-beginners/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://codewithmukesh.com/blog/claude-code-for-beginners/&sa=U&ved=2ahUKEwjl3O-awc2YAxXMKlkFHQh8DCkQFnoECC8QAQ&usg=AOvVaw35-NAC3NeEp_E7cHoomEiM",
+      "displayed_link": "https://codewithmukesh.com › Courses › Claude Code",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVULNRPI9NRJtOJc99JF9JGEdKVguJFDtL08vtECdGpmubq5vjr5_j39fyklOXl4Pbv7PmgkOTu6_mSf-GaieMwqI0CAAAAYUlEQVR4Ad3JMQ6AIAxAUVSgVKhA9f5nldiwYN2c-NNPnpmwRV1p3Wxf50eF4J0c7hFGTCSKB-URMZVHsVLRkJtCJdaR6byIuSTUkEPgT5R-xt4bIXPqRTBD1rUAsCU2VzdNuQfamkVCvgAAAABJRU5ErkJggg.png",
+      "date": "Jul 29, 2026",
+      "snippet": "Learn Claude Code from scratch: install it, write your first CLAUDE.md, use Plan Mode and auto mode, what it really costs, and how it compares ...",
+      "snippet_highlighted_words": [
+        "Claude Code"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Learn Claude Code from scratch: install it, write your first CLAUDE.md, use Plan Mode and auto mode, what it really costs, and how it compares ...",
+          "source_info_link": "https://codewithmukesh.com/blog/claude-code-for-beginners/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEVULNRPI9NRJtOJc99JF9JGEdKVguJFDtL08vtECdGpmubq5vjr5_j39fyklOXl4Pbv7PmgkOTu6_mSf-GaieMwqI0CAAAAYUlEQVR4Ad3JMQ6AIAxAUVSgVKhA9f5nldiwYN2c-NNPnpmwRV1p3Wxf50eF4J0c7hFGTCSKB-URMZVHsVLRkJtCJdaR6byIuSTUkEPgT5R-xt4bIXPqRTBD1rUAsCU2VzdNuQfamkVCvgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjpodHRwczovL2NvZGV3aXRobXVrZXNoLmNvbS9ibG9nL2NsYXVkZS1jb2RlLWZvci1iZWdpbm5lcnMvEgQaAggAGokDEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA4wIIABAAGAAgACoNCgZjbGF1ZGUV6uW8QCoLCgRjb2RlFU67r0AqGgoIdHV0b3JpYWwVceRdQBoJdHV0b3JpYWxzMjpodHRwczovL2NvZGV3aXRobXVrZXNoLmNvbS9ibG9nL2NsYXVkZS1jb2RlLWZvci1iZWdpbm5lcnMvOkQ8Yj5DbGF1ZGUgQ29kZSBUdXRvcmlhbDwvYj4gZm9yIEJlZ2lubmVyczogU2V0dXAsIENMQVVERS5tZCwgYW5kIC4uLkKeAUxlYXJuIDxiPkNsYXVkZSBDb2RlPC9iPiBmcm9tIHNjcmF0Y2g6IGluc3RhbGwgaXQsIHdyaXRlIHlvdXIgZmlyc3QgQ0xBVURFLm1kLCB1c2UgUGxhbiBNb2RlIGFuZCBhdXRvIG1vZGUsIHdoYXQgaXQgcmVhbGx5IGNvc3RzLCBhbmQgaG93IGl0IGNvbXBhcmVzJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjpodHRwczovL2NvZGV3aXRobXVrZXNoLmNvbS9ibG9nL2NsYXVkZS1jb2RlLWZvci1iZWdpbm5lcnMvEgQaAggAGokDEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA4wIIABAAGAAgACoNCgZjbGF1ZGUV6uW8QCoLCgRjb2RlFU67r0AqGgoIdHV0b3JpYWwVceRdQBoJdHV0b3JpYWxzMjpodHRwczovL2NvZGV3aXRobXVrZXNoLmNvbS9ibG9nL2NsYXVkZS1jb2RlLWZvci1iZWdpbm5lcnMvOkQ8Yj5DbGF1ZGUgQ29kZSBUdXRvcmlhbDwvYj4gZm9yIEJlZ2lubmVyczogU2V0dXAsIENMQVVERS5tZCwgYW5kIC4uLkKeAUxlYXJuIDxiPkNsYXVkZSBDb2RlPC9iPiBmcm9tIHNjcmF0Y2g6IGluc3RhbGwgaXQsIHdyaXRlIHlvdXIgZmlyc3QgQ0xBVURFLm1kLCB1c2UgUGxhbiBNb2RlIGFuZCBhdXRvIG1vZGUsIHdoYXQgaXQgcmVhbGx5IGNvc3RzLCBhbmQgaG93IGl0IGNvbXBhcmVzJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "codewithmukesh",
+      "read_more_link": "https://codewithmukesh.com/blog/claude-code-for-beginners/#:~:text=Learn%20Claude%20Code%20from%20scratch%3A,how%20it%20compares%20to%20Copilot."
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Claude Code tutorial for developers",
+      "link": "https://www.google.com/search?sca_esv=5d075511ddb09502&gl=us&hl=en&sxsrf=AKL5yDgSIs5Vyx6k7YVSFDvKg1yH10_RsA:1797066181052&q=Claude+Code+tutorial+for+developers&sa=X&ved=2ahUKEwjl3O-awc2YAxXMKlkFHQh8DCkQ1QJ6BAgsEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Claude+Code+tutorial+for+developers"
+    },
+    {
+      "block_position": 1,
+      "query": "Claude code tutorial for beginners",
+      "link": "https://www.google.com/search?sca_esv=5d075511ddb09502&gl=us&hl=en&sxsrf=AKL5yDgSIs5Vyx6k7YVSFDvKg1yH10_RsA:1797066181052&q=Claude+code+tutorial+for+beginners&sa=X&ved=2ahUKEwjl3O-awc2YAxXMKlkFHQh8DCkQ1QJ6BAhDEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Claude+code+tutorial+for+beginners"
+    },
+    {
+      "block_position": 1,
+      "query": "Claude code tutorial github",
+      "link": "https://www.google.com/search?sca_esv=5d075511ddb09502&gl=us&hl=en&sxsrf=AKL5yDgSIs5Vyx6k7YVSFDvKg1yH10_RsA:1797066181052&q=Claude+code+tutorial+github&sa=X&ved=2ahUKEwjl3O-awc2YAxXMKlkFHQh8DCkQ1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Claude+code+tutorial+github"
+    },
+    {
+      "block_position": 1,
+      "query": "Claude Code tutorial PDF",
+      "link": "https://www.google.com/search?sca_esv=5d075511ddb09502&gl=us&hl=en&sxsrf=AKL5yDgSIs5Vyx6k7YVSFDvKg1yH10_RsA:1797066181052&q=Claude+Code+tutorial+PDF&sa=X&ved=2ahUKEwjl3O-awc2YAxXMKlkFHQh8DCkQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Claude+Code+tutorial+PDF"
+    },
+    {
+      "block_position": 1,
+      "query": "Claude Code tutorial Anthropic",
+      "link": "https://www.google.com/search?sca_esv=5d075511ddb09502&gl=us&hl=en&sxsrf=AKL5yDgSIs5Vyx6k7YVSFDvKg1yH10_RsA:1797066181052&q=Claude+Code+tutorial+Anthropic&sa=X&ved=2ahUKEwjl3O-awc2YAxXMKlkFHQh8DCkQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Claude+Code+tutorial+Anthropic"
+    },
+    {
+      "block_position": 1,
+      "query": "Claude Code tutorial for software engineers",
+      "link": "https://www.google.com/search?sca_esv=5d075511ddb09502&gl=us&hl=en&sxsrf=AKL5yDgSIs5Vyx6k7YVSFDvKg1yH10_RsA:1797066181052&q=Claude+Code+tutorial+for+software+engineers&sa=X&ved=2ahUKEwjl3O-awc2YAxXMKlkFHQh8DCkQ1QJ6BAg1EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Claude+Code+tutorial+for+software+engineers"
+    },
+    {
+      "block_position": 1,
+      "query": "Claude Code demo video",
+      "link": "https://www.google.com/search?sca_esv=5d075511ddb09502&gl=us&hl=en&sxsrf=AKL5yDgSIs5Vyx6k7YVSFDvKg1yH10_RsA:1797066181052&q=Claude+Code+demo+video&sa=X&ved=2ahUKEwjl3O-awc2YAxXMKlkFHQh8DCkQ1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Claude+Code+demo+video"
+    },
+    {
+      "block_position": 1,
+      "query": "Claude AI tutorial for Beginners PDF",
+      "link": "https://www.google.com/search?sca_esv=5d075511ddb09502&gl=us&hl=en&sxsrf=AKL5yDgSIs5Vyx6k7YVSFDvKg1yH10_RsA:1797066181052&q=Claude+AI+tutorial+for+Beginners+PDF&sa=X&ved=2ahUKEwjl3O-awc2YAxXMKlkFHQh8DCkQ1QJ6BAgwEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Claude+AI+tutorial+for+Beginners+PDF"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=%22Claude+Code%22+tutorial&sca_esv=5d075511ddb09502&gl=us&hl=en&sxsrf=AKL5yDgSIs5Vyx6k7YVSFDvKg1yH10_RsA:1797066181052&ei=xQ0da6XmAszV5NoPiPixyAI&start=10&sa=N&sstk=AYl2yk_rntqadMR0nlYqQhWS_Okc9G_t15JvNCnNtW8AmD4Abw4CeHlNS-tS2M9mdAU_CSJHT81ah59ZtmylU_YFQA7Cg1VmZ9Vv7Q&ved=2ahUKEwjl3O-awc2YAxXMKlkFHQh8DCkQ8NMDegQIKRAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%22Claude+Code%22+tutorial&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%22Claude+Code%22+tutorial&start=10"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2ef582f6e2f9",
+  "title": "Which Instruction File Wins? Load Order, Overrides, and Where Your Safety Rules Should Live",
+  "subtitle": "“Precedence” between CLAUDE.md and AGENTS.md files is mostly just position in the prompt. That’s fine for conventions and a bad bet for…",
+  "author": "8f0134a6aa62",
+  "publication_id": "98111c9905da",
+  "published_at": "2026-12-10 20:01:01",
+  "last_modified_at": "2026-12-10 20:01:01",
+  "boosted_at": "",
+  "tags": [
+    "ai-agent",
+    "claude-code",
+    "codex",
+    "context-engineering",
+    "ai-security"
+  ],
+  "topics": [],
+  "claps": 0,
+  "voters": 0,
+  "word_count": 4158,
+  "responses_count": 0,
+  "reading_time": 15.690566037735849,
+  "url": "https://pub.towardsai.net/which-instruction-file-wins-load-order-overrides-and-where-your-safety-rules-should-live-2ef582f6e2f9",
+  "unique_slug": "which-instruction-file-wins-load-order-overrides-and-where-your-safety-rules-should-live-2ef582f6e2f9",
+  "image_url": "",
+  "lang": "en",
+  "is_series": false,
+  "is_locked": false,
+  "is_shortform": false,
+  "top_highlight": ""
+}

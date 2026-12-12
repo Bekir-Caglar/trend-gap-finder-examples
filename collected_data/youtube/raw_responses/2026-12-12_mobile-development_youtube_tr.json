@@ -1,0 +1,923 @@
+{
+  "search_metadata": {
+    "id": "6b1d1cb7ec900d6f615b6eed",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/TERTnGarxKlXobq2-K2tTTqY20pmNTYIcoGpjFAHNl0/6b1d1cb7ec900d6f615b6eed.json",
+    "markdown_endpoint": "https://serpapi.com/searches/TERTnGarxKlXobq2-K2tTTqY20pmNTYIcoGpjFAHNl0/6b1d1cb7ec900d6f615b6eed.md",
+    "created_at": "2026-12-12 10:06:47 UTC",
+    "processed_at": "2026-12-12 10:06:47 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=Flutter+mobil+uygulama+e%C4%9Fitimi&gl=tr&hl=tr",
+    "raw_html_file": "https://serpapi.com/searches/TERTnGarxKlXobq2-K2tTTqY20pmNTYIcoGpjFAHNl0/6b1d1cb7ec900d6f615b6eed.html",
+    "total_time_taken": 3.86
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Flutter mobil uygulama eğitimi",
+    "gl": "tr",
+    "hl": "tr"
+  },
+  "search_information": {
+    "total_results": 45630,
+    "video_results_state": "Results for exact spelling"
+  },
+  "ads_results": [
+    {
+      "position_on_page": 1,
+      "title": "Turn your ideas into real apps and websites with Gemini in Google AI Studio",
+      "link": "https://www.youtube.com/watch?v=FkW99c2aaVE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=FkW99c2aaVE",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=C_obstxwda7eMOs_ikNAPpovZsAr12dXBiwH-ltbUhRVkEAEgAGDJ1uWM5KTwE4IBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGu7_bPAqgDBKoEtAJP0BuE2BHiGnM54OuFpQz4Y1v7k2-c4IHzdSHnQf21-OBaFWpluZPlnwYAT_9TFVht6Tdv_FlgcrzLW7Yq1qJpKlTUOCmhYLt3Nqaol78iMg8gpjLZgfgyaE3r7-3Kz0QdV5cQXW7nbiplLln7O_Vr0697e8sZvvodMgzEzFevIlryfHzT-tCrbmPvX842K5TihFKdj3VT-acfz49NfYE4G75qeJWOx73gg5Mp6moqsBF94hNj9DILUqqXFHiGD7gAmRpE_Q1nbyZDJKbZNjeEiO5V2jfXRMz7FuaFSYAXUW9t2F6Jp_-iVBgmRvpR_aWhOYqyoPNg1huT1LzDyMyuynNldxu5IFrHMsmyY-fEife3sNpLP7EmfhSRNYBtulw-FNATbADzxkUyzgdIGOpe_UBxB4gF5__ym1eSBQwIEjDR0uns3L7vohaSBQgIE3iZsamwAaAGVYAHupCJsAGQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAfVzhuoB77ZsQKoB7_ZsQKoB5UIqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQKSCAtGa1c5OWMyYWFWRagIAdIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjoz9a7z82YA2ABmgklaHR0cHM6Ly9haXN0dWRpby5nb29nbGUuY29tL3ZpYmUtY29kZbEJ_mYZpx5RIkjICRfICY8ByAmQAcgJwgHICZUCmAsBugs6CAMQBRgWIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgm6AwV2aWNiZtALEqIMJWoeChxjb20uZ29vZ2xlLmFuZHJvaWQuYXBwcy5iYXJkeACIAQDSDAIQAdoMJgoLEPCPtrLDuO7NiQESAgEDGg0Y5__ym1cgjoza48IFQAFKAhAfmg0BEqoNAlVTyA0B0g23AWh0dHBzOi8vYWlzdHVkaW8uZ29vZ2xlLmNvbS92aWJlLWNvZGU_dXRtX3NvdXJjZT1QTUFYJnV0bV9tZWRpdW09ZGlzcGxheSZ1dG1fY2FtcGFpZ249Q2xvdWQtU1MtRFItQUlTLUZZMjYtZ2xvYmFsLXBtYXgtMTcxMzU3OCZ1dG1fY29udGVudD1wbWF4JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzQxMjM5MTkxMbAOucDm5Bi4E____________wGIFAGwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAboXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMI98PXu8_NmAMVTzEEBB2mRRamEAEYASAAEgIlK_D_BwE&num=1&cid=CAASqwHkaFF4DyzPdSJe8NXocT1aej_pzxdCEv7q2q6p8xP3uFdsR2VS-tCs-X866SPKtISgh_SQZ1TKeoE9XBYpzPWZd4K_ZqSC8GjM1C8JdqWCb8dNbVrnO3xViY9KW0JKpjXS2a8xj7ezByfvVKq8CrFy9bPSiEcyvCBkFa5OPXMGhQkySZyATxpZerx77BF5PyRqsNCaezek_IR4zHdSLCQcoArqUYeB57Oy_zU&ad_cpn=%5BCPN%5D&sig=AOD64_0aDRhul_DXIvvXqU0H3s3Goz5sMA&ctype=110&video_id=FkW99c2aaVE&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D",
+      "channel": {
+        "name": "Google AI Studio",
+        "thumbnail": "https://yt3.ggpht.com/proxy/4BEsticMScpvghItFrfg-I96_BFSr6ehju4ZPKDvF1orJBDZ0pObi9sVKJ7J1L7a6sC9IYoBX6dQ_X3viNRVaRcBifPxWgZMkYffpKjEKgr9HKvEx5RoXZkh3JeFNql_2qIj7mCBXXFjrdGn330HYUiLVTgn1HvA95dPtab7hPamusMvh1Cjuel-sgkM0RyagVZXXDb85OJffdz5yb_vkA7UMR4i6uD9W1zt4lkmGqQHfavDn5YCCtblXZZyKWo7loxRfj4=w68-h68-nd"
+      },
+      "description": "Explore interactive apps, websites & games in our gallery, customize them and share yours.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/FkW99c2aaVE/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARh_IDIoSjAP&rs=AOn4CLBabRSgGPdMlzH2WDHZaC4uArITpg"
+      }
+    },
+    {
+      "position_on_page": 4,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CwJLStxwda7eMOs_ikNAPpovZsArQyae6iwGQmufQ2xawkB8QAiAAYMnW5YzkpPATggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYKFjtYDqAMEyAMKqgSrAk_QG4TYEeIaczng64WlDPhjW_uTb5zggfN1IedB_bX44FoVamW5k-WfBgBP_1MVWG3pN2_8WWByvMtbtirWomkqVNQ4KaFgu3c2pqiXvyIyDyCmMtmB-DJoTevv7crPRB1XlxBdbuduKmUuWfs79WvTr3t7yxm--h0yDMTMV68iWvJ8fNP60KtuY-9fzjYrlOKEUp2PdVP5px_Pj019gTgbvmp4lY7HveCDkynqaiqwEX3iE2P0MgtSqpcUeIYPuACZGkT9DWdvJkMkptk2N4SI7lXaN9dEzPsW5oVJgBdRb23YXomn_6JUGCZDsCn9rKk5WY98vLzr1CW7UXO0bVk5mFNJNxuFiO04q3ESydQbCCdLmMG_JzB-5QXm3ONpzSg20B96wqesJ5L2iAWo7P-0W5IFBwgTeJaP6ymgBm6AB-b68SmQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAe-2bECqAe_2bECqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWOjP1rvPzZgDYAGaCWBodHRwczovL3d3dy5lbGFzdGljLmNvL3Jlc291cmNlcy9zZWFyY2gvZWJvb2svYWktd29ya2Zsb3dzLWFpLWFnZW50cy1mcm9tLWF1dG9tYXRpb24tdG8tYXV0b25vbXmxCc5l6XC2Ab1LyAkAyAmKApgLAboLOggDEAUYBCAIKAEwHEABSABYTmAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIFugMFdmljYmbQCxLSDAIQAdoMJQoKENDKiZmy6ou3bBICAQMaDRio7P-0WyCF0cyn8QVAAUoCEB-aDQESqg0CVVPIDQHSDbsCaHR0cHM6Ly93d3cuZWxhc3RpYy5jby9yZXNvdXJjZXMvc2VhcmNoL2Vib29rL2FpLXdvcmtmbG93cy1haS1hZ2VudHMtZnJvbS1hdXRvbWF0aW9uLXRvLWF1dG9ub215P3V0bV9jYW1wYWlnbj1HLURlbWFuZF9HZW4tQU1FUi1OQS1TZWFyY2gtRU4tUmV0YXJnZXRpbmctU0xHX01RTC1YJnV0bV9jb250ZW50PVF1aWNrLVF1ZXN0aW9uLVZpZXdlcnMmdXRtX3NvdXJjZT1nb29nbGUmdXRtX21lZGl1bT1jcGMmZGV2aWNlPWMmdXRtX3Rlcm09JnV0bV9pZD03MDFWdjAwMDAwaDlaWXNJQU0mZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0NTM4NzczMDMyuBP___________8BiBQCsBQDwBWBgIBA0BUB2BUB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF9uUmeUFwPkMuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMI98PXu8_NmAMVTzEEBB2mRRamEAEYAiAAEgJqbPD_BwE&num=2&cid=CAASqwHkaFF4DyzPdSJe8NXocT1aej_pzxdCEv7q2q6p8xP3uFdsR2VS-tCs-X866SPKtISgh_SQZ1TKeoE9XBYpzPWZd4K_ZqSC8GjM1C8JdqWCb8dNbVrnO3xViY9KW0JKpjXS2a8xj7ezByfvVKq8CrFy9bPSiEcyvCBkFa5OPXMGhQkySZyATxpZerx77BF5PyRqsNCaezek_IR4zHdSLCQcoArqUYeB57Oy_zU&sig=AOD64_1iojphH0MYyhF3ivBfcjZ0cvlVdA&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "Go from doc to deck in seconds.",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CV5Thtxwda7eMOs_ikNAPpovZsAqg_obuigH4-Lr26xZkEAMgAGDJ1uWM5KTwE4IBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAH6vZO1AqgDBMgDCqoErAJP0BuE2BHiGnM54OuFpQz4Y1v7k2-c4IHzdSHnQf21-OBaFWpluZPlnwYAT_9TFVht6Tdv_FlgcrzLW7Yq1qJpKlTUOCmhYLt3Nqaol78iMg8gpjLZgfgyaE3r7-3Kz0QdV5cQXW7nbiplLln7O_Vr0697e8sZvvodMgzEzFevIlryfHzT-tCrbmPvX842K5TihFKdj3VT-acfz49NfYE4G75qeJWOx73gg5Mp6moqsBF94hNj9DILUqqXFHiGD7gAmRpE_Q1nbyZDJKbZNjeEiO5V2jfXRMz7FuaFSYAXUW9t2F6Jp_-iVBgmaY4p_aWpOQiGKLC_69QQvlm6eKgWGvO8rOcRHRjFEkFKNp4IBfUmCr4zpAYbXOUJ8jniKOvaJ_IfdNRVlwPFKhmIBc3LnY1bkgUICBN4o4rj4AGgBm6AB-7B7MoBkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxAtIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjoz9a7z82YA2ABmgk0aHR0cHM6Ly93d3cuYXRsYXNzaWFuLmNvbS9zb2Z0d2FyZS9jb25mbHVlbmNlL3NsaWRlc7EJsIdm2vu1y2_ICQDICYoCmAsBugs6CAMQBRgEIAgoATAcQAFIAFhOYABoAHABiAEAmAEBogEICgCoAgHYAgLYAQGAAgGIAgW6AwV2aWNiZtALEqIMSGIeChxjb20uYXRsYXNzaWFuLmNvbmZsdWVuY2UuYXBwaiEKH2NvbS5hdGxhc3NpYW4uYW5kcm9pZC5qaXJhLmNvcmV4AIgBANIMAhAB2gwmCgsQ4IKZoqiJ8aflARICAQMaDRjNy52NWyCr-q-t7wVAAUoCEB-aDQESqg0CVVPIDQHSDdwCaHR0cHM6Ly93d3cuYXRsYXNzaWFuLmNvbS9zb2Z0d2FyZS9jb25mbHVlbmNlL3NsaWRlcz91dG1fc291cmNlPWdvb2dsZSZ1dG1fbWVkaXVtPXBhaWQtZGlzcGxheSZ1dG1fY2FtcGFpZ249UDpjb25mbHVlbmNlfE86cHBtfFY6ZGVtYW5kZ2VufEc6dXN8TDplbnxGOmF3YXJlfFQ6cHJvc3BlY3Rpbmd8WjpkZW1hbmRnZW58STppbWMtY29uZmx1ZW5jZS1zbGlkZXN8QTphbGxhfEQ6YWxsZCZ1dG1fY29udGVudD17YWRncm91cG5hbWV9X2ltYWdlLWNvcmUtYnJhbmQtZGVmYXVsdC1zbGlkZXMtbXVsdGktbmEtcG9saXNoZWQtbWFraW5nYWRlY2smZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0NDU1Mzc0Mjg1uBP___________8BsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF76Da0AfithruhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMI98PXu8_NmAMVTzEEBB2mRRamEAEYAyAAEgKRv_D_BwE&num=3&cid=CAASqwHkaFF4DyzPdSJe8NXocT1aej_pzxdCEv7q2q6p8xP3uFdsR2VS-tCs-X866SPKtISgh_SQZ1TKeoE9XBYpzPWZd4K_ZqSC8GjM1C8JdqWCb8dNbVrnO3xViY9KW0JKpjXS2a8xj7ezByfvVKq8CrFy9bPSiEcyvCBkFa5OPXMGhQkySZyATxpZerx77BF5PyRqsNCaezek_IR4zHdSLCQcoArqUYeB57Oy_zU&sig=AOD64_0-BrCVeQX5bu9H6XH0--8KO9UOvQ&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Atlassian",
+        "thumbnail": "https://lh4.googleusercontent.com/proxy/kugWmQFUd8cnQf2hPNsd5mOybooVhLeytsWQxLIiUz76xLvEAGHaZimFHL0HrfLrjsLKYZ5JYtHwymIvFHHMaoBDQlUMXL_uM-kWB9u4_0bXi_WKeSSTjQPB6dRYhHdVlIM"
+      },
+      "description": "Stop rebuilding your doc slide by slide. Let Rovo in Confluence create the deck for you.",
+      "thumbnail": {
+        "static": "https://lh4.googleusercontent.com/proxy/kugWmQFUd8cnQf2hPNsd5mOybooVhLeytsWQxLIiUz76xLvEAGHaZimFHL0HrfLrjsLKYZ5JYtHwymIvFHHMaoBDQlUMXL_uM-kWB9u4_0bXi_WKeSSTjQPB6dRYhHdVlIM"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "Managed Detection And Response. Get Complete Protection Against Today’s Toughest Threats.",
+      "link": "https://www.youtube.com/watch?v=QKmDXz0_ei8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=QKmDXz0_ei8",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CBzHJtxwda7eMOs_ikNAPpovZsAq1pcWJiwHL9I6evBawkB8QBCAAYMnW5YzkpPATggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYS7q_wCqAMEyAMKqgSwAk_QG4TYEeIaczng64WlDPhjW_uTb5zggfN1IedB_bX44FoVamW5k-WfBgBP_1MVWG3pN2_8WWByvMtbtirWomkqVNQ4KaFgu3c2pqiXvyIyDyCmMtmB-DJoTevv7crPRB1XlxBdbuduKmUuWfs79WvTr3t7yxm--h0yDMTMV68iWvJ8fNP60KtuY-9fzjYrlOKEUp2PdVP5px_Pj019gTgbvmp4lY7HveCDkynqaiqwEX3iE2P0MgtSqpcUeIYPuACZGkT9DWdvJkMkptk2N4SI7lXaN9dEzPsW5oVJgBdRb23YXomn_6JUGCZyiin9rKk5W-8e7Lzr1HeRYGC0bWPRLlNJNxufi2OvTiHtd86SBXMTG_V4mOGR1iGjA1mSWQT7Zuyb6W9u2gj0jrj4UbSIBdvSlJ9bkgUHCBN4xKXaOqAGoQGAB5yO7TmQBwSoB6XPsQKoB-edsQKoB-idsQKoB4P2sQKoB6jSG6gHsdwbqAewm7ECqAf9srECqAfIz7ECqAfJz7ECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAee6rECqAef6rECqAf467ECqAe86rECqAfv8bECqAf8r7ECqAfVzhuoB77ZsQKoB7_ZsQKoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxApIIC1FLbURYejBfZWk4qAgB0gg1CIBBEAEYXjIJgoKAgICAgIAEOg-AQoDAgICAgICAAqqAgBhI2aDSNVAUWOjP1rvPzZgDYAGaCT1odHRwczovL3d3dy5jcm93ZHN0cmlrZS5jb20vZW4tdXMvcHJvZHVjdHMvdHJpYWxzL3RyeS1mYWxjb24vsQnd6rOj0aHw7MgJF8gJjwHICcIByAmXApgLAboLOggDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEBgAIBiAIFugMFdmljYmbQCxKiDERiHQobY29tLmNyb3dkc3RyaWtlLmZhbGNvbmV2ZW50ah4KHGNvbS5jcm93ZHN0cmlrZS5mYWxjb25tb2JpbGV4AIgBANIMAhAB2gwlCgoQ0KW6icPgzMtcEgIBAxoNGNvSlJ9bIL-tgKaABkABSgIQH5oNARKqDQJVU8gNAdINmwJodHRwczovL3d3dy5jcm93ZHN0cmlrZS5jb20vZW4tdXMvcHJvZHVjdHMvdHJpYWxzL3RyeS1mYWxjb24vP3V0bV9zb3VyY2U9eW91dCZ1dG1fbWVkaXVtPWRpcyZ1dG1fY2FtcGFpZ249ZW5kcCZ1dG1fdGVybT1kZ2VuX2xhbF90cmlhbCZ1dG1fbGFuZ3VhZ2U9ZW4tdXMmdXRtX2NvbnRlbnQ9Y3J3ZC1zYWlhLWFtZXItdXMtZW4tbGtsLWl0ZG0tdHJsLXRyZXEtZGdlbl92MV9jMV94LXgtdmlkJmNxX3BsYWM9eW91dHViZS5jb20mZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0NDkyOTc2NDc1uBP___________8BiBQCsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF2bzbFRv_odZuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMI98PXu8_NmAMVTzEEBB2mRRamEAEYBCAAEgLnL_D_BwE&num=4&cid=CAASqwHkaFF4DyzPdSJe8NXocT1aej_pzxdCEv7q2q6p8xP3uFdsR2VS-tCs-X866SPKtISgh_SQZ1TKeoE9XBYpzPWZd4K_ZqSC8GjM1C8JdqWCb8dNbVrnO3xViY9KW0JKpjXS2a8xj7ezByfvVKq8CrFy9bPSiEcyvCBkFa5OPXMGhQkySZyATxpZerx77BF5PyRqsNCaezek_IR4zHdSLCQcoArqUYeB57Oy_zU&ad_cpn=%5BCPN%5D&sig=AOD64_1NZwSiOm0nzzCyFgFYdXnUMQcy9A&ctype=110&video_id=QKmDXz0_ei8&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "CrowdStrike",
+        "thumbnail": "https://yt3.ggpht.com/proxy/OlFkuBaPVLl-OSKcmGpSAjJJOfkrjdTZmtJZlpVWb4rfWt--7ZS1cmvLDS4UAItSyZV8yFTWDBSXKhqiM01q8CjN2wkLxIhvH81d9LP_0dhtAiLjChvH1TSekxZvHsaMGuUK_6j5A9uzc3Bw6BCaeDku-8dWb0oHiHU7nnATPX8HtI0hbl9X0wQZiCbz2174grI47f_1hrNilbIIG56lUc3FgsfD_IXIm4LjkD0HJMumUZSixAR3ysem3UlsPC9SD3rZfEA=w68-h68-nd"
+      },
+      "description": "Continuously Strengthened By A World-Class Team Dedicated To Stopping Adversaries.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/QKmDXz0_ei8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj_yMPPBhjg6gQg4KgB&rs=AOn4CLA4M9E2I7P4xZrAca9x4ktTX1OpKA"
+      }
+    },
+    {
+      "position_on_page": 19,
+      "title": "Type to create it, with new AI tools from Squarespace.",
+      "link": "https://www.youtube.com/watch?v=THTWc69K0c4",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=THTWc69K0c4",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CMFaKtxwda7eMOs_ikNAPpovZsAqK6fSxiwHqzeqtshawkB8QBSAAYMnW5YzkpPATggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAfClvdICqAMEyAMKqgTQAk_QG4TYEeIaczng64WlDPhjW_uTb5zggfN1IedB_bX44FoVamW5k-WfBgBP_1MVWG3pN2_8WWByvMtbtirWomkqVNQ4KaFgu3c2pqiXvyIyDyCmMtmB-DJoTevv7crPRB1XlxBdbuduKmUuWfs79WvTr3t7yxm--h0yDMTMV68iWvJ8fNP60KtuY-9fzjYrlOKEUp2PdVP5px_Pj019gTgbvmp4lY7HveCDkynqaiqwEX3iE2P0MgtSqpcUeIYPuACZGkT9DWdvJkMkptk2N4SI7lXaN9dEzPsW5oVJgBdRb23YXomn_6JUGCYLiSn9oak5CZFnhr_517h2s1J5dR3jAnPRPvkZJjbR5LoqXSIc46tgAP8fL5ed7Jv8Gllz9Y-EzB_1fofh7gZMlfaSxofhgvIzPal1FyiyTj-TzjFhUdxmxis9-Qu3YPO5rx96LIgFupKqolGSBQgIE3ik-eGtAaAGoQGAB_jZwq0BkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgH1c4bqAe-2bECqAe_2bECqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQKSCAtUSFRXYzY5SzBjNKgIAdIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjoz9a7z82YA2ABmgk3aHR0cHM6Ly93d3cuc3F1YXJlc3BhY2UuY29tL3dlYnNpdGVzL2FpLXdlYnNpdGUtYnVpbGRlcrEJRwDZfYKYFl_ICRfICY8ByAnCAcgJlwK6CzoIAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBA4ACAYgCBboDBXZpY2Jm0AsS4AsBogxRYiAKHmNvbS5zcXVhcmVzcGFjZS5zcXVhcmVzcGFjZWFwcGooCiZjb20uc3F1YXJlc3BhY2UuYW5kcm9pZC5zcXVhcmVzcGFjZWFwcHgAiAEA0gwCEAHaDCUKChDgjMnntpXd6zYSAgEDGg0YupKqolEgusrchZ8FQAFKAhAfmg0BEqoNAlVTyA0B0g22CGh0dHBzOi8vYWQuZG91YmxlY2xpY2submV0L2RkbS90cmFja2Nsay9ONzE4Njc5LjMxNTlHT09HTEUvQjM0NDQ1NDg5LjQ1ODIzOTUzNztkY190cmtfYWlkPTY1MjY4MzY4NjtkY190cmtfY2lkPTI2NjQ4NTEwMTtkY19kYm1fdG9rZW49QU9qZUxORUFBQUE2Q2pNS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloTUl1cEtxb2xHb0FvUGd0UUt3QXRfQzhPVURRRHNRdTRDMEF1U0ZFMkdhQVZZUmF5VHlPeWFxY2RBPTtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xO2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0JrNFpLZjJWX1YydFZaUnZCZU9XY080NFBNZDl5WmZha3g5SGdTSk02T2lCWkFrVzRDeDBTMlBGd1VOME5ZeWhRWGRtSTY0UXBXSnVXRDFBO2Vwcz1BSGFzOGNEcE14RVFobXpEaEVNbXJvWnZ4MTVtNlJDWEVJd3FiTWpCY3c0bm1tTDl6V2xuUWlMOUhiT2tiTDBhN0J2MENIclBXTEcyS2lhTnQ0RTJQTXVHWnRCclFmTDZBc3puVjdBVDVXRDdBSHlVUjI0O2NpZD1DQUVTbWdIZzlxb0JrbmhXQlRqbTVkRjVhWEZLak5uV2RjaHl0bThXdENlSVNtWFlHNFptZjE1MXJBNXBkNkdZeUxXSklSWmJONFF6QUwyXzl4MnJCNW9fdVpRUW96R2ppcUdRS2NmVjJOYzhtdkhxaXBTRGNwV2l0b0NDYkJFQTd0bE1HSm1QYnMzTk5DdVBvOVUxZElORDMtVHA5cFhlT1Y2N0xfU1dHclZIMzM4VUU3bVlTd2I4NUFYUFVrLWh6ZDc2TnRDRHZMSTVHUUc1elhORDtkY19wdWJpZD02P2h0dHBzOi8vd3d3LnNxdWFyZXNwYWNlLmNvbS93ZWJzaXRlcy9haS13ZWJzaXRlLWJ1aWxkZXI_Y2hhbm5lbD12aWRlb19wcm9ncmFtbWF0aWMmc3ViY2hhbm5lbD1ONzE4Njc5LjMxNTlHT09HTEUmY2FtcGFpZ249MzQ0NDU0ODkmc3ViY2FtcGFpZ249NDU4MjM5NTM3XzY1MjY4MzY4NiZzb3VyY2U9MjY2NDg1MTAxJnV0bV9tZWRpdW09dmlkZW9fcHJvZ3JhbW1hdGljJnV0bV9zb3VyY2U9TjcxODY3OS4zMTU5R09PR0xFJnV0bV9jb250ZW50PSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjE4MTUyNjU1OTSwE-3p9Ca4E____________wGIFAGwFAPAFYGAgEDQFQHYFQGYFgGoFgHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXzYBTjhs5jVi6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMI98PXu8_NmAMVTzEEBB2mRRamEAEYBSAAEgIr5vD_BwE&num=5&cid=CAASqwHkaFF4DyzPdSJe8NXocT1aej_pzxdCEv7q2q6p8xP3uFdsR2VS-tCs-X866SPKtISgh_SQZ1TKeoE9XBYpzPWZd4K_ZqSC8GjM1C8JdqWCb8dNbVrnO3xViY9KW0JKpjXS2a8xj7ezByfvVKq8CrFy9bPSiEcyvCBkFa5OPXMGhQkySZyATxpZerx77BF5PyRqsNCaezek_IR4zHdSLCQcoArqUYeB57Oy_zU&ad_cpn=%5BCPN%5D&sig=AOD64_1VFJnmxx5vVmDtZfSz5cIz14YwnA&ctype=110&video_id=THTWc69K0c4&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Squarespace",
+        "thumbnail": "https://yt3.ggpht.com/proxy/OV0yjYL3Kk9I_i7Omx09d9RPjt0_v4WbF7A4zOK17mKSTTLGS6IO5mPBrpBATxaPMOmf0MGg_Ub91n5qb0n0PLL_J9gidUb63dm9kE-Nwkg_7ZqLObNCs5G-E0YLi1MvkceqjxZndTLsAbHnJpP7OC_QAhOQZtbUFk8jZD838Uhn1Ibf0TfqBSYqRLc2WV7uen0op44FyOJoJOb0pAE2hP68C2i7Kf-ZIeH6Z7WWqDm3UWjzKA17dHtTZKxulgfXUtKJF44=w68-h68-nd"
+      },
+      "description": "Build a website, create images, and see how it shows up online, with Squarespace.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/THTWc69K0c4/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARg8IFoocjAP&rs=AOn4CLAAMEcFPuRBk34J7dcWG77YX7pz9A"
+      }
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 2,
+      "title": "Flutter Dart Dersleri: Sıfırdan Başlıyoruz (2025)",
+      "link": "https://www.youtube.com/playlist?list=PL_6SFaIEF8jEq23G_cjPvrBM7_Hpi5xz0",
+      "channel": {
+        "name": "HQ NET",
+        "channel_id": "UCbXTlaQByPlMBcRmpDdEAMg",
+        "link": "https://www.youtube.com/@hq_net"
+      },
+      "videos": [
+        {
+          "title": "Flutter ile Mobil Uygulama Geliştirme #1 - Flutter Nedir ve Ne İşe Yarar?",
+          "length": "5:05",
+          "link": "https://www.youtube.com/watch?v=4e50EeyDyiE&list=PL_6SFaIEF8jEq23G_cjPvrBM7_Hpi5xz0"
+        },
+        {
+          "title": "Flutter Kurulumu - Flutter Dersleri #2",
+          "length": "7:15",
+          "link": "https://www.youtube.com/watch?v=Rn_3M8pO9kg&list=PL_6SFaIEF8jEq23G_cjPvrBM7_Hpi5xz0"
+        }
+      ],
+      "video_count": 46,
+      "thumbnail": "https://i.ytimg.com/vi/4e50EeyDyiE/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAYiqfMy2AcvtZdWc9IdQlmiW7ySw"
+    },
+    {
+      "position_on_page": 3,
+      "title": "Flutter Dersleri | Sıfırdan İleri Seviyeye Dart & Flutter & Firebase ile Kodlama Programlama ve Çapraz Platform Mobil Uygulama Geliştirme Dersleri",
+      "link": "https://www.youtube.com/playlist?list=PLNRtC6HXL3EDnn4naNGqlQSFqGyMXXWow",
+      "channel": {
+        "name": "OA Başaran",
+        "channel_id": "UCPWLGgEe9hUo4wBjNp2nf-Q",
+        "link": "https://www.youtube.com/@oabasaran"
+      },
+      "videos": [
+        {
+          "title": "Flutter ile Yazılım Kariyerini Başlat | Kodlama Programlama Yazılım ve Uygulama Geliştirme Eğitimi",
+          "length": "2:17",
+          "link": "https://www.youtube.com/watch?v=C3c_sBPXDkQ&list=PLNRtC6HXL3EDnn4naNGqlQSFqGyMXXWow"
+        },
+        {
+          "title": "00# (Oynatma Listesi İntrosu) Dart & Flutter & Firebase ile Android iOS Uygulama Geliştirme Seti",
+          "length": "0:25",
+          "link": "https://www.youtube.com/watch?v=8QybtDVdaxk&list=PLNRtC6HXL3EDnn4naNGqlQSFqGyMXXWow"
+        }
+      ],
+      "video_count": 89,
+      "thumbnail": "https://i.ytimg.com/vi/C3c_sBPXDkQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDHYT92EEmvVJRngeWKoUdmesXyfA"
+    },
+    {
+      "position_on_page": 5,
+      "title": "Flutter ile Sıfırdan Uygulama Geliştirme",
+      "link": "https://www.youtube.com/playlist?list=PLJ5EAGz05Q3FJG96SH8GoWcSUg8IHwtnt",
+      "channel": {
+        "name": "Suat Özkaya",
+        "channel_id": "UCU0XSqz_hWLJbmlr7kCmvAg",
+        "link": "https://www.youtube.com/@suat.ozkaya"
+      },
+      "videos": [
+        {
+          "title": "1.2 - Flutter Nedir? - Sıfırdan Flutter ile Uygulama Geliştirme",
+          "length": "5:35",
+          "link": "https://www.youtube.com/watch?v=5Rem_CKxvF8&list=PLJ5EAGz05Q3FJG96SH8GoWcSUg8IHwtnt"
+        },
+        {
+          "title": "1.3 - Flutter'a Giriş ve Widget'lara Kısa Bir Bakış - Sıfırdan Flutter ile Uygulama Geliştirme",
+          "length": "20:25",
+          "link": "https://www.youtube.com/watch?v=odtcMb7trtI&list=PLJ5EAGz05Q3FJG96SH8GoWcSUg8IHwtnt"
+        }
+      ],
+      "video_count": 115,
+      "thumbnail": "https://i.ytimg.com/vi/5Rem_CKxvF8/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAAnbgf90k3nH6of99-DgqMPB8EIQ"
+    },
+    {
+      "position_on_page": 6,
+      "title": "Flutter Dersleri 2023",
+      "link": "https://www.youtube.com/playlist?list=PLJbRSPP1eDeWJO9qKA7gI6eExO6ta44pc",
+      "channel": {
+        "name": "DTech Eğitim",
+        "channel_id": "UCuwG6f82pgSmwrpvWIUj50g",
+        "link": "https://www.youtube.com/@dtechegitim"
+      },
+      "videos": [
+        {
+          "title": "1. Flutter Hakkında Bilgi - Flutter Dersleri 2023",
+          "length": "6:22",
+          "link": "https://www.youtube.com/watch?v=eS9R35nHpfk&list=PLJbRSPP1eDeWJO9qKA7gI6eExO6ta44pc"
+        },
+        {
+          "title": "2. Flutter windows kurulumu - Flutter Dersleri 2023",
+          "length": "9:56",
+          "link": "https://www.youtube.com/watch?v=Jkm8LCO0MTo&list=PLJbRSPP1eDeWJO9qKA7gI6eExO6ta44pc"
+        }
+      ],
+      "video_count": 26,
+      "thumbnail": "https://i.ytimg.com/vi/eS9R35nHpfk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD6dPlbLmst0boA4Uf4S_XZlMJMDA"
+    },
+    {
+      "position_on_page": 8,
+      "title": "SIFIRDAN FLUTTER & DART İLE MOBİL UYGULAMA EĞİTİMİ SETİ ( 2026 )",
+      "link": "https://www.youtube.com/playlist?list=PLdH_THKvos6BYNnYskbYYb25UzDg8QmNH",
+      "channel": {
+        "name": "Tech Code Space",
+        "channel_id": "UCAzSy3vvf7T-UcsOMRQ4oqw",
+        "link": "https://www.youtube.com/@tcodespace19"
+      },
+      "videos": [
+        {
+          "title": "Flutter’a Sıfırdan Başla 🚀 Visual Studio Code ile Flutter Kurulumu (Adım Adım Rehber) | FLUTTER 2026",
+          "length": "16:53",
+          "link": "https://www.youtube.com/watch?v=EnKZYZmkWDQ&list=PLdH_THKvos6BYNnYskbYYb25UzDg8QmNH"
+        },
+        {
+          "title": "Visual Studio Code ile Flutter Kurulumu - Gerekli Eklentiler ve Emülatör Kurulumu ve Ayarlama 2026",
+          "length": "9:40",
+          "link": "https://www.youtube.com/watch?v=BUUmfv-1hQU&list=PLdH_THKvos6BYNnYskbYYb25UzDg8QmNH"
+        }
+      ],
+      "video_count": 74,
+      "thumbnail": "https://i.ytimg.com/vi/EnKZYZmkWDQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDy6VDv7H42iVEREu7if7fP6QPYdw"
+    },
+    {
+      "position_on_page": 9,
+      "title": "Flutter & Dart: Temelden Zirveye Flutter",
+      "link": "https://www.youtube.com/playlist?list=PL1k5oWAuBhgXdw1BbxVGxxWRmkGB1C11l",
+      "channel": {
+        "name": "HardwareAndro",
+        "channel_id": "UCdUaAKTLJrPZFStzEJnpQAg",
+        "link": "https://www.youtube.com/@HardwareAndro"
+      },
+      "videos": [
+        {
+          "title": "Temelden Zirveye Flutter:#0 Giriş, Nedir, Mantık ve Düşüncesi",
+          "length": "1:06:03",
+          "link": "https://www.youtube.com/watch?v=lpvuM9lo3HU&list=PL1k5oWAuBhgXdw1BbxVGxxWRmkGB1C11l"
+        },
+        {
+          "title": "Temelden Zirveye Flutter: #2 Scaffold, Text, Sizezdbox, Drawer",
+          "length": "1:06:06",
+          "link": "https://www.youtube.com/watch?v=_urkuAYkpzc&list=PL1k5oWAuBhgXdw1BbxVGxxWRmkGB1C11l"
+        }
+      ],
+      "video_count": 21,
+      "thumbnail": "https://i.ytimg.com/vi/lpvuM9lo3HU/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAbjVgGlk2TDm9L1cNg1rOFht6J3Q"
+    },
+    {
+      "position_on_page": 10,
+      "title": "2024 İTÜ Girişimcilik Klübü BeeTech Mobil Uygulama Eğitimi - Flutter -",
+      "link": "https://www.youtube.com/playlist?list=PLrWGe5fM0LZ5vWM6AR5A4Mt4yWRHeKyvf",
+      "channel": {
+        "name": "M. Ali Bayram",
+        "channel_id": "UC6xZXR2zd76Jx13-3u39wQA",
+        "link": "https://www.youtube.com/@MehmetAliBayram"
+      },
+      "videos": [
+        {
+          "title": "Flutter ile Etkileşimli Mobil Uygulama Yapımı Eğitim Serisinin Tanıtımı",
+          "length": "7:04",
+          "link": "https://www.youtube.com/watch?v=oBPnB9u2hzs&list=PLrWGe5fM0LZ5vWM6AR5A4Mt4yWRHeKyvf"
+        },
+        {
+          "title": "Yazılıma Yeni Başlayanlar İçin Flutter Kurulumu Serisi (Tanıtım)",
+          "length": "3:59",
+          "link": "https://www.youtube.com/watch?v=wKIvcV8sOEE&list=PLrWGe5fM0LZ5vWM6AR5A4Mt4yWRHeKyvf"
+        }
+      ],
+      "video_count": 30,
+      "thumbnail": "https://i.ytimg.com/vi/oBPnB9u2hzs/hq720.jpg?sqp=-oaymwExCNAFEJQDSFryq4qpAyMIARUAAIhCGAHwAQH4Af4JgALQBYoCDAgAEAEYXCBcKFwwDw==&rs=AOn4CLD_uJ2u53juWBiHsTGi6SH2n1-_rw"
+    },
+    {
+      "position_on_page": 16,
+      "title": "Flutter Tutorial for Beginners",
+      "link": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9jLYyp2Aoh6hcWuxFDX6PBJ",
+      "channel": {
+        "name": "Net Ninja",
+        "channel_id": "UCW5YeuERMmlnqo4oq8vwUpg",
+        "link": "https://www.youtube.com/@NetNinja"
+      },
+      "videos": [
+        {
+          "title": "Flutter Tutorial for Beginners #1 - Intro & Setup",
+          "length": "12:06",
+          "link": "https://www.youtube.com/watch?v=1ukSR1GRtMU&list=PL4cUxeGkcC9jLYyp2Aoh6hcWuxFDX6PBJ"
+        },
+        {
+          "title": "Flutter Tutorial for Beginners #2 - Flutter Overview",
+          "length": "4:27",
+          "link": "https://www.youtube.com/watch?v=bKueYVtV0eA&list=PL4cUxeGkcC9jLYyp2Aoh6hcWuxFDX6PBJ"
+        }
+      ],
+      "video_count": 36,
+      "thumbnail": "https://i.ytimg.com/vi/1ukSR1GRtMU/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAQImpkz7PTdgq37y2lWPhSQi1hKg"
+    },
+    {
+      "position_on_page": 23,
+      "title": "Flutter Örnek Uygulama Serisi - Orta Seviye",
+      "link": "https://www.youtube.com/playlist?list=PL_6SFaIEF8jGgAEaZVoIJEk8UH5h_Tom2",
+      "channel": {
+        "name": "HQ NET",
+        "channel_id": "UCbXTlaQByPlMBcRmpDdEAMg",
+        "link": "https://www.youtube.com/@hq_net"
+      },
+      "videos": [
+        {
+          "title": "Flutter ile Örnek Mobil Uygulama Projesi - Uygulamayı Bitiriyoruz! (Ders 7)",
+          "length": "1:18:46",
+          "link": "https://www.youtube.com/watch?v=9xQso2vFuis&list=PL_6SFaIEF8jGgAEaZVoIJEk8UH5h_Tom2"
+        },
+        {
+          "title": "Flutter ile Örnek Mobil Uygulama Projesi - Konumlar Sayfası (Ders 6)",
+          "length": "28:40",
+          "link": "https://www.youtube.com/watch?v=xtAOcVxSjbk&list=PL_6SFaIEF8jGgAEaZVoIJEk8UH5h_Tom2"
+        }
+      ],
+      "video_count": 7,
+      "thumbnail": "https://i.ytimg.com/vi/9xQso2vFuis/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBRCi5biDxyPI3M8JhGFk9LA9F5rQ"
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 11,
+      "title": "Hiç Kod Bilmeden Flutter ile Mobil Uygulama Geliştirme 🚀 | Tek Videoda Gerçek Proje",
+      "link": "https://www.youtube.com/watch?v=_W_T6YKrPn0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=_W_T6YKrPn0",
+      "video_id": "_W_T6YKrPn0",
+      "channel": {
+        "name": "Rehber Yazılım",
+        "channel_id": "UC7X-Y7-pcHjEUJks-fqUsRQ",
+        "link": "https://www.youtube.com/@rehberyazilimtr",
+        "thumbnail": "https://yt3.ggpht.com/gJ-UaN9G_SkyIla3Z64Jiocwwihn3TCQpkIpsgApGqJWdkBIIpfVvrKD48zPrNUpbjXgXe-K=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 15055,
+      "length": "1:13:14",
+      "description": "Hiç kod bilmeden mobil uygulama geliştirmek mümkün mü? Evet! Bu videoda, Flutter'ın sunduğu görsel araçları kullanarak tek ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/_W_T6YKrPn0/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjHgarHBhjg6gQg4KgB&rs=AOn4CLCVeNmGL6HncIFr2447E4X6ywejZA",
+        "rich": "https://i.ytimg.com/an_webp/_W_T6YKrPn0/mqdefault_6s.webp?du=3000&sqp=CKmk9NgG&rs=AOn4CLCKc27xm4yuxM_xMq9bdpwK_J5pkw"
+      }
+    },
+    {
+      "position_on_page": 15,
+      "title": "Flutter ile Etkileşimli Mobil Uygulama Yapımı Eğitim Serisinin Tanıtımı",
+      "link": "https://www.youtube.com/watch?v=oBPnB9u2hzs",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=oBPnB9u2hzs",
+      "video_id": "oBPnB9u2hzs",
+      "channel": {
+        "name": "M. Ali Bayram",
+        "channel_id": "UC6xZXR2zd76Jx13-3u39wQA",
+        "link": "https://www.youtube.com/@MehmetAliBayram",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mKGPRxAfdB9s068Mx9EHj05AakTMHFB5-diFthOQioAQg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 yıl önce",
+      "views": 2994,
+      "length": "7:04",
+      "description": "Bu videoda hazırlamış olduğumuz eğitim serisinin süreci hakkında bilgi alacaksınız. Figma'daki proje linki; ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/oBPnB9u2hzs/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhcIFwoXDAP&rs=AOn4CLCB3d-c9rdI4EJZBKD-7iAxKHL_3g",
+        "rich": "https://i.ytimg.com/an_webp/oBPnB9u2hzs/mqdefault_6s.webp?du=3000&sqp=CPad9NgG&rs=AOn4CLDDfr394Dq1FuH5IxrWxxVSTD1bbA"
+      }
+    },
+    {
+      "position_on_page": 20,
+      "title": "Flutter ile Mobil Uygulama Geliştirme Uzaktan Eğitim Kursu",
+      "link": "https://www.youtube.com/watch?v=_ei2sZRCueA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=_ei2sZRCueA",
+      "video_id": "_ei2sZRCueA",
+      "channel": {
+        "name": "Mustafa Hoca ",
+        "channel_id": "UCvCElV8RsYy-bY9nOSm6R-Q",
+        "link": "https://www.youtube.com/@mustafahocaegitim248",
+        "thumbnail": "https://yt3.ggpht.com/vGQ2LLAD0guxkwKRF8bL9fr9KdNVcKog1FlviwORRNhWP1QCs1qwnQ3Dw2VcQfLF7ZVTHBntxrI=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4 yıl önce",
+      "views": 1269,
+      "length": "2:35",
+      "description": "Flutter ile Mobil Uygulama Geliştirme Uzaktan Eğitim Kursu Soruları ve Cevapları #flutter #eba #meb #flutterdersleri 10 soru ( 10 ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/_ei2sZRCueA/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiM3o6XBhjg6gQg4KgB&rs=AOn4CLAnxKX2Pc-8JdFV8i2Ly3jQQlFLQA",
+        "rich": "https://i.ytimg.com/an_webp/_ei2sZRCueA/mqdefault_6s.webp?du=3000&sqp=CMC29NgG&rs=AOn4CLCwHVgJhtZJKn2ECsxzmqHxofv2Vw"
+      }
+    },
+    {
+      "position_on_page": 22,
+      "title": "08# Flutter ile Temel Blog Uygulaması | Flutter ile Mobil Uygulama Geliştirme Eğitimi",
+      "link": "https://www.youtube.com/watch?v=WlZWBplS5UA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=WlZWBplS5UA",
+      "video_id": "WlZWBplS5UA",
+      "channel": {
+        "name": "OA Başaran",
+        "channel_id": "UCPWLGgEe9hUo4wBjNp2nf-Q",
+        "link": "https://www.youtube.com/@oabasaran",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mBI6eylKT-2PvXspmlSlZt61FGxr-C6jN2rRyFBdfMoQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "6 yıl önce",
+      "views": 11947,
+      "length": "20:25",
+      "description": "Tüm dersler için oynatma listesini takip ediniz: ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/WlZWBplS5UA/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiA5JT9BRjg6gQg4KgB&rs=AOn4CLCsz58htxUYsjoNeoX1otvAGWWRMQ",
+        "rich": "https://i.ytimg.com/an_webp/WlZWBplS5UA/mqdefault_6s.webp?du=3000&sqp=CNCV9NgG&rs=AOn4CLAfGLz2NfXJ8tGz8c2L76G7V7KLZA"
+      }
+    },
+    {
+      "position_on_page": 24,
+      "title": "Baştan Sona Flutter ile Mobil Uygulama Geliştirme - Orta Seviye (Türkçe)",
+      "link": "https://www.youtube.com/watch?v=x5dk0U0k88s",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=x5dk0U0k88s",
+      "video_id": "x5dk0U0k88s",
+      "channel": {
+        "name": "HQ NET",
+        "channel_id": "UCbXTlaQByPlMBcRmpDdEAMg",
+        "link": "https://www.youtube.com/@hq_net",
+        "thumbnail": "https://yt3.ggpht.com/resdaaDARJWb_nzq_otTi659sx2dGNQM9fkJ-sN_c82z06r2kAD5XS0BJWx1Gy1Je2HrmH0Rn8c=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 yıl önce",
+      "views": 21345,
+      "length": "4:37:57",
+      "description": "Flutter ile mobil uygulama yapma ve geliştirme adımlarını uygulama örnekleri konusu üzerinden oluşturduğum bu eğitim serisi ile ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/x5dk0U0k88s/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiPq8q4Bhjg6gQg4KgB&rs=AOn4CLAoU1or70jN_zskThNE3-dhqXrHVw",
+        "rich": "https://i.ytimg.com/an_webp/x5dk0U0k88s/mqdefault_6s.webp?du=3000&sqp=CLm19NgG&rs=AOn4CLB8qr_XjrnkZMkn0ZQn-dQba2dVWw"
+      }
+    },
+    {
+      "position_on_page": 25,
+      "title": "Flutter’a Sıfırdan Başla 🚀 Visual Studio Code ile Flutter Kurulumu (Adım Adım Rehber) | FLUTTER 2026",
+      "link": "https://www.youtube.com/watch?v=EnKZYZmkWDQ",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=EnKZYZmkWDQ",
+      "video_id": "EnKZYZmkWDQ",
+      "channel": {
+        "name": "Tech Code Space",
+        "channel_id": "UCAzSy3vvf7T-UcsOMRQ4oqw",
+        "link": "https://www.youtube.com/@tcodespace19",
+        "thumbnail": "https://yt3.ggpht.com/fZ5IG5UEazrOIxY1qFpXOSeqUdL9fW1v-yrawe0l2lwsgwXuc179tbmgNtnAwoiIRqrDCg7nzH8=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "10 ay önce",
+      "views": 15205,
+      "length": "16:53",
+      "description": "Flutter ile mobil uygulama geliştirmek isteyenler için Flutter dersleri serisine başlamış bulunuyoruz. flutter kurulumu 2026 ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/EnKZYZmkWDQ/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjFmpnPBhjg6gQg4KgB&rs=AOn4CLCJfgP__izUdaFEW0XcXfFVizdCBA",
+        "rich": "https://i.ytimg.com/an_webp/EnKZYZmkWDQ/mqdefault_6s.webp?du=3000&sqp=CJym9NgG&rs=AOn4CLDe-a_XJClP4Ut5dvNvPvB_Zk8EXA"
+      }
+    },
+    {
+      "position_on_page": 26,
+      "title": "AI ile KOD YAZMADAN Flutter Quiz Uygulaması Geliştirelim! Yapay Zeka ile Android ve IOS Mobil App",
+      "link": "https://www.youtube.com/watch?v=O8ZdzJJnv5w",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=O8ZdzJJnv5w",
+      "video_id": "O8ZdzJJnv5w",
+      "channel": {
+        "name": "Mert Korkmaz",
+        "channel_id": "UCAg1BveiinKJfIidOxyPz1w",
+        "link": "https://www.youtube.com/@okulai",
+        "thumbnail": "https://yt3.ggpht.com/a7SL0C2TBjMT9_hlJMVVT9TFeeyUHg5Lfi9UgNPuoZOoDhpLEU8kDKJW7AOVNh6e1fAQyrO8=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "11 ay önce",
+      "views": 677,
+      "length": "48:19",
+      "description": "Kod Yazmadan Flutter Quiz Uygulaması Geliştiriyoruz! Bu videoda tek satır kod yazmadan, tamamen yapay zekâ yardımıyla bir ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/O8ZdzJJnv5w/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjb_tPKBhjg6gQg4KgB&rs=AOn4CLCSHqznBwvc4WK91HbsvJLVtAigjw",
+        "rich": "https://i.ytimg.com/an_webp/O8ZdzJJnv5w/mqdefault_6s.webp?du=3000&sqp=CLC59NgG&rs=AOn4CLBpaYDI1SmPR2-qFaQM83si8jPqQg"
+      }
+    },
+    {
+      "position_on_page": 27,
+      "title": "İlk Uygulama -  Flutter İle Mobil Uygulama Geliştirme Eğitimi",
+      "link": "https://www.youtube.com/watch?v=_ZsaZwlp-ug",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=_ZsaZwlp-ug",
+      "video_id": "_ZsaZwlp-ug",
+      "channel": {
+        "name": "KUZEM - KOMEK Uzaktan Eğitim Merkezi",
+        "channel_id": "UCAMMPVtknkVQQHtS2kHQZ_g",
+        "link": "https://www.youtube.com/@KOMEKUZEM",
+        "thumbnail": "https://yt3.ggpht.com/FNY28Z9DFIj5ImBdxGugw8jECRTxFNyCiIbHHqHf-8WPiND652GDN1nAWkVG037V3yBmPm_h7t4=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1 yıl önce",
+      "views": 91,
+      "length": "15:56",
+      "description": "Bu eğitimimizde İlk Uygulama konusuna değindik. Eğitim Videolarının devamı için https://www.kuzem.org adresini ziyaret edebilir ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/_ZsaZwlp-ug/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARgTIFYofzAP&rs=AOn4CLDn_RQeWHsTta9ah6GHMdbnzUdjJQ",
+        "rich": "https://i.ytimg.com/an_webp/_ZsaZwlp-ug/mqdefault_6s.webp?du=3000&sqp=CMCy9NgG&rs=AOn4CLDIQxOkY9bZ6eaeO1n5UG2zWoN1Tg"
+      }
+    },
+    {
+      "position_on_page": 28,
+      "title": "Flutter ile Mobil Uygulama Geliştirme Uzaktan Eğitim İleri Seviye Kursu - Kurs Sonu Soruları",
+      "link": "https://www.youtube.com/watch?v=eFb-j0igZnA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=eFb-j0igZnA",
+      "video_id": "eFb-j0igZnA",
+      "channel": {
+        "name": "serdar hoca",
+        "channel_id": "UCNp_iCM0UT_e8Hp-Tn4gMEg",
+        "link": "https://www.youtube.com/@serdarhoca5194",
+        "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lyZaZn_feqZJKk2tNM0CbNQAxbE1bxrW-wPSeeAGzHRg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5 yıl önce",
+      "views": 2332,
+      "length": "2:53",
+      "description": "MEB - EBA: Flutter ile Mobil Uygulama Geliştirme Uzaktan Eğitim İleri Seviye Kursu - Kurs Sonu Soruları - 07-17 Haziran 2021.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/eFb-j0igZnA/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiyxJiGBhjg6gQg4KgB&rs=AOn4CLDzGFkbiNWjYB7V2lvlxT1wVYQBqg",
+        "rich": "https://i.ytimg.com/an_webp/eFb-j0igZnA/mqdefault_6s.webp?du=3000&sqp=CLCe9NgG&rs=AOn4CLBec1bJN9ksof3ntfCGreU4tQPq2g"
+      }
+    },
+    {
+      "position_on_page": 29,
+      "title": "Flutter'ın GELECEĞİ Var Mı? Yeni Başlayanlar ve Uzmanlar Ne Yapmalı?",
+      "link": "https://www.youtube.com/watch?v=o1EZtHChJSE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=tr&hl=tr&v=o1EZtHChJSE",
+      "video_id": "o1EZtHChJSE",
+      "channel": {
+        "name": "Denizhan Dalgıç",
+        "channel_id": "UCmlOv8tzf3mJGPe7FC6iQ9Q",
+        "link": "https://www.youtube.com/@denizhandalgic",
+        "thumbnail": "https://yt3.ggpht.com/H-3ryKB-hqTETtQ3or-omy2AO-pOqWRHJoeYi_CIbR4UCmKjK359sl5lPFc93mtNkUkMqmSY=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2 yıl önce",
+      "views": 21086,
+      "length": "5:43",
+      "description": "Google neyin peşinde? Kanala abone olun, beraber tartışalım. Geçtiğimiz aylarda Google'ın Flutter ve Dart ekiplerinde işten ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/o1EZtHChJSE/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiL1Kq0Bhjg6gQg4KgB&rs=AOn4CLBDPMwkf7fj0YHJvNb0wigp14GSnA",
+        "rich": "https://i.ytimg.com/an_webp/o1EZtHChJSE/mqdefault_6s.webp?du=3000&sqp=CJuA9NgG&rs=AOn4CLBaabpzPyMU8rC6Hiyu2wkmT0Itzw"
+      },
+      "chapters": [
+        {
+          "title": "Giriş",
+          "thumbnail": "https://i.ytimg.com/vi/o1EZtHChJSE/hqdefault_7000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBcgzY4994LDPfU1Ysp_aLH2IXV2g",
+          "time_start": 0
+        },
+        {
+          "title": "Google'da İşten Çıkarmalar",
+          "thumbnail": "https://i.ytimg.com/vi/o1EZtHChJSE/hqdefault_49000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCBocLIOz8FAiJiairWwrM0D4vXXQ",
+          "time_start": 24
+        },
+        {
+          "title": "Google I/O",
+          "thumbnail": "https://i.ytimg.com/vi/o1EZtHChJSE/hqdefault_86066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD6zYZfLBd8or3lfjLeoY2ah3Yrxg",
+          "time_start": 76
+        },
+        {
+          "title": "Flutter ve KMP Çakışması",
+          "thumbnail": "https://i.ytimg.com/vi/o1EZtHChJSE/hqdefault_111166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBq74rcDSPIYfIsudSbwJk21NEv6A",
+          "time_start": 105
+        },
+        {
+          "title": "Yeni Başlayanlara Kariyer Tavsiyeleri",
+          "thumbnail": "https://i.ytimg.com/vi/o1EZtHChJSE/hqdefault_175233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDg4H3Zukqr6HG4E3T9qVAy8q5ipA",
+          "time_start": 175
+        },
+        {
+          "title": "Uzmanlara Kariyer Tavsiyeleri",
+          "thumbnail": "https://i.ytimg.com/vi/o1EZtHChJSE/hqdefault_264866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAkcykf4tuR2bFKWLPJgTQ7F8c1dg",
+          "time_start": 245
+        },
+        {
+          "title": "Sonuç",
+          "thumbnail": "https://i.ytimg.com/vi/o1EZtHChJSE/hqdefault_294966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAg6Zk48y2W6krSeiB4SROd1oYu_g",
+          "time_start": 289
+        }
+      ]
+    }
+  ],
+  "shorts_results": [
+    {
+      "position_on_page": 12,
+      "shorts": [
+        {
+          "title": "Flutter'da jank'i 3 adımda azaltma rehberi",
+          "link": "https://www.youtube.com/shorts/LruJc3YvK60",
+          "thumbnail": "https://i.ytimg.com/vi/LruJc3YvK60/frame0.jpg",
+          "views_original": "86 görüntüleme",
+          "views": 86,
+          "video_id": "LruJc3YvK60"
+        },
+        {
+          "title": "Flutter ile Yapay Zeka: Akıllı Mobil Uygulamalar Geliştirin | flutter eğitimi | Opendart Akademi",
+          "link": "https://www.youtube.com/shorts/KZNBvzeFNG4",
+          "thumbnail": "https://i.ytimg.com/vi/KZNBvzeFNG4/frame0.jpg",
+          "views_original": "81 görüntüleme",
+          "views": 81,
+          "video_id": "KZNBvzeFNG4"
+        },
+        {
+          "title": "Flutter’s experimental windowing API",
+          "link": "https://www.youtube.com/shorts/siiQdMJpSPo",
+          "thumbnail": "https://i.ytimg.com/vi/siiQdMJpSPo/frame0.jpg",
+          "views_original": "2,6 B görüntüleme",
+          "views": 2600,
+          "video_id": "siiQdMJpSPo"
+        },
+        {
+          "title": "Flutter ile Kendi Ev Egzersizleri Uygulamamı Geliştirdim! 💪🔥 | Mobil Uygulama Geliştirme",
+          "link": "https://www.youtube.com/shorts/bJS8kDYvWzE",
+          "thumbnail": "https://i.ytimg.com/vi/bJS8kDYvWzE/frame0.jpg",
+          "views_original": "298 görüntüleme",
+          "views": 298,
+          "video_id": "bJS8kDYvWzE"
+        },
+        {
+          "title": "How to Build Your Own App with Flutter & Dart | BG TechVista",
+          "link": "https://www.youtube.com/shorts/XnBGeBCTD3c",
+          "thumbnail": "https://i.ytimg.com/vi/XnBGeBCTD3c/frame0.jpg",
+          "views_original": "133 görüntüleme",
+          "views": 133,
+          "video_id": "XnBGeBCTD3c"
+        }
+      ]
+    },
+    {
+      "position_on_page": 14,
+      "shorts": [
+        {
+          "title": "Flutter Tutorial for Beginners – Build This in 60s!",
+          "link": "https://www.youtube.com/shorts/55Cv7Mct5cM",
+          "thumbnail": "https://i.ytimg.com/vi/55Cv7Mct5cM/frame0.jpg",
+          "views_original": "3,3 Mn görüntüleme",
+          "views": 3300000,
+          "video_id": "55Cv7Mct5cM"
+        },
+        {
+          "title": "Flutter Tutorial for Beginners – Build This in 60s!",
+          "link": "https://www.youtube.com/shorts/XBF2QmNirZU",
+          "thumbnail": "https://i.ytimg.com/vi/XBF2QmNirZU/frame0.jpg",
+          "views_original": "690 B görüntüleme",
+          "views": 690000,
+          "video_id": "XBF2QmNirZU"
+        },
+        {
+          "title": "🔥 Flutter App Development Tutorial | Build a Flutter Project from Scratch | Flutter for Beginners",
+          "link": "https://www.youtube.com/shorts/5yrion2IbDU",
+          "thumbnail": "https://i.ytimg.com/vi/5yrion2IbDU/frame0.jpg",
+          "views_original": "88 B görüntüleme",
+          "views": 88000,
+          "video_id": "5yrion2IbDU"
+        },
+        {
+          "title": "Flutter Weather App 🌤️ in 10 Seconds!",
+          "link": "https://www.youtube.com/shorts/VCG9tNOzjCs",
+          "thumbnail": "https://i.ytimg.com/vi/VCG9tNOzjCs/frame0.jpg",
+          "views_original": "170 B görüntüleme",
+          "views": 170000,
+          "video_id": "VCG9tNOzjCs"
+        },
+        {
+          "title": "🔥 Flutter for Beginners 2026 | Build a Complete Mobile App | Flutter Project Tutorial",
+          "link": "https://www.youtube.com/shorts/Nk5SVNgLPYo",
+          "thumbnail": "https://i.ytimg.com/vi/Nk5SVNgLPYo/frame0.jpg",
+          "views_original": "15 B görüntüleme",
+          "views": 15000,
+          "video_id": "Nk5SVNgLPYo"
+        }
+      ]
+    },
+    {
+      "position_on_page": 17,
+      "shorts": [
+        {
+          "title": "Flutter'ı iyi düzeyde bilen çok az 🤏",
+          "link": "https://www.youtube.com/shorts/3MeRdDlXa_A",
+          "thumbnail": "https://i.ytimg.com/vi/3MeRdDlXa_A/frame0.jpg",
+          "views_original": "7 B görüntüleme",
+          "views": 7000,
+          "video_id": "3MeRdDlXa_A"
+        },
+        {
+          "title": "FlutterFlow ile kodlama bildemen mobil uygulama geliştirebilirsin!",
+          "link": "https://www.youtube.com/shorts/2Ew7ImYWojI",
+          "thumbnail": "https://i.ytimg.com/vi/2Ew7ImYWojI/frame0.jpg",
+          "views_original": "5,1 B görüntüleme",
+          "views": 5100,
+          "video_id": "2Ew7ImYWojI"
+        },
+        {
+          "title": "Flutter' a yeni başlayanlar için kaynak önerileri #flutter",
+          "link": "https://www.youtube.com/shorts/Lqn2QYTnnos",
+          "thumbnail": "https://i.ytimg.com/vi/Lqn2QYTnnos/frame0.jpg",
+          "views_original": "6,1 B görüntüleme",
+          "views": 6100,
+          "video_id": "Lqn2QYTnnos"
+        },
+        {
+          "title": "Flutter ile Yapay Zeka Tabanlı Chatbot Geliştirme Teknikleri | flutter eğitimi | Opendart Akademi",
+          "link": "https://www.youtube.com/shorts/dcGxYsfsrSo",
+          "thumbnail": "https://i.ytimg.com/vi/dcGxYsfsrSo/frame0.jpg",
+          "views_original": "63 görüntüleme",
+          "views": 63,
+          "video_id": "dcGxYsfsrSo"
+        },
+        {
+          "title": "Flutter ile Sentry'de hataları 3 adımda tekilleştir",
+          "link": "https://www.youtube.com/shorts/mBlqRRc2Np8",
+          "thumbnail": "https://i.ytimg.com/vi/mBlqRRc2Np8/frame0.jpg",
+          "views_original": "15 görüntüleme",
+          "views": 15,
+          "video_id": "mBlqRRc2Np8"
+        }
+      ]
+    },
+    {
+      "position_on_page": 18,
+      "shorts": [
+        {
+          "title": "React Native mi, Swift mi, yoksa Flutter mı? Neden Flutter",
+          "link": "https://www.youtube.com/shorts/ZmatfFiD5jU",
+          "thumbnail": "https://i.ytimg.com/vi/ZmatfFiD5jU/frame0.jpg",
+          "views_original": "8,8 B görüntüleme",
+          "views": 8800,
+          "video_id": "ZmatfFiD5jU"
+        },
+        {
+          "title": "Tek Kodla Hem iOS Hem Android Uygulama Yap! 🚀 (Flutter)",
+          "link": "https://www.youtube.com/shorts/eFbix5ewOf4",
+          "thumbnail": "https://i.ytimg.com/vi/eFbix5ewOf4/frame0.jpg",
+          "views_original": "3 B görüntüleme",
+          "views": 3000,
+          "video_id": "eFbix5ewOf4"
+        },
+        {
+          "title": "Flutter ile Mobil Oyun Yapıyorum! 🎮 Çoklu Dil Desteği | Part 2",
+          "link": "https://www.youtube.com/shorts/pCSPBaZec9w",
+          "thumbnail": "https://i.ytimg.com/vi/pCSPBaZec9w/frame0.jpg",
+          "views_original": "1,4 B görüntüleme",
+          "views": 1400,
+          "video_id": "pCSPBaZec9w"
+        },
+        {
+          "title": "Mobil Uygulama Geliştirmede Java&Kotlin Vs Flutter /Hangisi Daha Faydalı?  #yazılımgeliştirme",
+          "link": "https://www.youtube.com/shorts/G_EULt0gVco",
+          "thumbnail": "https://i.ytimg.com/vi/G_EULt0gVco/frame0.jpg",
+          "views_original": "43 B görüntüleme",
+          "views": 43000,
+          "video_id": "G_EULt0gVco"
+        },
+        {
+          "title": "Mac Olmadan GitHub ile iOS Uygulama Yayınlama | Flutter App Store Süreci (Gün 8)",
+          "link": "https://www.youtube.com/shorts/WRLrpq0ycYU",
+          "thumbnail": "https://i.ytimg.com/vi/WRLrpq0ycYU/frame0.jpg",
+          "views_original": "2,8 B görüntüleme",
+          "views": 2800,
+          "video_id": "WRLrpq0ycYU"
+        }
+      ]
+    },
+    {
+      "position_on_page": 21,
+      "shorts": [
+        {
+          "title": "How to Build Your First Flutter App in 60 Seconds | Rox Explains",
+          "link": "https://www.youtube.com/shorts/RtvaOdg8c-0",
+          "thumbnail": "https://i.ytimg.com/vi/RtvaOdg8c-0/frame0.jpg",
+          "views_original": "87 görüntüleme",
+          "views": 87,
+          "video_id": "RtvaOdg8c-0"
+        },
+        {
+          "title": "Flutter Nedir, Ne İşe Yarar? #flutter #mobiledevelopment #iosdeveloper #android #ios",
+          "link": "https://www.youtube.com/shorts/qU5an6rK5yQ",
+          "thumbnail": "https://i.ytimg.com/vi/qU5an6rK5yQ/frame0.jpg",
+          "views_original": "2,4 B görüntüleme",
+          "views": 2400,
+          "video_id": "qU5an6rK5yQ"
+        },
+        {
+          "title": "Flutter offline senkronizasyonu 5 adımda güvenli hale getir",
+          "link": "https://www.youtube.com/shorts/xMMU8O_1WJY",
+          "thumbnail": "https://i.ytimg.com/vi/xMMU8O_1WJY/frame0.jpg",
+          "views_original": "79 görüntüleme",
+          "views": 79,
+          "video_id": "xMMU8O_1WJY"
+        },
+        {
+          "title": "Flutter Nedir? Flutter Ne işe Yarar? | Dopinger",
+          "link": "https://www.youtube.com/shorts/KaiySzCV_ko",
+          "thumbnail": "https://i.ytimg.com/vi/KaiySzCV_ko/frame0.jpg",
+          "views_original": "1,1 B görüntüleme",
+          "views": 1100,
+          "video_id": "KaiySzCV_ko"
+        },
+        {
+          "title": "Flutter Android Emulator Setup on Mac (4 SDK Tools + Licenses) #shorts",
+          "link": "https://www.youtube.com/shorts/7US2LSC110M",
+          "thumbnail": "https://i.ytimg.com/vi/7US2LSC110M/frame0.jpg",
+          "views_original": "29 görüntüleme",
+          "views": 29,
+          "video_id": "7US2LSC110M"
+        },
+        {
+          "title": "Mobil Uygulama Dünyasına Adım Attım! Flutter Öğreniyorum 👨‍💻",
+          "link": "https://www.youtube.com/shorts/3ZwWk-kPPN4",
+          "thumbnail": "https://i.ytimg.com/vi/3ZwWk-kPPN4/frame0.jpg",
+          "views_original": "323 görüntüleme",
+          "views": 323,
+          "video_id": "3ZwWk-kPPN4"
+        },
+        {
+          "title": "Flutter ile mobil uygulama geliştirme| Peki Flutter teknolojisiyle bir yazılım şirketi kurulur mu?",
+          "link": "https://www.youtube.com/shorts/UAiC71UsbCE",
+          "thumbnail": "https://i.ytimg.com/vi/UAiC71UsbCE/frame0.jpg",
+          "views_original": "1,4 B görüntüleme",
+          "views": 1400,
+          "video_id": "UAiC71UsbCE"
+        },
+        {
+          "title": "Can Non-IT Students Learn Flutter?  | Start Your App Development Journey #Shorts",
+          "link": "https://www.youtube.com/shorts/LafiJgkslbI",
+          "thumbnail": "https://i.ytimg.com/vi/LafiJgkslbI/frame0.jpg",
+          "views_original": "271 görüntüleme",
+          "views": 271,
+          "video_id": "LafiJgkslbI"
+        },
+        {
+          "title": "Learn Certified Flutter Application Development online | Koenig Solutions",
+          "link": "https://www.youtube.com/shorts/Bu48Fa4-Ixw",
+          "thumbnail": "https://i.ytimg.com/vi/Bu48Fa4-Ixw/frame0.jpg",
+          "views_original": "49 görüntüleme",
+          "views": 49,
+          "video_id": "Bu48Fa4-Ixw"
+        },
+        {
+          "title": "Flutter Preview - Online Course App - Flutter UI",
+          "link": "https://www.youtube.com/shorts/EFckBUHhwUE",
+          "thumbnail": "https://i.ytimg.com/vi/EFckBUHhwUE/frame0.jpg",
+          "views_original": "578 görüntüleme",
+          "views": 578,
+          "video_id": "EFckBUHhwUE"
+        },
+        {
+          "title": "Why you should Learn Flutter? 🤔 | Flutter Tutorial For Beginners | Codzify Tutorials",
+          "link": "https://www.youtube.com/shorts/gNau3XfGxh0",
+          "thumbnail": "https://i.ytimg.com/vi/gNau3XfGxh0/frame0.jpg",
+          "views_original": "202 görüntüleme",
+          "views": 202,
+          "video_id": "gNau3XfGxh0"
+        },
+        {
+          "title": "Flutter Mood App Track Your Mood in Seconds ✨❤️ #app #appdevelopers #flutter #programming #coding",
+          "link": "https://www.youtube.com/shorts/su0Iq5nDOw4",
+          "thumbnail": "https://i.ytimg.com/vi/su0Iq5nDOw4/frame0.jpg",
+          "views_original": "67 görüntüleme",
+          "views": 67,
+          "video_id": "su0Iq5nDOw4"
+        },
+        {
+          "title": "Flutter Mobile App Development in Kathmandu, Nepal | Saarathi Academy",
+          "link": "https://www.youtube.com/shorts/pLSR3HNBus0",
+          "thumbnail": "https://i.ytimg.com/vi/pLSR3HNBus0/frame0.jpg",
+          "views_original": "94 görüntüleme",
+          "views": 94,
+          "video_id": "pLSR3HNBus0"
+        },
+        {
+          "title": "Flutter Tutorial for Beginners – Build This in 60s!",
+          "link": "https://www.youtube.com/shorts/XBF2QmNirZU",
+          "thumbnail": "https://i.ytimg.com/vi/XBF2QmNirZU/frame0.jpg",
+          "views_original": "690 B görüntüleme",
+          "views": 690000,
+          "video_id": "XBF2QmNirZU"
+        },
+        {
+          "title": "Flutter ile Modüler Uygulamalar: Yapı ve Entegrasyon Teknikleri | Opendart Akademi",
+          "link": "https://www.youtube.com/shorts/nGqbiVK88A0",
+          "thumbnail": "https://i.ytimg.com/vi/nGqbiVK88A0/frame0.jpg",
+          "views_original": "68 görüntüleme",
+          "views": 68,
+          "video_id": "nGqbiVK88A0"
+        },
+        {
+          "title": "This Taxi Driver App UI Is TOO CLEAN 🤯 #flutter #programming #coding #appdevelopment",
+          "link": "https://www.youtube.com/shorts/gGuqVufahOg",
+          "thumbnail": "https://i.ytimg.com/vi/gGuqVufahOg/frame0.jpg",
+          "views_original": "459 görüntüleme",
+          "views": 459,
+          "video_id": "gGuqVufahOg"
+        },
+        {
+          "title": "FlutterFlow Custom Functions vs Custom Actions vs Custom Widgets Explained",
+          "link": "https://www.youtube.com/shorts/frhLAEPM4pc",
+          "thumbnail": "https://i.ytimg.com/vi/frhLAEPM4pc/frame0.jpg",
+          "views_original": "40 görüntüleme",
+          "views": 40,
+          "video_id": "frhLAEPM4pc"
+        },
+        {
+          "title": "FlutterFlow ile kodlama bildemen mobil uygulama geliştirebilirsin!",
+          "link": "https://www.youtube.com/shorts/2Ew7ImYWojI",
+          "thumbnail": "https://i.ytimg.com/vi/2Ew7ImYWojI/frame0.jpg",
+          "views_original": "5,1 B görüntüleme",
+          "views": 5100,
+          "video_id": "2Ew7ImYWojI"
+        },
+        {
+          "title": "🔥 Flutter for Beginners 2026 | Build a Complete Mobile App | Flutter Project Tutorial",
+          "link": "https://www.youtube.com/shorts/Nk5SVNgLPYo",
+          "thumbnail": "https://i.ytimg.com/vi/Nk5SVNgLPYo/frame0.jpg",
+          "views_original": "15 B görüntüleme",
+          "views": 15000,
+          "video_id": "Nk5SVNgLPYo"
+        },
+        {
+          "title": "Toucan Learning ile Flutter öğren. #flutter #code #mobile #coding #learning #how #entertainment",
+          "link": "https://www.youtube.com/shorts/txJolGQkG1U",
+          "thumbnail": "https://i.ytimg.com/vi/txJolGQkG1U/frame0.jpg",
+          "views_original": "377 görüntüleme",
+          "views": 377,
+          "video_id": "txJolGQkG1U"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=Flutter+mobil+uygulama+e%C4%9Fitimi&gl=tr&hl=tr",
+    "next": "https://www.youtube.com/results?gl=tr&hl=tr&search_query=Flutter%20mobil%20uygulama%20e%C4%9Fitimi&sp=SBSCASJQTF82U0ZhSUVGOGpFcTIzR19jalB2ckJNN19IcGk1eHowggEiUExOUnRDNkhYTDNFRG5uNG5hTkdxbFFTRnFHeU1YWFdvd4IBIlBMSjVFQUd6MDVRM0ZKRzk2U0g4R29XY1NVZzhJSHd0bnSCASJQTEpiUlNQUDFlRGVXSk85cUtBN2dJNmVFeE82dGE0NHBjggEiUExkSF9USEt2b3M2QllObllza2JZWWIyNVV6RGc4UW1OSIIBIlBMMWs1b1dBdUJoZ1hkdzFCYnhWR3h4V1Jta0dCMUMxMWyCASJQTHJXR2U1Zk0wTFo1dldNNkFSNUE0TXQ0eVdSSGVLeXZmggELX1dfVDZZS3JQbjCCAQtvQlBuQjl1Mmh6c4IBIlBMNGNVeGVHa2NDOWpMWXlwMkFvaDZoY1d1eEZEWDZQQkqCAQtfZWkyc1pSQ3VlQYIBC1dsWldCcGxTNVVBggEiUExfNlNGYUlFRjhqR2dBRWFaVm9JSkVrOFVINWhfVG9tMoIBC3g1ZGswVTBrODhzggELRW5LWllabWtXRFGCAQtPOFpkekpKbnY1d4IBC19ac2Fad2xwLXVnggELZUZiLWowaWdabkGCAQtvMUVadEhDaEpTRbIBBgoECB0QAuoBBAgCEBk%253D",
+    "next_page_token": "SBSCASJQTF82U0ZhSUVGOGpFcTIzR19jalB2ckJNN19IcGk1eHowggEiUExOUnRDNkhYTDNFRG5uNG5hTkdxbFFTRnFHeU1YWFdvd4IBIlBMSjVFQUd6MDVRM0ZKRzk2U0g4R29XY1NVZzhJSHd0bnSCASJQTEpiUlNQUDFlRGVXSk85cUtBN2dJNmVFeE82dGE0NHBjggEiUExkSF9USEt2b3M2QllObllza2JZWWIyNVV6RGc4UW1OSIIBIlBMMWs1b1dBdUJoZ1hkdzFCYnhWR3h4V1Jta0dCMUMxMWyCASJQTHJXR2U1Zk0wTFo1dldNNkFSNUE0TXQ0eVdSSGVLeXZmggELX1dfVDZZS3JQbjCCAQtvQlBuQjl1Mmh6c4IBIlBMNGNVeGVHa2NDOWpMWXlwMkFvaDZoY1d1eEZEWDZQQkqCAQtfZWkyc1pSQ3VlQYIBC1dsWldCcGxTNVVBggEiUExfNlNGYUlFRjhqR2dBRWFaVm9JSkVrOFVINWhfVG9tMoIBC3g1ZGswVTBrODhzggELRW5LWllabWtXRFGCAQtPOFpkekpKbnY1d4IBC19ac2Fad2xwLXVnggELZUZiLWowaWdabkGCAQtvMUVadEhDaEpTRbIBBgoECB0QAuoBBAgCEBk%3D"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=Flutter+mobil+uygulama+e%C4%9Fitimi",
+    "next": "https://serpapi.com/search.json?engine=youtube&gl=tr&hl=tr&search_query=Flutter+mobil+uygulama+e%C4%9Fitimi&sp=SBSCASJQTF82U0ZhSUVGOGpFcTIzR19jalB2ckJNN19IcGk1eHowggEiUExOUnRDNkhYTDNFRG5uNG5hTkdxbFFTRnFHeU1YWFdvd4IBIlBMSjVFQUd6MDVRM0ZKRzk2U0g4R29XY1NVZzhJSHd0bnSCASJQTEpiUlNQUDFlRGVXSk85cUtBN2dJNmVFeE82dGE0NHBjggEiUExkSF9USEt2b3M2QllObllza2JZWWIyNVV6RGc4UW1OSIIBIlBMMWs1b1dBdUJoZ1hkdzFCYnhWR3h4V1Jta0dCMUMxMWyCASJQTHJXR2U1Zk0wTFo1dldNNkFSNUE0TXQ0eVdSSGVLeXZmggELX1dfVDZZS3JQbjCCAQtvQlBuQjl1Mmh6c4IBIlBMNGNVeGVHa2NDOWpMWXlwMkFvaDZoY1d1eEZEWDZQQkqCAQtfZWkyc1pSQ3VlQYIBC1dsWldCcGxTNVVBggEiUExfNlNGYUlFRjhqR2dBRWFaVm9JSkVrOFVINWhfVG9tMoIBC3g1ZGswVTBrODhzggELRW5LWllabWtXRFGCAQtPOFpkekpKbnY1d4IBC19ac2Fad2xwLXVnggELZUZiLWowaWdabkGCAQtvMUVadEhDaEpTRbIBBgoECB0QAuoBBAgCEBk%253D",
+    "next_page_token": "SBSCASJQTF82U0ZhSUVGOGpFcTIzR19jalB2ckJNN19IcGk1eHowggEiUExOUnRDNkhYTDNFRG5uNG5hTkdxbFFTRnFHeU1YWFdvd4IBIlBMSjVFQUd6MDVRM0ZKRzk2U0g4R29XY1NVZzhJSHd0bnSCASJQTEpiUlNQUDFlRGVXSk85cUtBN2dJNmVFeE82dGE0NHBjggEiUExkSF9USEt2b3M2QllObllza2JZWWIyNVV6RGc4UW1OSIIBIlBMMWs1b1dBdUJoZ1hkdzFCYnhWR3h4V1Jta0dCMUMxMWyCASJQTHJXR2U1Zk0wTFo1dldNNkFSNUE0TXQ0eVdSSGVLeXZmggELX1dfVDZZS3JQbjCCAQtvQlBuQjl1Mmh6c4IBIlBMNGNVeGVHa2NDOWpMWXlwMkFvaDZoY1d1eEZEWDZQQkqCAQtfZWkyc1pSQ3VlQYIBC1dsWldCcGxTNVVBggEiUExfNlNGYUlFRjhqR2dBRWFaVm9JSkVrOFVINWhfVG9tMoIBC3g1ZGswVTBrODhzggELRW5LWllabWtXRFGCAQtPOFpkekpKbnY1d4IBC19ac2Fad2xwLXVnggELZUZiLWowaWdabkGCAQtvMUVadEhDaEpTRbIBBgoECB0QAuoBBAgCEBk%3D"
+  }
+}

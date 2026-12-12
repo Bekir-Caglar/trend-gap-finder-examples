@@ -1,0 +1,786 @@
+{
+  "status": "ok",
+  "totalResults": 263,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Belderbos.dev"
+      },
+      "author": "Bob Belderbos",
+      "title": "Bob Belderbos: Your next tech opportunity might be in your current job",
+      "description": "How a Dutch-language support job led me to software development, and five lessons for finding your own way into tech.",
+      "url": "https://belderbos.dev/blog/your-first-tech-opportunity-might-be-in-your-current-job/",
+      "urlToImage": "https://belderbos.dev/images/og/your-first-tech-opportunity-might-be-in-your-current-job.png",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "content": "I didn't have a CS degree. I studied finance, then moved from the Netherlands to Spain. In 2004, Sun Microsystems needed Dutch-speaking support engineers in Madrid, and that was my way in.\r\nAt the ti… [+2439 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Joab Jackson",
+      "title": "Pour one out for TensorFlow as Google stops working on its groundbreaking ML library",
+      "description": "PyTorch is victorious",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
+      "urlToImage": "https://image.theregister.com/5315946.webp?width=1200",
+      "publishedAt": "2026-12-10T23:26:11Z",
+      "content": "In case you need someone to call it: PyTorch just won the decade-long competitive battle with TensorFlow for the future of AI development. \r\nWednesday's release of Google TensorFlow 2.22 came with th… [+3974 chars]"
+    },
+    {
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "author": null,
+      "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+      "description": "<p>Multifactor is the best way to securely share online accounts with people and AI agents. You sign in to an account once, we keep that sign-in working, and a person or an agent uses the account through a link, without anyone being handed the password. We ar…",
+      "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
+      "urlToImage": "https://bookface-images.s3.amazonaws.com/logos/f73883564c36cfedebd2d2a4dd645e59dcb12450.png?1758313721",
+      "publishedAt": "2026-12-10T21:16:05Z",
+      "content": "Multifactor is the best way to securely share online accounts with people and AI agents. You sign in to an account once, we keep that sign-in working, and a person or an agent uses the account throug… [+4281 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Djangoproject.com"
+      },
+      "author": "Priya Pahwa, Ryan Cheley",
+      "title": "2027 DSF Board Candidates",
+      "description": "The 2027 DSF Board election has 18 candidates standing for five open seats. Their statements, submitted as part of the 2027 DSF Board Nominations, are published on this page. We thank everyone who put their name forward.\n\nWe also thank the board members whose…",
+      "url": "https://www.djangoproject.com/weblog/2026/dec/10/2027-dsf-board-candidates/",
+      "urlToImage": "https://media.djangoproject.com/blog/images/2026/09/generic-django-70.webp",
+      "publishedAt": "2026-12-10T20:06:00Z",
+      "content": "I am a software engineer, technology community builder and concluding Master's student at Carnegie Mellon University with professional experience building and scaling backend systems using Python and… [+3834 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Shiyu Yuan",
+      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "description": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and wh…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-featured-image.png",
+      "publishedAt": "2026-12-10T19:11:01Z",
+      "content": "Teams that run AI agents in production evaluate sessions every day. They want to know which types of failure their agent has and how often each one occurs. They want to know whether a change to a pro… [+29445 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.qt.io"
+      },
+      "author": "Tarja Sundqvist",
+      "title": "Commercial LTS Qt 6.8.10 Released",
+      "description": "Qt Group is a global software company providing a cross-platform framework for UI design, software development, quality assurance and deployment, trusted by over 1.5 million developers worldwide.",
+      "url": "https://www.qt.io/blog/commercial-lts-qt-6.8.10-released",
+      "urlToImage": "https://www.qt.io/hubfs/_website/Qt_8M0A6557_overlay.jpg",
+      "publishedAt": "2026-12-10T14:23:36Z",
+      "content": "We have released Qt 6.8.10 LTS for commercial license holders today. As a patch release, Qt 6.8.10 adds no new functionality but provides bug fixes and other improvements.\r\nYou can add Qt 6.8.10 to t… [+2357 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Duncan Riley",
+      "title": "Exclusive: Arcjet extends runtime security to shadow AI, agent identity and content moderation",
+      "description": "Runtime security company Arcjet Labs Inc. today announced a series of new products intended to give companies one set of rules for every artificial intelligence agent they use, build or encounter. Among the new offerings are shadow AI discovery and governance…",
+      "url": "https://siliconangle.com/2026/12/10/exclusive-arcjet-extends-runtime-security-to-shadow-ai-agent-identity-and-content-moderation/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/09/arcjet.png",
+      "publishedAt": "2026-12-10T14:00:44Z",
+      "content": "Runtime security company Arcjet Labs Inc. today announced a series of new products intended to give companies one set of rules for every artificial intelligence agent they use, build or encounter.\r\nA… [+5581 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Winny Soerianto Deepti Shrivastava Ma Wan Don A. Delker Yvonne Zuchowski Joshua T. Burdick Hyuck-Jin Nam Juan Pablo Arroyo Aylin R. Rodan Jason A. Watts",
+      "title": "Myocyte Enhancer Factor 2 is a conserved hypertonic stress responsive transcription factor",
+      "description": "Author summary In response to hypertonic stress, hundreds of genes are induced to maintain cellular homeostasis. In this work, we find tonicity responsive genes are marked by promoter-proximal paused Pol II under isotonic conditions. Previous studies have foc…",
+      "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012398",
+      "urlToImage": "https://journals.plos.org/plosgenetics/article/figure/image?id=10.1371/journal.pgen.1012398.g005&size=inline",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "content": "Citation: Soerianto W, Shrivastava D, Wan M, Delker DA, Zuchowski Y, Burdick JT, et al. (2026) Myocyte Enhancer Factor 2 is a conserved hypertonic stress responsive transcription factor. PLoS Genet 2… [+59405 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Marija Rakonjac",
+      "title": "Small Talk With Will Thompson, Engineering Manager of Terminal Industries",
+      "description": "What is Small Talk? Small Talk is our short Q&A with founders from the JetBrains Startup Program. They answer a handful of questions in their own words about what they’re building, why they started, and what they’ve figured out along the way. No pitch, no pol…",
+      "url": "https://blog.jetbrains.com/startups/2026/12/small-talk-terminal-industries/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/12/Small-Talk-EP-5-Social.png",
+      "publishedAt": "2026-12-10T13:00:00Z",
+      "content": "InterviewsSmall Talk is our short Q&amp;A with founders from the JetBrains Startup Program. They answer a handful of questions in their own words about what they’re building, why they started, and wh… [+6303 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Kirill Shcherbakov",
+      "title": "Building a RAG Pipeline for Semantic Code Search: A Developer Diary and Field Notes",
+      "description": "Part 3: Agent Integration and Evaluation In the first two parts of this series, we built the retrieval engine behind Air Context: parsing and chunking source code into binary vectors, storing millions of snapshots in a Git-aware Merkle-tree index, and reranki…",
+      "url": "https://blog.jetbrains.com/ai/2026/12/building-a-rag-pipeline-for-semantic-code-search-a-developer-diary-and-field-notes-2/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/12/AIR-releases-BlogSocialShare-1280x720-1.png",
+      "publishedAt": "2026-12-10T10:24:27Z",
+      "content": "Agentic AIAIPart 3: Agent Integration and Evaluation\r\nIn the first two parts of this series, we built the retrieval engine behind Air Context: parsing and chunking source code into binary vectors, st… [+22188 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mdpi.com"
+      },
+      "author": "Hajnal Finta",
+      "title": "Stated Interest in Diabetes Risk-Assessment Applications: A Cross-Sectional Digital Health Informatics Pilot Study",
+      "description": "Background/Objectives: This exploratory cross-sectional pilot study examined the use of health applications, stated interest in a hypothetical diabetes risk-assessment application, and perceived barriers among online respondents in Romania. Methods: A total o…",
+      "url": "https://www.mdpi.com/2076-3417/16/24/12238",
+      "urlToImage": "https://mdpi-res.com/img/journals/applsci-logo-social.png?c706cab522490ca4",
+      "publishedAt": "2026-12-10T06:16:16Z",
+      "content": "1Department of Public Health and Health Management, George Emil Palade University of Medicine, Pharmacy, Science and Technology of Targu Mures, 38 Gheorghe Marinescu Street, 540136 Targu Mures, Roman… [+63740 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Clojuriststogether.org"
+      },
+      "author": "Clojurists Together",
+      "title": "Vote on 2027 Annual Funding",
+      "description": "It Is Up To You to Decide Who Will Receive Funding",
+      "url": "https://www.clojuriststogether.org/news/vote-on-2027-annual-funding/",
+      "urlToImage": "https://www.clojuriststogether.org/logos/ct-logo-cropped.png",
+      "publishedAt": "2026-12-10T02:00:00Z",
+      "content": "Greetings Clojurists Together Members!\nWe put out the call - and were inundated with applications for 2027 Annual Funding! We received 29 applications. The board reviewed and has decided to present 1… [+68970 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "R-bloggers.com"
+      },
+      "author": "rOpenSci",
+      "title": "Third Cohort of the rOpenSci Champions Program: Project Summary",
+      "description": "Read it in: Español. Our third cohort of the rOpenSci Champions Program (2025–2026) has finished.\nTo wrap up and celebrate this group’s achievements, we organized an open conversation with the community: “Beyond the Code”, where cohort mem...\nContinue reading…",
+      "url": "https://www.r-bloggers.com/2026/12/third-cohort-of-the-ropensci-champions-program-project-summary/",
+      "urlToImage": "https://ropensci.org/blog/2026/12/10/champions-program-projects-cohort3/rpackages.png",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "content": "Read it in: Español.\r\nOur third cohort of the rOpenSci Champions Program (20252026) has finished.\r\nTo wrap up and celebrate this groups achievements, we organized an open conversation with the commun… [+13888 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Madhu Samhitha Vangara",
+      "title": "Enable safe agentic payments through your agent with AgentCore payments",
+      "description": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchas…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/08/ML-22380-featured-image.png",
+      "publishedAt": "2026-12-09T17:59:42Z",
+      "content": "As agentic commerce gains momentum merhcants are adding AI agents to their sites and apps to help their customers to look for a flight, a concert ticket, or a pair of running shoes. Many work with co… [+36763 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Preethi C N",
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+      "description": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22512-featured-image-1121x630.png",
+      "publishedAt": "2026-12-09T17:59:36Z",
+      "content": "Last week at AWS re:Invent, we expanded AgentCore payments, a capability of Amazon Bedrock AgentCore, to support agentic commerce. AgentCore payments has been generally available since August for age… [+13511 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Oreilly.com"
+      },
+      "author": "Tim O’Reilly",
+      "title": "Reclaiming Our Freedom in the AI Era",
+      "description": "I delivered this speech as a recorded video due to the time difference from Australia where I was at the time. It was recorded with no audience, and on reviewing it, I find it a bit stilted. I wish I’d had the chance to deliver it live, with the fire it deser…",
+      "url": "https://www.oreilly.com/radar/reclaiming-our-freedom-in-the-ai-era/",
+      "urlToImage": "https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/Reclaiming-our-freedom-in-the-AI-era-1600x817.png",
+      "publishedAt": "2026-12-09T16:55:05Z",
+      "content": "I delivered this speech as a recorded video due to the time difference from Australia where I was at the time. It was recorded with no audience, and on reviewing it, I find it a bit stilted. I wish I… [+14583 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Mike Wheatley",
+      "title": "Startup AgentPhone raises $4.5M to fix up AI agents with their own phone numbers",
+      "description": "Autonomous artificial intelligence agents can resolve customer complaints, negotiate deals and book flights on behalf of their users with few problems these days. But ask them to pick up the phone and make a call, and suddenly things fall apart, because they …",
+      "url": "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-07-10-45-28.png",
+      "publishedAt": "2026-12-09T16:00:55Z",
+      "content": "Autonomous artificial intelligence agents can resolve customer complaints, negotiate deals and book flights on behalf of their users with few problems these days. But ask them to pick up the phone an… [+5714 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Madalena Mendonça Anika Damm Chongjing Xia Cláudia S. L. Vicente Sebastian Eves-van den Akker Margarida Espada",
+      "title": "Dual-functional transcription factors regulate distinct gene sets across shared life stages of the pinewood nematode, Bursaphelenchus xylophilus",
+      "description": "Author summary The pinewood nematode (PWN), Bursaphelenchus xylophilus, is the causal agent of pine wilt disease (PWD), one of the most destructive diseases affecting conifer forests in Europe and Asia. Although several genes involved in parasitism (parasitis…",
+      "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014849",
+      "urlToImage": "https://journals.plos.org/plospathogens/article/figure/image?id=10.1371/journal.ppat.1014849.g006&size=inline",
+      "publishedAt": "2026-12-09T14:00:00Z",
+      "content": "Abstract\r\nThe migratory endoparasitic pinewood nematode (PWN), Bursaphelenchus xylophilus, is the causal agent of pine wilt disease, causing significant economic and ecological losses in conifer fore… [+62136 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Realpython.com"
+      },
+      "author": null,
+      "title": "Spec-Driven Development With AI: A Hands-on OpenSpec Guide",
+      "description": "Learn spec-driven development with OpenSpec. Your AI coding agent proposes a spec, you review it before any code changes, and you see when SDD pays off.",
+      "url": "https://realpython.com/sdd-openspec/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-09T14:00:00Z",
+      "content": "Spec-driven development (SDD) means writing a short, reviewable description of what your code should do before an AI coding agent implements it. You approve the spec first, and the agent writes the c… [+6287 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Oreilly.com"
+      },
+      "author": "Shahid N. Shah, Andy Oram",
+      "title": "What Doctors Can Teach Engineers About Shipping a Product Without Perfect Knowledge of Its Behavior",
+      "description": "Software problems that bring down millions of cloud instances, or thousands of airplanes, remind us that computer failures today are rampant, hard to anticipate, and highly consequential. In the era of AI-generated code, software developers as well as clients…",
+      "url": "https://www.oreilly.com/radar/what-doctors-can-teach-engineers-about-shipping-a-product-without-perfect-knowledge-of-its-behavior/",
+      "urlToImage": "https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/What-doctors-can-teach-engineers-1600x817.png",
+      "publishedAt": "2026-12-09T11:44:13Z",
+      "content": "Software problems that bring down millions of cloud instances, or thousands of airplanes, remind us that computer failures today are rampant, hard to anticipate, and highly consequential. In the era … [+18820 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nature.com"
+      },
+      "author": "William Menegas, Gao Xian, Erin Corbett, Kimberly Beliard, Kirsten Levandowski, Ken Y. Chan, Atsushi Takahashi, Haoran Xu, Frederico A. C. Azevedo, Jitendra Sharma, Peimin Qi, Qun Liu, Maxwell Pruner, Zhou Zheng, Mei Yuan, Jin-Ah Kim, del Rosario, Ricardo Cruz-Herrera, Soonwook Choi, Yongqi Wang, Fenna M. Krienen, Benjamin E. Deverman, Qiangge Zhang, Robert Desimone, Guoping Feng",
+      "title": "Gene therapy improves phenotypes in a SHANK3 marmoset model of autism",
+      "description": "A&nbsp;single injection of a miniaturized SHANK3 transgene reduced&nbsp;&nbsp;behavioural and neural abnormalities&nbsp;in&nbsp;mouse and marmoset models of autism spectrum disorder.",
+      "url": "https://www.nature.com/articles/s41586-026-11397-4",
+      "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11397-4/MediaObjects/41586_2026_11397_Fig1_HTML.png",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "content": "Mice\r\nThe Shank3InsG3680 colony was maintained on a C57BL6×S129SvlmJ mixed genetic background as previously described17. To produce experimental animals, female heterozygotes were crossed with either… [+97139 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nature.com"
+      },
+      "author": "Seoyeon Lee, Nathan R. Zemke, Steven F. Grieco, Xiaoxiao Lin, Carlos J. Rodriguez-Ortiz, Yang Bing, Emily Hsu, Celina Nguyen, B. Maximiliano Garduño, Zhiqun Tan, Eric Velazquez-Rivera, Alexandra Samawi, Hannah S. Indralingam, Yang Qian, Nicole Berchtold, Lau Pik Ki, Sainath Mamde, Christopher W. Butler, Samantha Mak, Michael Miller, Claire Lee, Claudia Nguyen, Jonathan S. Kim, Chumo Chen, Sivagunalan Thamilarasan, Brett Taylor, Qiurui Zeng, Ethan J. Armand, Yang E. Li, Allen Wang, Sebastian Preissl, Nicole G. Coufal, Xiangmin Xu, Ren Bing",
+      "title": "Age-dependent cGAS–STING activation impairs microglial amyloid clearance",
+      "description": "A cGAS–STING–MEF2C regulatory axis links ageing-associated innate immune signalling to impaired clearance of microglial amyloid-β, and targeting cGAS–STING restores protective microglial function in models of Alzheimer’s disease.",
+      "url": "https://www.nature.com/articles/s41586-026-11362-1",
+      "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11362-1/MediaObjects/41586_2026_11362_Fig1_HTML.png",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "content": "Mice\r\n5xFAD transgenic mice and their C57BL/6-background non-carrier WT littermate controls were purchased from The Jackson Laboratory (strain no. 034840-JAX). Mice were acclimated to the vivarium fo… [+45994 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Mallik Panchumarthy",
+      "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "description": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, an…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/20/ML-22387-featured-image.png",
+      "publishedAt": "2026-12-08T21:02:36Z",
+      "content": "Before November 20, 2026, you had two options for transcription of recorded audio with Amazon Transcribe service. Batch transcription is built for throughput: you upload audio to Amazon Simple Storag… [+17015 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Brent Rabowsky",
+      "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+      "description": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the g…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-22474-featured-image.png",
+      "publishedAt": "2026-12-08T19:17:05Z",
+      "content": "AI agents are most useful when they can act: run shell commands, write and run code, call APIs, and modify the systems they work on. The same abilities make them hard to trust. An agent that is wrong… [+18963 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Chunxiao Huo, Yuan Jiang, Ting Luo, Siwei Yang, Junhua Xia, Huixian Li, Feng Yang, Lei Wu, Xiaofen Tao, Zhimin Chen, Youhang Zhou, Lingshu Jia, Weize Xu, Lanfang Tang, Zhigang Liu, Tianhua Zhou, Shanshan Xie",
+      "title": "Clinical and genetic characterization of primary ciliary dyskinesia in a Chinese cohort: An observational cohort study",
+      "description": "In an observational cohort study, Chunxiao Huo and colleagues analyze the clinical, structural, functional and genetic characteristics of primary ciliary dyskinesia in a cohort of Chinese patients, identifying previously unreported disease-associated variants.",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005041",
+      "urlToImage": "https://journals.plos.org/plosmedicine/article/figure/image?id=10.1371/journal.pmed.1005041.g006&size=inline",
+      "publishedAt": "2026-12-08T14:00:00Z",
+      "content": "Citation: Huo C, Jiang Y, Luo T, Yang S, Xia J, Li H, et al. (2026) Clinical and genetic characterization of primary ciliary dyskinesia in a Chinese cohort: An observational cohort study. PLoS Med 23… [+68782 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Xinyi Chen, Yingying He, Xiang Wang, Jialu Li, Dong Deng, Li Guo",
+      "title": "Structural basis of alternating access in the Plasmodium falciparum nucleoside transporter PfENT1",
+      "description": "PfENT1 is an essential nucleoside transporter that enables Plasmodium falciparum growth by importing host-derived purines. This study determines five cryo-EM structures of engineered PfENT1 to capture key transport states and define its alternative access mec…",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004141",
+      "urlToImage": "https://journals.plos.org/plosbiology/article/figure/image?id=10.1371/journal.pbio.3004141.g004&size=inline",
+      "publishedAt": "2026-12-08T14:00:00Z",
+      "content": "Abstract\r\nThe Plasmodium parasites are purine auxotrophs. The equilibrative nucleoside transporter of Plasmodium falciparum, PfENT1, facilitates the uptake of nucleosides from the host blood and is e… [+64110 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Tim C. Hladnik, David-Samuel Burkhardt, Yue Zhang, Patrick Weygoldt, Alexander Wendt, Carina Thomas, Buket Solak, Tod R. Thiele, Aristides B. Arrenberg",
+      "title": "The surround visual stimulator MARINER enables multichromatic full-field visual stimulation in aquatic animals",
+      "description": "Aquatic vertebrates are increasingly used in neuroscience research, yet underwater visual stimulation remains a challenge. This study reports MARINER, a validated system for naturalistic, faithful, and full-field of view presentation of colored visual underwa…",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004148",
+      "urlToImage": "https://journals.plos.org/plosbiology/article/figure/image?id=10.1371/journal.pbio.3004148.strk&size=inline",
+      "publishedAt": "2026-12-08T14:00:00Z",
+      "content": "Abstract\r\nAquatic vertebrates are increasingly used in neuroscience research, yet underwater visual stimulation remains a challenge. Commonly used monochromatic stimuli have been reported to be inade… [+78197 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Lena Morozova",
+      "title": "The People Behind PyCon: Stories From Python Communities in 2026",
+      "description": "A conference may last a few days, but putting it together can take months of work. Organizers have to build the program, figure out what they can do with the time and budget they have, and find ways to make attendees feel welcome. That work gives people a pla…",
+      "url": "https://blog.jetbrains.com/community-programs/2026/12/the-people-behind-pycon-stories-from-python-communities-in-2026/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/12/JB-social-BlogSocialShare-1280x720-1-3.png",
+      "publishedAt": "2026-12-08T10:05:41Z",
+      "content": "CommunityUser GroupsA conference may last a few days, but putting it together can take months of work. Organizers have to build the program, figure out what they can do with the time and budget they … [+9710 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Python.org"
+      },
+      "author": "Hugo van Kemenade",
+      "title": "Python Insider: Python 3.15.3 and 3.14.11 are out",
+      "description": "Get yer bug fixes",
+      "url": "https://blog.python.org/2026/12/python-3153-31411/",
+      "urlToImage": "https://blog.python.org/og/python-3153-31411.png",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "content": "Python 3.15.3 is now available\r\npython.org/downloads/release/python-3153/\r\nThis is the third maintenance release of Python 3.15\r\nPython 3.15.3 is the third maintenance release of 3.15, containing aro… [+3437 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Fedorapeople.org"
+      },
+      "author": "abompard",
+      "title": "Aurélien Bompard: From November 30 to December 06",
+      "description": null,
+      "url": "https://abompard.fedorapeople.org/twif/2026/11-30-to-12-06/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T16:40:00Z",
+      "content": "This week was about lining up Fedora 46 and moving the project's collaboration tooling onto Fedora Forge / Forgejo. Six Fedora 46 change proposals went out for community feedback — kmscon as the LUKS… [+69558 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Austin Blake",
+      "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+      "description": "CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data lake with citations, while content stays in…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21941-featured-image.png",
+      "publishedAt": "2026-12-07T16:20:15Z",
+      "content": "CNX Resources, a natural gas producer headquartered in Canonsburg, Pennsylvania, built governed enterprise AI on Amazon Bedrock with AWS Premier Tier Services Partner Pariveda. Its first workload, an… [+17097 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "John Carter",
+      "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+      "description": "Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file's existing permissions before results are r…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22313-featured-image.png",
+      "publishedAt": "2026-12-07T16:16:39Z",
+      "content": "Your teams want governed AI access to file data, but many generative AI apps cant reach the files you keep in platforms such as Nasuni. AI agents and large language models (LLMs) need that access to … [+15507 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Rajesh Babu Nuvvula",
+      "title": "How Capital One associates built agentic AI skills in the AWS AI League",
+      "description": "See how more than 330 Capital One associates built autonomous AI agents on production AWS services (Amazon Bedrock AgentCore, AWS Lambda, Amazon Bedrock Guardrails, and Amazon SageMaker AI) through the AWS AI League, a gamified, competition-based upskilling p…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/16/ML-22185-featured-image.png",
+      "publishedAt": "2026-12-07T16:00:44Z",
+      "content": "Generative AI skills are becoming a priority for engineering organizations, but reading about AI agents and building them are very different things. Capital One is a cloud-first financial-services co… [+17977 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Voiceofthedba.com"
+      },
+      "author": "Steve Jones",
+      "title": "Quick, Secure Data Loads with Claude",
+      "description": "I have been using AI regularly, but less than I was while experimenting earlier in 2026. I’ve found that guiding it along in some of my work, lots of...\nThe post Quick, Secure Data Loads with Claude appeared first on SQLServerCentral.",
+      "url": "https://voiceofthedba.com/2026/12/07/quick-secure-data-loads-with-claude/",
+      "urlToImage": "https://voiceofthedba.com/wp-content/uploads/2026/11/2026-11_0343_thumb.png?w=330&h=373",
+      "publishedAt": "2026-12-07T14:00:00Z",
+      "content": "I have been using AI regularly, but less than I was while experimenting earlier in 2026. Ive found that guiding it along in some of my work, lots of which wasnt technical was harder than if Id do the… [+2638 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Ruize Wang, Jean J. Wang",
+      "title": "A computational study of sentiment and thematic structure in U.S. news coverage of China’s economy",
+      "description": "This study examines how U.S. mainstream news media represent China’s economy, as expressed in the sentiment tone and topic selection of their coverage. Its goal is to trace how affective orientation and thematic attention toward China’s economy evolve over ti…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363970",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363970.g005&size=inline",
+      "publishedAt": "2026-12-07T14:00:00Z",
+      "content": "Citation: Wang R, Wang JJ (2026) A computational study of sentiment and thematic structure in U.S. news coverage of Chinas economy. PLoS One 21(12):\r\n e0363970.\r\nhttps://doi.org/10.1371/journal.pone.… [+57247 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Jacob I. Marsh Austin Daigle Parul Johri",
+      "title": "The B-value calculator: Expected diversity with background selection",
+      "description": "Author summary Selection against deleterious alleles reduces diversity and distorts the site frequency spectrum at linked loci and across the genome. This phenomenon is termed background selection (BGS). BGS can confound population genetic analyses that assum…",
+      "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012370",
+      "urlToImage": "https://journals.plos.org/plosgenetics/article/figure/image?id=10.1371/journal.pgen.1012370.g004&size=inline",
+      "publishedAt": "2026-12-07T14:00:00Z",
+      "content": "Introduction\r\nBackground selection (BGS) refers to the indirect effects of selection at linked and unlinked sites due to directly selected sites experiencing purifying selection. BGS is an important … [+51049 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pyimagesearch.com"
+      },
+      "author": "Puneet Mangla",
+      "title": "Building a Multimodal RAG Chatbot with Qwen3 Embedding and FAISS",
+      "description": "Table of Contents Building a Multimodal RAG Chatbot with Qwen3 Embedding and FAISS Qwen3 Embedding Model Details Embedding and Reranker Architecture and Model Sizes Synthetic Data Generation and Multi-Stage Training Performance on MTEB Benchmarks How to Build…",
+      "url": "https://pyimagesearch.com/2026/12/07/building-a-multimodal-rag-chatbot-with-qwen3-embedding-and-faiss/",
+      "urlToImage": "https://pyimagesearch.com/wp-content/uploads/2026/12/building-multimodal-rag-chatbot-qwen3-embedding-faiss-featured.png",
+      "publishedAt": "2026-12-07T13:45:00Z",
+      "content": "Throughout our journey in building an artificial intelligence (AI) assistant, we have progressively added powerful capabilities: language understanding and reasoning (Lesson 1), multimodal vision pro… [+40665 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dragan.rocks"
+      },
+      "author": "Dragan Djuric",
+      "title": "AI Detector in Clojure - My Project Proposal for Clojurists Together Yearly Funding in 2027",
+      "description": "I've just applied for Clojurists Together annual funding in 2027. If you are a Clojurists Together member, and would like to have an open-source detector of ...",
+      "url": "https://dragan.rocks/articles/26/Clojurists-Together-Project-Proposal-AI-Detector-in-Clojure",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T08:14:00Z",
+      "content": "I've just applied for Clojurists Together annual funding in 2027. If you are a Clojurists Together member,\nand would like to have an open-source detector of AI-generated prose in Clojure, please vote… [+12482 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mobileread.com"
+      },
+      "author": "NitpickerSW",
+      "title": "[GUI Plugin] EPUB Version Inspector",
+      "description": "*EPUB Version Inspector v1.0.4*\nNitpicker Software  Because the little details matter.\n\nHave you ever wanted to identify which books in your Calibre library are EPUB 2 or EPUB 3 without individually opening them?\n\nEPUB Version Inspector is a free, open-sourc…",
+      "url": "https://www.mobileread.com/forums/showthread.php?s=00bb9b6be9c86fb351c08232d8b32a9c&p=4627199#post4627199",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T06:41:05Z",
+      "content": "EPUB Version Inspector v1.0.4Nitpicker Software  Because the little details matter.Have you ever wanted to identify which books in your Calibre library are EPUB 2 or EPUB 3 without individually open… [+1344 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Distrowatch.com"
+      },
+      "author": "DistroWatch",
+      "title": "DistroWatch Weekly, Issue 1202",
+      "description": "The DistroWatch Weekly news feed is brought to you by TUXEDO COMPUTERS. This week in DistroWatch Weekly: \nReview: Ladybird Alpha\nNews: MidnightBSD introduces new terminal, openSUSE presents single sign-on, FreeBSD Foundation receives investment to further dev…",
+      "url": "https://distrowatch.com/weekly.php?issue=20261207",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T01:09:37Z",
+      "content": "4MLinux 53.0The 4MLinux project has published a new version of the minimal, multipurpose distribution. 4MLinux 53.0 includes improved graphics support, a new game, and the firewall tool now works wit… [+11513 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nature.com"
+      },
+      "author": "Andrew Kubaney Andrew Favor Raktim Mitra Lilian McHugh Robert J. Pecoraro Justas Dauparas Cameron Glasscock David Baker",
+      "title": "Nucleic acid sequence design and protein–DNA specificity prediction with NA-MPNN",
+      "description": "NA-MPNN is a deep learning model that designs nucleic acid sequences compatible with target three-dimensional structures and predicts protein–DNA binding specificity.",
+      "url": "https://www.nature.com/articles/s41592-026-03313-5",
+      "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03313-5/MediaObjects/41592_2026_3313_Fig1_HTML.png",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "content": "RCSB dataset\r\nWe assembled a comprehensive nucleic acid dataset from the PDB26,27, including all entries available as of 21 January 2025. Entries were retained if and only if they satisfied the follo… [+33338 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Reproducible-builds.org"
+      },
+      "author": null,
+      "title": "Reproducible Builds: Reproducible Builds in November 2026",
+      "description": "Welcome to the November 2026 report from the Reproducible Builds project!\n\n\n\nIn our reports, we try to outline the most important things that we have been up to over the past month. As a quick recap about what problem our project intends to solve, whilst anyo…",
+      "url": "https://reproducible-builds.org/reports/2026-11/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-06T19:23:47Z",
+      "content": "Welcome to the November 2026 report from the Reproducible Builds project!\r\nIn our reports, we try to outline the most important things that we have been up to over the past month. As a quick recap ab… [+13448 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Coolinfographics.com"
+      },
+      "author": "Randy Krum",
+      "title": "Support These Data Visualization Tools and Organizations in 2026",
+      "description": "Cool Infographics 2026 Data Visualization Giving GuideAs we approach the end of 2026, I encourage everyone in the data visualization community to consider financially supporting the non-profit organizations and open-source tools that help make our work possib…",
+      "url": "https://coolinfographics.com/blog/2026/12/5/support-these-data-visualization-tools-and-organizations-in-2026",
+      "urlToImage": "http://static1.squarespace.com/static/5bfc8dbab40b9d7dd9054f41/t/6b1474fcfa5f3249c20f2d59/1796502780820/Help+Data+Visualization+GROW+-+Cool+Infographics+2026+Giving+Guide.png?format=1500w",
+      "publishedAt": "2026-12-05T22:47:08Z",
+      "content": "As we approach the end of 2026, I encourage everyone in the data visualization community to consider financially supporting the non-profit organizations and open-source tools that help make our work … [+1631 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kdnuggets.com"
+      },
+      "author": "Shittu Olumide",
+      "title": "12 Python Libraries You Need to Try by Year End",
+      "description": "Python libraries move fast, and the last three months were busy. If you want the new Python libraries worth your time before 2026 ends, this list covers 12 of them across data, AI agents, and developer tooling.",
+      "url": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end",
+      "urlToImage": "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-12-Python-Libraries-You-Need-to-Try-By-Year-End.png",
+      "publishedAt": "2026-12-05T13:00:00Z",
+      "content": "Python libraries move fast, and the last three months were busy. DuckDB 2.0 shipped on October 21, FastMCP 4 went stable on the new Model Context Protocol (MCP), and Meta's Pyrefly reached 1.0 while … [+16887 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Hazelnut, a Game Boy Color Emulator Written in Python, Runs 200+ Games at Up to 8x Speed",
+      "description": "Solo developer atifcodesalot spent months hand-writing a pygame handheld emulator that trades cycle-exact accuracy for PyPy speed and leaves only one known classic Game Boy title stuck.",
+      "url": "https://lockergnome.com/hazelnut-python-game-boy-color-emulator-8x-speed/",
+      "urlToImage": "https://lockergnome.com/_astro/hazelnut-python-game-boy-color-emulator-8x-speed.DxqdzW0S_Z15oLPo.jpg",
+      "publishedAt": "2026-12-05T11:12:38Z",
+      "content": "TL;DR\r\nHazelnut emulates Game Boy and Game Boy Color cartridges in Python, surviving the 8 MHz double-speed clock across more than 200 tested games by batching CPU bursts between PPU scanline modes.\r… [+5029 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Codeberg.org"
+      },
+      "author": "UnchartedWorlds",
+      "title": "ethical-foss/ai-free-foss-alternatives: Alternatives to FOSS projects choosing to use and/or support LLMs/AI, as well as tips for requesting better policies or forking. - Codeberg.org",
+      "description": "Alternatives to FOSS projects choosing to use and/or support LLMs/AI, as well as tips for requesting better policies or forking.",
+      "url": "https://codeberg.org/ethical-foss/ai-free-foss-alternatives",
+      "urlToImage": "https://codeberg.org/ethical-foss/ai-free-foss-alternatives/-/summary-card",
+      "publishedAt": "2026-12-05T05:47:01Z",
+      "content": "Note\r\nThis repo will be in Vacation Mode from the morning of 20 October 2026 until the morning of 3 November 2026 for Halloween break. During this time, Pull Requests and Issues will be hidden, but a… [+82645 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Lockergnome.com"
+      },
+      "author": "Chris Pirillo",
+      "title": "Windows Sandbox Gives Windows 10 and 11 Pro a Disposable Desktop That Erases Everything When You Close It",
+      "description": "Microsoft gates the hypervisor-isolated virtual machine behind Pro, Enterprise, and Education licenses — leaving Home users out — and turns host network access on by default until you switch it off.",
+      "url": "https://lockergnome.com/windows-sandbox-disposable-desktop-wipes-on-close/",
+      "urlToImage": "https://lockergnome.com/_astro/windows-sandbox-disposable-desktop-wipes-on-close.Cq38YQBb_w7YCD.jpg",
+      "publishedAt": "2026-12-05T05:10:39Z",
+      "content": "TL;DR\r\nWindows Sandbox spins up a fresh, hypervisor-isolated Windows desktop in a few seconds so you can test untrusted apps, sketchy attachments, or preview software and wipe every trace by closing … [+4832 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Googleblog.com"
+      },
+      "author": "Google Open Source",
+      "title": "This Week in Open Source for December 4, 2026",
+      "description": "Explore vibe-coded synth firmware, AI pull request gates, ACCESSIBILITY.md, Open-VSX security, OpenSSF Prague updates, and open CFPs in TWiOS #24.",
+      "url": "https://opensource.googleblog.com/2026/12/this-week-in-open-source-for-december-4.html",
+      "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4Zr7d1h4eBcORClvDrChYYm8lvEHl9k_5Al6zmVf6j2NvjDfHay7827jgSzRQbVMNzBkGBzj-62f_KsoM4WhFEbbe7Qfj5bvQRTBnFh6pPX4S1QHkajbXAOhpL133CqLiqhs8z479k294nmccA-w_O1bF_1nkVGj08xjzzuiU-1Mx5RB9VARKLXb4EX8/w1200-h630-p-k-no-nu/image.png",
+      "publishedAt": "2026-12-04T19:30:00Z",
+      "content": "by Daryl Ducharme\r\n, Open Source Programs Office\n\n\n\n\n\nA look around the world of open source\n\nFaster code generation changes who gets to build—and who ends up holding the bag when things break. From … [+6427 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Talkpython.fm"
+      },
+      "author": "Michael Kennedy",
+      "title": "Talk Python to Me: #571: Hello Python 3.15, now we can use 3.11",
+      "description": "When a new Python ships, which what’s new doc do you read? For library maintainers, it’s two. Python 3.15 just landed. That pushed 3.10 out of support. So 3.11 is finally the floor. Simon Willison is back to cover both. He co-created Django and built Datasett…",
+      "url": "https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11",
+      "urlToImage": "https://cdn-podcast.talkpython.fm/episodes/youtube_image/wklLUXO6Nfg/hello-python-3.15-now-we-can-use-3.11.jpg?v=1",
+      "publishedAt": "2026-12-04T18:07:49Z",
+      "content": "Collapse transcript\r\n00:00 When a new version of Python ships, which What's New Doc do you read?\r\n00:04 For library maintainers, it's often two.\r\n00:07 Python 3.15 just landed, and that pushed Python… [+75861 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Md Abu Naim Shakil, Md Nasif Hossain, Shamsul Arafat Chowdhury, Shahed Mahmud, Md Mosharraf Hossain",
+      "title": "A predictive analytics- integrated guaranteed service framework for multi-echelon safety stock optimization",
+      "description": "Multi-echelon inventory planning depends on reliable demand forecasts and a transparent treatment of uncertainty. This study evaluates a framework that integrates machine-learning demand forecasting with the GSM for safety-stock optimization. Seasonal naïve, …",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363894",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363894.g010&size=inline",
+      "publishedAt": "2026-12-04T14:00:00Z",
+      "content": "Abstract\r\nMulti-echelon inventory planning depends on reliable demand forecasts and a transparent treatment of uncertainty. This study evaluates a framework that integrates machine-learning demand fo… [+87272 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Adebiyi Sobitan Md Shah Jalal Qiaobin Yao Melissa Constantin Jinrui Xu Ginger Hunter Atanu Duttaroy Shaolei Teng",
+      "title": "Integrative computational and in vivo analysis of Curly suppressor mutations in Drosophila melanogaster",
+      "description": "The Curly suppressor (CySu), also known as dMPO, is an ortholog of human myeloperoxidase (hMPO) in Drosophila and has been functionally linked to wing expansion after eclosion. Analogous to human MPO, Cysu is a conserved heme peroxidase found in all arthropod…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364265",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364265.g005&size=inline",
+      "publishedAt": "2026-12-04T14:00:00Z",
+      "content": "Abstract\r\nThe Curly suppressor (CySu), also known as dMPO, is an ortholog of human myeloperoxidase (hMPO) in Drosophila and has been functionally linked to wing expansion after eclosion. Analogous to… [+39197 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Artemiy O. Kurishev, Tatyana V. Lezheiko, Ekaterina V. Marilovtseva, Ekaterina V. Semina, Yulia A. Chaika, Vera E. Golimbet",
+      "title": "Gene-level pleiotropy scores as a reference framework for cross-disease genetic overlap in schizophrenia",
+      "description": "Schizophrenia is associated with substantial somatic morbidity, but shared gene associations may reflect broad disease involvement rather than overlap specific to a disease pair. We applied gene-level pleiotropy scores (gPS), which count distinct diseases lin…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364205",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364205.g005&size=inline",
+      "publishedAt": "2026-12-04T14:00:00Z",
+      "content": "Citation: Kurishev AO, Lezheiko TV, Marilovtseva EV, Semina EV, Chaika YA, Golimbet VE (2026) Gene-level pleiotropy scores as a reference framework for cross-disease genetic overlap in schizophrenia.… [+55734 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Saksham Sigdel, Saroj Nepal, Saurav Nepal",
+      "title": "Filename-grouped evaluation of deep learning AI models for pediatric pneumonia classification in chest radiographs",
+      "description": "Retrospective chest-radiograph classification requires explicit reporting of dataset labels and grouping assumptions. We evaluated 5,856 public pediatric chest radiographs in two tasks: NORMAL versus PNEUMONIA and BACTERIAL versus VIRAL dataset-label classifi…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364142",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364142.g007&size=inline",
+      "publishedAt": "2026-12-04T14:00:00Z",
+      "content": "Citation: Sigdel S, Nepal S, Nepal S (2026) Filename-grouped evaluation of deep learning AI models for pediatric pneumonia classification in chest radiographs. PLoS One 21(12):\r\n e0364142.\r\nhttps://d… [+42092 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Saborni Sarker, Md Rakib Ul Islam, K. M. Tanjida Islam, Susen Sarker, Sabina Yasmin, Aninda Roy, Sheikh Abdullah Al Ashik, Fahmida Khatun",
+      "title": "PGPpred: A hybrid deep learning framework to aid the prediction of plant growth-promoting and biocontrol potentials of rhizobacteria",
+      "description": "Plant growth-promoting rhizobacteria (PGPR) offer eco-friendly alternatives to chemical fertilizers and pesticides. However, traditional identification and characterization methods are time-consuming and labor-intensive, restricting their widespread applicati…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364079",
+      "urlToImage": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364079.g009&size=inline",
+      "publishedAt": "2026-12-04T14:00:00Z",
+      "content": "Citation: Sarker S, Islam MRU, Islam KMT, Sarker S, Yasmin S, Roy A, et al. (2026) PGPpred: A hybrid deep learning framework to aid the prediction of plant growth-promoting and biocontrol potentials … [+78777 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Plos.org"
+      },
+      "author": "Zheng Liu, Peng Chen, John Manion, Yuankai Wang, Songhai Tian, Baohua Chen, Linfeng Gao, Jie Zhang, Ting Huang, Min Dong, Rongsheng Jin",
+      "title": "Broad-spectrum neutralization of C. difficile toxin B via structure-guided engineering of receptor-decoy antibody",
+      "description": "Author summary Clostridioides difficile infection is a leading cause of healthcare-associated diarrhea and colitis worldwide. Disease symptoms are primarily driven by toxin B (TcdB), a large protein toxin that damages intestinal tissues. A major challenge in …",
+      "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014848",
+      "urlToImage": "https://journals.plos.org/plospathogens/article/figure/image?id=10.1371/journal.ppat.1014848.g005&size=inline",
+      "publishedAt": "2026-12-04T14:00:00Z",
+      "content": "Abstract\r\nClostridioides difficile infection (CDI) remains a major clinical challenge. Toxin B (TcdB), a major virulence factor, comprises 12 subtypes (TcdB1-12) with substantial sequence diversity, … [+67530 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Django-news.com"
+      },
+      "author": "Django News",
+      "title": "Issue 366: Meet the DSF's First Executive Director",
+      "description": "News\nWelcome Our Executive Director\nWe are honored to introduce Paola Ferrario as the Django Software Foundation's first Executive Director.\nDjango security releases issued: 6.1.4, 6.0.11, and 5.2.20\nSeven security fixes, two of them rated high. A RasterField…",
+      "url": "https://django-news.com/archive/issue-366-meet-the-dsfs-first-executive-director/",
+      "urlToImage": "https://i.ytimg.com/vi/KQjNfEAWSao/maxresdefault.jpg",
+      "publishedAt": "2026-12-04T11:25:06Z",
+      "content": "News\r\nWe are honored to introduce Paola Ferrario as the Django Software Foundation's first Executive Director.\r\nSeven security fixes, two of them rated high. A RasterField file write could enable rem… [+5571 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jsdev.space"
+      },
+      "author": "anliberant",
+      "title": "How Malicious npm and PyPI Packages Steal Your Secrets",
+      "description": "Learn how malicious npm and PyPI packages steal developer credentials, abuse installation scripts, compromise CI/CD, and bypass security checks.",
+      "url": "https://jsdev.space/malicious-npm-pypi-packages/",
+      "urlToImage": "https://jsdev.space/_astro/malicious-npm-packages.qU28o1Mz.png",
+      "publishedAt": "2026-12-04T05:47:01Z",
+      "content": "You install a package. The terminal prints a few warnings, updates your lockfile, and returns control.\r\nEverything looks normal.\r\nMeanwhile, that dependency could have read your environment variables… [+22090 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Huggingface.co"
+      },
+      "author": null,
+      "title": "Qwen4-35B-A3B",
+      "description": "Image-Text-to-Text model with 57B parameters. Download, explore files and run it on Hugging Face.",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "urlToImage": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "publishedAt": "2026-12-04T02:12:12Z",
+      "content": "Qwen4-35B-A3B\r\nThis repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. \r\nThese artifacts are compatible with Hugging Face Tr… [+13620 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Linuxjournal.com"
+      },
+      "author": "George Whittaker",
+      "title": "Alpine Linux 3.25 Modernizes Its Lightweight Foundation With Kernel 7.3 and PostgreSQL 19",
+      "description": "by George Whittaker\r\n\n \n Alpine Linux has released Alpine Linux 3.25.0, introducing a substantial collection of kernel, database, desktop, development, and infrastructure updates to its lightweight Linux distribution. Released on December 3, 2026, the first v…",
+      "url": "https://www.linuxjournal.com/content/alpine-linux-325-modernizes-its-lightweight-foundation-kernel-73-and-postgresql-19",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T17:00:00Z",
+      "content": "Alpine Linux has released Alpine Linux 3.25.0, introducing a substantial collection of kernel, database, desktop, development, and infrastructure updates to its lightweight Linux distribution. Releas… [+50645 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kdnuggets.com"
+      },
+      "author": "Abid Ali Awan",
+      "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
+      "description": "Learn how to run lightweight AI decision models locally using Python, classify requests, generate structured predictions, and build fast AI applications without a GPU.",
+      "url": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
+      "urlToImage": "https://www.kdnuggets.com/wp-content/uploads/awan_meet_laya_fast_opensource_typesafe_jev_alternative_runs_without_gpu_1.png",
+      "publishedAt": "2026-12-03T15:00:00Z",
+      "content": "TypeSafe Jev introduced a new way of using AI models. Instead of asking a model to generate text, we can ask it to make a decision and return structured results with probabilities. And if you think a… [+7485 chars]"
+    }
+  ]
+}

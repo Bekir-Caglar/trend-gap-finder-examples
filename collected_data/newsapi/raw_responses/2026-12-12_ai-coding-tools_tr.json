@@ -1,0 +1,188 @@
+{
+  "status": "ok",
+  "totalResults": 14,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Webrazzi.com"
+      },
+      "author": "Tuğçe İçözü",
+      "title": "Anthropic, Claude Duet'i Türkiye dahil 153 ülkede kullanıma sundu",
+      "description": "Anthropic'in ekim ayında, görevleri arka planda yürüten yapay zeka ajanı Claude Duet'i tanıttığını sizlere aktarmıştık. Şirket, 10 Aralık'ta yaptığı açıklamayla Claude Duet'in araştırma ön izleme sürecinden çıktığını ve bekleme listesinin kaldırıldığını duyur…",
+      "url": "https://webrazzi.com/2026/12/11/anthropic-claude-dueti-turkiye-dahil-153-ulkede-kullanima-sundu/",
+      "urlToImage": "https://cdn.webrazzi.com/uploads/2026/12/claude-duet-905.png",
+      "publishedAt": "2026-12-11T09:00:00Z",
+      "content": "Anthropic'in ekim aynda, görevleri arka planda yürüten yapay zeka ajan Claude Duet'i tanttn sizlere aktarmtk. irket, 10 Aralk'ta yapt açklamayla Claude Duet'in aratrma ön izleme sürecinden çktn ve be… [+3013 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "Kontrolden çıkan yapay zeka ajanları matematikle durdurulacak",
+      "description": "Amazon Web Services (AWS), yapay zeka ajanlarının kontrolsüz işlemler yapmasını önlemek için doğal dildeki talimatları matematiksel kurallara dönüştüren Greenlight aracını duyurdu.",
+      "url": "https://www.donanimhaber.com/kontrolden-cikan-yapay-zeka-ajanlari-matematikle-durdurulacak--213799",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213799/1200x675kontrolden-cikan-yapay-zeka-ajanlari-matematikle-durdurulacak.jpg",
+      "publishedAt": "2026-12-05T17:30:00Z",
+      "content": "Yapay zeka ajanları müşteri hizmetlerinden yazılım geliştirmeye kadar pek çok alanda kullanılmaya başlasa da bu sistemlerin davranışlarını öngörmek ve sınırlandırmak önemli bir sorun olmaya devam edi… [+7579 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "Amazon, Ergo ile büyük oynadı: ChatGPT ve Claude'a açık ağırlıklı rakip",
+      "description": "Amazon, 1,1 trilyon parametreli yapay zeka modeli Ergo'yu duyurdu. GPT-5.5'i bazı kodlama testlerinde geride bırakan model, saniyede 2.200 token hızına ulaşabiliyor.",
+      "url": "https://www.donanimhaber.com/amazon-ergo-chatgpt-ve-claude-a-acik-agirlikli-rakip--213651",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213651/1200x675amazon-ergo-chatgpt-ve-claude-a-acik-agirlikli-rakip.jpg",
+      "publishedAt": "2026-12-02T15:34:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta Gör\r\nAmazon, 1,1 trilyon parametreli ilk açk arlkl yapay zeka modeli Ergoyu duyurdu. Özellikle yazlm gelitirme, kurumsal otomasyon ve uzun süreli … [+4396 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Erdem Çınar",
+      "title": "Claude hakkında çarpıcı iddia: Kullanıcıların projelerini bilerek sabote ediyor",
+      "description": "Claude, kullanıcılarının çalışmalarını sabote ettiği iddialarıyla gündemde. Yapay zekâsının kasıtlı olarak böyle davranmadığını savunan Anthropic, sorunun kaynağına ilişkin açıklama yaptı.",
+      "url": "https://www.donanimhaber.com/claude-kullanicilarin-projelerini-sabote-etmekle-suclaniyor--213567",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213567/1200x675claude-kullanicilarin-projelerini-sabote-etmekle-suclaniyor.jpg",
+      "publishedAt": "2026-11-30T14:56:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta GörAnthropic'in yapay zekâs Claude, özellikle kod yazma ve uzun süreli çalma gerektiren projeler için en çok tercih edilen araçlar arasnda yer aly… [+3996 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bigumigu.com"
+      },
+      "author": "Mert Serim",
+      "title": "KitKat Yazılımcılara Mola Vermeyi Kodlarıyla Hatırlatıyor",
+      "description": "KitKat yazılım dillerinde sıkça kullanılan eşittir işaretini mola vermeyi hatırlatacak gizli bir mesaja dönüştürdü.Yazının tümünü okumak için tıklayın.",
+      "url": "https://bigumigu.com/haber/kitkat-yazilimcilara-mola-vermeyi-kodlariyla-hatirlatiyor/",
+      "urlToImage": "https://bigumigu.com/wp-content/uploads/2026/11/Bigumigu_kitkat_kitcode_1.jpg",
+      "publishedAt": "2026-11-27T10:52:59Z",
+      "content": "KitKat ve Leo Burnett Vietnam ortaklyla hazrlanan Kit=Code kampanyas Vietnaml yazlmclara mesaileri srasnda mola vermeyi ve dinlenmeyi hatrlatacak gizli bir mesaj kefetti. Yazlm dillerinde skça kullan… [+1678 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Webrazzi.com"
+      },
+      "author": "Tuğçe İçözü",
+      "title": "OpenClaw, yapay zeka ajanlarının gerçek görevlerdeki performansını ölçen ShellBench'i tanıttı",
+      "description": "OpenClaw, yapay zeka ajanlarının günlük hayattaki görevleri ne kadar başarılı tamamladığını ölçmek amacıyla geliştirdiği ShellBench adlı yeni performans testini tanıttı. OpenClaw Foundation, Parsewave, Hugging Face, Red Hat ve California Üniversitesi Berkeley…",
+      "url": "https://webrazzi.com/2026/11/26/openclaw-yapay-zeka-ajanlarinin-gercek-gorevlerdeki-performansini-olcen-shellbenchi-tanitti/",
+      "urlToImage": "https://cdn.webrazzi.com/uploads/2026/11/shelbench-86.png",
+      "publishedAt": "2026-11-26T14:00:00Z",
+      "content": "OpenClaw, yapay zeka ajanlarnn günlük hayattaki görevleri ne kadar baarl tamamladn ölçmek amacyla gelitirdii ShellBench adl yeni performans testinitantt. OpenClaw Foundation, Parsewave, Hugging Face,… [+3502 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Erdem Çınar",
+      "title": "OpenAI, ChatGPT'yi yoğun kullananlara sınırlama getirebilir",
+      "description": "ChatGPT abonelerinin kullanım alışkanlıklarını etkileyebilecek yeni bir değişiklik geliyor. OpenAI, sohbet ve iş odaklı araçlar için ayrı uygulanan kullanım limitlerinde değişikliğe gidiyor.",
+      "url": "https://www.donanimhaber.com/openai-chatgpt-abonelerinin-kullanimini-sinirlayabilir--213405",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213405/1200x675openai-chatgpt-abonelerinin-kullanimini-sinirlayabilir.jpg",
+      "publishedAt": "2026-11-26T09:37:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta GörOpenAI, ChatGPT'nin bugüne kadar farkl arayüzler altnda sunduu Chat ve Work hizmetlerini birletirmeye hazrlanyor. Yeni dönemde kullanclar hem s… [+2696 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Erdem Çınar",
+      "title": "AI Günlükleri: Yapay zekâ dünyasında bu hafta (24 Kasım 2026)",
+      "description": "Yapay zekâ dünyasında bu hafta neler yaşandı; yeni neler tanıtıldı? \"AI Günlükleri\" serimizde, hızla büyüyen bu alanda neler olup bittiğini haftalık olarak kayıt altına almaya devam ediyoruz.",
+      "url": "https://www.donanimhaber.com/yapay-zeka-dunyasinda-bu-hafta-24-kasim-2026--213337",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213337/1200x675yapay-zeka-dunyasinda-bu-hafta-24-kasim-2026.jpg",
+      "publishedAt": "2026-11-24T16:58:00Z",
+      "content": "Son dönemde gündelik hayatta çok daha yaygın biçimde kullanılmaya başlanan yapay zekâ teknolojileri hızla gelişmeye devam ediyor. Neredeyse her gün bu alanda dikkat çekici bir gelişme yaşanırken, öne… [+9614 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Webrazzi.com"
+      },
+      "author": "Tuğçe İçözü",
+      "title": "Anthropic, kod değişikliklerini inceleyip onaylayan Claude Ship'i tanıttı",
+      "description": "Yapay zeka şirketi Anthropic, yazılım geliştirme süreçlerini hızlandırmayı hedefleyen yeni aracı Claude Ship'i tanıttı. Yapay zeka ajanlarından oluşan sistem, geliştiricilerin hazırladığı kod değişikliklerini inceleyebiliyor, tespit edilen sorunları düzeltebi…",
+      "url": "https://webrazzi.com/2026/11/24/anthropic-kod-degisikliklerini-inceleyip-onaylayan-claude-shipi-tanitti/",
+      "urlToImage": "https://cdn.webrazzi.com/uploads/2026/10/anthropic-982.png",
+      "publishedAt": "2026-11-24T09:00:00Z",
+      "content": "Yapay zeka irketi Anthropic, yazlm gelitirme süreçlerini hzlandrmay hedefleyen yeni arac Claude Ship'i tantt. Yapay zeka ajanlarndan oluan sistem, gelitiricilerin hazrlad kod deiikliklerini inceleyeb… [+3429 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Webrazzi.com"
+      },
+      "author": "Tuğçe İçözü",
+      "title": "Yapay Zeka Gündemi #69",
+      "description": "Google, Gemini 4 Neon modelini tanıtırken OpenAI, GPT-6.2 Astra ve Sol modellerini kullanıma sundu. Apple ve Google'ın Mac bilgisayarlarda işlem yapabilen yapay zeka ajanlarına yönelik çalışmaları dikkat çekti. Meta'nın Muse ajanıyla ilgili gizlilik endişeler…",
+      "url": "https://webrazzi.com/2026/11/20/yapay-zeka-gundemi-69/",
+      "urlToImage": "https://cdn.webrazzi.com/uploads/2026/11/yapay-zeka-gundemi-15-332.png",
+      "publishedAt": "2026-11-20T14:00:00Z",
+      "content": "Google, Gemini 4 Neon modelini tantrken OpenAI, GPT-6.2 Astra ve Sol modellerini kullanma sundu. Apple ve Google'n Mac bilgisayarlarda ilem yapabilen yapay zeka ajanlarna yönelik çalmalar dikkat çekt… [+13593 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Webrazzi.com"
+      },
+      "author": "Candeğer Muradoğlu",
+      "title": "Snapchat'ten yapay zeka asistanlarıyla AR Lens geliştirme aracı: Easy Lens CLI",
+      "description": "Snapchat, yapay zeka araçlarıyla artırılmış gerçeklik (AR) filtreleri ve oyunlar geliştirmeyi kolaylaştıran yeni aracını duyurdu. Easy Lens CLI adı verilen araç, geliştiricilerin Claude Code, Cursor ve Codex gibi yapay zeka asistanlarını kullanarak Snapchat i…",
+      "url": "https://webrazzi.com/2026/11/19/snapchat-ten-yapay-zeka-asistanlariyla-ar-lens-gelistirme-araci-easy-lens-cli/",
+      "urlToImage": "https://cdn.webrazzi.com/uploads/2026/11/snapchat-kapak-1-200.png",
+      "publishedAt": "2026-11-19T10:00:00Z",
+      "content": "Snapchat, yapay zeka araçlaryla artrlm gerçeklik (AR) filtreleri ve oyunlar gelitirmeyi kolaylatran yeni aracn duyurdu. Easy Lens CLI ad verilen araç, gelitiricilerin Claude Code, Cursor ve Codex gib… [+1750 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "Anthropic borsaya SpaceX rekorunu kırarak girdi: 1,5 trilyon dolar değerlemeye ulaştı",
+      "description": "Anthropic, halka arzında 81,3 milyar dolar toplayarak SpaceX'in rekorunu geride bıraktı. Claude'un geliştiricisi, 1,5 trilyon dolarlık değerlemeye ulaşırken yatırımcı talebi beklentileri aştı.",
+      "url": "https://www.donanimhaber.com/anthropic-borsaya-spacex-rekorunu-kirarak-girdi--213109",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213109/1200x675anthropic-borsaya-spacex-rekorunu-kirarak-girdi.jpg",
+      "publishedAt": "2026-11-19T08:33:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta GörYapay zeka irketi Anthropic, halka arznda 81,3 milyar dolar kaynak salayarak borsa tarihinin en büyük halka arzna imza att. Claude yapay zekasn… [+4105 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Donanimhaber.com"
+      },
+      "author": "Metin Akpınar",
+      "title": "Microsoft, 7 yeni yapay zeka tanıttı: Üstelik rakiplerinden çok daha ucuz",
+      "description": "Microsoft, OpenAI ve Anthropic modellerine rakip olacak yeni yapay zeka modellerini tanıttı. Şirket, bazı modellerde rakiplerine yakın performansı yüzde 95'e varan maliyet avantajıyla sunuyor.",
+      "url": "https://www.donanimhaber.com/microsoft-7-yeni-yapay-zeka-tanitti-rakiplerinden-cok-daha-ucuz--213085",
+      "urlToImage": "https://www.donanimhaber.com/images/images/haber/213085/1200x675microsoft-7-yeni-yapay-zeka-tanitti-rakiplerinden-cok-daha-ucuz.jpg",
+      "publishedAt": "2026-11-18T15:23:00Z",
+      "content": "a').click(); event.preventDefault();\"&gt;Tam Boyutta Gör\r\nMicrosoft, Ignite 2026 etkinliinde yapay zeka alanndaki çalmalarn hzlandrarak kodlama, siber güvenlik, görsel üretimi ve ses teknolojilerine … [+7525 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Patronlardunyasi.com"
+      },
+      "author": "Patronlar Dünyası",
+      "title": "Claude dünya genelinde çöktü, binlerce kullanıcı erişim sağlayamadı",
+      "description": "Microsoft altyapısında yaşanan genel aksaklıkların ikinci gününde, yapay zeka asistanı Claude dünya genelinde büyük bir kesintiyle karşı karşıya kaldı. Binlerce kullanıcı sisteme giriş yapamazken, şirket yetkilileri sorunun çözümü için çalışmaların sürdüğünü …",
+      "url": "https://www.patronlardunyasi.com/claude-dunya-genelinde-coktu-binlerce-kullanici-erisim-saglayamadi",
+      "urlToImage": "https://i.pdimage.com/static/content/26-11/13/claude-dunya-genelinde-coktu-binlerce-kullanici-erisim-saglayamadi.jpg",
+      "publishedAt": "2026-11-13T13:25:05Z",
+      "content": "DownDetector verilerine göre, Anthropic'in yapay zeka platformu Claude'un hizmet vermediine dair binlerce bildirim yapld. Sabah saatlerinde ikayet saysnn hzla artmasyla birlikte kullanclar platforma … [+911 chars]"
+    }
+  ]
+}

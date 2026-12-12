@@ -1,0 +1,44 @@
+{
+  "generated_at_utc": "2026-12-12T10:11:54.763768+00:00",
+  "root_directory": "collected_data",
+  "description": "Pure unmodified (secret-redacted) API JSON responses organized by source category.",
+  "categories": {
+    "medium": {
+      "articles": 52,
+      "tags": 10,
+      "feeds_and_archives": 9,
+      "raw_response_files": 84
+    },
+    "x_tweets": {
+      "tweets": 102,
+      "raw_response_files": 57
+    },
+    "newsapi": {
+      "articles": 697,
+      "raw_response_files": 38
+    },
+    "gnews": {
+      "articles": 58,
+      "raw_response_files": 36
+    },
+    "mediastack": {
+      "articles": 52,
+      "raw_response_files": 19
+    },
+    "youtube": {
+      "videos": 307,
+      "video_details": 1,
+      "raw_response_files": 30
+    },
+    "google_web_courses_forums": {
+      "organic_web_courses_forums_scholar": 112,
+      "google_news": 84,
+      "raw_response_files": 18
+    },
+    "google_trends_and_autocomplete": {
+      "trends_snapshots": 13,
+      "autocomplete_suggestions": 144,
+      "raw_response_files": 30
+    }
+  }
+}

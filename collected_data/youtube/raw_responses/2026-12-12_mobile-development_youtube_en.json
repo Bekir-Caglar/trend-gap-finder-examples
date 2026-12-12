@@ -1,0 +1,985 @@
+{
+  "search_metadata": {
+    "id": "6b1d1cb4122bd1033859da57",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/CJ2fo-xybc1kYmYrbUoz748nmqI753VglRBqs7NcQlA/6b1d1cb4122bd1033859da57.json",
+    "markdown_endpoint": "https://serpapi.com/searches/CJ2fo-xybc1kYmYrbUoz748nmqI753VglRBqs7NcQlA/6b1d1cb4122bd1033859da57.md",
+    "created_at": "2026-12-12 10:06:44 UTC",
+    "processed_at": "2026-12-12 10:06:44 UTC",
+    "youtube_url": "https://www.youtube.com/results?search_query=Flutter+React+Native+Swift+tutorial&gl=us&hl=en",
+    "raw_html_file": "https://serpapi.com/searches/CJ2fo-xybc1kYmYrbUoz748nmqI753VglRBqs7NcQlA/6b1d1cb4122bd1033859da57.html",
+    "total_time_taken": 2.13
+  },
+  "search_parameters": {
+    "engine": "youtube",
+    "search_query": "Flutter React Native Swift tutorial",
+    "gl": "us",
+    "hl": "en"
+  },
+  "search_information": {
+    "total_results": 65072,
+    "video_results_state": "Results for exact spelling"
+  },
+  "ads_results": [
+    {
+      "position_on_page": 1,
+      "title": "Copilot in Excel helps you get more out of your spreadsheets.",
+      "link": "https://www.youtube.com/watch?v=EO3Jy3H6bog",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=EO3Jy3H6bog",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CwwhptRwda6_DB5z8v8IPna7wsAav96jNiwHb447xvRZkEAEgAGDJhv-H8KPsEoIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAHp6qL9Q6gDBMgDCqoE0wJP0Hs25iEjSYYG0SadmRs-ZZaZ_VZC0ecl9bC1SkUwOYh4foJBQb1OGLa6SCj_k-b2zrJ50tbNNlykOPqAGMANUYcPvYAYKGB-cgmfXbPqFaPbgGbZzkoQi9krdqa1kk2RU7z8HtyZ_1Km-J_Oo7IZ4G0nXucNpZ3n0YpqEtvDNThKgfhQ14eD0iijiAwyL_WWFaeW_8Cn8EIt5InECJ8KSLOxGCBxyhbPXrMOV54i83TLSxD-Cp0geSsdXHpPNq1dztqWh4rNoY5oC-wHkXbeoLRfgZX3bN_znq3GnBKfzFfsN87HmigOEpZPK_Wj0wGyYZZaMkaTePDmQm_Y0wONuHBVDfO3yQvmmOup6AsQxQ99AnLNE8DkmbvTkFrkQOIHDF3fOK98i55mBr3YVwxZiFZ5NuCnLmf-RMnAA3-9YgXN3jsvYuahZNYz_NPk_Ekr3-KIBZP51OdakgUICBN4z4fngh-gBqEBgAfpovPcHpAHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLRU8zSnkzSDZib2eoCAHSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRY6N-qus_NmANgAZoJOGh0dHBzOi8vd3d3Lm1pY3Jvc29mdC5jb20vZW4tdXMvY29waWxvdC93b3JrL2luZGl2aWR1YWxzsQka5U7QpraPzcgJF8gJjwHICcIByAmXAroLOggDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AIC2AEDgAIBiAIFugMFdmljYmbQCxLgCwGiDEViIgogY29tLm1pY3Jvc29mdC5henVyZWF1dGhlbnRpY2F0b3JqGgoYY29tLm1pY3Jvc29mdC5hcHBtYW5hZ2VyeACIAQDSDAIQAZoNARKqDQJVU8gNAdINygdodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjU3MjYwOC40MTAxMDM2WU9VVFVCRVZJQURWMzYwQVUvQjM2OTk0OTE4LjQ2MDI0MTkwODtkY190cmtfYWlkPTY1NTIyMDg1NTtkY190cmtfY2lkPTI2NzUxODA3NztkY19kYm1fdG9rZW49QU9qZUxORUFBQUE4Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUlrX25VNTFxb0FzLUg1NElmc0FLcHNQN3JBMEE3RUtIQV83SWRrNE5kY3hIbVhjSmZQRXNiUEtDdTlBPT07ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTs7ZGNfdHJhbnNwYXJlbnQ9MTtkY19ydWk9MTtkY19lcHM9QUhhczhjRDFsUDhsTHJGekZ0azJDbkVZb05LRjlyT2R1U0VrbWl2cnVKa1FvSnVLbUlmZnRCc1k5Y3hESHBCZk9wNWxQYU5aQ3BSdkJWYXZwWUlkcUE7ZXBzPUFIYXM4Y0QtaFlhRHNGV05DQzJnMzB1QmRWVktTQUlBZWQ1dUN3eHNZLUpoU0tkS1hvZkxhcmg3WjM3UVZWRlBBU18xX241dGgwbnBUc25aQVpiZDJyR1RXYW1Oc0Z5NzhsbmhrV296eGstZ1dqWGV6Yzg7Y2lkPUNBRVNtZ0hnOXFvQmtuaFdCVGptNWRGNWFYRktqTm5XZGNoeXRtOFd0Q2VJU21YWUc0Wm1mMTUxckE1cGQ2R1l5TFdKSVJaYkhESHpQQjk3d2pJSWU0bGUxYW45OTE5NHVENTlUcXAybm9vcm5oVjRVX3pfTnE3X2lxQ0lkVDhOaHNKbmNfOVhvYUJSZHl1UG85VTFkSU5EMy1UcDlwWGVPVjY3TF9TV0dyVkgzMzhVRTdtWTdTNm9xRVQySXJlenJzY1JMQmJBZzdJS1ExMi00SDhJO2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS9lbi11cy9jb3BpbG90L3dvcmsvaW5kaXZpZHVhbHM_T0NJRD1BSURjbW1sNWFyam96bl9PTEFfMzY5OTQ5MThfNDYwMjQxOTA4XzI2NzUxODA3NyZzaXRlSUQ9MTA2NTc5NTUmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0Mzc2NTg5NDU5sBOyi_0muBP___________8BiBQBsBQDwBWBgIBA0BUB2BUBmBYBqBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF4QGIdHTHExeuhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMI7_Gqus_NmAMVHP5PAh0dFxxmEAEYASAAEgJUlfD_BwE&num=1&cid=CAASqwHkaJAlvS8EKFdSQS7CnCqM-SRtltdZYYhbd_1XQTHWLSgvwNrc3Z5LzgJsWGA55V5_-YBzcKeh-6GZZevRVqMQp7VWT_yB1yf_gqVTWrZqmxsjqwMiIoOBQipuqMh0yhzZ0yBUL_1SfJd0XILnwKe9sgryWjYKf1BMPX5cOZVeznjQc-ciew8mF8EOfQZkXdeoMsFV1FplBy9U8WtGKxOzB6SMsJLPJ7yS5ZU&ad_cpn=%5BCPN%5D&sig=AOD64_0-R35roRf6GchMqUTiYYPU4i0cuw&ctype=110&video_id=EO3Jy3H6bog&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Microsoft Copilot",
+        "thumbnail": "https://yt3.ggpht.com/proxy/QZsKF8uymkSSgcIQLIQR24pXjFAAm9dvPTDfUaFKTKVhufA2nyuKNgKVJ73VlYIcXjZEP9v4jeIWvI_odsUd2vLGbwu2LBXFzREk6wueOsaeosEuFlEckTDTqpmm9hHvSVQiZIKMrYJzz_HqIvZPEstVdqmRJvG1lrA307PP6MnUFR6Utes5ybs3BElWa4CfsoUiaChSBwkQDXJf0MefcdVXul4Z5ziGzUlo9MDI4y5V8ofhmMJC2VZqMKUUHkKMYci6=w68-h68-nd"
+      },
+      "description": "Intelligence Built for Work",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/EO3Jy3H6bog/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjkm_3WBhjg6gQg4KgB&rs=AOn4CLBDhDSyGrViJQcno4TlFR13pEQ7IA"
+      }
+    },
+    {
+      "position_on_page": 4,
+      "title": "Want more than a quick answer?",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cx5gftRwda6_DB5z8v8IPna7wsAbQyae6iwGQmufQ2xawkB8QAiAAYMmG_4fwo-wSggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYKFjtYDqAMEyAMKqgSvAk_QezbmISNJhgbRJp2ZGz5llpn9VkLR5yX1sLVKRTA5iHh-gkFBvU4YtrpIKP-T5vbOsnnS1s02XKQ4-oAYwA1Rhw-9gBgoYH5yCZ9ds-oVo9uAZtnOShCL2St2prWSTZFTvPwe3Jn_Uqb4n86jshngbSde5w2lnefRimoS28M1OEqB-FDXh4PSKKOIDDIv9ZYVp5b_wKfwQi3kicQInwpIs7EYIHHKFs9esw5XniLzdMtLEP4KnSB5Kx1cek82rV3O2paHis2hjmgL7AeRdt6gtF-Blfds3_OercacEp_MV-w3zseaKA4Slk8r9aPTAuphllMyRqEvheZcfdtOzm-ZvU0rlB3uk-96d2xN5HAQN-mKpz6f63ynG9tnJ3ZOwfoCccq-vXwnePt6SyVmsIgFqOz_tFuSBQcIE3iWj-spoAZugAfm-vEpkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgHvtmxAqgHv9mxAqgHt6GxAqgH1amxAqgH59qxAqgH3rWxAtIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjo36q6z82YA2ABmglgaHR0cHM6Ly93d3cuZWxhc3RpYy5jby9yZXNvdXJjZXMvc2VhcmNoL2Vib29rL2FpLXdvcmtmbG93cy1haS1hZ2VudHMtZnJvbS1hdXRvbWF0aW9uLXRvLWF1dG9ub215sQnOZelwtgG9S8gJAMgJigKYCwG6CzoIAxAFGAQgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBboDBXZpY2Jm0AsS0gwCEAGaDQESqg0CVVPIDQHSDbsCaHR0cHM6Ly93d3cuZWxhc3RpYy5jby9yZXNvdXJjZXMvc2VhcmNoL2Vib29rL2FpLXdvcmtmbG93cy1haS1hZ2VudHMtZnJvbS1hdXRvbWF0aW9uLXRvLWF1dG9ub215P3V0bV9jYW1wYWlnbj1HLURlbWFuZF9HZW4tQU1FUi1OQS1TZWFyY2gtRU4tUmV0YXJnZXRpbmctU0xHX01RTC1YJnV0bV9jb250ZW50PVF1aWNrLVF1ZXN0aW9uLVZpZXdlcnMmdXRtX3NvdXJjZT1nb29nbGUmdXRtX21lZGl1bT1jcGMmZGV2aWNlPWMmdXRtX3Rlcm09JnV0bV9pZD03MDFWdjAwMDAwaDlaWXNJQU0mZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0NTM4NzczMDMyuBP___________8BiBQCsBQDwBWBgIBA0BUB2BUB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF9uUmeUFwPkMuhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMI7_Gqus_NmAMVHP5PAh0dFxxmEAEYAiAAEgILXfD_BwE&num=2&cid=CAASqwHkaJAlvS8EKFdSQS7CnCqM-SRtltdZYYhbd_1XQTHWLSgvwNrc3Z5LzgJsWGA55V5_-YBzcKeh-6GZZevRVqMQp7VWT_yB1yf_gqVTWrZqmxsjqwMiIoOBQipuqMh0yhzZ0yBUL_1SfJd0XILnwKe9sgryWjYKf1BMPX5cOZVeznjQc-ciew8mF8EOfQZkXdeoMsFV1FplBy9U8WtGKxOzB6SMsJLPJ7yS5ZU&sig=AOD64_3zhV0PMSmeqCVxwNL2e-skmFUU9w&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Elastic",
+        "thumbnail": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      },
+      "description": "Download our free guide to see when AI workflows or agents fit best.",
+      "thumbnail": {
+        "static": "https://lh3.googleusercontent.com/proxy/qSPoVdl6TUgNw-6O_MSYKIb23n1bVqa26UpZClzr4XqoASwg9jCUyELayhkkvIlLga4piw7j6rqZpCoxa0SjjIPQS7dl2JroezpRzMJpSVdHyvBs2K-b0eLkvg3u4SofsII"
+      }
+    },
+    {
+      "position_on_page": 7,
+      "title": "It’s quattro® season.",
+      "link": "https://www.youtube.com/watch?v=W9-Bd4kHKyg",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=W9-Bd4kHKyg",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CQmh8tRwda6_DB5z8v8IPna7wsAbJ0sHNiwHDtZj71xawkB8QAyAAYMmG_4fwo-wSggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAaWa-YgDqAMEyAMKqgTTAk_QezbmISNJhgbRJp2ZGz5llpn9VkLR5yX1sLVKRTA5iHh-gkFBvU4YtrpIKP-T5vbOsnnS1s02XKQ4-oAYwA1Rhw-9gBgoYH5yCZ9ds-oVo9uAZtnOShCL2St2prWSTZFTvPwe3Jn_Uqb4n86jshngbSde5w2lnefRimoS28M1OEqB-FDXh4PSKKOIDDIv9ZYVp5b_wKfwQi3kicQInwpIs7EYIHHKFs9esw5XniLzdMtLEP4KnSB5Kx1cek82rV3O2paHis2hjmgL7AeRdt6gtF-Blfds3_OercacEp_MV-w3zseaKA4Slk8r9aPTOOFhllIyRpocgZlcb9jTA424cFUN87fJC-aY66CmSOUXyqraCPb1EO4bMlemLuRA4gcBK6NlhXzA9WhMutgwa2mPVnkR46cuZ_5EgqsNNbpiBc3eO0gF1qZk1jP80-TxP1eCyIgF-_TzjVuSBQcIE3jGyaR3oAahAYAHw-WGd5AHBKgHpc-xAqgH552xAqgH6J2xAqgHg_axAqgHqNIbqAex3BuoB7CbsQKoB_2ysQKoB8jPsQKoB8nPsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB57qsQKoB5_qsQKoB_jrsQKoB7zqsQKoB-_xsQKoB_yvsQKoB9XOG6gHvtmxAqgHv9mxAqgHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLVzktQmQ0a0hLeWeoCAHSCDUIgEEQARheMgmCgoCAgICAgAQ6D4BCgMCAgICAgIACqoCAGEjZoNI1UBRY6N-qus_NmANgAZoJG2h0dHBzOi8vd3d3LmF1ZGl1c2EuY29tL2VuL7EJJ-AkH5xn5CPICRfICY8ByAnCAcgJlwK6CzoIAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBA4ACAYgCBroDBXZpY2Jm0AsS4AsB0gwCEAGaDQESqg0CVVPIDQHSDd8GaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL040NDQ4MDMuMjQyODUwMERCTVNJVEVJRC9CMzczMTEzMDIuNDYyMDQ5MTcyO2RjX3Rya19haWQ9NjU2NzgzMzM1O2RjX3Rya19jaWQ9MjY5NzU2Nzk5O2RjX2RibV90b2tlbj1BT2plTE5FQUFBQTlDamdLREFnQUZRQUFBQUFkQUFBQUFCSU1DQUFWQUFBQUFCMEFBQUFBSWhNSS1fVHpqVnVvQXF2dGh3R3dBbzd4bnV3RFFEdlNBZ0pBQVJDX0FiUUNVZUotRkw2Mkw3bHNaMVk4Z2dRPTtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xO2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0JYelhFYzRoMkVlek5DWmRwb1VteDMxTTBMZTJWczNla0hvLTFRLVRoTmxyUF9BMnJ1NVE2d3lNaElrdkxGX3NkNERNdEFpUzVmN0VkVzNRO2Vwcz1BSGFzOGNCWnc0a2gyWkNaajBMN1FGc25qT0YxeEJfSGhzTGwwaGpnb0F4Rk9lVi1EOEx5ZVhCV1Jzc2VxeGx3eFJQcDJaOTZnbUJsV3BGNHJGczBsa01pQ2U5U2ZqQlRXUVVBQ0hKUFBVdGJYMjNEZmZNO2NpZD1DQUVTbWdIZzlxb0JrbmhXQlRqbTVkRjVhWEZLak5uV2RjaHl0bThXdENlSVNtWFlHNFptZjE1MXJBNXBkNkdZeUxXSklSWmJIREh6UEI5N3dqSUllNGxlMWFuOTkxOTR1RDU5VHFwMm5vb3JuaFY0VV96X05xN19pcUNJZFQ4TmhzSm5jXzlYb2FCUmR5dVBvOVUxZElORDMtVHA5cFhlT1Y2N0xfU1dHclZIMzM4VUU3bVk3UzZvcUVUMklyZXpyc2NSTEJiQWc3SUtRMTItNEg4STtkY19wdWJpZD02P2h0dHBzOi8vd3d3LmF1ZGl1c2EuY29tL2VuLz9nYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjQ0NTY3ODg2MDOwE-nmySa4E____________wGIFAKwFAPAFYGAgEDQFQHYFQGYFgGoFgHiFgIIAYAXAYoXEggDGAEgASgBMAE4AUABYAJoAaAXAakXlTS8VQQbjSe6FwYoADAAOAHQGAHwGAHCGQIIAQ&gclid=EAIaIQobChMI7_Gqus_NmAMVHP5PAh0dFxxmEAEYAyAAEgIVwvD_BwE&num=3&cid=CAASqwHkaJAlvS8EKFdSQS7CnCqM-SRtltdZYYhbd_1XQTHWLSgvwNrc3Z5LzgJsWGA55V5_-YBzcKeh-6GZZevRVqMQp7VWT_yB1yf_gqVTWrZqmxsjqwMiIoOBQipuqMh0yhzZ0yBUL_1SfJd0XILnwKe9sgryWjYKf1BMPX5cOZVeznjQc-ciew8mF8EOfQZkXdeoMsFV1FplBy9U8WtGKxOzB6SMsJLPJ7yS5ZU&ad_cpn=%5BCPN%5D&sig=AOD64_3dt8P9OIakbRZ9Bn8vSTxPHgMGqw&ctype=110&video_id=W9-Bd4kHKyg&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Audi",
+        "thumbnail": "https://yt3.ggpht.com/proxy/IoMePxSpl06Ofr0EFFCuzf1zagOrLVGGq4QZxN4xnQ_0nZIqYgKlrv1igM5HLenAZ7M3PvxMqsah1FNbRY31RN3AQqAEfpuSGKeFOSxqtawa8O4p9a-qeDBTV-uhI8G26Jq5vuzjRJ32tMip85C5ej2iHBOOD3EwzzSt_-PXtHu0X5ib9svM5SQZ9dsGjrHP-z3TM1p6KR3t9HA3H9-lbJfC6CI9iZQ2hQOU0q-1auKtw9RtZwACXbHxRF9a1FqWBfr2=w68-h68-nd"
+      },
+      "description": "Legendary quattro all-wheel drive meets everyday practicality in our Audi SUV lineup.",
+      "thumbnail": {
+        "static": "https://tpc.googlesyndication.com/simgad/14940422759729599602"
+      }
+    },
+    {
+      "position_on_page": 13,
+      "title": "Managed Detection And Response. Get Complete Protection Against Today’s Toughest Threats.",
+      "link": "https://www.youtube.com/watch?v=QKmDXz0_ei8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=QKmDXz0_ei8",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CxgV1tRwda6_DB5z8v8IPna7wsAa1pcWJiwHL9I6evBawkB8QBCAAYMmG_4fwo-wSggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYS7q_wCqAMEyAMKqgS0Ak_QezbmISNJhgbRJp2ZGz5llpn9VkLR5yX1sLVKRTA5iHh-gkFBvU4YtrpIKP-T5vbOsnnS1s02XKQ4-oAYwA1Rhw-9gBgoYH5yCZ9ds-oVo9uAZtnOShCL2St2prWSTZFTvPwe3Jn_Uqb4n86jshngbSde5w2lnefRimoS28M1OEqB-FDXh4PSKKOIDDIv9ZYVp5b_wKfwQi3kicQInwpIs7EYIHHKFs9esw5XniLzdMtLEP4KnSB5Kx1cek82rV3O2paHis2hjmgL7AeRdt6gtF-Blfds3_OercacEp_MV-w3zseaKA4Slk8r9aPTD9JhllMyRqNP57Zcfdsc5F6KvU1I3afuk-96bW_Dc5VAyFeQLjPLs_-T3GS2yEVqhCW4il6ScMrUmdCyidj8si7TjPKpiAXb0pSfW5IFBwgTeMSl2jqgBqEBgAecju05kAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgH1c4bqAe-2bECqAe_2bECqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKSCAtRS21EWHowX2VpOKgIAdIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjo36q6z82YA2ABmgk9aHR0cHM6Ly93d3cuY3Jvd2RzdHJpa2UuY29tL2VuLXVzL3Byb2R1Y3RzL3RyaWFscy90cnktZmFsY29uL7EJ3eqzo9Gh8OzICRfICY8ByAnCAcgJlwKYCwG6CzoIAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBAYACAYgCBboDBXZpY2Jm0AsSogxEYh0KG2NvbS5jcm93ZHN0cmlrZS5mYWxjb25ldmVudGoeChxjb20uY3Jvd2RzdHJpa2UuZmFsY29ubW9iaWxleACIAQDSDAIQAZoNARKqDQJVU8gNAdINmwJodHRwczovL3d3dy5jcm93ZHN0cmlrZS5jb20vZW4tdXMvcHJvZHVjdHMvdHJpYWxzL3RyeS1mYWxjb24vP3V0bV9zb3VyY2U9eW91dCZ1dG1fbWVkaXVtPWRpcyZ1dG1fY2FtcGFpZ249ZW5kcCZ1dG1fdGVybT1kZ2VuX2xhbF90cmlhbCZ1dG1fbGFuZ3VhZ2U9ZW4tdXMmdXRtX2NvbnRlbnQ9Y3J3ZC1zYWlhLWFtZXItdXMtZW4tbGtsLWl0ZG0tdHJsLXRyZXEtZGdlbl92MV9jMV94LXgtdmlkJmNxX3BsYWM9eW91dHViZS5jb20mZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTI0NDkyOTc2NDc1uBP___________8BiBQCsBQDwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxIIAxgBIAEoATABOAFAAWACaAGgFwGpF2bzbFRv_odZuhcGKAAwADgB0BgB8BgBwhkCCAE&gclid=EAIaIQobChMI7_Gqus_NmAMVHP5PAh0dFxxmEAEYBCAAEgJCWvD_BwE&num=4&cid=CAASqwHkaJAlvS8EKFdSQS7CnCqM-SRtltdZYYhbd_1XQTHWLSgvwNrc3Z5LzgJsWGA55V5_-YBzcKeh-6GZZevRVqMQp7VWT_yB1yf_gqVTWrZqmxsjqwMiIoOBQipuqMh0yhzZ0yBUL_1SfJd0XILnwKe9sgryWjYKf1BMPX5cOZVeznjQc-ciew8mF8EOfQZkXdeoMsFV1FplBy9U8WtGKxOzB6SMsJLPJ7yS5ZU&ad_cpn=%5BCPN%5D&sig=AOD64_3-f-ganMyDFIkqdiG1P01k97cn2Q&ctype=110&video_id=QKmDXz0_ei8&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "CrowdStrike",
+        "thumbnail": "https://yt3.ggpht.com/proxy/OlFkuBaPVLl-OSKcmGpSAjJJOfkrjdTZmtJZlpVWb4rfWt--7ZS1cmvLDS4UAItSyZV8yFTWDBSXKhqiM01q8CjN2wkLxIhvH81d9LP_0dhtAiLjChvH1TSekxZvHsaMGuUK_6j5A9uzc3Bw6BCaeDku-8dWb0oHiHU7nnATPX8HtI0hbl9X0wQZiCbz2174grI47f_1hrNilbIIG56lUc3FgsfD_IXIm4LjkD0HJMumUZSixAR3ysem3UlsPC9SD3rZfEA=w68-h68-nd"
+      },
+      "description": "Secure GenAI tools and prevent sensitive data exfiltration directly at the browser layer.",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/QKmDXz0_ei8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj_yMPPBhjg6gQg4KgB&rs=AOn4CLA4M9E2I7P4xZrAca9x4ktTX1OpKA"
+      }
+    },
+    {
+      "position_on_page": 19,
+      "title": "If you can type it, you can see it – with new AI tools from Squarespace.",
+      "link": "https://www.youtube.com/watch?v=_BUE-O-ELdI",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=_BUE-O-ELdI",
+      "website": "https://www.googleadservices.com/pagead/aclk?sa=L&ai=CTP3CtRwda6_DB5z8v8IPna7wsAaK6fSxiwGf37X-7xawkB8QBSAAYMmG_4fwo-wSggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAfClvdICqAMEyAMKqgTTAk_QezbmISNJhgbRJp2ZGz5llpn9VkLR5yX1sLVKRTA5iHh-gkFBvU4YtrpIKP-T5vbOsnnS1s02XKQ4-oAYwA1Rhw-9gBgoYH5yCZ9ds-oVo9uAZtnOShCL2St2prWSTZFTvPwe3Jn_Uqb4n86jshngbSde5w2lnefRimoS28M1OEqB-FDXh4PSKKOIDDIv9ZYVp5b_wKfwQi3kicQInwpIs7EYIHHKFs9esw5XniLzdMtLEP4KnSB5Kx1cek82rV3O2paHis2hjmgL7AeRdt6gtF-Blfds3_OercacEp_MV-w3zseaKA4Slk8r9aPTXsxhll4yRvExntxfb9jTA424cFUN84vOC-aY68KWDT_bD318oNUTwOSZu9OQWuRA4gdZKsEag3ym0ikfvdhSOBmnVnk24KcuZ_5E5IxMZr1iBc3eOypWpo5k1jP80-SpPjX9zogFupKqolGSBQgIE3ik-eGtAaAGoQGAB_jZwq0BkAcEqAelz7ECqAfnnbECqAfonbECqAeD9rECqAeo0huoB7HcG6gHsJuxAqgH_bKxAqgHyM-xAqgHyc-xAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHnuqxAqgHn-qxAqgH-OuxAqgHvOqxAqgH7_GxAqgH_K-xAqgH1c4bqAe-2bECqAe_2bECqAec3BuoB7ehsQKoB9WpsQKoB-fasQKoB961sQKSCAtfQlVFLU8tRUxkSagIAdIINQiAQRABGF4yCYKCgICAgICABDoPgEKAwICAgICAgAKqgIAYSNmg0jVQFFjo36q6z82YA2ABmgk3aHR0cHM6Ly93d3cuc3F1YXJlc3BhY2UuY29tL3dlYnNpdGVzL2FpLXdlYnNpdGUtYnVpbGRlcrEJq38CzbCivMHICRfICY8ByAnCAcgJlwK6CzoIAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAtgBA4ACAYgCBboDBXZpY2Jm0AsS4AsBogxRYiAKHmNvbS5zcXVhcmVzcGFjZS5zcXVhcmVzcGFjZWFwcGooCiZjb20uc3F1YXJlc3BhY2UuYW5kcm9pZC5zcXVhcmVzcGFjZWFwcHgAiAEA0gwCEAGaDQESqg0CVVPIDQHSDbYIaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL043MTg2NzkuMzE1OUdPT0dMRS9CMzQ0NDU0ODkuNDU4MjM5NTY3O2RjX3Rya19haWQ9NjUyNjgzNzE2O2RjX3Rya19jaWQ9MjY1NTk3NzQ3O2RjX2RibV90b2tlbj1BT2plTE5FQUFBQTZDak1LREFnQUZRQUFBQUFkQUFBQUFCSU1DQUFWQUFBQUFCMEFBQUFBSWhNSXVwS3FvbEdvQW9QZ3RRS3dBdF9DOE9VRFFEc1F1NEMwQXNlMVJZN2ZkMXlJaXFtY0FFUGNNY0k9O2RjX2xhdD07ZGNfcmRpZD07dGFnX2Zvcl9jaGlsZF9kaXJlY3RlZF90cmVhdG1lbnQ9O3RmdWE9O2x0ZD07ZGNfdGR2PTE7ZGNfdHJhbnNwYXJlbnQ9MTtkY19ydWk9MTtkY19lcHM9QUhhczhjQVhXdzMxMjB3eDdYdl9Sb1VHS3U5MHdOdWxyY1ZOLW1KVXJrUjlUSkVnV0FXa2htX0U0WXRYSVA0WnZWa0t5ZWttR25NNGJLdVBlREp4UkE7ZXBzPUFIYXM4Y0EwY0MzbEFGc2UtUERKVUNjWms1NmQtd0FndzI4bjVEaEliR0VXVlFOckw5d3NrTF9qVzNCMDVkb2QtWTVkRHVVOFo4dkZ2cUZaM2Vhel9WSnhMbjNVeE5Rb3QxVTBIdl9fQnV2TGJ5RjdtRjg7Y2lkPUNBRVNtZ0hnOXFvQmtuaFdCVGptNWRGNWFYRktqTm5XZGNoeXRtOFd0Q2VJU21YWUc0Wm1mMTUxckE1cGQ2R1l5TFdKSVJaYkhESHpQQjk3d2pJSWU0bGUxYW45OTE5NHVENTlUcXAybm9vcm5oVjRVX3pfTnE3X2lxQ0lkVDhOaHNKbmNfOVhvYUJSZHl1UG85VTFkSU5EMy1UcDlwWGVPVjY3TF9TV0dyVkgzMzhVRTdtWTdTNm9xRVQySXJlenJzY1JMQmJBZzdJS1ExMi00SDhJO2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cuc3F1YXJlc3BhY2UuY29tL3dlYnNpdGVzL2FpLXdlYnNpdGUtYnVpbGRlcj9jaGFubmVsPXZpZGVvX3Byb2dyYW1tYXRpYyZzdWJjaGFubmVsPU43MTg2NzkuMzE1OUdPT0dMRSZjYW1wYWlnbj0zNDQ0NTQ4OSZzdWJjYW1wYWlnbj00NTgyMzk1NjdfNjUyNjgzNzE2JnNvdXJjZT0yNjU1OTc3NDcmdXRtX21lZGl1bT12aWRlb19wcm9ncmFtbWF0aWMmdXRtX3NvdXJjZT1ONzE4Njc5LjMxNTlHT09HTEUmdXRtX2NvbnRlbnQ9JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMTgxNTI2NTU5NLAT7en0JrgT____________AYgUAbAUA8AVgYCAQNAVAdgVAZgWAagWAeIWAggBgBcBihcSCAMYASABKAEwATgBQAFgAmgBoBcBqRfNgFOOGzmNWLoXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMI7_Gqus_NmAMVHP5PAh0dFxxmEAEYBSAAEgKR7fD_BwE&num=5&cid=CAASqwHkaJAlvS8EKFdSQS7CnCqM-SRtltdZYYhbd_1XQTHWLSgvwNrc3Z5LzgJsWGA55V5_-YBzcKeh-6GZZevRVqMQp7VWT_yB1yf_gqVTWrZqmxsjqwMiIoOBQipuqMh0yhzZ0yBUL_1SfJd0XILnwKe9sgryWjYKf1BMPX5cOZVeznjQc-ciew8mF8EOfQZkXdeoMsFV1FplBy9U8WtGKxOzB6SMsJLPJ7yS5ZU&ad_cpn=%5BCPN%5D&sig=AOD64_1nBmOEdvC9XJlizCrJyQm5bRvyyg&ctype=110&video_id=_BUE-O-ELdI&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=2&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D",
+      "channel": {
+        "name": "Squarespace",
+        "thumbnail": "https://yt3.ggpht.com/proxy/OV0yjYL3Kk9I_i7Omx09d9RPjt0_v4WbF7A4zOK17mKSTTLGS6IO5mPBrpBATxaPMOmf0MGg_Ub91n5qb0n0PLL_J9gidUb63dm9kE-Nwkg_7ZqLObNCs5G-E0YLi1MvkceqjxZndTLsAbHnJpP7OC_QAhOQZtbUFk8jZD838Uhn1Ibf0TfqBSYqRLc2WV7uen0op44FyOJoJOb0pAE2hP68C2i7Kf-ZIeH6Z7WWqDm3UWjzKA17dHtTZKxulgfXUtKJF44=w68-h68-nd"
+      },
+      "description": "See how your brand shows up online—right from your Squarespace dashboard",
+      "thumbnail": {
+        "static": "https://tpc.googlesyndication.com/simgad/4762166292783364134"
+      }
+    }
+  ],
+  "video_results": [
+    {
+      "position_on_page": 2,
+      "title": "Flutter vs React Native vs. Swift/Kotlin In 5 Minutes",
+      "link": "https://www.youtube.com/watch?v=8yImX_v8f-k",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=8yImX_v8f-k",
+      "video_id": "8yImX_v8f-k",
+      "channel": {
+        "name": "Your Average Tech Bro",
+        "channel_id": "UCfQk5qGOEO5cPPDFlQe2lFQ",
+        "link": "https://www.youtube.com/@YourAverageTechBro",
+        "thumbnail": "https://yt3.ggpht.com/RzjpirczIhZQuqrnMv_Z1y9H8OhKt4H1x80HtYl9cbsRgJC3zSZjJNJaxZwHPKRryphNtW0h=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "3y ago",
+      "views": 275808,
+      "length": "5:20",
+      "description": "Want to work with me 1:1? Book some time with me at https://www.youraveragetechbro.com Check out Montee, a suite of ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/8yImX_v8f-k/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiKsvmlBhjg6gQg4KgB&rs=AOn4CLA3NIay_fszMBpxoFr3qqV5ziESng",
+        "rich": "https://i.ytimg.com/an_webp/8yImX_v8f-k/mqdefault_6s.webp?du=3000&sqp=CNeO9NgG&rs=AOn4CLDk3jLGviebAohoS9bFWLbEaZm51g"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to app tech",
+          "thumbnail": "https://i.ytimg.com/vi/8yImX_v8f-k/hqdefault_29333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAgXMGXPJwTslyQ7tV6ymvyZMIBPQ",
+          "time_start": 0
+        },
+        {
+          "title": "Performance comparisons",
+          "thumbnail": "https://i.ytimg.com/vi/8yImX_v8f-k/hqdefault_59000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB8EoRLtnqnitOTh1VpMe1yUBi2tg",
+          "time_start": 39
+        },
+        {
+          "title": "Community and library support",
+          "thumbnail": "https://i.ytimg.com/vi/8yImX_v8f-k/hqdefault_146166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB-sUoPXrjjyHO41MO1xsxEmMbs9A",
+          "time_start": 145
+        },
+        {
+          "title": "Final conclusions",
+          "thumbnail": "https://i.ytimg.com/vi/8yImX_v8f-k/hqdefault_291333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAIJDyRl2WAcJkQU08H5EI6RyaCmw",
+          "time_start": 290
+        }
+      ]
+    },
+    {
+      "position_on_page": 3,
+      "title": "My honest opinion about SwiftUI vs Flutter vs React Native to build iOS apps",
+      "link": "https://www.youtube.com/watch?v=OCwcedYTKDc",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=OCwcedYTKDc",
+      "video_id": "OCwcedYTKDc",
+      "channel": {
+        "name": "Mykola Harmash",
+        "channel_id": "UCy6JBLDq7PxwknqnQDBkatQ",
+        "link": "https://www.youtube.com/@mykolaharmash",
+        "thumbnail": "https://yt3.ggpht.com/K2sSOtNNzSrOhfsVLt3nMiAq-mWNh5gR35Tjp4sG0WowAL3U_j89Not_nQMNcsFxpS5OR1IvkA=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "2y ago",
+      "views": 90890,
+      "length": "13:30",
+      "description": "swiftui #flutter #reactnative I'm going through my thinking about building iOS apps using web stack, Flutter, React Native and ...",
+      "extensions": [
+        "4K",
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/OCwcedYTKDc/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj0l-G2Bhjg6gQg4KgB&rs=AOn4CLBl9fuW0mQQm5BS4nOWbEZnQcC-nA",
+        "rich": "https://i.ytimg.com/an_webp/OCwcedYTKDc/mqdefault_6s.webp?du=3000&sqp=CMiZ9NgG&rs=AOn4CLBWxjKa5M4mJi8CrWtgP33RyIkpFw"
+      },
+      "chapters": [
+        {
+          "title": "State of my app",
+          "thumbnail": "https://i.ytimg.com/vi/OCwcedYTKDc/hqdefault.jpg",
+          "time_start": 0
+        },
+        {
+          "title": "Current Options",
+          "thumbnail": "https://i.ytimg.com/vi/OCwcedYTKDc/hqdefault.jpg",
+          "time_start": 26
+        },
+        {
+          "title": "Web Stack",
+          "thumbnail": "https://i.ytimg.com/vi/OCwcedYTKDc/hqdefault.jpg",
+          "time_start": 80
+        },
+        {
+          "title": "Flutter",
+          "thumbnail": "https://i.ytimg.com/vi/OCwcedYTKDc/hqdefault.jpg",
+          "time_start": 274
+        },
+        {
+          "title": "React Native",
+          "thumbnail": "https://i.ytimg.com/vi/OCwcedYTKDc/hqdefault.jpg",
+          "time_start": 495
+        },
+        {
+          "title": "SwiftUI",
+          "thumbnail": "https://i.ytimg.com/vi/OCwcedYTKDc/hqdefault.jpg",
+          "time_start": 634
+        }
+      ]
+    },
+    {
+      "position_on_page": 5,
+      "title": "React Native vs Flutter - I built the same chat app with both",
+      "link": "https://www.youtube.com/watch?v=X8ipUgXH6jw",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=X8ipUgXH6jw",
+      "video_id": "X8ipUgXH6jw",
+      "channel": {
+        "name": "Fireship",
+        "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+        "link": "https://www.youtube.com/@Fireship",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/3fPNbkf_xPyCleq77ZhcxyeorY97NtMHVNUbaAON_RBDH9ydL4hJkjxC8x_4mpuopkB8oI7Ct6Y=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5y ago",
+      "views": 2629109,
+      "length": "10:12",
+      "description": "A side-by-side comparison of React Native and Flutter. I built a mobile chat app with both frameworks to understand differences in ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/X8ipUgXH6jw/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgigpOyKBhjg6gQg4KgB&rs=AOn4CLCg6Uwwym-DhsZh6fLAq6ICOC1oTQ",
+        "rich": "https://i.ytimg.com/an_webp/X8ipUgXH6jw/mqdefault_6s.webp?du=3000&sqp=CMCd9NgG&rs=AOn4CLAa6ytl4CraTMCzsrW_hLTNmQmSHA"
+      },
+      "chapters": [
+        {
+          "title": "React Native vs Flutter",
+          "thumbnail": "https://i.ytimg.com/vi/X8ipUgXH6jw/hqdefault_21866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAMNBWRI_DZN2hono4gR5YkLK6u1A",
+          "time_start": 0
+        },
+        {
+          "title": "Language",
+          "thumbnail": "https://i.ytimg.com/vi/X8ipUgXH6jw/hqdefault_64833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDDN3Qt4R8oeK4M71S5h-Fhde9jAA",
+          "time_start": 57
+        },
+        {
+          "title": "Ecosystem",
+          "thumbnail": "https://i.ytimg.com/vi/X8ipUgXH6jw/hqdefault_110800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCBKIBWFB98MlysJAXuHO1Yqqn0pQ",
+          "time_start": 101
+        },
+        {
+          "title": "Philosophy",
+          "thumbnail": "https://i.ytimg.com/vi/X8ipUgXH6jw/hqdefault_150800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDHimUbRuHSdCY62m6wYl5jcuDxdw",
+          "time_start": 124
+        },
+        {
+          "title": "Architecture",
+          "thumbnail": "https://i.ytimg.com/vi/X8ipUgXH6jw/hqdefault_182766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBwVP3oe_utEO-p-HKfGiyqrKXh_Q",
+          "time_start": 162
+        },
+        {
+          "title": "Developer Experience",
+          "thumbnail": "https://i.ytimg.com/vi/X8ipUgXH6jw/hqdefault_243233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCsYMIQnnoum9Bh0lKdy7RebXef3g",
+          "time_start": 240
+        },
+        {
+          "title": "Tooling",
+          "thumbnail": "https://i.ytimg.com/vi/X8ipUgXH6jw/hqdefault_345333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCohAhkprp1aao6YhZW_YDr5L9u0Q",
+          "time_start": 345
+        },
+        {
+          "title": "Code",
+          "thumbnail": "https://i.ytimg.com/vi/X8ipUgXH6jw/hqdefault_483166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB1lDiZewjgLCBYVQixSLZe8POtnw",
+          "time_start": 459
+        },
+        {
+          "title": "Performance",
+          "thumbnail": "https://i.ytimg.com/vi/X8ipUgXH6jw/hqdefault_553133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCr6E_g-AfP3twwcx487aeKhyRBqQ",
+          "time_start": 553
+        }
+      ]
+    },
+    {
+      "position_on_page": 6,
+      "title": "I Built the Same App with 6 Different Frameworks",
+      "link": "https://www.youtube.com/watch?v=bdFVDId2rFs",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=bdFVDId2rFs",
+      "video_id": "bdFVDId2rFs",
+      "channel": {
+        "name": "Tastemaker Design",
+        "channel_id": "UCpoq2g2xQlZThcj628CCTmQ",
+        "link": "https://www.youtube.com/@TastemakerDesign",
+        "thumbnail": "https://yt3.ggpht.com/emwIA6N-8S7y15BJULnMmhFRP0Sgjo1NWGDTn_OT9CsZAMvUN4jNZjiha9MHBR6HKTiYbt0f=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "8mo ago",
+      "views": 140740,
+      "length": "19:29",
+      "description": "Which framework is your favorite: Flutter, React Native, .NET MAUI, SwiftUI, Capacitor, or Compose Multiplatform? Video Links ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/bdFVDId2rFs/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjvrbPOBhjg6gQg4KgB&rs=AOn4CLDPvOwe4eoFGnbAcw0pGtUOH2sd2A",
+        "rich": "https://i.ytimg.com/an_webp/bdFVDId2rFs/mqdefault_6s.webp?du=3000&sqp=CM2d9NgG&rs=AOn4CLAx21Uo9YG9b6NFqk6fGEXx-pfhHQ"
+      },
+      "chapters": [
+        {
+          "title": "Introduction",
+          "thumbnail": "https://i.ytimg.com/vi/bdFVDId2rFs/hqdefault_3033.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDZQqcIE1gPpugLmrJv6Vak1_IQHg",
+          "time_start": 0
+        },
+        {
+          "title": "SwiftUI",
+          "thumbnail": "https://i.ytimg.com/vi/bdFVDId2rFs/hqdefault_124900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDOW_eWJMh_aGgXkWJDC_d0LFREZw",
+          "time_start": 121
+        },
+        {
+          "title": "Jetpack Compose",
+          "thumbnail": "https://i.ytimg.com/vi/bdFVDId2rFs/hqdefault_379800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCoJapFnqH0THqx42DeqHnc9_nyJA",
+          "time_start": 369
+        },
+        {
+          "title": "NET MAUI",
+          "thumbnail": "https://i.ytimg.com/vi/bdFVDId2rFs/hqdefault_532900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCUf85D2RfDWCvqYxGJ2VQYKs81Ww",
+          "time_start": 532
+        },
+        {
+          "title": "React Native",
+          "thumbnail": "https://i.ytimg.com/vi/bdFVDId2rFs/hqdefault_651133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3acdydhovxmvAIPfM3U5lK4VCPg",
+          "time_start": 651
+        },
+        {
+          "title": "Capacitor",
+          "thumbnail": "https://i.ytimg.com/vi/bdFVDId2rFs/hqdefault_866966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBnhSW7yW1ZvvgVeLtMth5ZTcjijA",
+          "time_start": 842
+        },
+        {
+          "title": "Flutter",
+          "thumbnail": "https://i.ytimg.com/vi/bdFVDId2rFs/hqdefault_951166.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB0Zx_4aIbV25yVi_IL2SwWUIf23w",
+          "time_start": 944
+        },
+        {
+          "title": "Tier List",
+          "thumbnail": "https://i.ytimg.com/vi/bdFVDId2rFs/hqdefault_1095200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCgUcjVEcVh19amiYFuOaLdFw15HQ",
+          "time_start": 1072
+        }
+      ]
+    },
+    {
+      "position_on_page": 8,
+      "title": "React Native in 100 Seconds",
+      "link": "https://www.youtube.com/watch?v=gvkqT_Uoahw",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=gvkqT_Uoahw",
+      "video_id": "gvkqT_Uoahw",
+      "channel": {
+        "name": "Fireship",
+        "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+        "link": "https://www.youtube.com/@Fireship",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/3fPNbkf_xPyCleq77ZhcxyeorY97NtMHVNUbaAON_RBDH9ydL4hJkjxC8x_4mpuopkB8oI7Ct6Y=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5y ago",
+      "views": 1375214,
+      "length": "2:17",
+      "description": "React Native allows developers to build cross-platform apps for iOS, Android, and the Web from a single JavaScript codebase.",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/gvkqT_Uoahw/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjM98yKBhjg6gQg4KgB&rs=AOn4CLDzDF_u44qGxo-iyBjg1x9qZSCGAw",
+        "rich": "https://i.ytimg.com/an_webp/gvkqT_Uoahw/mqdefault_6s.webp?du=3000&sqp=CNyq9NgG&rs=AOn4CLDErrfxX5RWueCi6Q37031b5loMkg"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to React Native",
+          "thumbnail": "https://i.ytimg.com/vi/gvkqT_Uoahw/hqdefault_9333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCsIqRyV4WEJMSowjVKrK3r05gbNA",
+          "time_start": 0
+        },
+        {
+          "title": "Native components and UI",
+          "thumbnail": "https://i.ytimg.com/vi/gvkqT_Uoahw/hqdefault_44866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDbZo9JlARPmR3NhWcZCT0tff3w1A",
+          "time_start": 28
+        },
+        {
+          "title": "Styling and fast refresh",
+          "thumbnail": "https://i.ytimg.com/vi/gvkqT_Uoahw/hqdefault_83000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA-Hl15VAftOAMQNmD2xlqxX9Iu7Q",
+          "time_start": 80
+        },
+        {
+          "title": "Native features and ecosystem",
+          "thumbnail": "https://i.ytimg.com/vi/gvkqT_Uoahw/hqdefault_122966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDeAmgkGJBiXn4VrRrA6h3ydObOqQ",
+          "time_start": 96
+        }
+      ]
+    },
+    {
+      "position_on_page": 9,
+      "title": "React Native, Swift, Flutter or KMP? What I'd pick in 2027",
+      "link": "https://www.youtube.com/watch?v=DTQiC0xp0yY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=DTQiC0xp0yY",
+      "video_id": "DTQiC0xp0yY",
+      "channel": {
+        "name": "Simon Grimm",
+        "channel_id": "UCZZPgUIorPao48a1tBYSDgg",
+        "link": "https://www.youtube.com/@galaxies_dev",
+        "thumbnail": "https://yt3.ggpht.com/dWKQScwDc0yBkWRi6xVZcBZnwlnd9x86Bu_8X979tyPKF5oEvjm2xGP0LPQtZSeDh7_8nTlB1vc=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "11d ago",
+      "views": 1999,
+      "length": "0:54",
+      "description": "What I'd pick in 2027: iPhone + Android, small team, ship often: React Native + Expo iPhone only, newest Apple features, games: ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/DTQiC0xp0yY/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhcIFsoZTAPovOX_wMOCOjl-9cGGODqBCDgqAE=&rs=AOn4CLCigN1EAxTsVKri1geNett4wkahgQ",
+        "rich": "https://i.ytimg.com/an_webp/DTQiC0xp0yY/mqdefault_6s.webp?du=3000&sqp=CLC59NgG&rs=AOn4CLAq4Gp7LTc9-FnwSdg9uwiUplmi3g"
+      }
+    },
+    {
+      "position_on_page": 10,
+      "title": "Flutter vs React Native vs Swift: 10-Round SHOWDOWN (2026)",
+      "link": "https://www.youtube.com/watch?v=d0jxy3Bczf8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=d0jxy3Bczf8",
+      "video_id": "d0jxy3Bczf8",
+      "channel": {
+        "name": "Lifey Guy",
+        "channel_id": "UCGYVoU8zbj9SXgwhxHobOjA",
+        "link": "https://www.youtube.com/@LifeyGuy",
+        "thumbnail": "https://yt3.ggpht.com/GdXNwC6TuADihgikSplWk551zQtXbd7h9P3niQ3KUnY1sPHDUQYXufA2PNDZbzz9bHsXdo17U2U=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1mo ago",
+      "views": 849,
+      "length": "6:28",
+      "description": "Flutter vs React Native vs Swift (SwiftUI): which should you learn in 2026? Ten rounds of real, sourced data: App Store share, ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/d0jxy3Bczf8/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgj9g63XBhjg6gQg4KgB&rs=AOn4CLAKoNjzayxZBwfmAiuX1312ak8unw",
+        "rich": "https://i.ytimg.com/an_webp/d0jxy3Bczf8/mqdefault_6s.webp?du=3000&sqp=COuZ9NgG&rs=AOn4CLBz9n0JiU2kCXbmBWluIQlSVhN4Sw"
+      },
+      "chapters": [
+        {
+          "title": "Round 1: App Store share",
+          "thumbnail": "https://i.ytimg.com/vi/d0jxy3Bczf8/hqdefault_4866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDix-oA-Fl_3sw05UFybb3_sUrwGw",
+          "time_start": 0
+        },
+        {
+          "title": "Round 2: Reach",
+          "thumbnail": "https://i.ytimg.com/vi/d0jxy3Bczf8/hqdefault_49966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB0c-EdtRjtZqJgPhtAG86uEYoatg",
+          "time_start": 39
+        },
+        {
+          "title": "Round 3: Smoothness",
+          "thumbnail": "https://i.ytimg.com/vi/d0jxy3Bczf8/hqdefault_81800.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAIMzgL2PUxzDY5azGIYFPjQ69J-w",
+          "time_start": 80
+        },
+        {
+          "title": "Round 4: Lightweight",
+          "thumbnail": "https://i.ytimg.com/vi/d0jxy3Bczf8/hqdefault_116766.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB5zltmOenuPC2SmPIizj_IELRHhg",
+          "time_start": 115
+        },
+        {
+          "title": "Round 5: Talent pool",
+          "thumbnail": "https://i.ytimg.com/vi/d0jxy3Bczf8/hqdefault_154233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDzJy5dvb8pmrTTN7mApA70yz3lyg",
+          "time_start": 153
+        },
+        {
+          "title": "Round 6: Jobs",
+          "thumbnail": "https://i.ytimg.com/vi/d0jxy3Bczf8/hqdefault_193833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAJJMShqqYWjIdZex3kVYhjUJumBw",
+          "time_start": 184
+        },
+        {
+          "title": "Round 7: GitHub stars",
+          "thumbnail": "https://i.ytimg.com/vi/d0jxy3Bczf8/hqdefault_225233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCFvrN7mQtULrnsxMZ6hddVYicLbQ",
+          "time_start": 213
+        },
+        {
+          "title": "Round 8: Help when stuck",
+          "thumbnail": "https://i.ytimg.com/vi/d0jxy3Bczf8/hqdefault_237233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAE7ktuODt0JzfSCCl3-oty0_8XaA",
+          "time_start": 236
+        },
+        {
+          "title": "Round 9: Liquid Glass",
+          "thumbnail": "https://i.ytimg.com/vi/d0jxy3Bczf8/hqdefault_274200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCA2bCc2VvEvTWPrzwXyHS-O8OogQ",
+          "time_start": 269
+        },
+        {
+          "title": "Round 10: Developer love",
+          "thumbnail": "https://i.ytimg.com/vi/d0jxy3Bczf8/hqdefault_306133.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCAAVGGEX7PXhLXOkAjssFV_MQ8tg",
+          "time_start": 303
+        },
+        {
+          "title": "The verdict: which should you learn?",
+          "thumbnail": "https://i.ytimg.com/vi/d0jxy3Bczf8/hqdefault_335200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDyJOKpykylVq65GvPQyBphgseioA",
+          "time_start": 333
+        },
+        {
+          "title": "Did you know? How React Native began",
+          "thumbnail": "https://i.ytimg.com/vi/d0jxy3Bczf8/hqdefault_368200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAxTsze0YF5PjHcwv7vnJuGcsXk7w",
+          "time_start": 361
+        }
+      ]
+    },
+    {
+      "position_on_page": 11,
+      "title": "Swift in 100 Seconds",
+      "link": "https://www.youtube.com/watch?v=nAchMctX4YA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=nAchMctX4YA",
+      "video_id": "nAchMctX4YA",
+      "channel": {
+        "name": "Fireship",
+        "channel_id": "UCsBjURrPoezykLs9EqgamOA",
+        "link": "https://www.youtube.com/@Fireship",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/3fPNbkf_xPyCleq77ZhcxyeorY97NtMHVNUbaAON_RBDH9ydL4hJkjxC8x_4mpuopkB8oI7Ct6Y=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5y ago",
+      "views": 1013794,
+      "length": "2:25",
+      "description": "Swift is a modern programming language developed by Apple. It is commonly used to code apps for iOS and MacOS, but is ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/nAchMctX4YA/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjExe6MBhjg6gQg4KgB&rs=AOn4CLAtCxDrcW_AgfNgQA7350kvlb4Mhw",
+        "rich": "https://i.ytimg.com/an_webp/nAchMctX4YA/mqdefault_6s.webp?du=3000&sqp=CICQ9NgG&rs=AOn4CLCUvtuhkh8vuSxOnEYMPuSmsp0nNg"
+      },
+      "chapters": [
+        {
+          "title": "Introduction to Swift",
+          "thumbnail": "https://i.ytimg.com/vi/nAchMctX4YA/hqdefault_16300.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDXmEFHxMkmswFc5lgP4pN-BtS1hw",
+          "time_start": 0
+        },
+        {
+          "title": "Features and applications",
+          "thumbnail": "https://i.ytimg.com/vi/nAchMctX4YA/hqdefault_33866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB1muD46d2vjaKhTRlmuC3SxmnXcw",
+          "time_start": 17
+        },
+        {
+          "title": "Compiler and safety",
+          "thumbnail": "https://i.ytimg.com/vi/nAchMctX4YA/hqdefault_42900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCFZidTGds_V1NGdXoZjNHKUMYLiQ",
+          "time_start": 37
+        },
+        {
+          "title": "Memory management",
+          "thumbnail": "https://i.ytimg.com/vi/nAchMctX4YA/hqdefault_53866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBQQ807P9kfn8s-LNRGyaWmEQNq9Q",
+          "time_start": 51
+        },
+        {
+          "title": "Variables and syntax",
+          "thumbnail": "https://i.ytimg.com/vi/nAchMctX4YA/hqdefault_67866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAifPf49Qfg5nbzDSs3LUKAssil6Q",
+          "time_start": 60
+        },
+        {
+          "title": "Optionals and chaining",
+          "thumbnail": "https://i.ytimg.com/vi/nAchMctX4YA/hqdefault_78866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB6GRyOtQTccpShi6BQqj9fzxVvjg",
+          "time_start": 77
+        },
+        {
+          "title": "Functions and closures",
+          "thumbnail": "https://i.ytimg.com/vi/nAchMctX4YA/hqdefault_113866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAcfz2EQmif_AbjH6zCNqwODWrPRw",
+          "time_start": 99
+        },
+        {
+          "title": "OOP and compilation",
+          "thumbnail": "https://i.ytimg.com/vi/nAchMctX4YA/hqdefault_119966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDJ70sJK8bT8HuF3TQBGfb4M_jeqQ",
+          "time_start": 118
+        },
+        {
+          "title": "Conclusion",
+          "thumbnail": "https://i.ytimg.com/vi/nAchMctX4YA/hqdefault_143500.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCuD1ZqSdO2F8nUp7WnTot9D8-1wg",
+          "time_start": 134
+        }
+      ]
+    },
+    {
+      "position_on_page": 14,
+      "title": "Flutter vs React Native: The Brutally Honest Truth (2026)",
+      "link": "https://www.youtube.com/watch?v=-Uk9qH39S94",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=-Uk9qH39S94",
+      "video_id": "-Uk9qH39S94",
+      "channel": {
+        "name": "Code Hub",
+        "channel_id": "UCPu9v9TDQNOx9RcWA3To0QA",
+        "link": "https://www.youtube.com/@OfficialCodeHub",
+        "thumbnail": "https://yt3.ggpht.com/3dMQ5ZjTBBpoZ45c30wRuDQyhMGCqJp77YHaKx7RQzPyMJq52trceJ-E6ld38a6qWNOxJPk5=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "11mo ago",
+      "views": 137882,
+      "length": "15:38",
+      "description": "In this video, we throw Flutter and React Native into the thunderdome to see which one actually deserves your time in 2025.",
+      "extensions": [
+        "2 products",
+        "Earns commission"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/-Uk9qH39S94/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiCsrfKBhjg6gQg4KgB&rs=AOn4CLB8STZ1KkAGDxCv9e63c4gmrNv4Cg",
+        "rich": "https://i.ytimg.com/an_webp/-Uk9qH39S94/mqdefault_6s.webp?du=3000&sqp=CKKU9NgG&rs=AOn4CLDvVzzzBbtJC_Ba2hz4_k9ltYW9Rg"
+      },
+      "chapters": [
+        {
+          "title": "Introduction",
+          "thumbnail": "https://i.ytimg.com/vi_webp/-Uk9qH39S94/hqdefault.webp",
+          "time_start": 0
+        },
+        {
+          "title": "The Origin Story",
+          "thumbnail": "https://i.ytimg.com/vi_webp/-Uk9qH39S94/hqdefault.webp",
+          "time_start": 48
+        },
+        {
+          "title": "Syntax & Language War",
+          "thumbnail": "https://i.ytimg.com/vi_webp/-Uk9qH39S94/hqdefault.webp",
+          "time_start": 121
+        },
+        {
+          "title": "Performance",
+          "thumbnail": "https://i.ytimg.com/vi_webp/-Uk9qH39S94/hqdefault.webp",
+          "time_start": 198
+        },
+        {
+          "title": "The Native Features",
+          "thumbnail": "https://i.ytimg.com/vi_webp/-Uk9qH39S94/hqdefault.webp",
+          "time_start": 317
+        },
+        {
+          "title": "Developer Experience",
+          "thumbnail": "https://i.ytimg.com/vi_webp/-Uk9qH39S94/hqdefault.webp",
+          "time_start": 409
+        },
+        {
+          "title": "UI & Styling",
+          "thumbnail": "https://i.ytimg.com/vi_webp/-Uk9qH39S94/hqdefault.webp",
+          "time_start": 495
+        },
+        {
+          "title": "Ecosystem & Jobs",
+          "thumbnail": "https://i.ytimg.com/vi_webp/-Uk9qH39S94/hqdefault.webp",
+          "time_start": 584
+        },
+        {
+          "title": "The Learning Curve",
+          "thumbnail": "https://i.ytimg.com/vi_webp/-Uk9qH39S94/hqdefault.webp",
+          "time_start": 662
+        },
+        {
+          "title": "Platform Differences & Updates",
+          "thumbnail": "https://i.ytimg.com/vi_webp/-Uk9qH39S94/hqdefault.webp",
+          "time_start": 718
+        },
+        {
+          "title": "Code Sharing with Web",
+          "thumbnail": "https://i.ytimg.com/vi_webp/-Uk9qH39S94/hqdefault.webp",
+          "time_start": 761
+        },
+        {
+          "title": "When To Use Each?",
+          "thumbnail": "https://i.ytimg.com/vi_webp/-Uk9qH39S94/hqdefault.webp",
+          "time_start": 795
+        },
+        {
+          "title": "Conclusion",
+          "thumbnail": "https://i.ytimg.com/vi_webp/-Uk9qH39S94/hqdefault.webp",
+          "time_start": 877
+        }
+      ]
+    },
+    {
+      "position_on_page": 15,
+      "title": "Should you use React Native/Flutter or build native? #technology #programming #software #javascript",
+      "link": "https://www.youtube.com/watch?v=ZPSvfABcjr8",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=ZPSvfABcjr8",
+      "video_id": "ZPSvfABcjr8",
+      "channel": {
+        "name": "Coding with Lewis",
+        "channel_id": "UCWI-ohtRu8eEeDj93hmUsUQ",
+        "link": "https://www.youtube.com/@CodingWithLewis",
+        "verified": true,
+        "thumbnail": "https://yt3.ggpht.com/CsruQ_I1lU51KzpO58FHQIpzuQneCdmJOOLsmy_usGKQANxgnJ-cK6kNylwQYhY0LYwVrp3EHQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "4y ago",
+      "views": 444833,
+      "length": "0:42",
+      "description": "Should you build a mobile application using a cross-platform framework cross-platform frameworks like react native and flutter ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/ZPSvfABcjr8/hq720_2.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBlAOAAtAFigIMCAAQARhYIF0oZTAP&rs=AOn4CLClh4rEx7rmZIwXQpRktLthpbyOMA",
+        "rich": "https://i.ytimg.com/an_webp/ZPSvfABcjr8/mqdefault_6s.webp?du=3000&sqp=CI3489gG&rs=AOn4CLD3bnCnTxUwN4mL0XsZPdvUeH88lw"
+      }
+    },
+    {
+      "position_on_page": 16,
+      "title": "React Native Isn't as Popular as You Think",
+      "link": "https://www.youtube.com/watch?v=E3Yjx0fFeaA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=E3Yjx0fFeaA",
+      "video_id": "E3Yjx0fFeaA",
+      "channel": {
+        "name": "Tastemaker Design",
+        "channel_id": "UCpoq2g2xQlZThcj628CCTmQ",
+        "link": "https://www.youtube.com/@TastemakerDesign",
+        "thumbnail": "https://yt3.ggpht.com/emwIA6N-8S7y15BJULnMmhFRP0Sgjo1NWGDTn_OT9CsZAMvUN4jNZjiha9MHBR6HKTiYbt0f=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 372899,
+      "length": "9:29",
+      "description": "Everyone and their mom is using React Native...or are they? Video Links ...",
+      "extensions": [
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/E3Yjx0fFeaA/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjSnqbABhjg6gQg4KgB&rs=AOn4CLBGUEzx3fe24HYea6kxHqcgBYxBhA",
+        "rich": "https://i.ytimg.com/an_webp/E3Yjx0fFeaA/mqdefault_6s.webp?du=3000&sqp=CMCd9NgG&rs=AOn4CLCc2KOGihFe9LKUpybhmUjPuTiFZw"
+      }
+    },
+    {
+      "position_on_page": 17,
+      "title": "How Mobile Apps Actually Render in 60s: Flutter vs React Native vs Native UI! 📱",
+      "link": "https://www.youtube.com/watch?v=NlxJ5CHHsXE",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=NlxJ5CHHsXE",
+      "video_id": "NlxJ5CHHsXE",
+      "channel": {
+        "name": "LearnWithAditya",
+        "channel_id": "UCYiGxYJVxZI0a5eB93a0Xng",
+        "link": "https://www.youtube.com/@adityakewat1742",
+        "thumbnail": "https://yt3.ggpht.com/EjEz1oa8GP7VBdlBg6h4dRiutU9Sbo-L61EdJgasXsTV36H0QJllNCb45b195ftviM6WGN0q850=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1mo ago",
+      "views": 60,
+      "length": "1:01",
+      "description": "Why do some mobile apps feel butter-smooth at 120 FPS while others stutter and lag? React Native JSI vs Flutter Impeller: ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/NlxJ5CHHsXE/hq720_2.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBzgWAAoAKigIMCAAQARhyIFkoPzAP&rs=AOn4CLC6aNyuVJxHx5Wr9a0mT61lpCfFkA",
+        "rich": "https://i.ytimg.com/an_webp/NlxJ5CHHsXE/mqdefault_6s.webp?du=3000&sqp=CIqF9NgG&rs=AOn4CLBzxLZqVo2NsG8cPMsgODmUmBridw"
+      }
+    },
+    {
+      "position_on_page": 18,
+      "title": "Flutter vs SwiftUI Which Is BEST For Your Next App",
+      "link": "https://www.youtube.com/watch?v=mtZ6XWo1wtM",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=mtZ6XWo1wtM",
+      "video_id": "mtZ6XWo1wtM",
+      "channel": {
+        "name": "SwiftUI Codes",
+        "channel_id": "UCvEdo8AyAUg_LqOr8rzTTbA",
+        "link": "https://www.youtube.com/@SwiftUICodes",
+        "thumbnail": "https://yt3.ggpht.com/JzISxBL9qZtX6-vqid-KU-wnvT67-1QIOmis4qwjcDNCqhh2JCUZ5oLHjqnsiPAg3WIsq4anTQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 20988,
+      "length": "0:49",
+      "description": "Website: ▻ https://swiftuicodes.net ▻ X Platform ▻ https://x.com/swiftuicodes ▻ Instagram ▻ http://instagram.com/swiftuicodes ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/mtZ6XWo1wtM/hq720_2.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhlIGUoZTAP&rs=AOn4CLDQC5GPLO2ZJtqelxbtpgcZzv6PLA",
+        "rich": "https://i.ytimg.com/an_webp/mtZ6XWo1wtM/mqdefault_6s.webp?du=3000&sqp=CLea9NgG&rs=AOn4CLCxo78DbPP7qklytJv1shrJKLN7fw"
+      }
+    },
+    {
+      "position_on_page": 20,
+      "title": "Flutter vs React Native for Vibe Coding in 2026 (AI Test)",
+      "link": "https://www.youtube.com/watch?v=IuTnnFiMQ8k",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=IuTnnFiMQ8k",
+      "video_id": "IuTnnFiMQ8k",
+      "channel": {
+        "name": "DevVibe",
+        "channel_id": "UCKNhVyK44ttv4LiTfEEgdtw",
+        "link": "https://www.youtube.com/@devv1be",
+        "thumbnail": "https://yt3.ggpht.com/tJNPUOUENLy9krX0qdB5hVyFdvfoTkTIl-w9sH5sEqt-ppKWky3EMGO2yrpjsGN58mZiB8VpVg=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5mo ago",
+      "views": 4769,
+      "length": "8:25",
+      "description": "I put Flutter and React Native head-to-head for AI-driven \"vibe coding\" — asking AI to build the exact same finance-tracking app in ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/IuTnnFiMQ8k/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi40rnSBhjg6gQg4KgB&rs=AOn4CLCOOgXwib7qQ_wIqGqa3EzMl4Uq2w",
+        "rich": "https://i.ytimg.com/an_webp/IuTnnFiMQ8k/mqdefault_6s.webp?du=3000&sqp=CPy19NgG&rs=AOn4CLCPhIVE9T35XzvxJdBu-Njm9U7fZg"
+      },
+      "chapters": [
+        {
+          "title": "Flutter",
+          "thumbnail": "https://i.ytimg.com/vi/IuTnnFiMQ8k/hqdefault_18000.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA1CgmGKcOSCOijeaWocJ-4i7WU3Q",
+          "time_start": 0
+        },
+        {
+          "title": "What Flutter and React Native actually are",
+          "thumbnail": "https://i.ytimg.com/vi/IuTnnFiMQ8k/hqdefault_76866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDOTxh1W2ulqJXwzynHO0xzowZA2w",
+          "time_start": 48
+        },
+        {
+          "title": "The app we're building + my AI coding stack",
+          "thumbnail": "https://i.ytimg.com/vi/IuTnnFiMQ8k/hqdefault_100866.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBfXSZsv245wPZusfWqYvh5-V35gw",
+          "time_start": 97
+        },
+        {
+          "title": "React Native build + walkthrough",
+          "thumbnail": "https://i.ytimg.com/vi/IuTnnFiMQ8k/hqdefault_185900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCz85QGkR4RZPqxsqWyVTgUxgRl0w",
+          "time_start": 178
+        },
+        {
+          "title": "Flutter build + walkthrough",
+          "thumbnail": "https://i.ytimg.com/vi/IuTnnFiMQ8k/hqdefault_314833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCisfJ_f-7k2vmUmfvwJn_BGsZNOA",
+          "time_start": 297
+        },
+        {
+          "title": "Final verdict: which wins for vibe coding in 2026",
+          "thumbnail": "https://i.ytimg.com/vi/IuTnnFiMQ8k/hqdefault_420200.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCPouj8Cq4MeQ0Kg3vOtcA2tguRNA",
+          "time_start": 410
+        }
+      ]
+    },
+    {
+      "position_on_page": 21,
+      "title": "React Native vs Flutter vs Swift: Which Is Better for Mobile App Development?",
+      "link": "https://www.youtube.com/watch?v=d7SJQlF9Nec",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=d7SJQlF9Nec",
+      "video_id": "d7SJQlF9Nec",
+      "channel": {
+        "name": "Man Does Tech",
+        "channel_id": "UCq3ZfhYLTqP97-L_M3XrNig",
+        "link": "https://www.youtube.com/@ManDoesTech4u",
+        "thumbnail": "https://yt3.ggpht.com/Bt5Xq5BH2fkBfIPm49wY_iqPegAhYUsMDSkwgeInNqQ3ngnISpE5PtdZ1Z4NyFLgeR5_dCsc=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 7,
+      "length": "2:01",
+      "description": "Up to 70 % off electronics on Amazon — updated daily ▸https://amzn.to/499SHzU ✈️ Traveling? Find the best deals on flights ...",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/d7SJQlF9Nec/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiByavGBhjg6gQg4KgB&rs=AOn4CLBE48gMzpymNV4lB4ifZoNaFRlTtg",
+        "rich": "https://i.ytimg.com/an_webp/d7SJQlF9Nec/mqdefault_6s.webp?du=3000&sqp=CJvw89gG&rs=AOn4CLDx95s0CmRSmkda7MfZWzarRfZmKQ"
+      }
+    },
+    {
+      "position_on_page": 22,
+      "title": "Submitting my app to the app store (pt 2) #reactnative #softwaredeveloper",
+      "link": "https://www.youtube.com/watch?v=XT-1_D4q6xA",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=XT-1_D4q6xA",
+      "video_id": "XT-1_D4q6xA",
+      "channel": {
+        "name": "Benji Pham",
+        "channel_id": "UCoO3R2nkowP8A5rIWP2ElUA",
+        "link": "https://www.youtube.com/@itsbenjipham",
+        "thumbnail": "https://yt3.ggpht.com/js2BFS_KgsVAnbi8NWivsk7k13bkQUrp3dYQIFb-iWPN_ZiTzhI0PuCiNMlRklfWWLghRfrGUQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 3093624,
+      "length": "0:41",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/XT-1_D4q6xA/hq720.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhAIE8oZTAPovOX_wMOCM_lj7wGGODqBCDgqAE=&rs=AOn4CLDXo6tHvrK0FstdmiUzluNeLZ9A8A",
+        "rich": "https://i.ytimg.com/an_webp/XT-1_D4q6xA/mqdefault_6s.webp?du=3000&sqp=CJCQ9NgG&rs=AOn4CLA3T1cRwIR60rmmTwsuKhTbhwYgXw"
+      }
+    },
+    {
+      "position_on_page": 23,
+      "title": "🚀 What is Flutter? Why Use It? Flutter vs. React Native, Swift, Kotlin | Complete Guide | Video 2",
+      "link": "https://www.youtube.com/watch?v=pwsq3rPZyzc",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=pwsq3rPZyzc",
+      "video_id": "pwsq3rPZyzc",
+      "channel": {
+        "name": "Coding Nova",
+        "channel_id": "UCd7UA5JRr2D2WWH9_gSNTcw",
+        "link": "https://www.youtube.com/@CodingNova",
+        "thumbnail": "https://yt3.ggpht.com/9oTzi9i4hgwP4tcMPxeFahP4ulBSLeh2RNEeDiZNxo-3CmszDR5tEzjYUwkhHIcUZIYzo_8M=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 27,
+      "length": "10:43",
+      "description": "What is Flutter? Why should you learn it? Is it better than React Native or Swift/Kotlin? In this video, I break down everything about ...",
+      "extensions": [
+        "4K"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/pwsq3rPZyzc/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi_psa9Bhjg6gQg4KgB&rs=AOn4CLAKNgC-9rFTPqDex8Qg4qETraKUFw"
+      }
+    },
+    {
+      "position_on_page": 24,
+      "title": "Why I'm Still Betting on React Native in 2026",
+      "link": "https://www.youtube.com/watch?v=_5zyUS1L-mY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=_5zyUS1L-mY",
+      "video_id": "_5zyUS1L-mY",
+      "channel": {
+        "name": "Code with Beto",
+        "channel_id": "UCh247h68vszOMA_OWpGEa5g",
+        "link": "https://www.youtube.com/@codewithbeto",
+        "thumbnail": "https://yt3.ggpht.com/ewD1kC9R8j3VjC6-L6eNptc5EPIKuoJKhbUMPVl__6xic2KraZHjBiq0njqixxsDzx11aaqMEOc=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "5mo ago",
+      "views": 21829,
+      "length": "5:44",
+      "description": "Full React Native course → https://cwb.sh/rn Expo UI lets you render real native SwiftUI and Jetpack Compose components inside ...",
+      "extensions": [
+        "4K",
+        "CC"
+      ],
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/_5zyUS1L-mY/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi1k9XSBhjg6gQg4KgB&rs=AOn4CLBoh-znxTAtkuESfbe0rjixSYQH3A",
+        "rich": "https://i.ytimg.com/an_webp/_5zyUS1L-mY/mqdefault_6s.webp?du=3000&sqp=CMy19NgG&rs=AOn4CLD_Ammxp0yHNGc5-Y97XRUqnj8s_Q"
+      },
+      "chapters": [
+        {
+          "title": "Intro",
+          "thumbnail": "https://i.ytimg.com/vi/_5zyUS1L-mY/hqdefault_21900.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD4-vHNQnbxqC4xatRg2FNTvIw0eA",
+          "time_start": 0
+        },
+        {
+          "title": "Why not just write SwiftUI?",
+          "thumbnail": "https://i.ytimg.com/vi/_5zyUS1L-mY/hqdefault_52333.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAJZEJ42GU7v_AmbBvS4vPZM52N5Q",
+          "time_start": 28
+        },
+        {
+          "title": "The multi-platform math nobody escapes",
+          "thumbnail": "https://i.ytimg.com/vi/_5zyUS1L-mY/hqdefault_98966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCHjYyJgWoWLXZJS-w994ueQyptaQ",
+          "time_start": 71
+        },
+        {
+          "title": "The two-codebase tax (and how Expo UI kills it)",
+          "thumbnail": "https://i.ytimg.com/vi/_5zyUS1L-mY/hqdefault_136966.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAC9RK8EIryKwuUfcHkf6REPONADQ",
+          "time_start": 129
+        },
+        {
+          "title": "Being honest: my Android isn't perfect yet",
+          "thumbnail": "https://i.ytimg.com/vi/_5zyUS1L-mY/hqdefault_203233.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAnNxcsQej00-Ci8T_gMThwJ8Hgjw",
+          "time_start": 191
+        },
+        {
+          "title": "AI moved the wall — it didn't remove it",
+          "thumbnail": "https://i.ytimg.com/vi/_5zyUS1L-mY/hqdefault_240100.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCzgJd2XRnAAazk43zgPAn49WsKPQ",
+          "time_start": 219
+        },
+        {
+          "title": "Just go build something",
+          "thumbnail": "https://i.ytimg.com/vi/_5zyUS1L-mY/hqdefault_269833.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDFpr-MeiJu7xTQ3x2vPoE6O8nBSQ",
+          "time_start": 255
+        },
+        {
+          "title": "Where I'm placing my bets",
+          "thumbnail": "https://i.ytimg.com/vi/_5zyUS1L-mY/hqdefault_309066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCPi3swfSe0LbvRrMb8Xat43N-kEg",
+          "time_start": 303
+        },
+        {
+          "title": "New Expo UI course section + Outro",
+          "thumbnail": "https://i.ytimg.com/vi/_5zyUS1L-mY/hqdefault_332066.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD0_clVk2ZY8klexwYxEjDTg6IZug",
+          "time_start": 320
+        }
+      ]
+    },
+    {
+      "position_on_page": 25,
+      "title": "Flutter Vs React Native 🤔 #flutter",
+      "link": "https://www.youtube.com/watch?v=rCth68pR5wU",
+      "serpapi_link": "https://serpapi.com/search.json?engine=youtube_video&gl=us&hl=en&v=rCth68pR5wU",
+      "video_id": "rCth68pR5wU",
+      "channel": {
+        "name": "Jordan Developer",
+        "channel_id": "UCfsNU4Dl4KU6vDE6YU25vrw",
+        "link": "https://www.youtube.com/@oj_dev",
+        "thumbnail": "https://yt3.ggpht.com/95G_1tuA7K6JFTWYIyfegHHWiUKDXOH55ZDWYB6nZbmj7mrCptu-Q1auhhni6EILzp_QvZd6tQ=s68-c-k-c0x00ffffff-no-rj"
+      },
+      "published_date": "1y ago",
+      "views": 43700,
+      "length": "0:11",
+      "thumbnail": {
+        "static": "https://i.ytimg.com/vi/rCth68pR5wU/hq720_2.jpg?sqp=-oaymwE2COgCEMoBSFXyq4qpAygIARUAAIhCGABwAcABBvABAfgBtgiAAoAPigIMCAAQARhlIGAoRzAP&rs=AOn4CLBw6cXC-BRfNXs4V1Cr7ubNtVMooQ"
+      }
+    }
+  ],
+  "playlist_results": [
+    {
+      "position_on_page": 12,
+      "title": "React Native Tutorial for Beginners",
+      "link": "https://www.youtube.com/playlist?list=PLC3y8-rFHvwhiQJD1di4eRVN30WWCXkg1",
+      "channel": {
+        "name": "Codevolution",
+        "channel_id": "UC80PWRj_ZU8Zu0HSMNVwKWw",
+        "link": "https://www.youtube.com/@Codevolution"
+      },
+      "videos": [
+        {
+          "title": "React Native Tutorial - 1 - Introduction",
+          "length": "4:09",
+          "link": "https://www.youtube.com/watch?v=hzzCveeczSQ&list=PLC3y8-rFHvwhiQJD1di4eRVN30WWCXkg1"
+        },
+        {
+          "title": "React Native Tutorial - 2 - Expo vs React Native",
+          "length": "2:46",
+          "link": "https://www.youtube.com/watch?v=OjYF5-eFGsQ&list=PLC3y8-rFHvwhiQJD1di4eRVN30WWCXkg1"
+        }
+      ],
+      "video_count": 97,
+      "thumbnail": "https://i.ytimg.com/vi/hzzCveeczSQ/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAQvuvwTtO-upr1Fg4vTkWlbjIAkg"
+    }
+  ],
+  "pagination": {
+    "current": "https://www.youtube.com/results?search_query=Flutter+React+Native+Swift+tutorial&gl=us&hl=en",
+    "next": "https://www.youtube.com/results?gl=us&hl=en&search_query=Flutter%20React%20Native%20Swift%20tutorial&sp=SBSCAQs4eUltWF92OGYta4IBC09Dd2NlZFlUS0RjggELWDhpcFVnWEg2aneCAQtiZEZWRElkMnJGc4IBC2d2a3FUX1VvYWh3ggELRFRRaUMweHAweVmCAQtkMGp4eTNCY3pmOIIBC25BY2hNY3RYNFlBggEiUExDM3k4LXJGSHZ3aGlRSkQxZGk0ZVJWTjMwV1dDWGtnMYIBCy1VazlxSDM5Uzk0ggELWlBTdmZBQmNqcjiCAQtFM1lqeDBmRmVhQYIBC05seEo1Q0hIc1hFggELbXRaNlhXbzF3dE2CAQtJdVRubkZpTVE4a4IBC2Q3U0pRbEY5TmVjggELWFQtMV9ENHE2eEGCAQtwd3NxM3JQWnl6Y4IBC181enlVUzFMLW1ZggELckN0aDY4cFI1d1WyAQYKBAgZEAI%253D",
+    "next_page_token": "SBSCAQs4eUltWF92OGYta4IBC09Dd2NlZFlUS0RjggELWDhpcFVnWEg2aneCAQtiZEZWRElkMnJGc4IBC2d2a3FUX1VvYWh3ggELRFRRaUMweHAweVmCAQtkMGp4eTNCY3pmOIIBC25BY2hNY3RYNFlBggEiUExDM3k4LXJGSHZ3aGlRSkQxZGk0ZVJWTjMwV1dDWGtnMYIBCy1VazlxSDM5Uzk0ggELWlBTdmZBQmNqcjiCAQtFM1lqeDBmRmVhQYIBC05seEo1Q0hIc1hFggELbXRaNlhXbzF3dE2CAQtJdVRubkZpTVE4a4IBC2Q3U0pRbEY5TmVjggELWFQtMV9ENHE2eEGCAQtwd3NxM3JQWnl6Y4IBC181enlVUzFMLW1ZggELckN0aDY4cFI1d1WyAQYKBAgZEAI%3D"
+  },
+  "serpapi_pagination": {
+    "current": "https://serpapi.com/search.json?engine=youtube&gl=us&hl=en&search_query=Flutter+React+Native+Swift+tutorial",
+    "next": "https://serpapi.com/search.json?engine=youtube&gl=us&hl=en&search_query=Flutter+React+Native+Swift+tutorial&sp=SBSCAQs4eUltWF92OGYta4IBC09Dd2NlZFlUS0RjggELWDhpcFVnWEg2aneCAQtiZEZWRElkMnJGc4IBC2d2a3FUX1VvYWh3ggELRFRRaUMweHAweVmCAQtkMGp4eTNCY3pmOIIBC25BY2hNY3RYNFlBggEiUExDM3k4LXJGSHZ3aGlRSkQxZGk0ZVJWTjMwV1dDWGtnMYIBCy1VazlxSDM5Uzk0ggELWlBTdmZBQmNqcjiCAQtFM1lqeDBmRmVhQYIBC05seEo1Q0hIc1hFggELbXRaNlhXbzF3dE2CAQtJdVRubkZpTVE4a4IBC2Q3U0pRbEY5TmVjggELWFQtMV9ENHE2eEGCAQtwd3NxM3JQWnl6Y4IBC181enlVUzFMLW1ZggELckN0aDY4cFI1d1WyAQYKBAgZEAI%253D",
+    "next_page_token": "SBSCAQs4eUltWF92OGYta4IBC09Dd2NlZFlUS0RjggELWDhpcFVnWEg2aneCAQtiZEZWRElkMnJGc4IBC2d2a3FUX1VvYWh3ggELRFRRaUMweHAweVmCAQtkMGp4eTNCY3pmOIIBC25BY2hNY3RYNFlBggEiUExDM3k4LXJGSHZ3aGlRSkQxZGk0ZVJWTjMwV1dDWGtnMYIBCy1VazlxSDM5Uzk0ggELWlBTdmZBQmNqcjiCAQtFM1lqeDBmRmVhQYIBC05seEo1Q0hIc1hFggELbXRaNlhXbzF3dE2CAQtJdVRubkZpTVE4a4IBC2Q3U0pRbEY5TmVjggELWFQtMV9ENHE2eEGCAQtwd3NxM3JQWnl6Y4IBC181enlVUzFMLW1ZggELckN0aDY4cFI1d1WyAQYKBAgZEAI%3D"
+  }
+}

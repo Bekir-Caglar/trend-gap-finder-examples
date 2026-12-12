@@ -1,0 +1,786 @@
+{
+  "status": "ok",
+  "totalResults": 97,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Djangoproject.com"
+      },
+      "author": "Priya Pahwa, Ryan Cheley",
+      "title": "2027 DSF Board Candidates",
+      "description": "The 2027 DSF Board election has 18 candidates standing for five open seats. Their statements, submitted as part of the 2027 DSF Board Nominations, are published on this page. We thank everyone who put their name forward.\n\nWe also thank the board members whose…",
+      "url": "https://www.djangoproject.com/weblog/2026/dec/10/2027-dsf-board-candidates/",
+      "urlToImage": "https://media.djangoproject.com/blog/images/2026/09/generic-django-70.webp",
+      "publishedAt": "2026-12-10T20:06:00Z",
+      "content": "I am a software engineer, technology community builder and concluding Master's student at Carnegie Mellon University with professional experience building and scaling backend systems using Python and… [+3834 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jamesserra.com"
+      },
+      "author": "James Serra",
+      "title": "Fabric Apps and Power BI Desktop for Apps: How They Fit Together",
+      "description": "Modern Report Builder has been renamed to Power BI Desktop for Apps, the AI-assisted authoring tool that creates Fabric Apps. That relationship is the starting point for understanding where...\nThe post Fabric Apps and Power BI Desktop for Apps: How They Fit T…",
+      "url": "https://www.jamesserra.com/archive/2026/12/fabric-apps-and-power-bi-desktop-for-apps-how-they-fit-together/",
+      "urlToImage": "https://www.jamesserra.com/wp-content/uploads/2026/12/fabric-apps-authoring-diagram.png",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "content": "Modern Report Builder has been renamed to Power BI Desktop for Apps, the AI-assisted authoring tool that creates Fabric Apps. That relationship is the starting point for understanding where these tec… [+14547 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Clickhouse.com"
+      },
+      "author": "tee-es-gee",
+      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+      "description": "ClickHouse Managed Postgres uses a lightweight WalListener alongside one standby to provide synchronous high availability with zero data loss, lower compute costs, and NVMe performance.",
+      "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "urlToImage": "https://clickhouse.com/uploads/Why_Postgres_synchronous_replication_doesn_t_have_to_cost_3x_e39a5dc1f2.png",
+      "publishedAt": "2026-12-10T10:04:07Z",
+      "content": "Synchronous HA with one standby is now in public beta for ClickHouse Managed Postgres. Zero-data-loss Postgres across availability zones usually means paying for three full servers; with this option,… [+8946 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Warpui.com"
+      },
+      "author": "Yuichi Okada",
+      "title": "Laravel Rust vs Laravel Go vs Laravel PHP: 8 Real-World Benchmarks (100k Rows)",
+      "description": "We benchmarked Laravel Rust (0.1.4 → 0.2.0), Laravel Go (v0.1.0 → v0.2.0), and Laravel PHP (FPM, FrankenPHP, Swoole, Workerman) across 16 real workloads — from $5 VPS survival, heavy ORM, and 100k-row CSV streaming to 200-test DB suite speed, edit-location re…",
+      "url": "https://warpui.com/blog/laravel-rust-vs-go-vs-php-benchmarks",
+      "urlToImage": "https://warpui.com/images/blog/laravel-rust-vs-go-vs-php-benchmarks/cover.jpg",
+      "publishedAt": "2026-12-10T09:00:00Z",
+      "content": "Latest v0.2.0 Update (2026-12-04) Read This First\r\nTests 110 below were measured on the initial public betas (Laravel Rust 0.1.4 and Laravel Go v0.1.0). On December 4, 2026, both frameworks shipped v… [+58757 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "Dalibo",
+      "title": "PostgreSQL Anonymizer 3.4 : Back in PGDG + Improved Differential Privacy",
+      "description": "Eymoutiers, France, December 4th, 2026\nDalibo is pleased to announce PostgreSQL Anonymizer 3.4, now available\nagain in the official PostgreSQL RPM repository, with new Local Differential\nPrivacy mechanisms and a series of security and bug fixes.\nEnhanced Priv…",
+      "url": "https://www.postgresql.org/about/news/postgresql-anonymizer-34-back-in-pgdg-improved-differential-privacy-3476/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "content": "Eymoutiers, France, December 4th, 2026\r\nDalibo is pleased to announce PostgreSQL Anonymizer 3.4, now available\r\nagain in the official PostgreSQL RPM repository, with new Local Differential\r\nPrivacy m… [+5004 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Acquia.com"
+      },
+      "author": "Martin Anderson-Clutz",
+      "title": "Acquia.com - Drupal Blog: Drupal 12 Under the Hood: The Dependency Upgrades Nobody Talks About",
+      "description": "Drupal 12 updates core dependencies like PHP 8.5, Symfony 8, and newer databases, bringing major security and performance boosts. Upgrade now!",
+      "url": "https://www.acquia.com/blog/drupal-12-under-hood-dependency-upgrades-nobody-talks-about",
+      "urlToImage": "https://www.acquia.com/sites/default/files/media/image/2026-12/Group%201000002032.png",
+      "publishedAt": "2026-12-09T16:35:30Z",
+      "content": "In my last post, I argued that Drupal 12 is a release about subtraction: fewer database queries per page, less JavaScript, and a smaller core. This post is about what Drupal 12 adds, and most of it l… [+9268 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Storagereview.com"
+      },
+      "author": "Tom Fenton",
+      "title": "AWS re:Invent 2026 Recap Part 2: Agent-Ready Aurora, EBS Adaptive Volumes, and CPU Inference on Xeon M9i",
+      "description": "AWS re:Invent 2026 drew more than 60,000 attendees to Las Vegas, and we covered the show in partnership with Intel. Its second half moved from the CEO keynote to the data, networking, and storage layers under AI agents. Part 1 of our recap covered VMware Clou…",
+      "url": "https://www.storagereview.com/news/aws-reinvent-2026-recap-part-2",
+      "urlToImage": "https://www.storagereview.com/wp-content/uploads/2026/12/Photo11-scaled.jpg",
+      "publishedAt": "2026-12-09T15:30:40Z",
+      "content": "AWS re:Invent 2026 drew more than 60,000 attendees to Las Vegas, and we covered the show in partnership with Intel. Its second half moved from the CEO keynote to the data, networking, and storage lay… [+17443 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Itsumarfarooq.com"
+      },
+      "author": "U, Umar Farooq System Architect, Full-Stack Engineer",
+      "title": "Laravel Rust Under the Hood: Routing, Models, Queues and the Code That Proves It",
+      "description": "Laravel Rust runs on Axum and Tokio, with typed models, compile-time routing and durable workflows. A technical walkthrough with real code and links.",
+      "url": "https://itsumarfarooq.com/blogs/laravel-rust-under-the-hood-routing-models-queues-and-the-code-that-proves-it",
+      "urlToImage": "https://res.cloudinary.com/dpwobw4um/image/upload/v1796190532/blogs/Creating_software_engineering_bl%E2%80%A6_208560ba.jpg",
+      "publishedAt": "2026-12-09T09:00:00Z",
+      "content": "Quick Answer: Laravel Rust is a full-stack framework built on Axum and Tokio, with routing in src/routes/web.rs and src/routes/api.rs, typed models with #[model], validation structs that must declare… [+23040 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Paul Gillin",
+      "title": "Database firm pgEdge taps Iceberg to bring writable historical data to PostgreSQL",
+      "description": "Open-source enterprise database company pgEdge Inc. today announced the general availability of ColdFront 1.0, a technology that automatically moves older PostgreSQL data to low-cost object storage while keeping it accessible and writable through existing dat…",
+      "url": "https://siliconangle.com/2026/12/08/database-firm-pgedge-taps-iceberg-to-bring-writable-historical-data-to-postgresql/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/PostgreSQL-to-Iceberg-Data-Flow.png",
+      "publishedAt": "2026-12-08T14:17:09Z",
+      "content": "Open-source enterprise database company pgEdge Inc. today announced the general availability of ColdFront 1.0, a technology that automatically moves older PostgreSQL data to low-cost object storage w… [+5894 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pgedge.com"
+      },
+      "author": "Jimmy Angelakos",
+      "title": "Jimmy Angelakos: pgEdge ColdFront 1.0: a cold tier you can write to in Postgres (yes, really)",
+      "description": "I'm excited to announce release 1.0.0\r\n of ColdFront\r\n: transparent hot and cold data tiering for PostgreSQL.I started building ColdFront because I wanted to move cold data out of Postgres and into an open lakehouse format without taking on a sprawling stack …",
+      "url": "https://www.pgedge.com/blog/pgedge-coldfront-a-cold-tier-you-can-write-to-in-postgres",
+      "urlToImage": "https://a.storyblok.com/f/187930/1200x630/e31b85a4c9/social-image.png",
+      "publishedAt": "2026-12-08T09:53:58Z",
+      "content": "I'm excited to announce release 1.0.0\r\n of ColdFront\r\n: transparent hot and cold data tiering for PostgreSQL.\r\nI started building ColdFront because I wanted to move cold data out of Postgres and into… [+20581 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Radarbg.com"
+      },
+      "author": "Radarbg",
+      "title": "Show HN: Pay-per-call B2B/dev APIs over HTTP 402 (x402), $0.001–$0.005/call",
+      "description": "Article URL: https://radarbg.com/x402\nComments URL: https://news.ycombinator.com/item?id=50800137\nPoints: 1\n# Comments: 0",
+      "url": "https://radarbg.com/x402",
+      "urlToImage": null,
+      "publishedAt": "2026-12-07T20:25:11Z",
+      "content": "No account, no API key, no subscription. AI agents pay per call in USDC on Base (eip155:8453) from $0.001/call via HTTP 402 Payment Required (x402 v2 + MPP). Charged only when results are returned.\r\n… [+94997 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Michael Redlich",
+      "title": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
+      "description": "This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Group; point releases of MicroProfile, JobRunr, JHipster, JBang and Apache Camel; and the beta release of Open Liber…",
+      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/",
+      "urlToImage": "https://res.infoq.com/news/2026/12/java-news-roundup-nov30-2026/en/headerimage/java-news-roundup-image-1796656908133.jpg",
+      "publishedAt": "2026-12-07T15:30:00Z",
+      "content": "This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Group; point releases of MicroProfile, JobRunr, JHipster… [+5785 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Percona.com"
+      },
+      "author": "Agustín Gallego",
+      "title": "Testing Jev, an AI Classification API, on 7,000 Database Texts",
+      "description": "In this blog post, we’ll look at how well Jev, TypeSafe AI’s “System One” model, tags database texts: which technology a text is about, what topic it covers, and whether it’s about any of the technologies we chose at all. We sent it about 17,200 requests on a…",
+      "url": "https://www.percona.com/blog/testing-jev-an-ai-classification-api-on-7000-database-texts/",
+      "urlToImage": "https://www.percona.com/wp-content/uploads/2026/12/1-per_technology_f1.png",
+      "publishedAt": "2026-12-07T14:54:48Z",
+      "content": "In this blog post, we’ll look at how well Jev, TypeSafe AI’s “System One” model, tags database texts: which technology a text is about, what topic it covers, and whether it’s about any of the technol… [+24611 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Red-gate.com"
+      },
+      "author": "Felix Kinaro",
+      "title": "How to harden PostgreSQL and MySQL on Ubuntu 24.04 with CIS Benchmarks",
+      "description": "Follow 10 steps to harden PostgreSQL and MySQL on Ubuntu 24.04 using CIS Benchmark guidance, from authentication and TLS to Wazuh compliance scans.…\nThe post How to harden PostgreSQL and MySQL on Ubuntu 24.04 with CIS Benchmarks appeared first on Simple Talk.",
+      "url": "https://www.red-gate.com/simple-talk/databases/harden-postgresql-mysql-ubuntu-cis-benchmarks/",
+      "urlToImage": "https://www.red-gate.com/simple-talk/wp-content/uploads/2026/08/SQL-Security-pic-scaled.jpg",
+      "publishedAt": "2026-12-07T12:00:00Z",
+      "content": "CIS Benchmarks, published by the Center for Internet Security (CIS), are consensus-based best practices for securing IT systems, software, networks and cloud infrastructure. \r\nCIS develops them with … [+22597 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dozent.net"
+      },
+      "author": "Frank Glück",
+      "title": "Frank Glück: Enable HugePages for PostgreSQL: A Practical Guide",
+      "description": "Set up HugePages for PostgreSQL: size shared_buffers, get the page count from the server, disable Transparent HugePages and verify the result.",
+      "url": "https://dozent.net/en/tips-and-tricks/postgresql/postgresql-hugepages",
+      "urlToImage": "https://dozent.net/og/138/postgres-hugepages-og.png",
+      "publishedAt": "2026-12-05T07:00:00Z",
+      "content": "Frank Glück · 2026-04-15\r\nHow HugePages relieve memory-intensive queries: shared_buffers, vm.nr_hugepages, THP complete with a rollback plan.\r\nBefore you start. All values here are starting points, n… [+25657 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "HexaCluster",
+      "title": "pgbadger v13.4 has been released",
+      "description": "Jonkoping, Sweden - December 04, 2026\npgBadger\npgBadger is a PostgreSQL performance analyzer, built for speed with\nfully detailed reports based on your PostgreSQL log files.\npgBadger 13.4 was released today, this is a maintenance release that fixes\nissues and…",
+      "url": "https://www.postgresql.org/about/news/pgbadger-v134-has-been-released-3463/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "content": "Jonkoping, Sweden - December 04, 2026\r\npgBadger\r\npgBadger is a PostgreSQL performance analyzer, built for speed with\r\nfully detailed reports based on your PostgreSQL log files.\r\npgBadger 13.4 was rel… [+4240 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "Highgo Software",
+      "title": "IvorySQL 6.0 Released - Based on PostgreSQL 19.0 with new Oracle Compatibility Features and Real-time Query Analytics",
+      "description": "Dear Community,\nWe are pleased to announce the release of IvorySQL 6.0, based on PostgreSQL 19.0. This major release expands Oracle compatibility, introduces real-time query analytics capabilities, broadens ecosystem component support, and adds automated CLA …",
+      "url": "https://www.postgresql.org/about/news/ivorysql-60-released-based-on-postgresql-190-with-new-oracle-compatibility-features-and-real-time-query-analytics-3464/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "content": "We are pleased to announce the release of IvorySQL 6.0, based on PostgreSQL 19.0. This major release expands Oracle compatibility, introduces real-time query analytics capabilities, broadens ecosyste… [+5569 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "Highgo Software",
+      "title": "HOW 2027 Call for Proposals Is Open",
+      "description": "HOW 2027 is accepting proposals for its PostgreSQL and IvorySQL conference through February 18, 2027. HOW 2027 is also listed in the PostgreSQL Events calendar.\nHOW is a community-driven technical conference focused on PostgreSQL, IvorySQL, and related open s…",
+      "url": "https://www.postgresql.org/about/news/how-2027-call-for-proposals-is-open-3465/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "content": "HOW 2027 is accepting proposals for its PostgreSQL and IvorySQL conference through February 18, 2027. HOW 2027 is also listed in the PostgreSQL Events calendar.\r\nHOW is a community-driven technical c… [+921 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Steef-Jan Wiggers",
+      "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+      "description": "Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions, a year after its Ignite 2025 preview. The release adds in-database AI functions and hybrid search, while a server…",
+      "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/",
+      "urlToImage": "https://res.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/en/headerimage/generatedHeaderImage-1795956570083.jpg",
+      "publishedAt": "2026-12-04T08:13:00Z",
+      "content": "Microsoft recently made Azure HorizonDB generally available, providing teams a managed PostgreSQL-compatible database that separates compute from storage and runs vector search, hybrid retrieval, and… [+5767 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thebuild.com"
+      },
+      "author": "Christophe Pettus",
+      "title": "Christophe Pettus: All Your GUCs in a Row: shared_buffers, Part 1",
+      "description": "PostgreSQL's clock sweep algorithm decides what pages to evict from shared buffers, but the machinery matters more than the number.\n\n(I consult on PostgreSQL through PGX Inc..)",
+      "url": "https://thebuild.com/blog/all-your-gucs-in-a-row-shared_buffers-part-1/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T02:00:00Z",
+      "content": "An erratum for three earlier posts. backend_flush_after, bgwriter_delay and bgwriter_lru_maxpages all send you to pg_stat_bgwriter.buffers_backend to find out whether backends are writing their own d… [+21675 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Postgresql.org"
+      },
+      "author": "Microsoft Azure",
+      "title": "CFP is open for POSETTE: An Event for Postgres 2027",
+      "description": "The Call for Proposals (CFP) for POSETTE: An Event for Postgres 2027 is open now—we'd love to hear your Postgres story!\n<ul>\n<li>CFP is open until: Sun 3 Jan 2027 at 11:59pm PST (UTC-8)</li>\n<li>Speakers notified: Wed 13 Jan 2027</li>\n<li>New this year: Choos…",
+      "url": "https://www.postgresql.org/about/news/cfp-is-open-for-posette-an-event-for-postgres-2027-3460/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "content": "The Call for Proposals (CFP) for POSETTE: An Event for Postgres 2027 is open nowwe'd love to hear your Postgres story!\r\n<ul><li>CFP is open until: Sun 3 Jan 2027 at 11:59pm PST (UTC-8)</li><li>Speake… [+2378 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Itsumarfarooq.com"
+      },
+      "author": null,
+      "title": "Laravel Rust Is Real: What You Can Build With It",
+      "description": "Laravel Rust is real: Laravel's full-stack framework rebuilt in Rust, launched Dec 1, 2026 in beta. It ran 18x faster than Laravel PHP in Laravel's own test.",
+      "url": "https://itsumarfarooq.com/blogs/laravel-rust-is-real-what-you-can-build-with-it",
+      "urlToImage": "https://res.cloudinary.com/dpwobw4um/image/upload/v1796190291/blogs/Laravel_Rust_blog_thumbnail_design_86f89d4b.jpg",
+      "publishedAt": "2026-12-03T18:00:00Z",
+      "content": "Quick Answer: Yes, Laravel Rust is real. On December 1, 2026, Taylor Otwell released the first beta of Laravel Rust: Laravel's full-stack framework rebuilt in Rust on Axum and Tokio, with routing, mo… [+17857 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Sulat.com"
+      },
+      "author": "JP Caparas",
+      "title": "A hands-on guide to Laravel Rust",
+      "description": "Laravel Rust is in beta. I built an app from its skeleton, had Codex add a notes API, and benchmarked it against Laravel PHP on the same machine.",
+      "url": "https://news.sulat.com/2026/12/02/laravel-rust-guide/",
+      "urlToImage": "https://news.sulat.com/sulat-og/14365.png/?v=1796199923",
+      "publishedAt": "2026-12-03T17:00:00Z",
+      "content": "Laravel Rust, the first beta of Laravel for Rust, is out, and Taylor Otwell calls it Laravel reimagined in Rust. I built an app from its skeleton, had Codex add a notes API to it, and ran it against … [+17825 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Linuxjournal.com"
+      },
+      "author": "George Whittaker",
+      "title": "Alpine Linux 3.25 Modernizes Its Lightweight Foundation With Kernel 7.3 and PostgreSQL 19",
+      "description": "by George Whittaker\r\n\n \n Alpine Linux has released Alpine Linux 3.25.0, introducing a substantial collection of kernel, database, desktop, development, and infrastructure updates to its lightweight Linux distribution. Released on December 3, 2026, the first v…",
+      "url": "https://www.linuxjournal.com/content/alpine-linux-325-modernizes-its-lightweight-foundation-kernel-73-and-postgresql-19",
+      "urlToImage": null,
+      "publishedAt": "2026-12-03T17:00:00Z",
+      "content": "Alpine Linux has released Alpine Linux 3.25.0, introducing a substantial collection of kernel, database, desktop, development, and infrastructure updates to its lightweight Linux distribution. Releas… [+50645 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Symfony.com"
+      },
+      "author": "Nicolas Grekas",
+      "title": "Symfony 8.2 Showcase: One App, Three Versions",
+      "description": "Symfony 8.2 was released on November 28. The New in Symfony 8.2 series\npresented its features one at a time. This post looks at them together,\nin a complete application, and measures what they change.\nThe Symfony Showcase is a conference website: a call for…",
+      "url": "https://symfony.com/blog/symfony-8-2-showcase-one-app-three-versions",
+      "urlToImage": "https://symfony.com/images/conferences/sfcon.png",
+      "publishedAt": "2026-12-03T10:45:00Z",
+      "content": "Symfony 8.2 was released on November 28. The New in Symfony 8.2 series\npresented its features one at a time. This post looks at them together,\nin a complete application, and measures what they change… [+18097 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Oreonit.com"
+      },
+      "author": "Fahri Cap",
+      "title": "fahri cap: How to investigate a slow PostgreSQL database: six checks, tested on PostgreSQL 18",
+      "description": "“The database is slow” is a symptom with about six common causes, and they need different fixes. Adding memory does nothing for a missing index. An index does nothing for a query stuck behind a lock. This article gives an order of checks for a slow PostgreSQL…",
+      "url": "https://www.oreonit.com/how-to-investigate-slow-postgresql-database/",
+      "urlToImage": "https://www.oreonit.com/wp-content/uploads/2026/12/cover-how-to-investigate-slow-postgresql-database-art.png",
+      "publishedAt": "2026-12-03T09:00:00Z",
+      "content": "“The database is slow” is a symptom with about six common causes, and they need different fixes. Adding memory does nothing for a missing index. An index does nothing for a query stuck behind a lock.… [+20781 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wordpress.com"
+      },
+      "author": "Deepak Mahto",
+      "title": "Deepak Mahto: Exploring PostgreSQL 19: A Developer’s Guide to New Features – Part 2: SELECT expression INTO in PL/pgSQL",
+      "description": "Read time: ~7 minutes\n\n\n\n\nIn PL/pgSQL, SELECT expr INTO v and v := expr do the same thing. Until PostgreSQL 19, one of them was about 5x slower.\r\n\n\n\n\n\nThis is Part 2 of my series on what’s new in PostgreSQL 19 for application developers. Part 1 covered INSERT…",
+      "url": "https://databaserookies.wordpress.com/2026/12/03/exploring-postgresql-19-part-2-select-expression-into-plpgsql/",
+      "urlToImage": "https://databaserookies.wordpress.com/wp-content/uploads/2026/12/blue-modern-simple-animated-tutorial-online-course-youtube-thumbnail16.png",
+      "publishedAt": "2026-12-03T05:17:01Z",
+      "content": "Read time: ~7 minutes\r\nIn PL/pgSQL, SELECT expr INTO v and v := expr do the same thing. Until PostgreSQL 19, one of them was about 5x slower.\r\nThis is Part 2 of my series on what’s new in PostgreSQL … [+7436 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Paul Gillin",
+      "title": "AWS adapts its Aurora database to the demands of AI agents",
+      "description": "Amazon Web Services Inc. is expanding its Aurora relational database management system with capabilities designed to meet the changing demands that AI agents are placing on database infrastructure, from accelerating software development to making operational …",
+      "url": "https://siliconangle.com/2026/12/02/aws-adds-four-features-that-adapt-the-aurora-database-to-the-demands-of-ai-agents/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/01/dataspheres-geralt-pixabay.jpg",
+      "publishedAt": "2026-12-02T16:30:24Z",
+      "content": "Amazon Web Services Inc. is expanding its Aurora relational database management system with capabilities designed to meet the changing demands that AI agents are placing on database infrastructure, f… [+6652 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Kdnuggets.com"
+      },
+      "author": "Shittu Olumide",
+      "title": "10 GitHub Repositories to Master SQL for Data Science",
+      "description": "This article covers 10 GitHub repositories to master SQL for data science, arranged as a learning path. You start with SQL interview questions and realistic practice data, move into advanced SQL patterns like window functions, learn SQL performance tuning, an…",
+      "url": "https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science",
+      "urlToImage": "https://www.kdnuggets.com/wp-content/uploads/kdn-10-github-repositories-to-master-sql-for-data-science-feature.webp",
+      "publishedAt": "2026-12-02T13:00:00Z",
+      "content": "Most people learn SQL in the same order. First SELECT and WHERE, then JOIN and GROUP BY. After that, progress tends to stall, because the next step is not another keyword. It is knowing how to rank r… [+13057 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thebuild.com"
+      },
+      "author": "Christophe Pettus",
+      "title": "Christophe Pettus: All Your GUCs in a Row: session_preload_libraries",
+      "description": "The local_preload_libraries post ended by telling you to use session_preload_libraries instead. That advice stands. This post is the fine print, and there is more of it than you would expect for a parameter whose entire job is to call dlopen() on somebody’s b…",
+      "url": "https://thebuild.com/blog/all-your-gucs-in-a-row-session_preload_libraries/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-02T02:00:00Z",
+      "content": "The local_preload_libraries post ended by telling you to use session_preload_libraries instead. That advice stands. This post is the fine print, and there is more of it than you would expect for a pa… [+10983 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Freelock.com"
+      },
+      "author": null,
+      "title": "Freelock Blog: Rent Everything, They Said: How to Avoid Vendor Lock-In",
+      "description": "Rent Everything, They Said: How to Avoid Vendor Lock-In\n\n \n \n \n \n Image\r\n\n \n\n\n\r\n\n \r\n\n\n \r\n\n\n Anonymous (not verified)\nTue, 12/01/2026 - 09:00\n\n\n \n Door image\r\n\n \n\n\n\r\n\n \n\n All aboard\n \n You don't have to run everything yourself. Here's how to avoid vendor lock-…",
+      "url": "https://www.freelock.com/advent/2026/1-rent-everything-they-said-how-avoid-vendor-lock",
+      "urlToImage": "https://www.freelock.com/sites/default/files/mcp_uploads/2026-12/7306bfd103913e178643479ebef275de.png",
+      "publishedAt": "2026-12-01T17:00:00Z",
+      "content": "Don't run your own mail server. Everyone knows that. It's a full-time job. The big providers will block you. Spam will bury you. You'll spend your Fridays figuring out why a message bounced, and one … [+7624 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Paul Gillin",
+      "title": "AWS doubles down on DuckDB for data analytics",
+      "description": "Amazon Web Services Inc. is making the open-source DuckDB analytical database engine the foundation of its analytics portfolio, beginning with a new version of Amazon Athena and extending to the Amazon EMR big-data platform and Amazon Redshift data warehouse …",
+      "url": "https://siliconangle.com/2026/12/01/aws-doubles-down-on-duckdb-for-data-analytics/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/06/Rubber-ducks.jpg",
+      "publishedAt": "2026-12-01T16:30:53Z",
+      "content": "Amazon Web Services Inc. is making the open-source DuckDB analytical database engine the foundation of its analytics portfolio, beginning with a new version of Amazon Athena and extending to the Amaz… [+4869 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Stormatics.tech"
+      },
+      "author": "Umair Shahid",
+      "title": "Umair Shahid: How a 40 TB PostgreSQL Cutover Took One Night",
+      "description": "A regulated payments company just moved more than 40 TB of production data onto a new EDB Postgres cluster. The cutover started at 2 AM local time. By morning, the application was back online, and the client’s team confirmed in writing that every post-cutover…",
+      "url": "https://stormatics.tech/blogs/40-tb-postgresql-cutover",
+      "urlToImage": "http://stormatics.tech/wp-content/uploads/2026/12/postgresql-40tb-cutover-timeline.png?wsr",
+      "publishedAt": "2026-12-01T16:06:10Z",
+      "content": "The biggest table sets the date\r\nHere’s an important lesson for the project plan. On a large migration, your cutover date is set by your biggest tables.\r\nThis database had two giants: one table at 8.… [+8366 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jamesserra.com"
+      },
+      "author": "James Serra",
+      "title": "Microsoft Ignite Announcements Nov 2026",
+      "description": "Microsoft shared another large set of announcements at Microsoft Ignite, held November 17–20 in San Francisco and online. As with my FabCon Barcelona roundup, I went through the announcements...\nThe post Microsoft Ignite Announcements Nov 2026 appeared first …",
+      "url": "https://www.jamesserra.com/archive/2026/12/microsoft-ignite-announcements-nov-2026/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "content": "Microsoft shared another large set of announcements at Microsoft Ignite, held November 1720 in San Francisco and online. As with my FabCon Barcelona roundup, I went through the announcements and pick… [+58073 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Openchannels.fm"
+      },
+      "author": "Bob Dunn",
+      "title": "Open Channels FM: Practical Limits of AI Agents Explored Across Sentinel Labs, JetBrains, and Pinecone",
+      "description": "A closer look at how AI handles security analysis, codebase challenges, and new search options for customer data using Postgres.",
+      "url": "https://openchannels.fm/practical-limits-of-ai-agents-explored-across-sentinel-labs-jetbrains-and-pinecone/",
+      "urlToImage": "https://i0.wp.com/openchannels.fm/wp-content/uploads/2026/07/Open-Channels-News-Podcast-Cover.png?fit=1500%2C1500&quality=80&ssl=1",
+      "publishedAt": "2026-12-01T15:00:00Z",
+      "content": "Stay tuned to Open Channels News for the latest in open source and digital innovation. In this episode, Robert Jacobi highlights key stories impacting security, development, and AI-driven search:\r\nSe… [+10674 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Tapoueh.org"
+      },
+      "author": "Dimitri Fontaine PostgreSQL Major Contributor & author of The Art of PostgreSQL",
+      "title": "Dimitri Fontaine: What Changes for SQL in PostgreSQL 19",
+      "description": "Postgres 19.0 was released on November 19. Two articles covered the beta\nhere in September, Getting Ready for PostgreSQL\n19 and Plan Advice in\nPostgreSQL 19. Before updating\nThe Art of PostgreSQL for 19, we ran the queries it teaches on 19.0 and on\n18.6, and …",
+      "url": "https://tapoueh.org/blog/2026/12/what-changes-for-sql-in-postgresql-19/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T14:23:49Z",
+      "content": "Postgres 19.0 was released on November 19. Two articles covered the beta\r\nhere in September, Getting Ready for PostgreSQL\r\n19 and Plan Advice in\r\nPostgreSQL 19. Before updating\r\nThe Art of PostgreSQL… [+25699 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Percona.com"
+      },
+      "author": "Jobin Augustine",
+      "title": "Jobin Augustine: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN – Part 1",
+      "description": "WAIT FOR LSN in PostgreSQL 19, a 3-part series\n<ul>\n<li>\n<ul>\n<li>Part 1: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN (you are here)</li>\n<li>Part 2: Hands-on with WAIT FOR LSN: a walkthrough for DBAs</li>\n<li>Part 3: WAIT FOR LSN under load: num…",
+      "url": "https://www.percona.com/blog/stop-fighting-synchronous-replication-meet-wait-for-lsn-part-1/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-01T08:02:15Z",
+      "content": "WAIT FOR LSN in PostgreSQL 19, a 3-part series\r\n<ul><li><ul><li>Part 1: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN (you are here)</li><li>Part 2: Hands-on with WAIT FOR LSN: a walkthrou… [+15086 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Percona.com"
+      },
+      "author": "Bogdan Degtyariov",
+      "title": "DBaaS Beyond the Hyperscalers, Part 3: Cost Efficiency",
+      "description": "DBaaS Beyond the Hyperscalers, Part 3: Cost Efficiency Part 3 of the series. Part 1 compared the raw performance of managed MySQL on Scaleway, UpCloud, Vultr, OVHcloud and Exoscale, and Part 2 did the same for their managed PostgreSQL. The full test setup is …",
+      "url": "https://www.percona.com/blog/dbaas-beyond-the-hyperscalers-part-3-cost-efficiency/",
+      "urlToImage": "https://raw.githubusercontent.com/Percona-Lab-results/2026-cloud-nhs/c9c43617a96ec4fa6f3931d450c01d20147005dd/analysis-mysql/cost-efficiency-light.png",
+      "publishedAt": "2026-12-01T07:25:43Z",
+      "content": "Part 3 of the series. Part 1 compared the raw performance of managed MySQL on Scaleway, UpCloud, Vultr, OVHcloud and Exoscale, and Part 2 did the same for their managed PostgreSQL. The full test setu… [+3416 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Percona.com"
+      },
+      "author": "Bogdan Degtyariov",
+      "title": "DBaaS Beyond the Hyperscalers, Part 2: PostgreSQL Performance",
+      "description": "DBaaS Beyond the Hyperscalers, Part 2: PostgreSQL Performance Part 2 of the series. Part 1 compared the performance of managed MySQL on Scaleway, UpCloud, Vultr, OVHcloud and Exoscale. This part tests the managed PostgreSQL services of the same providers, and…",
+      "url": "https://www.percona.com/blog/dbaas-beyond-the-hyperscalers-part-2-postgresql-performance/",
+      "urlToImage": "https://raw.githubusercontent.com/Percona-Lab-results/2026-cloud-nhs/db2f2af20704ce2361dc900262b1df193b6fb9fb/analysis-pg/hammerdb-nopm-vs-vu-160w-light.png",
+      "publishedAt": "2026-12-01T07:22:45Z",
+      "content": "Part 2 of the series. Part 1 compared the performance of managed MySQL on Scaleway, UpCloud, Vultr, OVHcloud and Exoscale. This part tests the managed PostgreSQL services of the same providers, and P… [+3037 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Percona.com"
+      },
+      "author": "Bogdan Degtyariov",
+      "title": "DBaaS Beyond the Hyperscalers, Part 1: MySQL Performance",
+      "description": "DBaaS Beyond the Hyperscalers, Part 1: MySQL Performance Research objective In this series of posts we want to look at the non-hyperscaler cloud providers that offer MySQL and PostgreSQL DBaaS (DataBase as a Service) and answer two questions: which service de…",
+      "url": "https://www.percona.com/blog/dbaas-beyond-the-hyperscalers-part-1-mysql-performance/",
+      "urlToImage": "https://raw.githubusercontent.com/Percona-Lab-results/2026-cloud-nhs/db2f2af20704ce2361dc900262b1df193b6fb9fb/analysis-mysql/sysbench-tps-vs-threads-10m-light.png",
+      "publishedAt": "2026-12-01T07:20:59Z",
+      "content": "Research objective\r\nIn this series of posts we want to look at the non-hyperscaler cloud providers that offer MySQL and PostgreSQL DBaaS (DataBase as a Service) and answer two questions: which servic… [+4515 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Humandex.ai"
+      },
+      "author": "sigitov",
+      "title": "Show HN: Do AIs get \"Who wants to be hired?\" authors wrong?",
+      "description": "Here hundreds of people post their resumes every month in the \"Who wants to be hired?\" thread (tomorrow, December 1, we expect a new post).Lately hiring has changed radically. Recruiters increasingly search for candidates directly through AI, not through Link…",
+      "url": "https://humandex.ai/hn",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T20:21:42Z",
+      "content": "For each poster with a real name in their résumé, site or post, ChatGPT, Gemini and Perplexity get one question: Who is [name], [role] in [city]?. Each answer is compared with what the person wrote a… [+47395 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rtfeldman.com"
+      },
+      "author": "DrDeadCrash",
+      "title": "Roc version 0.1.0, eight years in the making",
+      "description": "Article URL: https://rtfeldman.com/roc-0.1.0\nComments URL: https://news.ycombinator.com/item?id=50698834\nPoints: 22\n# Comments: 2",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "urlToImage": null,
+      "publishedAt": "2026-11-30T12:15:41Z",
+      "content": "November 30, 2026\r\nAfter eight years of development, the Roc programming language has its first numbered release: version 0.1.0!\r\nThere are too many contributors to thank for all their incredible wor… [+25397 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Percona.community"
+      },
+      "author": "Jan Wieremjewicz",
+      "title": "Jan Wieremjewicz: November 19 - GTA VI and PostgreSQL 19, same day yet different freedom",
+      "description": "November 19, 2026, was a pretty unusual day for software releases.\nTwo highly anticipated products finally reached general availability. Both had been delayed, both had people eagerly awaiting their arrival, and both have passionate communities that have foll…",
+      "url": "https://percona.community/blog/2026/11/30/november-19-gta-vi-and-postgresql-19-same-day-yet-different-freedom/",
+      "urlToImage": "https://percona.community/blog/2026/11/Jan-PG-GTA-cover_hu_389dcc6db55b64fc.jpg",
+      "publishedAt": "2026-11-30T11:00:00Z",
+      "content": "November 19, 2026, was a pretty unusual day for software releases.\r\nTwo highly anticipated products finally reached general availability. Both had been delayed, both had people eagerly awaiting their… [+10963 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Data-bene.io"
+      },
+      "author": "Josef Machytka",
+      "title": "Josef Machytka: PostgreSQL Conference Asia 2026 in Hong Kong",
+      "description": "On November 17 and 18, 2026, I had the pleasure and privilege of representing Data Bene at PostgreSQL Conference Asia 2026 in Hong Kong. The conference took place in the InnoCentre in Kowloon Tong. It was the tenth edition of PGConf.Asia, but the series was i…",
+      "url": "https://www.data-bene.io/en/blog/postgresql-conference-asia-2026-in-hong-kong/",
+      "urlToImage": "https://www.data-bene.io/assets/og-images/en-postgresql-conference-asia-2026-in-hong-kong-preview.jpeg",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "content": "On November 17 and 18, 2026, I had the pleasure and privilege of representing Data Bene at PostgreSQL Conference Asia 2026 in Hong Kong. The conference took place in the InnoCentre in Kowloon Tong. I… [+11529 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Renato Losio",
+      "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+      "description": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search r…",
+      "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/",
+      "urlToImage": "https://res.infoq.com/news/2026/11/pinecone-postgresql-vector/en/headerimage/generatedHeaderImage-1794852803545.jpg",
+      "publishedAt": "2026-11-29T08:08:00Z",
+      "content": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index … [+3254 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Weeklyosm.eu"
+      },
+      "author": "weeklyOSM",
+      "title": "weeklyOSM: weeklyOSM 853",
+      "description": "19/11/2026-25/11/2026\nAbout us\n\n\n   Erratum: In the last issue we mistakenly reported that the 2027 State of the Map in Colombia would be the first SotM held in …",
+      "url": "https://weeklyosm.eu/archives/0853/",
+      "urlToImage": "https://weeklyosm.eu/images/2026/853.jpg",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "content": "[1] Panoramax is being enhanced with 3D functionality\r\n 19/11/2026-25/11/2026\nAbout us\n<ul>\n<li>\n Erratum: In the last issue we mistakenly reported that the 2027 State of the Map in Colombia would be… [+18333 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Brentozar.com"
+      },
+      "author": "Brent Ozar",
+      "title": "[Video] Office Hours: Reflecting on Microsoft Ignite from Cabo",
+      "description": "Microsoft’s annual conference has come and gone, and it’s time to look back on the surprisingly light database news before taking your top-voted questions from https://pollgab.com/room/brento. Prefer listening to this via podcast? Good news! You can now subsc…",
+      "url": "https://www.brentozar.com/archive/2026/11/video-office-hours-reflecting-on-microsoft-ignite-from-cabo/",
+      "urlToImage": "https://www.brentozar.com/wp-content/uploads/2026/11/video-office-hours-reflecting-on-microsoft-ignite-from-cabo-1795100918.png?omgimg",
+      "publishedAt": "2026-11-26T13:15:42Z",
+      "content": "Microsoft’s annual conference has come and gone, and it’s time to look back on the surprisingly light database news before taking your top-voted questions from https://pollgab.com/room/brento.\r\nPrefe… [+2116 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Steef-Jan Wiggers",
+      "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance",
+      "description": "At Ignite 2026, Microsoft positioned Copilot as the operating system for work and extended agent identity, governance, and cost controls across Azure, Foundry, Entra, and Defender. Highlights include Cobalt 200 VMs, Azure HorizonDB, a continuous improvement l…",
+      "url": "https://www.infoq.com/news/2026/11/microsoft-ignite-2026-recap/",
+      "urlToImage": "https://res.infoq.com/news/2026/11/microsoft-ignite-2026-recap/en/headerimage/generatedHeaderImage-1795605995597.jpg",
+      "publishedAt": "2026-11-26T06:45:00Z",
+      "content": "Microsoft Ignite 2026, held in San Francisco and online from November 17 to 20, centered on running AI agents in production, with Microsoft positioning Copilot as the operating system for work and ex… [+13759 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Red-gate.com"
+      },
+      "author": "Grant Fritchey",
+      "title": "PostgreSQL function volatility: how one keyword cut a query from 52s to 1.7ms (Learning PostgreSQL with Grant)",
+      "description": "Learn what VOLATILE, STABLE and IMMUTABLE mean in PostgreSQL, when to use each, and how one label cut a query from 52 seconds to 1.7ms. With explain plans.…\nThe post PostgreSQL function volatility: how one keyword cut a query from 52s to 1.7ms (Learning Postg…",
+      "url": "https://www.red-gate.com/simple-talk/databases/postgresql/postgresql-function-volatility/",
+      "urlToImage": "https://www.red-gate.com/simple-talk/wp-content/uploads/2026/09/pg-elephant.jpg",
+      "publishedAt": "2026-11-25T12:00:00Z",
+      "content": "Function volatility in PostgreSQL is a label (VOLATILE, STABLE or IMMUTABLE) that tells the query optimizer how a function behaves.\r\nMarking a function STABLE or IMMUTABLE where its valid lets Postgr… [+13905 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Baseshift.com"
+      },
+      "author": "habeanf",
+      "title": "Show HN: Novel DB compression models in Libc – Dockerized NY OpenStreetMap 9:1",
+      "description": "Hey HN!I'm the cofounder and CEO at Baseshift, where we create branchable DB snapshots using a bespoke libc for databases. We use this infra to research novel lossless compression codecs of database pages, including neural models.We're sharing some recent res…",
+      "url": "https://www.baseshift.com/blog/dc1",
+      "urlToImage": "https://cdn.prod.website-files.com/68ff5bec6034e72129710683/6aff32e5c2beb9b323106555_6aff32c823fa13257f81df40_dc1-cover.png",
+      "publishedAt": "2026-11-24T19:13:08Z",
+      "content": "At Baseshift we routinely take snapshots of databases for developers and agents, typically output as Docker images, with block-level copy-on-write. To do this in a portable and database-agnostic mann… [+8114 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Theregister.com"
+      },
+      "author": "Lindsay Clark",
+      "title": "Microsoft brings serverless PostgreSQL into Fabric to bridge transactions and analytics",
+      "description": "HorizonDB preview follows rivals' moves, with analysts warning tighter integration could make an eventual exit harder",
+      "url": "https://www.theregister.com/databases/2026/11/24/microsoft-brings-serverless-postgresql-into-fabric-to-bridge-transactions-and-analytics/5311841",
+      "urlToImage": "https://image.theregister.com/254008.webp?width=1200",
+      "publishedAt": "2026-11-24T16:00:00Z",
+      "content": "Microsoft has brought its HorizonDB PostgreSQL service into public preview in Fabric, aiming to bring transactional and analytical workloads closer together.\r\n The corporation says applications can s… [+5864 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Percona.com"
+      },
+      "author": "Jobin Augustine",
+      "title": "Jobin Augustine: Pre-Calculating HugePages for PostgreSQL",
+      "description": "Pre-Calculating HugePages for PostgreSQL\nHuge pages (HugeTLB) are one of the most important PostgreSQL tuning steps, and they must be right before the server starts. They matter mainly for stability and reliability, more than for speed. Recently I also came a…",
+      "url": "https://www.percona.com/blog/pre-calculating-hugepages-for-postgresql/",
+      "urlToImage": null,
+      "publishedAt": "2026-11-24T09:42:35Z",
+      "content": "Huge pages (HugeTLB) are one of the most important PostgreSQL tuning steps, and they must be right before the server starts. They matter mainly for stability and reliability, more than for speed. Rec… [+36039 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mongodb.com"
+      },
+      "author": "Vinay Agarwal, Parag Bajaj",
+      "title": "Piramal Finance Scales Its Internal Agentic AI Assistant With MongoDB",
+      "description": "Piramal Finance Limited is a retail-led upper-layer NBFC with a pan-India presence. It offers a diverse portfolio of retail lending products spanning affordable housing loans, loan against property, microfinance, personal loans, insurance solutions, and more,…",
+      "url": "https://www.mongodb.com/company/blog/innovation/piramal-finance-scales-internal-agentic-ai-assistant",
+      "urlToImage": "https://images.contentstack.io/v3/assets/blt7151619cb9560896/blt68eb8026e9b1868f/6aff2bb6e2fafff810914c4b/Piramal_Finance_Customer_Blog_Meta.png",
+      "publishedAt": "2026-11-24T00:00:00Z",
+      "content": "Piramal Finance Limited is a retail-led upper-layer NBFC with a pan-India presence. It offers a diverse portfolio of retail lending products spanning affordable housing loans, loan against property, … [+9028 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Databricks.com"
+      },
+      "author": "Navneeth Nair, David Young, Murali Talluri",
+      "title": "Announcing General Availability of native Lakebase Postgres sink for Spark Structured Streaming",
+      "description": "- Announcing General Availability of the native Lakebase sink for Apache Spark™ Structured Streaming: stream computed results directly into Lakebase with a single writeStream call, replacing custom foreach writers. \r\n- Learn how Real-Time Mode and the native …",
+      "url": "https://www.databricks.com/blog/announcing-general-availability-native-lakebase-postgres-sink-spark-structured-streaming",
+      "urlToImage": "https://www.databricks.com/sites/default/files/2026-11/lakebase-sink-optB-pipeline-2400x1256.png",
+      "publishedAt": "2026-11-23T16:32:10Z",
+      "content": "Low-latency use cases like fraud detection, live personalization, and real-time feature computation need computed results in a serving-ready OLTP store. Lakebase Postgres is Databricks' fully managed… [+10268 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Percona.com"
+      },
+      "author": "Tibor Korocz",
+      "title": "How to Monitor Readyset with Percona Monitoring and Management",
+      "description": "In a previous blog post, I showed how to add external exporters to Percona Monitoring and Management (PMM) and monitor Valkey/Redis. This time, let’s do the same with Readyset. Readyset is a caching layer that sits between your application and your MySQL or P…",
+      "url": "https://www.percona.com/blog/how-to-monitor-readyset-with-percona-monitoring-and-management/",
+      "urlToImage": "https://www.percona.com/wp-content/uploads/2026/11/t2-words.png",
+      "publishedAt": "2026-11-23T14:05:47Z",
+      "content": "In a previous blog post, I showed how to add external exporters to Percona Monitoring and Management (PMM) and monitor Valkey/Redis. This time, let’s do the same with Readyset.\r\nReadyset is a caching… [+14138 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Pyimagesearch.com"
+      },
+      "author": "Vikram Singh",
+      "title": "Production-Ready Docker for MLOps: Docker Compose, GPUs, and Ollama",
+      "description": "Table of Contents Production-Ready Docker for MLOps: Docker Compose, GPUs, and Ollama Why Docker Matters for Production MLOps Configuring Our Development Environment Project Structure Multi-Stage Docker Builds for Smaller ML Inference Images Docker Compose fo…",
+      "url": "https://pyimagesearch.com/2026/11/23/production-ready-docker-for-mlops-docker-compose-gpus-and-ollama/",
+      "urlToImage": "https://pyimagesearch.com/wp-content/uploads/2026/11/production-ready-docker-mlops-docker-compose-gpus-ollama-featured.png",
+      "publishedAt": "2026-11-23T13:45:00Z",
+      "content": "In this lesson, we will learn advanced Docker techniques for MLOps. We will move beyond the basics of containers and Dockerfiles to explore how production-grade Machine Learning (ML) systems are buil… [+40408 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Red-gate.com"
+      },
+      "author": "Chandan Shukla",
+      "title": "PostgreSQL bloat after VACUUM: why it happens, and how to fix it",
+      "description": "VACUUM ran, dead rows are zero, yet tables and indexes keep growing. See four causes of PostgreSQL bloat, tested on 18.4, and how to fix each one.…\nThe post PostgreSQL bloat after VACUUM: why it happens, and how to fix it appeared first on Simple Talk.",
+      "url": "https://www.red-gate.com/simple-talk/databases/postgresql/postgresql-bloat-after-vacuum/",
+      "urlToImage": "https://www.red-gate.com/simple-talk/wp-content/uploads/2026/10/VACUUM-article-scaled.jpg",
+      "publishedAt": "2026-11-23T12:00:00Z",
+      "content": "VACUUM in PostgreSQL makes the space held by dead row versions reusable, but doesnt shrink tables, compact half-empty pages, or remove rows an older transaction can still see. \r\nThats why tables and … [+43972 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Robert Krzaczyński",
+      "title": "PostgreSQL 19 Released with Online Table Repacking and Query Planning Controls",
+      "description": "The PostgreSQL Global Development Group released PostgreSQL 19, introducing changes to database maintenance, query planning, replication, and application development. The release focuses on reducing administrative overhead and improving performance, with new …",
+      "url": "https://www.infoq.com/news/2026/11/postgresql-19-released/",
+      "urlToImage": "https://res.infoq.com/news/2026/11/postgresql-19-released/en/headerimage/generatedHeaderImage-1795349035334.jpg",
+      "publishedAt": "2026-11-22T12:54:00Z",
+      "content": "The PostgreSQL Global Development Group released PostgreSQL 19, introducing changes to database maintenance, query planning, replication, and application development. The release focuses on reducing … [+2694 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "CJ Moses",
+      "title": "Chinese-nexus actor’s Cairn AI agents found a zero-day on their own",
+      "description": "Amazon Threat Intelligence is sharing findings from an investigation into a Chinese-nexus threat actor using autonomous AI agents to conduct hacking operations with minimal human involvement. The actor gave the agents a simple goal: “obtain shell access.” Dur…",
+      "url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2021/12/20/networked-system-computer.jpg",
+      "publishedAt": "2026-11-20T17:30:13Z",
+      "content": "Amazon Threat Intelligence is sharing findings from an investigation into a Chinese-nexus threat actor using autonomous AI agents to conduct hacking operations with minimal human involvement. The act… [+7349 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Certuvia.com"
+      },
+      "author": "petrpravda",
+      "title": "PostgreSQL 19: A hands-on tour with runnable browser examples",
+      "description": "Article URL: https://certuvia.com/blog/postgres-19\nComments URL: https://news.ycombinator.com/item?id=50578117\nPoints: 3\n# Comments: 0",
+      "url": "https://certuvia.com/blog/postgres-19",
+      "urlToImage": "https://certuvia.com/opengraph-image",
+      "publishedAt": "2026-11-20T17:08:56Z",
+      "content": "A release you can try at the prompt\r\nPostgreSQL 19 brings useful new SQL alongside maintenance and replication improvements. Try IGNORE NULLS, get-or-create inserts, JSON export, JSONPath transformat… [+46887 chars]"
+    }
+  ]
+}

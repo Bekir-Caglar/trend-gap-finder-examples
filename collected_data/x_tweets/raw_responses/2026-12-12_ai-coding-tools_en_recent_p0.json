@@ -1,0 +1,332 @@
+{
+  "search_metadata": {
+    "id": "6b1d0ece14718ba03301d06a",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/e0gw8GtbN9ByDe8OeB26RtH7AXVpU41P7wVqtU6siKs/6b1d0ece14718ba03301d06a.json",
+    "markdown_endpoint": "https://serpapi.com/searches/e0gw8GtbN9ByDe8OeB26RtH7AXVpU41P7wVqtU6siKs/6b1d0ece14718ba03301d06a.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/e0gw8GtbN9ByDe8OeB26RtH7AXVpU41P7wVqtU6siKs/6b1d0ece14718ba03301d06a.json_with_pixel_position",
+    "created_at": "2026-12-12 09:07:26 UTC",
+    "processed_at": "2026-12-12 09:07:26 UTC",
+    "google_url": "https://www.google.com/search?q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Claude+Code%22&oq=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Claude+Code%22&hl=en&gl=us&tbs=qdr:m&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/e0gw8GtbN9ByDe8OeB26RtH7AXVpU41P7wVqtU6siKs/6b1d0ece14718ba03301d06a.html",
+    "total_time_taken": 1.18
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "(site:x.com OR site:twitter.com) inurl:status \"Claude Code\"",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop",
+    "tbs": "qdr:m",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "(site:x.com OR site:twitter.com) inurl:status \"Claude Code\"",
+    "total_results": 2520,
+    "time_taken_displayed": 0.4,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Claude Code Status Line: See Your Usage Limits (Free)",
+      "link": "https://claudekit.app/claude-code",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://claudekit.app/claude-code&sa=U&ved=2ahUKEwimmsuZws2YAxWBRjABHVUzBVcQFnoECBwQAQ&usg=AOvVaw3hRkh6C3RRinC_e_uHNRmL",
+      "displayed_link": "https://claudekit.app › claude-code",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAV1BMVEX____0yLfsnn7oiV_ohlr43tXnfk3ngFDohFfmeELsn3_ohlnng1Tuq5H54dnpj2jtpYnwt6H9-Pb76-Xxu6fnfUvws5z1zb_me0j10cT88Oz88u_qk22vWcp2AAAA-klEQVR4AYWThwLCIAxEjxJZAffW__9OTU2HC64T8tg5iExn6Uu2M3hp4XygHwreLfp4pL-KQjiqyAHG1wBvkEINCAmWawBb8Ajn_ped4_6lBDTqfCpCcF4uM_nnS4kX4FeynqUjygUosrqSZ4AvwAxYb4Ct5wnICcBu3w8hwB7AKtAEHLbAJnqJCyAqniYgH4HTWQojcJHiCMiRBJoDV40rcNjhdp4DW-I6gHum-hBgpvokrwclpmXuZ8vcahb93aj1DTAH-r_VxQI45sphuU6mMQLfx82-3MbT_JkwlA8a53bKNZO2lfYt47Stp-bl7yCredX-XwSr_R9DahWj7OMfwQAAAABJRU5ErkJggg.png",
+      "date": "Dec 2, 2026",
+      "snippet": "Your Claude Code limits, always in view ... Stop typing /usage mid-task. One line under your prompt shows how much of your 5-hour and weekly limit you've used, ...",
+      "snippet_highlighted_words": [
+        "Claude Code"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Your Claude Code limits, always in view ... Stop typing /usage mid-task. One line under your prompt shows how much of your 5-hour and weekly limit you've used, ...",
+          "source_info_link": "https://claudekit.app/claude-code",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAV1BMVEX____0yLfsnn7oiV_ohlr43tXnfk3ngFDohFfmeELsn3_ohlnng1Tuq5H54dnpj2jtpYnwt6H9-Pb76-Xxu6fnfUvws5z1zb_me0j10cT88Oz88u_qk22vWcp2AAAA-klEQVR4AYWThwLCIAxEjxJZAffW__9OTU2HC64T8tg5iExn6Uu2M3hp4XygHwreLfp4pL-KQjiqyAHG1wBvkEINCAmWawBb8Ajn_ped4_6lBDTqfCpCcF4uM_nnS4kX4FeynqUjygUosrqSZ4AvwAxYb4Ct5wnICcBu3w8hwB7AKtAEHLbAJnqJCyAqniYgH4HTWQojcJHiCMiRBJoDV40rcNjhdp4DW-I6gHum-hBgpvokrwclpmXuZ8vcahb93aj1DTAH-r_VxQI45sphuU6mMQLfx82-3MbT_JkwlA8a53bKNZO2lfYt47Stp-bl7yCredX-XwSr_R9DahWj7OMfwQAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiFodHRwczovL2NsYXVkZWtpdC5hcHAvY2xhdWRlLWNvZGUSBBoCCAAawQMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAnQMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqJgoGc3RhdHVzFVDfM0AaCHN0YXR1c2VzGgZ1cGRhdGUaBWVycm9yKg0KBmNsYXVkZRVdrcVAKgsKBGNvZGUVZa6yQDIhaHR0cHM6Ly9jbGF1ZGVraXQuYXBwL2NsYXVkZS1jb2RlOjw8Yj5DbGF1ZGUgQ29kZSBTdGF0dXM8L2I-IExpbmU6IFNlZSBZb3VyIFVzYWdlIExpbWl0cyAoRnJlZSlCswFZb3VyIDxiPkNsYXVkZSBDb2RlPC9iPiBsaW1pdHMsIGFsd2F5cyBpbiB2aWV3IC4uLiBTdG9wIHR5cGluZyAvdXNhZ2UgbWlkLXRhc2suIE9uZSBsaW5lIHVuZGVyIHlvdXIgcHJvbXB0IHNob3dzIGhvdyBtdWNoIG9mIHlvdXIgNS1ob3VyIGFuZCB3ZWVrbHkgbGltaXQgeW91JiMzOTt2ZSB1c2VkLCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiFodHRwczovL2NsYXVkZWtpdC5hcHAvY2xhdWRlLWNvZGUSBBoCCAAawQMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAnQMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqJgoGc3RhdHVzFVDfM0AaCHN0YXR1c2VzGgZ1cGRhdGUaBWVycm9yKg0KBmNsYXVkZRVdrcVAKgsKBGNvZGUVZa6yQDIhaHR0cHM6Ly9jbGF1ZGVraXQuYXBwL2NsYXVkZS1jb2RlOjw8Yj5DbGF1ZGUgQ29kZSBTdGF0dXM8L2I-IExpbmU6IFNlZSBZb3VyIFVzYWdlIExpbWl0cyAoRnJlZSlCswFZb3VyIDxiPkNsYXVkZSBDb2RlPC9iPiBsaW1pdHMsIGFsd2F5cyBpbiB2aWV3IC4uLiBTdG9wIHR5cGluZyAvdXNhZ2UgbWlkLXRhc2suIE9uZSBsaW5lIHVuZGVyIHlvdXIgcHJvbXB0IHNob3dzIGhvdyBtdWNoIG9mIHlvdXIgNS1ob3VyIGFuZCB3ZWVrbHkgbGltaXQgeW91JiMzOTt2ZSB1c2VkLCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "claudekit.app",
+      "read_more_link": "https://claudekit.app/claude-code#:~:text=Your%20Claude%20Code%20limits%2C%20always,in%20view&text=Stop%20typing%20%2Fusage%20mid%2Dtask.%20One,to%20make%20the%20week%20last."
+    },
+    {
+      "position": 2,
+      "title": "Added hooks and a status line to the settings that Claude ...",
+      "link": "https://x.com/ClaudeCodeLog/status/2128589424736731315",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/ClaudeCodeLog/status/2128589424736731315&sa=U&ved=2ahUKEwimmsuZws2YAxWBRjABHVUzBVcQFnoECB8QAQ&usg=AOvVaw2PJ2AR3jgEuhKN7UUTYHQv",
+      "displayed_link": "5 likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Claude Code 2.1.336 has been released. 43 flag changes, 182 CLI changes, 1 system prompt change Highlights: • Status line shows context usage % from ...",
+      "snippet_highlighted_words": [
+        "Claude Code",
+        "Status"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Claude Code 2.1.336 has been released. 43 flag changes, 182 CLI changes, 1 system prompt change Highlights: • Status line shows context usage % from ...",
+          "source_info_link": "https://x.com/ClaudeCodeLog/status/2128589424736731315",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjg1ODk0MjQ3MzY3MzEzMTUSBBoCCAAa7gMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkC_AwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybComCgZzdGF0dXMVOji2PxoIc3RhdHVzZXMaBnVwZGF0ZRoFZXJyb3IqDQoGY2xhdWRlFaoDjUAqCwoEY29kZRUmUoRAMjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjg1ODk0MjQ3MzY3MzEzMTU6T0FkZGVkIGhvb2tzIGFuZCBhIDxiPnN0YXR1czwvYj4gbGluZSB0byB0aGUgc2V0dGluZ3MgdGhhdCA8Yj5DbGF1ZGU8L2I-IC4uLiAtIFhCrQE8Yj5DbGF1ZGUgQ29kZTwvYj4gMi4xLjMzNiBoYXMgYmVlbiByZWxlYXNlZC4gNDMgZmxhZyBjaGFuZ2VzLCAxODIgQ0xJIGNoYW5nZXMsIDEgc3lzdGVtIHByb21wdCBjaGFuZ2UgSGlnaGxpZ2h0czog4oCiIDxiPlN0YXR1czwvYj4gbGluZSBzaG93cyBjb250ZXh0IHVzYWdlICUgZnJvbSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjg1ODk0MjQ3MzY3MzEzMTUSBBoCCAAa7gMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkC_AwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybComCgZzdGF0dXMVOji2PxoIc3RhdHVzZXMaBnVwZGF0ZRoFZXJyb3IqDQoGY2xhdWRlFaoDjUAqCwoEY29kZRUmUoRAMjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjg1ODk0MjQ3MzY3MzEzMTU6T0FkZGVkIGhvb2tzIGFuZCBhIDxiPnN0YXR1czwvYj4gbGluZSB0byB0aGUgc2V0dGluZ3MgdGhhdCA8Yj5DbGF1ZGU8L2I-IC4uLiAtIFhCrQE8Yj5DbGF1ZGUgQ29kZTwvYj4gMi4xLjMzNiBoYXMgYmVlbiByZWxlYXNlZC4gNDMgZmxhZyBjaGFuZ2VzLCAxODIgQ0xJIGNoYW5nZXMsIDEgc3lzdGVtIHByb21wdCBjaGFuZ2UgSGlnaGxpZ2h0czog4oCiIDxiPlN0YXR1czwvYj4gbGluZSBzaG93cyBjb250ZXh0IHVzYWdlICUgZnJvbSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X · ClaudeCodeLog",
+      "read_more_link": "https://x.com/ClaudeCodeLog/status/2128589424736731315#:~:text=Claude%20Code%202.1.336%20has%20been,shows%20context%20usage%20%25%20from"
+    },
+    {
+      "position": 3,
+      "title": "Claude Code CLI 2.1.341 changelog: New feature: • Added ...",
+      "link": "https://x.com/ClaudeCodeLog/status/2131038069939704149",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/ClaudeCodeLog/status/2131038069939704149&sa=U&ved=2ahUKEwimmsuZws2YAxWBRjABHVUzBVcQFnoECB4QAQ&usg=AOvVaw0oulH4Xj5tqoCVVeWWwF7q",
+      "displayed_link": "7 likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Claude Code 2.1.341 has been released. 90 CLI changes, 1 system prompt change Highlights: • customHeadersHelper sends short‑lived HTTP headers for gateways ...",
+      "snippet_highlighted_words": [
+        "Claude Code"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Claude Code 2.1.341 has been released. 90 CLI changes, 1 system prompt change Highlights: • customHeadersHelper sends short‑lived HTTP headers for gateways ...",
+          "source_info_link": "https://x.com/ClaudeCodeLog/status/2131038069939704149",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMzEwMzgwNjk5Mzk3MDQxNDkSBBoCCAAa5QMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkC2AwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybComCgZzdGF0dXMV9qVHPxoIc3RhdHVzZXMaBnVwZGF0ZRoFZXJyb3IqDQoGY2xhdWRlFfBWekAqCwoEY29kZRXgoFZAMjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMzEwMzgwNjk5Mzk3MDQxNDk6RDxiPkNsYXVkZSBDb2RlPC9iPiBDTEkgMi4xLjM0MSBjaGFuZ2Vsb2c6IE5ldyBmZWF0dXJlOiDigKIgQWRkZWQgLi4uQq8BPGI-Q2xhdWRlIENvZGU8L2I-IDIuMS4zNDEgaGFzIGJlZW4gcmVsZWFzZWQuIDkwIENMSSBjaGFuZ2VzLCAxIHN5c3RlbSBwcm9tcHQgY2hhbmdlIEhpZ2hsaWdodHM6IOKAoiBjdXN0b21IZWFkZXJzSGVscGVyIHNlbmRzIHNob3J04oCRbGl2ZWQgSFRUUCBoZWFkZXJzIGZvciBnYXRld2F5cyZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMzEwMzgwNjk5Mzk3MDQxNDkSBBoCCAAa5QMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkC2AwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybComCgZzdGF0dXMV9qVHPxoIc3RhdHVzZXMaBnVwZGF0ZRoFZXJyb3IqDQoGY2xhdWRlFfBWekAqCwoEY29kZRXgoFZAMjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMzEwMzgwNjk5Mzk3MDQxNDk6RDxiPkNsYXVkZSBDb2RlPC9iPiBDTEkgMi4xLjM0MSBjaGFuZ2Vsb2c6IE5ldyBmZWF0dXJlOiDigKIgQWRkZWQgLi4uQq8BPGI-Q2xhdWRlIENvZGU8L2I-IDIuMS4zNDEgaGFzIGJlZW4gcmVsZWFzZWQuIDkwIENMSSBjaGFuZ2VzLCAxIHN5c3RlbSBwcm9tcHQgY2hhbmdlIEhpZ2hsaWdodHM6IOKAoiBjdXN0b21IZWFkZXJzSGVscGVyIHNlbmRzIHNob3J04oCRbGl2ZWQgSFRUUCBoZWFkZXJzIGZvciBnYXRld2F5cyZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X · ClaudeCodeLog",
+      "read_more_link": "https://x.com/ClaudeCodeLog/status/2131038069939704149#:~:text=Claude%20Code%202.1.341%20has%20been,short%E2%80%91lived%20HTTP%20headers%20for%20gateways"
+    },
+    {
+      "position": 4,
+      "title": "Claude Code CLI 2.1.330 changelog: New features ...",
+      "link": "https://x.com/ClaudeCodeLog/status/2123913219777380699",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/ClaudeCodeLog/status/2123913219777380699&sa=U&ved=2ahUKEwimmsuZws2YAxWBRjABHVUzBVcQFnoECCIQAQ&usg=AOvVaw2ToDAFfNKB34QqeGRt5YeI",
+      "displayed_link": "10+ likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Claude Code 2.1.330 has been released. 142 CLI changes, 1 system prompt change Highlights: • Added confirm-before-risky-actions policy: risky operations now ...",
+      "snippet_highlighted_words": [
+        "Claude Code"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Claude Code 2.1.330 has been released. 142 CLI changes, 1 system prompt change Highlights: • Added confirm-before-risky-actions policy: risky operations now ...",
+          "source_info_link": "https://x.com/ClaudeCodeLog/status/2123913219777380699",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjM5MTMyMTk3NzczODA2OTkSBBoCCAAa5QMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkC2AwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybComCgZzdGF0dXMVBBEsPxoIc3RhdHVzZXMaBnVwZGF0ZRoFZXJyb3IqDQoGY2xhdWRlFcukl0AqCwoEY29kZRVSLI1AMjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjM5MTMyMTk3NzczODA2OTk6RTxiPkNsYXVkZSBDb2RlPC9iPiBDTEkgMi4xLjMzMCBjaGFuZ2Vsb2c6IE5ldyBmZWF0dXJlczog4oCiIEFkZGVkIC4uLkKuATxiPkNsYXVkZSBDb2RlPC9iPiAyLjEuMzMwIGhhcyBiZWVuIHJlbGVhc2VkLiAxNDIgQ0xJIGNoYW5nZXMsIDEgc3lzdGVtIHByb21wdCBjaGFuZ2UgSGlnaGxpZ2h0czog4oCiIEFkZGVkIGNvbmZpcm0tYmVmb3JlLXJpc2t5LWFjdGlvbnMgcG9saWN5OiByaXNreSBvcGVyYXRpb25zIG5vdyZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjM5MTMyMTk3NzczODA2OTkSBBoCCAAa5QMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkC2AwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybComCgZzdGF0dXMVBBEsPxoIc3RhdHVzZXMaBnVwZGF0ZRoFZXJyb3IqDQoGY2xhdWRlFcukl0AqCwoEY29kZRVSLI1AMjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjM5MTMyMTk3NzczODA2OTk6RTxiPkNsYXVkZSBDb2RlPC9iPiBDTEkgMi4xLjMzMCBjaGFuZ2Vsb2c6IE5ldyBmZWF0dXJlczog4oCiIEFkZGVkIC4uLkKuATxiPkNsYXVkZSBDb2RlPC9iPiAyLjEuMzMwIGhhcyBiZWVuIHJlbGVhc2VkLiAxNDIgQ0xJIGNoYW5nZXMsIDEgc3lzdGVtIHByb21wdCBjaGFuZ2UgSGlnaGxpZ2h0czog4oCiIEFkZGVkIGNvbmZpcm0tYmVmb3JlLXJpc2t5LWFjdGlvbnMgcG9saWN5OiByaXNreSBvcGVyYXRpb25zIG5vdyZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X · ClaudeCodeLog",
+      "read_more_link": "https://x.com/ClaudeCodeLog/status/2123913219777380699#:~:text=Claude%20Code%202.1.330%20has%20been,confirm%2Dbefore%2Drisky%2Dactions%20policy%3A%20risky%20operations%20now"
+    },
+    {
+      "position": 5,
+      "title": "Claude Code CLI 2.1.329 changelog: New features ...",
+      "link": "https://x.com/ClaudeCodeLog/status/2123546046068412598",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/ClaudeCodeLog/status/2123546046068412598&sa=U&ved=2ahUKEwimmsuZws2YAxWBRjABHVUzBVcQFnoECDQQAQ&usg=AOvVaw3Z0oGHI7Y8cUnOl0fY2gR-",
+      "displayed_link": "10+ likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Claude Code 2.1.329 system prompt updates Notable changes: 1) Claude no longer has the built-in rule to pause and confirm before high-blast-radius actions.",
+      "snippet_highlighted_words": [
+        "Claude Code"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Claude Code 2.1.329 system prompt updates Notable changes: 1) Claude no longer has the built-in rule to pause and confirm before high-blast-radius actions.",
+          "source_info_link": "https://x.com/ClaudeCodeLog/status/2123546046068412598",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjM1NDYwNDYwNjg0MTI1OTgSBBoCCAAa2QMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoJCAESBXguY29tcgB6AIJArAMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqJgoGc3RhdHVzFagMSD8aCHN0YXR1c2VzGgZ1cGRhdGUaBWVycm9yKg0KBmNsYXVkZRUQRF1AKgsKBGNvZGUVHsliQDI2aHR0cHM6Ly94LmNvbS9DbGF1ZGVDb2RlTG9nL3N0YXR1cy8yMTIzNTQ2MDQ2MDY4NDEyNTk4Okc8Yj5DbGF1ZGUgQ29kZTwvYj4gQ0xJIDIuMS4zMjkgY2hhbmdlbG9nOiBOZXcgZmVhdHVyZXM6IOKAoiBBZGRlZCBhIC4uLkKiATxiPkNsYXVkZSBDb2RlPC9iPiAyLjEuMzI5IHN5c3RlbSBwcm9tcHQgdXBkYXRlcyBOb3RhYmxlIGNoYW5nZXM6IDEpIENsYXVkZSBubyBsb25nZXIgaGFzIHRoZSBidWlsdC1pbiBydWxlIHRvIHBhdXNlIGFuZCBjb25maXJtIGJlZm9yZSBoaWdoLWJsYXN0LXJhZGl1cyBhY3Rpb25zLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjM1NDYwNDYwNjg0MTI1OTgSBBoCCAAa2QMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoJCAESBXguY29tcgB6AIJArAMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqJgoGc3RhdHVzFagMSD8aCHN0YXR1c2VzGgZ1cGRhdGUaBWVycm9yKg0KBmNsYXVkZRUQRF1AKgsKBGNvZGUVHsliQDI2aHR0cHM6Ly94LmNvbS9DbGF1ZGVDb2RlTG9nL3N0YXR1cy8yMTIzNTQ2MDQ2MDY4NDEyNTk4Okc8Yj5DbGF1ZGUgQ29kZTwvYj4gQ0xJIDIuMS4zMjkgY2hhbmdlbG9nOiBOZXcgZmVhdHVyZXM6IOKAoiBBZGRlZCBhIC4uLkKiATxiPkNsYXVkZSBDb2RlPC9iPiAyLjEuMzI5IHN5c3RlbSBwcm9tcHQgdXBkYXRlcyBOb3RhYmxlIGNoYW5nZXM6IDEpIENsYXVkZSBubyBsb25nZXIgaGFzIHRoZSBidWlsdC1pbiBydWxlIHRvIHBhdXNlIGFuZCBjb25maXJtIGJlZm9yZSBoaWdoLWJsYXN0LXJhZGl1cyBhY3Rpb25zLiICEAFIAFgAaAA",
+      "source": "X · ClaudeCodeLog",
+      "read_more_link": "https://x.com/ClaudeCodeLog/status/2123546046068412598#:~:text=Claude%20Code%202.1.329%20system%20prompt,and%20confirm%20before%20high%2Dblast%2Dradius%20actions."
+    },
+    {
+      "position": 6,
+      "title": "Claude Code Changelog",
+      "link": "https://x.com/ClaudeCodeLog/status/2128285600864252241",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/ClaudeCodeLog/status/2128285600864252241&sa=U&ved=2ahUKEwimmsuZws2YAxWBRjABHVUzBVcQFnoECDMQAQ&usg=AOvVaw0qQ0BU9Q6C2Novcz4qzL79",
+      "displayed_link": "9 likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Claude Code 2.1.335 has been released. 36 flag changes, 125 CLI changes, 1 system prompt change Highlights: • Adds claude mcp add --web to register a remote ...",
+      "snippet_highlighted_words": [
+        "Claude Code"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Claude Code 2.1.335 has been released. 36 flag changes, 125 CLI changes, 1 system prompt change Highlights: • Adds claude mcp add --web to register a remote ...",
+          "source_info_link": "https://x.com/ClaudeCodeLog/status/2128285600864252241",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjgyODU2MDA4NjQyNTIyNDESBBoCCAAawAMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkCRAwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybComCgZzdGF0dXMVYpxEPxoIc3RhdHVzZXMaBnVwZGF0ZRoFZXJyb3IqDQoGY2xhdWRlFSSRhUAqCwoEY29kZRUKAW5AMjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjgyODU2MDA4NjQyNTIyNDE6IDxiPkNsYXVkZSBDb2RlPC9iPiBDaGFuZ2Vsb2cgLSBYQq4BPGI-Q2xhdWRlIENvZGU8L2I-IDIuMS4zMzUgaGFzIGJlZW4gcmVsZWFzZWQuIDM2IGZsYWcgY2hhbmdlcywgMTI1IENMSSBjaGFuZ2VzLCAxIHN5c3RlbSBwcm9tcHQgY2hhbmdlIEhpZ2hsaWdodHM6IOKAoiBBZGRzIGNsYXVkZSBtY3AgYWRkIC0td2ViIHRvIHJlZ2lzdGVyIGEgcmVtb3RlJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjgyODU2MDA4NjQyNTIyNDESBBoCCAAawAMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkCRAwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybComCgZzdGF0dXMVYpxEPxoIc3RhdHVzZXMaBnVwZGF0ZRoFZXJyb3IqDQoGY2xhdWRlFSSRhUAqCwoEY29kZRUKAW5AMjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjgyODU2MDA4NjQyNTIyNDE6IDxiPkNsYXVkZSBDb2RlPC9iPiBDaGFuZ2Vsb2cgLSBYQq4BPGI-Q2xhdWRlIENvZGU8L2I-IDIuMS4zMzUgaGFzIGJlZW4gcmVsZWFzZWQuIDM2IGZsYWcgY2hhbmdlcywgMTI1IENMSSBjaGFuZ2VzLCAxIHN5c3RlbSBwcm9tcHQgY2hhbmdlIEhpZ2hsaWdodHM6IOKAoiBBZGRzIGNsYXVkZSBtY3AgYWRkIC0td2ViIHRvIHJlZ2lzdGVyIGEgcmVtb3RlJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "X · ClaudeCodeLog",
+      "read_more_link": "https://x.com/ClaudeCodeLog/status/2128285600864252241#:~:text=Claude%20Code%202.1.335%20has%20been,%2D%2Dweb%20to%20register%20a%20remote"
+    },
+    {
+      "position": 7,
+      "title": "Added a confirmation before /install-github-app changes a ...",
+      "link": "https://x.com/ClaudeCodeLog/status/2122835496002871408",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/ClaudeCodeLog/status/2122835496002871408&sa=U&ved=2ahUKEwimmsuZws2YAxWBRjABHVUzBVcQFnoECDUQAQ&usg=AOvVaw2elkpIxwp-psFun4ctU_rg",
+      "displayed_link": "20+ likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Claude Code 2.1.327 has been released. 173 CLI changes Highlights: • Launches agents to split complex multi-step tasks into stateful workflows, ...",
+      "snippet_highlighted_words": [
+        "Claude Code"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Claude Code 2.1.327 has been released. 173 CLI changes Highlights: • Launches agents to split complex multi-step tasks into stateful workflows, ...",
+          "source_info_link": "https://x.com/ClaudeCodeLog/status/2122835496002871408",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjI4MzU0OTYwMDI4NzE0MDgSBBoCCAAa2AMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoJCAESBXguY29tcgB6AIJAqwMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqJgoGc3RhdHVzFWrkJD8aCHN0YXR1c2VzGgZ1cGRhdGUaBWVycm9yKg0KBmNsYXVkZRWe9XVAKgsKBGNvZGUVVKJRQDI2aHR0cHM6Ly94LmNvbS9DbGF1ZGVDb2RlTG9nL3N0YXR1cy8yMTIyODM1NDk2MDAyODcxNDA4Okc8Yj5DbGF1ZGUgQ29kZTwvYj4gQ0xJIDIuMS4zMjcgY2hhbmdlbG9nOiBOZXcgZmVhdHVyZXM6IOKAoiBBZGRlZCBhIC4uLkKhATxiPkNsYXVkZSBDb2RlPC9iPiAyLjEuMzI3IGhhcyBiZWVuIHJlbGVhc2VkLiAxNzMgQ0xJIGNoYW5nZXMgSGlnaGxpZ2h0czog4oCiIExhdW5jaGVzIGFnZW50cyB0byBzcGxpdCBjb21wbGV4IG11bHRpLXN0ZXAgdGFza3MgaW50byBzdGF0ZWZ1bCB3b3JrZmxvd3MsJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjI4MzU0OTYwMDI4NzE0MDgSBBoCCAAa2AMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoJCAESBXguY29tcgB6AIJAqwMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqJgoGc3RhdHVzFWrkJD8aCHN0YXR1c2VzGgZ1cGRhdGUaBWVycm9yKg0KBmNsYXVkZRWe9XVAKgsKBGNvZGUVVKJRQDI2aHR0cHM6Ly94LmNvbS9DbGF1ZGVDb2RlTG9nL3N0YXR1cy8yMTIyODM1NDk2MDAyODcxNDA4Okc8Yj5DbGF1ZGUgQ29kZTwvYj4gQ0xJIDIuMS4zMjcgY2hhbmdlbG9nOiBOZXcgZmVhdHVyZXM6IOKAoiBBZGRlZCBhIC4uLkKhATxiPkNsYXVkZSBDb2RlPC9iPiAyLjEuMzI3IGhhcyBiZWVuIHJlbGVhc2VkLiAxNzMgQ0xJIGNoYW5nZXMgSGlnaGxpZ2h0czog4oCiIExhdW5jaGVzIGFnZW50cyB0byBzcGxpdCBjb21wbGV4IG11bHRpLXN0ZXAgdGFza3MgaW50byBzdGF0ZWZ1bCB3b3JrZmxvd3MsJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "X · ClaudeCodeLog",
+      "read_more_link": "https://x.com/ClaudeCodeLog/status/2122835496002871408#:~:text=Claude%20Code%202.1.327%20has%20been,multi%2Dstep%20tasks%20into%20stateful%20workflows%2C"
+    },
+    {
+      "position": 8,
+      "title": "Claude Code CLI 2.1.326 changelog: New features ...",
+      "link": "https://x.com/ClaudeCodeLog/status/2122821977354227743",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/ClaudeCodeLog/status/2122821977354227743&sa=U&ved=2ahUKEwimmsuZws2YAxWBRjABHVUzBVcQFnoECDIQAQ&usg=AOvVaw0roCsrtSyXnfH5UgVmgexw",
+      "displayed_link": "7 likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Claude Code 2.1.326 has been released. 367 CLI changes, 1 system prompt change Highlights: • Added confirmations for risky destructive actions (git ops, ...",
+      "snippet_highlighted_words": [
+        "Claude Code"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Claude Code 2.1.326 has been released. 367 CLI changes, 1 system prompt change Highlights: • Added confirmations for risky destructive actions (git ops, ...",
+          "source_info_link": "https://x.com/ClaudeCodeLog/status/2122821977354227743",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjI4MjE5NzczNTQyMjc3NDMSBBoCCAAa3wMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoJCAESBXguY29tcgB6AIJAsgMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqJgoGc3RhdHVzFfiWNT8aCHN0YXR1c2VzGgZ1cGRhdGUaBWVycm9yKg0KBmNsYXVkZRXQalpAKgsKBGNvZGUVcaJoQDI2aHR0cHM6Ly94LmNvbS9DbGF1ZGVDb2RlTG9nL3N0YXR1cy8yMTIyODIxOTc3MzU0MjI3NzQzOkU8Yj5DbGF1ZGUgQ29kZTwvYj4gQ0xJIDIuMS4zMjYgY2hhbmdlbG9nOiBOZXcgZmVhdHVyZXM6IOKAoiBBZGRlZCAuLi5CqgE8Yj5DbGF1ZGUgQ29kZTwvYj4gMi4xLjMyNiBoYXMgYmVlbiByZWxlYXNlZC4gMzY3IENMSSBjaGFuZ2VzLCAxIHN5c3RlbSBwcm9tcHQgY2hhbmdlIEhpZ2hsaWdodHM6IOKAoiBBZGRlZCBjb25maXJtYXRpb25zIGZvciByaXNreSBkZXN0cnVjdGl2ZSBhY3Rpb25zIChnaXQgb3BzLCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjI4MjE5NzczNTQyMjc3NDMSBBoCCAAa3wMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoJCAESBXguY29tcgB6AIJAsgMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqJgoGc3RhdHVzFfiWNT8aCHN0YXR1c2VzGgZ1cGRhdGUaBWVycm9yKg0KBmNsYXVkZRXQalpAKgsKBGNvZGUVcaJoQDI2aHR0cHM6Ly94LmNvbS9DbGF1ZGVDb2RlTG9nL3N0YXR1cy8yMTIyODIxOTc3MzU0MjI3NzQzOkU8Yj5DbGF1ZGUgQ29kZTwvYj4gQ0xJIDIuMS4zMjYgY2hhbmdlbG9nOiBOZXcgZmVhdHVyZXM6IOKAoiBBZGRlZCAuLi5CqgE8Yj5DbGF1ZGUgQ29kZTwvYj4gMi4xLjMyNiBoYXMgYmVlbiByZWxlYXNlZC4gMzY3IENMSSBjaGFuZ2VzLCAxIHN5c3RlbSBwcm9tcHQgY2hhbmdlIEhpZ2hsaWdodHM6IOKAoiBBZGRlZCBjb25maXJtYXRpb25zIGZvciByaXNreSBkZXN0cnVjdGl2ZSBhY3Rpb25zIChnaXQgb3BzLCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X · ClaudeCodeLog",
+      "read_more_link": "https://x.com/ClaudeCodeLog/status/2122821977354227743#:~:text=Claude%20Code%202.1.326%20has%20been,risky%20destructive%20actions%20(git%20ops%2C"
+    },
+    {
+      "position": 9,
+      "title": "Claude Code Statusline & Usage Check: 5-Hour and Weekly ...",
+      "link": "https://claudereset.org/usage-check/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://claudereset.org/usage-check/&sa=U&ved=2ahUKEwimmsuZws2YAxWBRjABHVUzBVcQFnoECDAQAQ&usg=AOvVaw1ApmweGl5KEkwB6nCy3fK3",
+      "displayed_link": "https://claudereset.org › usage-check",
+      "date": "Nov 25, 2026",
+      "snippet": "Paste your Claude Code status line JSON (or fill in the numbers by hand) to see your 5-hour and 7-day usage, time to reset, and a copyable status line ...",
+      "snippet_highlighted_words": [
+        "Claude Code status",
+        "status"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Paste your Claude Code status line JSON (or fill in the numbers by hand) to see your 5-hour and 7-day usage, time to reset, and a copyable status line ...",
+          "source_info_link": "https://claudereset.org/usage-check/"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiRodHRwczovL2NsYXVkZXJlc2V0Lm9yZy91c2FnZS1jaGVjay8SBBoCCAAayAMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJApAMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqJgoGc3RhdHVzFe1Dzz8aCHN0YXR1c2VzGgZ1cGRhdGUaBWVycm9yKg0KBmNsYXVkZRWk7KxAKgsKBGNvZGUVK5-NQDIkaHR0cHM6Ly9jbGF1ZGVyZXNldC5vcmcvdXNhZ2UtY2hlY2svOkY8Yj5DbGF1ZGUgQ29kZTwvYj4gU3RhdHVzbGluZSAmYW1wOyBVc2FnZSBDaGVjazogNS1Ib3VyIGFuZCBXZWVrbHkgLi4uQq0BUGFzdGUgeW91ciA8Yj5DbGF1ZGUgQ29kZSBzdGF0dXM8L2I-IGxpbmUgSlNPTiAob3IgZmlsbCBpbiB0aGUgbnVtYmVycyBieSBoYW5kKSB0byBzZWUgeW91ciA1LWhvdXIgYW5kIDctZGF5IHVzYWdlLCB0aW1lIHRvIHJlc2V0LCBhbmQgYSBjb3B5YWJsZSA8Yj5zdGF0dXM8L2I-IGxpbmUmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiRodHRwczovL2NsYXVkZXJlc2V0Lm9yZy91c2FnZS1jaGVjay8SBBoCCAAayAMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJApAMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqJgoGc3RhdHVzFe1Dzz8aCHN0YXR1c2VzGgZ1cGRhdGUaBWVycm9yKg0KBmNsYXVkZRWk7KxAKgsKBGNvZGUVK5-NQDIkaHR0cHM6Ly9jbGF1ZGVyZXNldC5vcmcvdXNhZ2UtY2hlY2svOkY8Yj5DbGF1ZGUgQ29kZTwvYj4gU3RhdHVzbGluZSAmYW1wOyBVc2FnZSBDaGVjazogNS1Ib3VyIGFuZCBXZWVrbHkgLi4uQq0BUGFzdGUgeW91ciA8Yj5DbGF1ZGUgQ29kZSBzdGF0dXM8L2I-IGxpbmUgSlNPTiAob3IgZmlsbCBpbiB0aGUgbnVtYmVycyBieSBoYW5kKSB0byBzZWUgeW91ciA1LWhvdXIgYW5kIDctZGF5IHVzYWdlLCB0aW1lIHRvIHJlc2V0LCBhbmQgYSBjb3B5YWJsZSA8Yj5zdGF0dXM8L2I-IGxpbmUmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "claudereset.org"
+    },
+    {
+      "position": 10,
+      "title": "Claude Code 2.1.336 has been released. 43 flag changes ...",
+      "link": "https://x.com/ClaudeCodeLog/status/2128589409763164611",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/ClaudeCodeLog/status/2128589409763164611&sa=U&ved=2ahUKEwimmsuZws2YAxWBRjABHVUzBVcQFnoECDYQAQ&usg=AOvVaw02hi31DMVJOqiD3yNonuj4",
+      "displayed_link": "220+ likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Claude Code 2.1.336 has been released. 43 flag changes, 182 CLI changes, 1 system prompt change Highlights: • Status line shows context usage % from ...",
+      "snippet_highlighted_words": [
+        "Claude Code",
+        "Status"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Claude Code 2.1.336 has been released. 43 flag changes, 182 CLI changes, 1 system prompt change Highlights: • Status line shows context usage % from ...",
+          "source_info_link": "https://x.com/ClaudeCodeLog/status/2128589409763164611",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjg1ODk0MDk3NjMxNjQ2MTESBBoCCAAa5AMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkC1AwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybComCgZzdGF0dXMVckLfPxoIc3RhdHVzZXMaBnVwZGF0ZRoFZXJyb3IqDQoGY2xhdWRlFXqKqUAqCwoEY29kZRUmjqNAMjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjg1ODk0MDk3NjMxNjQ2MTE6RTxiPkNsYXVkZSBDb2RlPC9iPiAyLjEuMzM2IGhhcyBiZWVuIHJlbGVhc2VkLiA0MyBmbGFnIGNoYW5nZXMgLi4uIC0gWEKtATxiPkNsYXVkZSBDb2RlPC9iPiAyLjEuMzM2IGhhcyBiZWVuIHJlbGVhc2VkLiA0MyBmbGFnIGNoYW5nZXMsIDE4MiBDTEkgY2hhbmdlcywgMSBzeXN0ZW0gcHJvbXB0IGNoYW5nZSBIaWdobGlnaHRzOiDigKIgPGI-U3RhdHVzPC9iPiBsaW5lIHNob3dzIGNvbnRleHQgdXNhZ2UgJSBmcm9tJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjg1ODk0MDk3NjMxNjQ2MTESBBoCCAAa5AMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkC1AwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybComCgZzdGF0dXMVckLfPxoIc3RhdHVzZXMaBnVwZGF0ZRoFZXJyb3IqDQoGY2xhdWRlFXqKqUAqCwoEY29kZRUmjqNAMjZodHRwczovL3guY29tL0NsYXVkZUNvZGVMb2cvc3RhdHVzLzIxMjg1ODk0MDk3NjMxNjQ2MTE6RTxiPkNsYXVkZSBDb2RlPC9iPiAyLjEuMzM2IGhhcyBiZWVuIHJlbGVhc2VkLiA0MyBmbGFnIGNoYW5nZXMgLi4uIC0gWEKtATxiPkNsYXVkZSBDb2RlPC9iPiAyLjEuMzM2IGhhcyBiZWVuIHJlbGVhc2VkLiA0MyBmbGFnIGNoYW5nZXMsIDE4MiBDTEkgY2hhbmdlcywgMSBzeXN0ZW0gcHJvbXB0IGNoYW5nZSBIaWdobGlnaHRzOiDigKIgPGI-U3RhdHVzPC9iPiBsaW5lIHNob3dzIGNvbnRleHQgdXNhZ2UgJSBmcm9tJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "X · ClaudeCodeLog"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22Claude+Code%22&sca_esv=5d075511ddb09502&hl=en&gl=us&tbs=qdr:m&sxsrf=AKL5yDiqCPZpl80rEacSlcBym9eUglY00Q:1797066446793&ei=zg4da6b7L4GNwbkP1eaUuAU&start=10&sa=N&filter=0&sstk=AYl2yk9xgTZqbTVW2098KKk3a-Lwwl3LhJjh0yvN4TEpTBAOBX7P6eLs7QaJ7AVZ0A__rSDQSq6Kw9WNvMdns5UbKNfN4NhCyIhpvg&ved=2ahUKEwimmsuZws2YAxWBRjABHVUzBVcQ8NMDegQIKBAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Claude+Code%22&start=10&tbs=qdr%3Am",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Claude+Code%22&start=10&tbs=qdr%3Am"
+  }
+}

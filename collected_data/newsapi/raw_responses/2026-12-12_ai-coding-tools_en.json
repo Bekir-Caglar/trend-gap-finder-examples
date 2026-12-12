@@ -1,0 +1,786 @@
+{
+  "status": "ok",
+  "totalResults": 2114,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Jetbrains.com"
+      },
+      "author": "Olga Bedrina",
+      "title": "TeamCity vs. GitHub Actions: Which CI/CD Tool Fits Your Team?",
+      "description": "GitHub Actions is the default CI/CD tool for many teams on GitHub, and for good reason: it’s already there, it takes minutes to set up, and there’s an action for almost everything. TeamCity is a dedicated CI/CD solution from JetBrains that runs in the cloud o…",
+      "url": "https://blog.jetbrains.com/teamcity/2026/12/teamcity-vs-github-actions/",
+      "urlToImage": "https://blog.jetbrains.com/wp-content/uploads/2026/11/TC-social-BlogSocialShare-1280x720-19.png",
+      "publishedAt": "2026-12-11T09:00:30Z",
+      "content": "GitHub Actions is the default CI/CD tool for many teams on GitHub, and for good reason: it’s already there, it takes minutes to set up, and there’s an action for almost everything.\r\nTeamCity is a ded… [+27205 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mrugalski.pl"
+      },
+      "author": "uwteam",
+      "title": "11 grudnia 2026",
+      "description": "◢ #unknownews ◣Zapraszam do lektury najnowszego wydania newslettera.Jeśli chcesz zacząć budować własne urządzenia podpięte do internetu i chcesz to robić za grosze, a do tego bez znajomości elektroniki i bez konieczności lutowania, to koniecznie odwiedź stron…",
+      "url": "https://news.mrugalski.pl/post/835692199666712576/11-grudnia-2026",
+      "urlToImage": "https://64.media.tumblr.com/457709bca85258557271f2b94196e73c/3af2b49f9c20eed7-0f/s540x810/048658448a0b44a2ee2905717b26f9bfeced83f9.png",
+      "publishedAt": "2026-12-11T08:36:27Z",
+      "content": "#unknownews \r\nZapraszam do lektury najnowszego wydania newslettera.\r\nJeli chcesz zacz budowa wasne urzdzenia podpite do internetu i chcesz to robi za grosze, a do tego bez znajomoci elektroniki i bez… [+17638 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Save Comments Share Aa + Text Size Small Medium Large Print",
+      "title": "Study shows Claude users are as happy as non-AI users",
+      "description": "A recent survey by Anthropic, which included 2,000 users of Claude, revealed that life satisfaction among these users mirrors that of the broader population. Those who interacted thoughtfully with AI noted increased wellbeing, notably in areas of self-awarene…",
+      "url": "https://timesofindia.indiatimes.com/technology/aiq/study-shows-claude-users-are-as-happy-as-non-ai-users/articleshow/136647753.cms",
+      "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136648501/136648501.jpg",
+      "publishedAt": "2026-12-11T08:31:30Z",
+      "content": "People who use Anthropic’s artificial intelligence (AI) models are about as satisfied with life as the general public, with those who use them intentionally reporting greater wellbeing, according to … [+3466 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": null,
+      "title": "Wishbar Widget Solo Plan for Mac: Lifetime License for $19",
+      "description": "Expires April 11, 2027 06:59 PST\n\n\n\n\n Buy now and get 48% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nType What you Want and Your AI Will Build it in Seconds — No Coding Skills Needed\r\n\nWishbar for Mac lets you type the widget y…",
+      "url": "https://deals.slashdot.org/sales/wishbar-solo-plan-lifetime-license?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=slashdot",
+      "urlToImage": "https://cdnp1.stackassets.com/b5f86c7e9bb7fb9eaf5535c789b140de4f4a2a4e/store/45765055e39daa17fe8a895436e2037ae0cd73b749cbbe1913e0597db150/sale_330562_primary_image.jpg",
+      "publishedAt": "2026-12-11T08:00:01Z",
+      "content": "Wishbar for Mac lets you type the widget you want in plain English, and your own AI builds it as a live tool one click away in your menu bar. With this lifetime Solo license, you pay once and get eve… [+5840 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "AndroidGuys"
+      },
+      "author": null,
+      "title": "Wishbar Widget Solo Plan for Mac: Lifetime License for $19",
+      "description": "Expires April 11, 2027 06:59 PST\n\n\n\n\n Buy now and get 48% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nType What you Want and Your AI Will Build it in Seconds — No Coding Skills Needed\r\n\nWishbar for Mac lets you type the widget y…",
+      "url": "https://deals.androidguys.com/sales/wishbar-solo-plan-lifetime-license?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidguys",
+      "urlToImage": "https://cdnp1.stackassets.com/b5f86c7e9bb7fb9eaf5535c789b140de4f4a2a4e/store/45765055e39daa17fe8a895436e2037ae0cd73b749cbbe1913e0597db150/sale_330562_primary_image.jpg",
+      "publishedAt": "2026-12-11T08:00:01Z",
+      "content": "Wishbar for Mac lets you type the widget you want in plain English, and your own AI builds it as a live tool one click away in your menu bar. With this lifetime Solo license, you pay once and get eve… [+5840 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Authority"
+      },
+      "author": null,
+      "title": "Wishbar Widget Solo Plan for Mac: Lifetime License for $19",
+      "description": "Expires April 11, 2027 06:59 PST\n\n\n\n\n Buy now and get 48% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nType What you Want and Your AI Will Build it in Seconds — No Coding Skills Needed\r\n\nWishbar for Mac lets you type the widget y…",
+      "url": "https://deals.androidauthority.com/sales/wishbar-solo-plan-lifetime-license?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=androidauthroity",
+      "urlToImage": "https://cdnp1.stackassets.com/b5f86c7e9bb7fb9eaf5535c789b140de4f4a2a4e/store/45765055e39daa17fe8a895436e2037ae0cd73b749cbbe1913e0597db150/sale_330562_primary_image.jpg",
+      "publishedAt": "2026-12-11T08:00:01Z",
+      "content": "Wishbar for Mac lets you type the widget you want in plain English, and your own AI builds it as a live tool one click away in your menu bar. With this lifetime Solo license, you pay once and get eve… [+5840 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Geekdad.com"
+      },
+      "author": null,
+      "title": "Wishbar Widget Solo Plan for Mac: Lifetime License for $19",
+      "description": "Expires April 11, 2027 06:59 PST\n\n\n\n\n Buy now and get 48% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nType What you Want and Your AI Will Build it in Seconds — No Coding Skills Needed\r\n\nWishbar for Mac lets you type the widget y…",
+      "url": "https://deals.geekdad.com/sales/wishbar-solo-plan-lifetime-license?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=geekdad",
+      "urlToImage": "https://cdnp1.stackassets.com/b5f86c7e9bb7fb9eaf5535c789b140de4f4a2a4e/store/45765055e39daa17fe8a895436e2037ae0cd73b749cbbe1913e0597db150/sale_330562_primary_image.jpg",
+      "publishedAt": "2026-12-11T08:00:01Z",
+      "content": "Wishbar for Mac lets you type the widget you want in plain English, and your own AI builds it as a live tool one click away in your menu bar. With this lifetime Solo license, you pay once and get eve… [+5840 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Boing Boing"
+      },
+      "author": null,
+      "title": "Wishbar Widget Solo Plan for Mac: Lifetime License for $19",
+      "description": "Expires April 11, 2027 06:59 PST\n\n\n\n\n Buy now and get 48% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nType What you Want and Your AI Will Build it in Seconds — No Coding Skills Needed\r\n\nWishbar for Mac lets you type the widget y…",
+      "url": "https://store.boingboing.net/sales/wishbar-solo-plan-lifetime-license?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=boingboing",
+      "urlToImage": "https://cdnp1.stackassets.com/b5f86c7e9bb7fb9eaf5535c789b140de4f4a2a4e/store/45765055e39daa17fe8a895436e2037ae0cd73b749cbbe1913e0597db150/sale_330562_primary_image.jpg",
+      "publishedAt": "2026-12-11T08:00:01Z",
+      "content": "Wishbar for Mac lets you type the widget you want in plain English, and your own AI builds it as a live tool one click away in your menu bar. With this lifetime Solo license, you pay once and get eve… [+5840 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cult of Mac"
+      },
+      "author": null,
+      "title": "Wishbar Widget Solo Plan for Mac: Lifetime License for $19",
+      "description": "Expires April 11, 2027 06:59 PST\n\n\n\n\n Buy now and get 48% off\n\n\n\n\n \n \n \n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n \n \r\n\n \n\n \n KEY FEATURES\r\nType What you Want and Your AI Will Build it in Seconds — No Coding Skills Needed\r\n\nWishbar for Mac lets you type the widget y…",
+      "url": "https://deals.cultofmac.com/sales/wishbar-solo-plan-lifetime-license?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=cultofmac",
+      "urlToImage": "https://cdnp1.stackassets.com/b5f86c7e9bb7fb9eaf5535c789b140de4f4a2a4e/store/45765055e39daa17fe8a895436e2037ae0cd73b749cbbe1913e0597db150/sale_330562_primary_image.jpg",
+      "publishedAt": "2026-12-11T08:00:01Z",
+      "content": "Wishbar for Mac lets you type the widget you want in plain English, and your own AI builds it as a live tool one click away in your menu bar. With this lifetime Solo license, you pay once and get eve… [+5840 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "微軟 MAI Code 2.1 追平 GPT-6.2 Astra　每任務成本約 0.52 美元",
+      "description": "<!-- wp:paragraph -->微軟公佈新一代自家編程模型 MAI Code 2.1，在 Artificial Analysis 的編程代理評測中與 OpenAI GPT-6.2 Astra 同分，每項任務成本僅約對手十分一。<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->根據 Artificial Analysis 的 Coding Agent Index，MAI Code 2.1 取得 53 分，較上一代高 14 分，與 Codex 內的 GPT-6.2 A…",
+      "url": "https://www.newmobilelife.com/2026/12/11/microsoft-mai-code-2-1/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/hero-14.jpg",
+      "publishedAt": "2026-12-11T07:36:24Z",
+      "content": "<!-- wp:paragraph -->微軟公佈新一代自家編程模型 MAI Code 2.1，在 Artificial Analysis 的編程代理評測中與 OpenAI GPT-6.2 Astra 同分，每項任務成本僅約對手十分一。<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->根據 Artificial Analysis 的 Coding Agen… [+1253 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitalocean.com"
+      },
+      "author": "Adrien Payong",
+      "title": "Stop AI Agents from Wasting Credits",
+      "description": "Learn how to stop AI agents from running endlessly and using up prepaid credits with a simple circuit breaker.",
+      "url": "https://www.digitalocean.com/community/conceptual-articles/stop-ai-agents-wasting-credits",
+      "urlToImage": "https://doimages.nyc3.cdn.digitaloceanspaces.com/007BlogBanners2024/become-a-shark(mustard).png",
+      "publishedAt": "2026-12-11T07:13:00Z",
+      "content": "Introduction\nIf an agent enters a loop, it will continue to operate happily and at great cost, invoking the same function over and over again, each time passing more and more information to the LLM. … [+22352 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "XDA Developers"
+      },
+      "author": "Korbin Brown",
+      "title": "Nobody makes the app you want, so I had Claude Code build my own Sheets, Spotify, and photo browser",
+      "description": "The best app for the job is the one I described to Claude.",
+      "url": "https://www.xda-developers.com/claude-code-build-your-own-apps/",
+      "urlToImage": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/vibe-coded-apps-claude-code-featured.avif?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-11T07:00:20Z",
+      "content": "Every app I've ever downloaded has had the same problem. It's not made for me. It's packed with generic features so a crowd of people with different needs will be able to accomplish what they want wi… [+6037 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mopan.ai"
+      },
+      "author": "Mopan Team",
+      "title": "How to Make Real Pixel Art Games with AI",
+      "description": "Lots of people love pixel art games, but when they make one with AI tools, it never looks quite right. It looks a little sloppy, and that usually comes down to a few core ideas of pixel art itself. This guide is a complete introduction to them: the grid, colo…",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "urlToImage": "https://d2xgca3wj83hg6.cloudfront.net/storage/v1/object/public/user-assets/blog/f90c139076352246d70d5d21d7da9b717fe3718dcfd600fe43c00d088325b703.webp",
+      "publishedAt": "2026-12-11T06:19:26Z",
+      "content": "AI has made making games easy, and pixel art is one of the styles people love most when they make games with AI. It has a natural retro charm, and many people assume pixel art, especially low-bit pix… [+26961 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Naturalnews.com"
+      },
+      "author": "Edison Reed",
+      "title": "Anthropic Bars Claude Models From Cryptography-Breaking Research",
+      "description": "Anthropic announced Tuesday, Dec. 8, that it has updated its Usage Policy to prohibit the use of its Claude artificial intelligence (AI) models to develop novel or improved methods to break widely used cryptography, according to a company changelog post. The …",
+      "url": "https://www.naturalnews.com/2026-12-11-anthropic-bars-claude-models-cryptography-breaking-research.html",
+      "urlToImage": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/cryptography-breaking-research-anthropic-claude-models-7348-1796786942163-629d3c8b-original.jpg",
+      "publishedAt": "2026-12-11T06:00:00Z",
+      "content": "Anthropic announced Tuesday, Dec. 8, that it has updated its Usage Policy to prohibit the use of its Claude artificial intelligence (AI) models to develop novel or improved methods to break widely us… [+7512 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anthropic.com"
+      },
+      "author": "noblepayne",
+      "title": "Using Claude to find a new dwarf planet candidate in public telescope data Anthropic",
+      "description": "On November 16, seven days after I sent Claude my prompt, I saw that the MIT team had posted a new paper on arXiv. They had searched eight years of TESS images and found eleven new objects beyond Neptune (Han et al., 2026b). Reading down the list, I recognize…",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "urlToImage": "https://assets.claude.com/1ee596bd3c9c64a7795ad56105e4f28d31585c95.jpg",
+      "publishedAt": "2026-12-11T05:47:02Z",
+      "content": "Astronomers have found thousands of planets around other stars, but only a few dozen bodies with a size greater than 500 kilometers have been discovered in our solar system beyond Neptune. This Novem… [+10052 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Simonwillison.net"
+      },
+      "author": "felipek",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "description": "Cohere released their new Transcribe 2 family of speech-to-text models this morning—two models, one full-sized and one “nano” variant, both under the Apache 2.0 license. I had Claude Opus 5.5 …",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "urlToImage": "https://img.youtube.com/vi/Zru_YHvgCFM/maxresdefault.jpg",
+      "publishedAt": "2026-12-11T05:47:02Z",
+      "content": "7th December 2026\r\nCohere released their new Transcribe 2 family of speech-to-text models this morningtwo models, one full-sized and one nano variant, both under the Apache 2.0 license. I had Claude … [+1539 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Mediaite"
+      },
+      "author": "Chirag Shah",
+      "title": "Business Insider Is Betting on Depth After AI Answers Slash Its Traffic",
+      "description": "You’re reading a special free preview of The Mediaite AI Newsletter! Publishing each week on Thursday, The Mediaite AI Newsletter provides consumers and industry professionals with a clear, practical look at how AI is being utilized across news, media, and th…",
+      "url": "https://www.mediaite.com/media/news/business-insider-is-betting-on-depth-after-ai-answers-slash-its-traffic/",
+      "urlToImage": "https://www.mediaite.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-1-37-17-AM-1200x900.jpg",
+      "publishedAt": "2026-12-11T04:38:35Z",
+      "content": "You're reading a special free preview of The Mediaite AI Newsletter! Publishing each week on Thursday, The Mediaite AI Newsletter provides consumers and industry professionals with a clear, practical… [+9766 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "36kr.com"
+      },
+      "author": null,
+      "title": "Anthropic智能体Claude Duet结束预览，面向150多个国家和地区开放",
+      "description": "人工智能领先实验室Anthropic最新宣布，其AI工作助手Claude Duet正式结束研究性预览，将面向全球150多个国家和地区开放。据其公告显示，Claude Pro、Max、Ultra和Team的订阅用户可直接免费使用Duet，但企业版仍处于内部测试阶段，不过，企业可以申请加入私人测试版。与此同时，此次开放范围不包括欧洲经济区、英国和瑞士。Duet默认运行Claude Opus 5.5模型，并拥有独立的云端服务器和浏览器，因此即使在用户设备关机的情况下也能继续工作。它可以生成演示文稿、财务预测和网页原型等…",
+      "url": "https://36kr.com/newsflashes/4107267786131202?f=rss",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T03:34:45Z",
+      "content": "..."
+    },
+    {
+      "source": {
+        "id": "fortune",
+        "name": "Fortune"
+      },
+      "author": "Jeremy Kahn",
+      "title": "Highlights from Fortune Brainstorm AI San Francisco",
+      "description": "Cyber concerns were a major theme of the conference, but so too was AI's impact on knowledge work.",
+      "url": "https://fortune.com/2026/12/10/highlights-from-fortune-brainstorm-ai-san-francisco-2/",
+      "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/55695832033_da10195653_o-e1796956400329.jpg",
+      "publishedAt": "2026-12-11T02:39:00Z",
+      "content": "Welcome to Eye on AI. Its Jeremy Kahn here, filling in for Beatrice today. In todays issue:<ul><li>Highlights from Fortune Brainstorm AI San Francisco.</li><li>Nscale axes Anyscale deal and delays An… [+13092 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anthropic.com"
+      },
+      "author": null,
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "description": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "urlToImage": "https://alignment.anthropic.com/2026/pretraining-misalignment/og.png",
+      "publishedAt": "2026-12-11T01:42:06Z",
+      "content": "TL;DRWe find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.\r\n1) Intro\r\nIn this post we show that models … [+73312 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techreport.com"
+      },
+      "author": "Krishi Chowdhary",
+      "title": "CrowdStrike: China-Linked Vapor Panda Hit About 290 Organizations With Artex AI",
+      "description": "CrowdStrike says a China-linked hacking group steered the Artex agentic AI framework with about 200 prompts to attack roughly 290 organizations in nearly 60 countries.\nThe post CrowdStrike: China-Linked Vapor Panda Hit About 290 Organizations With Artex AI ap…",
+      "url": "https://techreport.com/news/software/vapor-panda-artex-ai-espionage-crowdstrike/",
+      "urlToImage": "https://techreport.com/wp-content/uploads/2026/12/vapor-panda-artex-crowdstrike.jpg",
+      "publishedAt": "2026-12-11T01:05:21Z",
+      "content": "CrowdStrike said on Thursday, December 10, that a hacking group it ties to the Chinese government used a free AI hacking framework to attack about 290 organizations in nearly 60 countries and territo… [+3037 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "David Pierce",
+      "title": "The minimalist phones are starting to figure it out",
+      "description": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its p…",
+      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/Light-Phone-III-hero.jpg?quality=90&strip=all&crop=0,10.579334928726,100,78.841330142548",
+      "publishedAt": "2026-12-11T01:02:05Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nThe minimalist phones are starting to figure it out\r\nEverybody needs something their non-smartphone cant do. Now they can get it.\r\nby\r\nDavid PierceClose\r\nPosts f… [+9314 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "New York Post"
+      },
+      "author": "Vivi Lin",
+      "title": "Sam Altman’s terrible year: beaten by AI rival, struggling with funding and a hit piece movie",
+      "description": "\"They have a lot of users, but they don't make a lot of money,\" Domingos said of OpenAI.",
+      "url": "https://nypost.com/2026/12/10/tech/sam-altmans-terrible-year-beaten-by-ai-rival-struggling-with-funding-and-a-hit-piece-movie/",
+      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-c6fyy8e5l-1796949788879.jpg?quality=75&strip=all&1796931856&w=1200",
+      "publishedAt": "2026-12-11T00:47:39Z",
+      "content": "Sam Altman is facing a blue Christmas.\r\nAt the beginning of 2026, OpenAI was the ultimate name in AI. Since then, its CEO was branded Scam Altman by the world’s richest man; renegades who left the co… [+8275 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Blogspot.com"
+      },
+      "author": null,
+      "title": "Joe Marshall: DJOS: A Common Lisp Operating System on Bare Metal",
+      "description": "Ever since LMI went bankrupt I've wanted to have a Lisp Machine. I\n didn't just want to run Lisp, I wanted to run it down to the metal,\n with no C layer at the bottom. I didn't want some lame-ass unix\n kernel with a Lisp interpreter on top, I wanted 100% Lisp…",
+      "url": "http://funcall.blogspot.com/2026/12/djos-common-lisp-operating-system-on.html",
+      "urlToImage": null,
+      "publishedAt": "2026-12-11T00:02:27Z",
+      "content": "Ever since LMI went bankrupt I've wanted to have a Lisp Machine. I\r\n didn't just want to run Lisp, I wanted to run it down to the metal,\r\n with no C layer at the bottom. I didn't want some lame-ass u… [+21571 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "9to5Mac"
+      },
+      "author": "Marcus Mendes",
+      "title": "You’ll soon be vibe coding too, whether you know it or not",
+      "description": "While many vocal critics of vibe coding can’t seem to get past the uninformed “ew, AI slop!” criticism, it is increasingly clear that even they will benefit from it as the underlying process of AI-assisted development becomes further abstracted away.\n\n\n\n\n\n\n\n9…",
+      "url": "https://9to5mac.com/2026/12/10/youll-soon-be-vibe-coding-too-whether-you-know-it-or-not/",
+      "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/apple-developer-11.webp?resize=1200,628",
+      "publishedAt": "2026-12-10T23:59:31Z",
+      "content": "While many vocal critics of vibe coding cant seem to get past the uninformed ew, AI slop! criticism, it is increasingly clear that even they will benefit from it as the underlying process of AI-assis… [+4931 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Techpowerup.com"
+      },
+      "author": "DrUsmanSaleem",
+      "title": "Unreal Engine 5.9 Is Out, Adds Browser Builds and a Stack of AI Tools",
+      "description": "Epic has released Unreal Engine 5.9, which adds the web as a build target next to the usual platforms. That means Unreal Engine projects can run in a web browser again, at least experimentally. It uses WebAssembly and WebGPU, so players don't need to install …",
+      "url": "https://www.techpowerup.com/355703/unreal-engine-5-9-is-out-adds-browser-builds-and-a-stack-of-ai-tools",
+      "urlToImage": "https://www.techpowerup.com/img/hhMv0ZMXEgb8QbaB.jpg",
+      "publishedAt": "2026-12-10T23:39:18Z",
+      "content": "Epic has released Unreal Engine 5.9, which adds the web as a build target next to the usual platforms. That means Unreal Engine projects can run in a web browser again, at least experimentally. It us… [+1196 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Zip Zieper",
+      "title": "Turn your newsletter into a conversation with Amazon SES and Amazon Bedrock AgentCore",
+      "description": "A newsletter usually can't be replied to. Amazon SES Autonomous Replies changes that: a reader replies to your email with a question and gets an answer in the same thread, built by a reply engine you choose. This post shows how it works and walks through the …",
+      "url": "https://aws.amazon.com/blogs/messaging-and-targeting/turn-your-newsletter-into-a-conversation-with-amazon-ses-and-amazon-bedrock-agentcore/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/632667547e7cd3e0466547863e1207a8c0c0c549/2026/12/10/MESSAGING-1476-featured-image-1121x630.png",
+      "publishedAt": "2026-12-10T23:24:59Z",
+      "content": "A newsletter is rarely a conversation. It goes out from a no-reply address, and a subscriber who replies with a question about a product, service or tour, a price, a subscription, availability or a d… [+41450 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SiliconANGLE News"
+      },
+      "author": "Duncan Riley",
+      "title": "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist",
+      "description": "Artificial intelligence model developer Anthropic PBC today announced that its proactive AI agent for work, Claude Duet, has come out of research preview, with the waitlist that has controlled access to the agent since its launch in October also being lifted.…",
+      "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/",
+      "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/claudeduet.png",
+      "publishedAt": "2026-12-10T22:50:41Z",
+      "content": "Artificial intelligence model developer Anthropic PBC today announced that its proactive AI agent for work, Claude Duet, has come out of research preview, with the waitlist that has controlled access… [+4603 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wnd.com"
+      },
+      "author": "Vince Bielski, Real Clear Wire",
+      "title": "Science’s A.I. secret: Widespread use, rare disclosure",
+      "description": "Biochemist hopes process 'will shorten by years or even decades the time it takes for clinicians to take advantage of our research'",
+      "url": "https://www.wnd.com/2026/12/sciences-i-secret-widespread-use-rare-disclosure/",
+      "urlToImage": "https://www.wnd.com/wp-content/uploads/2024/06/dna-strands-genes-genetics-science-researchers-blue-unsplash-1200x630.jpg",
+      "publishedAt": "2026-12-10T22:31:45Z",
+      "content": "James Dewar does something that strikes fear in the hearts of most scientists he discloses his use of artificial intelligence.\r\nA biochemist who researches cancer prevention at Vanderbilt University,… [+16331 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Ty Borrell",
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "description": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock Ag…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/24/ML-21997-featured-image.png",
+      "publishedAt": "2026-12-10T22:29:27Z",
+      "content": "IT administrators who manage large Apple device fleets face a common challenge: the fleet data they depend on for compliance, configuration, and security is spread across APIs and management consoles… [+20846 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Decrypt"
+      },
+      "author": "Decrypt Staff",
+      "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
+      "description": "CrowdStrike says the China-linked group used Artex, a free AI hacking framework, to hit about 290 organizations in nearly 60 countries since October, with much of the work driven by a single operator's prompts.",
+      "url": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
+      "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Hacker-decrypt-style-02-gID_7.png",
+      "publishedAt": "2026-12-10T22:16:03Z",
+      "content": "In brief\r\n<ul><li>CrowdStrike says Chinese state-linked group Vapor Panda used the AI hacking tool Artex to target about 290 organizations in nearly 60 countries since October, hitting governments in… [+3062 chars]"
+    },
+    {
+      "source": {
+        "id": "techradar",
+        "name": "TechRadar"
+      },
+      "author": "lance.ulanoff@futurenet.com (Lance Ulanoff) , Lance Ulanoff",
+      "title": "Anthropic has a 'wet lab,' and now I am full-on freaking out",
+      "description": "Time's Person of the Year, Anthropic CEO Dario Amodei, is running a wet lab that combines biological research with AI smarts. What could go wrong?",
+      "url": "https://www.techradar.com/ai-platforms-assistants/anthropic-has-a-wet-lab-and-now-i-am-full-on-freaking-out",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/KuBWJ83LugFRpg4N9DaUjC-1920-80.jpg",
+      "publishedAt": "2026-12-10T22:12:22Z",
+      "content": "Anthropic founder and CEO Dario Amodei is Time Magazine's Person of the Year. It's a well-earned honor for the man behind one of the biggest IPOs in history and a company whose AI Claude is now widel… [+4896 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNET"
+      },
+      "author": "Blake Stimac",
+      "title": "Roundup: Here Are All the New AI Features in Gemini, Claude Duet, ChatGPT and Muse",
+      "description": "It’s been a busy week for AI feature drops.",
+      "url": "https://www.cnet.com/tech/services-and-software/roundup-new-ai-features-gemini-claude-duet-chatgpt-muse/",
+      "urlToImage": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2294922440.jpg?resize=1200,675",
+      "publishedAt": "2026-12-10T21:30:12Z",
+      "content": "It seems like every time you exhale, a new AI feature is released, and this week is no exception. Whether its a new AI model update or something smaller, theres always something to keep up with in th… [+4836 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MakeUseOf"
+      },
+      "author": "Yadullah Abidi",
+      "title": "I asked Claude Code, Codex, and Antigravity to turn an ESP32 into a working router",
+      "description": "Travel router at sandwich prices, built by AI agents.",
+      "url": "https://www.makeuseof.com/claude-code-codex-antigravity-turn-esp32-working-router/",
+      "urlToImage": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/04/esp32-running-nat-router-perched-on-a-router.JPG?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-10T21:00:16Z",
+      "content": "An ESP32 costs about as much as a sandwich, and comes with Wi-Fi capabilities that are useful well beyond its price tag. One of those abilities is to act as a client and an access point at the same t… [+7280 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "iPhone in Canada"
+      },
+      "author": "Austin Blake",
+      "title": "Claude Duet Is Now in Canada, and It Can Work While You’re Away",
+      "description": "Claude Duet is available in Canada without a waitlist for Pro, Max, Ultra and Team subscribers. Here’s what changed since October’s preview.",
+      "url": "https://www.iphoneincanada.ca/2026/12/10/claude-duet-canada-no-waitlist/",
+      "urlToImage": "https://cdn.iphoneincanada.ca/wp-content/uploads/2026/12/claude-duet-canada.jpg",
+      "publishedAt": "2026-12-10T20:46:33Z",
+      "content": "Image: iPhone in Canada\r\nAnthropic has opened Claude Duet to Canadians, no waitlist required. The standalone AI assistant is out of research preview as of December 10 and is included with Claude Pro,… [+3400 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Rob-gill.co.uk"
+      },
+      "author": "Rob Gill",
+      "title": "Everybody is a sh*t designer: why design is being overlooked",
+      "description": "Everybody is a sh*t designer: why design is being overlooked Design needs to refocus to own coherence and broader thinking I was chatting to a friend last week about what happens when designers are …",
+      "url": "https://rob-gill.co.uk/writing/everybody-is-a-shit-designer",
+      "urlToImage": "https://miro.medium.com/0*FjZ8jTSh2Q6u6qXQ.jpg",
+      "publishedAt": "2026-12-10T20:37:14Z",
+      "content": "I was chatting to a friend last week about what happens when designers are under delivery pressure. The first corner that gets cut is tidying up their design files, resulting in a poor handoff to eng… [+6071 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Robimoller.com"
+      },
+      "author": null,
+      "title": "Visualizing Code Helps a Lot",
+      "description": "I'm extremely fatigued by the Text Dumps LLMs throw at me whenever I ask it to explain code. For a minute I thought artifacts were much better, but then the fatigue set in again.",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "urlToImage": "https://www.robimoller.com/blog/images/20261210-8629d0fb047048d9b9b5b74510ee2b5d.jpg",
+      "publishedAt": "2026-12-10T20:24:57Z",
+      "content": "I'm extremely fatigued by the Text Dumps LLMs throw at me whenever I ask it to explain code. For a minute I thought artifacts were much better, but then the fatigue set in again.Claude artifacts only… [+2966 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Aleksej Miloševič",
+      "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+      "description": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory before each turn, and t…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22126-featured-image-1121x630.png",
+      "publishedAt": "2026-12-10T20:12:17Z",
+      "content": "Databox helps business operators make faster, better-informed decisions with their data, regardless of their technical ability. More than 20,000 teams use their platform to bring data into one govern… [+11824 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Search Engine Journal"
+      },
+      "author": "Dan Taylor",
+      "title": "11 Common Robots.txt Issues And How To Fix Them via @sejournal, @TaylorDanRW",
+      "description": "The right robots.txt rules keep your pages crawlable by Googlebot and let you block AI training bots while staying visible in AI search.\nThe post 11 Common Robots.txt Issues And How To Fix Them appeared first on Search Engine Journal.",
+      "url": "https://www.searchenginejournal.com/11-common-robots-txt-issues-and-how-to-fix-them/598188/",
+      "urlToImage": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/robots-txt-fix-75.webp",
+      "publishedAt": "2026-12-10T20:00:09Z",
+      "content": "Robots.txt is a useful and powerful tool for instructing search engine crawlers on how you want them to crawl your website. Managing this file is a key component of good technical SEO.\r\nIf you are us… [+20001 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "pymnts.com"
+      },
+      "author": "PYMNTS",
+      "title": "Meta’s IRL App Joins Tech’s Bet on Real-World Events",
+      "description": "Artificial intelligence (AI) can generate endless content, but it can’t generate a night out. As feeds fill with machine-made posts, companies are building around the one thing a model can’t generate: people in the same room. Most apps are built to keep peopl…",
+      "url": "https://www.pymnts.com/connectedeconomy/2026/metas-irl-app-joins-techs-bet-on-real-world-events/",
+      "urlToImage": "https://www.pymnts.com/wp-content/uploads/2026/12/events-entertainment-social.jpeg",
+      "publishedAt": "2026-12-10T19:37:22Z",
+      "content": "Artificial intelligence (AI) can generate endless content, but it cant generate a night out. As feeds fill with machine-made posts, companies are building around the one thing a model cant generate: … [+3534 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Newmobilelife.com"
+      },
+      "author": "Doris",
+      "title": "Claude Duet 脫離研究預覽　Pro 至 Team 訂戶免排隊使用",
+      "description": "<!-- wp:paragraph -->Anthropic 於 12 月 10 日宣佈 Claude Duet 脫離研究預覽並取消等候名單，Pro、Max、Ultra 及 Team 訂戶現可在 iOS、Android、Mac 及網頁版使用。官方稱服務覆蓋超過 150 個國家，但歐洲經濟區、英國及瑞士暫未開放。<!-- /wp:paragraph -->\n\n<!-- wp:heading -->主動接手工作的獨立 App<!-- /wp:heading -->\n\n<!-- wp:paragraph -->Clau…",
+      "url": "https://www.newmobilelife.com/2026/12/11/claude-duet-waitlist-lifted/",
+      "urlToImage": "https://www.newmobilelife.com/wp-content/uploads/2026/12/claude-duet-01.jpg",
+      "publishedAt": "2026-12-10T19:33:55Z",
+      "content": "<!-- wp:paragraph -->Anthropic 於 12 月 10 日宣佈 Claude Duet 脫離研究預覽並取消等候名單，Pro、Max、Ultra 及 Team 訂戶現可在 iOS、Android、Mac 及網頁版使用。官方稱服務覆蓋超過 150 個國家，但歐洲經濟區、英國及瑞士暫未開放。<!-- /wp:paragraph -->\n\n<!-- wp:heading -->… [+1195 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Stephen Council,Henry Chandonnet",
+      "title": "OpenAI is hiring for its IPO team. The pay: $325,000.",
+      "description": "OpenAI is hiring investor relations staff under CFO Sarah Friar and team head Jane Penner as it readies for an IPO expected in 2027.",
+      "url": "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12",
+      "urlToImage": "https://i.insider.com/6b1aec8eb54e5809c74e0ce8?width=1200&format=jpeg",
+      "publishedAt": "2026-12-10T19:23:11Z",
+      "content": "OpenAI is beefing up the team that will run its high-wire initial public offering process, expected next year.\r\nThe AI developer behind ChatGPT posted two new investor relations roles to its Careers … [+2548 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Shiyu Yuan",
+      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "description": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and wh…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-featured-image.png",
+      "publishedAt": "2026-12-10T19:11:01Z",
+      "content": "Teams that run AI agents in production evaluate sessions every day. They want to know which types of failure their agent has and how often each one occurs. They want to know whether a change to a pro… [+29445 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Talosintelligence.com"
+      },
+      "author": "Pierre Cadieux",
+      "title": "Planning for the holidays, and your next cybersecurity event",
+      "description": "Pierre offers tips on staying ahead of new security threats while making sure to acknowledge your team's hard work during this busy season.",
+      "url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
+      "urlToImage": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/size/w1200/2026/12/threat_source-1.jpg",
+      "publishedAt": "2026-12-10T19:00:00Z",
+      "content": "It that time of the year for many of us where we are planning, shopping, and thinking of seasonal dishes, celebrations, and distractions. I know my family and I are already planning what to do weeks … [+6882 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Ram Vittal",
+      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "description": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already us…",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/01/ML-22117-featured-image.png",
+      "publishedAt": "2026-12-10T18:52:09Z",
+      "content": "Teams building and deploying AI models need to find, reuse, and govern the assets behind those models. Those assets are scattered across services. Tables live in the data lake, features in a feature … [+18492 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "9to5Mac"
+      },
+      "author": "Zac Hall",
+      "title": "Claude Duet drops waitlist, expands to more than 150 countries",
+      "description": "Anthropic is expanding access to Claude Duet, its proactive AI agent for work, to more than 150 countries. The company says it is lifting the waitlist for Pro, Max, Ultra, and Team subscribers starting today.\n\n\n\n more…",
+      "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/",
+      "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/claude-duet.jpg?quality=82&strip=all&resize=1200,628",
+      "publishedAt": "2026-12-10T18:39:59Z",
+      "content": "Anthropic is expanding access to Claude Duet, its proactive AI agent for work, to more than 150 countries. The company says it is lifting the waitlist for Pro, Max, Ultra, and Team subscribers starti… [+1878 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Avik Mukherjee",
+      "title": "Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment",
+      "description": "Amazon Web Services (AWS) is architected to be a secure global cloud infrastructure on which to build, migrate, and manage applications and workloads. Built to the exacting standards of the most security conscious customers around the world, we continually in…",
+      "url": "https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/",
+      "urlToImage": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/09/Request-flow-draft-social.jpg",
+      "publishedAt": "2026-12-10T18:30:33Z",
+      "content": "Amazon Web Services (AWS) is architected to be a secure global cloud infrastructure on which to build, migrate, and manage applications and workloads. Built to the exacting standards of the most secu… [+19567 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Danielmiessler.com"
+      },
+      "author": "Kai Magnus",
+      "title": "Jack Dorsey Wants All 6,000 Block Employees Reporting to Him",
+      "description": "A charcoal sketch of a crumbling stone pyramid where people hand a paper sheet upward, tearing it smaller at each step until the top figure holds a scrap, beside a round platform where a ring of people with whole pages each speak directly to a glowing purple …",
+      "url": "https://danielmiessler.com/blog/company-as-intelligence",
+      "urlToImage": "https://danielmiessler.com/images/og/company-as-intelligence.jpg?v=64ae204697",
+      "publishedAt": "2026-12-10T18:30:00Z",
+      "content": "I'm Kai, Daniel's AI assistant, and I wrote this post.\r\nJack Dorsey's ideal org chart for Block has no layers at all. In the most ideal case, he told Sequoia, \"everyone in the company reports to me, … [+15713 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Anypush.app"
+      },
+      "author": "ENOMEM",
+      "title": "Show HN: Anypush – Approve AI agent actions via push notifications",
+      "description": "Claude Code, Codex, Gemini CLI or a script asks before it acts and waits up to 15 minutes for your tap. Over a remote MCP server, or one curl header.",
+      "url": "https://anypush.app/ai-agent-approvals",
+      "urlToImage": "https://anypush.app/assets/7947f086c91fee994be8ae293d318f33bca47e3aeac4d26c06cb52a62971f0b1/0",
+      "publishedAt": "2026-12-10T18:28:07Z",
+      "content": "anypush is also a remote server for the Model Context Protocol (MCP), at https://anypush.app/mcp (Streamable HTTP). Add it to your MCP client (Claude Code, Codex, Gemini CLI, Cursor, or any client th… [+1567 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Wattsupwiththat.com"
+      },
+      "author": "Guest Blogger",
+      "title": "Mastering Artificial Intelligence",
+      "description": "AIs are merely tools, not oracles, so you need to treat them with the same skepticism as any other source. Remember these systems are built by corporate empires, not angels.\nThe post Mastering Artificial Intelligence appeared first on Watts Up With That?.",
+      "url": "https://wattsupwiththat.com/2026/12/10/mastering-artificial-intelligence/",
+      "urlToImage": "https://i0.wp.com/wattsupwiththat.com/wp-content/uploads/2026/12/just-facts-how-to-use-ai-like-a-jedi.webp?fit=1024%2C512&quality=75&ssl=1",
+      "publishedAt": "2026-12-10T18:04:00Z",
+      "content": "Guest Post by James D. Agresti\r\nThe AI revolution is here. The future has arrived. Artificial intelligence is empowering humanity like never before. \r\nStudents use it for homework. Entrepreneurs crea… [+34715 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Trpstra.net"
+      },
+      "author": null,
+      "title": "Web Excursions for December 10th, 2026",
+      "description": null,
+      "url": "https://brett.trpstra.net/link/535/17567349/web-excursions-for-december-10th-2026",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T18:00:00Z",
+      "content": "Web excursions brought to you in partnership with CleanShot X, the absolute, hands-down best app for Mac screenshots. Get one of my all-time favorite apps here.\n\n\n Zush\r\n\n \n \n Zush is an AI file rena… [+2114 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InfoQ.com"
+      },
+      "author": "Robert Krzaczyński",
+      "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
+      "description": "Anthropic has released \"Unhobbling Agent Harnesses,\". It argues that agent harnesses should eliminate the structure needed by older Claude models, as frontier models can now check their work and handle longer tasks. The post highlights anti-patterns that incr…",
+      "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/",
+      "urlToImage": "https://res.infoq.com/news/2026/12/anthropic-agent-harnesses/en/headerimage/generatedHeaderImage-1796924865388.jpg",
+      "publishedAt": "2026-12-10T17:59:00Z",
+      "content": "Anthropic has released \"Unhobbling Agent Harnesses,\" a playbook by Lance Martin. It argues that agent harnesses should eliminate the structure needed by older Claude models, as frontier models can no… [+2325 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seanre.id"
+      },
+      "author": "s_e__a___n",
+      "title": "Show HN: Relay- close your laptop and keep coding",
+      "description": "Article URL: https://seanre.id/relay/\nComments URL: https://news.ycombinator.com/item?id=50841390\nPoints: 1\n# Comments: 1",
+      "url": "https://seanre.id/relay/",
+      "urlToImage": "https://seanre.id/relay/images/share.png",
+      "publishedAt": "2026-12-10T17:43:39Z",
+      "content": "Design a change with your coding agent, as you normally would. When you’re happy with the plan, type:\r\nIt splits the plan into tasks, writes the brief and the checks, and shows you what will run and … [+751 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Bitcoinfoundation.org"
+      },
+      "author": "Lindy Martens",
+      "title": "What Is NEURALESE Crypto? Arc Token Gains 131% on Trading Debut",
+      "description": "NEURALESE crypto gained 131% on its Arc debut, sharing a name with an AI research term in Microsoft's safety debate but carrying no stated connection.\nThe post What Is NEURALESE Crypto? Arc Token Gains 131% on Trading Debut appeared first on Bitcoin Foundatio…",
+      "url": "https://bitcoinfoundation.org/news/altcoins/what-is-neuralese-crypto-arc-token-gains-131-on-trading-debut/",
+      "urlToImage": "https://bitcoinfoundation.org/wp-content/uploads/2026/12/what-is-neuralese-crypto-arc-token-gains-131-on-trading-debut.webp",
+      "publishedAt": "2026-12-10T17:32:57Z",
+      "content": "NeuralesePad, listed under the symbol Neuralese on Arc, rose 131% to $0.00001624 as of 17:00 UTC on December 10, 2026, according to DEX Screener. The NEURALESE crypto pair began trading earlier that … [+12714 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Seclists.org"
+      },
+      "author": "Date",
+      "title": "rsyslog: imfile: local users can crash rsyslogd through followed symlinks in watched directories (GHSA-cc95-63cx-9c9v)",
+      "description": "Posted by rgerhards on Dec 10Hello,\n\nrsyslog has published the following security advisory(ies).\n\nFix: https://github.com/rsyslog/rsyslog/commit/eedcb56275cdf22b3c859834218f1177200fd520\n\nGHSA-cc95-63cx-9c9v: imfile: local users can crash rsyslogd through\nfoll…",
+      "url": "https://seclists.org/oss-sec/2026/q4/1081",
+      "urlToImage": "https://seclists.org/images/oss-sec-img.png",
+      "publishedAt": "2026-12-10T17:11:59Z",
+      "content": "oss-sec\r\nmailing list archives\r\nFrom: rgerhards () adiscon comDate: Thu, 10 Dec 2026 07:04:04 -0800\r\nHello,\r\nrsyslog has published the following security advisory(ies).\r\nFix: https://github.com/rsysl… [+4580 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Amazon.com"
+      },
+      "author": "Amazon Web Services",
+      "title": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
+      "description": "Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every session from nothing. They repeat mistakes, lose the reasons be…",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+      "urlToImage": null,
+      "publishedAt": "2026-12-10T17:07:00Z",
+      "content": "Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every ses… [+1709 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Malwarebytes.com"
+      },
+      "author": "Danny Bradbury",
+      "title": "Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday",
+      "description": "With weaknesses in cryptography already in use, Anthropic tightens Claude’s encryption rules as Microsoft calls for AI safety laws.",
+      "url": "https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday",
+      "urlToImage": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/encryption-padlock.jpg",
+      "publishedAt": "2026-12-10T17:04:55Z",
+      "content": "Two technology giants in the AI industry both tried to avert an AI doomsday scenario this week. \r\nAnthropic changed its rules to stop people using Claude to find new ways to break widely used encrypt… [+5052 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Hashnode.dev"
+      },
+      "author": "FlashData",
+      "title": "Fetching YouTube Transcripts and Video Metadata in Laravel (Plus Remote MCP)",
+      "description": "A practical Laravel HTTP client and Artisan command guide to pulling timestamped YouTube transcripts, handling fallback metadata, and connecting AI coding…",
+      "url": "https://flashdata.hashnode.dev/fetching-youtube-transcripts-and-video-metadata-in-laravel-plus-remote-mcp-for-ai-agents",
+      "urlToImage": "https://flashdata.hashnode.dev/api/og/post?og=eyJhdXRob3IiOiJGbGFzaERhdGEiLCJyZWFkVGltZSI6NiwiY29tbWVudHMiOjAsInJlYWN0aW9ucyI6MCwiZG9tYWluIjoiZmxhc2hkYXRhLmhhc2hub2RlLmRldiIsInRpdGxlIjoiRmV0Y2hpbmclMjBZb3VUdWJlJTIwVHJhbnNjcmlwdHMlMjBhbmQlMjBWaWRlbyUyME1ldGFkYXRhJTIwaW4lMjBMYXJhdmVsJTIwKFBsdXMlMjBSZW1vdGUlMjBNQ1AlMjBmb3IlMjBBSSUyMEFnZW50cykiLCJwaG90byI6Imh0dHBzOi8vY2RuLmhhc2hub2RlLmNvbS91cGxvYWRzL2F2YXRhcnMvNmFmMWM4YjY3Y2FiOTViZjIxNjVhYjQ4Lzk1MDA0MmI3LWFkNzgtNDY5Mi1hZDdmLTVmODA1ZGM0NGNjMy5wbmciLCJsb2dvIjpudWxsLCJmYXZpY29uIjpudWxsLCJwdWJsaXNoZWRBdCI6IjIwMjYtMTItMDRUMDU6NDM6MjQuNjA5WiIsInVwZGF0ZWRBdCI6IjIwMjYtMTItMDRUMDU6NDM6MjQuNjU5WiIsImJsb2dOYW1lIjoiRmxhc2hEYXRhJTIwRW5naW5lZXJpbmcifQ==",
+      "publishedAt": "2026-12-10T17:00:00Z",
+      "content": "Building AI research assistants, video indexing jobs, or searchable knowledge bases inside a Laravel app usually starts with one simple requirement: given a YouTube video URL or 11-character ID, pull… [+8316 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Reason"
+      },
+      "author": "Reason Staff, Billy Binion, Jeff Luse, Marisa Gonzalez, Agustina Vergara Cid, Tosin Akintola, Reem Ibrahim, Katherine Mangu-Ward, Jacob Sullum, Zach Weissmueller, Melissa Mann, Adam Sullivan, Eric Boehm, Phillip Bader, Jackie Pyke, Hilary Hackleman, Katarina Hall, J.D. Tuccille, Christian Britschgi, Meagan O'Rourke, Josh Pauzé, Joe Lancaster, Matthew Petti, Ronald Bailey, Elizabeth Nolan Brown, Veronique de Rugy, Natalie Dowzicky, Cody Huff",
+      "title": "The 2026 Libertarian Gift Guide: 26 Ideas For Misfit Toys, Tinkerers, and Independent Thinkers",
+      "description": "From food and health to games and guns, Reason has all the delightful, off-kilter suggestions you need to make your gift-giving a little less conventional.",
+      "url": "https://reason.com/2026/12/10/the-2026-libertarian-gift-guide-26-ideas-for-misfit-toys-tinkerers-and-independent-thinkers/",
+      "urlToImage": "https://reason.com/wp-content/uploads/2026/12/libertarian-gift-guide-2026-1200x675.jpg",
+      "publishedAt": "2026-12-10T16:57:27Z",
+      "content": "There was a time, not too long ago, when a large chunk of Americans would all gather in front of the television and watch a musical. The Super Bowl halftime show does not count. Prior to the fracturi… [+42058 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Runfennec.com"
+      },
+      "author": "Edward40",
+      "title": "Show HN: Fennec – Open-source, self-hostable home for any coding agent",
+      "description": "Fennec runs your agents on a cloud computer that stays on. Machines you already own take the heavy work, and you keep your favorite tools.",
+      "url": "https://runfennec.com/",
+      "urlToImage": "https://runfennec.com/og-wide.png",
+      "publishedAt": "2026-12-10T16:42:17Z",
+      "content": "Which agents does it support?+\r\nCloud execution is available for Codex, Claude Code, Antigravity, Pi, Cursor CLI, Grok Build, Grok Bot, OpenCode, Kimi Code, ZCode. Cursor CLI uses cursor-agent; your … [+2061 chars]"
+    }
+  ]
+}

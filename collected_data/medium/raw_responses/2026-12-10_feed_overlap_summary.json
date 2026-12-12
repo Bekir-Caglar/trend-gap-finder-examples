@@ -1,0 +1,71 @@
+{
+  "snapshot_date": "2026-12-10",
+  "tags": {
+    "ai-agent": {
+      "modes_fetched": [
+        "new",
+        "hot"
+      ],
+      "counts_by_mode": {
+        "new": 25,
+        "hot": 25
+      },
+      "new_hot_overlap_count": 1,
+      "new_hot_overlap_ids": [
+        "7ce0f5b414ef"
+      ]
+    },
+    "large-language-models": {
+      "modes_fetched": [
+        "new",
+        "hot"
+      ],
+      "counts_by_mode": {
+        "new": 25,
+        "hot": 25
+      },
+      "new_hot_overlap_count": 17,
+      "new_hot_overlap_ids": [
+        "00cde6f3a6e4",
+        "0af7a0943856",
+        "13da8482bf8e",
+        "2bf474042ef9",
+        "466ff9bfe39f",
+        "46c164d03fab",
+        "54a7e89cbf2d",
+        "60a8be013809",
+        "610eb1f76dde",
+        "6e7cea82a5ee",
+        "7400a202c0ab",
+        "90b4f622fcb6",
+        "9406b1e07bbc",
+        "9902d1fe83cc",
+        "a23792937f4f",
+        "af2448be0611",
+        "c5d0cd54f872"
+      ]
+    },
+    "python": {
+      "modes_fetched": [
+        "new",
+        "hot"
+      ],
+      "counts_by_mode": {
+        "new": 25,
+        "hot": 25
+      },
+      "new_hot_overlap_count": 5,
+      "new_hot_overlap_ids": [
+        "03577ee57bfa",
+        "348a9a642abb",
+        "3cd7370c0050",
+        "cc00443aacd1",
+        "e27347348fa7"
+      ]
+    }
+  },
+  "tr_search": {
+    "query": "yapay zeka",
+    "total_returned_ids": 992
+  }
+}

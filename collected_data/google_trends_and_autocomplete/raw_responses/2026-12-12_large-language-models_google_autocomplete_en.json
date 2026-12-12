@@ -1,0 +1,116 @@
+{
+  "search_metadata": {
+    "id": "6b1d0dbe27e2c10c7e1be416",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/0h4w3DcNC3rEbHVLlfJwkP_Zg43nrtg-n8iVpFtO8rY/6b1d0dbe27e2c10c7e1be416.json",
+    "markdown_endpoint": "https://serpapi.com/searches/0h4w3DcNC3rEbHVLlfJwkP_Zg43nrtg-n8iVpFtO8rY/6b1d0dbe27e2c10c7e1be416.md",
+    "created_at": "2026-12-12 09:02:54 UTC",
+    "processed_at": "2026-12-12 09:02:54 UTC",
+    "google_autocomplete_url": "https://www.google.com/complete/search?q=Large+Language+Models&gl=us&hl=en&client=chrome&dpr=1",
+    "raw_html_file": "https://serpapi.com/searches/0h4w3DcNC3rEbHVLlfJwkP_Zg43nrtg-n8iVpFtO8rY/6b1d0dbe27e2c10c7e1be416.html",
+    "prettify_html_file": "https://serpapi.com/searches/0h4w3DcNC3rEbHVLlfJwkP_Zg43nrtg-n8iVpFtO8rY/6b1d0dbe27e2c10c7e1be416.prettify",
+    "total_time_taken": 1.13
+  },
+  "search_parameters": {
+    "engine": "google_autocomplete",
+    "q": "Large Language Models",
+    "gl": "us",
+    "hl": "en"
+  },
+  "search_information": {
+    "autocomplete_results_state": "Showing completion results."
+  },
+  "suggestions": [
+    {
+      "value": "large language models use which two ai systems",
+      "relevance": 1250,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+use+which+two+ai+systems"
+    },
+    {
+      "value": "large language models vs generative ai",
+      "relevance": 601,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+vs+generative+ai"
+    },
+    {
+      "value": "large language models explained",
+      "relevance": 600,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+explained"
+    },
+    {
+      "value": "large language models examples",
+      "relevance": 561,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+examples"
+    },
+    {
+      "value": "large language models develop novel social biases through adaptive exploration",
+      "relevance": 560,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+develop+novel+social+biases+through+adaptive+exploration"
+    },
+    {
+      "value": "large language models (llms)",
+      "relevance": 559,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+%28llms%29"
+    },
+    {
+      "value": "large language models can predict the results of social science experiments",
+      "relevance": 558,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+can+predict+the+results+of+social+science+experiments"
+    },
+    {
+      "value": "large language models definition",
+      "relevance": 557,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+definition"
+    },
+    {
+      "value": "large language models are zero-shot reasoners",
+      "relevance": 556,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+are+zero-shot+reasoners"
+    },
+    {
+      "value": "large language models meaning",
+      "relevance": 555,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+meaning"
+    },
+    {
+      "value": "large language models cannot self-correct reasoning yet",
+      "relevance": 554,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+cannot+self-correct+reasoning+yet"
+    },
+    {
+      "value": "large language models explained with a minimum of math and jargon",
+      "relevance": 553,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+explained+with+a+minimum+of+math+and+jargon"
+    },
+    {
+      "value": "large language models (llm)",
+      "relevance": 552,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+%28llm%29"
+    },
+    {
+      "value": "large language models explained briefly",
+      "relevance": 551,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+explained+briefly"
+    },
+    {
+      "value": "large language models as optimizers",
+      "relevance": 550,
+      "type": "QUERY",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_autocomplete&gl=us&hl=en&q=large+language+models+as+optimizers"
+    }
+  ],
+  "verbatim_relevance": 1300
+}

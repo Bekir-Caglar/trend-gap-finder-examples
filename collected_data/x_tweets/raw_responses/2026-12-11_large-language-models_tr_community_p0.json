@@ -1,0 +1,31 @@
+{
+  "search_metadata": {
+    "id": "6b1c14e71389b17bb6bb80c9",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/Rxne-9WIcd8PjUgSB4Er2QHGkT_rKtEBz1otJXoyCRI/6b1c14e71389b17bb6bb80c9.json",
+    "markdown_endpoint": "https://serpapi.com/searches/Rxne-9WIcd8PjUgSB4Er2QHGkT_rKtEBz1otJXoyCRI/6b1c14e71389b17bb6bb80c9.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/Rxne-9WIcd8PjUgSB4Er2QHGkT_rKtEBz1otJXoyCRI/6b1c14e71389b17bb6bb80c9.json_with_pixel_position",
+    "created_at": "2026-12-11 15:21:11 UTC",
+    "processed_at": "2026-12-11 15:21:11 UTC",
+    "google_url": "https://www.google.com/search?q=site%3Ax.com%2F%2A%2Fstatus+%28%22B%C3%BCy%C3%BCk+Dil+Modelleri%22+OR+%22Large+Language+Models%22%29+%28yapay+zeka+OR+geli%C5%9Ftirici+OR+kurulum+OR+rehber+OR+ajan+OR+mimari+OR+kod%29&oq=site%3Ax.com%2F%2A%2Fstatus+%28%22B%C3%BCy%C3%BCk+Dil+Modelleri%22+OR+%22Large+Language+Models%22%29+%28yapay+zeka+OR+geli%C5%9Ftirici+OR+kurulum+OR+rehber+OR+ajan+OR+mimari+OR+kod%29&hl=tr&gl=tr&tbs=qdr:y&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/Rxne-9WIcd8PjUgSB4Er2QHGkT_rKtEBz1otJXoyCRI/6b1c14e71389b17bb6bb80c9.html",
+    "total_time_taken": 2.3
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "site:x.com/*/status (\"Büyük Dil Modelleri\" OR \"Large Language Models\") (yapay zeka OR geliştirici OR kurulum OR rehber OR ajan OR mimari OR kod)",
+    "google_domain": "google.com",
+    "hl": "tr",
+    "gl": "tr",
+    "device": "desktop",
+    "tbs": "qdr:y",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "site:x.com/*/status (\"Büyük Dil Modelleri\" OR \"Large Language Models\") (yapay zeka OR geliştirici OR kurulum OR rehber OR ajan OR mimari OR kod)",
+    "total_results": 0,
+    "time_taken_displayed": 0.12,
+    "organic_results_state": "Fully empty"
+  },
+  "error": "Google hasn't returned any results for this query."
+}

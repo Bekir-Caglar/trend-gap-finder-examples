@@ -1,0 +1,327 @@
+{
+  "search_metadata": {
+    "id": "6b1d0e694a616b561da08c19",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/D6LQZvoyT9OicHjBEknfYgCuNsRvKKWuhd3L--RcOgY/6b1d0e694a616b561da08c19.json",
+    "markdown_endpoint": "https://serpapi.com/searches/D6LQZvoyT9OicHjBEknfYgCuNsRvKKWuhd3L--RcOgY/6b1d0e694a616b561da08c19.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/D6LQZvoyT9OicHjBEknfYgCuNsRvKKWuhd3L--RcOgY/6b1d0e694a616b561da08c19.json_with_pixel_position",
+    "created_at": "2026-12-12 09:05:45 UTC",
+    "processed_at": "2026-12-12 09:05:45 UTC",
+    "google_url": "https://www.google.com/search?q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Large+Language+Models%22&oq=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Large+Language+Models%22&hl=en&gl=us&tbs=qdr:m&start=10&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/D6LQZvoyT9OicHjBEknfYgCuNsRvKKWuhd3L--RcOgY/6b1d0e694a616b561da08c19.html",
+    "total_time_taken": 17.24
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "(site:x.com OR site:twitter.com) inurl:status \"Large Language Models\"",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "start": 10,
+    "device": "desktop",
+    "tbs": "qdr:m",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "(site:x.com OR site:twitter.com) inurl:status \"Large Language Models\"",
+    "total_results": 22,
+    "page_number": 2,
+    "time_taken_displayed": 0.25,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Media Man Int",
+      "link": "https://x.com/mediamanint/status/2128721007661973907/photo/1",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/mediamanint/status/2128721007661973907/photo/1&sa=U&ved=2ahUKEwiGtbDxwc2YAxVeRjABHaX0LMs4ChAWegQIFxAB&usg=AOvVaw1JGdUIBKXdQryN-qY3h9K2",
+      "displayed_link": "https://x.com › @mediamanint",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "... Large Language Models (LLMs) understand your content better? Is \"llms.txt\" worth the effort for SEO? In this episode of Search Off the Record, Martin Splitt ...",
+      "snippet_highlighted_words": [
+        "Large Language Models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "... Large Language Models (LLMs) understand your content better? Is \"llms.txt\" worth the effort for SEO? In this episode of Search Off the Record, Martin Splitt ...",
+          "source_info_link": "https://x.com/mediamanint/status/2128721007661973907/photo/1",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjxodHRwczovL3guY29tL21lZGlhbWFuaW50L3N0YXR1cy8yMTI4NzIxMDA3NjYxOTczOTA3L3Bob3RvLzESBBoCCAAa1QMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkCmAwgAEAAYACAAKj8KBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybBoFaW5kZXgqHwoGc3RhdHVzFaFfBD8aCHN0YXR1c2VzGgZ1cGRhdGUqDAoFbGFyZ2UVvBwUPyoPCghsYW5ndWFnZRW8HBQ_Kg0KBm1vZGVscxWme8U-MjxodHRwczovL3guY29tL21lZGlhbWFuaW50L3N0YXR1cy8yMTI4NzIxMDA3NjYxOTczOTA3L3Bob3RvLzE6EU1lZGlhIE1hbiBJbnQgLSBYQroBLi4uIDxiPkxhcmdlIExhbmd1YWdlIE1vZGVsczwvYj4gKExMTXMpIHVuZGVyc3RhbmQgeW91ciBjb250ZW50IGJldHRlcj8gSXMgJnF1b3Q7bGxtcy50eHQmcXVvdDsgd29ydGggdGhlIGVmZm9ydCBmb3IgU0VPPyBJbiB0aGlzIGVwaXNvZGUgb2YgU2VhcmNoIE9mZiB0aGUgUmVjb3JkLCBNYXJ0aW4gU3BsaXR0Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjxodHRwczovL3guY29tL21lZGlhbWFuaW50L3N0YXR1cy8yMTI4NzIxMDA3NjYxOTczOTA3L3Bob3RvLzESBBoCCAAa1QMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkCmAwgAEAAYACAAKj8KBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybBoFaW5kZXgqHwoGc3RhdHVzFaFfBD8aCHN0YXR1c2VzGgZ1cGRhdGUqDAoFbGFyZ2UVvBwUPyoPCghsYW5ndWFnZRW8HBQ_Kg0KBm1vZGVscxWme8U-MjxodHRwczovL3guY29tL21lZGlhbWFuaW50L3N0YXR1cy8yMTI4NzIxMDA3NjYxOTczOTA3L3Bob3RvLzE6EU1lZGlhIE1hbiBJbnQgLSBYQroBLi4uIDxiPkxhcmdlIExhbmd1YWdlIE1vZGVsczwvYj4gKExMTXMpIHVuZGVyc3RhbmQgeW91ciBjb250ZW50IGJldHRlcj8gSXMgJnF1b3Q7bGxtcy50eHQmcXVvdDsgd29ydGggdGhlIGVmZm9ydCBmb3IgU0VPPyBJbiB0aGlzIGVwaXNvZGUgb2YgU2VhcmNoIE9mZiB0aGUgUmVjb3JkLCBNYXJ0aW4gU3BsaXR0Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "X",
+      "read_more_link": "https://x.com/mediamanint/status/2128721007661973907/photo/1#:~:text=(Credit%3A%20Google)%20News%20Should%20you,Off%20the%20Record%2C%20Martin%20Splitt"
+    },
+    {
+      "position": 2,
+      "title": "Vishal Sachar (@vsachar) / X",
+      "link": "https://x.com/vsachar",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/vsachar&sa=U&ved=2ahUKEwiGtbDxwc2YAxVeRjABHaX0LMs4ChAWegQIHRAB&usg=AOvVaw1YJNLAJqPgBWiZ1lilRS35",
+      "displayed_link": "2.2K+ followers",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Tips and suggestions to create great prompts for large language models. 26 views. @vsachar. Vishal Sachar · @vsachar · Dec 9 ... All 16 Parts Went With It. On ...",
+      "snippet_highlighted_words": [
+        "large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Tips and suggestions to create great prompts for large language models. 26 views. @vsachar. Vishal Sachar · @vsachar · Dec 9 ... All 16 Parts Went With It. On ...",
+          "source_info_link": "https://x.com/vsachar",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChVodHRwczovL3guY29tL3ZzYWNoYXISBBoCCAAauwMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkCMAwgAEAAYACAAKj8KBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybBoFaW5kZXgqHwoGc3RhdHVzFe1ypTwaCHN0YXR1c2VzGgZ1cGRhdGUqDAoFbGFyZ2UVZWGYPSoPCghsYW5ndWFnZRVlYZg9Kg0KBm1vZGVscxUeQso-MhVodHRwczovL3guY29tL3ZzYWNoYXI6HFZpc2hhbCBTYWNoYXIgKEB2c2FjaGFyKSAvIFhCvAFUaXBzIGFuZCBzdWdnZXN0aW9ucyB0byBjcmVhdGUgZ3JlYXQgcHJvbXB0cyBmb3IgPGI-bGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPi4gMjYgdmlld3MuIEB2c2FjaGFyLiBWaXNoYWwgU2FjaGFyICZtaWRkb3Q7IEB2c2FjaGFyICZtaWRkb3Q7IERlYyA5IC4uLiBBbGwgMTYgUGFydHMgV2VudCBXaXRoIEl0LiBPbiZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChVodHRwczovL3guY29tL3ZzYWNoYXISBBoCCAAauwMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkCMAwgAEAAYACAAKj8KBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybBoFaW5kZXgqHwoGc3RhdHVzFe1ypTwaCHN0YXR1c2VzGgZ1cGRhdGUqDAoFbGFyZ2UVZWGYPSoPCghsYW5ndWFnZRVlYZg9Kg0KBm1vZGVscxUeQso-MhVodHRwczovL3guY29tL3ZzYWNoYXI6HFZpc2hhbCBTYWNoYXIgKEB2c2FjaGFyKSAvIFhCvAFUaXBzIGFuZCBzdWdnZXN0aW9ucyB0byBjcmVhdGUgZ3JlYXQgcHJvbXB0cyBmb3IgPGI-bGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPi4gMjYgdmlld3MuIEB2c2FjaGFyLiBWaXNoYWwgU2FjaGFyICZtaWRkb3Q7IEB2c2FjaGFyICZtaWRkb3Q7IERlYyA5IC4uLiBBbGwgMTYgUGFydHMgV2VudCBXaXRoIEl0LiBPbiZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X · vsachar",
+      "read_more_link": "https://x.com/vsachar#:~:text=26%20views,Dec%209&text=All%2016%20Parts%20Went%20With,ChatGPT%20conversations'%20four%20minutes%20apart."
+    },
+    {
+      "position": 3,
+      "title": "AI時代の羅針盤 (compass for the AI era) on ...",
+      "link": "https://x.com/compassinai/status/2130788566989242658",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/compassinai/status/2130788566989242658&sa=U&ved=2ahUKEwiGtbDxwc2YAxVeRjABHaX0LMs4ChAWegQIGRAB&usg=AOvVaw3OAOMNdDfVH4LEyf09c8-R",
+      "displayed_link": "6 likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Large language models cite what they can find and read. Andres Algaba, Ines Costa Carrapico, Bert Verbruggen, Brecht Verbeken, Vincent Ginis. Arxiv ...",
+      "snippet_highlighted_words": [
+        "Large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Large language models cite what they can find and read. Andres Algaba, Ines Costa Carrapico, Bert Verbruggen, Brecht Verbeken, Vincent Ginis. Arxiv ...",
+          "source_info_link": "https://x.com/compassinai/status/2130788566989242658",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjRodHRwczovL3guY29tL2NvbXBhc3NpbmFpL3N0YXR1cy8yMTMwNzg4NTY2OTg5MjQyNjU4EgQaAggAGuoDEgAaACIAKgAyBggCEgJ1czoAQgQIAhAASgBaCQgBEgV4LmNvbXIAegCCQL0DCAAQABgAIAAqPwoFaW51cmwVAAAAABoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsGgVpbmRleCofCgZzdGF0dXMVAAAAPxoIc3RhdHVzZXMaBnVwZGF0ZSoMCgVsYXJnZRV6gqo_Kg8KCGxhbmd1YWdlFXqCqj8qDQoGbW9kZWxzFXqCqj8yNGh0dHBzOi8veC5jb20vY29tcGFzc2luYWkvc3RhdHVzLzIxMzA3ODg1NjY5ODkyNDI2NTg6RzIw44Gu5pS_562W6Kqy6aGM44Gr44Gk44GE44Gm44CBR1BULTUuNeOBqENsYXVkZSBPcHVzIDQuOOOBq-ioiCAuLi4gLSBYQqMBPGI-TGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPiBjaXRlIHdoYXQgdGhleSBjYW4gZmluZCBhbmQgcmVhZC4gQW5kcmVzIEFsZ2FiYSwgSW5lcyBDb3N0YSBDYXJyYXBpY28sIEJlcnQgVmVyYnJ1Z2dlbiwgQnJlY2h0IFZlcmJla2VuLCBWaW5jZW50IEdpbmlzLiBBcnhpdiZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjRodHRwczovL3guY29tL2NvbXBhc3NpbmFpL3N0YXR1cy8yMTMwNzg4NTY2OTg5MjQyNjU4EgQaAggAGuoDEgAaACIAKgAyBggCEgJ1czoAQgQIAhAASgBaCQgBEgV4LmNvbXIAegCCQL0DCAAQABgAIAAqPwoFaW51cmwVAAAAABoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsGgVpbmRleCofCgZzdGF0dXMVAAAAPxoIc3RhdHVzZXMaBnVwZGF0ZSoMCgVsYXJnZRV6gqo_Kg8KCGxhbmd1YWdlFXqCqj8qDQoGbW9kZWxzFXqCqj8yNGh0dHBzOi8veC5jb20vY29tcGFzc2luYWkvc3RhdHVzLzIxMzA3ODg1NjY5ODkyNDI2NTg6RzIw44Gu5pS_562W6Kqy6aGM44Gr44Gk44GE44Gm44CBR1BULTUuNeOBqENsYXVkZSBPcHVzIDQuOOOBq-ioiCAuLi4gLSBYQqMBPGI-TGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPiBjaXRlIHdoYXQgdGhleSBjYW4gZmluZCBhbmQgcmVhZC4gQW5kcmVzIEFsZ2FiYSwgSW5lcyBDb3N0YSBDYXJyYXBpY28sIEJlcnQgVmVyYnJ1Z2dlbiwgQnJlY2h0IFZlcmJla2VuLCBWaW5jZW50IEdpbmlzLiBBcnhpdiZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X · compassinai",
+      "read_more_link": "https://x.com/compassinai/status/2130788566989242658#:~:text=Large%20language%20models%20cite%20what,Brecht%20Verbeken%2C%20Vincent%20Ginis.%20Arxiv%3A2612.08965"
+    },
+    {
+      "position": 4,
+      "title": "AI in Practice (@ai_kra_name) / X",
+      "link": "https://x.com/ai_kra_name",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/ai_kra_name&sa=U&ved=2ahUKEwiGtbDxwc2YAxVeRjABHaX0LMs4ChAWegQIHBAB&usg=AOvVaw1n0CYXnxjm2i2LcUnadmFQ",
+      "displayed_link": "2 followers",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Fujitsu claims its PHOTON architecture speeds up large language models about 10x on contexts up to 1 million tokens by reorganizing the KV cache into a ...",
+      "snippet_highlighted_words": [
+        "large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Fujitsu claims its PHOTON architecture speeds up large language models about 10x on contexts up to 1 million tokens by reorganizing the KV cache into a ...",
+          "source_info_link": "https://x.com/ai_kra_name",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChlodHRwczovL3guY29tL2FpX2tyYV9uYW1lEgQaAggAGq0DEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaCQgBEgV4LmNvbXIAegCCQIADCAAQABgAIAAqPwoFaW51cmwVAAAAABoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsGgVpbmRleCofCgZzdGF0dXMVAAAAABoIc3RhdHVzZXMaBnVwZGF0ZSoMCgVsYXJnZRWCqyQ_Kg8KCGxhbmd1YWdlFYpgPz8qDQoGbW9kZWxzFVrowT8yGWh0dHBzOi8veC5jb20vYWlfa3JhX25hbWU6IUFJIGluIFByYWN0aWNlIChAYWlfa3JhX25hbWUpIC8gWEKnAUZ1aml0c3UgY2xhaW1zIGl0cyBQSE9UT04gYXJjaGl0ZWN0dXJlIHNwZWVkcyB1cCA8Yj5sYXJnZSBsYW5ndWFnZSBtb2RlbHM8L2I-IGFib3V0IDEweCBvbiBjb250ZXh0cyB1cCB0byAxIG1pbGxpb24gdG9rZW5zIGJ5IHJlb3JnYW5pemluZyB0aGUgS1YgY2FjaGUgaW50byBhJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChlodHRwczovL3guY29tL2FpX2tyYV9uYW1lEgQaAggAGq0DEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaCQgBEgV4LmNvbXIAegCCQIADCAAQABgAIAAqPwoFaW51cmwVAAAAABoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsGgVpbmRleCofCgZzdGF0dXMVAAAAABoIc3RhdHVzZXMaBnVwZGF0ZSoMCgVsYXJnZRWCqyQ_Kg8KCGxhbmd1YWdlFYpgPz8qDQoGbW9kZWxzFVrowT8yGWh0dHBzOi8veC5jb20vYWlfa3JhX25hbWU6IUFJIGluIFByYWN0aWNlIChAYWlfa3JhX25hbWUpIC8gWEKnAUZ1aml0c3UgY2xhaW1zIGl0cyBQSE9UT04gYXJjaGl0ZWN0dXJlIHNwZWVkcyB1cCA8Yj5sYXJnZSBsYW5ndWFnZSBtb2RlbHM8L2I-IGFib3V0IDEweCBvbiBjb250ZXh0cyB1cCB0byAxIG1pbGxpb24gdG9rZW5zIGJ5IHJlb3JnYW5pemluZyB0aGUgS1YgY2FjaGUgaW50byBhJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "X · ai_kra_name",
+      "read_more_link": "https://x.com/ai_kra_name#:~:text=Fujitsu%20claims%20its%20PHOTON%20architecture,KV%20cache%20into%20a%20hierarchy."
+    },
+    {
+      "position": 5,
+      "title": "Patrick Ryall - When a Blocklist Becomes a Weapon",
+      "link": "https://x.com/PadraigOraghail/status/2125527439585485052",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/PadraigOraghail/status/2125527439585485052&sa=U&ved=2ahUKEwiGtbDxwc2YAxVeRjABHaX0LMs4ChAWegQIJxAB&usg=AOvVaw05NT3FGN_MPIB2g0yS99m8",
+      "displayed_link": "70+ likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Spell checkers, word processors, desktop publishing, translation software, grammar checkers and, more recently, large language models. Each generation has ...",
+      "snippet_highlighted_words": [
+        "large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Spell checkers, word processors, desktop publishing, translation software, grammar checkers and, more recently, large language models. Each generation has ...",
+          "source_info_link": "https://x.com/PadraigOraghail/status/2125527439585485052",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3guY29tL1BhZHJhaWdPcmFnaGFpbC9zdGF0dXMvMjEyNTUyNzQzOTU4NTQ4NTA1MhIEGgIIABr1AxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaCQgBEgV4LmNvbXIAegCCQMYDCAAQABgAIAAqPwoFaW51cmwVAAAAABoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsGgVpbmRleCofCgZzdGF0dXMVAAAAPxoIc3RhdHVzZXMaBnVwZGF0ZSoMCgVsYXJnZRVOyTw_Kg8KCGxhbmd1YWdlFSzcNT8qDQoGbW9kZWxzFXkGLD8yOGh0dHBzOi8veC5jb20vUGFkcmFpZ09yYWdoYWlsL3N0YXR1cy8yMTI1NTI3NDM5NTg1NDg1MDUyOkVQYXRyaWNrIFJ5YWxsIG9uIFg6ICZxdW90O1doZW4gYSBCbG9ja2xpc3QgQmVjb21lcyBhIFdlYXBvbiZxdW90OyAvIFhCqgFTcGVsbCBjaGVja2Vycywgd29yZCBwcm9jZXNzb3JzLCBkZXNrdG9wIHB1Ymxpc2hpbmcsIHRyYW5zbGF0aW9uIHNvZnR3YXJlLCBncmFtbWFyIGNoZWNrZXJzIGFuZCwgbW9yZSByZWNlbnRseSwgPGI-bGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPi4gRWFjaCBnZW5lcmF0aW9uIGhhcyZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjhodHRwczovL3guY29tL1BhZHJhaWdPcmFnaGFpbC9zdGF0dXMvMjEyNTUyNzQzOTU4NTQ4NTA1MhIEGgIIABr1AxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaCQgBEgV4LmNvbXIAegCCQMYDCAAQABgAIAAqPwoFaW51cmwVAAAAABoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsGgVpbmRleCofCgZzdGF0dXMVAAAAPxoIc3RhdHVzZXMaBnVwZGF0ZSoMCgVsYXJnZRVOyTw_Kg8KCGxhbmd1YWdlFSzcNT8qDQoGbW9kZWxzFXkGLD8yOGh0dHBzOi8veC5jb20vUGFkcmFpZ09yYWdoYWlsL3N0YXR1cy8yMTI1NTI3NDM5NTg1NDg1MDUyOkVQYXRyaWNrIFJ5YWxsIG9uIFg6ICZxdW90O1doZW4gYSBCbG9ja2xpc3QgQmVjb21lcyBhIFdlYXBvbiZxdW90OyAvIFhCqgFTcGVsbCBjaGVja2Vycywgd29yZCBwcm9jZXNzb3JzLCBkZXNrdG9wIHB1Ymxpc2hpbmcsIHRyYW5zbGF0aW9uIHNvZnR3YXJlLCBncmFtbWFyIGNoZWNrZXJzIGFuZCwgbW9yZSByZWNlbnRseSwgPGI-bGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPi4gRWFjaCBnZW5lcmF0aW9uIGhhcyZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X · PadraigOraghail",
+      "read_more_link": "https://x.com/PadraigOraghail/status/2125527439585485052#:~:text=Spell%20checkers%2C%20word%20processors%2C%20desktop,being%20able%20to%20communicate%20it."
+    },
+    {
+      "position": 6,
+      "title": "How LLMs Learn: Pretraining, Fine-Tuning, RLHF, and ...",
+      "link": "https://x.com/in_adarshkeshri/status/2123621215038521723",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/in_adarshkeshri/status/2123621215038521723&sa=U&ved=2ahUKEwiGtbDxwc2YAxVeRjABHaX0LMs4ChAWegQIJhAB&usg=AOvVaw0KiQ1ILCuO0nG_4_qpD0JZ",
+      "displayed_link": "5 likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "At the first step, m-hat_1 = g_1 and v-hat_1 = g_1^2, so the update is η g_1 ... Large Language Models,\" arXiv:2106.09685, 2021 (preprint version cited) ...",
+      "snippet_highlighted_words": [
+        "Large Language Models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "At the first step, m-hat_1 = g_1 and v-hat_1 = g_1^2, so the update is η g_1 ... Large Language Models,\" arXiv:2106.09685, 2021 (preprint version cited) ...",
+          "source_info_link": "https://x.com/in_adarshkeshri/status/2123621215038521723",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3guY29tL2luX2FkYXJzaGtlc2hyaS9zdGF0dXMvMjEyMzYyMTIxNTAzODUyMTcyMxIEGgIIABrvAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaCQgBEgV4LmNvbXIAegCCQMADCAAQABgAIAAqPwoFaW51cmwVAAAAABoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsGgVpbmRleCofCgZzdGF0dXMVAAAAPxoIc3RhdHVzZXMaBnVwZGF0ZSoMCgVsYXJnZRVM5lE_Kg8KCGxhbmd1YWdlFbi1Zj8qDQoGbW9kZWxzFUJbej8yOGh0dHBzOi8veC5jb20vaW5fYWRhcnNoa2VzaHJpL3N0YXR1cy8yMTIzNjIxMjE1MDM4NTIxNzIzOjtIb3cgTExNcyBMZWFybjogUHJldHJhaW5pbmcsIEZpbmUtVHVuaW5nLCBSTEhGLCBhbmQgLi4uIC0gWEKuAUF0IHRoZSBmaXJzdCBzdGVwLCBtLWhhdF8xID0gZ18xIGFuZCB2LWhhdF8xID0gZ18xXjIsIHNvIHRoZSB1cGRhdGUgaXMgzrcgZ18xIC4uLiA8Yj5MYXJnZSBMYW5ndWFnZSBNb2RlbHM8L2I-LCZxdW90OyBhclhpdjoyMTA2LjA5Njg1LCAyMDIxIChwcmVwcmludCB2ZXJzaW9uIGNpdGVkKSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjhodHRwczovL3guY29tL2luX2FkYXJzaGtlc2hyaS9zdGF0dXMvMjEyMzYyMTIxNTAzODUyMTcyMxIEGgIIABrvAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaCQgBEgV4LmNvbXIAegCCQMADCAAQABgAIAAqPwoFaW51cmwVAAAAABoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsGgVpbmRleCofCgZzdGF0dXMVAAAAPxoIc3RhdHVzZXMaBnVwZGF0ZSoMCgVsYXJnZRVM5lE_Kg8KCGxhbmd1YWdlFbi1Zj8qDQoGbW9kZWxzFUJbej8yOGh0dHBzOi8veC5jb20vaW5fYWRhcnNoa2VzaHJpL3N0YXR1cy8yMTIzNjIxMjE1MDM4NTIxNzIzOjtIb3cgTExNcyBMZWFybjogUHJldHJhaW5pbmcsIEZpbmUtVHVuaW5nLCBSTEhGLCBhbmQgLi4uIC0gWEKuAUF0IHRoZSBmaXJzdCBzdGVwLCBtLWhhdF8xID0gZ18xIGFuZCB2LWhhdF8xID0gZ18xXjIsIHNvIHRoZSB1cGRhdGUgaXMgzrcgZ18xIC4uLiA8Yj5MYXJnZSBMYW5ndWFnZSBNb2RlbHM8L2I-LCZxdW90OyBhclhpdjoyMTA2LjA5Njg1LCAyMDIxIChwcmVwcmludCB2ZXJzaW9uIGNpdGVkKSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X",
+      "read_more_link": "https://x.com/in_adarshkeshri/status/2123621215038521723#:~:text=At%20the%20first%20step%2C%20m%2Dhat_1,%2B%20%CE%B5)%20%E2%89%88%20%CE%B7%20sign(g_1).&text=Wang%20et%20al.%2C%20%22LoRA%3A%20Low%2DRank,arXiv%3A2106.09685%2C%202021%20(preprint%20version%20cited)."
+    },
+    {
+      "position": 7,
+      "title": "Arnaud Mercier - #Entrepreneur #Versailles on ...",
+      "link": "https://x.com/arnaudmercier/status/2129133428247249260",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/arnaudmercier/status/2129133428247249260&sa=U&ved=2ahUKEwiGtbDxwc2YAxVeRjABHaX0LMs4ChAWegQIKRAB&usg=AOvVaw2VX_rOXL9EiA6g75rMMQUP",
+      "displayed_link": "2 likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "SysBench: Can large language models follow system messages? In Proceedings of ICLR 2025, 2025. [3] Percy Liang, Rishi Bommasani, Tony Lee, et al. Holistic ...",
+      "snippet_highlighted_words": [
+        "large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "SysBench: Can large language models follow system messages? In Proceedings of ICLR 2025, 2025. [3] Percy Liang, Rishi Bommasani, Tony Lee, et al. Holistic ...",
+          "source_info_link": "https://x.com/arnaudmercier/status/2129133428247249260",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3guY29tL2FybmF1ZG1lcmNpZXIvc3RhdHVzLzIxMjkxMzM0MjgyNDcyNDkyNjASBBoCCAAa-QMSAggAGgAiACoAMgYIAhICdXM6AEIECAIQAEoAWgkIARIFeC5jb21yAHoAgkDKAwgAEAAYACAAKj8KBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybBoFaW5kZXgqHwoGc3RhdHVzFQAAAD8aCHN0YXR1c2VzGgZ1cGRhdGUqDAoFbGFyZ2UVEuqXPioPCghsYW5ndWFnZRXvdgk_Kg0KBm1vZGVscxVT8rI_MjZodHRwczovL3guY29tL2FybmF1ZG1lcmNpZXIvc3RhdHVzLzIxMjkxMzM0MjgyNDcyNDkyNjA6S2FyYml0cmFnZSBlbnRyZSBsYSBkw6lmaW5pdGlvbiBkJiMzOTt1bmUgcGVyc29ubmFsaXTDqSwgbGEgbG9uZ3VldXIgLi4uIC0gWEKqAVN5c0JlbmNoOiBDYW4gPGI-bGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPiBmb2xsb3cgc3lzdGVtIG1lc3NhZ2VzPyBJbiBQcm9jZWVkaW5ncyBvZiBJQ0xSIDIwMjUsIDIwMjUuIFszXSBQZXJjeSBMaWFuZywgUmlzaGkgQm9tbWFzYW5pLCBUb255IExlZSwgZXQgYWwuIEhvbGlzdGljJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjZodHRwczovL3guY29tL2FybmF1ZG1lcmNpZXIvc3RhdHVzLzIxMjkxMzM0MjgyNDcyNDkyNjASBBoCCAAa-QMSAggAGgAiACoAMgYIAhICdXM6AEIECAIQAEoAWgkIARIFeC5jb21yAHoAgkDKAwgAEAAYACAAKj8KBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybBoFaW5kZXgqHwoGc3RhdHVzFQAAAD8aCHN0YXR1c2VzGgZ1cGRhdGUqDAoFbGFyZ2UVEuqXPioPCghsYW5ndWFnZRXvdgk_Kg0KBm1vZGVscxVT8rI_MjZodHRwczovL3guY29tL2FybmF1ZG1lcmNpZXIvc3RhdHVzLzIxMjkxMzM0MjgyNDcyNDkyNjA6S2FyYml0cmFnZSBlbnRyZSBsYSBkw6lmaW5pdGlvbiBkJiMzOTt1bmUgcGVyc29ubmFsaXTDqSwgbGEgbG9uZ3VldXIgLi4uIC0gWEKqAVN5c0JlbmNoOiBDYW4gPGI-bGFyZ2UgbGFuZ3VhZ2UgbW9kZWxzPC9iPiBmb2xsb3cgc3lzdGVtIG1lc3NhZ2VzPyBJbiBQcm9jZWVkaW5ncyBvZiBJQ0xSIDIwMjUsIDIwMjUuIFszXSBQZXJjeSBMaWFuZywgUmlzaGkgQm9tbWFzYW5pLCBUb255IExlZSwgZXQgYWwuIEhvbGlzdGljJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "X · arnaudmercier",
+      "read_more_link": "https://x.com/arnaudmercier/status/2129133428247249260#:~:text=SysBench%3A%20Can%20large%20language%20models,Holistic%20evaluation%20of%20language%20models."
+    },
+    {
+      "position": 8,
+      "title": "折れやすいそうです。 最新5モデルに対して12言語で調べた ...",
+      "link": "https://x.com/ai_database/status/2130634250110001157",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/ai_database/status/2130634250110001157&sa=U&ved=2ahUKEwiGtbDxwc2YAxVeRjABHaX0LMs4ChAWegQILBAB&usg=AOvVaw0sv42oBwAdxLCGPjzKdYgZ",
+      "displayed_link": "1.8K+ likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "AIDB · @ai_database · Dec 9. 論文：Evaluating Multilingual Sycophancy in Frontier Large Language Models ai-data-base.com/paper/2612-132… arxiv.org/abs/ ...",
+      "snippet_highlighted_words": [
+        "Large Language Models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "AIDB · @ai_database · Dec 9. 論文：Evaluating Multilingual Sycophancy in Frontier Large Language Models ai-data-base.com/paper/2612-132… arxiv.org/abs/ ...",
+          "source_info_link": "https://x.com/ai_database/status/2130634250110001157",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjRodHRwczovL3guY29tL2FpX2RhdGFiYXNlL3N0YXR1cy8yMTMwNjM0MjUwMTEwMDAxMTU3EgQaAggAGo8EEgIIABoAIgAqADIGCAISAnVzOgBCBAgCEABKAFoJCAESBXguY29tcgB6AIJA4AMIABAAGAAgACo_CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwaBWluZGV4Kh8KBnN0YXR1cxUAAAA_GghzdGF0dXNlcxoGdXBkYXRlKgwKBWxhcmdlFWjhGD8qDwoIbGFuZ3VhZ2UVaOEYPyoNCgZtb2RlbHMVaOEYPzI0aHR0cHM6Ly94LmNvbS9haV9kYXRhYmFzZS9zdGF0dXMvMjEzMDYzNDI1MDExMDAwMTE1NzpTQUlEQiBvbiBYOiAmcXVvdDvnoJTnqbbogIXjgonjgavjgojjgovjgajjgIFDbGF1ZGXjgarjganjga5BSeOBr-KAnOaXpeacrOiqnuOBpyAuLi5CugFBSURCICZtaWRkb3Q7IEBhaV9kYXRhYmFzZSAmbWlkZG90OyBEZWMgOS4g6KuW5paH77yaRXZhbHVhdGluZyBNdWx0aWxpbmd1YWwgU3ljb3BoYW5jeSBpbiBGcm9udGllciA8Yj5MYXJnZSBMYW5ndWFnZSBNb2RlbHM8L2I-IGFpLWRhdGEtYmFzZS5jb20vcGFwZXIvMjYxMi0xMzLigKYgYXJ4aXYub3JnL2Ficy8mbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjRodHRwczovL3guY29tL2FpX2RhdGFiYXNlL3N0YXR1cy8yMTMwNjM0MjUwMTEwMDAxMTU3EgQaAggAGo8EEgIIABoAIgAqADIGCAISAnVzOgBCBAgCEABKAFoJCAESBXguY29tcgB6AIJA4AMIABAAGAAgACo_CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwaBWluZGV4Kh8KBnN0YXR1cxUAAAA_GghzdGF0dXNlcxoGdXBkYXRlKgwKBWxhcmdlFWjhGD8qDwoIbGFuZ3VhZ2UVaOEYPyoNCgZtb2RlbHMVaOEYPzI0aHR0cHM6Ly94LmNvbS9haV9kYXRhYmFzZS9zdGF0dXMvMjEzMDYzNDI1MDExMDAwMTE1NzpTQUlEQiBvbiBYOiAmcXVvdDvnoJTnqbbogIXjgonjgavjgojjgovjgajjgIFDbGF1ZGXjgarjganjga5BSeOBr-KAnOaXpeacrOiqnuOBpyAuLi5CugFBSURCICZtaWRkb3Q7IEBhaV9kYXRhYmFzZSAmbWlkZG90OyBEZWMgOS4g6KuW5paH77yaRXZhbHVhdGluZyBNdWx0aWxpbmd1YWwgU3ljb3BoYW5jeSBpbiBGcm9udGllciA8Yj5MYXJnZSBMYW5ndWFnZSBNb2RlbHM8L2I-IGFpLWRhdGEtYmFzZS5jb20vcGFwZXIvMjYxMi0xMzLigKYgYXJ4aXYub3JnL2Ficy8mbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "X · ai_database",
+      "read_more_link": "https://x.com/ai_database/status/2130634250110001157#:~:text=AIDB,Large%20Language%20Models%20ai%2Ddata%2Dbase.com%2Fpaper%2F2612%2D132%E2%80%A6%20arxiv.org%2Fabs%2F2612.13262"
+    },
+    {
+      "position": 9,
+      "title": "20の政策課題について、GPT-5.5とClaude Opus 4.8に計80 ...",
+      "link": "https://x.com/compassinai/status/2130788566989242658/photo/1",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/compassinai/status/2130788566989242658/photo/1&sa=U&ved=2ahUKEwiGtbDxwc2YAxVeRjABHaX0LMs4ChAWegQIKxAB&usg=AOvVaw00DZGAlmTDf0reuuojabqG",
+      "displayed_link": "5 likes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Large language models cite what they can find and read. Andres Algaba, Ines Costa Carrapico, Bert Verbruggen, Brecht Verbeken, Vincent Ginis. Arxiv ...",
+      "snippet_highlighted_words": [
+        "Large language models"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Large language models cite what they can find and read. Andres Algaba, Ines Costa Carrapico, Bert Verbruggen, Brecht Verbeken, Vincent Ginis. Arxiv ...",
+          "source_info_link": "https://x.com/compassinai/status/2130788566989242658/photo/1",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjxodHRwczovL3guY29tL2NvbXBhc3NpbmFpL3N0YXR1cy8yMTMwNzg4NTY2OTg5MjQyNjU4L3Bob3RvLzESBBoCCAAa8wMSABoAIgAqADIGCAISAnVzOgBCBAgCEABKAFoJCAESBXguY29tcgB6AIJAxgMIABAAGAAgACo_CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwaBWluZGV4Kh8KBnN0YXR1cxUAAAA_GghzdGF0dXNlcxoGdXBkYXRlKgwKBWxhcmdlFTu3XT8qDwoIbGFuZ3VhZ2UVO7ddPyoNCgZtb2RlbHMVO7ddPzI8aHR0cHM6Ly94LmNvbS9jb21wYXNzaW5haS9zdGF0dXMvMjEzMDc4ODU2Njk4OTI0MjY1OC9waG90by8xOkgyMOOBruaUv-etluiqsumhjOOBq-OBpOOBhOOBpuOAgUdQVC01LjXjgahDbGF1ZGUgT3B1cyA0LjjjgavoqIg4MOacrCAuLi5CowE8Yj5MYXJnZSBsYW5ndWFnZSBtb2RlbHM8L2I-IGNpdGUgd2hhdCB0aGV5IGNhbiBmaW5kIGFuZCByZWFkLiBBbmRyZXMgQWxnYWJhLCBJbmVzIENvc3RhIENhcnJhcGljbywgQmVydCBWZXJicnVnZ2VuLCBCcmVjaHQgVmVyYmVrZW4sIFZpbmNlbnQgR2luaXMuIEFyeGl2Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjxodHRwczovL3guY29tL2NvbXBhc3NpbmFpL3N0YXR1cy8yMTMwNzg4NTY2OTg5MjQyNjU4L3Bob3RvLzESBBoCCAAa8wMSABoAIgAqADIGCAISAnVzOgBCBAgCEABKAFoJCAESBXguY29tcgB6AIJAxgMIABAAGAAgACo_CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwaBWluZGV4Kh8KBnN0YXR1cxUAAAA_GghzdGF0dXNlcxoGdXBkYXRlKgwKBWxhcmdlFTu3XT8qDwoIbGFuZ3VhZ2UVO7ddPyoNCgZtb2RlbHMVO7ddPzI8aHR0cHM6Ly94LmNvbS9jb21wYXNzaW5haS9zdGF0dXMvMjEzMDc4ODU2Njk4OTI0MjY1OC9waG90by8xOkgyMOOBruaUv-etluiqsumhjOOBq-OBpOOBhOOBpuOAgUdQVC01LjXjgahDbGF1ZGUgT3B1cyA0LjjjgavoqIg4MOacrCAuLi5CowE8Yj5MYXJnZSBsYW5ndWFnZSBtb2RlbHM8L2I-IGNpdGUgd2hhdCB0aGV5IGNhbiBmaW5kIGFuZCByZWFkLiBBbmRyZXMgQWxnYWJhLCBJbmVzIENvc3RhIENhcnJhcGljbywgQmVydCBWZXJicnVnZ2VuLCBCcmVjaHQgVmVyYmVrZW4sIFZpbmNlbnQgR2luaXMuIEFyeGl2Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "X · compassinai",
+      "read_more_link": "https://x.com/compassinai/status/2130788566989242658/photo/1#:~:text=Large%20language%20models%20cite%20what,Brecht%20Verbeken%2C%20Vincent%20Ginis.%20Arxiv%3A2612.08965"
+    },
+    {
+      "position": 10,
+      "title": "100 million dollars of personal money. Zero venture capital ...",
+      "link": "https://x.com/Kisalay_/status/2125763974272561374/video/1",
+      "displayed_link": "2 likes",
+      "date": "2 weeks ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0x5H6LxyczslZEXS8TaEp6T5j4gMmrUnzm2T8uW6AjERiAJwhAP5BQw&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "... large language models are structurally awful at true forecasting because they suffer from hindsight bias. Trained on static web snapshots, they already know ...",
+      "duration": "0:32",
+      "about_this_result": {
+        "source": {
+          "description": "... large language models are structurally awful at true forecasting because they suffer from hindsight bias. Trained on static web snapshots, they already know ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjlodHRwczovL3guY29tL0tpc2FsYXlfL3N0YXR1cy8yMTI1NzYzOTc0MjcyNTYxMzc0L3ZpZGVvLzESFgoQCgQIMEgCCgQISEgCCgIIPxoCCAAaHxIAGgAiACoAMgA6AEIASgBaCQgBEgV4LmNvbXIAegAiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjlodHRwczovL3guY29tL0tpc2FsYXlfL3N0YXR1cy8yMTI1NzYzOTc0MjcyNTYxMzc0L3ZpZGVvLzESFgoQCgQIMEgCCgQISEgCCgIIPxoCCAAaHxIAGgAiACoAMgA6AEIASgBaCQgBEgV4LmNvbXIAegAiAhABSABYAGgA",
+      "source": "X · Kisalay_"
+    }
+  ],
+  "pagination": {
+    "current": 2,
+    "previous": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22Large+Language+Models%22&sca_esv=5d075511ddb09502&gl=us&hl=en&tbs=qdr:m&sxsrf=AKL5yDgqkuAKSSYiVZ9SDGGtr_XfB1Blyg:1797066362468&ei=eg4da4aQHN6MwbkPpemz2Qw&start=0&sa=N&filter=0&ved=2ahUKEwiGtbDxwc2YAxVeRjABHaX0LMs4ChDx0wN6BAgjEAI",
+    "next": "https://www.google.com/search?q=(site:x.com+OR+site:twitter.com)+inurl:status+%22Large+Language+Models%22&sca_esv=5d075511ddb09502&gl=us&hl=en&tbs=qdr:m&sxsrf=AKL5yDgqkuAKSSYiVZ9SDGGtr_XfB1Blyg:1797066362468&ei=eg4da4aQHN6MwbkPpemz2Qw&start=20&sa=N&filter=0&ved=2ahUKEwiGtbDxwc2YAxVeRjABHaX0LMs4ChDw0wN6BAgjEAg"
+  },
+  "serpapi_pagination": {
+    "current": 2,
+    "previous_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Large+Language+Models%22&start=0&tbs=qdr%3Am",
+    "previous": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Large+Language+Models%22&start=0&tbs=qdr%3Am",
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Large+Language+Models%22&start=20&tbs=qdr%3Am",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&filter=0&gl=us&google_domain=google.com&hl=en&q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Large+Language+Models%22&start=20&tbs=qdr%3Am"
+  }
+}

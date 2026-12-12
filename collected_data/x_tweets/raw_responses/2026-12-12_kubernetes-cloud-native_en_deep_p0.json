@@ -1,0 +1,32 @@
+{
+  "search_metadata": {
+    "id": "6b1d1d211318114dafff9925",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/snGJ2MaT1Q3V5IGdtF1m3Fa_QP8OxGFrT3iQBfd1bsU/6b1d1d211318114dafff9925.json",
+    "markdown_endpoint": "https://serpapi.com/searches/snGJ2MaT1Q3V5IGdtF1m3Fa_QP8OxGFrT3iQBfd1bsU/6b1d1d211318114dafff9925.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/snGJ2MaT1Q3V5IGdtF1m3Fa_QP8OxGFrT3iQBfd1bsU/6b1d1d211318114dafff9925.json_with_pixel_position",
+    "created_at": "2026-12-12 10:08:33 UTC",
+    "processed_at": "2026-12-12 10:08:33 UTC",
+    "google_url": "https://www.google.com/search?q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Kubernetes+DevOps%22+%28github+OR+SDK+OR+release+OR+benchmark%29&oq=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Kubernetes+DevOps%22+%28github+OR+SDK+OR+release+OR+benchmark%29&hl=en&gl=us&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/snGJ2MaT1Q3V5IGdtF1m3Fa_QP8OxGFrT3iQBfd1bsU/6b1d1d211318114dafff9925.html",
+    "total_time_taken": 13.75
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "(site:x.com OR site:twitter.com) inurl:status \"Kubernetes DevOps\" (github OR SDK OR release OR benchmark)",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "(site:x.com OR site:twitter.com) inurl:status \"Kubernetes DevOps\" (github OR SDK OR release OR benchmark)",
+    "total_results": 0,
+    "time_taken_displayed": 0.23,
+    "organic_results_state": "Fully empty",
+    "showing_results_for": "(site:x.com OR site:twitter.com) inurl:status Kubernetes DevOps (github OR SDK OR release OR benchmark)",
+    "spelling_fix": "(site:x.com OR site:twitter.com) inurl:status Kubernetes DevOps (github OR SDK OR release OR benchmark)"
+  },
+  "error": "Google hasn't returned any results for this query."
+}

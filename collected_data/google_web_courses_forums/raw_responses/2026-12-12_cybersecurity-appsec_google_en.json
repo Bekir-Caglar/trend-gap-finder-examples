@@ -1,0 +1,453 @@
+{
+  "search_metadata": {
+    "id": "6b1d1ca22588280f8854d53f",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/BKfWCCRD4CBs1iMlJ0kwd99hj5KQGjfB0ii303ivBYg/6b1d1ca22588280f8854d53f.json",
+    "markdown_endpoint": "https://serpapi.com/searches/BKfWCCRD4CBs1iMlJ0kwd99hj5KQGjfB0ii303ivBYg/6b1d1ca22588280f8854d53f.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/BKfWCCRD4CBs1iMlJ0kwd99hj5KQGjfB0ii303ivBYg/6b1d1ca22588280f8854d53f.json_with_pixel_position",
+    "created_at": "2026-12-12 10:06:26 UTC",
+    "processed_at": "2026-12-12 10:06:26 UTC",
+    "google_url": "https://www.google.com/search?q=%22Cybersecurity+vulnerability%22+tutorial&oq=%22Cybersecurity+vulnerability%22+tutorial&hl=en&gl=us&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/BKfWCCRD4CBs1iMlJ0kwd99hj5KQGjfB0ii303ivBYg/6b1d1ca22588280f8854d53f.html",
+    "total_time_taken": 0.37
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "\"Cybersecurity vulnerability\" tutorial",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "\"Cybersecurity vulnerability\" tutorial",
+    "total_results": 12300,
+    "time_taken_displayed": 0.21,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "What are the 5 C's of cybersecurity?",
+      "type": "ai_overview",
+      "page_token": "M0_JeXicHdBRbpswGABg7R7bax8bu7RUjRRNcmcgCIMw2MF-qRz_BFIToJSEro87StWnHWYH2Gkm7TvC9-uzO_bu75dLO8_j63q1WpbluhmGpquv7XBamdefvV1Z03V7Y93av_fx94Pd0POWPL5sSS44VR10ykFShy2XN_FUeMqzARkZ5bfiXYbMvS1GPPhqxw2XOkujYGIOJ6mnfYbiM0h4FgjOWURv5A_dCgpvqeTaIvxelPJOSb7UDk-qgijtYyEEdxq3qY1ypCsS6z5ObQdJhdNMoVkZoXvY3dGi58yK4KX0wLBdM0sxmmzn8L5qEOuCIZHag2rUPFS3-xCwOc2oDNvIHjGhLVxMBE6VmhaU56wnCwRBXgckMVVHJB-OuWgzRoXHTxZJAYt241bJANlS-wVqWVmNjwXOF3gmBSxXB3vZeFf_PzdPh9O8Hqeh-W2n2sw1PJn5j_v29eMfyAWJAQ",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=M0_JeXicHdBRbpswGABg7R7bax8bu7RUjRRNcmcgCIMw2MF-qRz_BFIToJSEro87StWnHWYH2Gkm7TvC9-uzO_bu75dLO8_j63q1WpbluhmGpquv7XBamdefvV1Z03V7Y93av_fx94Pd0POWPL5sSS44VR10ykFShy2XN_FUeMqzARkZ5bfiXYbMvS1GPPhqxw2XOkujYGIOJ6mnfYbiM0h4FgjOWURv5A_dCgpvqeTaIvxelPJOSb7UDk-qgijtYyEEdxq3qY1ypCsS6z5ObQdJhdNMoVkZoXvY3dGi58yK4KX0wLBdM0sxmmzn8L5qEOuCIZHag2rUPFS3-xCwOc2oDNvIHjGhLVxMBE6VmhaU56wnCwRBXgckMVVHJB-OuWgzRoXHTxZJAYt241bJANlS-wVqWVmNjwXOF3gmBSxXB3vZeFf_PzdPh9O8Hqeh-W2n2sw1PJn5j_v29eMfyAWJAQ",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVFqRXhUVlZTZEVadmJIWk5WVEJHZUZsWVZHeDBWMTlZVVRWNGRHRlZTWEJEUW5nMlVURm1SM2xwYUdST1QyaGhWMkU1WVdwVE1taDFWWFYzWjJWYVRHeEpjek5DVm1WaE5WQmxZMDlZUzNSaFIxZE9SR1JQU25BemR4SVhiMmgzWkdFMlJFaEVVREp3Y0hSUlVIaFFTMmw1UVZVYUlrRklUakJGTjBjMlkySXlkblppUlVGU0xXMXBjWEZaTm1weFJHRTBWWEZaTFhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTlNTYTVNU2kwcVRrMHVMY29zcVZRb0s4M0pTeTFLVE1yTUFmRktTa3Z5aXpJVGN3UVlhbk9xQmUwQiIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIDUgQydzIG9mIGN5YmVyc2VjdXJpdHk/IiwibGsiOiJHaU4zYUdGMElHRnlaU0IwYUdVZ05TQmpKM01nYjJZZ1kzbGlaWEp6WldOMWNtbDBlUSIsImJzIjoiYzVYT1BRdkNRQXdHWUZ3ekNlcHlVMEJMSjZFOWNPNVFISjBFblJ5dVI3UUhfZUp5dmRKX3J5ME9yZWpnRkhoNWtyeHdndDAxVnc2VkpYUTU0UUhUa0xHLW8tNHpza3k2dGNiMWlRekV0cHM3X2NYQkRlVHNuS3NiaktNNVF0OFdGVm1WbWNJNFE1eklVQVJUaUw4a1BDRC1hTXVPbXJISGxQWllxa285cUtUS0pWS0txUHR6Q2Zhd0hoOFp4dlJ5UkQtTTg2dnBScXk2ZDY0OURibjJ6TXZGRXciLCJpZCI6ImZjX29od2RhNkRIRFAycHB0UVB4UEtpeUFVXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVFqRXhUVlZTZEVadmJIWk5WVEJHZUZsWVZHeDBWMTlZVVRWNGRHRlZTWEJEUW5nMlVURm1SM2xwYUdST1QyaGhWMkU1WVdwVE1taDFWWFYzWjJWYVRHeEpjek5DVm1WaE5WQmxZMDlZUzNSaFIxZE9SR1JQU25BemR4SVhiMmgzWkdFMlJFaEVVREp3Y0hSUlVIaFFTMmw1UVZVYUlrRklUakJGTjBjMlkySXlkblppUlVGU0xXMXBjWEZaTm1weFJHRTBWWEZaTFhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTlNTYTVNU2kwcVRrMHVMY29zcVZRb0s4M0pTeTFLVE1yTUFmRktTa3Z5aXpJVGN3UVlhbk9xQmUwQiIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIDUgQydzIG9mIGN5YmVyc2VjdXJpdHk%2FIiwibGsiOiJHaU4zYUdGMElHRnlaU0IwYUdVZ05TQmpKM01nYjJZZ1kzbGlaWEp6WldOMWNtbDBlUSIsImJzIjoiYzVYT1BRdkNRQXdHWUZ3ekNlcHlVMEJMSjZFOWNPNVFISjBFblJ5dVI3UUhfZUp5dmRKX3J5ME9yZWpnRkhoNWtyeHdndDAxVnc2VkpYUTU0UUhUa0xHLW8tNHpza3k2dGNiMWlRekV0cHM3X2NYQkRlVHNuS3NiaktNNVF0OFdGVm1WbWNJNFE1eklVQVJUaUw4a1BDRC1hTXVPbXJISGxQWllxa285cUtUS0pWS0txUHR6Q2Zhd0hoOFp4dlJ5UkQtTTg2dnBScXk2ZDY0OURibjJ6TXZGRXciLCJpZCI6ImZjX29od2RhNkRIRFAycHB0UVB4UEtpeUFVXzIifQ%3D%3D"
+    },
+    {
+      "question": "What are the top 10 cybersecurity vulnerabilities?",
+      "type": "ai_overview",
+      "page_token": "1vhDTHicHdA7btswAIBh9B7tmjGu40iFDRgBlIiSElMCKZF6LAEfergkJTVmTbljjhJ06mF6gJ4mQad_-ab_9bc-jurfp_Ng7XzarVbOuet-mnrdXovJrNjpMoqVYFpzJtTO_-av7zqxD38mwf2PJEAEh7WWuqTbDJt-zX_JqDbICSA9qsCMRpoVNzIRit4LkMakoJ2g-AgLCiRQXl0OTxnZKl6mPolx0MbDAzeP2aGQt5A2J1TikyiXDyun4iG5LdQCpUkvnBCLNbwcaBNnZHF5mVg2yg5TvbTG2xTR7HNKHFdrxMc5YyB94pENYQWqnE7rtMAVPn6k3OZMz1N9s_1OAPCzyAsEaHA4yDOLpaqLJsxDjOAYOAkAakFwYJUOKJ6OiAwZDMkGf7WP0NiYVcrlVX-BAHos9HBulpyUiYdGHTXuqhPn_ebq_8_9c2fsbn6Z-j_ipWW2lc_M_lVfPr-9A6tQiu4",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=1vhDTHicHdA7btswAIBh9B7tmjGu40iFDRgBlIiSElMCKZF6LAEfergkJTVmTbljjhJ06mF6gJ4mQad_-ab_9bc-jurfp_Ng7XzarVbOuet-mnrdXovJrNjpMoqVYFpzJtTO_-av7zqxD38mwf2PJEAEh7WWuqTbDJt-zX_JqDbICSA9qsCMRpoVNzIRit4LkMakoJ2g-AgLCiRQXl0OTxnZKl6mPolx0MbDAzeP2aGQt5A2J1TikyiXDyun4iG5LdQCpUkvnBCLNbwcaBNnZHF5mVg2yg5TvbTG2xTR7HNKHFdrxMc5YyB94pENYQWqnE7rtMAVPn6k3OZMz1N9s_1OAPCzyAsEaHA4yDOLpaqLJsxDjOAYOAkAakFwYJUOKJ6OiAwZDMkGf7WP0NiYVcrlVX-BAHos9HBulpyUiYdGHTXuqhPn_ebq_8_9c2fsbn6Z-j_ipWW2lc_M_lVfPr-9A6tQiu4",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVFqRXhUVlZTZEVadmJIWk5WVEJHZUZsWVZHeDBWMTlZVVRWNGRHRlZTWEJEUW5nMlVURm1SM2xwYUdST1QyaGhWMkU1WVdwVE1taDFWWFYzWjJWYVRHeEpjek5DVm1WaE5WQmxZMDlZUzNSaFIxZE9SR1JQU25BemR4SVhiMmgzWkdFMlJFaEVVREp3Y0hSUlVIaFFTMmw1UVZVYUlrRklUakJGTjBjMlkySXlkblppUlVGU0xXMXBjWEZaTm1weFJHRTBWWEZaTFhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTlNTYTVNU2kwcVRrMHVMY29zcVZRb0s4M0pTeTFLVE1yTUFmRktTa3Z5aXpJVGN3UVlhbk9xQmUwQiIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIHRvcCAxMCBjeWJlcnNlY3VyaXR5IHZ1bG5lcmFiaWxpdGllcz8iLCJsayI6IkdpVjBiM0FnTVRBZ1kzbGlaWElnYzJWamRYSnBkSGtnZG5Wc2JtVnlZV0pwYkdsMGFXVnoiLCJicyI6ImM1WE9QUXZDUUF3R1lGd3pDZXB5VTBCTEo2RTljTzVRSEowRW5SeXVSN1FIX2VKeXZkSl9yeTBPcmVqZ0ZIaDVrcnh3Z3QwMVZ3NlZKWFE1NFFIVGtMRy1vLTR6c2t5NnRjYjFpUXpFdHBzN19jWEJEZVRzbktzYmpLTTVRdDhXRlZtVm1jSTRRNXpJVUFSVGlMOGtQQ0QtYU11T21ySEhsUFpZcWtvOXFLVEtKVktLcVB0ekNmYXdIaDhaeHZSeVJELU04NnZwUnF5NmQ2NDlEYm4yek12RkV3IiwiaWQiOiJmY19vaHdkYTZESERQMnBwdFFQeFBLaXlBVV8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVFqRXhUVlZTZEVadmJIWk5WVEJHZUZsWVZHeDBWMTlZVVRWNGRHRlZTWEJEUW5nMlVURm1SM2xwYUdST1QyaGhWMkU1WVdwVE1taDFWWFYzWjJWYVRHeEpjek5DVm1WaE5WQmxZMDlZUzNSaFIxZE9SR1JQU25BemR4SVhiMmgzWkdFMlJFaEVVREp3Y0hSUlVIaFFTMmw1UVZVYUlrRklUakJGTjBjMlkySXlkblppUlVGU0xXMXBjWEZaTm1weFJHRTBWWEZaTFhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTlNTYTVNU2kwcVRrMHVMY29zcVZRb0s4M0pTeTFLVE1yTUFmRktTa3Z5aXpJVGN3UVlhbk9xQmUwQiIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIHRvcCAxMCBjeWJlcnNlY3VyaXR5IHZ1bG5lcmFiaWxpdGllcz8iLCJsayI6IkdpVjBiM0FnTVRBZ1kzbGlaWElnYzJWamRYSnBkSGtnZG5Wc2JtVnlZV0pwYkdsMGFXVnoiLCJicyI6ImM1WE9QUXZDUUF3R1lGd3pDZXB5VTBCTEo2RTljTzVRSEowRW5SeXVSN1FIX2VKeXZkSl9yeTBPcmVqZ0ZIaDVrcnh3Z3QwMVZ3NlZKWFE1NFFIVGtMRy1vLTR6c2t5NnRjYjFpUXpFdHBzN19jWEJEZVRzbktzYmpLTTVRdDhXRlZtVm1jSTRRNXpJVUFSVGlMOGtQQ0QtYU11T21ySEhsUFpZcWtvOXFLVEtKVktLcVB0ekNmYXdIaDhaeHZSeVJELU04NnZwUnF5NmQ2NDlEYm4yek12RkV3IiwiaWQiOiJmY19vaHdkYTZESERQMnBwdFFQeFBLaXlBVV8yIn0%3D"
+    },
+    {
+      "question": "What are the 5 steps of vulnerability management?",
+      "type": "ai_overview",
+      "page_token": "NIiZbXicHdBdbpswAMBx7R7bax8bHJZsjRRN8mIXMTA1_uDjpXJtEhIbSBMKpI87wo4w7WmH2QF6mkZ7_0s_6f_zj9u39u3Dr7rvj-fVbDaO4-2u63auutVdM1PnS6tnWjn3pLRdLb8swbetXqNBw-8nDalIUeGMy4T5wayMCYctEZMg4o5Tb6HMK-RFflzGAQbEA6JE5UU5GDG7SKpsOlDpGBFYMYEvuZc2BghAG1KqDfFZW0cC1zBjYGAtHpSEBwPwMwuKnsgwMPMyK7IaRFnfEXT1fQoSGd4XV5_bhY3FtOS2f9DXXvphwfOQJnz3KpH1Km7OhdVA2K-Tnk_7SMIhBwhkgaTUN93TId2U1hEuSJAg18m8fGBW-OK-DFFtBhUYW_ASMZTSuIWjwZhWGEYqd1Cm3Z6KOomR8FMevnAg9wyRTZTdvRAUfs4EDoUdPWVdw-fps6A3Wz2s_Zv_r9eP26ZfHU_d7q8-VaqvzKPq_9lPH3-_A20akkg",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=NIiZbXicHdBdbpswAMBx7R7bax8bHJZsjRRN8mIXMTA1_uDjpXJtEhIbSBMKpI87wo4w7WmH2QF6mkZ7_0s_6f_zj9u39u3Dr7rvj-fVbDaO4-2u63auutVdM1PnS6tnWjn3pLRdLb8swbetXqNBw-8nDalIUeGMy4T5wayMCYctEZMg4o5Tb6HMK-RFflzGAQbEA6JE5UU5GDG7SKpsOlDpGBFYMYEvuZc2BghAG1KqDfFZW0cC1zBjYGAtHpSEBwPwMwuKnsgwMPMyK7IaRFnfEXT1fQoSGd4XV5_bhY3FtOS2f9DXXvphwfOQJnz3KpH1Km7OhdVA2K-Tnk_7SMIhBwhkgaTUN93TId2U1hEuSJAg18m8fGBW-OK-DFFtBhUYW_ASMZTSuIWjwZhWGEYqd1Cm3Z6KOomR8FMevnAg9wyRTZTdvRAUfs4EDoUdPWVdw-fps6A3Wz2s_Zv_r9eP26ZfHU_d7q8-VaqvzKPq_9lPH3-_A20akkg",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVFqRXhUVlZTZEVadmJIWk5WVEJHZUZsWVZHeDBWMTlZVVRWNGRHRlZTWEJEUW5nMlVURm1SM2xwYUdST1QyaGhWMkU1WVdwVE1taDFWWFYzWjJWYVRHeEpjek5DVm1WaE5WQmxZMDlZUzNSaFIxZE9SR1JQU25BemR4SVhiMmgzWkdFMlJFaEVVREp3Y0hSUlVIaFFTMmw1UVZVYUlrRklUakJGTjBjMlkySXlkblppUlVGU0xXMXBjWEZaTm1weFJHRTBWWEZaTFhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTlNTYTVNU2kwcVRrMHVMY29zcVZRb0s4M0pTeTFLVE1yTUFmRktTa3Z5aXpJVGN3UVlhbk9xQmUwQiIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIDUgc3RlcHMgb2YgdnVsbmVyYWJpbGl0eSBtYW5hZ2VtZW50PyIsImxrIjoiR2pCM2FHRjBJR0Z5WlNCMGFHVWdOU0J6ZEdWd2N5QnZaaUIyZFd4dVpYSmhZbWxzYVhSNUlHMWhibUZuWlcxbGJuUSIsImJzIjoiYzVYT1BRdkNRQXdHWUZ3ekNlcHlVMEJMSjZFOWNPNVFISjBFblJ5dVI3UUhfZUp5dmRKX3J5ME9yZWpnRkhoNWtyeHdndDAxVnc2VkpYUTU0UUhUa0xHLW8tNHpza3k2dGNiMWlRekV0cHM3X2NYQkRlVHNuS3NiaktNNVF0OFdGVm1WbWNJNFE1eklVQVJUaUw4a1BDRC1hTXVPbXJISGxQWllxa285cUtUS0pWS0txUHR6Q2Zhd0hoOFp4dlJ5UkQtTTg2dnBScXk2ZDY0OURibjJ6TXZGRXciLCJpZCI6ImZjX29od2RhNkRIRFAycHB0UVB4UEtpeUFVXzIifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVFqRXhUVlZTZEVadmJIWk5WVEJHZUZsWVZHeDBWMTlZVVRWNGRHRlZTWEJEUW5nMlVURm1SM2xwYUdST1QyaGhWMkU1WVdwVE1taDFWWFYzWjJWYVRHeEpjek5DVm1WaE5WQmxZMDlZUzNSaFIxZE9SR1JQU25BemR4SVhiMmgzWkdFMlJFaEVVREp3Y0hSUlVIaFFTMmw1UVZVYUlrRklUakJGTjBjMlkySXlkblppUlVGU0xXMXBjWEZaTm1weFJHRTBWWEZaTFhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTlNTYTVNU2kwcVRrMHVMY29zcVZRb0s4M0pTeTFLVE1yTUFmRktTa3Z5aXpJVGN3UVlhbk9xQmUwQiIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIDUgc3RlcHMgb2YgdnVsbmVyYWJpbGl0eSBtYW5hZ2VtZW50PyIsImxrIjoiR2pCM2FHRjBJR0Z5WlNCMGFHVWdOU0J6ZEdWd2N5QnZaaUIyZFd4dVpYSmhZbWxzYVhSNUlHMWhibUZuWlcxbGJuUSIsImJzIjoiYzVYT1BRdkNRQXdHWUZ3ekNlcHlVMEJMSjZFOWNPNVFISjBFblJ5dVI3UUhfZUp5dmRKX3J5ME9yZWpnRkhoNWtyeHdndDAxVnc2VkpYUTU0UUhUa0xHLW8tNHpza3k2dGNiMWlRekV0cHM3X2NYQkRlVHNuS3NiaktNNVF0OFdGVm1WbWNJNFE1eklVQVJUaUw4a1BDRC1hTXVPbXJISGxQWllxa285cUtUS0pWS0txUHR6Q2Zhd0hoOFp4dlJ5UkQtTTg2dnBScXk2ZDY0OURibjJ6TXZGRXciLCJpZCI6ImZjX29od2RhNkRIRFAycHB0UVB4UEtpeUFVXzIifQ%3D%3D"
+    },
+    {
+      "question": "What is CVE vs CVSs?",
+      "type": "ai_overview",
+      "page_token": "he6MuXicHdBLUsIwAADQ8R66ZQm0ULTMMI6RJlAlSGg-ZMOUNFBI-oFWC1uP4rjyMB7A0-h4gLd57592n5ufK5HWdVkNO52madq7othZ3VZF1omrS646KrZ2EyszHNwOnPutGgVVAx6LBiwoCVY2sZw3TpLD7izwptyuvDhLkbYw4oyRhNlKHlQf98I5ZT6n3Bcr565WEW1YlrwqFJ6wk3oaSaCpcZSAguYAaAbjpSi9DToLPaHnTWS6Kl_1MZ-6skvG3LAwMjOXmvAZT0ojETvO6dTZZBZJmlYEEUe5_vLPePJgQzkmLzHyuBLsKGGxhK5fJC5JsSFTAh8uagK6lIE-DepSU8jQPgTLoN-QKJlQUc6Ei5-YJWMaYDwPZKlFaBcR6OGedBiCeWur3ka91v_YaL3N6mF5KnZf6qTjWifruP42N9cfv6PXfeA",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=he6MuXicHdBLUsIwAADQ8R66ZQm0ULTMMI6RJlAlSGg-ZMOUNFBI-oFWC1uP4rjyMB7A0-h4gLd57592n5ufK5HWdVkNO52madq7othZ3VZF1omrS646KrZ2EyszHNwOnPutGgVVAx6LBiwoCVY2sZw3TpLD7izwptyuvDhLkbYw4oyRhNlKHlQf98I5ZT6n3Bcr565WEW1YlrwqFJ6wk3oaSaCpcZSAguYAaAbjpSi9DToLPaHnTWS6Kl_1MZ-6skvG3LAwMjOXmvAZT0ojETvO6dTZZBZJmlYEEUe5_vLPePJgQzkmLzHyuBLsKGGxhK5fJC5JsSFTAh8uagK6lIE-DepSU8jQPgTLoN-QKJlQUc6Ei5-YJWMaYDwPZKlFaBcR6OGedBiCeWur3ka91v_YaL3N6mF5KnZf6qTjWifruP42N9cfv6PXfeA",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVFqRXhUVlZTZEVadmJIWk5WVEJHZUZsWVZHeDBWMTlZVVRWNGRHRlZTWEJEUW5nMlVURm1SM2xwYUdST1QyaGhWMkU1WVdwVE1taDFWWFYzWjJWYVRHeEpjek5DVm1WaE5WQmxZMDlZUzNSaFIxZE9SR1JQU25BemR4SVhiMmgzWkdFMlJFaEVVREp3Y0hSUlVIaFFTMmw1UVZVYUlrRklUakJGTjBjMlkySXlkblppUlVGU0xXMXBjWEZaTm1weFJHRTBWWEZaTFhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTlNTYTVNU2kwcVRrMHVMY29zcVZRb0s4M0pTeTFLVE1yTUFmRktTa3Z5aXpJVGN3UVlhbk9xQmUwQiIsInF1ZXN0aW9uIjoiV2hhdCBpcyBDVkUgdnMgQ1ZTcz8iLCJsayI6ImM1TVNMczlJTEZISUxGWklMa3RWS0FOUnhjVUEiLCJicyI6ImM1WE9QUXZDUUF3R1lGd3pDZXB5VTBCTEo2RTljTzVRSEowRW5SeXVSN1FIX2VKeXZkSl9yeTBPcmVqZ0ZIaDVrcnh3Z3QwMVZ3NlZKWFE1NFFIVGtMRy1vLTR6c2t5NnRjYjFpUXpFdHBzN19jWEJEZVRzbktzYmpLTTVRdDhXRlZtVm1jSTRRNXpJVUFSVGlMOGtQQ0QtYU11T21ySEhsUFpZcWtvOXFLVEtKVktLcVB0ekNmYXdIaDhaeHZSeVJELU04NnZwUnF5NmQ2NDlEYm4yek12RkV3IiwiaWQiOiJmY19vaHdkYTZESERQMnBwdFFQeFBLaXlBVV8yIn0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVFqRXhUVlZTZEVadmJIWk5WVEJHZUZsWVZHeDBWMTlZVVRWNGRHRlZTWEJEUW5nMlVURm1SM2xwYUdST1QyaGhWMkU1WVdwVE1taDFWWFYzWjJWYVRHeEpjek5DVm1WaE5WQmxZMDlZUzNSaFIxZE9SR1JQU25BemR4SVhiMmgzWkdFMlJFaEVVREp3Y0hSUlVIaFFTMmw1UVZVYUlrRklUakJGTjBjMlkySXlkblppUlVGU0xXMXBjWEZaTm1weFJHRTBWWEZaTFhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6ImMtTlNTYTVNU2kwcVRrMHVMY29zcVZRb0s4M0pTeTFLVE1yTUFmRktTa3Z5aXpJVGN3UVlhbk9xQmUwQiIsInF1ZXN0aW9uIjoiV2hhdCBpcyBDVkUgdnMgQ1ZTcz8iLCJsayI6ImM1TVNMczlJTEZISUxGWklMa3RWS0FOUnhjVUEiLCJicyI6ImM1WE9QUXZDUUF3R1lGd3pDZXB5VTBCTEo2RTljTzVRSEowRW5SeXVSN1FIX2VKeXZkSl9yeTBPcmVqZ0ZIaDVrcnh3Z3QwMVZ3NlZKWFE1NFFIVGtMRy1vLTR6c2t5NnRjYjFpUXpFdHBzN19jWEJEZVRzbktzYmpLTTVRdDhXRlZtVm1jSTRRNXpJVUFSVGlMOGtQQ0QtYU11T21ySEhsUFpZcWtvOXFLVEtKVktLcVB0ekNmYXdIaDhaeHZSeVJELU04NnZwUnF5NmQ2NDlEYm4yek12RkV3IiwiaWQiOiJmY19vaHdkYTZESERQMnBwdFFQeFBLaXlBVV8yIn0%3D"
+    }
+  ],
+  "ai_overview": {
+    "page_token": "CLuD7nicjVFLbtswEAV6jnZZbpLY-vgPEAVlOXZsxbbiOLG9MWiKllhRokzSkphlj1J01cP0AD1NhbQH6OLhYeY9zBvMfPvBWZ7-_rBKtC7UqN2uqqoVCxFz2iIia2NlctI-C64kSb4ocZWEsgiSRIqMgpjDqwIJhzQHf7V_SkucgCmhC4iCFqAMiqSKcM-f-WunKHS4rtcLZtAWvM-Hx3OmRxmO-O2RRSPPmWsT3R6bhhjRCFzgZ8cZmxOVipKrZNrclFeeU4lPjDdVo97oqxaSYQ4yLgW0cF8SvbGo8fPl5vV5-2iHSsTlrlfuBz6ST9NN3Su5UPqMzm7vkOCH4KtzcIR36ScTk42lG3WXw0tZ26cyFVa5mnUW6Utdqd2kozb62Xe8zRgPivtqhQ8Bm67K-dNULM_yLWXJWk5e9nUQDKbmTpGDJUiU4Nxha2Oe99PUTifbuF-_b6pgIdFqWuz4wSCQSQLHCHVitAzRK0IYeRWaxx5aoAYNBw0HwkPhbI9CP24gUIiAIvhIVQk7NiFud3gaurblUrcPslibAg4toHIJbUCwprGQBiqKm3fe2ZYNSho150q2i0nFYrFg9dvA2aN6N-QP6WS23XTH92nY7cRh49TQ_i9rq8V-EkmbtOiI9a_008fvfwAoh9UU",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=CLuD7nicjVFLbtswEAV6jnZZbpLY-vgPEAVlOXZsxbbiOLG9MWiKllhRokzSkphlj1J01cP0AD1NhbQH6OLhYeY9zBvMfPvBWZ7-_rBKtC7UqN2uqqoVCxFz2iIia2NlctI-C64kSb4ocZWEsgiSRIqMgpjDqwIJhzQHf7V_SkucgCmhC4iCFqAMiqSKcM-f-WunKHS4rtcLZtAWvM-Hx3OmRxmO-O2RRSPPmWsT3R6bhhjRCFzgZ8cZmxOVipKrZNrclFeeU4lPjDdVo97oqxaSYQ4yLgW0cF8SvbGo8fPl5vV5-2iHSsTlrlfuBz6ST9NN3Su5UPqMzm7vkOCH4KtzcIR36ScTk42lG3WXw0tZ26cyFVa5mnUW6Utdqd2kozb62Xe8zRgPivtqhQ8Bm67K-dNULM_yLWXJWk5e9nUQDKbmTpGDJUiU4Nxha2Oe99PUTifbuF-_b6pgIdFqWuz4wSCQSQLHCHVitAzRK0IYeRWaxx5aoAYNBw0HwkPhbI9CP24gUIiAIvhIVQk7NiFud3gaurblUrcPslibAg4toHIJbUCwprGQBiqKm3fe2ZYNSho150q2i0nFYrFg9dvA2aN6N-QP6WS23XTH92nY7cRh49TQ_i9rq8V-EkmbtOiI9a_008fvfwAoh9UU"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "A Guide to Vulnerability Management",
+      "link": "https://orca.security/resources/blog/what-is-vulnerability-management/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://orca.security/resources/blog/what-is-vulnerability-management/&sa=U&ved=2ahUKEwigoKixz82YAxX9lIkEHUS5CFkQFnoECCYQAQ&usg=AOvVaw0MkDOns6v--jA5qxUux7yD",
+      "displayed_link": "https://orca.security › resources › blog › what-is-vulner...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAbFBMVEUAgP8AfP8AeP8Ad_8Aev8Afv-CtP_G3P_X5_-XwP83kP8Adf8Vhf9kpP____9an_9uqf9Il__g7f_1-v8AbP_U5f-It_8niv-ix_9ClP_N4f_C2__5_P_k7_8AcP-QvP-exf-xz_93rv98sf_NYbd0AAAA40lEQVR4AbWSBRLDMAwEU0lBJRfmcv__xoLtMgz2BjVrC07y_q8FMZP4nxBREEZRGCf6hhdpmCUwihJ6ZpIDSApYBfr0r9QKqJvW0Y7uzO8xMIB4hFN5r0sTMHaXr_PSwpXeYQFEawzkkcaW5tevsllHQJrxJdCtgTtykKt9BxxcSHYedlDrXQnE4qL2qehPyKvg8DWt7C6zpLmhOhg4yM280oyy0fso480FjqwJq2aunfl6ty9_tS95WJtk6yfjC3na9P5xZcXrQssq6y2aevFe5DPHbVVNca8fr0hY1R3YX3UCH-cSxR5eatkAAAAASUVORK5CYII.png",
+      "date": "May 27, 2025",
+      "snippet": "A branch of cybersecurity, vulnerability management focuses on identifying, evaluating, and remediating flaws in an organization's IT ...",
+      "snippet_highlighted_words": [
+        "cybersecurity, vulnerability"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "A branch of cybersecurity, vulnerability management focuses on identifying, evaluating, and remediating flaws in an organization's IT ...",
+          "source_info_link": "https://orca.security/resources/blog/what-is-vulnerability-management/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAbFBMVEUAgP8AfP8AeP8Ad_8Aev8Afv-CtP_G3P_X5_-XwP83kP8Adf8Vhf9kpP____9an_9uqf9Il__g7f_1-v8AbP_U5f-It_8niv-ix_9ClP_N4f_C2__5_P_k7_8AcP-QvP-exf-xz_93rv98sf_NYbd0AAAA40lEQVR4AbWSBRLDMAwEU0lBJRfmcv__xoLtMgz2BjVrC07y_q8FMZP4nxBREEZRGCf6hhdpmCUwihJ6ZpIDSApYBfr0r9QKqJvW0Y7uzO8xMIB4hFN5r0sTMHaXr_PSwpXeYQFEawzkkcaW5tevsllHQJrxJdCtgTtykKt9BxxcSHYedlDrXQnE4qL2qehPyKvg8DWt7C6zpLmhOhg4yM280oyy0fso480FjqwJq2aunfl6ty9_tS95WJtk6yfjC3na9P5xZcXrQssq6y2aevFe5DPHbVVNca8fr0hY1R3YX3UCH-cSxR5eatkAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkZodHRwczovL29yY2Euc2VjdXJpdHkvcmVzb3VyY2VzL2Jsb2cvd2hhdC1pcy12dWxuZXJhYmlsaXR5LW1hbmFnZW1lbnQvEgQaAggAGroDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAlAMIABAAGAAgACoUCg1jeWJlcnNlY3VyaXR5FZVZHz8qFAoNdnVsbmVyYWJpbGl0eRW91GpAKj4KCHR1dG9yaWFsFQAAAAAaBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFscxoLd2Fsa3Rocm91Z2gaBmNvdXJzZTJGaHR0cHM6Ly9vcmNhLnNlY3VyaXR5L3Jlc291cmNlcy9ibG9nL3doYXQtaXMtdnVsbmVyYWJpbGl0eS1tYW5hZ2VtZW50Lzo6QSA8Yj5HdWlkZTwvYj4gdG8gVnVsbmVyYWJpbGl0eSBNYW5hZ2VtZW50IC0gT3JjYSBTZWN1cml0eUKZAUEgYnJhbmNoIG9mIDxiPmN5YmVyc2VjdXJpdHksIHZ1bG5lcmFiaWxpdHk8L2I-IG1hbmFnZW1lbnQgZm9jdXNlcyBvbiBpZGVudGlmeWluZywgZXZhbHVhdGluZywgYW5kIHJlbWVkaWF0aW5nIGZsYXdzIGluIGFuIG9yZ2FuaXphdGlvbiYjMzk7cyBJVCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkZodHRwczovL29yY2Euc2VjdXJpdHkvcmVzb3VyY2VzL2Jsb2cvd2hhdC1pcy12dWxuZXJhYmlsaXR5LW1hbmFnZW1lbnQvEgQaAggAGroDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAlAMIABAAGAAgACoUCg1jeWJlcnNlY3VyaXR5FZVZHz8qFAoNdnVsbmVyYWJpbGl0eRW91GpAKj4KCHR1dG9yaWFsFQAAAAAaBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFscxoLd2Fsa3Rocm91Z2gaBmNvdXJzZTJGaHR0cHM6Ly9vcmNhLnNlY3VyaXR5L3Jlc291cmNlcy9ibG9nL3doYXQtaXMtdnVsbmVyYWJpbGl0eS1tYW5hZ2VtZW50Lzo6QSA8Yj5HdWlkZTwvYj4gdG8gVnVsbmVyYWJpbGl0eSBNYW5hZ2VtZW50IC0gT3JjYSBTZWN1cml0eUKZAUEgYnJhbmNoIG9mIDxiPmN5YmVyc2VjdXJpdHksIHZ1bG5lcmFiaWxpdHk8L2I-IG1hbmFnZW1lbnQgZm9jdXNlcyBvbiBpZGVudGlmeWluZywgZXZhbHVhdGluZywgYW5kIHJlbWVkaWF0aW5nIGZsYXdzIGluIGFuIG9yZ2FuaXphdGlvbiYjMzk7cyBJVCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "Orca Security",
+      "read_more_link": "https://orca.security/resources/blog/what-is-vulnerability-management/#:~:text=A%20branch%20of%20cybersecurity%2C%20vulnerability,organization's%20IT%20systems%20and%20infrastructure."
+    },
+    {
+      "position": 2,
+      "title": "Vulnerability Remediation: Step-by-Step Guide",
+      "link": "https://www.sentinelone.com/cybersecurity-101/cybersecurity/vulnerability-remediation/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.sentinelone.com/cybersecurity-101/cybersecurity/vulnerability-remediation/&sa=U&ved=2ahUKEwigoKixz82YAxX9lIkEHUS5CFkQFnoECCAQAQ&usg=AOvVaw3VeqsTTMDizkEuy1pzmRZN",
+      "displayed_link": "https://www.sentinelone.com › ... › Cybersecurity",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVhAP9bAP9RAP-DTv_h1f_w6f-TaP9PAP_____u5v9nFf_07__q4f95Pf_38_-lg_-Va_-cdv99RP9IAP_Erv9kCP-gfP9qHP_Nu__Kt_9uJ_-1m__cz__59v9_SP945ZdBAAAAq0lEQVR4AcXQVQLEIAwEUILX3eX-x1xC1ip8d-p9FRj2dIBzCJKQSt8yGCGtS6TNhTkRMT9yTJSkxNm_Qob38oKbMsKz6ohIhrsz5BPWtjCNbjtkXiY9HP7pbuH_3jz8hHh0hsz4zUR51xJP80k6nBqPPS-nd6FOtOduWngj0v48FerNkbyZp2eOdEI2KItJV3_Y9mO5nHp7t3g06u2eiHmptoIDuw9wAPZwXkc3CKTi5HmYAAAAAElFTkSuQmCC.png",
+      "date": "Jun 2, 2025",
+      "snippet": "A vulnerability remediation program helps you identify, analyze, prioritize, and eliminate security weaknesses before cyber attackers could ...",
+      "about_this_result": {
+        "source": {
+          "description": "A vulnerability remediation program helps you identify, analyze, prioritize, and eliminate security weaknesses before cyber attackers could ...",
+          "source_info_link": "https://www.sentinelone.com/cybersecurity-101/cybersecurity/vulnerability-remediation/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVhAP9bAP9RAP-DTv_h1f_w6f-TaP9PAP_____u5v9nFf_07__q4f95Pf_38_-lg_-Va_-cdv99RP9IAP_Erv9kCP-gfP9qHP_Nu__Kt_9uJ_-1m__cz__59v9_SP945ZdBAAAAq0lEQVR4AcXQVQLEIAwEUILX3eX-x1xC1ip8d-p9FRj2dIBzCJKQSt8yGCGtS6TNhTkRMT9yTJSkxNm_Qob38oKbMsKz6ohIhrsz5BPWtjCNbjtkXiY9HP7pbuH_3jz8hHh0hsz4zUR51xJP80k6nBqPPS-nd6FOtOduWngj0v48FerNkbyZp2eOdEI2KItJV3_Y9mO5nHp7t3g06u2eiHmptoIDuw9wAPZwXkc3CKTi5HmYAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ClZodHRwczovL3d3dy5zZW50aW5lbG9uZS5jb20vY3liZXJzZWN1cml0eS0xMDEvY3liZXJzZWN1cml0eS92dWxuZXJhYmlsaXR5LXJlbWVkaWF0aW9uLxIEGgIIABrNAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKcDCAAQABgAIAAqFAoNY3liZXJzZWN1cml0eRWyEpc_KhQKDXZ1bG5lcmFiaWxpdHkVONhjQCo-Cgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMaC3dhbGt0aHJvdWdoGgZjb3Vyc2UyVmh0dHBzOi8vd3d3LnNlbnRpbmVsb25lLmNvbS9jeWJlcnNlY3VyaXR5LTEwMS9jeWJlcnNlY3VyaXR5L3Z1bG5lcmFiaWxpdHktcmVtZWRpYXRpb24vOkJWdWxuZXJhYmlsaXR5IFJlbWVkaWF0aW9uOiBTdGVwLWJ5LVN0ZXAgPGI-R3VpZGU8L2I-IC0gU2VudGluZWxPbmVClAFBIHZ1bG5lcmFiaWxpdHkgcmVtZWRpYXRpb24gcHJvZ3JhbSBoZWxwcyB5b3UgaWRlbnRpZnksIGFuYWx5emUsIHByaW9yaXRpemUsIGFuZCBlbGltaW5hdGUgc2VjdXJpdHkgd2Vha25lc3NlcyBiZWZvcmUgY3liZXIgYXR0YWNrZXJzIGNvdWxkJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ClZodHRwczovL3d3dy5zZW50aW5lbG9uZS5jb20vY3liZXJzZWN1cml0eS0xMDEvY3liZXJzZWN1cml0eS92dWxuZXJhYmlsaXR5LXJlbWVkaWF0aW9uLxIEGgIIABrNAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKcDCAAQABgAIAAqFAoNY3liZXJzZWN1cml0eRWyEpc_KhQKDXZ1bG5lcmFiaWxpdHkVONhjQCo-Cgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMaC3dhbGt0aHJvdWdoGgZjb3Vyc2UyVmh0dHBzOi8vd3d3LnNlbnRpbmVsb25lLmNvbS9jeWJlcnNlY3VyaXR5LTEwMS9jeWJlcnNlY3VyaXR5L3Z1bG5lcmFiaWxpdHktcmVtZWRpYXRpb24vOkJWdWxuZXJhYmlsaXR5IFJlbWVkaWF0aW9uOiBTdGVwLWJ5LVN0ZXAgPGI-R3VpZGU8L2I-IC0gU2VudGluZWxPbmVClAFBIHZ1bG5lcmFiaWxpdHkgcmVtZWRpYXRpb24gcHJvZ3JhbSBoZWxwcyB5b3UgaWRlbnRpZnksIGFuYWx5emUsIHByaW9yaXRpemUsIGFuZCBlbGltaW5hdGUgc2VjdXJpdHkgd2Vha25lc3NlcyBiZWZvcmUgY3liZXIgYXR0YWNrZXJzIGNvdWxkJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "SentinelOne"
+    },
+    {
+      "position": 3,
+      "title": "Step-by-Step Guide to Build an Advanced Vulnerability ...",
+      "link": "https://www.reddit.com/r/sysadmin/comments/xl06fy/stepbystep_guide_to_build_an_advanced/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.reddit.com/r/sysadmin/comments/xl06fy/stepbystep_guide_to_build_an_advanced/&sa=U&ved=2ahUKEwigoKixz82YAxX9lIkEHUS5CFkQFnoECCIQAQ&usg=AOvVaw3r2uz7I-CACQ5nedkRVP9Q",
+      "displayed_link": "6 comments",
+      "date": "4 years ago",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png",
+      "snippet": "Step-by-Step Guide to Build an Advanced Vulnerability Management ... 2 · r/cybersecurity - Vulnerability Management Program Pack v1.2. 154.",
+      "snippet_highlighted_words": [
+        "Guide",
+        "cybersecurity - Vulnerability"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Step-by-Step Guide to Build an Advanced Vulnerability Management ... 2 · r/cybersecurity - Vulnerability Management Program Pack v1.2. 154.",
+          "source_info_link": "https://www.reddit.com/r/sysadmin/comments/xl06fy/stepbystep_guide_to_build_an_advanced/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PQD_NgD-XS32dlf5vK3____64dusLADUz9H-jXLOPAoSHiFrLBm3uLn3_f7jVS_b6e77pJDJo6H718__RQDw9ffs5-jm8fPIXlHqKwD5-PjolIP_VgP_SQLQ2uAyODvQ4ekABAhqcHK4ptuCAAAAHnRSTlMAPobB7P9mHdb__________________________8J6YdtgAAABWUlEQVR4AWySYZNDMBCGWyw2SI9TGnWqILT____dm6Enc-MZH8Qz2V3Je_rj7Lgekec659N_fIgPnn-yCULaYaYwsCqShYhiQXQ-dJxIedltQDZfqZQyY6K1st3vO78WsiyNDI3zySK_caJUygTMzN7eTnxdBXMcb3-0TsMC30RUJfciqSIs8JCZycHwWV1n2UVuXDKzxsDOySWu5AGVoB_TUh5imhJFpQTNfav7uDcSlBERJLUN9LOLewn6LnpCNS0EyvKg-vLRjVRLUIuxe8hSDYyyLqatyr68jdO6cxpvWGIeDOQQujagNs7YuumbJmYiZz0E3aJvMc95Ps8F-rV6PQQ0JY4XpVqVv0Cu2lYps9HbDp6HRS9Kv1-vt1Z4HeDI_1yZiFMNFIzWqYkChftl8zSkegE6HSYmENgxYYQHRGzUHiLHyh3ModvZo7nHxA71ofwdSnYAAPpVIo4RUPiIAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ClhodHRwczovL3d3dy5yZWRkaXQuY29tL3Ivc3lzYWRtaW4vY29tbWVudHMveGwwNmZ5L3N0ZXBieXN0ZXBfZ3VpZGVfdG9fYnVpbGRfYW5fYWR2YW5jZWQvEgQaAggAGtcDEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLMDCAAQABgAIAAqFAoNY3liZXJzZWN1cml0eRWwQ1k_KhQKDXZ1bG5lcmFiaWxpdHkVhTKIQCo-Cgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMaC3dhbGt0aHJvdWdoGgZjb3Vyc2UyWGh0dHBzOi8vd3d3LnJlZGRpdC5jb20vci9zeXNhZG1pbi9jb21tZW50cy94bDA2Znkvc3RlcGJ5c3RlcF9ndWlkZV90b19idWlsZF9hbl9hZHZhbmNlZC86QFN0ZXAtYnktU3RlcCA8Yj5HdWlkZTwvYj4gdG8gQnVpbGQgYW4gQWR2YW5jZWQgVnVsbmVyYWJpbGl0eSAuLi5CoAFTdGVwLWJ5LVN0ZXAgPGI-R3VpZGU8L2I-IHRvIEJ1aWxkIGFuIEFkdmFuY2VkIFZ1bG5lcmFiaWxpdHkgTWFuYWdlbWVudCAuLi4gMiAmbWlkZG90OyByLzxiPmN5YmVyc2VjdXJpdHkgLSBWdWxuZXJhYmlsaXR5PC9iPiBNYW5hZ2VtZW50IFByb2dyYW0gUGFjayB2MS4yLiAxNTQuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ClhodHRwczovL3d3dy5yZWRkaXQuY29tL3Ivc3lzYWRtaW4vY29tbWVudHMveGwwNmZ5L3N0ZXBieXN0ZXBfZ3VpZGVfdG9fYnVpbGRfYW5fYWR2YW5jZWQvEgQaAggAGtcDEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLMDCAAQABgAIAAqFAoNY3liZXJzZWN1cml0eRWwQ1k_KhQKDXZ1bG5lcmFiaWxpdHkVhTKIQCo-Cgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMaC3dhbGt0aHJvdWdoGgZjb3Vyc2UyWGh0dHBzOi8vd3d3LnJlZGRpdC5jb20vci9zeXNhZG1pbi9jb21tZW50cy94bDA2Znkvc3RlcGJ5c3RlcF9ndWlkZV90b19idWlsZF9hbl9hZHZhbmNlZC86QFN0ZXAtYnktU3RlcCA8Yj5HdWlkZTwvYj4gdG8gQnVpbGQgYW4gQWR2YW5jZWQgVnVsbmVyYWJpbGl0eSAuLi5CoAFTdGVwLWJ5LVN0ZXAgPGI-R3VpZGU8L2I-IHRvIEJ1aWxkIGFuIEFkdmFuY2VkIFZ1bG5lcmFiaWxpdHkgTWFuYWdlbWVudCAuLi4gMiAmbWlkZG90OyByLzxiPmN5YmVyc2VjdXJpdHkgLSBWdWxuZXJhYmlsaXR5PC9iPiBNYW5hZ2VtZW50IFByb2dyYW0gUGFjayB2MS4yLiAxNTQuIgIQAUgAWABoAA",
+      "source": "Reddit · r/sysadmin",
+      "read_more_link": "https://www.reddit.com/r/sysadmin/comments/xl06fy/stepbystep_guide_to_build_an_advanced/#:~:text=Step%2Dby%2DStep%20Guide%20to%20Build%20an,Advanced%20Vulnerability%20Management&text=Vulnerability%20Management%20Program%20Pack%20v1.2,154"
+    },
+    {
+      "position": 4,
+      "title": "VulnClaw Tutorial: AI-Powered Vulnerability Scanning Tool",
+      "link": "https://www.youtube.com/watch?v=ogA2HIoZy-8",
+      "displayed_link": "1.7K+ views",
+      "date": "3 months ago",
+      "thumbnail": "https://serpapi.com/searches/6b1d1ca22588280f8854d53f/images/3KHDnd7zGgqVqi_me5ECJGr1pgyaQt1OdY4hmQhZ384.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "VulnClaw Tutorial — an AI-powered penetration testing tool for ethical hackers and cybersecurity researchers ... cybersecurity, vulnerability ...",
+      "duration": "5:54",
+      "about_this_result": {
+        "source": {
+          "description": "VulnClaw Tutorial — an AI-powered penetration testing tool for ethical hackers and cybersecurity researchers ... cybersecurity, vulnerability ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PW9nQTJISW9aeS04EhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PW9nQTJISW9aeS04EhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQnGdVCQmPkRIoOc0Z2zgDWwP8F0sXfGpRmsQ",
+      "source": "YouTube · Ethical Explorers"
+    },
+    {
+      "position": 5,
+      "title": "A Practical Guide to Vulnerability Assessment Tools",
+      "link": "https://www.hivepro.com/blog/vulnerability-assessment-tools-guide",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.hivepro.com/blog/vulnerability-assessment-tools-guide&sa=U&ved=2ahUKEwigoKixz82YAxX9lIkEHUS5CFkQFnoECDQQAQ&usg=AOvVaw01PwmjD9mqM2nFsmFRPZoc",
+      "displayed_link": "https://www.hivepro.com › blog › vulnerability-assessm...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAclBMVEX____u8fLl6Onj5eXq7u4AAAAAHCYAISgAKS-zuLpaamyVnqDZ3t5ebW-PmJs7T1QAAAaqsbE1Sk75-vtMW2BTY2TDx8jL0NGgqaklPkJIWV0AJiq3vb54g4VwfX8MMTNodXjo6-suRkoABhIYNDyEjpAzz76JAAAAqUlEQVR4Ac3PQRZDMBSF4Uv6VJqHgoQWaNv9b7G8SeOcLMA3-af34qyiOFYKYRdKrilpBN0MACaEMEmyHAGFlkR3rUuu6hI-YoikaRttNTl4ul6SP7B5GouDZABQk5yJzQCCx17HaapG7ByRi-BxszFdtmDHRAxfav-7Vuvg0y9JKZlLHLwZ4lMVVd_jqDCSlexmxRFTvaf9ImSZ5EONkIh2HcJWVkrh7H7-XQfwauX1fgAAAABJRU5ErkJggg.png",
+      "snippet": "Learn what Rapid7 does across cybersecurity, vulnerability management, and security operations, then use this enterprise checklist to assess fit and workflows.",
+      "snippet_highlighted_words": [
+        "cybersecurity, vulnerability"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Learn what Rapid7 does across cybersecurity, vulnerability management, and security operations, then use this enterprise checklist to assess fit and workflows.",
+          "source_info_link": "https://www.hivepro.com/blog/vulnerability-assessment-tools-guide",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAclBMVEX____u8fLl6Onj5eXq7u4AAAAAHCYAISgAKS-zuLpaamyVnqDZ3t5ebW-PmJs7T1QAAAaqsbE1Sk75-vtMW2BTY2TDx8jL0NGgqaklPkJIWV0AJiq3vb54g4VwfX8MMTNodXjo6-suRkoABhIYNDyEjpAzz76JAAAAqUlEQVR4Ac3PQRZDMBSF4Uv6VJqHgoQWaNv9b7G8SeOcLMA3-af34qyiOFYKYRdKrilpBN0MACaEMEmyHAGFlkR3rUuu6hI-YoikaRttNTl4ul6SP7B5GouDZABQk5yJzQCCx17HaapG7ByRi-BxszFdtmDHRAxfav-7Vuvg0y9JKZlLHLwZ4lMVVd_jqDCSlexmxRFTvaf9ImSZ5EONkIh2HcJWVkrh7H7-XQfwauX1fgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkFodHRwczovL3d3dy5oaXZlcHJvLmNvbS9ibG9nL3Z1bG5lcmFiaWxpdHktYXNzZXNzbWVudC10b29scy1ndWlkZRIEGgIIABrLAxIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCnAwgAEAAYACAAKhQKDWN5YmVyc2VjdXJpdHkVRrV5PioUCg12dWxuZXJhYmlsaXR5FexQSEAqPgoIdHV0b3JpYWwVAAAAABoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoGY291cnNlMkFodHRwczovL3d3dy5oaXZlcHJvLmNvbS9ibG9nL3Z1bG5lcmFiaWxpdHktYXNzZXNzbWVudC10b29scy1ndWlkZTpFQSBQcmFjdGljYWwgPGI-R3VpZGU8L2I-IHRvIFZ1bG5lcmFiaWxpdHkgQXNzZXNzbWVudCBUb29scyAtIEhpdmUgUHJvQqYBTGVhcm4gd2hhdCBSYXBpZDcgZG9lcyBhY3Jvc3MgPGI-Y3liZXJzZWN1cml0eSwgdnVsbmVyYWJpbGl0eTwvYj4gbWFuYWdlbWVudCwgYW5kIHNlY3VyaXR5IG9wZXJhdGlvbnMsIHRoZW4gdXNlIHRoaXMgZW50ZXJwcmlzZSBjaGVja2xpc3QgdG8gYXNzZXNzIGZpdCBhbmQgd29ya2Zsb3dzLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkFodHRwczovL3d3dy5oaXZlcHJvLmNvbS9ibG9nL3Z1bG5lcmFiaWxpdHktYXNzZXNzbWVudC10b29scy1ndWlkZRIEGgIIABrLAxIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCnAwgAEAAYACAAKhQKDWN5YmVyc2VjdXJpdHkVRrV5PioUCg12dWxuZXJhYmlsaXR5FexQSEAqPgoIdHV0b3JpYWwVAAAAABoFZ3VpZGUaBmxlc3NvbhoJdHV0b3JpYWxzGgt3YWxrdGhyb3VnaBoGY291cnNlMkFodHRwczovL3d3dy5oaXZlcHJvLmNvbS9ibG9nL3Z1bG5lcmFiaWxpdHktYXNzZXNzbWVudC10b29scy1ndWlkZTpFQSBQcmFjdGljYWwgPGI-R3VpZGU8L2I-IHRvIFZ1bG5lcmFiaWxpdHkgQXNzZXNzbWVudCBUb29scyAtIEhpdmUgUHJvQqYBTGVhcm4gd2hhdCBSYXBpZDcgZG9lcyBhY3Jvc3MgPGI-Y3liZXJzZWN1cml0eSwgdnVsbmVyYWJpbGl0eTwvYj4gbWFuYWdlbWVudCwgYW5kIHNlY3VyaXR5IG9wZXJhdGlvbnMsIHRoZW4gdXNlIHRoaXMgZW50ZXJwcmlzZSBjaGVja2xpc3QgdG8gYXNzZXNzIGZpdCBhbmQgd29ya2Zsb3dzLiICEAFIAFgAaAA",
+      "source": "Hive Pro",
+      "read_more_link": "https://www.hivepro.com/blog/vulnerability-assessment-tools-guide#:~:text=Learn%20what%20Rapid7%20does%20across,to%20assess%20fit%20and%20workflows."
+    },
+    {
+      "position": 6,
+      "title": "Cybersecurity Incident & Vulnerability Response Playbooks",
+      "link": "https://www.cisa.gov/sites/default/files/2024-08/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.cisa.gov/sites/default/files/2024-08/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf&sa=U&ved=2ahUKEwigoKixz82YAxX9lIkEHUS5CFkQFnoECDAQAQ&usg=AOvVaw2zu0s_LFAfcpbjfewxvtuL",
+      "displayed_link": "https://www.cisa.gov › sites › default › files",
+      "favicon": "https://serpapi.com/searches/6b1d1ca22588280f8854d53f/images/3KHDnd7zGgqVqi_me5ECJOLQ--VPt0WNuzNfvI11BZo.png",
+      "snippet": "(playbook) to be used in planning and conducting cybersecurity vulnerability and incident response activity respecting Federal Civilian Executive Branch ...",
+      "snippet_highlighted_words": [
+        "cybersecurity vulnerability"
+      ],
+      "rich_snippet": {
+        "top": {
+          "detected_extensions": {
+            "pages": 44
+          },
+          "extensions": [
+            "44 pages"
+          ]
+        }
+      },
+      "about_this_result": {
+        "source": {
+          "description": "(playbook) to be used in planning and conducting cybersecurity vulnerability and incident response activity respecting Federal Civilian Executive Branch ...",
+          "source_info_link": "https://www.cisa.gov/sites/default/files/2024-08/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf",
+          "icon": "https://serpapi.com/searches/6b1d1ca22588280f8854d53f/images/3KHDnd7zGgqVqi_me5ECJC-Jc-w9cq8OauAbTi5gNowDfWvQSs15jV-Y4epr0bxh.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CogBaHR0cHM6Ly93d3cuY2lzYS5nb3Yvc2l0ZXMvZGVmYXVsdC9maWxlcy8yMDI0LTA4L0ZlZGVyYWxfR292ZXJubWVudF9DeWJlcnNlY3VyaXR5X0luY2lkZW50X2FuZF9WdWxuZXJhYmlsaXR5X1Jlc3BvbnNlX1BsYXlib29rc181MDhDLnBkZhIEGgIIABqPBBICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQOkDCAAQABgAIAAqFAoNY3liZXJzZWN1cml0eRXI2DhAKhQKDXZ1bG5lcmFiaWxpdHkVLIc3QCo-Cgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMaC3dhbGt0aHJvdWdoGgZjb3Vyc2UyiAFodHRwczovL3d3dy5jaXNhLmdvdi9zaXRlcy9kZWZhdWx0L2ZpbGVzLzIwMjQtMDgvRmVkZXJhbF9Hb3Zlcm5tZW50X0N5YmVyc2VjdXJpdHlfSW5jaWRlbnRfYW5kX1Z1bG5lcmFiaWxpdHlfUmVzcG9uc2VfUGxheWJvb2tzXzUwOEMucGRmOj1DeWJlcnNlY3VyaXR5IEluY2lkZW50ICZhbXA7IFZ1bG5lcmFiaWxpdHkgUmVzcG9uc2UgUGxheWJvb2tzQqgBKHBsYXlib29rKSB0byBiZSB1c2VkIGluIHBsYW5uaW5nIGFuZCBjb25kdWN0aW5nIDxiPmN5YmVyc2VjdXJpdHkgdnVsbmVyYWJpbGl0eTwvYj4gYW5kIGluY2lkZW50IHJlc3BvbnNlIGFjdGl2aXR5IHJlc3BlY3RpbmcgRmVkZXJhbCBDaXZpbGlhbiBFeGVjdXRpdmUgQnJhbmNoJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CogBaHR0cHM6Ly93d3cuY2lzYS5nb3Yvc2l0ZXMvZGVmYXVsdC9maWxlcy8yMDI0LTA4L0ZlZGVyYWxfR292ZXJubWVudF9DeWJlcnNlY3VyaXR5X0luY2lkZW50X2FuZF9WdWxuZXJhYmlsaXR5X1Jlc3BvbnNlX1BsYXlib29rc181MDhDLnBkZhIEGgIIABqPBBICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQOkDCAAQABgAIAAqFAoNY3liZXJzZWN1cml0eRXI2DhAKhQKDXZ1bG5lcmFiaWxpdHkVLIc3QCo-Cgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMaC3dhbGt0aHJvdWdoGgZjb3Vyc2UyiAFodHRwczovL3d3dy5jaXNhLmdvdi9zaXRlcy9kZWZhdWx0L2ZpbGVzLzIwMjQtMDgvRmVkZXJhbF9Hb3Zlcm5tZW50X0N5YmVyc2VjdXJpdHlfSW5jaWRlbnRfYW5kX1Z1bG5lcmFiaWxpdHlfUmVzcG9uc2VfUGxheWJvb2tzXzUwOEMucGRmOj1DeWJlcnNlY3VyaXR5IEluY2lkZW50ICZhbXA7IFZ1bG5lcmFiaWxpdHkgUmVzcG9uc2UgUGxheWJvb2tzQqgBKHBsYXlib29rKSB0byBiZSB1c2VkIGluIHBsYW5uaW5nIGFuZCBjb25kdWN0aW5nIDxiPmN5YmVyc2VjdXJpdHkgdnVsbmVyYWJpbGl0eTwvYj4gYW5kIGluY2lkZW50IHJlc3BvbnNlIGFjdGl2aXR5IHJlc3BlY3RpbmcgRmVkZXJhbCBDaXZpbGlhbiBFeGVjdXRpdmUgQnJhbmNoJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "CISA (.gov)",
+      "read_more_link": "https://www.cisa.gov/sites/default/files/2024-08/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf#:~:text=(playbook)%20to%20be%20used%20in,Executive%20Branch%20(FCEB)%20Information%20Systems."
+    },
+    {
+      "position": 7,
+      "title": "The Vulnerability Management Lifecycle (5 Steps)",
+      "link": "https://www.crowdstrike.com/en-us/cybersecurity-101/exposure-management/vulnerability-management-lifecycle/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.crowdstrike.com/en-us/cybersecurity-101/exposure-management/vulnerability-management-lifecycle/&sa=U&ved=2ahUKEwigoKixz82YAxX9lIkEHUS5CFkQFnoECDEQAQ&usg=AOvVaw2Wk7v5WfcC0CoB_l_sqZw_",
+      "displayed_link": "https://www.crowdstrike.com › exposure-management",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAAB4AAAAgCAMAAAAynjhNAAAAM1BMVEVHcEz8AAD8AAD8AAD8AAD8AAD8AAD8AAD8AAD8AAD8AAD8AAD8AAD8AAD8AAD8AAD8AADZi_-oAAAAEHRSTlMA0zel9F3CdBWJsijkTAVnK5SfAwAAALxJREFUKJF9k0sCxCAIQ9VSv63N_U87oM4OcPskJIjhC-5pzcUTfn3D7XLyeQKKxwvg-ruAy-MZiBarm1M1rImxDlgBHuENloGxgt3MKWm8rLpBMBJ25HAMPEPhGTROA1Wg78nWLAJKRHYe619AifhiC8xLj1gj60qyEfUZ89OhS4ePLyp8ORPnM6s8vHSclT0KtYNkSNYOFVoZBownlgssnbqBZUq8HsUqX1OowcYiMB3KIc31PNz_XiH9AKNrCGol5KJCAAAAAElFTkSuQmCC.png",
+      "date": "Oct 13, 2022",
+      "snippet": "... Cybersecurity > Vulnerability Management Lifecycle. Vulnerability Management Lifecycle. Kamil Imtiaz - October 13, 2022. What are the 5 Steps ...",
+      "snippet_highlighted_words": [
+        "Cybersecurity > Vulnerability"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "... Cybersecurity > Vulnerability Management Lifecycle. Vulnerability Management Lifecycle. Kamil Imtiaz - October 13, 2022. What are the 5 Steps ...",
+          "source_info_link": "https://www.crowdstrike.com/en-us/cybersecurity-101/exposure-management/vulnerability-management-lifecycle/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAAB4AAAAgCAMAAAAynjhNAAAAM1BMVEVHcEz8AAD8AAD8AAD8AAD8AAD8AAD8AAD8AAD8AAD8AAD8AAD8AAD8AAD8AAD8AAD8AADZi_-oAAAAEHRSTlMA0zel9F3CdBWJsijkTAVnK5SfAwAAALxJREFUKJF9k0sCxCAIQ9VSv63N_U87oM4OcPskJIjhC-5pzcUTfn3D7XLyeQKKxwvg-ruAy-MZiBarm1M1rImxDlgBHuENloGxgt3MKWm8rLpBMBJ25HAMPEPhGTROA1Wg78nWLAJKRHYe619AifhiC8xLj1gj60qyEfUZ89OhS4ePLyp8ORPnM6s8vHSclT0KtYNkSNYOFVoZBownlgssnbqBZUq8HsUqX1OowcYiMB3KIc31PNz_XiH9AKNrCGol5KJCAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmtodHRwczovL3d3dy5jcm93ZHN0cmlrZS5jb20vZW4tdXMvY3liZXJzZWN1cml0eS0xMDEvZXhwb3N1cmUtbWFuYWdlbWVudC92dWxuZXJhYmlsaXR5LW1hbmFnZW1lbnQtbGlmZWN5Y2xlLxIEGgIIABruAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQMgDCAAQABgAIAAqFAoNY3liZXJzZWN1cml0eRU6Z6g_KhQKDXZ1bG5lcmFiaWxpdHkVOdpTQCo-Cgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMaC3dhbGt0aHJvdWdoGgZjb3Vyc2Uya2h0dHBzOi8vd3d3LmNyb3dkc3RyaWtlLmNvbS9lbi11cy9jeWJlcnNlY3VyaXR5LTEwMS9leHBvc3VyZS1tYW5hZ2VtZW50L3Z1bG5lcmFiaWxpdHktbWFuYWdlbWVudC1saWZlY3ljbGUvOj5UaGUgVnVsbmVyYWJpbGl0eSBNYW5hZ2VtZW50IExpZmVjeWNsZSAoNSBTdGVwcykgLSBDcm93ZFN0cmlrZUKkAS4uLiA8Yj5DeWJlcnNlY3VyaXR5ICZndDsgVnVsbmVyYWJpbGl0eTwvYj4gTWFuYWdlbWVudCBMaWZlY3ljbGUuIFZ1bG5lcmFiaWxpdHkgTWFuYWdlbWVudCBMaWZlY3ljbGUuIEthbWlsIEltdGlheiAtIE9jdG9iZXIgMTMsIDIwMjIuIFdoYXQgYXJlIHRoZSA1IFN0ZXBzJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmtodHRwczovL3d3dy5jcm93ZHN0cmlrZS5jb20vZW4tdXMvY3liZXJzZWN1cml0eS0xMDEvZXhwb3N1cmUtbWFuYWdlbWVudC92dWxuZXJhYmlsaXR5LW1hbmFnZW1lbnQtbGlmZWN5Y2xlLxIEGgIIABruAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQMgDCAAQABgAIAAqFAoNY3liZXJzZWN1cml0eRU6Z6g_KhQKDXZ1bG5lcmFiaWxpdHkVOdpTQCo-Cgh0dXRvcmlhbBUAAAAAGgVndWlkZRoGbGVzc29uGgl0dXRvcmlhbHMaC3dhbGt0aHJvdWdoGgZjb3Vyc2Uya2h0dHBzOi8vd3d3LmNyb3dkc3RyaWtlLmNvbS9lbi11cy9jeWJlcnNlY3VyaXR5LTEwMS9leHBvc3VyZS1tYW5hZ2VtZW50L3Z1bG5lcmFiaWxpdHktbWFuYWdlbWVudC1saWZlY3ljbGUvOj5UaGUgVnVsbmVyYWJpbGl0eSBNYW5hZ2VtZW50IExpZmVjeWNsZSAoNSBTdGVwcykgLSBDcm93ZFN0cmlrZUKkAS4uLiA8Yj5DeWJlcnNlY3VyaXR5ICZndDsgVnVsbmVyYWJpbGl0eTwvYj4gTWFuYWdlbWVudCBMaWZlY3ljbGUuIFZ1bG5lcmFiaWxpdHkgTWFuYWdlbWVudCBMaWZlY3ljbGUuIEthbWlsIEltdGlheiAtIE9jdG9iZXIgMTMsIDIwMjIuIFdoYXQgYXJlIHRoZSA1IFN0ZXBzJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "CrowdStrike",
+      "read_more_link": "https://www.crowdstrike.com/en-us/cybersecurity-101/exposure-management/vulnerability-management-lifecycle/#:~:text=Cybersecurity%20101%3A%20The%20Fundamentals%20of,of%20the%20Vulnerability%20Management%20Lifecycle"
+    },
+    {
+      "position": 8,
+      "title": "Cybersecurity Vulnerability Management Guide | PDF",
+      "link": "https://www.scribd.com/document/868869316/Mastering-Vulnerability-Management",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.scribd.com/document/868869316/Mastering-Vulnerability-Management&sa=U&ved=2ahUKEwigoKixz82YAxX9lIkEHUS5CFkQFnoECD4QAQ&usg=AOvVaw2iC0J_RvNM9jQbYSYIhXXo",
+      "displayed_link": "https://www.scribd.com › document › Mastering-Vulne...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAflBMVEUJhkcIhkcIhkYAh0dRo3aJwKKOwaWMwaRKonMAhUXt9_L4_Prz-_h-vp0AhEP____T6t_M5tlqtI7p9e83k18di1AojlVcroSz2sbb7-Wm1L0okVqezLR4tpWp0LtnrYaZya9AnGpyr4uJuZxZpXoellzB4NC8384AjU-x2cTZS5WPAAABBUlEQVR4AYWSBQLDIAxFG6ildEnddb77X3DMhcmvIA-JWf8EQgu-jEFq3eHLGMB2XNfz8cbQ91zXseGEhXQCpcIFXfcCLUKlAkeKM3QVR3GCunt-KYkjVu4dplluCaSzQFh5lj7DggTmZVXXjZ2joOIVIradYq3AyxHfIMk-5Lgbak5HpHeYd1z7RGPIU27sLBquZ6J8uVobEMFjrqtkI4mEAXHeanNUsC0lmDspT3apNjjspQklktz7XcDbzLC27ac1aD5pow2YxRxpa9udbt4hWp7ieOi2iqfcgNg2ik-qZjN82v7yUNe7pAXQO7-kjN5T9pJsfEn2jzL5UWA_SvN3Uf_WEWKkGjSp2MmkAAAAAElFTkSuQmCC.png",
+      "snippet": "Cybersecurity Vulnerability Management Guide. Vulnerability Management is a proactive process aimed at identifying, evaluating, remediating, and reporting ...",
+      "snippet_highlighted_words": [
+        "Cybersecurity Vulnerability",
+        "Guide"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Why It's Important",
+            "link": "https://www.scribd.com/document/868869316/Mastering-Vulnerability-Management#:~:text=Why%20It%27s%20Important%3A"
+          },
+          {
+            "title": "Let's Dive Into Each Type!",
+            "link": "https://www.scribd.com/document/868869316/Mastering-Vulnerability-Management#:~:text=Let%27s%20dive%20into%20each%20type%21"
+          },
+          {
+            "title": "Tools: Sccm, Tanium, Intune...",
+            "link": "https://www.scribd.com/document/868869316/Mastering-Vulnerability-Management#:~:text=Tools%3A%20SCCM%2C%20Tanium%2C%20Intune%2C%20CrowdStrike."
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Cybersecurity Vulnerability Management Guide. Vulnerability Management is a proactive process aimed at identifying, evaluating, remediating, and reporting ...",
+          "source_info_link": "https://www.scribd.com/document/868869316/Mastering-Vulnerability-Management",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAflBMVEUJhkcIhkcIhkYAh0dRo3aJwKKOwaWMwaRKonMAhUXt9_L4_Prz-_h-vp0AhEP____T6t_M5tlqtI7p9e83k18di1AojlVcroSz2sbb7-Wm1L0okVqezLR4tpWp0LtnrYaZya9AnGpyr4uJuZxZpXoellzB4NC8384AjU-x2cTZS5WPAAABBUlEQVR4AYWSBQLDIAxFG6ildEnddb77X3DMhcmvIA-JWf8EQgu-jEFq3eHLGMB2XNfz8cbQ91zXseGEhXQCpcIFXfcCLUKlAkeKM3QVR3GCunt-KYkjVu4dplluCaSzQFh5lj7DggTmZVXXjZ2joOIVIradYq3AyxHfIMk-5Lgbak5HpHeYd1z7RGPIU27sLBquZ6J8uVobEMFjrqtkI4mEAXHeanNUsC0lmDspT3apNjjspQklktz7XcDbzLC27ac1aD5pow2YxRxpa9udbt4hWp7ieOi2iqfcgNg2ik-qZjN82v7yUNe7pAXQO7-kjN5T9pJsfEn2jzL5UWA_SvN3Uf_WEWKkGjSp2MmkAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkxodHRwczovL3d3dy5zY3JpYmQuY29tL2RvY3VtZW50Lzg2ODg2OTMxNi9NYXN0ZXJpbmctVnVsbmVyYWJpbGl0eS1NYW5hZ2VtZW50EgQaAggAGukDEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHICCAF6AIJAwwMIABAAGAAgACoUCg1jeWJlcnNlY3VyaXR5FQrnd0AqFAoNdnVsbmVyYWJpbGl0eRVc_rJAKj4KCHR1dG9yaWFsFSsRvz4aBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFscxoLd2Fsa3Rocm91Z2gaBmNvdXJzZTJMaHR0cHM6Ly93d3cuc2NyaWJkLmNvbS9kb2N1bWVudC84Njg4NjkzMTYvTWFzdGVyaW5nLVZ1bG5lcmFiaWxpdHktTWFuYWdlbWVudDpLPGI-Q3liZXJzZWN1cml0eSBWdWxuZXJhYmlsaXR5PC9iPiBNYW5hZ2VtZW50IDxiPkd1aWRlPC9iPiB8IFBERiB8IFNlY3VyaXR5QrEBPGI-Q3liZXJzZWN1cml0eSBWdWxuZXJhYmlsaXR5PC9iPiBNYW5hZ2VtZW50IDxiPkd1aWRlPC9iPi4gVnVsbmVyYWJpbGl0eSBNYW5hZ2VtZW50IGlzIGEgcHJvYWN0aXZlIHByb2Nlc3MgYWltZWQgYXQgaWRlbnRpZnlpbmcsIGV2YWx1YXRpbmcsIHJlbWVkaWF0aW5nLCBhbmQgcmVwb3J0aW5nJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkxodHRwczovL3d3dy5zY3JpYmQuY29tL2RvY3VtZW50Lzg2ODg2OTMxNi9NYXN0ZXJpbmctVnVsbmVyYWJpbGl0eS1NYW5hZ2VtZW50EgQaAggAGukDEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHICCAF6AIJAwwMIABAAGAAgACoUCg1jeWJlcnNlY3VyaXR5FQrnd0AqFAoNdnVsbmVyYWJpbGl0eRVc_rJAKj4KCHR1dG9yaWFsFSsRvz4aBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFscxoLd2Fsa3Rocm91Z2gaBmNvdXJzZTJMaHR0cHM6Ly93d3cuc2NyaWJkLmNvbS9kb2N1bWVudC84Njg4NjkzMTYvTWFzdGVyaW5nLVZ1bG5lcmFiaWxpdHktTWFuYWdlbWVudDpLPGI-Q3liZXJzZWN1cml0eSBWdWxuZXJhYmlsaXR5PC9iPiBNYW5hZ2VtZW50IDxiPkd1aWRlPC9iPiB8IFBERiB8IFNlY3VyaXR5QrEBPGI-Q3liZXJzZWN1cml0eSBWdWxuZXJhYmlsaXR5PC9iPiBNYW5hZ2VtZW50IDxiPkd1aWRlPC9iPi4gVnVsbmVyYWJpbGl0eSBNYW5hZ2VtZW50IGlzIGEgcHJvYWN0aXZlIHByb2Nlc3MgYWltZWQgYXQgaWRlbnRpZnlpbmcsIGV2YWx1YXRpbmcsIHJlbWVkaWF0aW5nLCBhbmQgcmVwb3J0aW5nJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Scribd",
+      "read_more_link": "https://www.scribd.com/document/868869316/Mastering-Vulnerability-Management#:~:text=Cybersecurity%20Vulnerability%20Management%20Guide,vulnerabilities%20in%20systems%20and%20networks."
+    },
+    {
+      "position": 9,
+      "title": "What is Vulnerability Assessment - Types, Tools & Best ...",
+      "link": "https://www.edureka.co/blog/vulnerability-assessment/",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.edureka.co/blog/vulnerability-assessment/&sa=U&ved=2ahUKEwigoKixz82YAxX9lIkEHUS5CFkQFnoECDsQAQ&usg=AOvVaw1wxZBK06_TIzrAnBeI7zeg",
+      "displayed_link": "https://www.edureka.co › blog › vulnerability-assessment",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAABIElEQVR4AZ3SI2AgYBTA8Xe2ffWMeO7h7CvntjKWeWWOS-tDm23btm2bb_8wewu_z_6e3PzivldXUI8-VO5ngUsYhqJrPwucRzcUjVsNOoojkE2cRTsUdas7zsEUMahEBULxC7LKaTRDV7_BY5RCt-CJwxCcRD0UpUJyETXQRd74iv-ogi4yg-AYqqEoFBJb6CI3yCq3MQpFLY7hICqgyBWSLCjm8Bcv8WrRS9Sv6r8HQQkUGULSCd2lFxAUQpEqq_50Eg6wXA0Wq1zd7ATZUMziKWQXXuINnsniyrooDzchq-EjrkHWW4qsEuiiJrjCAHZIgcIdB3AMAciC7-rvyoNuIxJHcRwDUPSsPs4pGCEezehGNfzwA0cgOI5Q5CNoAa3EdND8q5YOAAAAAElFTkSuQmCC.png",
+      "date": "May 20, 2025",
+      "snippet": "An irreplaceable aspect of cybersecurity, vulnerability assessment works as a proactive approach to defeating the growing number of cyberattacks ...",
+      "snippet_highlighted_words": [
+        "cybersecurity, vulnerability"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Importance Of Vulnerability...",
+            "link": "https://www.edureka.co/blog/vulnerability-assessment/#:~:text=.-,Importance%20of%20Vulnerability%20Assessment"
+          },
+          {
+            "title": "What Are The Four Main Types...",
+            "link": "https://www.edureka.co/blog/vulnerability-assessment/#:~:text=What%20are%20the%20four%20main%20types%20of%20vulnerability%3F"
+          },
+          {
+            "title": "Types Of Vulnerability...",
+            "link": "https://www.edureka.co/blog/vulnerability-assessment/#:~:text=Types%20of%20Vulnerability%20Assessment,-After%20exploring%20inherent%20vulnerability%20assessment"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "An irreplaceable aspect of cybersecurity, vulnerability assessment works as a proactive approach to defeating the growing number of cyberattacks ...",
+          "source_info_link": "https://www.edureka.co/blog/vulnerability-assessment/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAABIElEQVR4AZ3SI2AgYBTA8Xe2ffWMeO7h7CvntjKWeWWOS-tDm23btm2bb_8wewu_z_6e3PzivldXUI8-VO5ngUsYhqJrPwucRzcUjVsNOoojkE2cRTsUdas7zsEUMahEBULxC7LKaTRDV7_BY5RCt-CJwxCcRD0UpUJyETXQRd74iv-ogi4yg-AYqqEoFBJb6CI3yCq3MQpFLY7hICqgyBWSLCjm8Bcv8WrRS9Sv6r8HQQkUGULSCd2lFxAUQpEqq_50Eg6wXA0Wq1zd7ATZUMziKWQXXuINnsniyrooDzchq-EjrkHWW4qsEuiiJrjCAHZIgcIdB3AMAciC7-rvyoNuIxJHcRwDUPSsPs4pGCEezehGNfzwA0cgOI5Q5CNoAa3EdND8q5YOAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjVodHRwczovL3d3dy5lZHVyZWthLmNvL2Jsb2cvdnVsbmVyYWJpbGl0eS1hc3Nlc3NtZW50LxIEGgIIABq8AxICCAAaACIAKgAyBggCEgJ1czoAQgQIARAASgBaAHICCAF6AIJAlAMIABAAGAAgACoUCg1jeWJlcnNlY3VyaXR5Fc8oZT8qFAoNdnVsbmVyYWJpbGl0eRVIw0FAKj4KCHR1dG9yaWFsFdpb0j4aBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFscxoLd2Fsa3Rocm91Z2gaBmNvdXJzZTI1aHR0cHM6Ly93d3cuZWR1cmVrYS5jby9ibG9nL3Z1bG5lcmFiaWxpdHktYXNzZXNzbWVudC86RFdoYXQgaXMgVnVsbmVyYWJpbGl0eSBBc3Nlc3NtZW50IC0gVHlwZXMsIFRvb2xzICZhbXA7IEJlc3QgUHJhY3RpY2VzQqABQW4gaXJyZXBsYWNlYWJsZSBhc3BlY3Qgb2YgPGI-Y3liZXJzZWN1cml0eSwgdnVsbmVyYWJpbGl0eTwvYj4gYXNzZXNzbWVudCB3b3JrcyBhcyBhIHByb2FjdGl2ZSBhcHByb2FjaCB0byBkZWZlYXRpbmcgdGhlIGdyb3dpbmcgbnVtYmVyIG9mIGN5YmVyYXR0YWNrcyZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjVodHRwczovL3d3dy5lZHVyZWthLmNvL2Jsb2cvdnVsbmVyYWJpbGl0eS1hc3Nlc3NtZW50LxIEGgIIABq8AxICCAAaACIAKgAyBggCEgJ1czoAQgQIARAASgBaAHICCAF6AIJAlAMIABAAGAAgACoUCg1jeWJlcnNlY3VyaXR5Fc8oZT8qFAoNdnVsbmVyYWJpbGl0eRVIw0FAKj4KCHR1dG9yaWFsFdpb0j4aBWd1aWRlGgZsZXNzb24aCXR1dG9yaWFscxoLd2Fsa3Rocm91Z2gaBmNvdXJzZTI1aHR0cHM6Ly93d3cuZWR1cmVrYS5jby9ibG9nL3Z1bG5lcmFiaWxpdHktYXNzZXNzbWVudC86RFdoYXQgaXMgVnVsbmVyYWJpbGl0eSBBc3Nlc3NtZW50IC0gVHlwZXMsIFRvb2xzICZhbXA7IEJlc3QgUHJhY3RpY2VzQqABQW4gaXJyZXBsYWNlYWJsZSBhc3BlY3Qgb2YgPGI-Y3liZXJzZWN1cml0eSwgdnVsbmVyYWJpbGl0eTwvYj4gYXNzZXNzbWVudCB3b3JrcyBhcyBhIHByb2FjdGl2ZSBhcHByb2FjaCB0byBkZWZlYXRpbmcgdGhlIGdyb3dpbmcgbnVtYmVyIG9mIGN5YmVyYXR0YWNrcyZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "edureka.co",
+      "read_more_link": "https://www.edureka.co/blog/vulnerability-assessment/#:~:text=An%20irreplaceable%20aspect%20of%20cybersecurity%2C,the%20growing%20number%20of%20cyberattacks"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Cybersecurity vulnerability tutorial pdf",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&gl=us&hl=en&sxsrf=AKL5yDju_1t1gpxLTh3JuRwbrr7JnKvPAQ:1797069986211&q=Cybersecurity+vulnerability+tutorial+pdf&sa=X&ved=2ahUKEwigoKixz82YAxX9lIkEHUS5CFkQ1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Cybersecurity+vulnerability+tutorial+pdf"
+    },
+    {
+      "block_position": 1,
+      "query": "Cybersecurity vulnerability tutorial for beginners",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&gl=us&hl=en&sxsrf=AKL5yDju_1t1gpxLTh3JuRwbrr7JnKvPAQ:1797069986211&q=Cybersecurity+vulnerability+tutorial+for+beginners&sa=X&ved=2ahUKEwigoKixz82YAxX9lIkEHUS5CFkQ1QJ6BAhPEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Cybersecurity+vulnerability+tutorial+for+beginners"
+    },
+    {
+      "block_position": 1,
+      "query": "Cybersecurity vulnerability tutorial github",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&gl=us&hl=en&sxsrf=AKL5yDju_1t1gpxLTh3JuRwbrr7JnKvPAQ:1797069986211&q=Cybersecurity+vulnerability+tutorial+github&sa=X&ved=2ahUKEwigoKixz82YAxX9lIkEHUS5CFkQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Cybersecurity+vulnerability+tutorial+github"
+    },
+    {
+      "block_position": 1,
+      "query": "Vulnerability management in cyber security",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&gl=us&hl=en&sxsrf=AKL5yDju_1t1gpxLTh3JuRwbrr7JnKvPAQ:1797069986211&q=Vulnerability+management+in+cyber+security&sa=X&ved=2ahUKEwigoKixz82YAxX9lIkEHUS5CFkQ1QJ6BAhJEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Vulnerability+management+in+cyber+security"
+    },
+    {
+      "block_position": 1,
+      "query": "Vulnerability management tools",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&gl=us&hl=en&sxsrf=AKL5yDju_1t1gpxLTh3JuRwbrr7JnKvPAQ:1797069986211&q=Vulnerability+management+tools&sa=X&ved=2ahUKEwigoKixz82YAxX9lIkEHUS5CFkQ1QJ6BAhBEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Vulnerability+management+tools"
+    },
+    {
+      "block_position": 1,
+      "query": "Vulnerability management tools in cyber security",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&gl=us&hl=en&sxsrf=AKL5yDju_1t1gpxLTh3JuRwbrr7JnKvPAQ:1797069986211&q=Vulnerability+management+tools+in+cyber+security&sa=X&ved=2ahUKEwigoKixz82YAxX9lIkEHUS5CFkQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Vulnerability+management+tools+in+cyber+security"
+    },
+    {
+      "block_position": 1,
+      "query": "Vulnerability management roles and responsibilities",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&gl=us&hl=en&sxsrf=AKL5yDju_1t1gpxLTh3JuRwbrr7JnKvPAQ:1797069986211&q=Vulnerability+management+roles+and+responsibilities&sa=X&ved=2ahUKEwigoKixz82YAxX9lIkEHUS5CFkQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Vulnerability+management+roles+and+responsibilities"
+    },
+    {
+      "block_position": 1,
+      "query": "Vulnerability management meaning",
+      "link": "https://www.google.com/search?sca_esv=41cc359b93103e37&gl=us&hl=en&sxsrf=AKL5yDju_1t1gpxLTh3JuRwbrr7JnKvPAQ:1797069986211&q=Vulnerability+management+meaning&sa=X&ved=2ahUKEwigoKixz82YAxX9lIkEHUS5CFkQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=Vulnerability+management+meaning"
+    }
+  ],
+  "scholarly_articles": {
+    "title": "Scholarly articles for \"Cybersecurity vulnerability\" tutorial",
+    "link": "https://scholar.google.com/scholar?q=%22Cybersecurity+vulnerability%22+tutorial&hl=en&as_sdt=0&as_vis=1&oi=scholart",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar&hl=en&q=https%3A%2F%2Fscholar.google.com%2Fscholar%3Fq%3D%2522Cybersecurity%2Bvulnerability%2522%2Btutorial%26hl%3Den%26as_sdt%3D0%26as_vis%3D1%26oi%3Dscholart",
+    "articles": [
+      {
+        "title": "Cybersecurity vulnerability classification utilizing …",
+        "link": "https://search.proquest.com/openview/92816e13be658ea5a0bf45f398a3c4e5/1?pq-origsite=gscholar&cbl=18750&diss=y",
+        "highlighted_words": [
+          "Cybersecurity vulnerability"
+        ],
+        "author": "‎Evangelista"
+      },
+      {
+        "title": "Vulnerability assessment of cybersecurity for SCADA …",
+        "link": "https://www.researchgate.net/profile/Chee-Wooi-Ten/publication/224716761_Vulnerability_Assessment_of_Cybersecurity_for_SCADA_Systems_Using_Attack_Trees/links/5478c3860cf293e2da2b2bd0/Vulnerability-Assessment-of-Cybersecurity-for-SCADA-Systems-Using-Attack-Trees.pdf",
+        "author": "‎Ten"
+      },
+      {
+        "title": "Cybersecurity vulnerability analysis of the plc prime …",
+        "link": "https://onlinelibrary.wiley.com/doi/pdf/10.1155/2017/7369684",
+        "highlighted_words": [
+          "Cybersecurity vulnerability"
+        ],
+        "author": "‎Seijo Simo"
+      }
+    ]
+  },
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=%22Cybersecurity+vulnerability%22+tutorial&sca_esv=41cc359b93103e37&gl=us&hl=en&sxsrf=AKL5yDju_1t1gpxLTh3JuRwbrr7JnKvPAQ:1797069986211&ei=ohwda6DHDP2pptQPxPKiyAU&start=10&sa=N&sstk=AYl2yk9_ZBob9TiqUyWhJjVFYys6zK80WGvAbapj6Cq_WhCCu5Zb4Tm5c5q8-mJLoPGfh3qBSqn2F3yPpXm0V39WqwdV9pv8z30uDg&ved=2ahUKEwigoKixz82YAxX9lIkEHUS5CFkQ8NMDegQIKRAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%22Cybersecurity+vulnerability%22+tutorial&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&q=%22Cybersecurity+vulnerability%22+tutorial&start=10"
+  }
+}

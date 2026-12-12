@@ -1,0 +1,237 @@
+{
+  "search_metadata": {
+    "id": "6b1d1d75e1055b7f4979de9d",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/kILnY3OgM0s9FLKkuRJiaC4vi0G1qgR87O3i_xfgI78/6b1d1d75e1055b7f4979de9d.json",
+    "markdown_endpoint": "https://serpapi.com/searches/kILnY3OgM0s9FLKkuRJiaC4vi0G1qgR87O3i_xfgI78/6b1d1d75e1055b7f4979de9d.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/kILnY3OgM0s9FLKkuRJiaC4vi0G1qgR87O3i_xfgI78/6b1d1d75e1055b7f4979de9d.json_with_pixel_position",
+    "created_at": "2026-12-12 10:09:57 UTC",
+    "processed_at": "2026-12-12 10:09:57 UTC",
+    "google_url": "https://www.google.com/search?q=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Cybersecurity+vulnerability%22+%28issue+OR+bug+OR+tutorial+OR+latency%29&oq=%28site%3Ax.com+OR+site%3Atwitter.com%29+inurl%3Astatus+%22Cybersecurity+vulnerability%22+%28issue+OR+bug+OR+tutorial+OR+latency%29&hl=en&gl=us&filter=0&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/kILnY3OgM0s9FLKkuRJiaC4vi0G1qgR87O3i_xfgI78/6b1d1d75e1055b7f4979de9d.html",
+    "total_time_taken": 0.99
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "(site:x.com OR site:twitter.com) inurl:status \"Cybersecurity vulnerability\" (issue OR bug OR tutorial OR latency)",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop",
+    "filter": "0"
+  },
+  "search_information": {
+    "query_displayed": "(site:x.com OR site:twitter.com) inurl:status \"Cybersecurity vulnerability\" (issue OR bug OR tutorial OR latency)",
+    "total_results": 7,
+    "time_taken_displayed": 0.15,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "GobySec - Goby(Metasec)",
+      "link": "https://x.com/GobySec",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/GobySec&sa=U&ved=2ahUKEwj0pb2W0M2YAxVVoSsGHf_sB3UQFnoECB4QAQ&usg=AOvVaw1nrLB40Fna8R5m2osvCyGN",
+      "displayed_link": "1.9K+ followers",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "... bug is relatively easy, definitely recommended for upcomers Left ... #cybersecurity #vulnerability #infosecuritylearn learn more:github ...",
+      "snippet_highlighted_words": [
+        "bug",
+        "cybersecurity #vulnerability"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "... bug is relatively easy, definitely recommended for upcomers Left ...",
+          "source_info_link": "https://x.com/GobySec",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChVodHRwczovL3guY29tL0dvYnlTZWMSBBoCCAAawwMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkCUAwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybCokCgZzdGF0dXMVJZUIPRoIc3RhdHVzZXMaBGFzdXMaBXNjYW1zKhQKDWN5YmVyc2VjdXJpdHkVaSk2PyoUCg12dWxuZXJhYmlsaXR5FSoEvD8qJAoFaXNzdWUV2fvLPhoIaXY7cDtidWcaDGl2O3A7bGF0ZW5jeTIVaHR0cHM6Ly94LmNvbS9Hb2J5U2VjOhxHb2J5KE1ldGFzZWMpIChAR29ieVNlYykgLyBYQqIBLi4uIDxiPmJ1ZzwvYj4gaXMgcmVsYXRpdmVseSBlYXN5LCBkZWZpbml0ZWx5IHJlY29tbWVuZGVkIGZvciB1cGNvbWVycyBMZWZ0IC4uLiAjPGI-Y3liZXJzZWN1cml0eSAjdnVsbmVyYWJpbGl0eTwvYj4gI2luZm9zZWN1cml0eWxlYXJuIGxlYXJuIG1vcmU6Z2l0aHViJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChVodHRwczovL3guY29tL0dvYnlTZWMSBBoCCAAawwMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkCUAwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybCokCgZzdGF0dXMVJZUIPRoIc3RhdHVzZXMaBGFzdXMaBXNjYW1zKhQKDWN5YmVyc2VjdXJpdHkVaSk2PyoUCg12dWxuZXJhYmlsaXR5FSoEvD8qJAoFaXNzdWUV2fvLPhoIaXY7cDtidWcaDGl2O3A7bGF0ZW5jeTIVaHR0cHM6Ly94LmNvbS9Hb2J5U2VjOhxHb2J5KE1ldGFzZWMpIChAR29ieVNlYykgLyBYQqIBLi4uIDxiPmJ1ZzwvYj4gaXMgcmVsYXRpdmVseSBlYXN5LCBkZWZpbml0ZWx5IHJlY29tbWVuZGVkIGZvciB1cGNvbWVycyBMZWZ0IC4uLiAjPGI-Y3liZXJzZWN1cml0eSAjdnVsbmVyYWJpbGl0eTwvYj4gI2luZm9zZWN1cml0eWxlYXJuIGxlYXJuIG1vcmU6Z2l0aHViJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "X · GobySec",
+      "read_more_link": "https://x.com/GobySec#:~:text=bug%20is%20relatively%20easy%2C%20definitely,recommended%20for%20upcomers%20Left&text=%23cybersecurity%20%23vulnerability%20%23infosecuritylearn%20learn%20more%3Agithub.com%2Fgobysec%2FGobyVu%E2%80%A6"
+    },
+    {
+      "position": 2,
+      "title": "ISEC.pl (@isec_pl) / X",
+      "link": "https://x.com/isec_pl",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/isec_pl&sa=U&ved=2ahUKEwj0pb2W0M2YAxVVoSsGHf_sB3UQFnoECBwQAQ&usg=AOvVaw3JEtwuDFoD7DYp8fCv_t4N",
+      "displayed_link": "300+ followers",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Discovered, fixed and published. tools.cisco.com/security/cente… #netsec #cybersecurity #Vulnerability. Image. View media. 9 reposts, 13 likes. @isec_pl. ISEC.",
+      "snippet_highlighted_words": [
+        "cybersecurity #Vulnerability"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Discovered, fixed and published. tools.cisco.com/security/cente…",
+          "source_info_link": "https://x.com/isec_pl",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChVodHRwczovL3guY29tL2lzZWNfcGwSBBoCCAAawwMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkCUAwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybCokCgZzdGF0dXMVAAAAABoIc3RhdHVzZXMaBGFzdXMaBXNjYW1zKhQKDWN5YmVyc2VjdXJpdHkVScZAPyoUCg12dWxuZXJhYmlsaXR5FaOsaT8qJAoFaXNzdWUVGpwFPxoIaXY7cDtidWcaDGl2O3A7bGF0ZW5jeTIVaHR0cHM6Ly94LmNvbS9pc2VjX3BsOhZJU0VDLnBsIChAaXNlY19wbCkgLyBYQqgBRGlzY292ZXJlZCwgZml4ZWQgYW5kIHB1Ymxpc2hlZC4gdG9vbHMuY2lzY28uY29tL3NlY3VyaXR5L2NlbnRl4oCmICNuZXRzZWMgIzxiPmN5YmVyc2VjdXJpdHkgI1Z1bG5lcmFiaWxpdHk8L2I-LiBJbWFnZS4gVmlldyBtZWRpYS4gOSByZXBvc3RzLCAxMyBsaWtlcy4gQGlzZWNfcGwuIElTRUMuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChVodHRwczovL3guY29tL2lzZWNfcGwSBBoCCAAawwMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkCUAwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybCokCgZzdGF0dXMVAAAAABoIc3RhdHVzZXMaBGFzdXMaBXNjYW1zKhQKDWN5YmVyc2VjdXJpdHkVScZAPyoUCg12dWxuZXJhYmlsaXR5FaOsaT8qJAoFaXNzdWUVGpwFPxoIaXY7cDtidWcaDGl2O3A7bGF0ZW5jeTIVaHR0cHM6Ly94LmNvbS9pc2VjX3BsOhZJU0VDLnBsIChAaXNlY19wbCkgLyBYQqgBRGlzY292ZXJlZCwgZml4ZWQgYW5kIHB1Ymxpc2hlZC4gdG9vbHMuY2lzY28uY29tL3NlY3VyaXR5L2NlbnRl4oCmICNuZXRzZWMgIzxiPmN5YmVyc2VjdXJpdHkgI1Z1bG5lcmFiaWxpdHk8L2I-LiBJbWFnZS4gVmlldyBtZWRpYS4gOSByZXBvc3RzLCAxMyBsaWtlcy4gQGlzZWNfcGwuIElTRUMuIgIQAUgAWABoAA",
+      "source": "X · isec_pl",
+      "read_more_link": "https://x.com/isec_pl#:~:text=Discovered%2C%20fixed%20and%20published.%20tools.cisco.com%2Fsecurity%2Fcente%E2%80%A6,ISEC.pl"
+    },
+    {
+      "position": 3,
+      "title": "vFeed IO Vulnerability Intelligence As A Service",
+      "link": "https://x.com/vFeed_IO",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/vFeed_IO&sa=U&ved=2ahUKEwj0pb2W0M2YAxVVoSsGHf_sB3UQFnoECB8QAQ&usg=AOvVaw3YrD1eZqMRhV1eME_xkaPM",
+      "displayed_link": "1.4K+ followers",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "cmd/go: arbitrary code execution during build on darwin (fix CVE-2025-22867) · Issue #71476 ·... ... #cybersecurity #vulnerability #ai · 1. 2. 5. 436.",
+      "snippet_highlighted_words": [
+        "Issue",
+        "cybersecurity #vulnerability"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "cmd/go: arbitrary code execution during build on darwin (fix CVE-2025-22867) · Issue #71476 ·...",
+          "source_info_link": "https://x.com/vFeed_IO",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChZodHRwczovL3guY29tL3ZGZWVkX0lPEgQaAggAGucDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoJCAESBXguY29tcgB6AIJAuAMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqJAoGc3RhdHVzFeb9aT0aCHN0YXR1c2VzGgRhc3VzGgVzY2FtcyoUCg1jeWJlcnNlY3VyaXR5FWLQJz8qFAoNdnVsbmVyYWJpbGl0eRWi1WRAKiQKBWlzc3VlFUIK6TwaCGl2O3A7YnVnGgxpdjtwO2xhdGVuY3kyFmh0dHBzOi8veC5jb20vdkZlZWRfSU86NHZGZWVkIElPIFZ1bG5lcmFiaWxpdHkgSW50ZWxsaWdlbmNlIEFzIEEgU2VydmljZSAtIFhCrQFjbWQvZ286IGFyYml0cmFyeSBjb2RlIGV4ZWN1dGlvbiBkdXJpbmcgYnVpbGQgb24gZGFyd2luIChmaXggQ1ZFLTIwMjUtMjI4NjcpIMK3IDxiPklzc3VlPC9iPiAjNzE0NzYgwrcuLi4gLi4uICM8Yj5jeWJlcnNlY3VyaXR5ICN2dWxuZXJhYmlsaXR5PC9iPiAjYWkgJm1pZGRvdDsgMS4gMi4gNS4gNDM2LiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChZodHRwczovL3guY29tL3ZGZWVkX0lPEgQaAggAGucDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoJCAESBXguY29tcgB6AIJAuAMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqJAoGc3RhdHVzFeb9aT0aCHN0YXR1c2VzGgRhc3VzGgVzY2FtcyoUCg1jeWJlcnNlY3VyaXR5FWLQJz8qFAoNdnVsbmVyYWJpbGl0eRWi1WRAKiQKBWlzc3VlFUIK6TwaCGl2O3A7YnVnGgxpdjtwO2xhdGVuY3kyFmh0dHBzOi8veC5jb20vdkZlZWRfSU86NHZGZWVkIElPIFZ1bG5lcmFiaWxpdHkgSW50ZWxsaWdlbmNlIEFzIEEgU2VydmljZSAtIFhCrQFjbWQvZ286IGFyYml0cmFyeSBjb2RlIGV4ZWN1dGlvbiBkdXJpbmcgYnVpbGQgb24gZGFyd2luIChmaXggQ1ZFLTIwMjUtMjI4NjcpIMK3IDxiPklzc3VlPC9iPiAjNzE0NzYgwrcuLi4gLi4uICM8Yj5jeWJlcnNlY3VyaXR5ICN2dWxuZXJhYmlsaXR5PC9iPiAjYWkgJm1pZGRvdDsgMS4gMi4gNS4gNDM2LiICEAFIAFgAaAA",
+      "source": "X · vFeed_IO",
+      "read_more_link": "https://x.com/vFeed_IO#:~:text=cmd%2Fgo%3A%20arbitrary%20code%20execution%20during,CVE%2D2025%2D22867)%20%C2%B7%20Issue%20%2371476%20%C2%B7...&text=%23cybersecurity%20%23vulnerability%20%23ai,436"
+    },
+    {
+      "position": 4,
+      "title": "Aaron Rose (@aaronroseIT) / X",
+      "link": "https://x.com/aaronroseIT",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/aaronroseIT&sa=U&ved=2ahUKEwj0pb2W0M2YAxVVoSsGHf_sB3UQFnoECB0QAQ&usg=AOvVaw2MkeFFs4WbqXsoneCsQpF7",
+      "displayed_link": "10+ followers",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Multiple security flaws have been found in D-Link and Comba Telecom WiFi routers that involve insecure storage of credentials. #CyberSecurity #vulnerability # ...",
+      "snippet_highlighted_words": [
+        "CyberSecurity #vulnerability"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Multiple security flaws have been found in D-Link and Comba Telecom WiFi routers that involve insecure storage of credentials. #CyberSecurity #vulnerability # ...",
+          "source_info_link": "https://x.com/aaronroseIT",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChlodHRwczovL3guY29tL2Fhcm9ucm9zZUlUEgQaAggAGtQDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoJCAESBXguY29tcgB6AIJApQMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqJAoGc3RhdHVzFTqrqDwaCHN0YXR1c2VzGgRhc3VzGgVzY2FtcyoUCg1jeWJlcnNlY3VyaXR5FVCHrz8qFAoNdnVsbmVyYWJpbGl0eRXBUKM_KiQKBWlzc3VlFTqrKD0aCGl2O3A7YnVnGgxpdjtwO2xhdGVuY3kyGWh0dHBzOi8veC5jb20vYWFyb25yb3NlSVQ6HUFhcm9uIFJvc2UgKEBhYXJvbnJvc2VJVCkgLyBYQq4BTXVsdGlwbGUgc2VjdXJpdHkgZmxhd3MgaGF2ZSBiZWVuIGZvdW5kIGluIEQtTGluayBhbmQgQ29tYmEgVGVsZWNvbSBXaUZpIHJvdXRlcnMgdGhhdCBpbnZvbHZlIGluc2VjdXJlIHN0b3JhZ2Ugb2YgY3JlZGVudGlhbHMuICM8Yj5DeWJlclNlY3VyaXR5ICN2dWxuZXJhYmlsaXR5PC9iPiAjJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChlodHRwczovL3guY29tL2Fhcm9ucm9zZUlUEgQaAggAGtQDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoJCAESBXguY29tcgB6AIJApQMIABAAGAAgACo4CgVpbnVybBUAAAAAGghpbmRleCBvZhoHaW50aXRsZRoGaW51cmxzGgN1cmwaCml2O3A7aW51cmwqJAoGc3RhdHVzFTqrqDwaCHN0YXR1c2VzGgRhc3VzGgVzY2FtcyoUCg1jeWJlcnNlY3VyaXR5FVCHrz8qFAoNdnVsbmVyYWJpbGl0eRXBUKM_KiQKBWlzc3VlFTqrKD0aCGl2O3A7YnVnGgxpdjtwO2xhdGVuY3kyGWh0dHBzOi8veC5jb20vYWFyb25yb3NlSVQ6HUFhcm9uIFJvc2UgKEBhYXJvbnJvc2VJVCkgLyBYQq4BTXVsdGlwbGUgc2VjdXJpdHkgZmxhd3MgaGF2ZSBiZWVuIGZvdW5kIGluIEQtTGluayBhbmQgQ29tYmEgVGVsZWNvbSBXaUZpIHJvdXRlcnMgdGhhdCBpbnZvbHZlIGluc2VjdXJlIHN0b3JhZ2Ugb2YgY3JlZGVudGlhbHMuICM8Yj5DeWJlclNlY3VyaXR5ICN2dWxuZXJhYmlsaXR5PC9iPiAjJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "X · aaronroseIT",
+      "read_more_link": "https://x.com/aaronroseIT#:~:text=Multiple%20security%20flaws%20have%20been,credentials.%20%23CyberSecurity%20%23vulnerability%20%23dlink%20trustwave.com%2Fen%2Dus%2Fresource%E2%80%A6"
+    },
+    {
+      "position": 5,
+      "title": "Expert Insights (@insights_expert) / ...",
+      "link": "https://x.com/insights_expert",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/insights_expert&sa=U&ved=2ahUKEwj0pb2W0M2YAxVVoSsGHf_sB3UQFnoECC0QAQ&usg=AOvVaw07Vguvc3POZqmDdDfeTlqN",
+      "displayed_link": "430+ followers",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "Microsoft has explained what caused last week's global 365 outage: a bug ... #CyberSecurity #Vulnerability #ManagedFileTransfer · Card image. Cleo Harmony ...",
+      "snippet_highlighted_words": [
+        "bug",
+        "CyberSecurity #Vulnerability"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Microsoft has explained what caused last week's global 365 outage: a bug ...",
+          "source_info_link": "https://x.com/insights_expert",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ch1odHRwczovL3guY29tL2luc2lnaHRzX2V4cGVydBIEGgIIABrvAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaCQgBEgV4LmNvbXIAegCCQMADCAAQABgAIAAqOAoFaW51cmwVAAAAABoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsKiQKBnN0YXR1cxUAAAAAGghzdGF0dXNlcxoEYXN1cxoFc2NhbXMqFAoNY3liZXJzZWN1cml0eRVa8p8_KhQKDXZ1bG5lcmFiaWxpdHkVLIucPiokCgVpc3N1ZRVwtQE9GghpdjtwO2J1ZxoMaXY7cDtsYXRlbmN5Mh1odHRwczovL3guY29tL2luc2lnaHRzX2V4cGVydDomRXhwZXJ0IEluc2lnaHRzIChAaW5zaWdodHNfZXhwZXJ0KSAvIFhCvAFNaWNyb3NvZnQgaGFzIGV4cGxhaW5lZCB3aGF0IGNhdXNlZCBsYXN0IHdlZWsmIzM5O3MgZ2xvYmFsIDM2NSBvdXRhZ2U6IGEgPGI-YnVnPC9iPiAuLi4gIzxiPkN5YmVyU2VjdXJpdHkgI1Z1bG5lcmFiaWxpdHk8L2I-ICNNYW5hZ2VkRmlsZVRyYW5zZmVyICZtaWRkb3Q7IENhcmQgaW1hZ2UuIENsZW8gSGFybW9ueSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ch1odHRwczovL3guY29tL2luc2lnaHRzX2V4cGVydBIEGgIIABrvAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaCQgBEgV4LmNvbXIAegCCQMADCAAQABgAIAAqOAoFaW51cmwVAAAAABoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsKiQKBnN0YXR1cxUAAAAAGghzdGF0dXNlcxoEYXN1cxoFc2NhbXMqFAoNY3liZXJzZWN1cml0eRVa8p8_KhQKDXZ1bG5lcmFiaWxpdHkVLIucPiokCgVpc3N1ZRVwtQE9GghpdjtwO2J1ZxoMaXY7cDtsYXRlbmN5Mh1odHRwczovL3guY29tL2luc2lnaHRzX2V4cGVydDomRXhwZXJ0IEluc2lnaHRzIChAaW5zaWdodHNfZXhwZXJ0KSAvIFhCvAFNaWNyb3NvZnQgaGFzIGV4cGxhaW5lZCB3aGF0IGNhdXNlZCBsYXN0IHdlZWsmIzM5O3MgZ2xvYmFsIDM2NSBvdXRhZ2U6IGEgPGI-YnVnPC9iPiAuLi4gIzxiPkN5YmVyU2VjdXJpdHkgI1Z1bG5lcmFiaWxpdHk8L2I-ICNNYW5hZ2VkRmlsZVRyYW5zZmVyICZtaWRkb3Q7IENhcmQgaW1hZ2UuIENsZW8gSGFybW9ueSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "X · insights_expert",
+      "read_more_link": "https://x.com/insights_expert#:~:text=%F0%9F%9A%A8%20Microsoft%20has%20explained%20what,global%20365%20outage%3A%20a%20bug&text=%23CyberSecurity%20%23Vulnerability%20%23ManagedFileTransfer,Let%20Any%20User%20Become%20Administrator"
+    },
+    {
+      "position": 6,
+      "title": "DARKNAVY (@DarkNavyOrg) / X",
+      "link": "https://x.com/DarkNavyOrg",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/DarkNavyOrg&sa=U&ved=2ahUKEwj0pb2W0M2YAxVVoSsGHf_sB3UQFnoECDMQAQ&usg=AOvVaw2M3mqAA9HAhl8DR44PIn5N",
+      "displayed_link": "5.7K+ followers",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "In the field of cybersecurity, vulnerability disclosure has long been regarded as a crucial step in safeguarding users. However, in practice, this process ...",
+      "snippet_highlighted_words": [
+        "cybersecurity, vulnerability"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "In the field of cybersecurity, vulnerability disclosure has long been regarded as a crucial step in safeguarding users. However, in practice, this process ...",
+          "source_info_link": "https://x.com/DarkNavyOrg",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChlodHRwczovL3guY29tL0RhcmtOYXZ5T3JnEgQaAggAGtADEgIIABoCCAEiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkCfAwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybCokCgZzdGF0dXMVAAAAABoIc3RhdHVzZXMaBGFzdXMaBXNjYW1zKhQKDWN5YmVyc2VjdXJpdHkVWkDUPioUCg12dWxuZXJhYmlsaXR5FRiZDj8qJAoFaXNzdWUVP3fvPRoIaXY7cDtidWcaDGl2O3A7bGF0ZW5jeTIZaHR0cHM6Ly94LmNvbS9EYXJrTmF2eU9yZzobREFSS05BVlkgKEBEYXJrTmF2eU9yZykgLyBYQqoBSW4gdGhlIGZpZWxkIG9mIDxiPmN5YmVyc2VjdXJpdHksIHZ1bG5lcmFiaWxpdHk8L2I-IGRpc2Nsb3N1cmUgaGFzIGxvbmcgYmVlbiByZWdhcmRlZCBhcyBhIGNydWNpYWwgc3RlcCBpbiBzYWZlZ3VhcmRpbmcgdXNlcnMuIEhvd2V2ZXIsIGluIHByYWN0aWNlLCB0aGlzIHByb2Nlc3MmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChlodHRwczovL3guY29tL0RhcmtOYXZ5T3JnEgQaAggAGtADEgIIABoCCAEiACoAMgYIAxICdXM6AEIECAEQAEoAWgkIARIFeC5jb21yAHoAgkCfAwgAEAAYACAAKjgKBWludXJsFQAAAAAaCGluZGV4IG9mGgdpbnRpdGxlGgZpbnVybHMaA3VybBoKaXY7cDtpbnVybCokCgZzdGF0dXMVAAAAABoIc3RhdHVzZXMaBGFzdXMaBXNjYW1zKhQKDWN5YmVyc2VjdXJpdHkVWkDUPioUCg12dWxuZXJhYmlsaXR5FRiZDj8qJAoFaXNzdWUVP3fvPRoIaXY7cDtidWcaDGl2O3A7bGF0ZW5jeTIZaHR0cHM6Ly94LmNvbS9EYXJrTmF2eU9yZzobREFSS05BVlkgKEBEYXJrTmF2eU9yZykgLyBYQqoBSW4gdGhlIGZpZWxkIG9mIDxiPmN5YmVyc2VjdXJpdHksIHZ1bG5lcmFiaWxpdHk8L2I-IGRpc2Nsb3N1cmUgaGFzIGxvbmcgYmVlbiByZWdhcmRlZCBhcyBhIGNydWNpYWwgc3RlcCBpbiBzYWZlZ3VhcmRpbmcgdXNlcnMuIEhvd2V2ZXIsIGluIHByYWN0aWNlLCB0aGlzIHByb2Nlc3MmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "X · DarkNavyOrg",
+      "read_more_link": "https://x.com/DarkNavyOrg#:~:text=2%20reposts%2C%208%20likes%2C%201489"
+    },
+    {
+      "position": 7,
+      "title": "William Rivera Ramos 🐐 (@WilliamRiveraPR) ...",
+      "link": "https://x.com/WilliamRiveraPR",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://x.com/WilliamRiveraPR&sa=U&ved=2ahUKEwj0pb2W0M2YAxVVoSsGHf_sB3UQFnoECC4QAQ&usg=AOvVaw30q7Iwd4Sz0rJZ718gPvrZ",
+      "displayed_link": "https://x.com › WilliamRiveraPR",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+      "snippet": "@WilliamRiveraPR · Feb 12, 2019. OMG! this is a record, only 1 #CyberSecurity vulnerability today for @Microsoft. Congrats! more info: rimcybersecurity.com.",
+      "snippet_highlighted_words": [
+        "CyberSecurity vulnerability"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "@WilliamRiveraPR · Feb 12, 2019. OMG! this is a record, only 1 #CyberSecurity vulnerability today for @Microsoft. Congrats! more info: rimcybersecurity.com.",
+          "source_info_link": "https://x.com/WilliamRiveraPR",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ch1odHRwczovL3guY29tL1dpbGxpYW1SaXZlcmFQUhIEGgIIABriAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaCQgBEgV4LmNvbXIAegCCQLMDCAAQABgAIAAqOAoFaW51cmwVAAAAABoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsKiQKBnN0YXR1cxW7vbU8GghzdGF0dXNlcxoEYXN1cxoFc2NhbXMqFAoNY3liZXJzZWN1cml0eRWioZE_KhQKDXZ1bG5lcmFiaWxpdHkV4AE-PyokCgVpc3N1ZRW7vTU9GghpdjtwO2J1ZxoMaXY7cDtsYXRlbmN5Mh1odHRwczovL3guY29tL1dpbGxpYW1SaXZlcmFQUjorV2lsbGlhbSBSaXZlcmEgUmFtb3MgKEBXaWxsaWFtUml2ZXJhUFIpIC8gWEKqAUBXaWxsaWFtUml2ZXJhUFIgJm1pZGRvdDsgRmViIDEyLCAyMDE5LiBPTUchIHRoaXMgaXMgYSByZWNvcmQsIG9ubHkgMSAjPGI-Q3liZXJTZWN1cml0eSB2dWxuZXJhYmlsaXR5PC9iPiB0b2RheSBmb3IgQE1pY3Jvc29mdC4gQ29uZ3JhdHMhIG1vcmUgaW5mbzogcmltY3liZXJzZWN1cml0eS5jb20uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ch1odHRwczovL3guY29tL1dpbGxpYW1SaXZlcmFQUhIEGgIIABriAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaCQgBEgV4LmNvbXIAegCCQLMDCAAQABgAIAAqOAoFaW51cmwVAAAAABoIaW5kZXggb2YaB2ludGl0bGUaBmludXJscxoDdXJsGgppdjtwO2ludXJsKiQKBnN0YXR1cxW7vbU8GghzdGF0dXNlcxoEYXN1cxoFc2NhbXMqFAoNY3liZXJzZWN1cml0eRWioZE_KhQKDXZ1bG5lcmFiaWxpdHkV4AE-PyokCgVpc3N1ZRW7vTU9GghpdjtwO2J1ZxoMaXY7cDtsYXRlbmN5Mh1odHRwczovL3guY29tL1dpbGxpYW1SaXZlcmFQUjorV2lsbGlhbSBSaXZlcmEgUmFtb3MgKEBXaWxsaWFtUml2ZXJhUFIpIC8gWEKqAUBXaWxsaWFtUml2ZXJhUFIgJm1pZGRvdDsgRmViIDEyLCAyMDE5LiBPTUchIHRoaXMgaXMgYSByZWNvcmQsIG9ubHkgMSAjPGI-Q3liZXJTZWN1cml0eSB2dWxuZXJhYmlsaXR5PC9iPiB0b2RheSBmb3IgQE1pY3Jvc29mdC4gQ29uZ3JhdHMhIG1vcmUgaW5mbzogcmltY3liZXJzZWN1cml0eS5jb20uIgIQAUgAWABoAA",
+      "source": "X",
+      "read_more_link": "https://x.com/WilliamRiveraPR#:~:text=Feb%2012%2C%202019,%40Microsoft.%20Congrats!%20more%20info%3A%20rimcybersecurity.com"
+    }
+  ]
+}
