@@ -1,6 +1,6 @@
 # Trend Gap Finder — Ön Çalışma Deposu
 
-Turkcell için geliştirdiğimiz **Trend Gap Finder** projesinin ön çalışma deposu. Burada proje belgeleri, ücretsiz API planlarıyla topladığımız ham veriler ve sistemin parçalarını tek tek denediğimiz küçük demolar yer alıyor.
+Turkcell için geliştirdiğimiz **Trend Gap Finder** projesinin ön çalışma deposu. Burada proje belgeleri, ücretsiz API planlarıyla topladığımız ham veriler ve ön işleme adımları için yaptığım küçük çaplı denemeler yer alıyor.
 
 ## Proje ne yapıyor?
 
@@ -84,11 +84,11 @@ Klasör kökündeki dosyalar:
 
 ---
 
-## 3. Demolar
+## 3. Ön İşleme Denemeleri (Demolar)
 
-Her demo, sistemin bir adımını **gerçek bir veri setiyle** tek başına deneyen küçük bir projedir. Hepsinin klasöründe ayrıntılı bir README var: yöntemin ne olduğu, neden gerektiği, nasıl çalıştığı, donanım ihtiyacı, veri seti ve ölçülen sonuçlar.
+Veri trend motoruna girmeden önce temizlenip hazırlanmalı. Bu adımlar için hangi yöntemlerin uygun olduğunu araştırdım ve her birini **küçük çaplı veri setleriyle** (birkaç yüz ile birkaç bin kayıt arası) ayrı ayrı denedim. Bunlar üretim kodu değil, yöntem seçimini desteklemek için yapılmış küçük denemeler. Her klasörde ayrıntılı bir README var: yöntemin ne olduğu, neden gerektiği, nasıl çalıştığı, donanım ihtiyacı, kullanılan veri ve ölçülen sonuçlar.
 
-Demolar, bir dokümanın sistemde izlediği sırayla aşağıda listelenmiştir:
+Adımlar, bir dokümanın sistemde izleyeceği sırayla aşağıda listelenmiştir:
 
 ```
 Ham veri → [PII temizliği] → [Tekilleştirme] → [Dil tespiti] → [Teknoloji adı çıkarma] → [Embedding] → Trend motoru
